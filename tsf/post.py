@@ -1,0 +1,195 @@
+"""Estágios compose, sfx, mix, qa e deliver (automáticos)."""
+import glob, json, os, re, shutil
+from collections import Counter
+
+from tsf import config as C
+from tsf.util import Project, StageError, StageWaiting, ffmpeg, log, node, read_json, run, write_json
+
+TOOLS = os.path.join(C.REPO, "tools")
+
+
+def _py(): return C.python_audio()
+
+
+# ------------------------------------------------------------------ compose
+def compose(P, dry=False):
+    for need in ("timeline.json", "overlay.json"):
+        if not os.path.isfile(P.p(need)): raise StageError("%s ausente: rode 'factory blender %s'" % (need, P.slug))
+    tl = read_json(P.p("timeline.json"))
+    missing = [s["id"] for s in tl["shots"] if not glob.glob(P.p("frames", s["id"], "f_*.png"))]
+    if missing and not dry: raise StageError("sem frames para: %s (rode 'factory render %s')" % (", ".join(missing), P.slug))
+    run([_py(), os.path.join(C.REPO, "lib", "compose", "compose.py"), P.root, "video"], dry=dry or bool(missing))
+
+
+# ------------------------------------------------------------------ sfx (SFX v3: todo evento visual com efeito)
+def make_sfx_timeline(P):
+    """Generalização de examples/*/scripts/make_sfx_timeline.py. Ajustes finos por vídeo: contracts/sfx_adjust.json."""
+    tl, ov = read_json(P.p("timeline.json")), read_json(P.p("overlay.json"))
+    off, dur = tl["voOffset"], tl["duration"]
+    A = P.p("audio")
+    run([ffmpeg(), "-loglevel", "error", "-y", "-i", os.path.join(A, "vo.wav"), "-af",
+         "adelay=%d|%d,apad=whole_dur=%.2f" % (off * 1000, off * 1000, dur), "-ar", "48000", os.path.join(A, "vo_offset.wav")])
+    words = [dict(text=w["text"], start=round(w["start"] + off, 3), end=round(w["end"] + off, 3)) for w in read_json(P.p("audio", "tx", "transcript.json"))]
+    kinds = {s["id"]: s.get("kind") for s in tl["shots"]}
+    sat = next((s["start"] for s in tl["shots"] if s.get("kind") == "satisfying"), None)
+    ev = [dict(type="hook", t=0.05, levelDb=-3, source="ding no gancho")]
+    if sat: ev.append(dict(type="reveal", t=round(sat, 2), levelDb=-4, source="momento satisfatório"))
+    ev.append(dict(type="reveal", t=round(ov["productRevealT"] + 0.03, 2), levelDb=-4, source="produto real entra"))
+    proof = next((p for p in ov["pills"] if ov.get("socialProofText") and p[2] == ov["socialProofText"]), None)
+    if proof: ev.append(dict(type="proof", t=proof[0], source=proof[2]))
+    if any(re.sub(r"\W", "", w["text"].lower()) == "preço" for w in words): ev.append(dict(type="price", word="preço", source="preço"))
+    cta = next((p for p in ov["pills"] if p[2] == ov["cartCta"]), None)
+    ev.append(dict(type="cta", t=cta[0] if cta else ov["arrowT0"], source=ov["cartCta"] + " + seta"))
+    vis = [dict(type="transition", t=c, label="corte de cena") for c in tl["cuts"]]
+    vis += [dict(type="transition", t=c, label="corte interno") for c in tl.get("innerCuts", [])]
+    for f in sorted(glob.glob(P.p("blender", "events", "*.json"))):
+        for e in read_json(f, []):
+            e = dict(e); e["label"] = "%s: %s" % (e.pop("shot", "?"), e.get("label"))
+            if e["type"] == "cut": e["type"] = "transition"
+            if e["type"] == "transition" and any(abs(e["t"] - v["t"]) < 0.05 and v["type"] == "transition" for v in vis): continue
+            vis.append(e)
+    vis.append(dict(type="text_pop", t=0.10, label="título"))
+    skip = {ov["cartCta"], ov.get("socialProofText")}
+    for (t0, t1, txt, st, em, pos) in ov["pills"]:
+        if txt not in skip: vis.append(dict(type="appear", t=t0, label="pílula: " + txt))
+    for (t0, t1, e, kw, pos) in ov["icons"]: vis.append(dict(type="appear", t=t0, label="ícone " + e))
+    vis.append(dict(type="slide_in", t=ov["arrowT0"], label="seta pro canto inferior esquerdo"))
+    strokes = [v for v in vis if v["type"] == "stroke"]; vis = [v for v in vis if v["type"] != "stroke"]
+    by = {}
+    for v in strokes: by.setdefault(v["label"].split(":")[0], []).append(v["t"])
+    for sh, ts in by.items():
+        ts = sorted(ts); every = round((ts[-1] - ts[0]) / max(1, len(ts) - 1), 3) if len(ts) > 1 else 0.3
+        vis.append(dict(type="stroke", t=ts[0], count=len(ts), every=max(0.07, every), label="%s: golpes repetidos (%d)" % (sh, len(ts))))
+    vis.sort(key=lambda v: v["t"]); merged = []
+    for v in vis:
+        m = next((u for u in merged if u["type"] == v["type"] and abs(u["t"] - v["t"]) < 0.12), None)
+        if m: m["label"] += " + " + v["label"]
+        else: merged.append(v)
+    vis = merged
+    tr = [v["t"] for v in vis if v["type"] == "transition"]
+    near_cut = lambda v: any(abs(v["t"] - c) < 0.12 for c in tr)
+    vis = [v for v in vis if not (v["type"] in ("zoom_in", "zoom_out", "camera_move") and near_cut(v))]
+    vis = [v for v in vis if not (v["type"] == "appear" and v["label"].startswith("pílula") and any(0 <= v["t"] - c < 0.12 for c in tr))]
+    def same_moment(v, types):
+        return any(u is not v and u["type"] in types and abs(u["t"] - v["t"]) < 0.12 and u["label"].split(":")[0] == v["label"].split(":")[0] for u in vis)
+    vis = [v for v in vis if not (v["type"] == "loop" and same_moment(v, ("particles", "shrink"))) and not (v["type"] == "rotate" and same_moment(v, ("grow",)))]
+    vis = [v for v in vis if not (v["type"] in ("slide_in", "rotate", "grow", "appear", "particles", "impact") and near_cut(v) and v["label"].split(":")[0] != "pílula")]
+    caps = [w for w in words if w["start"] >= ov.get("captionStart", 2.75)]
+    for w in caps:
+        if all(abs(w["start"] - v["t"]) > 1.0 for v in vis): vis.append(dict(type="text_pop", t=w["start"], label="legenda: " + w["text"]))
+    adj = read_json(P.contract("sfx_adjust.json"), []) or []
+    for a in adj:  # [{"t":6.17,"type":"transition","levelDb":-1,"shift":0,"file":null,"add":false,"label":"..."}]
+        m = [v for v in vis if v["type"] == a["type"] and abs(v["t"] - a["t"]) < 0.15]
+        if m and not a.get("add"):
+            if "levelDb" in a: m[0]["levelDb"] = a["levelDb"]
+            m[0]["t"] = round(m[0]["t"] + a.get("shift", 0), 3)
+            if a.get("file"): m[0]["file"] = a["file"]
+        else:
+            vis.append({k: v for k, v in dict(type=a["type"], t=a["t"] + a.get("shift", 0), label=a.get("label", "ajuste audio-qa"),
+                                               levelDb=a.get("levelDb"), file=a.get("file")).items() if v is not None})
+    vis.sort(key=lambda v: v["t"])
+    out = dict(fps=tl["fps"], duration=dur, sfxProfile="padrao-v3", voice=os.path.join(A, "vo_offset.wav"), words=words, cuts=tl["cuts"],
+               events=sorted(ev, key=lambda e: e.get("t", dur - 6)), visualEvents=vis)
+    write_json(os.path.join(A, "sfx_timeline.json"), out)
+    log("SFX: %d eventos semânticos, %d eventos visuais %s" % (len(ev), len(vis), dict(Counter(v["type"] for v in vis))), kind="ok")
+    return out
+
+
+def sfx(P, dry=False):
+    if dry:
+        if os.path.isfile(P.p("audio", "vo.wav")): make_sfx_timeline(P)
+        log("dry-run: rodaria motion-scan no vídeo sem áudio e sfx-place --motion-events (mix -14 LUFS)", kind="warn"); return
+    make_sfx_timeline(P)
+    v = P.p("build-tmp", "video_noaudio.mp4")
+    if not os.path.isfile(v): raise StageError("vídeo sem áudio ausente: rode 'factory compose %s'" % P.slug)
+    run([_py(), os.path.join(TOOLS, "motion-scan.py"), v, "--out", P.p("audio", "motion-events.json")])
+    run([_py(), os.path.join(TOOLS, "sfx-place.py"), P.p("audio", "sfx_timeline.json"), "--out", P.p("audio", "out"),
+         "--motion-events", P.p("audio", "motion-events.json"), "--video", v])
+    shutil.copy2(P.p("timeline.json"), P.p("audio", "out", "timeline.json")) if not os.path.isfile(P.p("audio", "out", "timeline.json")) else None
+
+
+# ------------------------------------------------------------------ mix: mux + web + capa
+def mix(P, dry=False):
+    v, m = P.p("build-tmp", "video_noaudio.mp4"), P.p("audio", "out", "mix.wav")
+    if not dry:
+        for f in (v, m):
+            if not os.path.isfile(f): raise StageError("ausente: %s" % os.path.relpath(f, C.REPO))
+    run([ffmpeg(), "-loglevel", "error", "-y", "-i", v, "-i", m, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+         "-shortest", "-movflags", "+faststart", P.p("video.mp4")], dry=dry)
+    run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "950k",
+         "-bufsize", "1900k", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", P.p("video-web.mp4")], dry=dry)
+    run([_py(), os.path.join(C.REPO, "lib", "compose", "compose.py"), P.root, "cover"], dry=dry)
+    if not dry:
+        os.makedirs(P.p("qa"), exist_ok=True)
+        run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-vf", "fps=1/2,scale=180:-1,tile=6x5", P.p("qa", "our_sheet.png")])
+
+
+# ------------------------------------------------------------------ qa: deliverable + audio-qa + validador
+def build_deliverable(P, qa_passed=None, dry=False):
+    s, r = read_json(P.contract("script.json"), {}), read_json(P.contract("research.json"), {})
+    ov, vo = read_json(P.p("overlay.json"), {}), read_json(P.p("audio", "voice.json"), {})
+    old = read_json(P.p("deliverable.json"), {}) or {}
+    checks = {k: bool(v.get("ok")) for k, v in (s.get("checks") or {}).items()}
+    checks.update(sfxTimelinePlaced=os.path.isfile(P.p("audio", "out", "plan.json")) and not (read_json(P.p("audio", "out", "plan.json"), {}) or {}).get("errors"),
+                  audioQaPassed=bool(qa_passed if qa_passed is not None else old.get("audioQaPassed")), fps30AllScenes=True, singleEngine=True)
+    d = dict(
+        slug=P.slug, createdAt=(old.get("createdAt") or __import__("datetime").date.today().isoformat()), format="3d-explainer",
+        productName=s.get("productName") or r.get("productName"), searchTerm=s.get("searchTerm") or r.get("searchTerm"),
+        searchTermEvidence=r.get("searchTermEvidence"), caption=s.get("caption"), cartCta=s.get("cartCta"), spokenCta=s.get("spokenCta"),
+        commentQuestion=s.get("commentQuestion"), socialProofText=s.get("socialProofText"), socialProofUnavailable=bool(s.get("socialProofUnavailable")),
+        productRevealPct=ov.get("productRevealPct"), files=dict(video="video.mp4", videoWeb="video-web.mp4", cover="cover.jpg"),
+        voice=dict(name=vo.get("name", "Will"), voiceId=vo.get("voiceId"), model=vo.get("model"), v4Unavailable=vo.get("v4Unavailable", False),
+                   settings="audio tags V4, pontuação para ritmo, números por extenso; atempo %s, loudnorm %s" % (vo.get("atempo"), vo.get("loudnorm"))),
+        prerenderChecks=checks, prerenderNotes={k: v.get("note") for k, v in (s.get("checks") or {}).items()},
+        sfxProfile="padrao-v3", sfxPlan="audio/out/plan.json", script=re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", s.get("voiceText") or "")).strip(),
+        research=dict(whyProduct=r.get("whyProduct"), priceRange=r.get("priceRange"), soldCount=r.get("soldCount"), sources="contracts/research.json"),
+        reference=read_json(P.p("analysis", "analysis.json"), {}).get("link"),
+        audio=dict(voice="ElevenLabs %s %s, %s" % (vo.get("name"), vo.get("voiceId"), vo.get("model")), finalLufs=C.get("video.final_lufs") or -14),
+        render=dict(backend=C.get("render.backend"), samples=C.get("render.samples"), resolution=C.get("render.resolution")),
+        sfxTimelinePlaced=checks["sfxTimelinePlaced"], audioQaPassed=checks["audioQaPassed"], audioQaReport="qa/audio/report.json",
+    )
+    if dry: d["dryRun"] = True
+    write_json(P.p("deliverable.json"), d)
+    return d
+
+
+def qa(P, dry=False):
+    build_deliverable(P, dry=dry)
+    if dry:
+        log("dry-run: rodaria audio-qa critique e validate-deliverable em %s" % os.path.relpath(P.root, C.REPO), kind="warn"); return
+    args = [_py(), os.path.join(TOOLS, "audio-qa.py"), "critique", P.p("video.mp4"), "--plan", P.p("audio", "out", "plan.json"),
+            "--deliverable", P.p("deliverable.json"), "--voice", P.p("audio", "vo_offset.wav"), "--video", P.p("build-tmp", "video_noaudio.mp4"),
+            "--fps", str(C.get("video.fps") or 30), "--out", P.p("qa", "audio")]
+    if os.path.isfile(P.p("audio", "motion-events.json")): args += ["--motion-events", P.p("audio", "motion-events.json")]
+    run(args, check=False)
+    rep = read_json(P.p("qa", "audio", "report.json"), {}) or {}
+    build_deliverable(P, qa_passed=rep.get("passed") is True)
+    if rep.get("passed") is not True:
+        raise StageError("audio-qa reprovou: veja %s (ajuste em contracts/sfx_adjust.json e rode 'factory sfx/mix/qa')" % os.path.relpath(P.p("qa", "audio", "report.md"), C.REPO))
+    p = run([node(), os.path.join(TOOLS, "validate-deliverable.mjs"), P.root], check=False, capture=True)
+    print(p.stdout[-4000:])
+    if p.returncode != 0: raise StageError("validate-deliverable reprovou (veja acima)")
+    log("QA PASSOU", kind="ok")
+
+
+# ------------------------------------------------------------------ deliver: pacote do app (só o que o app mostra)
+APP_FIELDS = ("productName", "searchTerm", "caption", "cartCta")
+
+
+def deliver(P, dry=False, to=None):
+    d = read_json(P.p("deliverable.json"))
+    if not d: raise StageError("deliverable.json ausente: rode 'factory qa %s'" % P.slug)
+    if not dry and not d.get("audioQaPassed"): raise StageError("QA não passou; não entrego")
+    card = dict(id=P.slug, video="video-web.mp4", cover="cover.jpg", searchTerm=d["searchTerm"], caption=d["caption"],
+                productName=d["productName"], cartCta=d["cartCta"])
+    app = P.p("app"); os.makedirs(app, exist_ok=True)
+    write_json(os.path.join(app, "card.json"), card)
+    for f in ("video-web.mp4", "cover.jpg", "video.mp4"):
+        if os.path.isfile(P.p(f)): shutil.copy2(P.p(f), os.path.join(app, f))
+    dest = to or C.get("paths.app_export_dir")
+    if dest:
+        dest = os.path.join(C.repo_path(dest), P.slug); os.makedirs(dest, exist_ok=True)
+        for f in os.listdir(app): shutil.copy2(os.path.join(app, f), os.path.join(dest, f))
+        log("card copiado para " + dest, kind="ok")
+    log("entrega: %s (card.json com vídeo, capa, termo de busca, legenda, nome do produto e texto do botão)" % os.path.relpath(app, C.REPO), kind="ok")
+    return card

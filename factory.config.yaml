@@ -1,0 +1,66 @@
+# factory.config.yaml — configuração única do TikTok Shop Factory.
+# Tudo tem padrão sensato. Sobrescreva aqui ou com variáveis de ambiente (ver .env.example).
+# Caminhos relativos são relativos à raiz do repositório. Deixe vazio ("") para detectar automaticamente.
+
+paths:
+  work_dir: work                 # uma pasta por vídeo: work/<slug>/
+  refs_cache: work/_refs          # vídeos de referência baixados (nunca vão pro git)
+  queue_dir: queue               # fila compartilhada (queue/queue.json + trava)
+  app_export_dir: ""             # opcional: pasta de assets do app (PWA) para onde o 'deliver' copia o card
+
+tools:
+  blender: ""                    # vazio = BLENDER_BIN > .tools/blender > PATH > locais padrão do sistema
+  ffmpeg: ""                     # vazio = FFMPEG_BIN > .tools/ffmpeg > PATH
+  ffprobe: ""
+  node: ""
+  python_audio: ""               # Python com numpy/librosa/opencv (vazio = o mesmo Python que roda o factory)
+  yt_dlp: ""                     # vazio = módulo yt_dlp do Python ou yt-dlp no PATH
+
+voice:
+  provider: elevenlabs
+  voice_name: Will
+  voice_id: CstacWqMhJQlnfLPxRG4  # Will: padrão PERMANENTE (não trocar sem ordem explícita do Arthur)
+  model_id: eleven_v4             # sempre o modelo mais novo (V4)
+  output_format: mp3_44100_128
+  language_code: pt
+  atempo: 1.05                    # acelera levemente a fala (1.05–1.08 nos vídeos aprovados)
+  loudnorm_lufs: -16              # nível da voz antes da mixagem
+  allow_v3_fallback: false        # só true se o V4 estiver fora do ar; fica registrado no deliverable
+
+video:
+  fps: 30
+  width: 1080
+  height: 1920
+  vo_offset: 0.15                 # atraso da voz em relação ao início do vídeo (s)
+  tail_seconds: 1.6               # sobra no fim para a pergunta/seta
+  min_seconds: 45
+  max_seconds: 60
+  final_lufs: -14
+
+render:
+  backend: local-cpu              # local-cpu | local-gpu | runpod
+  samples: 6                      # Cycles; 6 + OpenImageDenoise = padrão dos vídeos aprovados em CPU
+  resolution: 720x1280            # render 3D; o compose sobe para 1080x1920 (lanczos + unsharp). GPU/RunPod: 1080x1920
+  processes: 2                    # processos Blender em paralelo
+  threads: 4                      # threads por processo
+  chunk_frames: 30                # tamanho de bloco (retomável)
+  low_priority: true              # nice/BELOW_NORMAL para não travar o computador
+  gpu_device: auto                # auto | OPTIX | CUDA | HIP | METAL | ONEAPI
+  runpod:
+    samples: 64
+    resolution: 1080x1920
+    max_usd: 2
+    max_hours: 3
+    gpus: "NVIDIA GeForce RTX 4090,NVIDIA GeForce RTX 5090,NVIDIA GeForce RTX 3090"
+
+analysis:
+  frames_every_s: 1.0             # 1 frame por segundo para as folhas de contato
+  scene_threshold: 0.3            # detecção de cortes (ffmpeg scene)
+  whisper_model: small            # faster-whisper: tiny | base | small | medium | large-v3
+  whisper_device: cpu             # cpu | cuda | auto
+  demucs: false                   # separar voz/efeitos com demucs (pesado; opcional)
+
+queue:
+  lock_stale_minutes: 15          # trava abandonada é removida depois disso
+  git_sync: false                 # true = 'queue claim/done' fazem pull/commit/push (orquestradores em máquinas diferentes)
+  worker_name: ""                 # vazio = <usuário>@<máquina>

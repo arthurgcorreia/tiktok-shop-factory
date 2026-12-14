@@ -1,0 +1,186 @@
+"""CLI único: factory <comando>. Rode 'factory -h' ou veja README.md."""
+import argparse, json, os, sys, traceback
+
+from tsf import config as C, util as U
+from tsf.util import STAGES, WAITING, Project, StageError, StageWaiting, log
+
+
+def _stage_fn(name):
+    from tsf import produce, post
+    return {"research": produce.research, "script": produce.script, "voice": produce.voice, "blender": produce.blender,
+            "render": produce.render, "compose": post.compose, "sfx": post.sfx, "mix": post.mix, "qa": post.qa, "deliver": post.deliver}[name]
+
+
+def run_stage(P, name, dry=False, **kw):
+    log("── %s [%s]%s" % (name, P.slug, " (dry-run)" if dry else ""))
+    try:
+        res = _stage_fn(name)(P, dry=dry, **kw)
+    except StageWaiting as e:
+        P.set_stage(name, "waiting_agent", message=str(e)); log(str(e), kind="wait"); raise
+    except Exception as e:
+        P.set_stage(name, "failed", message=str(e)[:2000]); raise
+    P.set_stage(name, "dry_run" if dry else "done")
+    return res
+
+
+def cmd_run(a):
+    dry = a.dry_run
+    target = a.target
+    is_link = bool(target) and (target.startswith("http") or "tiktok.com" in target)
+    slug = a.slug
+    qitem = None
+    if a.next:
+        from tsf import queue as Q
+        qitem = Q.claim()
+        if not qitem: log("fila vazia (nada 'pending')"); return 0
+        log("peguei da fila: %s %s" % (qitem["id"], qitem["link"]), kind="ok")
+        target, is_link, slug = qitem["link"], True, qitem.get("slug") or slug
+    if not is_link and not a.from_analysis and target:
+        slug = target
+    P = Project(slug) if slug else None
+    try:
+        if P is None or not P.exists or P.stage_status("analyze") not in ("done", "dry_run") or a.force:
+            from tsf.analyze import analyze
+            slug, _ = analyze(link=target if is_link else None, from_dir=a.from_analysis, dry=dry, slug=slug)
+            P = Project(slug); P.set_stage("analyze", "dry_run" if dry else "done")
+            if qitem:
+                from tsf import queue as Q; Q.set_slug(qitem["id"], slug)
+        start = STAGES.index(a.from_stage) if a.from_stage else 1
+        for name in STAGES[start:]:
+            if a.until and STAGES.index(name) > STAGES.index(a.until): break
+            st = P.stage_status(name)
+            if st == "done" and not a.force and not a.from_stage: log("── %s já feito (use --from %s para refazer)" % (name, name)); continue
+            try:
+                run_stage(P, name, dry=dry)
+            except StageWaiting:
+                if dry: log("dry-run segue mesmo assim (estágio de agente)", kind="warn"); continue
+                log("PAUSADO em '%s'. Depois de preencher, rode de novo: factory run %s" % (name, P.slug), kind="wait")
+                return WAITING
+            except StageError as e:
+                if dry: log("dry-run: %s" % e, kind="warn"); continue
+                raise
+        if qitem and not dry:
+            from tsf import queue as Q; Q.finish(qitem["id"], slug=P.slug, note="entregue")
+        log("FIM: %s" % (os.path.relpath(P.p("app"), C.REPO) if not dry else "dry-run completo de %s" % P.slug), kind="ok")
+        return 0
+    except Exception as e:
+        if qitem and not dry:
+            from tsf import queue as Q; Q.finish(qitem["id"], failed=True, note=str(e)[:300], slug=slug)
+        raise
+
+
+def cmd_analyze(a):
+    from tsf.analyze import analyze
+    slug, s = analyze(link=a.link, from_dir=a.from_analysis, dry=a.dry_run, slug=a.slug)
+    Project(slug).set_stage("analyze", "dry_run" if a.dry_run else "done")
+    print(json.dumps(dict(slug=slug, **{k: s[k] for k in ("durationS", "cutCount", "avgShotS", "wordCount", "productFirstMentionPct")}), ensure_ascii=False))
+    return 0
+
+
+def cmd_stage(a):
+    P = Project(a.slug)
+    if not P.exists: raise StageError("projeto não existe: %s (rode 'factory analyze <link>' ou 'factory run <link>')" % P.root)
+    kw = {}
+    if a.cmd == "render":
+        kw = dict(test=a.test, backend=a.backend, only=a.shots)
+    if a.cmd == "deliver" and a.to: kw = dict(to=a.to)
+    try:
+        run_stage(P, a.cmd, dry=a.dry_run, **kw)
+    except StageWaiting:
+        return WAITING
+    return 0
+
+
+def cmd_status(a):
+    slugs = [a.slug] if a.slug else U.list_projects()
+    for s in slugs:
+        P = Project(s); st = P.state().get("stages", {})
+        print("\n%s  (%s)" % (s, os.path.relpath(P.root, C.REPO)))
+        nxt = None
+        for name in STAGES:
+            x = st.get(name, {}); status = x.get("status", "pending")
+            if nxt is None and status not in ("done",): nxt = name
+            print("  %-8s %-14s %s" % (name, status, (x.get("message") or "")[:150]))
+        print("  próximo: %s" % (("factory %s %s" % (nxt, s)) if nxt else "nada (entregue)"))
+    if not slugs: print("nenhum projeto em " + C.work_dir())
+    return 0
+
+
+def cmd_queue(a):
+    from tsf import queue as Q
+    if a.qcmd == "add":
+        it = Q.add(a.link, slug=a.slug, priority=a.priority, note=a.note or ""); print(json.dumps(it, ensure_ascii=False, indent=1))
+    elif a.qcmd == "list":
+        for it in Q.list_items(a.status):
+            print("%s  %-11s p%-2d %-28s %s %s" % (it["id"], it["status"], it.get("priority", 0), (it.get("slug") or "-")[:28], it["link"],
+                                                  ("[" + it["claimedBy"] + "]") if it.get("claimedBy") and it["status"] == "in_progress" else ""))
+    elif a.qcmd == "claim":
+        it = Q.claim(worker=a.worker, item_id=a.id)
+        print(json.dumps(it, ensure_ascii=False, indent=1) if it else "null")
+        return 0 if it else 4
+    elif a.qcmd in ("done", "fail"):
+        print(json.dumps(Q.finish(a.id, failed=a.qcmd == "fail", note=a.note or "", slug=a.slug, worker=a.worker), ensure_ascii=False, indent=1))
+    elif a.qcmd == "release":
+        print(json.dumps(Q.release(a.id, worker=a.worker), ensure_ascii=False, indent=1))
+    return 0
+
+
+def cmd_config(a):
+    cfg = C.load()
+    extra = dict(_detectado=dict(blender=C.detect_blender(), ffmpeg=C.detect_tool("ffmpeg"), ffprobe=C.detect_tool("ffprobe"),
+                                 node=C.detect_tool("node"), python_audio=C.python_audio(), work_dir=C.work_dir(), queue_dir=C.queue_dir()))
+    print(json.dumps(dict(cfg, **extra), ensure_ascii=False, indent=1)); return 0
+
+
+def build_parser():
+    ap = argparse.ArgumentParser(prog="factory", description="TikTok Shop Factory: link do TikTok -> vídeo 3D explicador no app.")
+    ap.add_argument("--config", help="caminho do factory.config.yaml (padrão: raiz do repo)")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run", help="fluxo completo (retomável): analyze -> ... -> deliver")
+    r.add_argument("target", nargs="?", help="link do TikTok ou slug de um projeto existente")
+    r.add_argument("--slug"); r.add_argument("--from-analysis", help="usar análise existente (pasta com metadata.json/transcript.json)")
+    r.add_argument("--from", dest="from_stage", choices=STAGES[1:], help="recomeçar a partir deste estágio")
+    r.add_argument("--until", choices=STAGES, help="parar depois deste estágio")
+    r.add_argument("--next", action="store_true", help="pegar o próximo item da fila (claim) e rodar")
+    r.add_argument("--force", action="store_true"); r.add_argument("--dry-run", action="store_true", help="não baixa, não gasta API, não renderiza")
+    r.set_defaults(fn=cmd_run)
+    an = sub.add_parser("analyze", help="baixar e analisar a referência")
+    an.add_argument("link", nargs="?"); an.add_argument("--slug"); an.add_argument("--from-analysis"); an.add_argument("--dry-run", action="store_true")
+    an.set_defaults(fn=cmd_analyze)
+    for name, h in (("research", "contrato research.json (agente)"), ("script", "contrato script.json (agente)"), ("voice", "ElevenLabs Will V4"),
+                    ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "Blender local CPU/GPU ou RunPod"),
+                    ("compose", "frames + overlay -> vídeo sem áudio"), ("sfx", "SFX v3 + mix -14 LUFS"), ("mix", "mux + web + capa"),
+                    ("qa", "deliverable + audio-qa + validador"), ("deliver", "pacote do app")):
+        s = sub.add_parser(name, help=h); s.add_argument("slug"); s.add_argument("--dry-run", action="store_true")
+        if name == "render":
+            s.add_argument("--test", help="SHOT:FRAME, ex.: s01:20 (renderiza 1 frame em qa/test/)")
+            s.add_argument("--backend", choices=["local-cpu", "local-gpu", "runpod"]); s.add_argument("--shots", help="só estes shots: s03,s05")
+        if name == "deliver": s.add_argument("--to", help="pasta de assets do app (sobrescreve paths.app_export_dir)")
+        s.set_defaults(fn=cmd_stage)
+    st = sub.add_parser("status", help="estado dos projetos"); st.add_argument("slug", nargs="?"); st.set_defaults(fn=cmd_status)
+    q = sub.add_parser("queue", help="fila compartilhada"); qs = q.add_subparsers(dest="qcmd", required=True)
+    x = qs.add_parser("add"); x.add_argument("link"); x.add_argument("--slug"); x.add_argument("--priority", type=int, default=0); x.add_argument("--note")
+    x = qs.add_parser("list"); x.add_argument("--status", choices=["pending", "in_progress", "done", "failed"])
+    x = qs.add_parser("claim"); x.add_argument("--worker"); x.add_argument("--id")
+    for n in ("done", "fail"):
+        x = qs.add_parser(n); x.add_argument("id"); x.add_argument("--note"); x.add_argument("--slug"); x.add_argument("--worker")
+    x = qs.add_parser("release"); x.add_argument("id"); x.add_argument("--worker")
+    q.set_defaults(fn=cmd_queue)
+    d = sub.add_parser("doctor", help="checar dependências"); d.add_argument("--json", action="store_true"); d.add_argument("--fast", action="store_true", help="não abre o Blender para ler a versão")
+    d.set_defaults(fn=lambda a: __import__("tsf.doctor", fromlist=["main"]).main(a.json, a.fast))
+    c = sub.add_parser("config", help="mostrar configuração resolvida"); c.set_defaults(fn=cmd_config)
+    return ap
+
+
+def main(argv=None):
+    a = build_parser().parse_args(argv)
+    if a.config: os.environ["TSF_CONFIG"] = a.config
+    C.load(reload=True)
+    try:
+        return a.fn(a) or 0
+    except StageError as e:
+        log(str(e), kind="err"); return 1
+    except KeyboardInterrupt:
+        log("interrompido", kind="err"); return 130
+    except Exception:
+        traceback.print_exc(); return 1

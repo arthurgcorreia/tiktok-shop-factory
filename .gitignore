@@ -1,0 +1,51 @@
+# segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+# ambientes e ferramentas (instalados por scripts/setup.py)
+.venv/
+venv/
+audio-venv/
+pyenv/
+.tools/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+# vendors baixados por scripts/fetch_vendor.py
+vendor/earshot/
+vendor/clipwing-skills/
+# fonte grande baixada pelo setup
+assets/fonts/NotoColorEmoji.ttf
+# saídas por vídeo, renders, referências baixadas
+work/
+runpod/runs/
+*.blend
+*.blend1
+frames/
+frames_old/
+build-tmp/
+*.mp4
+*.mov
+*.webm
+*.exr
+!qa-tests/sfx-v3/clip.mp4
+# saídas dos testes de QA
+qa-tests/**/out/
+qa-tests/**/out-*/
+qa-tests/**/qa/
+qa-tests/**/qa-negativo/
+qa-tests/**/deliv*/
+qa-tests/sfx-v3/final.mp4
+qa-tests/sfx-v3/motion-events.json
+# fila (estado de execução; com queue.git_sync ela é adicionada com -f)
+queue/queue.json
+queue/.lock
+# sistema
+.DS_Store
+Thumbs.db
+.idea/

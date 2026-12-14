@@ -1,0 +1,328 @@
+"""Estágios research, script, voice, blender e render."""
+import base64, glob, json, math, os, re, shutil, subprocess, sys, time, unicodedata, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+from tsf import config as C, contracts as K
+from tsf.util import Project, StageError, StageWaiting, ffmpeg, log, read_json, run, write_json, has_placeholder
+
+TEMPLATES = os.path.join(C.REPO, "templates")
+
+
+def _copy_brief(P, name):
+    src = os.path.join(TEMPLATES, "contracts", name)
+    dst = P.contract(name)
+    if os.path.isfile(src) and not os.path.isfile(dst): shutil.copy2(src, dst)
+    return dst
+
+
+# ------------------------------------------------------------------ research (agente)
+def research(P, dry=False):
+    path = P.contract("research.json")
+    meta = read_json(P.p("analysis", "metadata.json"), {})
+    if not os.path.isfile(path):
+        write_json(path, K.research_template(meta)); _copy_brief(P, "BRIEF_research.md")
+    r = read_json(path)
+    errs = K.validate_research(r)
+    if errs:
+        raise StageWaiting("preencha %s (brief: contracts/BRIEF_research.md): %s" % (os.path.relpath(path, C.REPO), "; ".join(errs[:6])))
+    for f in ("photos", "cutouts"):
+        for x in r.get(f) or []:
+            rel = x["file"] if isinstance(x, dict) else x
+            if not os.path.isfile(P.p(*rel.split("/"))): log("aviso: arquivo listado em research.%s não existe: %s" % (f, rel), kind="warn")
+    write_json(P.p("research", "research.json"), r)
+    return r
+
+
+# ------------------------------------------------------------------ script (agente)
+def script(P, dry=False):
+    path = P.contract("script.json")
+    r = read_json(P.contract("research.json"), {})
+    if not os.path.isfile(path):
+        write_json(path, K.script_template(r, read_json(P.p("analysis", "analysis.json"))))
+        _copy_brief(P, "BRIEF_script.md")
+    s = read_json(path)
+    errs, warns = K.validate_script(s, r)
+    for w in warns: log(w, kind="warn")
+    if errs:
+        raise StageWaiting("preencha %s (brief: contracts/BRIEF_script.md): %s" % (os.path.relpath(path, C.REPO), "; ".join(errs[:8])))
+    with open(P.p("audio", "vo_prompt.txt"), "w", encoding="utf-8") as f: f.write(s["voiceText"])
+    return s
+
+
+# ------------------------------------------------------------------ voice (ElevenLabs Will V4)
+def _words_from_alignment(al, tempo):
+    chars, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    words, cur, t0, t1, depth = [], "", None, None, 0
+    for ch, a, b in zip(chars, st, en):
+        if ch == "[": depth += 1; continue
+        if ch == "]": depth = max(0, depth - 1); continue
+        if depth: continue
+        if ch.isspace():
+            if cur.strip(): words.append(dict(text=cur.strip(), start=t0, end=t1))
+            cur, t0 = "", None; continue
+        if t0 is None: t0 = a
+        cur += ch; t1 = b
+    if cur.strip(): words.append(dict(text=cur.strip(), start=t0, end=t1))
+    return [dict(text=w["text"], start=round(w["start"] / tempo, 3), end=round(w["end"] / tempo, 3)) for w in words]
+
+
+def tts_request(text, voice_id, model_id, fmt, lang):
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key: raise StageError("ELEVENLABS_API_KEY não definida (.env ou ambiente)")
+    url = "https://api.elevenlabs.io/v1/text-to-speech/%s/with-timestamps?output_format=%s" % (voice_id, fmt)
+    body = {"text": text, "model_id": model_id}
+    if lang: body["language_code"] = lang
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                 headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "application/json"})
+    try:
+        return json.loads(urllib.request.urlopen(req, timeout=300).read().decode())
+    except urllib.error.HTTPError as e:
+        raise StageError("ElevenLabs %s: %s" % (e.code, e.read().decode("utf-8", "replace")[:500]))
+
+
+def voice(P, dry=False):
+    s = read_json(P.contract("script.json"))
+    if not s: raise StageError("script.json ausente: rode 'factory script %s'" % P.slug)
+    vid, model = C.get("voice.voice_id"), C.get("voice.model_id")
+    if vid != "CstacWqMhJQlnfLPxRG4": log("ATENÇÃO: voice_id diferente do Will (padrão permanente)", kind="warn")
+    tempo = float(C.get("voice.atempo") or 1.0)
+    raw, wav, tx = P.p("audio", "vo_raw.mp3"), P.p("audio", "vo.wav"), P.p("audio", "tx", "transcript.json")
+    meta = dict(name=C.get("voice.voice_name"), voiceId=vid, model=model, atempo=tempo, loudnorm=C.get("voice.loudnorm_lufs"))
+    if dry:
+        n = len(K.speech_text(s["voiceText"]).split()); dur = n / 2.9
+        log("dry-run: chamaria ElevenLabs %s/%s (%d palavras ≈ %.1f s); gerando voz-placeholder silenciosa" % (vid, model, n, dur), kind="warn")
+        words, t = [], 0.3
+        for w in K.speech_text(s["voiceText"]).split():
+            words.append(dict(text=w, start=round(t, 3), end=round(t + 0.28, 3))); t += 0.345
+        write_json(tx, words); meta["dryRun"] = True
+        write_json(P.p("audio", "voice.json"), meta); return meta
+    try:
+        res = tts_request(s["voiceText"], vid, model, C.get("voice.output_format"), C.get("voice.language_code"))
+    except StageError as e:
+        if C.get("voice.allow_v3_fallback") and "model" in str(e).lower():
+            log("V4 indisponível; usando eleven_v3 (registrado como v4Unavailable)", kind="warn")
+            res = tts_request(s["voiceText"], vid, "eleven_v3", C.get("voice.output_format"), C.get("voice.language_code"))
+            meta.update(model="eleven_v3", v4Unavailable=True)
+        else:
+            raise
+    with open(raw, "wb") as f: f.write(base64.b64decode(res["audio_base64"]))
+    al = res.get("alignment") or res.get("normalized_alignment")
+    lufs = C.get("voice.loudnorm_lufs") or -16
+    run([ffmpeg(), "-v", "error", "-y", "-i", raw, "-af", "atempo=%g,loudnorm=I=%s:TP=-1.5:LRA=11" % (tempo, lufs), "-ar", "48000", wav])
+    write_json(tx, _words_from_alignment(al, tempo))
+    write_json(P.p("audio", "voice.json"), meta)
+    log("voz pronta: %s (%d palavras alinhadas)" % (os.path.relpath(wav, C.REPO), len(read_json(tx))), kind="ok")
+    return meta
+
+
+# ------------------------------------------------------------------ blender: timeline + overlay + cenas (agente)
+def _n(s):
+    s = unicodedata.normalize("NFD", str(s).lower()); s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def find_word(words, phrase, start_idx=0):
+    toks = [_n(t) for t in str(phrase).split() if _n(t)]
+    if not toks: return None
+    ws = [_n(w["text"]) for w in words]
+    for i in range(start_idx, len(ws) - len(toks) + 1):
+        if all(ws[i + k] == toks[k] or (k == len(toks) - 1 and ws[i + k].startswith(toks[k])) for k in range(len(toks))): return i
+    return None
+
+
+def build_timeline(P, s, words):
+    fps = int(C.get("video.fps") or 30); off = float(C.get("video.vo_offset") or 0.15)
+    dur = round(words[-1]["end"] + off + float(C.get("video.tail_seconds") or 1.6), 2)
+    starts, idx, errs = [0.0], 0, []
+    for sh in s["shots"][1:]:
+        i = find_word(words, sh["startWord"], idx)
+        if i is None: i = find_word(words, sh["startWord"], 0)
+        if i is None: errs.append("startWord '%s' (shot %s) não aparece na fala" % (sh["startWord"], sh["id"])); starts.append(None); continue
+        idx = i; starts.append(round(words[i]["start"] + off - 0.05, 2))
+    if errs: raise StageWaiting("ajuste os startWord no script.json: " + "; ".join(errs))
+    shots, cuts = [], []
+    for k, sh in enumerate(s["shots"]):
+        a = starts[k]; b = starts[k + 1] if k + 1 < len(starts) else dur
+        if b <= a: raise StageWaiting("shots fora de ordem em %s (startWord repetido?)" % sh["id"])
+        shots.append(dict(id=sh["id"], start=a, end=b, frames=int(round(b * fps)) - int(round(a * fps)), kind=sh.get("kind"), desc=sh.get("desc", "")))
+        if k: cuts.append(a)
+    inner = []
+    for sh in s["shots"]:
+        for w in sh.get("innerCuts") or []:
+            i = find_word(words, w)
+            if i is not None: inner.append(round(words[i]["start"] + off - 0.05, 2))
+    long_ = [x["id"] for x in shots if x["end"] - x["start"] > 3.5]
+    if long_: log("shots com mais de 3,5 s (use innerCuts ou divida): " + ", ".join(long_), kind="warn")
+    tl = dict(fps=fps, voOffset=off, duration=dur, cuts=cuts, innerCuts=sorted(inner), shots=shots)
+    return tl
+
+
+def build_overlay(P, s, words, tl):
+    off = tl["voOffset"]; shots = tl["shots"]
+    def at(phrase, default=None):
+        i = find_word(words, phrase) if phrase else None
+        return round(words[i]["start"] + off, 2) if i is not None else default
+    def shot_end(t):
+        for x in shots:
+            if x["start"] <= t < x["end"]: return x["end"]
+        return tl["duration"]
+    slots = {"S1": [540, 330], "S2": [540, 448]}
+    pills, missing = [], []
+    for p in s.get("pills") or []:
+        t0 = p.get("t0") if p.get("t0") is not None else at(p.get("at"))
+        if t0 is None: missing.append(p.get("at")); continue
+        pills.append(dict(t0=t0, text=p["text"], style=p.get("style", "white"), emoji=p.get("emoji"), slot=p.get("slot", "S1"), dur=p.get("dur")))
+    pills.sort(key=lambda x: x["t0"])
+    out = []
+    for k, p in enumerate(pills):
+        nxt = next((q["t0"] for q in pills[k + 1:] if q["slot"] == p["slot"]), tl["duration"])
+        t1 = p["t0"] + p["dur"] if p.get("dur") else min(nxt, shot_end(p["t0"]) if p["text"] != s["cartCta"] else tl["duration"])
+        if p["text"] == s["cartCta"]: t1 = tl["duration"]
+        pos = slots.get(p["slot"], p["slot"])
+        out.append([round(p["t0"], 2), round(max(t1, p["t0"] + 0.4), 2), p["text"], p["style"], p.get("emoji"), pos])
+    icons = []
+    for ic in s.get("icons") or []:
+        t0 = ic.get("t0") if ic.get("t0") is not None else at(ic.get("at"))
+        if t0 is None: missing.append(ic.get("at")); continue
+        kw = {k: True for k in ("cross", "check") if ic.get(k)}
+        icons.append([t0, round(t0 + float(ic.get("dur") or 1.3), 2), ic["emoji"], kw, ic.get("pos", [540, 690])])
+    if missing: raise StageWaiting("palavras de 'at' que não aparecem na fala: %s" % ", ".join(map(str, missing)))
+    title_end = round(tl["cuts"][0] - 0.05, 2) if tl["cuts"] else 2.75
+    prod = next(x for x in shots if x["id"] == s["productShotId"])
+    cov = s.get("cover") or {}
+    cshot = next((x for x in shots if x["id"] == cov.get("atShot")), None)
+    return dict(
+        title=dict(t0=0.0, t1=title_end, lines=s["title"]), pills=out, icons=icons,
+        arrowT0=at(s.get("arrowAt") or "toca", tl["duration"] - 4.0), captionFixes=s.get("captionFixes") or {},
+        captionSkip=s.get("captionSkip") or [], captionStart=title_end,
+        productRevealT=prod["start"], productRevealPct=round(prod["start"] / tl["duration"], 3),
+        cover=dict(t=round(cov.get("t") or ((cshot["start"] + cshot["end"]) / 2 if cshot else tl["duration"] * 0.4), 2),
+                   titleLines=cov.get("titleLines") or s["title"], pill=cov.get("pill")),
+        cartCta=s["cartCta"], socialProofText=s.get("socialProofText"),
+    )
+
+
+SCAFFOLD_MARK = "TODO_AGENT"
+
+
+def scaffold_scenes(P, tl):
+    dst = P.script_py()
+    if os.path.isfile(dst): return dst, False
+    src = open(os.path.join(TEMPLATES, "blender-3d-explainer", "scenes_template.py"), encoding="utf-8").read()
+    stubs = []
+    for sh in tl["shots"]:
+        stubs.append('def %s():  # %s | %.2f–%.2f s | %s\n    # %s: modele a cena (clay3d + helpers acima) e registre TODO evento visual com EV/EVF\n'
+                     '    M = scene()\n    o = C.sphere((0, 0, 1.0), 0.8, M["accent"]); pop(o, 1, "placeholder")\n'
+                     '    camera((0, -6, 1.6), (0, 0, 1), (0, -5.2, 1.5), (0, 0, 1), label="câmera avança")\n'
+                     % (sh["id"], sh.get("kind"), sh["start"], sh["end"], sh.get("desc", "").replace("\n", " ")[:120], SCAFFOLD_MARK))
+    src = src.replace("# @@SHOTS@@", "\n".join(stubs))
+    with open(dst, "w", encoding="utf-8") as f: f.write(src)
+    return dst, True
+
+
+def write_jobs(P, tl):
+    chunk = int(C.get("render.chunk_frames") or 30)
+    jobs = []
+    for sh in tl["shots"]:
+        for a in range(1, sh["frames"] + 1, chunk):
+            jobs.append([sh["id"], a, min(sh["frames"], a + chunk - 1)])
+    write_json(P.p("blender", "jobs.json"), jobs)
+    with open(P.p("blender", "jobs.txt"), "w", encoding="utf-8") as f:
+        for j in jobs: f.write("%s --range %d %d\n" % tuple(j))
+    return jobs
+
+
+def blender(P, dry=False):
+    s = read_json(P.contract("script.json"))
+    words = read_json(P.p("audio", "tx", "transcript.json"))
+    if not s or not words: raise StageError("precisa de script.json e da voz (factory voice %s)" % P.slug)
+    tl = build_timeline(P, s, words)
+    mn, mx = C.get("video.min_seconds") or 45, C.get("video.max_seconds") or 60
+    if not (mn <= tl["duration"] <= mx + 0.5):
+        msg = "duração %.1f s fora de %s–%s s: ajuste o voiceText" % (tl["duration"], mn, mx)
+        if dry: log(msg + " (dry-run segue)", kind="warn")
+        else: raise StageWaiting(msg)
+    write_json(P.p("timeline.json"), tl)
+    ov = build_overlay(P, s, words, tl)
+    if not 0.65 <= ov["productRevealPct"] <= 0.85:
+        msg = "produto real entra em %.0f%% (precisa 65–85%%, alvo 75%%): mude productShotId/startWord" % (ov["productRevealPct"] * 100)
+        if dry: log(msg + " (dry-run segue)", kind="warn")
+        else: raise StageWaiting(msg)
+    write_json(P.p("overlay.json"), ov)
+    jobs = write_jobs(P, tl)
+    path, created = scaffold_scenes(P, tl)
+    _copy_brief(P, "BRIEF_blender.md")
+    log("timeline: %d shots, %.1f s, produto em %.0f%%, %d jobs de render" % (len(tl["shots"]), tl["duration"], ov["productRevealPct"] * 100, len(jobs)), kind="ok")
+    src = open(path, encoding="utf-8").read()
+    missing = [sh["id"] for sh in tl["shots"] if not re.search(r"^def %s\(" % sh["id"], src, re.M)]
+    if missing: raise StageWaiting("o script de cenas %s não define: %s" % (os.path.relpath(path, C.REPO), ", ".join(missing)))
+    if SCAFFOLD_MARK in src:
+        if dry:
+            log("dry-run: cenas ainda são o esqueleto (%s) — o agente modela cada shot (contracts/BRIEF_blender.md)" % os.path.relpath(path, C.REPO), kind="wait")
+            return tl
+        raise StageWaiting("modele as cenas em %s (remova todos os %s; brief: contracts/BRIEF_blender.md). "
+                           "Teste um frame: factory render %s --test s01:20" % (os.path.relpath(path, C.REPO), SCAFFOLD_MARK, P.slug))
+    return tl
+
+
+# ------------------------------------------------------------------ render
+def _job_done(P, shot, a, b):
+    d = P.p("frames", shot)
+    return all(os.path.isfile(os.path.join(d, "f_%04d.png" % f)) for f in range(a, b + 1))
+
+
+def render(P, dry=False, test=None, backend=None, only=None):
+    tl = read_json(P.p("timeline.json"))
+    if not tl: raise StageError("timeline.json ausente: rode 'factory blender %s'" % P.slug)
+    backend = backend or C.get("render.backend") or "local-cpu"
+    script = P.script_py()
+    if not os.path.isfile(script): raise StageError("script de cenas ausente: " + script)
+    if SCAFFOLD_MARK in open(script, encoding="utf-8").read() and not test and not dry:
+        raise StageWaiting("as cenas ainda são esqueleto (%s)" % SCAFFOLD_MARK)
+    if backend == "runpod":
+        rp = C.get("render.runpod") or {}
+        cmd = [sys.executable, os.path.join(C.REPO, "runpod", "render_on_runpod.py"), P.root, "--samples", str(rp.get("samples", 64)),
+               "--res", str(rp.get("resolution", "1080x1920")), "--max-usd", str(rp.get("max_usd", 2)), "--max-hours", str(rp.get("max_hours", 3)),
+               "--gpus", str(rp.get("gpus"))]
+        if dry: cmd.append("--dry-run")
+        if dry and not os.environ.get("RUNPOD_API_KEY"):
+            log("dry-run RunPod: " + " ".join(cmd) + " (precisa de RUNPOD_API_KEY)", kind="warn"); return
+        run(cmd, dry=False); return
+    bl = C.detect_blender()
+    if not bl and not dry: raise StageError("Blender não encontrado: rode scripts/setup.py ou configure tools.blender / BLENDER_BIN")
+    bl = bl or "blender"
+    samples, res, threads = C.get("render.samples") or 6, C.get("render.resolution") or "720x1280", int(C.get("render.threads") or 4)
+    base = [bl, "-b", "--factory-startup", "-P", script, "--"]
+    extra = ["--samples", str(samples), "--threads", str(threads), "--res", str(res)]
+    if backend == "local-gpu": extra += ["--device", "GPU", "--gpu-type", str(C.get("render.gpu_device") or "auto")]
+    if test:
+        shot, _, fr = test.partition(":")
+        run(base + [shot, "--test", fr or "1"] + extra, cwd=os.path.dirname(script), dry=dry)
+        log("frame de teste em " + os.path.relpath(P.p("qa", "test"), C.REPO), kind="ok"); return
+    jobs = [tuple(j) for j in read_json(P.p("blender", "jobs.json"), [])]
+    if only: jobs = [j for j in jobs if j[0] in only.split(",")]
+    todo = [j for j in jobs if not _job_done(P, *j)]
+    log("render %s: %d/%d blocos pendentes (%s, %s amostras, %d proc x %d threads)" % (backend, len(todo), len(jobs), res, samples,
+        int(C.get("render.processes") or 2), threads))
+    if dry:
+        for j in todo[:3]: log("  " + " ".join(base + [j[0], "--range", str(j[1]), str(j[2]), "--nopersist"] + extra), kind="run")
+        if len(todo) > 3: log("  … +%d blocos" % (len(todo) - 3))
+        return
+    os.makedirs(P.p("blender", "logs"), exist_ok=True)
+    low = bool(C.get("render.low_priority"))
+    def one(j):
+        t0 = time.time()
+        logf = P.p("blender", "logs", "%s_%04d.log" % (j[0], j[1]))
+        cmd = base + [j[0], "--range", str(j[1]), str(j[2]), "--nopersist"] + extra
+        kw = {}
+        if low:
+            if os.name == "nt": kw["creationflags"] = 0x00004000
+            elif shutil.which("nice"): cmd = ["nice", "-n", "5"] + cmd
+        with open(logf, "w", encoding="utf-8") as lf:
+            rc = subprocess.run(cmd, cwd=os.path.dirname(script), stdout=lf, stderr=subprocess.STDOUT, env=C.tool_env(), **kw).returncode
+        ok = rc == 0 and _job_done(P, *j)
+        log("%s %d-%d %s em %ds" % (j[0], j[1], j[2], "ok" if ok else "FALHOU (ver %s)" % logf, time.time() - t0), kind="ok" if ok else "err")
+        return ok
+    with ThreadPoolExecutor(max_workers=int(C.get("render.processes") or 2)) as ex:
+        results = list(ex.map(one, todo))
+    if not all(results): raise StageError("%d blocos falharam; rode de novo (retoma do que falta)" % results.count(False))

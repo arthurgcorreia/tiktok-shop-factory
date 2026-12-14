@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+# Atalho POSIX (macOS/Linux): usa o .venv do repo se existir. No Windows use factory.cmd ou: python factory.py
+DIR="$(cd "$(dirname "$0")" && pwd)"
+if [ -x "$DIR/.venv/bin/python" ]; then PY="$DIR/.venv/bin/python"; else PY="$(command -v python3 || command -v python)"; fi
+exec "$PY" "$DIR/factory.py" "$@"

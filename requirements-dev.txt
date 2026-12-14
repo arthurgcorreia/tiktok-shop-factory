@@ -1,0 +1,4 @@
+-r requirements.txt
+# testes extras do RunPod (validação do corpo do pod contra o OpenAPI oficial e SSH real com servidor falso)
+jsonschema>=4.0
+asyncssh>=2.14
