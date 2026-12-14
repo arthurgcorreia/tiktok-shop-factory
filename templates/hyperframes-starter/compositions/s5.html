@@ -1,0 +1,23 @@
+<template>
+<style>*{box-sizing:border-box;margin:0;padding:0}
+#root{position:absolute;inset:0;overflow:hidden;font-family:Poppins,Inter,sans-serif;color:#1d1b19;background:linear-gradient(180deg,#f7f2ea 0%,#efe6da 100%)}
+.blob{position:absolute;border-radius:50%;opacity:.55}
+.kick{position:absolute;left:140px;top:300px;padding:10px 22px 12px;border-radius:999px;background:#1d1b19;color:#f7f2ea;font-weight:700;font-size:30px;white-space:nowrap}
+.h{position:absolute;left:140px;width:800px;top:380px;font-weight:800;font-size:58px;line-height:1.04;letter-spacing:-1.5px;white-space:nowrap}
+.h em{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;color:#ff5a1f}
+.mark{background:linear-gradient(180deg,transparent 58%,rgba(255,106,31,.38) 58%);padding:0 6px}
+.card{position:absolute;left:140px;top:522px;width:740px;height:580px;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(60,40,20,.22),0 0 0 6px #fff}
+.card img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.glass{position:absolute;padding:12px 22px 14px;border-radius:20px;background:rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(0,0,0,.18);font-weight:700;font-size:32px;white-space:nowrap}
+.glass b{color:#ff5a1f}</style>
+<div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-duration="7.75">
+<div id="s5-b1" class="blob" style="left:-260px;top:120px;width:760px;height:760px;background:radial-gradient(circle,#ffc59e 0%,rgba(255,197,158,0) 70%)"></div><div id="s5-b2" class="blob" style="left:520px;top:1150px;width:820px;height:820px;background:radial-gradient(circle,#ffd9a8 0%,rgba(255,217,168,0) 70%)"></div>
+<div id="s5-k" class="kick clip" data-start="0" data-duration="7.75">e não, não estraga</div>
+<div id="s5-h1" class="h clip" data-start="0" data-duration="3.9">a lâmina fica<br><em>protegida</em></div>
+<div id="s5-h2" class="h clip" data-start="3.8" data-duration="4.0">recarrega no USB<br><span class="mark">cabe na bolsa</span></div>
+<div id="s5-card" class="card clip" data-start="0" data-duration="7.75"><img id="s5-img" src="assets/product/papa-lamina.jpg" alt="Telinha que protege a lâmina" style="object-position:50% 40%"></div>
+<div id="s5-c1" class="glass clip" data-start="0.9" data-duration="6.9" style="left:170px;top:940px">não puxa o fio <b>✓</b></div>
+<div id="s5-c2" class="glass clip" data-start="4.2" data-duration="3.6" style="left:440px;top:1020px">USB <b>✓</b></div>
+</div>
+<script>(function(){const tl=gsap.timeline({paused:true});tl.fromTo("#s5-b1",{x:0,y:0},{x:120,y:60,duration:7.75,ease:"sine.inOut"},0);tl.fromTo("#s5-b2",{x:0,y:0},{x:-140,y:-80,duration:7.75,ease:"sine.inOut"},0);tl.fromTo("#s5-img",{scale:1.25},{scale:1.0,duration:7.75,ease:"power2.out"},0);tl.fromTo("#s5-c1",{opacity:0,scale:.6},{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"},0.9);tl.fromTo("#s5-c2",{opacity:0,scale:.6},{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"},4.2);tl.to("#s5-h1",{opacity:0,y:-24,filter:"blur(8px)",duration:0.25,ease:"power2.in"},3.6);tl.fromTo("#s5-h2",{opacity:0,y:30,filter:"blur(10px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.42,ease:"power3.out"},3.85);window.__timelines["s5"]=tl;})();</script>
+</template>

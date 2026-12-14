@@ -1,0 +1,61 @@
+{
+  "fps": 30,
+  "duration": 43.2,
+  "voice": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/vo-keren.mp3",
+  "music": "/workspace/tiktok-shop-pipeline/music/lofi-bed-v1.mp3",
+  "words": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/transcript.json",
+  "cuts": [
+    6,
+    13.2,
+    17.2,
+    26.7,
+    34.45
+  ],
+  "events": [
+    {
+      "type": "hook",
+      "t": 0.05
+    },
+    {
+      "type": "cut",
+      "t": 6
+    },
+    {
+      "type": "popup",
+      "t": 6.1
+    },
+    {
+      "type": "cut",
+      "t": 13.2
+    },
+    {
+      "type": "cut",
+      "t": 17.2
+    },
+    {
+      "type": "reveal",
+      "t": 21.25
+    },
+    {
+      "type": "whir",
+      "t": 23
+    },
+    {
+      "type": "cut",
+      "t": 26.7
+    },
+    {
+      "type": "cut",
+      "t": 34.45
+    },
+    {
+      "type": "price",
+      "word": "menos",
+      "after": 30
+    },
+    {
+      "type": "cta",
+      "word": "toca"
+    }
+  ]
+}

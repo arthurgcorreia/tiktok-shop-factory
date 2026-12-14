@@ -1,0 +1,114 @@
+#!/usr/bin/env node
+// Uso: node tools/validate-deliverable.mjs <pasta-do-video>   (falha com exit 1 se qualquer regra for violada)
+import fs from "node:fs"; import path from "node:path"; import { execFileSync } from "node:child_process";
+const dir = process.argv[2]; if (!dir) { console.error("uso: validate-deliverable.mjs <pasta>"); process.exit(2); }
+const errs = [], ok = [];
+const chk = (c, msg) => (c ? ok : errs).push(msg);
+let d; try { d = JSON.parse(fs.readFileSync(path.join(dir, "deliverable.json"), "utf8")); } catch (e) { console.error("FALHA: deliverable.json ausente/inválido: " + e.message); process.exit(1); }
+const s = (v) => typeof v === "string" && v.trim().length > 0;
+chk(s(d.productName), "productName presente");
+chk(s(d.searchTerm), "searchTerm presente");
+chk(s(d.caption), "caption presente");
+const tags = (d.caption || "").match(/#[\p{L}\p{N}_]+/gu) || [];
+chk(tags.length >= 1 && tags.length <= 5, `no máximo 5 hashtags (tem ${tags.length})`);
+const forbidden = ["#fyp", "#foryou", "#foryoupage", "#viral", "#fy", "#parati", "#pravoce"];
+const bad = tags.filter((t) => forbidden.includes(t.toLowerCase()));
+chk(bad.length === 0, "sem hashtags proibidas" + (bad.length ? " (achou " + bad.join(" ") + ")" : ""));
+chk(new Set(tags.map((t) => t.toLowerCase())).size === tags.length, "hashtags sem repetição");
+chk(tags.some((t) => /tiktokshop/i.test(t)), "1 hashtag de TikTok Shop");
+const text = (d.caption || "").replace(/#[\p{L}\p{N}_]+/gu, "").trim();
+chk([...text].length <= 110, `texto da legenda curto (≤ ~100 caracteres, tem ${[...text].length})`);
+const cta = d.cartCta || "";
+chk(/^[A-ZÀ-Ý0-9 ]+ AQUI$/.test(cta), "cartCta em CAIXA ALTA terminando em ' AQUI'");
+chk(cta.length <= 30, "cartCta ≤ 30 caracteres");
+chk(!/CARRINHO|LARANJA|VERMELHO|BOT[AÃ]O|AMARELO|VERDE|ROSA/.test(cta), "cartCta não cita carrinho/cor/botão");
+const pc = d.prerenderChecks || {};
+// Formato obrigatório desde 14/12/2026: explicador 3D (FORMATO_3D_PADRAO.md). O formato antigo só passa se marcado como legado.
+const is3d = d.format === "3d-explainer";
+chk(is3d || d.format === "legacy-pain-hook", `format = "3d-explainer" (obrigatório; tem ${d.format})`);
+const req = is3d
+  ? ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
+  : ["hookRealPain2s", "beforeAfterInUse", "friendStoryVoice", "sfxLayerStandard"];
+for (const k of req) chk(pc[k] === true, `prerenderChecks.${k} = true`);
+if (is3d) {
+  chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.65 && d.productRevealPct <= 0.85, `produto real entra entre 65–85% (${d.productRevealPct})`);
+  // Sem número real de vendas NÃO se inventa selo (AGENTS.md): aceita socialProofUnavailable = true sem socialProofText
+  chk(/vendid/i.test(d.socialProofText || "") || (d.socialProofUnavailable === true && !d.socialProofText), "socialProofText com '+X mil vendidos' (ou socialProofUnavailable sem selo inventado)");
+  chk(/\?\s*$/.test(d.commentQuestion || ""), "commentQuestion termina com '?'");
+  chk(!/laranja|carrinho/i.test(d.spokenCta || ""), "CTA falado sem 'carrinho laranja'/cor");
+  chk(new RegExp(cta.replace(/ AQUI$/, ""), "i").test(d.spokenCta || ""), "CTA falado usa o nome do produto do cartCta");
+}
+if (is3d) {
+  // Voz padrão permanente desde 14/12/2026: Will no eleven_v4 (FORMATO_3D_PADRAO.md › Áudio)
+  const vo = d.voice || {};
+  chk(vo.voiceId === "CstacWqMhJQlnfLPxRG4", `voz Will (voiceId CstacWqMhJQlnfLPxRG4; tem ${vo.voiceId})`);
+  chk(vo.model === "eleven_v4" || (vo.model === "eleven_v3" && vo.v4Unavailable === true), `modelo de voz eleven_v4 (tem ${vo.model})`);
+}
+for (const [k, v] of Object.entries(pc)) chk(v === true, `prerenderChecks.${k} não pode ser false`);
+chk(["padrao-v1", "padrao-v2", "padrao-v3"].includes(d.sfxProfile), `sfxProfile = padrao-v1, padrao-v2 ou padrao-v3 (tem ${d.sfxProfile})`);
+// SFX v3 — densidade (14/12/2026): no formato 3D o perfil padrao-v3 é OBRIGATÓRIO (SFX_STANDARD.md › SFX v3)
+if (is3d) chk(d.sfxProfile === "padrao-v3", `sfxProfile = padrao-v3 no formato 3d-explainer (tem ${d.sfxProfile})`);
+// Som v2 (14/12/2026): timeline colocada + gate de escuta aprovado (SFX_STANDARD.md › SFX v2)
+chk(pc.sfxTimelinePlaced === true || d.sfxTimelinePlaced === true, "sfxTimelinePlaced = true (efeitos colocados pela timeline, 0 frames de erro)");
+chk(pc.audioQaPassed === true || d.audioQaPassed === true, "audioQaPassed = true");
+{
+  const rp = d.audioQaReport || d.audio?.qaReport;
+  const rpPath = rp ? (path.isAbsolute(rp) ? rp : path.join(dir, rp)) : null;
+  const rex = !!rpPath && fs.existsSync(rpPath); chk(rex, "audioQaReport aponta para um report.json existente" + (rp ? " (" + rp + ")" : ""));
+  if (rex) { let rep = null; try { rep = JSON.parse(fs.readFileSync(rpPath, "utf8")); } catch {} chk(rep && rep.passed === true, "audio-qa report.json com passed = true"); }
+}
+if (d.sfxProfile === "padrao-v3") {
+  // Cada movimento/aparição visual tem o SEU efeito no frame exato; a prova é o plano (sfx-place.py v3) + o scan do vídeo (audio-qa.py v3)
+  const rd = (p) => { try { return JSON.parse(fs.readFileSync(path.isAbsolute(p) ? p : path.join(dir, p), "utf8")); } catch { return null; } };
+  const planRel = d.sfxPlan || d.audio?.plan; const plan = planRel ? rd(planRel) : null;
+  chk(!!plan, "sfxPlan aponta para o plan.json do sfx-place.py v3" + (planRel ? " (" + planRel + ")" : " (campo 'sfxPlan' ausente)"));
+  if (plan) {
+    const P = { early: 0.2, late: 0.1, max10: 24, minPer10: 4, gap: 3.5 };
+    chk(plan.profile === "padrao-v3", "plan.json com profile = padrao-v3");
+    chk(Array.isArray(plan.errors) && plan.errors.length === 0, "plan.json sem erros do sfx-place" + (plan.errors?.length ? ": " + plan.errors.slice(0, 3).join(" | ") : ""));
+    const vis = plan.coverage?.coverage || []; const cues = plan.cues || [];
+    chk(vis.length >= 1, `plan.coverage lista os eventos visuais (${vis.length})`);
+    // recontagem independente (casamento 1 para 1, janela -0,20…+0,10 s)
+    const used = new Set(); let miss = [];
+    for (const v of [...vis].sort((a, b) => a.t - b.t)) {
+      let best = null;
+      for (const c of cues) { if (used.has(c) || (c.train && (c.trainIdx || 0) > 0)) continue; const dt = c.t - v.t; if (dt >= -P.early - 1e-6 && dt <= P.late + 1e-6 && (!best || Math.abs(dt) < Math.abs(best.t - v.t))) best = c; }
+      if (best) used.add(best); else miss.push(v);
+    }
+    chk(miss.length === 0, "todo evento visual tem efeito (" + (vis.length - miss.length) + "/" + vis.length + ")" + (miss.length ? ": faltam " + miss.slice(0, 5).map((m) => m.t.toFixed(2) + "s " + m.type).join(", ") : ""));
+    const tlj = rd(path.resolve(path.dirname(path.resolve(dir, planRel)), "timeline.json")); const durS = tlj?.duration || null;
+    const dist = cues.filter((c) => !(c.train && (c.trainIdx || 0) > 0)).sort((a, b) => a.t - b.t);
+    const worst = Math.max(0, ...dist.map((c) => dist.filter((k) => k.t >= c.t && k.t < c.t + 10).length));
+    chk(worst <= P.max10, `densidade v3 ≤ ${P.max10} efeitos distintos por 10 s (pico ${worst})`);
+    if (durS) {
+      chk(dist.length / durS * 10 >= P.minPer10, `densidade média ≥ ${P.minPer10} efeitos/10 s (${(dist.length / durS * 10).toFixed(1)})`);
+      const marks = [0, ...cues.map((c) => c.t), ...cues.filter((c) => c.loopSec).map((c) => c.t + c.loopSec)].sort((a, b) => a - b); let gmax = 0;
+      marks.forEach((m, i) => { const nx = i + 1 < marks.length ? marks[i + 1] : durS; if (m < durS - 1) gmax = Math.max(gmax, nx - m); });
+      chk(gmax <= P.gap, `nenhum trecho > ${P.gap} s sem efeito (maior: ${gmax.toFixed(1)} s)`);
+    } else chk(false, "timeline.json (duration) ao lado do plan.json para checar densidade média e trechos sem efeito");
+  }
+  const rp3 = d.audioQaReport || d.audio?.qaReport; const rep3 = rp3 ? (() => { try { return JSON.parse(fs.readFileSync(path.isAbsolute(rp3) ? rp3 : path.join(dir, rp3), "utf8")); } catch { return null; } })() : null;
+  if (rep3) {
+    chk(rep3.profile === "padrao-v3", "audio-qa rodou com o plano padrao-v3");
+    chk(rep3.coverage?.motionEvents >= 1 && !!rep3.coverage?.motionSource, "audio-qa varreu o vídeo atrás de movimento (motion-scan: " + (rep3.coverage?.motionEvents ?? 0) + " eventos)");
+    chk(rep3.coverage?.missing === 0, "audio-qa: 0 movimentos/eventos visuais sem efeito (faltam " + (rep3.coverage?.missing ?? "?") + ")");
+  }
+}
+const probe = (f, args) => execFileSync("ffprobe", ["-v", "error", ...args, f]).toString().trim();
+const webMax = (is3d ? 8 : 10) * 1024 * 1024;
+for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-web.mp4", webMax]]) {
+  const p = path.join(dir, f); const ex = fs.existsSync(p); chk(ex, `${f} existe`); if (!ex) continue;
+  const sz = fs.statSync(p).size; if (max) chk(sz <= max, `${f} ≤ ${max / 1048576} MB (${(sz / 1048576).toFixed(1)} MB)`);
+  const v = probe(p, ["-select_streams", "v:0", "-show_entries", "stream=codec_name,profile,pix_fmt,width,height", "-of", "csv=p=0"]);
+  chk(/^h264,High,1080,1920,yuv420p/.test(v), `${f} H.264 High 1080x1920 yuv420p (${v})`);
+  const a = probe(p, ["-select_streams", "a:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0"]); chk(a === "aac", `${f} áudio AAC`);
+  const dur = parseFloat(probe(p, ["-show_entries", "format=duration", "-of", "csv=p=0"])); if (is3d) chk(dur >= 45 && dur <= 60.5, `${f} 45–60 s (${dur.toFixed(1)} s)`); else chk(dur >= 30 && dur <= 45.5, `${f} 30–45 s (${dur.toFixed(1)} s)`);
+  const head = fs.readFileSync(p).subarray(0, 4096).toString("latin1"); const mo = head.indexOf("moov"), md = head.indexOf("mdat");
+  chk(mo >= 0 && (md < 0 || mo < md), `${f} faststart (moov antes de mdat)`);
+}
+const cv = path.join(dir, "cover.jpg"); const cex = fs.existsSync(cv); chk(cex, "cover.jpg existe");
+if (cex) { chk(fs.statSync(cv).size <= 300 * 1024, "cover.jpg ≤ 300 KB"); chk(probe(cv, ["-show_entries", "stream=width,height", "-of", "csv=p=0"]) === "1080,1920", "cover.jpg 1080x1920"); }
+for (const m of ok) console.log("ok    " + m);
+for (const m of errs) console.log("FALHA " + m);
+console.log(errs.length ? `\n${errs.length} regra(s) violada(s)` : `\nPASSOU: ${ok.length} regras`);
+process.exit(errs.length ? 1 : 0);

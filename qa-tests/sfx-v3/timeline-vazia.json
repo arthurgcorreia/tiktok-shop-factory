@@ -1,0 +1,1 @@
+{"fps": 30, "duration": 20, "voice": "voice.wav", "words": "words.json", "sfxProfile": "padrao-v3", "events": [{"type": "hook", "t": 0.05}, {"type": "impact", "t": 12.3}], "visualEvents": []}

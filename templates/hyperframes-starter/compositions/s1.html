@@ -1,0 +1,22 @@
+<template>
+<style>*{box-sizing:border-box;margin:0;padding:0}
+#root{position:absolute;inset:0;overflow:hidden;font-family:Poppins,Inter,sans-serif;color:#1d1b19;background:linear-gradient(180deg,#f7f2ea 0%,#efe6da 100%)}
+.blob{position:absolute;border-radius:50%;opacity:.55}
+.kick{position:absolute;left:140px;top:300px;padding:10px 22px 12px;border-radius:999px;background:#1d1b19;color:#f7f2ea;font-weight:700;font-size:30px;white-space:nowrap}
+.h{position:absolute;left:140px;width:800px;top:380px;font-weight:800;font-size:58px;line-height:1.04;letter-spacing:-1.5px;white-space:nowrap}
+.h em{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;color:#ff5a1f}
+.mark{background:linear-gradient(180deg,transparent 58%,rgba(255,106,31,.38) 58%);padding:0 6px}
+.card{position:absolute;left:140px;top:522px;width:740px;height:580px;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(60,40,20,.22),0 0 0 6px #fff}
+.card img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.glass{position:absolute;padding:12px 22px 14px;border-radius:20px;background:rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(0,0,0,.18);font-weight:700;font-size:32px;white-space:nowrap}
+.glass b{color:#ff5a1f}</style>
+<div id="root" data-composition-id="s1" data-width="1080" data-height="1920" data-duration="6">
+<div id="s1-b1" class="blob" style="left:-260px;top:120px;width:760px;height:760px;background:radial-gradient(circle,#ffc59e 0%,rgba(255,197,158,0) 70%)"></div><div id="s1-b2" class="blob" style="left:520px;top:1150px;width:820px;height:820px;background:radial-gradient(circle,#ffd9a8 0%,rgba(255,217,168,0) 70%)"></div>
+<div id="s1-k" class="kick clip" data-start="0" data-duration="6">achado de casa</div>
+<div id="s1-h1" class="h clip" data-start="0" data-duration="3.0">eu cansei das<br><span class="mark">bolinhas</span> no moletom</div>
+<div id="s1-h2" class="h clip" data-start="2.9" data-duration="3.1">parecia<br><em>roupa velha</em></div>
+<div id="s1-card" class="card clip" data-start="0" data-duration="6"><img id="s1-img" src="assets/product/tecido-bolinhas-close.jpg" alt="Tecido cheio de bolinhas"></div>
+<svg id="s1-ring" class="clip" data-start="0.5" data-duration="5.5" style="position:absolute;left:300px;top:700px;width:300px;height:300px;overflow:visible" viewBox="0 0 220 220"><path id="s1-rp" d="M110 18 C 175 16, 205 70, 200 118 C 195 175, 140 205, 95 200 C 40 195, 12 150, 18 100 C 24 55, 60 26, 118 24" fill="none" stroke="#ff5a1f" stroke-width="9" stroke-linecap="round" stroke-dasharray="620" stroke-dashoffset="620"/></svg>
+</div>
+<script>(function(){const tl=gsap.timeline({paused:true});tl.fromTo("#s1-b1",{x:0,y:0},{x:120,y:60,duration:6,ease:"sine.inOut"},0);tl.fromTo("#s1-b2",{x:0,y:0},{x:-140,y:-80,duration:6,ease:"sine.inOut"},0);tl.fromTo("#s1-img",{scale:1.35,transformOrigin:"40% 60%"},{scale:1.05,duration:6,ease:"power2.out"},0);tl.fromTo("#s1-card",{rotation:-2.5,y:40},{rotation:0,y:0,duration:0.6,ease:"back.out(1.6)"},0);[[14,-8],[-10,6],[5,-3],[0,0]].forEach(function(o,i){tl.set("#s1-h1",{x:o[0],y:o[1]},0.6+i/30);});tl.fromTo("#s1-rp",{strokeDashoffset:620},{strokeDashoffset:0,duration:0.5,ease:"power2.inOut"},0.6);tl.to("#s1-h1",{opacity:0,y:-24,filter:"blur(8px)",duration:0.25,ease:"power2.in"},2.7);tl.fromTo("#s1-h2",{opacity:0,y:30,filter:"blur(10px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.42,ease:"power3.out"},2.95);window.__timelines["s1"]=tl;})();</script>
+</template>

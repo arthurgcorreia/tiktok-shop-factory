@@ -1,0 +1,63 @@
+{
+ "fps": 30,
+ "duration": 20,
+ "voice": "voice.wav",
+ "words": "words.json",
+ "sfxProfile": "padrao-v3",
+ "events": [
+  {
+   "type": "hook",
+   "t": 0.05
+  },
+  {
+   "type": "counter",
+   "t": 8.33,
+   "count": 8,
+   "every": 0.1
+  },
+  {
+   "type": "impact",
+   "t": 12.3
+  }
+ ],
+ "visualEvents": [
+  {
+   "type": "stroke",
+   "t": 0.72,
+   "label": "escovada 1"
+  },
+  {
+   "type": "stroke",
+   "t": 0.9,
+   "label": "escovada 2"
+  },
+  {
+   "type": "stroke",
+   "t": 1.07,
+   "label": "escovada 3"
+  },
+  {
+   "type": "grow",
+   "t": 4.06,
+   "label": "nuvem de cheiro cresce"
+  },
+  {
+   "type": "counter",
+   "t": 8.33,
+   "count": 8,
+   "every": 0.1,
+   "label": "contador 75→90%"
+  },
+  {
+   "type": "appear",
+   "t": 12.3,
+   "label": "X vermelho"
+  },
+  {
+   "type": "loop",
+   "t": 15,
+   "dur": 1.4,
+   "label": "arraste"
+  }
+ ]
+}

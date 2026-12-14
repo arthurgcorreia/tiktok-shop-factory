@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR" data-composition-variables='[{"id":"product","type":"string","label":"Produto","default":"Papa Bolinhas Elétrico Sem Fio Recarregável"},{"id":"cartCta","type":"string","label":"Texto do botão","default":"PAPA BOLINHAS AQUI"},{"id":"anchor","type":"string","label":"Âncora de valor","default":"menos de R$ 30"}]'>
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#f4eee6}#root{position:relative;width:1080px;height:1920px}</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="43.2" data-width="1080" data-height="1920" data-fps="30">
+<div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+<div id="s2" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="6" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+<div id="s3" data-composition-id="s3" data-composition-src="compositions/s3.html" data-start="13.2" data-duration="4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+<div id="s4" data-composition-id="s4" data-composition-src="compositions/s4.html" data-start="17.2" data-duration="9.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+<div id="s5" data-composition-id="s5" data-composition-src="compositions/s5.html" data-start="26.7" data-duration="7.75" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+<div id="s6" data-composition-id="s6" data-composition-src="compositions/s6.html" data-start="34.45" data-duration="8.75" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+<div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="43.2" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:10"></div>
+<audio id="vo" class="clip" src="assets/audio/vo-keren.mp3" data-start="0" data-duration="42.5" data-track-index="3" data-volume="1.0"></audio>
+<audio id="music" class="clip" src="assets/audio/music-bed.mp3" data-start="0" data-duration="43.2" data-track-index="6" data-volume="0.71"></audio>
+<audio id="sfx-hook" class="clip" src="assets/audio/sfx/hook-lampada-padrao-v1.wav" data-start="0.05" data-duration="2.53" data-track-index="5" data-volume="0.4"></audio>
+<audio id="sfx-tr1" class="clip" src="assets/audio/sfx/transition-swoosh-padrao-v1.wav" data-start="5.88" data-duration="0.88" data-track-index="4" data-volume="0.25"></audio>
+<audio id="sfx-tr2" class="clip" src="assets/audio/sfx/transition-swoosh-padrao-v1.wav" data-start="13.08" data-duration="0.88" data-track-index="4" data-volume="0.25"></audio>
+<audio id="sfx-tr3" class="clip" src="assets/audio/sfx/transition-swoosh-padrao-v1.wav" data-start="17.08" data-duration="0.88" data-track-index="4" data-volume="0.25"></audio>
+<audio id="sfx-tr4" class="clip" src="assets/audio/sfx/transition-swoosh-padrao-v1.wav" data-start="26.58" data-duration="0.88" data-track-index="4" data-volume="0.25"></audio>
+<audio id="sfx-tr5" class="clip" src="assets/audio/sfx/transition-swoosh-padrao-v1.wav" data-start="34.33" data-duration="0.88" data-track-index="4" data-volume="0.25"></audio>
+<audio id="sfx-reveal" class="clip" src="assets/audio/sfx/reveal-sparkle-padrao-v1.wav" data-start="21.25" data-duration="2.25" data-track-index="5" data-volume="0.4"></audio>
+<audio id="sfx-notif" class="clip" src="assets/audio/sfx/notification-chime-padrao-v1.wav" data-start="36.4" data-duration="0.62" data-track-index="5" data-volume="0.32"></audio>
+<audio id="sfx-cta" class="clip" src="assets/audio/sfx/cta-pop-click-padrao-v1.wav" data-start="39.85" data-duration="0.72" data-track-index="5" data-volume="0.4"></audio>
+</div>
+<script>const tl=gsap.timeline({paused:true});window.__timelines["main"]=tl;</script>
+</body></html>

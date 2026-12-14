@@ -1,0 +1,90 @@
+{
+  "fps": 30,
+  "events": [
+    {
+      "type": "hook",
+      "t": 0.05,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/hook-lampada-padrao-v1.wav",
+      "levelDb": -10.0,
+      "exactStart": 0.05,
+      "source": "hyperframes data-start=0.05 data-volume=0.4"
+    },
+    {
+      "type": "cut",
+      "t": 6.0,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/transition-swoosh-padrao-v1.wav",
+      "levelDb": -14.0,
+      "exactStart": 5.88,
+      "source": "hyperframes data-start=5.88 data-volume=0.25"
+    },
+    {
+      "type": "cut",
+      "t": 13.2,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/transition-swoosh-padrao-v1.wav",
+      "levelDb": -14.0,
+      "exactStart": 13.08,
+      "source": "hyperframes data-start=13.08 data-volume=0.25"
+    },
+    {
+      "type": "cut",
+      "t": 17.2,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/transition-swoosh-padrao-v1.wav",
+      "levelDb": -14.0,
+      "exactStart": 17.08,
+      "source": "hyperframes data-start=17.08 data-volume=0.25"
+    },
+    {
+      "type": "cut",
+      "t": 26.7,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/transition-swoosh-padrao-v1.wav",
+      "levelDb": -14.0,
+      "exactStart": 26.58,
+      "source": "hyperframes data-start=26.58 data-volume=0.25"
+    },
+    {
+      "type": "cut",
+      "t": 34.45,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/transition-swoosh-padrao-v1.wav",
+      "levelDb": -14.0,
+      "exactStart": 34.33,
+      "source": "hyperframes data-start=34.33 data-volume=0.25"
+    },
+    {
+      "type": "reveal",
+      "t": 21.25,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/reveal-sparkle-padrao-v1.wav",
+      "levelDb": -10.0,
+      "exactStart": 21.25,
+      "source": "hyperframes data-start=21.25 data-volume=0.4"
+    },
+    {
+      "type": "price",
+      "t": 36.4,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/notification-chime-padrao-v1.wav",
+      "levelDb": -11.9,
+      "exactStart": 36.4,
+      "source": "hyperframes data-start=36.4 data-volume=0.32"
+    },
+    {
+      "type": "cta",
+      "t": 39.85,
+      "file": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/sfx/cta-pop-click-padrao-v1.wav",
+      "levelDb": -10.0,
+      "exactStart": 39.85,
+      "source": "hyperframes data-start=39.85 data-volume=0.4"
+    }
+  ],
+  "imported_from": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project",
+  "voice": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/vo-keren.mp3",
+  "voiceVolume": 1.0,
+  "music": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/music-bed.mp3",
+  "musicVolume": 0.71,
+  "cuts": [
+    6.0,
+    13.2,
+    17.2,
+    26.7,
+    34.45
+  ],
+  "words": "/workspace/tiktok-shop-videos/papa-bolinhas-v1/project/assets/audio/transcript.json"
+}

@@ -1,0 +1,21 @@
+<template>
+<style>*{box-sizing:border-box;margin:0;padding:0}
+#root{position:absolute;inset:0;overflow:hidden;font-family:Poppins,Inter,sans-serif;color:#1d1b19;background:linear-gradient(180deg,#f7f2ea 0%,#efe6da 100%)}
+.blob{position:absolute;border-radius:50%;opacity:.55}
+.kick{position:absolute;left:140px;top:300px;padding:10px 22px 12px;border-radius:999px;background:#1d1b19;color:#f7f2ea;font-weight:700;font-size:30px;white-space:nowrap}
+.h{position:absolute;left:140px;width:800px;top:380px;font-weight:800;font-size:58px;line-height:1.04;letter-spacing:-1.5px;white-space:nowrap}
+.h em{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;color:#ff5a1f}
+.mark{background:linear-gradient(180deg,transparent 58%,rgba(255,106,31,.38) 58%);padding:0 6px}
+.card{position:absolute;left:140px;top:522px;width:740px;height:580px;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 30px 70px rgba(60,40,20,.22),0 0 0 6px #fff}
+.card img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.glass{position:absolute;padding:12px 22px 14px;border-radius:20px;background:rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(0,0,0,.18);font-weight:700;font-size:32px;white-space:nowrap}
+.glass b{color:#ff5a1f}</style>
+<div id="root" data-composition-id="s3" data-width="1080" data-height="1920" data-duration="4">
+<div id="s3-b1" class="blob" style="left:-260px;top:120px;width:760px;height:760px;background:radial-gradient(circle,#ffc59e 0%,rgba(255,197,158,0) 70%)"></div><div id="s3-b2" class="blob" style="left:520px;top:1150px;width:820px;height:820px;background:radial-gradient(circle,#ffd9a8 0%,rgba(255,217,168,0) 70%)"></div>
+<div id="s3-k" class="kick clip" data-start="0" data-duration="4">uma amiga me mostrou</div>
+<div id="s3-h1" class="h clip" data-start="0" data-duration="4">papa bolinhas<br><em>elétrico</em></div>
+<div id="s3-card" class="card clip" data-start="0" data-duration="4"><img id="s3-img" src="assets/product/papa-blusas.jpg" alt="Mão passando o papa bolinhas nas blusas" style="object-position:50% 40%"></div>
+<div id="s3-g1" class="glass clip" data-start="1.6" data-duration="2.4" style="left:560px;top:560px">sem fio <b>✓</b></div>
+</div>
+<script>(function(){const tl=gsap.timeline({paused:true});tl.fromTo("#s3-b1",{x:0,y:0},{x:120,y:60,duration:4,ease:"sine.inOut"},0);tl.fromTo("#s3-b2",{x:0,y:0},{x:-140,y:-80,duration:4,ease:"sine.inOut"},0);tl.fromTo("#s3-img",{scale:1.2,x:-30},{scale:1.02,x:20,duration:4,ease:"power1.inOut"},0);tl.fromTo("#s3-card",{y:60,opacity:0},{y:0,opacity:1,duration:0.5,ease:"power3.out"},0);tl.fromTo("#s3-h1",{opacity:0,y:30,filter:"blur(10px)"},{opacity:1,y:0,filter:"blur(0px)",duration:0.42,ease:"power3.out"},0.1);tl.fromTo("#s3-g1",{opacity:0,scale:.6},{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"},1.6);window.__timelines["s3"]=tl;})();</script>
+</template>

@@ -1,0 +1,109 @@
+[11:19:47] *** DRY-RUN: nada sera enviado ao Runpod; as respostas abaixo sao SIMULADAS ***
+[11:19:47] empacotando o projeto (so leitura)...
+[11:19:49] projeto: extratora-wap-3d-v1 | pacote: 9.9 MB | pasta de frames: /workspace/tiktok-shop-videos/extratora-wap-3d-v1/frames
+[11:19:49]   s01  frames=84   a renderizar=84   (faltam=0, ja na resolucao=0, outra resolucao=84)
+[11:19:49]   s02  frames=42   a renderizar=42   (faltam=42, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s03  frames=113  a renderizar=113  (faltam=0, ja na resolucao=0, outra resolucao=113)
+[11:19:49]   s04  frames=51   a renderizar=51   (faltam=51, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s05  frames=57   a renderizar=57   (faltam=57, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s06  frames=94   a renderizar=94   (faltam=0, ja na resolucao=0, outra resolucao=94)
+[11:19:49]   s07  frames=86   a renderizar=86   (faltam=0, ja na resolucao=0, outra resolucao=86)
+[11:19:49]   s08  frames=42   a renderizar=42   (faltam=42, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s09  frames=103  a renderizar=103  (faltam=0, ja na resolucao=0, outra resolucao=103)
+[11:19:49]   s10  frames=105  a renderizar=105  (faltam=0, ja na resolucao=0, outra resolucao=105)
+[11:19:49]   s11  frames=48   a renderizar=48   (faltam=48, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s12  frames=68   a renderizar=68   (faltam=68, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s13  frames=120  a renderizar=120  (faltam=0, ja na resolucao=0, outra resolucao=120)
+[11:19:49]   s14  frames=72   a renderizar=72   (faltam=72, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s15  frames=84   a renderizar=84   (faltam=0, ja na resolucao=0, outra resolucao=84)
+[11:19:49]   s16  frames=115  a renderizar=115  (faltam=102, ja na resolucao=0, outra resolucao=13)
+[11:19:49]   s17  frames=80   a renderizar=80   (faltam=80, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s18  frames=72   a renderizar=72   (faltam=72, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s19  frames=91   a renderizar=91   (faltam=91, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s20  frames=57   a renderizar=57   (faltam=57, ja na resolucao=0, outra resolucao=0)
+[11:19:49]   s21  frames=189  a renderizar=189  (faltam=189, ja na resolucao=0, outra resolucao=0)
+[11:19:49] TOTAL a renderizar: 1773 frames em 68 blocos | 1080x1920, 64 amostras, modo script
+[11:19:49]   (dry-run) antes de gastar, o modo real renderiza localmente 1 frame de teste do pacote: s02 frame 1 (CPU, 180x320, 2 amostras)
+[11:19:49]   802 frames locais de outra resolucao serao substituidos (os antigos vao para /workspace/tiktok-shop-videos/extratora-wap-3d-v1/frames_substituidos/)
+[11:19:49] [dry-run] curl -sS -X GET 'https://api.runpod.io/v2/billing/balance' -H 'Authorization: Bearer $RUNPOD_API_KEY'
+[11:19:49] saldo da conta: US$ 10.00 (PREPAID)
+[11:19:49] [dry-run] curl -sS -X GET 'https://api.runpod.io/v2/catalog/gpus?include=AVAILABILITY&product=POD&cloud=COMMUNITY' -H 'Authorization: Bearer $RUNPOD_API_KEY'
+[11:19:49] GPUs candidatas (em ordem):
+[11:19:49]   NVIDIA GeForce RTX 4090        COMMUNITY US$ 0.34/h  disponibilidade=HIGH
+[11:19:49]   NVIDIA GeForce RTX 5090        COMMUNITY preco n/d  disponibilidade=n/d
+[11:19:49]   NVIDIA GeForce RTX 3090 Ti     COMMUNITY preco n/d  disponibilidade=n/d
+[11:19:49]   NVIDIA GeForce RTX 3090        COMMUNITY preco n/d  disponibilidade=n/d
+[11:19:49]   NVIDIA RTX A5000               COMMUNITY preco n/d  disponibilidade=n/d
+[11:19:49] criando pod: NVIDIA GeForce RTX 4090 (COMMUNITY, US$ 0.34/h) teto 3.00 h / US$ 2.00
+[11:19:49] [dry-run] curl -sS -X POST 'https://api.runpod.io/v2/pods' -H 'Authorization: Bearer $RUNPOD_API_KEY' -H 'Idempotency-Key: a55535c6-c6df-4afc-ba1d-c17c524d10ac' -H 'Content-Type: application/json'
+[11:19:49] [dry-run]   -d {
+[dry-run]        "name": "render-extratora-wap-3d-v1-1214-111949-201f",
+[dry-run]        "cloud": "COMMUNITY",
+[dry-run]        "gpu": {
+[dry-run]          "id": "NVIDIA GeForce RTX 4090",
+[dry-run]          "count": 1,
+[dry-run]          "minVcpuCountPerGpu": 8,
+[dry-run]          "minRamPerGpu": 24
+[dry-run]        },
+[dry-run]        "image": "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04",
+[dry-run]        "disk": 40,
+[dry-run]        "ports": [
+[dry-run]          "22/tcp"
+[dry-run]        ],
+[dry-run]        "startSsh": true,
+[dry-run]        "env": {
+[dry-run]          "PUBLIC_KEY": "ssh-ed25519 AAAA-dry-run-key",
+[dry-run]          "SSH_PUBLIC_KEY": "ssh-ed25519 AAAA-dry-run-key",
+[dry-run]          "NVIDIA_DRIVER_CAPABILITIES": "all",
+[dry-run]          "JOB_DIR": "/root/job",
+[dry-run]          "JOB_MAX_SECONDS": "11400",
+[dry-run]          "WAIT_GO_SECONDS": "1800",
+[dry-run]          "DEBIAN_FRONTEND": "noninteractive"
+[dry-run]        },
+[dry-run]        "entrypoint": [
+[dry-run]          "bash",
+[dry-run]          "-c"
+[dry-run]        ],
+[dry-run]        "cmd": [
+[dry-run]          "<script do container: 17 linhas, ver container_script()>"
+[dry-run]        ],
+[dry-run]        "stopAt": "2026-12-14T17:34:49Z",
+[dry-run]        "restarts": {
+[dry-run]          "policy": "NEVER",
+[dry-run]          "terminateOnExit": true
+[dry-run]        }
+[dry-run]      }
+[11:19:49]   pod dryrun0pod001 criado | taxa US$ 0.340/h
+[11:19:49] [dry-run] curl -sS -X GET 'https://api.runpod.io/v2/pods/dryrun0pod001' -H 'Authorization: Bearer $RUNPOD_API_KEY'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'echo pronto'
+[11:19:49]   pod RUNNING e SSH ok (ssh root@203.0.113.10 -p 22022 (simulado)) apos 0s
+[11:19:49] enviando pacote (9.9 MB)...
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'mkdir -p /root/job'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 "cat > /root/job/pack.tar.gz" < /workspace/tiktok-shop-pipeline/runpod/runs/extratora-wap-3d-v1-20261214-111947-dry/extratora-wap-3d-v1-pack.tar.gz
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'sha256sum /root/job/pack.tar.gz'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'mkdir -p /root/job/pack && tar xzf /root/job/pack.tar.gz -C /root/job/pack && rm -f /root/job/pack.tar.gz'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'cat > /root/job/params.json'
+[11:19:49] [dry-run]   (stdin) {"chunks": [["s01", 1, 30], ["s01", 31, 60], ["s01", 61, 84], ["s02", 1, 30], ["s02", 31, 42], ["s03", 1, 30], ["s03", 31, 60], ["s03", 61, 90], ["s03", 91, 113], ["s04", 1, 30], ["s04", 31, 51], ["s05", 1, 30], ["s05", 31, 57], ["s06", 1, 30], ["s06", 31, 60], ["s06", 61, 90], ["s06", 91, 94], ["s0 ...
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'touch /root/job/go'
+[11:19:49] job iniciado no pod
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'cat /root/job/progress.json'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'JOB_DIR=/root/job python3 /root/job/pack/pod/render_manager.py --list-done'
+[11:19:49] [dry-run] (a cada ciclo) ssh ... "tar -C /root/job/pack/project/frames -cf - -T -" | tar -xf - -C /workspace/tiktok-shop-pipeline/runpod/runs/extratora-wap-3d-v1-20261214-111947-dry/incoming   <- lotes de ate 120 frames, so os prontos e estaveis
+[11:19:49] rendering 591/1773 frames (33%) | 1.00 fps | ETA 1m00s | baixados 591 | custo US$ 0.000
+[11:19:49]   RUNNER: device=OPTIX (simulado)
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'cat /root/job/progress.json'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'JOB_DIR=/root/job python3 /root/job/pack/pod/render_manager.py --list-done'
+[11:19:49] rendering 1182/1773 frames (66%) | 1.00 fps | ETA 1m00s | baixados 1182 | custo US$ 0.000
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'cat /root/job/progress.json'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'JOB_DIR=/root/job python3 /root/job/pack/pod/render_manager.py --list-done'
+[11:19:49] done 1773/1773 frames (100%) | 1.00 fps | ETA 1m00s | baixados 1773 | custo US$ 0.000
+[11:19:49] render encerrado no pod (done). Baixando o que falta...
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'JOB_DIR=/root/job python3 /root/job/pack/pod/render_manager.py --list-done'
+[11:19:49] [dry-run] ssh -i <chave-efemera> -p 22022 root@203.0.113.10 'touch /root/job/ack'
+[11:19:49] [dry-run] curl -sS -X DELETE 'https://api.runpod.io/v2/pods/dryrun0pod001' -H 'Authorization: Bearer $RUNPOD_API_KEY'
+[11:19:49] [dry-run] curl -sS -X GET 'https://api.runpod.io/v2/pods/dryrun0pod001' -H 'Authorization: Bearer $RUNPOD_API_KEY'
+[11:19:49] pod dryrun0pod001 TERMINADO
+[11:19:49] [dry-run] curl -sS -X GET 'https://api.runpod.io/v2/pods?limit=100' -H 'Authorization: Bearer $RUNPOD_API_KEY'
+[11:19:49] ==== RESUMO ====
+[11:19:49] frames baixados: 1773 | tempo de pod: 0m00s | taxa US$ 0.340/h | CUSTO ESTIMADO (taxa x tempo): US$ 0.000
+[11:19:49] pod terminado: sim
