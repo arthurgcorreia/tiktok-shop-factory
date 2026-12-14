@@ -1,0 +1,12 @@
+# Brief: roteiro e plano de cenas (script.json)
+
+Siga `AGENTS.md` e `docs/FORMATO_3D_PADRAO.md`. Copie o que converteu na referência (gancho, ritmo, estrutura), adaptado ao formato 3D.
+
+Estrutura da fala (~140–170 palavras ≈ 45–60 s com Will V4):
+"Como funciona X?" → de onde vem o problema → o mecanismo (corte transversal) → resultado satisfatório → "Mas ...? Não!" (mito) → jeito errado → "Só um detalhe: ..." (dica) → "Esse aqui é o <produto>, mais de X mil vendidos" (só com número real) → como usar → "tá com um preço bom, toca em <produto> aqui embaixo" → "E aí, ...?" (pergunta).
+
+Boas práticas do V4 na `voiceText`: `[curious]` no gancho, `[excited]` na virada, `[surprised]` no satisfatório, `[short pause]` para respiro; pontuação dita o ritmo; números por extenso ("mil quatrocentos e cinquenta watts").
+
+Shots: um a cada 2–3 s (~18–24). `startWord` = palavras exatas da fala onde o corte acontece. O shot `product` (foto real) tem que cair perto de 75% do vídeo.
+Pílulas de 1–3 palavras em cada ideia; a pílula do `cartCta` entra no CTA e fica até o fim.
+Preencha `checks` dizendo onde cada item do checklist acontece. Troque `status` para `ready` e rode `factory script <slug>`, depois `factory voice <slug>`.

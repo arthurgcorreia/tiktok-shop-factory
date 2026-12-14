@@ -1,0 +1,68 @@
+---
+description: Regras do TikTok Shop Factory (fonte única: AGENTS.md na raiz). Sempre aplicar.
+alwaysApply: true
+---
+<!-- Gerado por scripts/sync_agent_docs.py a partir de @AGENTS.md. NÃO edite aqui. -->
+Leia e siga @AGENTS.md (regras), @CONTRIBUTING.md (commit + push obrigatório) e, para vídeo, @docs/FORMATO_3D_PADRAO.md e @docs/SFX_STANDARD.md.
+
+# AGENTS.md — regras ÚNICAS para qualquer agente de código
+
+Vale para Grok Bot, Claude Code, Gemini (Antigravity/Hydrogen), Cursor e qualquer outro agente. `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/` são cópias/ponteiros deste arquivo: **edite só este** e rode `python scripts/sync_agent_docs.py`.
+
+Dono: Arthur Gonçalves (perfil TikTok "Faro de Produtos"). Tudo em **português do Brasil**: docs, commits, mensagens e respostas. Fuso: America/Sao_Paulo.
+
+## 0. Regra de entrega (inegociável)
+**Toda implementação nova só conta como entregue depois de commitada E enviada (push) ao GitHub** (`github.com/arthurgcorreia/tiktok-shop-factory`, branch `main`) com mensagem de commit descritiva em pt-BR (o quê + por quê). Sem push = não entregue. Detalhes em `CONTRIBUTING.md`.
+- Nunca commitar segredos (`.env`, chaves ElevenLabs/RunPod/Vercel/TikTok). Rode `python scripts/secret_scan.py` antes do commit.
+- Nunca commitar `work/`, `.venv/`, `.tools/` (Blender), frames, vídeos de referência baixados ou renders.
+- Antes de commitar: `python -m unittest discover -s tests` e `python -m unittest discover -s runpod/tests` passando.
+
+## 1. O que é
+Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo novo no formato explicador 3D "como funciona", pronto para o app (PWA) do Arthur: vídeo, capa, termo de busca, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`.
+
+## 2. Formato do vídeo (sem desvio)
+Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md` e `docs/PRE_RENDER_CHECKLIST.md`:
+- **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli.
+- **Proibido gerar imagem ou vídeo com IA** (nada de GenerateImage/GenerateVideo/Veo/Sora/Midjourney/SD). Visual = geometria procedural no Blender + **fotos reais** do produto, sem textos/selos de marketplace.
+- **Gancho em 2 s**: close 3D estranho + título "Como funciona X?".
+- Meio: **corte transversal** do mecanismo invisível, **resultado satisfatório**, **mito derrubado**, **jeito errado comparado**.
+- **Produto real entra em ~75%** do vídeo (aceito 65–85%) como foto recortada + prova social "+X mil vendidos" (só com número REAL e fonte; sem número = sem selo, nunca inventar), depois como usar.
+- Final: **seta animada para o carrinho** (canto inferior esquerdo) + **pergunta para comentar**.
+- Ritmo: **troca visual a cada 2–3 s**; legendas de **1–2 palavras** por vez.
+- Duração **45–60 s**, 30 fps de movimento real (cena parada com zoom é proibida). 1080x1920.
+
+## 3. Voz
+- Sempre ElevenLabs voz **Will** `CstacWqMhJQlnfLPxRG4`, modelo **eleven_v4** (o mais novo), seguindo as boas práticas do V4: audio tags (`[curious]`, `[excited]`, `[surprised]`, `[short pause]`), pontuação para ritmo, MAIÚSCULA rara para ênfase, **números por extenso em pt-BR**.
+- Chave em `ELEVENLABS_API_KEY` (`.env`). Proibido trocar a voz sem ordem explícita do Arthur. Rejeitadas: Keren, Matheus, Diego, Paulo Radames, Lucas, Lendário.
+- `eleven_v3` só se o V4 estiver fora do ar (`voice.allow_v3_fallback: true`), e fica registrado (`v4Unavailable`).
+
+## 4. Efeitos sonoros (SFX v3, densidade)
+Regras completas: `docs/SFX_STANDARD.md`.
+- **Um som em CADA evento visual**: zoom in/out, crescer/encolher, surgir/sumir, pop-up, texto que aparece, transição/corte, impacto, rotação, slide, contador, golpes repetidos, partículas.
+- No frame exato; **nenhum trecho > 3,5 s sem efeito**; a voz nunca é mascarada; mix final **-14 LUFS**.
+- Fontes: `assets/sound-library/` primeiro; depois Openverse só **CC0/PDM/CC BY** (crédito registrado no manifest para BY; nunca NC, ND ou SA) via `tools/sfx-search.mjs`. Efeito sintetizado por código só em último caso. **Nada de efeito gerado por IA.**
+- `tools/audio-qa.py` tem que PASSAR antes de entregar. Música é opcional.
+
+## 5. Texto, legenda e botão
+- **cartCta**: NOME DO PRODUTO EM CAIXA ALTA + " AQUI", até 30 caracteres. **Nunca "laranja"** nem cor/carrinho/botão.
+- CTA falado: "toca em <produto> aqui embaixo".
+- **Hashtags: no máximo 5** por legenda (1 de TikTok Shop + nicho + produto). **Nunca #fyp, #viral, #foryou** (nem #fy, #parati, #pravoce).
+- Legenda curta (≤ ~100 caracteres sem as hashtags). Termo de busca = o termo REAL que o comprador digita.
+
+## 6. O app (PWA) mostra SÓ
+Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + hashtags, nome exato do produto e texto do botão — tudo com cópia em um toque. **Sem URLs, sem dados falsos, nada técnico.** O `factory deliver` gera exatamente isso em `work/<slug>/app/card.json`. O app é PWA pessoal do iPhone, nunca App Store; o deploy é sempre na mesma URL da Vercel (fora deste repo).
+
+## 7. Estratégia
+- **Copiar o que converte**: pesquisar e adotar o que já funciona (vozes, ganchos, roteiros, formatos, efeitos). Nunca inventar do zero. Todo vídeo parte de uma referência analisada (`factory analyze`).
+- **Vários vídeos do mesmo produto são permitidos e desejáveis**, sempre melhorando (slug `-v2`, `-v3`...). Priorizar tendências com muita gente produzindo e testar variações do produto em alta.
+- Perfil "Faro de Produtos": nada com cachorro, nada genérico.
+- Quando o Arthur dá exemplos, ele quer o princípio geral, não só aqueles casos.
+
+## 8. Como trabalhar neste repo
+- Um comando por estágio (`factory <estágio> <slug>`) ou o fluxo inteiro (`factory run <link>`). Estágios que pedem julgamento criativo (**research**, **script**, **blender**) param com exit code 3 e um contrato a preencher em `work/<slug>/contracts/`. **Não finja automação**: preencha o contrato de verdade, valide com o próprio estágio e siga.
+- Fila compartilhada entre orquestradores: `factory queue add|list|claim|done|fail|release` (trava atômica). Veja `docs/GEMINI_ANTIGRAVITY.md`.
+- Configuração única: `factory.config.yaml` (+ `.env`). Nunca escreva caminho absoluto de máquina no código (o projeto roda em macOS, Windows e Linux).
+- Script de cenas: gerado de `templates/blender-3d-explainer/scenes_template.py`; caminhos sempre relativos a `ROOT`; registre todo movimento com `EV`/`EVF` (vira SFX).
+- Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render na nuvem: `runpod/` (pod sempre apagado; teto de custo).
+- Antes de cada vídeo: ler `docs/PRE_RENDER_CHECKLIST.md`.
+- Mudou uma regra? Atualize este arquivo, rode `python scripts/sync_agent_docs.py` e commite junto.

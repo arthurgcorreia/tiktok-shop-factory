@@ -1,0 +1,5 @@
+---
+description: Antes de dizer que terminou qualquer implementação
+alwaysApply: true
+---
+Uma implementação só está ENTREGUE depois de: testes passando (`python -m unittest discover -s tests` e `-s runpod/tests`), `python scripts/secret_scan.py` limpo, commit com mensagem descritiva em pt-BR e `git push origin main`. Veja @CONTRIBUTING.md.

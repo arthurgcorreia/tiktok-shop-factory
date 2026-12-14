@@ -1,0 +1,9 @@
+---
+description: Ao preencher contratos do pipeline (research.json, script.json, sfx_adjust.json)
+globs: work/**/contracts/*.json, tests/fixtures/**/*.json
+alwaysApply: false
+---
+- Formato e regras de cada campo: @docs/CONTRATOS.md. Exemplo válido real: @tests/fixtures/extratora-wap-3d-v1/script.json
+- Dados reais apenas: número de vendas só com fonte (`soldCount.sourceUrl`); sem fonte -> `soldCount: null` e `socialProofUnavailable: true`.
+- `cartCta` CAIXA ALTA + " AQUI" (≤ 30, nunca cor); até 5 hashtags, nunca #fyp/#viral/#foryou; roteiro começa com "Como funciona ...?".
+- Depois de preencher, troque `status` para `ready` e rode o próprio estágio (`factory research|script|blender <slug>`) para validar.

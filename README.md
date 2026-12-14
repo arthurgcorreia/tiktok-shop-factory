@@ -1,0 +1,125 @@
+# TikTok Shop Factory
+
+Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo do TikTok que está vendendo, e ela produz um vídeo novo no formato **explicador 3D "como funciona"** (Blender, estilo massinha), com voz **Will (ElevenLabs V4)**, efeito sonoro em cada movimento e o produto real entrando em ~75% do vídeo. Sai pronto para o app: vídeo, capa, termo de busca, legenda com hashtags, nome exato do produto e texto do botão.
+
+```bash
+./factory run https://vt.tiktok.com/XXXXXXX/          # macOS/Linux
+factory.cmd run https://vt.tiktok.com/XXXXXXX/        # Windows
+python factory.py run https://vt.tiktok.com/XXXXXXX/  # qualquer sistema
+```
+
+Regras do projeto (para pessoas e agentes de IA): **[AGENTS.md](AGENTS.md)**. Toda mudança só conta depois de commit + push: **[CONTRIBUTING.md](CONTRIBUTING.md)**.
+
+## Pré-requisitos
+| Item | Versão | Para quê | Como instalar |
+|---|---|---|---|
+| Python | 3.10+ (testado em 3.13) | CLI, análise, áudio, composição | python.org / `brew install python` / `winget install Python.Python.3.13` |
+| Blender | **4.5.x LTS** (testado 4.5.17) | cenas 3D e render (Cycles) | `python scripts/setup.py --blender` (baixa o portátil para `.tools/`) |
+| ffmpeg + ffprobe | 6+ (testado 7.1) | cortes, áudio, encode | `brew install ffmpeg` / `winget install Gyan.FFmpeg` / `sudo apt install ffmpeg` (o setup tenta sozinho) |
+| Node.js | 18+ (testado 24) | validador e busca de SFX | nodejs.org / `brew install node` / `winget install OpenJS.NodeJS.LTS` |
+| Pacotes Python | ver `requirements.txt` | numpy, scipy, pillow, opencv-python-headless, librosa, soundfile, pyloudnorm, matplotlib, jiwer, pyyaml, **yt-dlp**, **faster-whisper** | `python scripts/setup.py` (cria `.venv`) |
+| Fonte Noto Color Emoji | 2.x | emojis das pílulas | `python scripts/setup.py --fonts` (Baloo 2 já vem no repo) |
+| Chave ElevenLabs | — | voz Will `CstacWqMhJQlnfLPxRG4`, modelo `eleven_v4` | `.env` → `ELEVENLABS_API_KEY` |
+| Chave RunPod (opcional) | — | render em GPU na nuvem (RTX 4090) | `.env` → `RUNPOD_API_KEY` — ver `runpod/README.md` |
+| Git | 2.30+ | versionamento (obrigatório para entregar) | git-scm.com |
+
+Opcionais: GPU NVIDIA/AMD/Apple Silicon para `render.backend: local-gpu`; `demucs` para separar voz/efeitos na análise (`pip install demucs`); vendors de áudio (`python scripts/fetch_vendor.py`, ver `vendor/MANIFEST.md`).
+
+## Instalação
+```bash
+git clone https://github.com/arthurgcorreia/tiktok-shop-factory.git
+cd tiktok-shop-factory
+python scripts/setup.py --all        # .venv + pacotes + Blender 4.5 + fontes + ffmpeg (quando possível)
+#   macOS/Linux: ./scripts/setup.sh --all      Windows (PowerShell): .\scripts\setup.ps1 --all
+cp .env.example .env                 # Windows: copy .env.example .env  — e coloque as chaves
+./factory doctor                     # confere tudo; "TUDO PRONTO" no fim
+```
+O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `.venv/` (ambos fora do git). Para usar um Blender já instalado, defina `tools.blender` em `factory.config.yaml` ou `BLENDER_BIN` no `.env`.
+
+## Rodando no Cursor
+1. **Clonar**: no Cursor, *File → Clone Repository…* (ou `git clone https://github.com/arthurgcorreia/tiktok-shop-factory.git` no terminal integrado) e abra a pasta.
+2. **Regras automáticas**: o Cursor carrega `.cursor/rules/` sozinho (aponta para o `AGENTS.md`). O agente do Cursor já sabe o formato, a voz, as regras de hashtag/botão e que precisa commitar + dar push.
+3. **Setup**: no terminal do Cursor (*Terminal → New Terminal*):
+   - macOS/Linux: `./scripts/setup.sh --all`
+   - Windows: `.\scripts\setup.ps1 --all` (se o PowerShell bloquear: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`)
+   - Selecione o interpretador `.venv` quando o Cursor perguntar (*Python: Select Interpreter*).
+4. **Chaves**: copie `.env.example` para `.env` e preencha `ELEVENLABS_API_KEY` (e `RUNPOD_API_KEY` se for usar a nuvem). O `.env` nunca vai pro git.
+5. **Conferir**: `./factory doctor` (Windows: `factory.cmd doctor`).
+6. **Rodar com um link**: `./factory run https://vt.tiktok.com/XXXXXXX/`. Quando parar com "PAUSADO em 'script'" (ou research/blender), peça ao agente do Cursor: *"preencha o contrato de work/<slug>/contracts/ seguindo o brief e rode factory run <slug>"*. Repita até "FIM".
+7. **Ajustar**: tudo que muda entre máquinas fica em `factory.config.yaml` (caminhos, voz, backend de render, amostras, resolução). Ex.: Mac com Apple Silicon → `render.backend: local-gpu` (usa Metal); PC com NVIDIA → `local-gpu` (OptiX/CUDA); sem GPU → `local-cpu` ou `runpod`.
+
+## Como rodar
+```bash
+./factory run <link>                 # fluxo completo, retomável (para em contratos do agente com exit 3)
+./factory run <slug>                 # retoma um projeto
+./factory run <link> --dry-run       # mostra tudo que faria, sem baixar/gastar/renderizar
+./factory run --from-analysis examples/ref-analyses/ref4 --dry-run   # dry-run com análise pronta
+./factory status [slug]              # onde parou e o próximo comando
+./factory <estágio> <slug>           # analyze | research | script | voice | blender | render | compose | sfx | mix | qa | deliver
+./factory render <slug> --test s05:40          # 1 frame de teste
+./factory render <slug> --backend runpod       # GPU na nuvem (pod sempre apagado; teto de US$)
+./factory queue add <link> [--priority 5]      # fila compartilhada
+./factory queue list | claim | done <id> | fail <id> | release <id>
+./factory run --next                           # pega o próximo da fila e roda
+./factory config                               # configuração resolvida + ferramentas detectadas
+```
+
+## O fluxo completo
+| # | Estágio | Automático? | O que faz |
+|---|---|---|---|
+| 1 | **analyze** | sim | `yt-dlp` baixa a referência (fica em `work/_refs/`), metadados (views, likes, autor, legenda), **âncora do produto** do TikTok Shop, folhas de contato (1 frame/s), cortes (ffmpeg scene), transcrição com tempo por palavra (faster-whisper), densidade de efeitos (librosa), movimentos (motion-scan), loudness → `analysis/analysis.json` |
+| 2 | **research** | **agente** | nome exato no TikTok Shop BR, vendas só com fonte real (ou nenhuma), preço, tendência, fotos reais e recortes |
+| 3 | **script** | **agente** | roteiro "como funciona" (140–170 palavras, audio tags V4), shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
+| 4 | **voice** | sim | ElevenLabs Will `CstacWqMhJQlnfLPxRG4` + `eleven_v4` com timestamps → `atempo` + loudnorm -16 → palavras alinhadas |
+| 5 | **blender** | sim + **agente** | gera `timeline.json` (cortes nas palavras), `overlay.json`, jobs de render e o esqueleto das cenas; o agente modela cada shot |
+| 6 | **render** | sim | Blender local CPU/GPU em blocos retomáveis, ou RunPod (`runpod/`) |
+| 7 | **compose** | sim | frames + legendas 1 palavra + pílulas + ícones + seta → vídeo sem áudio 1080x1920 |
+| 8 | **sfx** | sim | eventos visuais (cenas + overlay + motion-scan) → `sfx-place.py` (SFX v3, um efeito por evento) → mix -14 LUFS |
+| 9 | **mix** | sim | junta áudio, gera `video-web.mp4` (≤ 8 MB) e `cover.jpg` |
+| 10 | **qa** | sim | `deliverable.json` + `audio-qa.py` + `validate-deliverable.mjs` (tem que PASSAR) |
+| 11 | **deliver** | sim | `work/<slug>/app/card.json` + vídeo + capa (e copia para `paths.app_export_dir` se configurado) |
+
+Contratos dos estágios de agente: `docs/CONTRATOS.md`. Orquestrador Gemini: `docs/GEMINI_ANTIGRAVITY.md`.
+
+## Entrega no app
+O app (PWA pessoal no iPhone) mostra **só**: vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca, legenda + hashtags, nome exato do produto e texto do botão — cópia em um toque, sem URLs nem nada técnico. O `factory deliver` gera:
+```json
+{ "id": "<slug>", "video": "video-web.mp4", "cover": "cover.jpg", "searchTerm": "...", "caption": "... #tiktokshopbrasil ...",
+  "productName": "...", "cartCta": "PRODUTO AQUI" }
+```
+Copiar para o projeto do app: `./factory deliver <slug> --to <pasta-de-assets-do-app>` (ou `paths.app_export_dir`). O deploy do app (Vercel, sempre a mesma URL) acontece no repositório do app, não aqui.
+
+## Estrutura de pastas
+```
+factory, factory.cmd, factory.py   entrada do CLI (POSIX, Windows, qualquer)
+factory.config.yaml                configuração única (caminhos, voz, render, análise, fila)
+tsf/                               código do CLI: config, analyze, produce (research/script/voice/blender/render), post (compose/sfx/mix/qa/deliver), queue, doctor, contracts
+lib/blender/                       clay3d.py (geometria massinha) e overlay_lib.py (legendas/pílulas/seta)
+lib/compose/compose.py             composição genérica frames + overlay
+tools/                             validate-deliverable.mjs, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs
+runpod/                            render em GPU na nuvem (+ testes com API falsa)
+templates/                         blender-3d-explainer/scenes_template.py, contracts/BRIEF_*.md, hyperframes-starter (legado)
+assets/                            sound-library/ (efeitos + licenças), music/, fonts/
+examples/                          vídeos aprovados (scripts de cena, timeline, deliverable, SFX) + análises de referência
+docs/                              FORMATO_3D_PADRAO, SFX_STANDARD, PRE_RENDER_CHECKLIST, CONTRATOS, GEMINI_ANTIGRAVITY
+qa-tests/                          testes ponta a ponta do SFX v3
+tests/                             testes do factory (+ fixtures do vídeo aprovado)
+scripts/                           setup.py/.sh/.ps1, secret_scan.py, sync_agent_docs.py, fetch_vendor.py
+queue/                             fila compartilhada (queue.json fica fora do git, salvo com git_sync)
+vendor/                            MANIFEST.md (vendors baixados por script)
+.cursor/rules/                     regras do Cursor (apontam para AGENTS.md)
+work/                              (fora do git) um projeto por vídeo
+```
+
+## Testes
+```bash
+python -m unittest discover -s tests -v         # config, contratos, fila concorrente, dry-run, regressão da timeline, harness do Blender
+python -m unittest discover -s runpod/tests -v  # RunPod com API falsa (+ render real mínimo se houver Blender)
+bash qa-tests/sfx-v3/run.sh                     # SFX v3 ponta a ponta (macOS/Linux)
+```
+
+## Arquivos grandes e licenças
+- No git: código, docs, configs, templates, testes, exemplos pequenos, a biblioteca de efeitos (~12 MB, WAV+MP3 normalizados), a música de fundo (~2 MB) e a fonte Baloo 2 (OFL).
+- Fora do git (baixados por script): Blender (`.tools/`), fonte Noto Color Emoji (OFL), vendors `earshot` (MIT) e `clipwing real-sfx` — ver `vendor/MANIFEST.md` e `scripts/fetch_vendor.py`.
+- Nunca no git: `.env`, `.venv/`, `work/` (frames, renders, vídeos de referência baixados).
+- Licenças dos efeitos: `assets/sound-library/MANIFEST.md` e `manifest.json` (Mixkit, Freesound CC0, Openverse CC0/PDM/BY com crédito).

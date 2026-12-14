@@ -1,0 +1,10 @@
+---
+description: Ao escrever ou editar cenas 3D do Blender (scripts *_3d.py) do formato explicador
+globs: work/**/blender/*_3d.py, templates/blender-3d-explainer/*.py, examples/**/blender/*.py, lib/blender/*.py
+alwaysApply: false
+---
+- Siga @templates/blender-3d-explainer/README.md e @docs/FORMATO_3D_PADRAO.md. Exemplo de referência: @examples/extratora-wap-3d-v1/blender/extratora_3d.py
+- NÃO mude o harness (argumentos, `EV`/`EVF`, rodapé de render). Caminhos sempre `ROOT + '/assets/...'` (multiplataforma e RunPod).
+- Estilo massinha fosco (`lib/blender/clay3d.py`), luz de estúdio suave, câmera sempre em movimento (30 fps reais). Proibido IA para imagem/vídeo.
+- Registre TODO movimento/aparição com `EV`/`EVF` (zoom_in, grow, appear, rotate, stroke, impact, particles...): vira efeito sonoro (SFX v3).
+- Teste 1 frame antes do render inteiro: `factory render <slug> --test s05:40`. Remova todos os `TODO_AGENT` quando terminar.
