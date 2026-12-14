@@ -1,0 +1,68 @@
+s10 --range 1 30 --nopersist
+s10 --range 31 60 --nopersist
+s10 --range 61 90 --nopersist
+s10 --range 91 105 --nopersist
+s06 --range 1 30 --nopersist
+s06 --range 31 60 --nopersist
+s06 --range 61 90 --nopersist
+s06 --range 91 94 --nopersist
+s13 --range 1 30 --nopersist
+s13 --range 31 60 --nopersist
+s13 --range 61 90 --nopersist
+s13 --range 91 120 --nopersist
+s15 --range 1 30 --nopersist
+s15 --range 31 60 --nopersist
+s15 --range 61 84 --nopersist
+s03 --range 1 30
+s03 --range 31 60
+s03 --range 61 90
+s03 --range 91 113
+s07 --range 1 30
+s07 --range 31 60
+s07 --range 61 86
+s01 --range 1 30 --nopersist
+s01 --range 31 60 --nopersist
+s01 --range 61 84 --nopersist
+s09 --range 1 30
+s09 --range 31 60
+s09 --range 61 90
+s09 --range 91 103
+s16 --range 1 30
+s16 --range 31 60
+s16 --range 61 90
+s16 --range 91 115
+s19 --range 1 30
+s19 --range 31 60
+s19 --range 61 90
+s19 --range 91 91
+s20 --range 1 30 --nopersist
+s20 --range 31 57 --nopersist
+s11 --range 1 30
+s11 --range 31 48
+s05 --range 1 30
+s05 --range 31 57
+s08 --range 1 30
+s08 --range 31 42
+s02 --range 1 30
+s02 --range 31 42
+s12 --range 1 30
+s12 --range 31 60
+s12 --range 61 68
+s14 --range 1 30
+s14 --range 31 60
+s14 --range 61 72
+s04 --range 1 30
+s04 --range 31 51
+s17 --range 1 30
+s17 --range 31 60
+s17 --range 61 80
+s18 --range 1 30
+s18 --range 31 60
+s18 --range 61 72
+s21 --range 1 30
+s21 --range 31 60
+s21 --range 61 90
+s21 --range 91 120
+s21 --range 121 150
+s21 --range 151 180
+s21 --range 181 189

@@ -1,0 +1,87 @@
+{
+  "slug": "extratora-wap-3d-v1",
+  "createdAt": "2026-12-14",
+  "format": "3d-explainer",
+  "productName": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa",
+  "searchTerm": "extratora wap spot cleaner",
+  "searchTermEvidence": {
+    "verified": false,
+    "notes": "Termo derivado dos títulos reais (TikTok Shop BR via TokConnect, Mercado Livre, loja oficial WAP). Não confirmado no Creator Search Insights (precisa de sessão logada): conferir no app antes de postar.",
+    "urls": [
+      "https://tokconnect.com/trends/products/best-sellers-brazil/",
+      "https://www.tiktok.com/view/product/1738127407141979691",
+      "https://loja.wap.ind.br/extratora-de-sujeiras-portatil-wap-spot-cleaner-w3/p",
+      "https://www.mercadolivre.com.br/extratora-de-sujeira-portatil-wap-spot-cleaner-w3-borrifa-esfrega-e-extrai-1450w-de-potencia-e-bico-de-autolimpeza/p/MLB26797982"
+    ]
+  },
+  "caption": "Eu não fazia ideia do que sai de dentro do sofá 😳 #tiktokshopbrasil #limpezadesofa #extratora #spotcleaner #dicasdecasa",
+  "cartCta": "EXTRATORA WAP AQUI",
+  "spokenCta": "tá com um preço bom, toca em extratora Wap aqui embaixo",
+  "commentQuestion": "E aí, qual sofá você limparia primeiro?",
+  "socialProofText": "+5 mil vendidos",
+  "productRevealPct": 0.724,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "settings": "audio tags [curious]/[excited]/[surprised]/[short pause], pontuação para ritmo, MAIÚSCULA rara (PUXA), números na forma escrita; pausas >0,3 s encurtadas, atempo 1.08, loudnorm -16",
+    "authorizedBy": "Arthur (pt46u)"
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "hookHowItWorks2s": "0–2,8 s: macro 3D das fibras do sofá com sujeira presa (push com profundidade de campo) + título 'como funciona a extratora?' + ding",
+    "crossSectionMechanism": "4,2–7,9 s assento em corte (tecido + espuma) com poeira/suor/gordura; 11,6–14,7 s jato de água descendo na espuma; 14,7–17,5 s escova soltando sujeira; 19–22,4 s motor/hélice (vácuo); 22,4–25,9 s corte do bico: água suja subindo pelo canal",
+    "satisfyingResult": "22,4–27,5 s água marrom sugada das fibras e tanque enchendo",
+    "mythBusting": "27,5–33,7 s 'molhar o sofá dá mofo? Não!' + corte com a água sendo puxada de volta, tecido só úmido",
+    "wrongWayCompared": "33,7–38,9 s pano e balde (flash vermelho) + corte: água suja desce e empoça na espuma",
+    "realProductCutoutLate": "42,8 s (72%): foto OFICIAL do produto (PNG com fundo transparente da loja WAP, sem texto de marketplace), em 2.5D flutuando sobre fundo 3D animado",
+    "noAiImageVideo": "3D 100% geometria procedural no Blender 4.5 (blender/extratora_3d.py); produto = foto real oficial; voz ElevenLabs TTS (Will)",
+    "sfxLayerStandard": "SFX v3 (padrao-v3): visualEvents exportados do script de cenas + overlay, motion-scan no vídeo, sfx-place --motion-events, sem música (como a referência ref2)"
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Como funciona uma extratora de sujeira? Olha o seu sofá por dentro. Entre as fibras fica presa poeira, suor, gordura... e o pano só espalha. A extratora faz três coisas. Primeiro, borrifa água com detergente lá no fundo. Depois, a escova esfrega e solta a sujeira. E aí vem o segredo: um motor de 1450 watts faz vácuo e PUXA a água suja de volta, direto pro tanque separado. Olha a cor dessa água! Mas molhar o sofá não dá mofo? Não! Como a sucção puxa a água de volta, o tecido fica só úmido. O erro é esfregar com pano e balde: a água suja desce pra espuma... e fica lá. Só um detalhe: no final, passa devagar só com a sucção. Essa é a Spot Cleaner W3 da Wap, mais de 5 mil vendidas em 30 dias. Enche o tanque, borrifa, esfrega e puxa. E depois o bico se limpa sozinho. Tá com um preço bom, toca em extratora Wap aqui embaixo. E aí, qual sofá você limparia primeiro?",
+  "research": {
+    "whyProduct": "TikTok Shop BR (TokConnect, 08/11–07/12/2026): #15 em receita, R$ 2,80 mi, 5.781 unidades em 30 dias, +28,6% vs mês anterior, 1.149 criadores; segundo listing do mesmo produto (#38) com mais 3.936 unidades. Mecanismo invisível (borrifa → esfrega → vácuo puxa a água suja) ideal para corte transversal.",
+    "priceRange": "R$ 426,83–484,35 (preço médio TikTok Shop) · R$ 529–539,90 (Mercado Livre) · R$ 899,90 (tabela loja oficial)",
+    "sources": "research/sources.txt"
+  },
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "music": "sem música (referência ref2 é só voz + SFX)",
+    "finalLufs": -14,
+    "sfx": "tools/sfx-place.py padrao-v3 (audio/sfx_timeline.json + audio/motion-events.json), plano em audio/out/plan.json",
+    "credits": "biblioteca CC0 (Mixkit/Freesound/Openverse); nenhum arquivo CC BY"
+  },
+  "render": {
+    "engine": "Blender 4.5.17 LTS, Cycles CPU, 6 amostras + OpenImageDenoise (albedo+normal, ACCURATE), adaptive 0,03, 720x1280, 30 fps em todas as cenas; upscale lanczos+unsharp para 1080x1920"
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json"
+}

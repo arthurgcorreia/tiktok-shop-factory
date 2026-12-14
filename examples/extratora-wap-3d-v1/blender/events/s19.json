@@ -1,0 +1,56 @@
+[
+ {
+  "type": "grow",
+  "t": 47.85,
+  "label": "tanque enche",
+  "shot": "s19"
+ },
+ {
+  "type": "particles",
+  "t": 48.85,
+  "label": "borrifa",
+  "shot": "s19"
+ },
+ {
+  "type": "stroke",
+  "t": 49.583,
+  "label": "esfrega",
+  "shot": "s19"
+ },
+ {
+  "type": "stroke",
+  "t": 49.75,
+  "label": "esfrega",
+  "shot": "s19"
+ },
+ {
+  "type": "stroke",
+  "t": 49.917,
+  "label": "esfrega",
+  "shot": "s19"
+ },
+ {
+  "type": "stroke",
+  "t": 50.083,
+  "label": "esfrega",
+  "shot": "s19"
+ },
+ {
+  "type": "stroke",
+  "t": 50.25,
+  "label": "esfrega",
+  "shot": "s19"
+ },
+ {
+  "type": "disappear",
+  "t": 50.45,
+  "label": "puxa a água",
+  "shot": "s19"
+ },
+ {
+  "type": "zoom_in",
+  "t": 47.85,
+  "label": "câmera alta",
+  "shot": "s19"
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "type": "shrink",
+  "t": 30.317,
+  "label": "água desce",
+  "shot": "s13"
+ },
+ {
+  "type": "loop",
+  "t": 30.317,
+  "label": "água sendo puxada",
+  "shot": "s13",
+  "dur": 1.4
+ },
+ {
+  "type": "grow",
+  "t": 32.017,
+  "label": "brilho verde ok",
+  "shot": "s13"
+ },
+ {
+  "type": "zoom_in",
+  "t": 29.75,
+  "label": "corte: água no assento",
+  "shot": "s13"
+ },
+ {
+  "type": "cut",
+  "t": 31.817,
+  "label": "corte: tecido úmido",
+  "shot": "s13"
+ },
+ {
+  "type": "zoom_in",
+  "t": 31.817,
+  "label": "aproxima do tecido",
+  "shot": "s13"
+ }
+]

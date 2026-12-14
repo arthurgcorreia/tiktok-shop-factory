@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "w0",
+    "text": "Como",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "funciona",
+    "start": 0.4,
+    "end": 0.88
+  },
+  {
+    "id": "w2",
+    "text": "uma",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "id": "w3",
+    "text": "extratora",
+    "start": 1.04,
+    "end": 1.68
+  },
+  {
+    "id": "w4",
+    "text": "de",
+    "start": 1.68,
+    "end": 1.84
+  },
+  {
+    "id": "w5",
+    "text": "sujeira?",
+    "start": 1.84,
+    "end": 2.64
+  },
+  {
+    "id": "w6",
+    "text": "Olha",
+    "start": 2.64,
+    "end": 2.88
+  },
+  {
+    "id": "w7",
+    "text": "o",
+    "start": 2.88,
+    "end": 2.96
+  },
+  {
+    "id": "w8",
+    "text": "seu",
+    "start": 2.96,
+    "end": 3.2
+  },
+  {
+    "id": "w9",
+    "text": "sofá",
+    "start": 3.2,
+    "end": 3.52
+  },
+  {
+    "id": "w10",
+    "text": "por",
+    "start": 3.52,
+    "end": 3.68
+  },
+  {
+    "id": "w11",
+    "text": "dentro.",
+    "start": 3.68,
+    "end": 4.08
+  },
+  {
+    "id": "w12",
+    "text": "Entre",
+    "start": 4.08,
+    "end": 4.32
+  },
+  {
+    "id": "w13",
+    "text": "as",
+    "start": 4.32,
+    "end": 4.48
+  },
+  {
+    "id": "w14",
+    "text": "fibras",
+    "start": 4.48,
+    "end": 4.96
+  },
+  {
+    "id": "w15",
+    "text": "fica",
+    "start": 4.96,
+    "end": 5.28
+  },
+  {
+    "id": "w16",
+    "text": "presa",
+    "start": 5.28,
+    "end": 5.6
+  },
+  {
+    "id": "w17",
+    "text": "poeira,",
+    "start": 5.68,
+    "end": 6.32
+  },
+  {
+    "id": "w18",
+    "text": "suor,",
+    "start": 6.32,
+    "end": 7.04
+  },
+  {
+    "id": "w19",
+    "text": "gordura",
+    "start": 7.04,
+    "end": 7.68
+  },
+  {
+    "id": "w20",
+    "text": "e",
+    "start": 7.84,
+    "end": 8
+  },
+  {
+    "id": "w21",
+    "text": "o",
+    "start": 8,
+    "end": 8.08
+  },
+  {
+    "id": "w22",
+    "text": "pano",
+    "start": 8.08,
+    "end": 8.56
+  },
+  {
+    "id": "w23",
+    "text": "só",
+    "start": 8.56,
+    "end": 8.8
+  },
+  {
+    "id": "w24",
+    "text": "espalha.",
+    "start": 8.8,
+    "end": 9.52
+  },
+  {
+    "id": "w25",
+    "text": "A",
+    "start": 9.52,
+    "end": 9.68
+  },
+  {
+    "id": "w26",
+    "text": "extratora",
+    "start": 9.68,
+    "end": 10.24
+  },
+  {
+    "id": "w27",
+    "text": "faz",
+    "start": 10.32,
+    "end": 10.64
+  },
+  {
+    "id": "w28",
+    "text": "três",
+    "start": 10.64,
+    "end": 10.88
+  },
+  {
+    "id": "w29",
+    "text": "coisas.",
+    "start": 10.88,
+    "end": 11.44
+  },
+  {
+    "id": "w30",
+    "text": "Primeiro,",
+    "start": 11.44,
+    "end": 11.92
+  },
+  {
+    "id": "w31",
+    "text": "borrifa",
+    "start": 11.92,
+    "end": 12.56
+  },
+  {
+    "id": "w32",
+    "text": "a",
+    "start": 12.56,
+    "end": 12.64
+  },
+  {
+    "id": "w33",
+    "text": "água",
+    "start": 12.64,
+    "end": 12.88
+  },
+  {
+    "id": "w34",
+    "text": "com",
+    "start": 12.88,
+    "end": 13.04
+  },
+  {
+    "id": "w35",
+    "text": "detergente",
+    "start": 13.04,
+    "end": 13.6
+  },
+  {
+    "id": "w36",
+    "text": "lá",
+    "start": 13.76,
+    "end": 13.92
+  },
+  {
+    "id": "w37",
+    "text": "no",
+    "start": 13.92,
+    "end": 14.08
+  },
+  {
+    "id": "w38",
+    "text": "fundo.",
+    "start": 14.08,
+    "end": 14.56
+  },
+  {
+    "id": "w39",
+    "text": "Depois",
+    "start": 14.56,
+    "end": 14.88
+  },
+  {
+    "id": "w40",
+    "text": "a",
+    "start": 15.04,
+    "end": 15.2
+  },
+  {
+    "id": "w41",
+    "text": "escova",
+    "start": 15.2,
+    "end": 15.6
+  },
+  {
+    "id": "w42",
+    "text": "esfra",
+    "start": 15.76,
+    "end": 16.32
+  },
+  {
+    "id": "w43",
+    "text": "e",
+    "start": 16.32,
+    "end": 16.4
+  },
+  {
+    "id": "w44",
+    "text": "solta",
+    "start": 16.4,
+    "end": 16.72
+  },
+  {
+    "id": "w45",
+    "text": "a",
+    "start": 16.72,
+    "end": 16.8
+  },
+  {
+    "id": "w46",
+    "text": "sujeira.",
+    "start": 16.8,
+    "end": 17.44
+  },
+  {
+    "id": "w47",
+    "text": "E",
+    "start": 17.44,
+    "end": 17.6
+  },
+  {
+    "id": "w48",
+    "text": "aí",
+    "start": 17.6,
+    "end": 17.84
+  },
+  {
+    "id": "w49",
+    "text": "vem",
+    "start": 17.84,
+    "end": 18.08
+  },
+  {
+    "id": "w50",
+    "text": "o",
+    "start": 18.08,
+    "end": 18.16
+  },
+  {
+    "id": "w51",
+    "text": "segredo.",
+    "start": 18.16,
+    "end": 18.8
+  },
+  {
+    "id": "w52",
+    "text": "Um",
+    "start": 18.8,
+    "end": 18.96
+  },
+  {
+    "id": "w53",
+    "text": "motor",
+    "start": 18.96,
+    "end": 19.28
+  },
+  {
+    "id": "w54",
+    "text": "de",
+    "start": 19.28,
+    "end": 19.44
+  },
+  {
+    "id": "w55",
+    "text": "1450",
+    "start": 19.44,
+    "end": 20.8
+  },
+  {
+    "id": "w56",
+    "text": "watts",
+    "start": 20.8,
+    "end": 21.2
+  },
+  {
+    "id": "w57",
+    "text": "faz",
+    "start": 21.36,
+    "end": 21.6
+  },
+  {
+    "id": "w58",
+    "text": "vácu",
+    "start": 21.6,
+    "end": 21.92
+  },
+  {
+    "id": "w59",
+    "text": "e",
+    "start": 22.16,
+    "end": 22.32
+  },
+  {
+    "id": "w60",
+    "text": "puxa",
+    "start": 22.32,
+    "end": 22.64
+  },
+  {
+    "id": "w61",
+    "text": "a",
+    "start": 22.64,
+    "end": 22.72
+  },
+  {
+    "id": "w62",
+    "text": "água",
+    "start": 22.72,
+    "end": 23.04
+  },
+  {
+    "id": "w63",
+    "text": "suja",
+    "start": 23.04,
+    "end": 23.52
+  },
+  {
+    "id": "w64",
+    "text": "de",
+    "start": 23.52,
+    "end": 23.6
+  },
+  {
+    "id": "w65",
+    "text": "volta,",
+    "start": 23.6,
+    "end": 24.08
+  },
+  {
+    "id": "w66",
+    "text": "direto",
+    "start": 24.08,
+    "end": 24.48
+  },
+  {
+    "id": "w67",
+    "text": "para",
+    "start": 24.48,
+    "end": 24.64
+  },
+  {
+    "id": "w68",
+    "text": "o",
+    "start": 24.64,
+    "end": 24.72
+  },
+  {
+    "id": "w69",
+    "text": "tanque",
+    "start": 24.72,
+    "end": 25.04
+  },
+  {
+    "id": "w70",
+    "text": "separado.",
+    "start": 25.04,
+    "end": 25.76
+  },
+  {
+    "id": "w71",
+    "text": "Olha",
+    "start": 25.76,
+    "end": 26.08
+  },
+  {
+    "id": "w72",
+    "text": "a",
+    "start": 26.08,
+    "end": 26.24
+  },
+  {
+    "id": "w73",
+    "text": "cor",
+    "start": 26.24,
+    "end": 26.56
+  },
+  {
+    "id": "w74",
+    "text": "dessa",
+    "start": 26.56,
+    "end": 26.88
+  },
+  {
+    "id": "w75",
+    "text": "água!",
+    "start": 26.88,
+    "end": 27.36
+  },
+  {
+    "id": "w76",
+    "text": "Mas",
+    "start": 27.36,
+    "end": 27.68
+  },
+  {
+    "id": "w77",
+    "text": "molhar",
+    "start": 27.68,
+    "end": 28.16
+  },
+  {
+    "id": "w78",
+    "text": "o",
+    "start": 28.16,
+    "end": 28.24
+  },
+  {
+    "id": "w79",
+    "text": "sofá",
+    "start": 28.24,
+    "end": 28.64
+  },
+  {
+    "id": "w80",
+    "text": "não",
+    "start": 28.64,
+    "end": 28.8
+  },
+  {
+    "id": "w81",
+    "text": "dá",
+    "start": 28.8,
+    "end": 29.04
+  },
+  {
+    "id": "w82",
+    "text": "mofo?",
+    "start": 29.04,
+    "end": 29.6
+  },
+  {
+    "id": "w83",
+    "text": "Não!",
+    "start": 29.6,
+    "end": 30
+  },
+  {
+    "id": "w84",
+    "text": "Como",
+    "start": 30,
+    "end": 30.16
+  },
+  {
+    "id": "w85",
+    "text": "a",
+    "start": 30.16,
+    "end": 30.24
+  },
+  {
+    "id": "w86",
+    "text": "sucção",
+    "start": 30.32,
+    "end": 30.88
+  },
+  {
+    "id": "w87",
+    "text": "puxa",
+    "start": 30.88,
+    "end": 31.2
+  },
+  {
+    "id": "w88",
+    "text": "a",
+    "start": 31.2,
+    "end": 31.28
+  },
+  {
+    "id": "w89",
+    "text": "água",
+    "start": 31.28,
+    "end": 31.6
+  },
+  {
+    "id": "w90",
+    "text": "de",
+    "start": 31.6,
+    "end": 31.68
+  },
+  {
+    "id": "w91",
+    "text": "volta,",
+    "start": 31.68,
+    "end": 32.08
+  },
+  {
+    "id": "w92",
+    "text": "o",
+    "start": 32.08,
+    "end": 32.16
+  },
+  {
+    "id": "w93",
+    "text": "tecido",
+    "start": 32.16,
+    "end": 32.64
+  },
+  {
+    "id": "w94",
+    "text": "fica",
+    "start": 32.64,
+    "end": 32.88
+  },
+  {
+    "id": "w95",
+    "text": "só",
+    "start": 32.88,
+    "end": 33.04
+  },
+  {
+    "id": "w96",
+    "text": "úmido.",
+    "start": 33.04,
+    "end": 33.6
+  },
+  {
+    "id": "w97",
+    "text": "O",
+    "start": 33.6,
+    "end": 33.76
+  },
+  {
+    "id": "w98",
+    "text": "erro",
+    "start": 33.76,
+    "end": 34.08
+  },
+  {
+    "id": "w99",
+    "text": "é",
+    "start": 34.08,
+    "end": 34.32
+  },
+  {
+    "id": "w100",
+    "text": "esfregar",
+    "start": 34.32,
+    "end": 34.8
+  },
+  {
+    "id": "w101",
+    "text": "com",
+    "start": 34.8,
+    "end": 35.04
+  },
+  {
+    "id": "w102",
+    "text": "pano",
+    "start": 35.04,
+    "end": 35.36
+  },
+  {
+    "id": "w103",
+    "text": "e",
+    "start": 35.36,
+    "end": 35.44
+  },
+  {
+    "id": "w104",
+    "text": "balde.",
+    "start": 35.44,
+    "end": 36
+  },
+  {
+    "id": "w105",
+    "text": "A",
+    "start": 36,
+    "end": 36.08
+  },
+  {
+    "id": "w106",
+    "text": "água",
+    "start": 36.08,
+    "end": 36.4
+  },
+  {
+    "id": "w107",
+    "text": "suja",
+    "start": 36.4,
+    "end": 36.88
+  },
+  {
+    "id": "w108",
+    "text": "desce",
+    "start": 36.88,
+    "end": 37.2
+  },
+  {
+    "id": "w109",
+    "text": "para",
+    "start": 37.2,
+    "end": 37.28
+  },
+  {
+    "id": "w110",
+    "text": "a",
+    "start": 37.28,
+    "end": 37.44
+  },
+  {
+    "id": "w111",
+    "text": "espuma",
+    "start": 37.44,
+    "end": 37.92
+  },
+  {
+    "id": "w112",
+    "text": "e",
+    "start": 37.92,
+    "end": 38.08
+  },
+  {
+    "id": "w113",
+    "text": "fica",
+    "start": 38.08,
+    "end": 38.48
+  },
+  {
+    "id": "w114",
+    "text": "lá.",
+    "start": 38.48,
+    "end": 38.8
+  },
+  {
+    "id": "w115",
+    "text": "Só",
+    "start": 38.8,
+    "end": 39.12
+  },
+  {
+    "id": "w116",
+    "text": "um",
+    "start": 39.12,
+    "end": 39.2
+  },
+  {
+    "id": "w117",
+    "text": "detalhe.",
+    "start": 39.2,
+    "end": 39.68
+  },
+  {
+    "id": "w118",
+    "text": "No",
+    "start": 39.84,
+    "end": 40
+  },
+  {
+    "id": "w119",
+    "text": "final,",
+    "start": 40,
+    "end": 40.4
+  },
+  {
+    "id": "w120",
+    "text": "passa",
+    "start": 40.4,
+    "end": 40.8
+  },
+  {
+    "id": "w121",
+    "text": "devagar",
+    "start": 40.8,
+    "end": 41.52
+  },
+  {
+    "id": "w122",
+    "text": "só",
+    "start": 41.52,
+    "end": 41.68
+  },
+  {
+    "id": "w123",
+    "text": "com",
+    "start": 41.68,
+    "end": 41.84
+  },
+  {
+    "id": "w124",
+    "text": "a",
+    "start": 41.84,
+    "end": 41.92
+  },
+  {
+    "id": "w125",
+    "text": "sucção.",
+    "start": 41.92,
+    "end": 42.64
+  },
+  {
+    "id": "w126",
+    "text": "Essa",
+    "start": 42.64,
+    "end": 42.88
+  },
+  {
+    "id": "w127",
+    "text": "é",
+    "start": 42.88,
+    "end": 42.96
+  },
+  {
+    "id": "w128",
+    "text": "a",
+    "start": 42.96,
+    "end": 43.12
+  },
+  {
+    "id": "w129",
+    "text": "Spot",
+    "start": 43.12,
+    "end": 43.52
+  },
+  {
+    "id": "w130",
+    "text": "Cleaner",
+    "start": 43.52,
+    "end": 44
+  },
+  {
+    "id": "w131",
+    "text": "W3",
+    "start": 44,
+    "end": 44.4
+  },
+  {
+    "id": "w132",
+    "text": "da",
+    "start": 44.56,
+    "end": 44.72
+  },
+  {
+    "id": "w133",
+    "text": "VAP,",
+    "start": 44.72,
+    "end": 45.2
+  },
+  {
+    "id": "w134",
+    "text": "mais",
+    "start": 45.36,
+    "end": 45.52
+  },
+  {
+    "id": "w135",
+    "text": "de",
+    "start": 45.52,
+    "end": 45.68
+  },
+  {
+    "id": "w136",
+    "text": "5",
+    "start": 45.68,
+    "end": 46
+  },
+  {
+    "id": "w137",
+    "text": "mil",
+    "start": 46,
+    "end": 46.16
+  },
+  {
+    "id": "w138",
+    "text": "vendidas",
+    "start": 46.24,
+    "end": 46.72
+  },
+  {
+    "id": "w139",
+    "text": "em",
+    "start": 46.72,
+    "end": 46.88
+  },
+  {
+    "id": "w140",
+    "text": "30",
+    "start": 46.88,
+    "end": 47.2
+  },
+  {
+    "id": "w141",
+    "text": "dias.",
+    "start": 47.2,
+    "end": 47.68
+  },
+  {
+    "id": "w142",
+    "text": "Enche",
+    "start": 47.68,
+    "end": 48.16
+  },
+  {
+    "id": "w143",
+    "text": "o",
+    "start": 48.16,
+    "end": 48.24
+  },
+  {
+    "id": "w144",
+    "text": "tanque,",
+    "start": 48.24,
+    "end": 48.64
+  },
+  {
+    "id": "w145",
+    "text": "borrifa,",
+    "start": 48.64,
+    "end": 49.44
+  },
+  {
+    "id": "w146",
+    "text": "esfrega",
+    "start": 49.44,
+    "end": 50.08
+  },
+  {
+    "id": "w147",
+    "text": "e",
+    "start": 50.08,
+    "end": 50.24
+  },
+  {
+    "id": "w148",
+    "text": "puxa.",
+    "start": 50.24,
+    "end": 50.72
+  },
+  {
+    "id": "w149",
+    "text": "E",
+    "start": 50.72,
+    "end": 50.88
+  },
+  {
+    "id": "w150",
+    "text": "depois",
+    "start": 50.88,
+    "end": 51.12
+  },
+  {
+    "id": "w151",
+    "text": "o",
+    "start": 51.12,
+    "end": 51.28
+  },
+  {
+    "id": "w152",
+    "text": "bico",
+    "start": 51.28,
+    "end": 51.68
+  },
+  {
+    "id": "w153",
+    "text": "se",
+    "start": 51.68,
+    "end": 51.76
+  },
+  {
+    "id": "w154",
+    "text": "limpa",
+    "start": 51.76,
+    "end": 52.16
+  },
+  {
+    "id": "w155",
+    "text": "sozinho.",
+    "start": 52.16,
+    "end": 52.64
+  },
+  {
+    "id": "w156",
+    "text": "Tá",
+    "start": 52.64,
+    "end": 52.88
+  },
+  {
+    "id": "w157",
+    "text": "com",
+    "start": 52.88,
+    "end": 53.04
+  },
+  {
+    "id": "w158",
+    "text": "um",
+    "start": 53.04,
+    "end": 53.12
+  },
+  {
+    "id": "w159",
+    "text": "preço",
+    "start": 53.12,
+    "end": 53.36
+  },
+  {
+    "id": "w160",
+    "text": "bom.",
+    "start": 53.36,
+    "end": 53.6
+  },
+  {
+    "id": "w161",
+    "text": "Toca",
+    "start": 53.6,
+    "end": 53.84
+  },
+  {
+    "id": "w162",
+    "text": "em",
+    "start": 53.92,
+    "end": 54
+  },
+  {
+    "id": "w163",
+    "text": "extrator",
+    "start": 54.16,
+    "end": 54.56
+  },
+  {
+    "id": "w164",
+    "text": "a",
+    "start": 54.64,
+    "end": 54.72
+  },
+  {
+    "id": "w165",
+    "text": "VAP",
+    "start": 54.72,
+    "end": 55.04
+  },
+  {
+    "id": "w166",
+    "text": "aqui",
+    "start": 55.12,
+    "end": 55.28
+  },
+  {
+    "id": "w167",
+    "text": "embaixo.",
+    "start": 55.28,
+    "end": 55.68
+  },
+  {
+    "id": "w168",
+    "text": "E",
+    "start": 55.68,
+    "end": 55.84
+  },
+  {
+    "id": "w169",
+    "text": "aí,",
+    "start": 55.84,
+    "end": 56.16
+  },
+  {
+    "id": "w170",
+    "text": "qual",
+    "start": 56.16,
+    "end": 56.32
+  },
+  {
+    "id": "w171",
+    "text": "sofá",
+    "start": 56.48,
+    "end": 56.88
+  },
+  {
+    "id": "w172",
+    "text": "você",
+    "start": 56.88,
+    "end": 57.12
+  },
+  {
+    "id": "w173",
+    "text": "limparia",
+    "start": 57.12,
+    "end": 57.68
+  },
+  {
+    "id": "w174",
+    "text": "primeiro?",
+    "start": 57.68,
+    "end": 58
+  }
+]

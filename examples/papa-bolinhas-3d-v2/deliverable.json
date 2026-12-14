@@ -1,0 +1,77 @@
+{
+  "slug": "papa-bolinhas-3d-v2",
+  "createdAt": "2026-12-14",
+  "format": "3d-explainer",
+  "productName": "Papa Bolinhas Eletrico Tira Pelos de Roupas Removedor Aparador Sem Fio Recarregável",
+  "searchTerm": "papa bolinhas elétrico",
+  "searchTermEvidence": {
+    "verified": false,
+    "notes": "Mesmo termo do papa-bolinhas-v1: vem dos títulos reais do produto (TikTok Shop BR via TokDataPRO, Shopee, Amazon BR). Não confirmado no Creator Search Insights (precisa de sessão logada): conferir no app antes de postar.",
+    "urls": [
+      "https://tokdatapro.com/blog/melhores-produtos-de-beleza-skincare-em-alta-no-tiktok-shop-novembro-2026",
+      "https://shopee.com.br/Papa-Bolinhas-Eletrico-Tira-Pelos-de-Roupas-Removedor-Aparador-Sem-Fio-Recarreg%C3%A1vel-MARISA-i.400311012.23193587807",
+      "https://www.amazon.com.br/dp/B0HFSRJBRR"
+    ]
+  },
+  "caption": "Agora eu sei por que a blusa faz bolinha 🤯 #tiktokshopbrasil #achadinhos #cuidadoscomroupas #papabolinhas #dicasdecasa",
+  "cartCta": "PAPA BOLINHAS AQUI",
+  "spokenCta": "tá baratinho: toca em papa bolinhas aqui embaixo",
+  "commentQuestion": "E comenta aí: qual roupa sua tá precisando disso?",
+  "socialProofText": "+30 mil vendidos",
+  "productRevealPct": 0.729,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "hookHowItWorks2s": "0–2,1 s: close 3D macro do tecido cheio de bolinhas + título 'como funciona o papa bolinhas?' + ding",
+    "crossSectionMechanism": "6,6–9,4 s fibras se enroscando em corte; 15,5–20,6 s corte do cabeçote: bolinha entra no furo, lâmina corta, fiapo voa pro compartimento; 23,6–28,1 s corte mostrando a lâmina atrás da tela",
+    "mythBusting": "20,7–28,1 s 'ele estraga o tecido? Não!'",
+    "wrongWayCompared": "28,1–34,2 s dedos puxando a bolinha / corte vermelho com mais fibra solta",
+    "realProductCutoutLate": "39,85 s (73%): foto REAL do anúncio (Amazon BR, g3.jpg) recortada com OpenCV GrabCut, espelhada, sem texto",
+    "noAiImageVideo": "3D 100% geometria procedural no Blender 4.5 (scripts em blender/); produto = foto real recortada; voz ElevenLabs TTS",
+    "sfxLayerStandard": "SFX v2 via sfx-place.py: 28 efeitos colocados no frame exato; 34 candidatos descartados por regras de espaçamento/densidade"
+  },
+  "sfxProfile": "padrao-v2",
+  "script": "Como funciona o papa bolinhas? Sabe essas bolinhas da sua blusa? Com o atrito, as fibrinhas soltas do tecido se enroscam e viram uma bolinha presa na roupa. O papa bolinhas tem uma telinha cheia de furinhos e, embaixo dela, uma lâmina girando muito rápido. A bolinha entra no furinho, a lâmina corta, e o fiapo vai direto pro compartimento. Aí vem a pergunta: ele estraga o tecido? Não! A lâmina fica atrás da tela, então só alcança o que tá pra fora. Bem diferente de puxar com a mão ou passar gilete. Aí você arranca mais fibra, e a bolinha volta pior. Só um detalhe: estica a roupa, passa de leve, e esvazia o compartimento quando encher. Esse aqui é sem fio e recarrega no USB. Liga, passa, e a blusa volta lisinha. Mais de trinta mil vendidos, e tá baratinho: toca em papa bolinhas aqui embaixo. E comenta aí: qual roupa sua tá precisando disso?",
+  "research": {
+    "whyProduct": "TikTok Shop BR: 30.790 vendidos, 6.340 nos últimos 7 dias, ~10 criadores, ticket R$ 18,38 (pesquisa do papa-bolinhas-v1).",
+    "priceRange": "R$ 18,38 (TikTok Shop) · R$ 18,99–21,88 (Shopee)"
+  },
+  "audio": {
+    "voice": "ElevenLabs Keren 33B4UnXyTNbgLmdEDh5P, eleven_v4, atempo 1.05",
+    "music": "music/lofi-bed-v1.mp3 (loop, ~-24 dB sob a voz)",
+    "finalLufs": -14,
+    "sfx": "tools/sfx-place.py (timeline.json, frame exato, ducking), plan em audio/mix/plan.json; hook e reveal compensados para -10 dB sob a voz",
+    "credits": "sem arquivo CC BY (whir-sewing-machine não usado); Mixkit + Freesound CC0"
+  },
+  "render": {
+    "engine": "Blender 4.5.17 LTS, Cycles CPU, 4 amostras + OpenImageDenoise, 720x1280, 30 fps (passo 1) em todas as cenas; upscale lanczos+unsharp para 1080x1920",
+    "time": "~2h40 de render (05:41–07:59, com 3 OOM e re-render por frame da cena s13)"
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "/workspace/tiktok-shop-videos/papa-bolinhas-3d-v2/qa/audio/report.json"
+}

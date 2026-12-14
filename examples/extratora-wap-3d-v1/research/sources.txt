@@ -1,0 +1,17 @@
+Produto escolhido (14/12/2026 09:50 BRT): Extratora de Sujeira Portátil WAP Spot Cleaner W3
+Nome exato no TikTok Shop BR (listing #15 TokConnect): "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa"
+  https://www.tiktok.com/view/product/1738127407141979691
+  TokConnect (Creator Search Insights / Shop Analytics, atualizado 09/12/2026; janela 08/11–07/12/2026):
+  rank 15 no TikTok Shop BR por receita; receita est. R$ 2,80 mi; 5.781 unidades em 30 dias; crescimento +28,6% vs 30 dias anteriores;
+  1.149 criadores vendendo; comissão aberta 2%; preço médio R$ 484,35; lançado 24/10/2026.
+  Segundo listing do mesmo produto (#38): "Extratora E Higienizadora Portátil Spot Cleaner W3 Wap", 3.936 unidades/30 dias, R$ 1,68 mi, preço médio R$ 426,83
+  https://www.tiktok.com/view/product/1731466164006782523
+  => ~9,7 mil unidades em 30 dias somando os dois listings no TikTok Shop BR.
+  Fonte: https://tokconnect.com/trends/products/best-sellers-brazil/ e https://tokconnect.com/data/shop-best-markets/BR.csv
+Mercado Livre (catálogo MLB26797982 / MLB26797988): "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza" — R$ 529 (127V) / R$ 539,90 (220V) segundo busca web; página ML respondeu com verificação anti-bot (contagem de vendidos do ML não verificada).
+Loja oficial WAP (API VTEX pública): "Extratora de Sujeiras Portátil WAP Spot Cleaner W3", refs FW009468 (127V) / FW009469 (220V), R$ 899,90 (preço de tabela)
+  https://loja.wap.ind.br/extratora-de-sujeiras-portatil-wap-spot-cleaner-w3/p  (JSON salvo em research/wap-vtex-api.json)
+Specs usadas no roteiro (site oficial): 3 em 1 (borrifa, esfrega, extrai), 1450 W, bico de autolimpeza, tanques de água limpa e suja separados.
+Fotos reais: imagens oficiais do produto (PNG com fundo transparente) da loja WAP — photos/prod/w3_01.png, w3_07.png, w3_10.png, w3_13.png (sem texto/selo). Nenhuma imagem gerada por IA.
+Prova social no vídeo: "+5 mil vendidos" (listing principal, 5.781 un. em 30 dias, estimativa TokConnect).
+Por que: top 15 do TikTok Shop BR, crescendo, mecanismo invisível (borrifa → esfrega → vácuo puxa a água suja das fibras para o tanque) perfeito para corte transversal satisfatório; mito forte ("molhar o sofá dá mofo?"); jeito errado claro (pano e balde empurram a sujeira para a espuma).

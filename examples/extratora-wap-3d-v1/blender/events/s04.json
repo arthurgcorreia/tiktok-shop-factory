@@ -1,0 +1,44 @@
+[
+ {
+  "type": "stroke",
+  "t": 8.25,
+  "label": "pano esfrega",
+  "shot": "s04"
+ },
+ {
+  "type": "stroke",
+  "t": 8.55,
+  "label": "pano esfrega",
+  "shot": "s04"
+ },
+ {
+  "type": "stroke",
+  "t": 8.85,
+  "label": "pano esfrega",
+  "shot": "s04"
+ },
+ {
+  "type": "stroke",
+  "t": 9.15,
+  "label": "pano esfrega",
+  "shot": "s04"
+ },
+ {
+  "type": "stroke",
+  "t": 9.45,
+  "label": "pano esfrega",
+  "shot": "s04"
+ },
+ {
+  "type": "grow",
+  "t": 7.95,
+  "label": "mancha espalha",
+  "shot": "s04"
+ },
+ {
+  "type": "zoom_in",
+  "t": 7.95,
+  "label": "câmera desce",
+  "shot": "s04"
+ }
+]

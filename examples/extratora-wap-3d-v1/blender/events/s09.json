@@ -1,0 +1,26 @@
+[
+ {
+  "type": "rotate",
+  "t": 18.95,
+  "label": "hélice acelera",
+  "shot": "s09"
+ },
+ {
+  "type": "appear",
+  "t": 19.883,
+  "label": "seta de ar",
+  "shot": "s09"
+ },
+ {
+  "type": "grow",
+  "t": 21.517,
+  "label": "brilho do vácuo",
+  "shot": "s09"
+ },
+ {
+  "type": "zoom_in",
+  "t": 18.95,
+  "label": "aproxima do motor",
+  "shot": "s09"
+ }
+]

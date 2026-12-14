@@ -1,0 +1,20 @@
+[
+ {
+  "type": "grow",
+  "t": 25.9,
+  "label": "água suja sobe no tanque",
+  "shot": "s11"
+ },
+ {
+  "type": "appear",
+  "t": 25.933,
+  "label": "bolhas",
+  "shot": "s11"
+ },
+ {
+  "type": "zoom_in",
+  "t": 25.9,
+  "label": "close do tanque",
+  "shot": "s11"
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "type": "loop",
+  "t": 36.183,
+  "label": "água suja descendo",
+  "shot": "s15",
+  "dur": 2.4
+ },
+ {
+  "type": "grow",
+  "t": 36.883,
+  "label": "poça cresce",
+  "shot": "s15"
+ },
+ {
+  "type": "impact",
+  "t": 37.617,
+  "label": "alerta vermelho",
+  "shot": "s15"
+ },
+ {
+  "type": "zoom_in",
+  "t": 36.15,
+  "label": "desce com a água",
+  "shot": "s15"
+ }
+]

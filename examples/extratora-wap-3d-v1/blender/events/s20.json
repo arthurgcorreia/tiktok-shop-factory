@@ -1,0 +1,27 @@
+[
+ {
+  "type": "rotate",
+  "t": 50.9,
+  "label": "bico gira",
+  "shot": "s20"
+ },
+ {
+  "type": "loop",
+  "t": 51.067,
+  "label": "água limpa passa no bico",
+  "shot": "s20",
+  "dur": 1.6
+ },
+ {
+  "type": "particles",
+  "t": 51.867,
+  "label": "brilho de limpo",
+  "shot": "s20"
+ },
+ {
+  "type": "zoom_in",
+  "t": 50.9,
+  "label": "close no bico",
+  "shot": "s20"
+ }
+]

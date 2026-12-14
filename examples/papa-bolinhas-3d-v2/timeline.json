@@ -1,0 +1,146 @@
+{
+ "fps": 30,
+ "voOffset": 0.1,
+ "duration": 54.7,
+ "cuts": [
+  2.15,
+  4.15,
+  6.55,
+  9.45,
+  12.4,
+  15.5,
+  18.15,
+  20.65,
+  23.6,
+  28.1,
+  31.05,
+  34.25,
+  37.5,
+  39.85,
+  42.9,
+  45.85,
+  48.4,
+  51.2
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.15,
+   "frames": 65,
+   "desc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'"
+  },
+  {
+   "id": "s02",
+   "start": 2.15,
+   "end": 4.15,
+   "frames": 60,
+   "desc": "blusa 3D cheia de bolinhas"
+  },
+  {
+   "id": "s03",
+   "start": 4.15,
+   "end": 6.55,
+   "frames": 72,
+   "desc": "atrito: manga esfregando, fibrinhas soltando"
+  },
+  {
+   "id": "s04",
+   "start": 6.55,
+   "end": 9.45,
+   "frames": 87,
+   "desc": "corte transversal: fibras se enroscam e viram bolinha"
+  },
+  {
+   "id": "s05",
+   "start": 9.45,
+   "end": 12.4,
+   "frames": 88,
+   "desc": "o aparelho: telinha cheia de furinhos"
+  },
+  {
+   "id": "s06",
+   "start": 12.4,
+   "end": 15.5,
+   "frames": 93,
+   "desc": "tela sai: lâmina girando embaixo"
+  },
+  {
+   "id": "s07",
+   "start": 15.5,
+   "end": 20.65,
+   "frames": 155,
+   "desc": "corte: bolinha entra no furo, lâmina corta; (18,15 corte de câmera) fiapo voa pro compartimento"
+  },
+  {
+   "id": "s09",
+   "start": 20.65,
+   "end": 23.6,
+   "frames": 88,
+   "desc": "mito: 'ele estraga o tecido?'"
+  },
+  {
+   "id": "s10",
+   "start": 23.6,
+   "end": 28.1,
+   "frames": 135,
+   "desc": "mito desmentido em corte: lâmina atrás da tela, só pega o que tá pra fora"
+  },
+  {
+   "id": "s11",
+   "start": 28.1,
+   "end": 31.05,
+   "frames": 89,
+   "desc": "jeito errado: puxar com os dedos"
+  },
+  {
+   "id": "s12",
+   "start": 31.05,
+   "end": 34.25,
+   "frames": 96,
+   "desc": "jeito errado em corte: arranca fibra, bolinha volta pior"
+  },
+  {
+   "id": "s13",
+   "start": 34.25,
+   "end": 37.5,
+   "frames": 97,
+   "desc": "dica: tecido esticado, passar de leve"
+  },
+  {
+   "id": "s14",
+   "start": 37.5,
+   "end": 39.85,
+   "frames": 71,
+   "desc": "dica: esvaziar o compartimento"
+  },
+  {
+   "id": "s15",
+   "start": 39.85,
+   "end": 42.9,
+   "frames": 91,
+   "desc": "PRODUTO REAL (recorte) entra aos 73%"
+  },
+  {
+   "id": "s16",
+   "start": 42.9,
+   "end": 45.85,
+   "frames": 89,
+   "desc": "como usar: liga, passa, blusa lisinha"
+  },
+  {
+   "id": "s17",
+   "start": 45.85,
+   "end": 48.4,
+   "frames": 76,
+   "desc": "prova social: +30 mil vendidos"
+  },
+  {
+   "id": "s18",
+   "start": 48.4,
+   "end": 54.7,
+   "frames": 189,
+   "desc": "CTA: produto real + seta + PAPA BOLINHAS AQUI + pergunta"
+  }
+ ]
+}

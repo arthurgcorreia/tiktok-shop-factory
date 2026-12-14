@@ -1,0 +1,33 @@
+[
+ {
+  "type": "slide_in",
+  "t": 22.4,
+  "label": "bico desce",
+  "shot": "s10"
+ },
+ {
+  "type": "impact",
+  "t": 22.667,
+  "label": "bico encosta",
+  "shot": "s10"
+ },
+ {
+  "type": "loop",
+  "t": 22.467,
+  "label": "água suja subindo",
+  "shot": "s10",
+  "dur": 3.0
+ },
+ {
+  "type": "particles",
+  "t": 22.467,
+  "label": "sucção começa",
+  "shot": "s10"
+ },
+ {
+  "type": "zoom_in",
+  "t": 22.4,
+  "label": "câmera no bico",
+  "shot": "s10"
+ }
+]

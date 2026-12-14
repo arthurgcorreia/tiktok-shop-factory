@@ -1,0 +1,33 @@
+[
+ {
+  "type": "particles",
+  "t": 12.583,
+  "label": "jato de água sai",
+  "shot": "s06"
+ },
+ {
+  "type": "loop",
+  "t": 12.583,
+  "label": "água escorrendo",
+  "shot": "s06",
+  "dur": 2.0
+ },
+ {
+  "type": "zoom_in",
+  "t": 11.55,
+  "label": "abre no bico",
+  "shot": "s06"
+ },
+ {
+  "type": "cut",
+  "t": 13.083,
+  "label": "corte: água no fundo",
+  "shot": "s06"
+ },
+ {
+  "type": "zoom_in",
+  "t": 13.083,
+  "label": "aproxima da espuma",
+  "shot": "s06"
+ }
+]

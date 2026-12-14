@@ -1,0 +1,14 @@
+[
+ {
+  "type": "appear",
+  "t": 2.9,
+  "label": "mancha aparece",
+  "shot": "s02"
+ },
+ {
+  "type": "zoom_in",
+  "t": 2.8,
+  "label": "zoom no assento",
+  "shot": "s02"
+ }
+]

@@ -1,0 +1,914 @@
+[
+  {
+    "id": "w0",
+    "text": "Como",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "funciona",
+    "start": 0.32,
+    "end": 0.8
+  },
+  {
+    "id": "w2",
+    "text": "o",
+    "start": 0.8,
+    "end": 0.88
+  },
+  {
+    "id": "w3",
+    "text": "papabolinhas?",
+    "start": 0.88,
+    "end": 2.08
+  },
+  {
+    "id": "w4",
+    "text": "Sabe",
+    "start": 2.08,
+    "end": 2.48
+  },
+  {
+    "id": "w5",
+    "text": "essas",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "id": "w6",
+    "text": "bolinhas",
+    "start": 2.72,
+    "end": 3.12
+  },
+  {
+    "id": "w7",
+    "text": "da",
+    "start": 3.12,
+    "end": 3.28
+  },
+  {
+    "id": "w8",
+    "text": "sua",
+    "start": 3.28,
+    "end": 3.44
+  },
+  {
+    "id": "w9",
+    "text": "blusa?",
+    "start": 3.44,
+    "end": 3.92
+  },
+  {
+    "id": "w10",
+    "text": "Com",
+    "start": 4.08,
+    "end": 4.24
+  },
+  {
+    "id": "w11",
+    "text": "o",
+    "start": 4.24,
+    "end": 4.4
+  },
+  {
+    "id": "w12",
+    "text": "atrito,",
+    "start": 4.4,
+    "end": 5.04
+  },
+  {
+    "id": "w13",
+    "text": "as",
+    "start": 5.04,
+    "end": 5.2
+  },
+  {
+    "id": "w14",
+    "text": "fibrinhas",
+    "start": 5.2,
+    "end": 5.68
+  },
+  {
+    "id": "w15",
+    "text": "soltas",
+    "start": 5.68,
+    "end": 6.08
+  },
+  {
+    "id": "w16",
+    "text": "do",
+    "start": 6.08,
+    "end": 6.24
+  },
+  {
+    "id": "w17",
+    "text": "tecido",
+    "start": 6.24,
+    "end": 6.56
+  },
+  {
+    "id": "w18",
+    "text": "se",
+    "start": 6.56,
+    "end": 6.72
+  },
+  {
+    "id": "w19",
+    "text": "enroscam",
+    "start": 6.72,
+    "end": 7.36
+  },
+  {
+    "id": "w20",
+    "text": "e",
+    "start": 7.36,
+    "end": 7.44
+  },
+  {
+    "id": "w21",
+    "text": "viram",
+    "start": 7.44,
+    "end": 7.84
+  },
+  {
+    "id": "w22",
+    "text": "uma",
+    "start": 7.84,
+    "end": 8
+  },
+  {
+    "id": "w23",
+    "text": "bolinha",
+    "start": 8,
+    "end": 8.4
+  },
+  {
+    "id": "w24",
+    "text": "presa",
+    "start": 8.4,
+    "end": 8.72
+  },
+  {
+    "id": "w25",
+    "text": "na",
+    "start": 8.72,
+    "end": 8.88
+  },
+  {
+    "id": "w26",
+    "text": "roupa.",
+    "start": 8.88,
+    "end": 9.36
+  },
+  {
+    "id": "w27",
+    "text": "O",
+    "start": 9.36,
+    "end": 9.52
+  },
+  {
+    "id": "w28",
+    "text": "papabolinhas",
+    "start": 9.52,
+    "end": 10.48
+  },
+  {
+    "id": "w29",
+    "text": "tem",
+    "start": 10.48,
+    "end": 10.64
+  },
+  {
+    "id": "w30",
+    "text": "uma",
+    "start": 10.64,
+    "end": 10.8
+  },
+  {
+    "id": "w31",
+    "text": "telinha",
+    "start": 10.8,
+    "end": 11.28
+  },
+  {
+    "id": "w32",
+    "text": "cheia",
+    "start": 11.28,
+    "end": 11.6
+  },
+  {
+    "id": "w33",
+    "text": "de",
+    "start": 11.6,
+    "end": 11.68
+  },
+  {
+    "id": "w34",
+    "text": "furinhos",
+    "start": 11.68,
+    "end": 12.24
+  },
+  {
+    "id": "w35",
+    "text": "e",
+    "start": 12.32,
+    "end": 12.56
+  },
+  {
+    "id": "w36",
+    "text": "embaixo",
+    "start": 12.56,
+    "end": 12.96
+  },
+  {
+    "id": "w37",
+    "text": "dela",
+    "start": 12.96,
+    "end": 13.2
+  },
+  {
+    "id": "w38",
+    "text": "uma",
+    "start": 13.28,
+    "end": 13.52
+  },
+  {
+    "id": "w39",
+    "text": "lâmina",
+    "start": 13.52,
+    "end": 14
+  },
+  {
+    "id": "w40",
+    "text": "girando",
+    "start": 14,
+    "end": 14.56
+  },
+  {
+    "id": "w41",
+    "text": "muito",
+    "start": 14.56,
+    "end": 14.8
+  },
+  {
+    "id": "w42",
+    "text": "rápido.",
+    "start": 14.8,
+    "end": 15.44
+  },
+  {
+    "id": "w43",
+    "text": "A",
+    "start": 15.44,
+    "end": 15.6
+  },
+  {
+    "id": "w44",
+    "text": "bolinha",
+    "start": 15.6,
+    "end": 16.08
+  },
+  {
+    "id": "w45",
+    "text": "entra",
+    "start": 16.08,
+    "end": 16.4
+  },
+  {
+    "id": "w46",
+    "text": "no",
+    "start": 16.4,
+    "end": 16.56
+  },
+  {
+    "id": "w47",
+    "text": "furinho,",
+    "start": 16.56,
+    "end": 17.12
+  },
+  {
+    "id": "w48",
+    "text": "a",
+    "start": 17.12,
+    "end": 17.2
+  },
+  {
+    "id": "w49",
+    "text": "lâmina",
+    "start": 17.2,
+    "end": 17.68
+  },
+  {
+    "id": "w50",
+    "text": "corta",
+    "start": 17.68,
+    "end": 18
+  },
+  {
+    "id": "w51",
+    "text": "e",
+    "start": 18.08,
+    "end": 18.24
+  },
+  {
+    "id": "w52",
+    "text": "o",
+    "start": 18.24,
+    "end": 18.32
+  },
+  {
+    "id": "w53",
+    "text": "fiapo",
+    "start": 18.32,
+    "end": 18.88
+  },
+  {
+    "id": "w54",
+    "text": "vai",
+    "start": 18.88,
+    "end": 19.12
+  },
+  {
+    "id": "w55",
+    "text": "direto",
+    "start": 19.12,
+    "end": 19.44
+  },
+  {
+    "id": "w56",
+    "text": "pro",
+    "start": 19.44,
+    "end": 19.52
+  },
+  {
+    "id": "w57",
+    "text": "compartimento.",
+    "start": 19.6,
+    "end": 20.56
+  },
+  {
+    "id": "w58",
+    "text": "Aí",
+    "start": 20.56,
+    "end": 20.88
+  },
+  {
+    "id": "w59",
+    "text": "vem",
+    "start": 20.88,
+    "end": 21.12
+  },
+  {
+    "id": "w60",
+    "text": "a",
+    "start": 21.12,
+    "end": 21.2
+  },
+  {
+    "id": "w61",
+    "text": "pergunta,",
+    "start": 21.2,
+    "end": 21.84
+  },
+  {
+    "id": "w62",
+    "text": "ele",
+    "start": 21.84,
+    "end": 22
+  },
+  {
+    "id": "w63",
+    "text": "estraga",
+    "start": 22.08,
+    "end": 22.64
+  },
+  {
+    "id": "w64",
+    "text": "o",
+    "start": 22.64,
+    "end": 22.72
+  },
+  {
+    "id": "w65",
+    "text": "tecido?",
+    "start": 22.72,
+    "end": 23.52
+  },
+  {
+    "id": "w66",
+    "text": "Não!",
+    "start": 23.52,
+    "end": 24.16
+  },
+  {
+    "id": "w67",
+    "text": "A",
+    "start": 24.16,
+    "end": 24.32
+  },
+  {
+    "id": "w68",
+    "text": "lâmina",
+    "start": 24.32,
+    "end": 24.8
+  },
+  {
+    "id": "w69",
+    "text": "fica",
+    "start": 24.8,
+    "end": 25.12
+  },
+  {
+    "id": "w70",
+    "text": "atrás",
+    "start": 25.12,
+    "end": 25.44
+  },
+  {
+    "id": "w71",
+    "text": "da",
+    "start": 25.44,
+    "end": 25.6
+  },
+  {
+    "id": "w72",
+    "text": "tela,",
+    "start": 25.6,
+    "end": 26
+  },
+  {
+    "id": "w73",
+    "text": "então",
+    "start": 26,
+    "end": 26.24
+  },
+  {
+    "id": "w74",
+    "text": "só",
+    "start": 26.24,
+    "end": 26.48
+  },
+  {
+    "id": "w75",
+    "text": "alcança",
+    "start": 26.48,
+    "end": 26.88
+  },
+  {
+    "id": "w76",
+    "text": "o",
+    "start": 26.96,
+    "end": 27.04
+  },
+  {
+    "id": "w77",
+    "text": "que",
+    "start": 27.04,
+    "end": 27.2
+  },
+  {
+    "id": "w78",
+    "text": "tá",
+    "start": 27.2,
+    "end": 27.36
+  },
+  {
+    "id": "w79",
+    "text": "pra",
+    "start": 27.36,
+    "end": 27.52
+  },
+  {
+    "id": "w80",
+    "text": "fora.",
+    "start": 27.52,
+    "end": 28
+  },
+  {
+    "id": "w81",
+    "text": "Bem",
+    "start": 28,
+    "end": 28.24
+  },
+  {
+    "id": "w82",
+    "text": "diferente",
+    "start": 28.24,
+    "end": 28.72
+  },
+  {
+    "id": "w83",
+    "text": "de",
+    "start": 28.72,
+    "end": 28.88
+  },
+  {
+    "id": "w84",
+    "text": "puxar",
+    "start": 28.88,
+    "end": 29.28
+  },
+  {
+    "id": "w85",
+    "text": "com",
+    "start": 29.28,
+    "end": 29.44
+  },
+  {
+    "id": "w86",
+    "text": "a",
+    "start": 29.44,
+    "end": 29.52
+  },
+  {
+    "id": "w87",
+    "text": "mão",
+    "start": 29.52,
+    "end": 29.68
+  },
+  {
+    "id": "w88",
+    "text": "ou",
+    "start": 29.68,
+    "end": 29.92
+  },
+  {
+    "id": "w89",
+    "text": "passar",
+    "start": 29.92,
+    "end": 30.24
+  },
+  {
+    "id": "w90",
+    "text": "gilete.",
+    "start": 30.24,
+    "end": 30.96
+  },
+  {
+    "id": "w91",
+    "text": "Aí",
+    "start": 30.96,
+    "end": 31.2
+  },
+  {
+    "id": "w92",
+    "text": "você",
+    "start": 31.2,
+    "end": 31.44
+  },
+  {
+    "id": "w93",
+    "text": "arranca",
+    "start": 31.44,
+    "end": 32
+  },
+  {
+    "id": "w94",
+    "text": "mais",
+    "start": 32,
+    "end": 32.16
+  },
+  {
+    "id": "w95",
+    "text": "fibra",
+    "start": 32.16,
+    "end": 32.64
+  },
+  {
+    "id": "w96",
+    "text": "e",
+    "start": 32.64,
+    "end": 32.8
+  },
+  {
+    "id": "w97",
+    "text": "a",
+    "start": 32.8,
+    "end": 32.88
+  },
+  {
+    "id": "w98",
+    "text": "bolinha",
+    "start": 32.88,
+    "end": 33.36
+  },
+  {
+    "id": "w99",
+    "text": "volta",
+    "start": 33.36,
+    "end": 33.52
+  },
+  {
+    "id": "w100",
+    "text": "pior.",
+    "start": 33.68,
+    "end": 34.16
+  },
+  {
+    "id": "w101",
+    "text": "Só",
+    "start": 34.16,
+    "end": 34.48
+  },
+  {
+    "id": "w102",
+    "text": "um",
+    "start": 34.48,
+    "end": 34.56
+  },
+  {
+    "id": "w103",
+    "text": "detalhe:",
+    "start": 34.56,
+    "end": 35.28
+  },
+  {
+    "id": "w104",
+    "text": "estica",
+    "start": 35.28,
+    "end": 35.68
+  },
+  {
+    "id": "w105",
+    "text": "a",
+    "start": 35.84,
+    "end": 35.92
+  },
+  {
+    "id": "w106",
+    "text": "roupa,",
+    "start": 35.92,
+    "end": 36.4
+  },
+  {
+    "id": "w107",
+    "text": "passa",
+    "start": 36.4,
+    "end": 36.8
+  },
+  {
+    "id": "w108",
+    "text": "de",
+    "start": 36.8,
+    "end": 36.96
+  },
+  {
+    "id": "w109",
+    "text": "leve",
+    "start": 36.96,
+    "end": 37.36
+  },
+  {
+    "id": "w110",
+    "text": "e",
+    "start": 37.36,
+    "end": 37.6
+  },
+  {
+    "id": "w111",
+    "text": "esvazi",
+    "start": 37.6,
+    "end": 38
+  },
+  {
+    "id": "w112",
+    "text": "o",
+    "start": 38.16,
+    "end": 38.24
+  },
+  {
+    "id": "w113",
+    "text": "compartimento",
+    "start": 38.24,
+    "end": 38.72
+  },
+  {
+    "id": "w114",
+    "text": "quando",
+    "start": 38.72,
+    "end": 39.04
+  },
+  {
+    "id": "w115",
+    "text": "encher.",
+    "start": 39.04,
+    "end": 39.76
+  },
+  {
+    "id": "w116",
+    "text": "Esse",
+    "start": 39.76,
+    "end": 40.08
+  },
+  {
+    "id": "w117",
+    "text": "aqui",
+    "start": 40.08,
+    "end": 40.32
+  },
+  {
+    "id": "w118",
+    "text": "é",
+    "start": 40.32,
+    "end": 40.48
+  },
+  {
+    "id": "w119",
+    "text": "sem",
+    "start": 40.48,
+    "end": 40.72
+  },
+  {
+    "id": "w120",
+    "text": "fio",
+    "start": 40.72,
+    "end": 41.12
+  },
+  {
+    "id": "w121",
+    "text": "e",
+    "start": 41.12,
+    "end": 41.28
+  },
+  {
+    "id": "w122",
+    "text": "recarrega",
+    "start": 41.28,
+    "end": 41.76
+  },
+  {
+    "id": "w123",
+    "text": "no",
+    "start": 41.76,
+    "end": 41.92
+  },
+  {
+    "id": "w124",
+    "text": "USB.",
+    "start": 41.92,
+    "end": 42.8
+  },
+  {
+    "id": "w125",
+    "text": "Liga,",
+    "start": 42.8,
+    "end": 43.44
+  },
+  {
+    "id": "w126",
+    "text": "passa",
+    "start": 43.44,
+    "end": 43.84
+  },
+  {
+    "id": "w127",
+    "text": "e",
+    "start": 43.92,
+    "end": 44.08
+  },
+  {
+    "id": "w128",
+    "text": "a",
+    "start": 44.08,
+    "end": 44.16
+  },
+  {
+    "id": "w129",
+    "text": "blusa",
+    "start": 44.16,
+    "end": 44.56
+  },
+  {
+    "id": "w130",
+    "text": "volta",
+    "start": 44.56,
+    "end": 44.72
+  },
+  {
+    "id": "w131",
+    "text": "lisinha.",
+    "start": 44.88,
+    "end": 45.76
+  },
+  {
+    "id": "w132",
+    "text": "Mais",
+    "start": 45.76,
+    "end": 45.92
+  },
+  {
+    "id": "w133",
+    "text": "de",
+    "start": 45.92,
+    "end": 46.08
+  },
+  {
+    "id": "w134",
+    "text": "30",
+    "start": 46.08,
+    "end": 46.48
+  },
+  {
+    "id": "w135",
+    "text": "mil",
+    "start": 46.48,
+    "end": 46.72
+  },
+  {
+    "id": "w136",
+    "text": "vendidos",
+    "start": 46.72,
+    "end": 47.28
+  },
+  {
+    "id": "w137",
+    "text": "e",
+    "start": 47.36,
+    "end": 47.52
+  },
+  {
+    "id": "w138",
+    "text": "tá",
+    "start": 47.52,
+    "end": 47.68
+  },
+  {
+    "id": "w139",
+    "text": "baratinho.",
+    "start": 47.68,
+    "end": 48.32
+  },
+  {
+    "id": "w140",
+    "text": "Toquem",
+    "start": 48.32,
+    "end": 48.8
+  },
+  {
+    "id": "w141",
+    "text": "papabolinhas",
+    "start": 48.8,
+    "end": 49.6
+  },
+  {
+    "id": "w142",
+    "text": "aqui",
+    "start": 49.6,
+    "end": 49.76
+  },
+  {
+    "id": "w143",
+    "text": "embaixo.",
+    "start": 49.76,
+    "end": 50.24
+  },
+  {
+    "id": "w144",
+    "text": "E",
+    "start": 50.24,
+    "end": 50.4
+  },
+  {
+    "id": "w145",
+    "text": "comenta",
+    "start": 50.4,
+    "end": 50.8
+  },
+  {
+    "id": "w146",
+    "text": "aí",
+    "start": 50.8,
+    "end": 50.96
+  },
+  {
+    "id": "w147",
+    "text": "tylsa",
+    "start": 50.96,
+    "end": 51.92
+  },
+  {
+    "id": "w148",
+    "text": "sua",
+    "start": 51.92,
+    "end": 52.24
+  },
+  {
+    "id": "w149",
+    "text": "tá",
+    "start": 52.24,
+    "end": 52.4
+  },
+  {
+    "id": "w150",
+    "text": "precisando",
+    "start": 52.4,
+    "end": 52.88
+  },
+  {
+    "id": "w151",
+    "text": "disso?",
+    "start": 52.88,
+    "end": 53.28
+  }
+]

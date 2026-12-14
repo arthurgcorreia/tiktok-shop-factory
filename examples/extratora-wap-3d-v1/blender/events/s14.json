@@ -1,0 +1,74 @@
+[
+ {
+  "type": "slide_in",
+  "t": 33.75,
+  "label": "pano sai do balde",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 34.183,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 34.45,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 34.717,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 34.983,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 35.25,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 35.517,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 35.783,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "stroke",
+  "t": 36.05,
+  "label": "esfrega",
+  "shot": "s14"
+ },
+ {
+  "type": "grow",
+  "t": 34.183,
+  "label": "mancha molhada cresce",
+  "shot": "s14"
+ },
+ {
+  "type": "impact",
+  "t": 34.05,
+  "label": "flash vermelho",
+  "shot": "s14"
+ },
+ {
+  "type": "zoom_in",
+  "t": 33.75,
+  "label": "câmera no erro",
+  "shot": "s14"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "type": "appear",
+  "t": 27.667,
+  "label": "esporo de mofo",
+  "shot": "s12"
+ },
+ {
+  "type": "appear",
+  "t": 27.933,
+  "label": "esporo de mofo",
+  "shot": "s12"
+ },
+ {
+  "type": "appear",
+  "t": 28.2,
+  "label": "esporo de mofo",
+  "shot": "s12"
+ },
+ {
+  "type": "appear",
+  "t": 28.467,
+  "label": "esporo de mofo",
+  "shot": "s12"
+ },
+ {
+  "type": "zoom_in",
+  "t": 27.5,
+  "label": "câmera desconfia",
+  "shot": "s12"
+ }
+]

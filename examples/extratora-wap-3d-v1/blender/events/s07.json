@@ -1,0 +1,74 @@
+[
+ {
+  "type": "stroke",
+  "t": 14.967,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 15.233,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 15.5,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 15.767,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 16.033,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 16.3,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 16.567,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 16.833,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 17.1,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "stroke",
+  "t": 17.367,
+  "label": "escova esfrega",
+  "shot": "s07"
+ },
+ {
+  "type": "slide_in",
+  "t": 15.9,
+  "label": "sujeira se solta e sobe",
+  "shot": "s07"
+ },
+ {
+  "type": "zoom_in",
+  "t": 14.7,
+  "label": "câmera escova",
+  "shot": "s07"
+ }
+]

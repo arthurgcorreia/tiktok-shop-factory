@@ -1,0 +1,172 @@
+"""Testes do factory (sem rede, sem gastar API, sem render longo): python -m unittest discover -s tests -v"""
+import json, multiprocessing, os, shutil, subprocess, sys, tempfile, unittest
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, REPO)
+FIX = os.path.join(REPO, "tests", "fixtures", "extratora-wap-3d-v1")
+EX = os.path.join(REPO, "examples", "extratora-wap-3d-v1")
+
+
+def _factory(*args, env=None):
+    e = dict(os.environ, **(env or {}))
+    return subprocess.run([sys.executable, os.path.join(REPO, "factory.py"), *args], capture_output=True, text=True, env=e, encoding="utf-8")
+
+
+def _claimer(qdir, n, out):
+    os.environ["TSF_QUEUE_DIR"] = qdir
+    from tsf import config as C; C.load(reload=True)
+    from tsf import queue as Q
+    got = []
+    for _ in range(n):
+        it = Q.claim(worker="w%d" % os.getpid())
+        if it: got.append(it["id"])
+    out.put(got)
+
+
+class Config(unittest.TestCase):
+    def test_mini_yaml_matches_pyyaml(self):
+        from tsf import config as C
+        txt = open(os.path.join(REPO, "factory.config.yaml"), encoding="utf-8").read()
+        mine = C.mini_yaml(txt)
+        try:
+            import yaml
+        except ImportError:
+            self.skipTest("sem PyYAML")
+        self.assertEqual(mine, yaml.safe_load(txt))
+
+    def test_defaults_will_v4(self):
+        from tsf import config as C
+        cfg = C.load(reload=True)
+        self.assertEqual(cfg["voice"]["voice_id"], "CstacWqMhJQlnfLPxRG4")
+        self.assertEqual(cfg["voice"]["model_id"], "eleven_v4")
+        self.assertIn(cfg["render"]["backend"], ("local-cpu", "local-gpu", "runpod"))
+
+    def test_no_hardcoded_workspace_paths(self):
+        bad = []
+        for d in ("tsf", "lib", "tools", "runpod", "templates", "scripts"):
+            for root, _, files in os.walk(os.path.join(REPO, d)):
+                for f in files:
+                    if f.endswith((".py", ".mjs", ".sh", ".ps1")):
+                        p = os.path.join(root, f); s = open(p, encoding="utf-8", errors="ignore").read()
+                        if "/workspace/" in s and "tests" not in root: bad.append(os.path.relpath(p, REPO))
+        self.assertEqual(bad, [], "caminhos /workspace fixos: %s" % bad)
+
+
+class Contracts(unittest.TestCase):
+    def setUp(self):
+        self.s = json.load(open(os.path.join(FIX, "script.json"), encoding="utf-8"))
+        self.r = json.load(open(os.path.join(FIX, "research.json"), encoding="utf-8"))
+
+    def test_approved_video_passes(self):
+        from tsf import contracts as K
+        errs, _ = K.validate_script(self.s, self.r)
+        self.assertEqual(errs, [])
+        self.assertEqual(K.validate_research(self.r), [])
+
+    def test_rules_enforced(self):
+        from tsf import contracts as K
+        for field, value, frag in (("cartCta", "Extratora wap aqui", "CAIXA ALTA"), ("cartCta", "CARRINHO LARANJA AQUI", "cor"),
+                                   ("caption", "oi #tiktokshop #fyp", "proibida"), ("caption", "oi #tiktokshop #a #b #c #d #e", "1–5"),
+                                   ("spokenCta", "toca no carrinho laranja", "laranja")):
+            s = dict(self.s, **{field: value})
+            errs, _ = K.validate_script(s, self.r)
+            self.assertTrue(any(frag.lower() in e.lower() for e in errs), (field, value, errs))
+
+    def test_no_invented_social_proof(self):
+        from tsf import contracts as K
+        r = dict(self.r, soldCount=None)
+        errs, _ = K.validate_script(self.s, r)
+        self.assertTrue(any("não inventar" in e for e in errs))
+
+
+class Queue(unittest.TestCase):
+    def test_concurrent_claims_never_duplicate(self):
+        tmp = tempfile.mkdtemp()
+        os.environ["TSF_QUEUE_DIR"] = tmp
+        from tsf import config as C; C.load(reload=True)
+        from tsf import queue as Q
+        ids = [Q.add("https://vt.tiktok.com/T%02d/" % i)["id"] for i in range(12)]
+        ctx = multiprocessing.get_context("spawn"); out = ctx.Queue()
+        ps = [ctx.Process(target=_claimer, args=(tmp, 6, out)) for _ in range(3)]
+        for p in ps: p.start()
+        got = [x for _ in ps for x in out.get(timeout=60)]
+        for p in ps: p.join(30)
+        self.assertEqual(sorted(got), sorted(ids)); self.assertEqual(len(set(got)), len(got))
+        Q.finish(ids[0]); Q.finish(ids[1], failed=True, note="teste"); Q.release(ids[2])
+        st = {i["id"]: i["status"] for i in Q.list_items()}
+        self.assertEqual((st[ids[0]], st[ids[1]], st[ids[2]]), ("done", "failed", "pending"))
+        self.assertFalse(os.path.exists(os.path.join(tmp, ".lock")))
+        shutil.rmtree(tmp, ignore_errors=True); os.environ.pop("TSF_QUEUE_DIR")
+
+
+class Pipeline(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp(); self.env = {"TSF_WORK_DIR": os.path.join(self.tmp, "work")}
+
+    def tearDown(self): shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_doctor_runs(self):
+        p = _factory("doctor", "--fast", "--json")
+        rows = json.loads(p.stdout[:p.stdout.rindex("]") + 1])
+        self.assertTrue(any(r["name"] == "ffmpeg" for r in rows))
+
+    def test_dry_run_on_existing_analysis(self):
+        src = "/workspace/ref-3d/ref4" if os.path.isdir("/workspace/ref-3d/ref4") else os.path.join(REPO, "examples", "ref-analyses", "ref4")
+        p = _factory("run", "--from-analysis", src, "--dry-run", env=self.env)
+        self.assertEqual(p.returncode, 0, p.stdout[-3000:] + p.stderr[-2000:])
+        self.assertIn("dry-run completo", p.stdout)
+        slug = [d for d in os.listdir(self.env["TSF_WORK_DIR"]) if not d.startswith("_")][0]
+        root = os.path.join(self.env["TSF_WORK_DIR"], slug)
+        for f in ("analysis/analysis.json", "analysis/metadata.json", "contracts/research.json", "contracts/script.json", "state.json"):
+            self.assertTrue(os.path.isfile(os.path.join(root, f)), f)
+        meta = json.load(open(os.path.join(root, "analysis", "metadata.json"), encoding="utf-8"))
+        self.assertIn("shop_anchor", meta)
+
+    def test_timeline_reproduces_approved_video(self):
+        """Contratos do vídeo aprovado + transcrição real -> timeline/overlay iguais ao feito à mão (regressão da generalização)."""
+        os.environ["TSF_WORK_DIR"] = self.env["TSF_WORK_DIR"]
+        from tsf import config as C; C.load(reload=True)
+        from tsf.util import Project, write_json
+        from tsf import produce, post
+        P = Project("extratora-teste-3d-v1").ensure()
+        for f in ("script.json", "research.json"): shutil.copy2(os.path.join(FIX, f), P.contract(f))
+        shutil.copy2(os.path.join(EX, "audio", "tx", "transcript.json"), P.p("audio", "tx", "transcript.json"))
+        write_json(P.p("audio", "voice.json"), dict(name="Will", voiceId="CstacWqMhJQlnfLPxRG4", model="eleven_v4"))
+        produce.research(P); produce.script(P)
+        produce.blender(P, dry=True)
+        tl = json.load(open(P.p("timeline.json"))); ref = json.load(open(os.path.join(EX, "timeline.json")))
+        self.assertEqual([s["id"] for s in tl["shots"]], [s["id"] for s in ref["shots"]])
+        diffs = [abs(a - b) for a, b in zip(tl["cuts"], ref["cuts"])]
+        self.assertLessEqual(max(diffs), 0.6, diffs)
+        self.assertLessEqual(abs(tl["duration"] - ref["duration"]), 1.5)
+        ov = json.load(open(P.p("overlay.json")))
+        self.assertTrue(0.65 <= ov["productRevealPct"] <= 0.85, ov["productRevealPct"])
+        self.assertEqual(len(ov["pills"]), 39)
+        self.assertTrue(os.path.isfile(P.script_py()))
+        from tsf.config import detect_tool
+        if detect_tool("ffmpeg"):
+            subprocess.run([detect_tool("ffmpeg"), "-v", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", "57", P.p("audio", "vo.wav")], check=True)
+            t = post.make_sfx_timeline(P)
+            self.assertGreaterEqual(len(t["visualEvents"]), 40)
+            gaps = [b["t"] - a["t"] for a, b in zip(t["visualEvents"], t["visualEvents"][1:])]
+            self.assertLessEqual(max(gaps), 3.5)
+        os.environ.pop("TSF_WORK_DIR")
+
+    def test_scene_scaffold_runs_in_blender(self):
+        from tsf import config as C; C.load(reload=True)
+        bl = C.detect_blender()
+        if not bl: self.skipTest("Blender ausente")
+        os.environ["TSF_WORK_DIR"] = self.env["TSF_WORK_DIR"]; C.load(reload=True)
+        from tsf.util import Project, write_json
+        from tsf import produce
+        P = Project("mini-3d-v1").ensure()
+        tl = dict(fps=30, voOffset=0.15, duration=2.0, cuts=[1.0], innerCuts=[], shots=[dict(id="s01", start=0, end=1.0, frames=30, desc="a"), dict(id="s02", start=1.0, end=2.0, frames=30, desc="b")])
+        write_json(P.p("timeline.json"), tl)
+        path, created = produce.scaffold_scenes(P, tl)
+        r = subprocess.run([bl, "-b", "--factory-startup", "-P", path, "--", "s01", "--events-only"], capture_output=True, text=True, timeout=300, env=C.tool_env())
+        self.assertTrue(os.path.isfile(P.p("blender", "events", "s01.json")), r.stdout[-2000:] + r.stderr[-2000:])
+        os.environ.pop("TSF_WORK_DIR")
+
+
+if __name__ == "__main__":
+    unittest.main()

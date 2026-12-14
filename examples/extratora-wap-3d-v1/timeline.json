@@ -1,0 +1,182 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 59.1,
+ "cuts": [
+  2.8,
+  4.2,
+  7.95,
+  9.65,
+  11.55,
+  14.7,
+  17.55,
+  18.95,
+  22.4,
+  25.9,
+  27.5,
+  29.75,
+  33.75,
+  36.15,
+  38.95,
+  42.8,
+  45.45,
+  47.85,
+  50.9,
+  52.8
+ ],
+ "innerCuts": [
+  6.15,
+  31.8,
+  39.95,
+  55.85
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.8,
+   "frames": 84,
+   "desc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'"
+  },
+  {
+   "id": "s02",
+   "start": 2.8,
+   "end": 4.2,
+   "frames": 42,
+   "desc": "sofá 3D manchado, zoom no assento"
+  },
+  {
+   "id": "s03",
+   "start": 4.2,
+   "end": 7.95,
+   "frames": 113,
+   "desc": "corte transversal do assento: tecido + espuma; poeira, suor, gordura aparecem (corte de câmera 6.15)"
+  },
+  {
+   "id": "s04",
+   "start": 7.95,
+   "end": 9.65,
+   "frames": 51,
+   "desc": "pano esfregando espalha a mancha"
+  },
+  {
+   "id": "s05",
+   "start": 9.65,
+   "end": 11.55,
+   "frames": 57,
+   "desc": "a extratora 3D entra girando: 3 coisas"
+  },
+  {
+   "id": "s06",
+   "start": 11.55,
+   "end": 14.7,
+   "frames": 94,
+   "desc": "1 · borrifa: jato de água com detergente desce nas fibras (corte)"
+  },
+  {
+   "id": "s07",
+   "start": 14.7,
+   "end": 17.55,
+   "frames": 86,
+   "desc": "2 · escova esfrega e solta a sujeira"
+  },
+  {
+   "id": "s08",
+   "start": 17.55,
+   "end": 18.95,
+   "frames": 42,
+   "desc": "o segredo: câmera entra na máquina"
+  },
+  {
+   "id": "s09",
+   "start": 18.95,
+   "end": 22.4,
+   "frames": 103,
+   "desc": "motor 1450 W: hélice girando, ar saindo (vácuo)"
+  },
+  {
+   "id": "s10",
+   "start": 22.4,
+   "end": 25.9,
+   "frames": 105,
+   "desc": "3 · puxa: água suja sobe das fibras pelo bico até o tanque (corte transversal satisfatório)"
+  },
+  {
+   "id": "s11",
+   "start": 25.9,
+   "end": 27.5,
+   "frames": 48,
+   "desc": "tanque de água suja enchendo marrom ao lado do limpo"
+  },
+  {
+   "id": "s12",
+   "start": 27.5,
+   "end": 29.75,
+   "frames": 68,
+   "desc": "mito: molhar o sofá dá mofo? (esporos verdes)"
+  },
+  {
+   "id": "s13",
+   "start": 29.75,
+   "end": 33.75,
+   "frames": 120,
+   "desc": "mito derrubado em corte: sucção puxa a água, tecido só úmido (corte de câmera 31.8)"
+  },
+  {
+   "id": "s14",
+   "start": 33.75,
+   "end": 36.15,
+   "frames": 72,
+   "desc": "jeito errado: pano e balde esfregando (vermelho)"
+  },
+  {
+   "id": "s15",
+   "start": 36.15,
+   "end": 38.95,
+   "frames": 84,
+   "desc": "jeito errado em corte: água suja desce e empoça na espuma"
+  },
+  {
+   "id": "s16",
+   "start": 38.95,
+   "end": 42.8,
+   "frames": 115,
+   "desc": "dica: no final passa devagar só com a sucção (vista de cima, faixa limpa; corte 39.95)"
+  },
+  {
+   "id": "s17",
+   "start": 42.8,
+   "end": 45.45,
+   "frames": 80,
+   "desc": "PRODUTO REAL (foto oficial recortada) flutuando"
+  },
+  {
+   "id": "s18",
+   "start": 45.45,
+   "end": 47.85,
+   "frames": 72,
+   "desc": "produto real 2º ângulo + '+5 mil vendidos'"
+  },
+  {
+   "id": "s19",
+   "start": 47.85,
+   "end": 50.9,
+   "frames": 91,
+   "desc": "como usar em 3D: enche, borrifa, esfrega, puxa"
+  },
+  {
+   "id": "s20",
+   "start": 50.9,
+   "end": 52.8,
+   "frames": 57,
+   "desc": "bico se limpa sozinho"
+  },
+  {
+   "id": "s21",
+   "start": 52.8,
+   "end": 59.1,
+   "frames": 189,
+   "desc": "CTA: produto real + seta + 'EXTRATORA WAP AQUI' + pergunta (corte 55.85)"
+  }
+ ]
+}

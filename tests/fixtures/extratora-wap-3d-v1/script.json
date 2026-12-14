@@ -1,0 +1,607 @@
+{
+ "status": "ready",
+ "productName": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa",
+ "searchTerm": "extratora wap spot cleaner",
+ "caption": "Eu não fazia ideia do que sai de dentro do sofá 😳 #tiktokshopbrasil #limpezadesofa #extratora #spotcleaner #dicasdecasa",
+ "cartCta": "EXTRATORA WAP AQUI",
+ "spokenCta": "tá com um preço bom, toca em extratora Wap aqui embaixo",
+ "commentQuestion": "E aí, qual sofá você limparia primeiro?",
+ "socialProofText": "+5 mil vendidos",
+ "socialProofUnavailable": false,
+ "voiceText": "[curious] Como funciona uma extratora de sujeira? [short pause] Olha o seu sofá por dentro. Entre as fibras fica presa poeira, suor, gordura... e o pano só espalha. [excited] A extratora faz três coisas. Primeiro, borrifa água com detergente lá no fundo. Depois, a escova esfrega e solta a sujeira. E aí vem o segredo: um motor de 1450 watts faz vácuo e PUXA a água suja de volta, direto pro tanque separado. [surprised] Olha a cor dessa água! [curious] Mas molhar o sofá não dá mofo? [excited] Não! Como a sucção puxa a água de volta, o tecido fica só úmido. O erro é esfregar com pano e balde: a água suja desce pra espuma... e fica lá. [short pause] Só um detalhe: no final, passa devagar só com a sucção. [excited] Essa é a Spot Cleaner W3 da Wap, mais de 5 mil vendidas em 30 dias. Enche o tanque, borrifa, esfrega e puxa. E depois o bico se limpa sozinho. Tá com um preço bom, toca em extratora Wap aqui embaixo. [curious] E aí, qual sofá você limparia primeiro?",
+ "title": [
+  "como funciona a",
+  "extratora?"
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "kind": "hook",
+   "desc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
+   "startWord": null
+  },
+  {
+   "id": "s02",
+   "kind": "problem",
+   "desc": "sofá 3D manchado, zoom no assento",
+   "startWord": "Olha o"
+  },
+  {
+   "id": "s03",
+   "kind": "problem",
+   "desc": "corte transversal do assento: tecido + espuma; poeira, suor, gordura aparecem (corte de câmera 6.15)",
+   "startWord": "Entre as"
+  },
+  {
+   "id": "s04",
+   "kind": "wrong",
+   "desc": "pano esfregando espalha a mancha",
+   "startWord": "e o"
+  },
+  {
+   "id": "s05",
+   "kind": "mechanism",
+   "desc": "a extratora 3D entra girando: 3 coisas",
+   "startWord": "A extratora"
+  },
+  {
+   "id": "s06",
+   "kind": "mechanism",
+   "desc": "1 · borrifa: jato de água com detergente desce nas fibras (corte)",
+   "startWord": "Primeiro borrifa"
+  },
+  {
+   "id": "s07",
+   "kind": "mechanism",
+   "desc": "2 · escova esfrega e solta a sujeira",
+   "startWord": "Depois a"
+  },
+  {
+   "id": "s08",
+   "kind": "mechanism",
+   "desc": "o segredo: câmera entra na máquina",
+   "startWord": "E aí"
+  },
+  {
+   "id": "s09",
+   "kind": "mechanism",
+   "desc": "motor 1450 W: hélice girando, ar saindo (vácuo)",
+   "startWord": "Um motor"
+  },
+  {
+   "id": "s10",
+   "kind": "satisfying",
+   "desc": "3 · puxa: água suja sobe das fibras pelo bico até o tanque (corte transversal satisfatório)",
+   "startWord": "puxa a"
+  },
+  {
+   "id": "s11",
+   "kind": "satisfying",
+   "desc": "tanque de água suja enchendo marrom ao lado do limpo",
+   "startWord": "Olha a"
+  },
+  {
+   "id": "s12",
+   "kind": "myth",
+   "desc": "mito: molhar o sofá dá mofo? (esporos verdes)",
+   "startWord": "Mas molhar"
+  },
+  {
+   "id": "s13",
+   "kind": "myth",
+   "desc": "mito derrubado em corte: sucção puxa a água, tecido só úmido (corte de câmera 31.8)",
+   "startWord": "Não Como"
+  },
+  {
+   "id": "s14",
+   "kind": "wrong",
+   "desc": "jeito errado: pano e balde esfregando (vermelho)",
+   "startWord": "O erro"
+  },
+  {
+   "id": "s15",
+   "kind": "wrong",
+   "desc": "jeito errado em corte: água suja desce e empoça na espuma",
+   "startWord": "A água"
+  },
+  {
+   "id": "s16",
+   "kind": "tip",
+   "desc": "dica: no final passa devagar só com a sucção (vista de cima, faixa limpa; corte 39.95)",
+   "startWord": "Só um"
+  },
+  {
+   "id": "s17",
+   "kind": "product",
+   "desc": "PRODUTO REAL (foto oficial recortada) flutuando",
+   "startWord": "Essa é"
+  },
+  {
+   "id": "s18",
+   "kind": "proof",
+   "desc": "produto real 2º ângulo + '+5 mil vendidos'",
+   "startWord": "mais de"
+  },
+  {
+   "id": "s19",
+   "kind": "howto",
+   "desc": "como usar em 3D: enche, borrifa, esfrega, puxa",
+   "startWord": "Enche o"
+  },
+  {
+   "id": "s20",
+   "kind": "howto",
+   "desc": "bico se limpa sozinho",
+   "startWord": "E depois"
+  },
+  {
+   "id": "s21",
+   "kind": "cta",
+   "desc": "CTA: produto real + seta + 'EXTRATORA WAP AQUI' + pergunta (corte 55.85)",
+   "startWord": "Tá com"
+  }
+ ],
+ "productShotId": "s17",
+ "pills": [
+  {
+   "text": "olha por dentro",
+   "style": "white",
+   "emoji": "🛋️",
+   "slot": "S1",
+   "at": "Olha",
+   "dur": 1.35
+  },
+  {
+   "text": "1 · sujeira presa",
+   "style": "blue",
+   "emoji": "🦠",
+   "slot": "S1",
+   "at": "Entre",
+   "dur": 3.65
+  },
+  {
+   "text": "poeira",
+   "style": "white",
+   "emoji": null,
+   "slot": "S2",
+   "at": "poeira",
+   "dur": 0.64
+  },
+  {
+   "text": "suor",
+   "style": "white",
+   "emoji": "💦",
+   "slot": "S2",
+   "at": "suor",
+   "dur": 0.72
+  },
+  {
+   "text": "gordura",
+   "style": "white",
+   "emoji": "🍟",
+   "slot": "S2",
+   "at": "gordura",
+   "dur": 0.76
+  },
+  {
+   "text": "pano só espalha",
+   "style": "red",
+   "emoji": "❌",
+   "slot": "S1",
+   "at": "e",
+   "dur": 1.65
+  },
+  {
+   "text": "3 em 1",
+   "style": "yellow",
+   "emoji": "✨",
+   "slot": "S1",
+   "at": "A",
+   "dur": 1.83
+  },
+  {
+   "text": "1 · borrifa",
+   "style": "blue",
+   "emoji": "💧",
+   "slot": "S1",
+   "at": "Primeiro",
+   "dur": 3.08
+  },
+  {
+   "text": "água + detergente",
+   "style": "white",
+   "emoji": "⬇️",
+   "slot": "S2",
+   "at": "a",
+   "dur": 1.95
+  },
+  {
+   "text": "2 · esfrega",
+   "style": "blue",
+   "emoji": "🧽",
+   "slot": "S1",
+   "at": "Depois",
+   "dur": 2.79
+  },
+  {
+   "text": "solta a sujeira",
+   "style": "white",
+   "emoji": null,
+   "slot": "S2",
+   "at": "e",
+   "dur": 1.1
+  },
+  {
+   "text": "o segredo",
+   "style": "yellow",
+   "emoji": "🤫",
+   "slot": "S1",
+   "at": "E",
+   "dur": 1.33
+  },
+  {
+   "text": "motor 1450 W",
+   "style": "blue",
+   "emoji": "⚡",
+   "slot": "S1",
+   "at": "1450",
+   "dur": 2.78
+  },
+  {
+   "text": "faz vácuo",
+   "style": "white",
+   "emoji": "🌀",
+   "slot": "S2",
+   "at": "faz",
+   "dur": 0.9
+  },
+  {
+   "text": "3 · puxa",
+   "style": "blue",
+   "emoji": "💪",
+   "slot": "S1",
+   "at": "puxa",
+   "dur": 3.43
+  },
+  {
+   "text": "tanque separado",
+   "style": "white",
+   "emoji": "🗑️",
+   "slot": "S2",
+   "at": "tanque",
+   "dur": 1.05
+  },
+  {
+   "text": "olha a cor!",
+   "style": "orange",
+   "emoji": "😱",
+   "slot": "S1",
+   "at": "Olha",
+   "dur": 1.55
+  },
+  {
+   "text": "dá mofo?",
+   "style": "orange",
+   "emoji": "🤔",
+   "slot": "S1",
+   "at": "Mas",
+   "dur": 2.17
+  },
+  {
+   "text": "mito",
+   "style": "red",
+   "emoji": "❌",
+   "slot": "S1",
+   "at": "Não",
+   "dur": 0.75
+  },
+  {
+   "text": "não dá mofo",
+   "style": "green",
+   "emoji": "✅",
+   "slot": "S1",
+   "at": "sucção",
+   "dur": 3.2
+  },
+  {
+   "text": "fica só úmido",
+   "style": "white",
+   "emoji": "💧",
+   "slot": "S2",
+   "at": "tecido",
+   "dur": 1.45
+  },
+  {
+   "text": "jeito errado",
+   "style": "red",
+   "emoji": "❌",
+   "slot": "S1",
+   "at": "O",
+   "dur": 2.33
+  },
+  {
+   "text": "pano e balde",
+   "style": "white",
+   "emoji": "🪣",
+   "slot": "S2",
+   "at": "com",
+   "dur": 1.15
+  },
+  {
+   "text": "sujeira desce",
+   "style": "red",
+   "emoji": "⬇️",
+   "slot": "S1",
+   "at": "água",
+   "dur": 2.73
+  },
+  {
+   "text": "e fica lá",
+   "style": "white",
+   "emoji": "😩",
+   "slot": "S2",
+   "at": "e",
+   "dur": 0.85
+  },
+  {
+   "text": "dica",
+   "style": "yellow",
+   "emoji": "💡",
+   "slot": "S1",
+   "at": "Só",
+   "dur": 3.8
+  },
+  {
+   "text": "só sucção",
+   "style": "white",
+   "emoji": null,
+   "slot": "S2",
+   "at": "passa",
+   "dur": 1.0
+  },
+  {
+   "text": "bem devagar",
+   "style": "white",
+   "emoji": "🐢",
+   "slot": "S2",
+   "at": "só",
+   "dur": 1.25
+  },
+  {
+   "text": "Spot Cleaner W3",
+   "style": "white",
+   "emoji": "✨",
+   "slot": "S1",
+   "at": "Spot",
+   "dur": 2.2
+  },
+  {
+   "text": "+5 mil vendidos",
+   "style": "yellow",
+   "emoji": "🔥",
+   "slot": "S1",
+   "at": "mais",
+   "dur": 2.33
+  },
+  {
+   "text": "em 30 dias",
+   "style": "white",
+   "emoji": null,
+   "slot": "S2",
+   "at": "30",
+   "dur": 0.9
+  },
+  {
+   "text": "1 · enche",
+   "style": "blue",
+   "emoji": "💧",
+   "slot": "S1",
+   "at": "Enche",
+   "dur": 0.95
+  },
+  {
+   "text": "2 · borrifa",
+   "style": "blue",
+   "emoji": "💦",
+   "slot": "S1",
+   "at": "borrifa",
+   "dur": 0.8
+  },
+  {
+   "text": "3 · esfrega",
+   "style": "blue",
+   "emoji": "🧽",
+   "slot": "S1",
+   "at": "esfrega",
+   "dur": 0.8
+  },
+  {
+   "text": "4 · puxa",
+   "style": "blue",
+   "emoji": "💪",
+   "slot": "S1",
+   "at": "puxa",
+   "dur": 0.5
+  },
+  {
+   "text": "bico se limpa sozinho",
+   "style": "green",
+   "emoji": "✨",
+   "slot": "S1",
+   "at": "depois",
+   "dur": 1.8
+  },
+  {
+   "text": "preço bom",
+   "style": "green",
+   "emoji": "💵",
+   "slot": "S1",
+   "at": "Tá",
+   "dur": 0.9
+  },
+  {
+   "text": "EXTRATORA WAP AQUI",
+   "style": "green",
+   "emoji": "👇",
+   "slot": "S1",
+   "at": "Toca",
+   "dur": 5.35
+  },
+  {
+   "text": "qual sofá você limparia?",
+   "style": "white",
+   "emoji": "💬",
+   "slot": "S2",
+   "at": "E",
+   "dur": 3.25
+  }
+ ],
+ "icons": [
+  {
+   "emoji": "🧽",
+   "t0": 8.3,
+   "dur": 1.3,
+   "pos": [
+    540,
+    690
+   ],
+   "cross": true
+  },
+  {
+   "emoji": "🤢",
+   "t0": 26.35,
+   "dur": 1.1,
+   "pos": [
+    860,
+    640
+   ]
+  },
+  {
+   "emoji": "❓",
+   "t0": 28.05,
+   "dur": 1.65,
+   "pos": [
+    540,
+    680
+   ]
+  },
+  {
+   "emoji": "🛋️",
+   "t0": 32.4,
+   "dur": 1.3,
+   "pos": [
+    540,
+    690
+   ],
+   "check": true
+  },
+  {
+   "emoji": "🪣",
+   "t0": 34.4,
+   "dur": 1.7,
+   "pos": [
+    540,
+    690
+   ],
+   "cross": true
+  },
+  {
+   "emoji": "💡",
+   "t0": 39.05,
+   "dur": 1.45,
+   "pos": [
+    540,
+    690
+   ]
+  }
+ ],
+ "arrowAt": "toca em",
+ "captionFixes": {
+  "esfra": "esfrega",
+  "vácu": "vácuo",
+  "VAP,": "wap",
+  "VAP": "wap",
+  "extrator": "extratora",
+  "Toca": "toca"
+ },
+ "captionSkip": [
+  "watts"
+ ],
+ "cover": {
+  "t": 24.6,
+  "titleLines": [
+   "como funciona a",
+   "extratora?"
+  ],
+  "pill": {
+   "text": "+5 mil vendidos",
+   "style": "yellow",
+   "emoji": "🔥"
+  }
+ },
+ "checks": {
+  "format3dExplainer": {
+   "ok": true,
+   "note": "conferido no vídeo aprovado"
+  },
+  "hookHowItWorks2s": {
+   "ok": true,
+   "note": "0–2,8 s: macro 3D das fibras do sofá com sujeira presa (push com profundidade de campo) + título 'como funciona a extratora?' + ding"
+  },
+  "crossSectionMechanism": {
+   "ok": true,
+   "note": "4,2–7,9 s assento em corte (tecido + espuma) com poeira/suor/gordura; 11,6–14,7 s jato de água descendo na espuma; 14,7–17,5 s escova soltando sujeira; 19–22,4 s motor/hélice (vácuo); 22,4–25,9 s corte do bico: água suja subindo pelo canal"
+  },
+  "satisfyingResult": {
+   "ok": true,
+   "note": "22,4–27,5 s água marrom sugada das fibras e tanque enchendo"
+  },
+  "mythBusting": {
+   "ok": true,
+   "note": "27,5–33,7 s 'molhar o sofá dá mofo? Não!' + corte com a água sendo puxada de volta, tecido só úmido"
+  },
+  "wrongWayCompared": {
+   "ok": true,
+   "note": "33,7–38,9 s pano e balde (flash vermelho) + corte: água suja desce e empoça na espuma"
+  },
+  "realProductCutoutLate": {
+   "ok": true,
+   "note": "42,8 s (72%): foto OFICIAL do produto (PNG com fundo transparente da loja WAP, sem texto de marketplace), em 2.5D flutuando sobre fundo 3D animado"
+  },
+  "socialProof": {
+   "ok": true,
+   "note": "conferido no vídeo aprovado"
+  },
+  "commentQuestion": {
+   "ok": true,
+   "note": "conferido no vídeo aprovado"
+  },
+  "visualChangeEvery3s": {
+   "ok": true,
+   "note": "conferido no vídeo aprovado"
+  },
+  "noAiImageVideo": {
+   "ok": true,
+   "note": "3D 100% geometria procedural no Blender 4.5 (blender/extratora_3d.py); produto = foto real oficial; voz ElevenLabs TTS (Will)"
+  },
+  "sfxLayerStandard": {
+   "ok": true,
+   "note": "SFX v3 (padrao-v3): visualEvents exportados do script de cenas + overlay, motion-scan no vídeo, sfx-place --motion-events, sem música (como a referência ref2)"
+  },
+  "cartCtaFormat": {
+   "ok": true,
+   "note": "conferido no vídeo aprovado"
+  },
+  "maxFiveHashtags": {
+   "ok": true,
+   "note": "conferido no vídeo aprovado"
+  },
+  "coverDeliverable": {
+   "ok": true,
+   "note": "conferido no vídeo aprovado"
+  }
+ },
+ "referenceNotes": {
+  "hookCopied": "ref2/@dicasdaloli: close 3D estranho + \"como funciona\""
+ }
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "type": "appear",
+  "t": 5.833,
+  "label": "poeira aparece",
+  "shot": "s03"
+ },
+ {
+  "type": "appear",
+  "t": 6.467,
+  "label": "suor aparece",
+  "shot": "s03"
+ },
+ {
+  "type": "appear",
+  "t": 7.2,
+  "label": "gordura aparece",
+  "shot": "s03"
+ },
+ {
+  "type": "zoom_in",
+  "t": 4.2,
+  "label": "corte do assento",
+  "shot": "s03"
+ },
+ {
+  "type": "cut",
+  "t": 6.167,
+  "label": "corte de câmera no miolo",
+  "shot": "s03"
+ },
+ {
+  "type": "zoom_in",
+  "t": 6.167,
+  "label": "aproxima do miolo",
+  "shot": "s03"
+ }
+]

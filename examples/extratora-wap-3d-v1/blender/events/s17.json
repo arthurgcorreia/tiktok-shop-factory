@@ -1,0 +1,14 @@
+[
+ {
+  "type": "grow",
+  "t": 42.8,
+  "label": "produto real surge",
+  "shot": "s17"
+ },
+ {
+  "type": "zoom_in",
+  "t": 42.8,
+  "label": "câmera aproxima do produto",
+  "shot": "s17"
+ }
+]

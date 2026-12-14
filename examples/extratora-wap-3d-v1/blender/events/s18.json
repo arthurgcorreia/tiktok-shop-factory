@@ -1,0 +1,14 @@
+[
+ {
+  "type": "zoom_out",
+  "t": 45.45,
+  "label": "câmera afasta do produto",
+  "shot": "s18"
+ },
+ {
+  "type": "slide_in",
+  "t": 45.45,
+  "label": "produto desliza",
+  "shot": "s18"
+ }
+]

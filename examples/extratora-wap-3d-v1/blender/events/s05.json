@@ -1,0 +1,26 @@
+[
+ {
+  "type": "grow",
+  "t": 9.65,
+  "label": "extratora surge",
+  "shot": "s05"
+ },
+ {
+  "type": "rotate",
+  "t": 9.65,
+  "label": "extratora gira",
+  "shot": "s05"
+ },
+ {
+  "type": "impact",
+  "t": 10.05,
+  "label": "extratora assenta",
+  "shot": "s05"
+ },
+ {
+  "type": "zoom_in",
+  "t": 9.65,
+  "label": "câmera aproxima",
+  "shot": "s05"
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "type": "grow",
+  "t": 0.967,
+  "label": "sujeira cresce",
+  "shot": "s01"
+ },
+ {
+  "type": "zoom_in",
+  "t": 0.0,
+  "label": "push macro fibras",
+  "shot": "s01"
+ }
+]

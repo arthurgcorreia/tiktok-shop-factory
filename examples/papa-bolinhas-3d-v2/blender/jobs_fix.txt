@@ -1,0 +1,4 @@
+s13 --range 10 30
+s13 --range 31 42
+s13 --range 44 64
+s13 --range 65 84

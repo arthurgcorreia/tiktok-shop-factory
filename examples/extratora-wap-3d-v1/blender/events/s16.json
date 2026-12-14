@@ -1,0 +1,38 @@
+[
+ {
+  "type": "slide_in",
+  "t": 38.95,
+  "label": "bico desce",
+  "shot": "s16"
+ },
+ {
+  "type": "impact",
+  "t": 39.25,
+  "label": "bico encosta",
+  "shot": "s16"
+ },
+ {
+  "type": "camera_move",
+  "t": 40.383,
+  "label": "bico desliza devagar",
+  "shot": "s16"
+ },
+ {
+  "type": "zoom_in",
+  "t": 38.95,
+  "label": "close do bico",
+  "shot": "s16"
+ },
+ {
+  "type": "cut",
+  "t": 39.95,
+  "label": "corte vista de cima",
+  "shot": "s16"
+ },
+ {
+  "type": "zoom_in",
+  "t": 39.95,
+  "label": "desce de cima",
+  "shot": "s16"
+ }
+]
