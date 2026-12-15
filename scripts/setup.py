@@ -14,7 +14,10 @@ BLENDER_VER = "4.5.17"
 MIRRORS = ["https://download.blender.org/release/Blender4.5/", "https://mirror.clarkson.edu/blender/release/Blender4.5/",
            "https://ftp.halifax.rwth-aachen.de/blender/release/Blender4.5/"]
 KNOWN_SHA = {"blender-4.5.17-linux-x64.tar.xz": "b7d09d1aa7c346fed1e56390e815dbf1589d47324734fbad9e2007fe75ca0b8d"}
-NOTO = "https://github.com/googlefonts/noto-emoji/raw/main/fonts/NotoColorEmoji.ttf"
+NOTO_URLS = [
+    "https://github.com/googlefonts/noto-emoji/raw/v2.047/fonts/NotoColorEmoji.ttf",
+    "https://cdn.jsdelivr.net/gh/googlefonts/noto-emoji@v2.047/fonts/NotoColorEmoji.ttf",
+]
 UA = {"User-Agent": "Mozilla/5.0 tiktok-shop-factory-setup"}
 
 
@@ -106,7 +109,7 @@ def step_blender():
 def step_fonts():
     d = os.path.join(REPO, "assets", "fonts"); os.makedirs(d, exist_ok=True)
     p = os.path.join(d, "NotoColorEmoji.ttf")
-    if not os.path.isfile(p): download([NOTO], p)
+    if not os.path.isfile(p): download(NOTO_URLS, p)
     say("fontes ok (Baloo 2 no repo + Noto Color Emoji)")
 
 

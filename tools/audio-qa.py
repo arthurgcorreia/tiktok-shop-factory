@@ -168,11 +168,13 @@ def transcribe(path, workdir):
             from faster_whisper import WhisperModel
         except ImportError:
             print("aviso: sem faster-whisper e sem TSF_HF_CLI: ASR pulado", file=sys.stderr); return None
-        segs, _ = WhisperModel(WHISPER_MODEL, device="cpu", compute_type="int8").transcribe(wav, language="pt", word_timestamps=True)
+        import soundfile as sf
+        audio_np, _ = sf.read(wav, dtype="float32", always_2d=False)
+        segs, _ = WhisperModel(WHISPER_MODEL, device="cpu", compute_type="int8").transcribe(audio_np, language="pt", word_timestamps=True)
         words = [dict(text=w.word.strip(), start=round(w.start, 3), end=round(w.end, 3)) for s in segs for w in (s.words or [])]
         json.dump(words, open(tj, "w", encoding="utf-8"), ensure_ascii=False)
     if not os.path.exists(tj): return None
-    w = json.load(open(tj)); w = w.get("words", w) if isinstance(w, dict) else w
+    w = json.load(open(tj, encoding="utf-8")); w = w.get("words", w) if isinstance(w, dict) else w
     return " ".join(x["text"] for x in w)
 
 def wer(ref, hyp):

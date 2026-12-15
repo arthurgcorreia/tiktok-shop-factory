@@ -164,7 +164,7 @@ def detect_tool(name):
     w = shutil.which(name)
     if w: cands.append(w)
     if IS_MAC: cands += ["/opt/homebrew/bin/" + name, "/usr/local/bin/" + name]
-    if IS_WIN: cands += glob.glob(os.path.expandvars(r"%LOCALAPPDATA%\Microsoft\WinGet\Packages\*\*\bin\%s.exe" % name))
+    if IS_WIN: cands += glob.glob(os.path.expandvars(r"%%LOCALAPPDATA%%\Microsoft\WinGet\Packages\*\*\bin\%s.exe" % name))
     return _first_file(cands)
 
 

@@ -36,7 +36,7 @@ def download(link, dest_dir):
     os.makedirs(dest_dir, exist_ok=True)
     mp4 = os.path.join(dest_dir, "ref.mp4")
     if os.path.isfile(mp4) and os.path.getsize(mp4) > 10000: return mp4
-    run(_ytdlp_cmd() + ["--no-warnings", "-f", "mp4/bestvideo*+bestaudio/best", "--merge-output-format", "mp4",
+    run(_ytdlp_cmd() + ["--no-warnings", "-f", "bv*[ext=mp4]+ba[ext=m4a]/bv*+ba/b[ext=mp4]/b", "--merge-output-format", "mp4",
                         "-o", os.path.join(dest_dir, "ref.%(ext)s"), link])
     if not os.path.isfile(mp4):
         c = glob.glob(os.path.join(dest_dir, "ref.*"))
@@ -113,7 +113,9 @@ def transcribe(video, outdir):
     run([ffmpeg(), "-v", "error", "-y", "-i", video, "-ac", "1", "-ar", "16000", wav])
     dev = C.get("analysis.whisper_device") or "cpu"
     model = WhisperModel(str(C.get("analysis.whisper_model") or "small"), device=dev, compute_type="int8" if dev == "cpu" else "auto")
-    segs, info = model.transcribe(wav, language="pt", word_timestamps=True, vad_filter=False)
+    import soundfile as sf
+    audio_np, _ = sf.read(wav, dtype="float32", always_2d=False)
+    segs, info = model.transcribe(audio_np, language="pt", word_timestamps=True, vad_filter=False)
     out = []
     for s in segs:
         out.append(dict(start=round(s.start, 2), end=round(s.end, 2), text=s.text,
