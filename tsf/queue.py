@@ -2,6 +2,7 @@
 
 Arquivo: <queue_dir>/queue.json   Trava: <queue_dir>/.lock (criada com O_EXCL; removida no fim; trava velha expira).
 Status: pending -> in_progress -> done | failed   (release devolve para pending).
+Backend remoto: se FACTORY_QUEUE_TOKEN existir, todas as funções vão para tsf/queue_remote.py (API HTTP do app).
 Com queue.git_sync = true, claim/done/add fazem 'git pull --rebase' antes e 'commit + push' depois (máquinas diferentes);
 se o push for rejeitado (outro orquestrador mexeu antes), refaz tudo (até 5 vezes)."""
 import contextlib, getpass, json, os, socket, subprocess, time, uuid
@@ -80,6 +81,8 @@ def _transact(fn, message):
 
 
 def add(link, slug=None, priority=0, note="", kind="link"):
+    R = _remote()
+    if R: return R.add(link, slug, priority, note, kind)
     def fn(q):
         for it in q["items"]:
             if it["link"] == link and it["status"] in ("pending", "in_progress"):
@@ -91,12 +94,16 @@ def add(link, slug=None, priority=0, note="", kind="link"):
 
 
 def list_items(status=None):
+    R = _remote()
+    if R: return R.list_items(status)
     q = _load()
     items = q["items"] if not status else [i for i in q["items"] if i["status"] == status]
     return sorted(items, key=lambda i: (STATUSES.index(i["status"]), -i.get("priority", 0), i["createdAt"]))
 
 
 def claim(worker=None, item_id=None):
+    R = _remote()
+    if R: return R.claim(worker, item_id)
     worker = worker or worker_name()
     def fn(q):
         cands = [i for i in q["items"] if i["status"] == "pending" and (item_id is None or i["id"] == item_id)]
@@ -110,6 +117,8 @@ def claim(worker=None, item_id=None):
 
 
 def finish(item_id, failed=False, note="", slug=None, worker=None):
+    R = _remote()
+    if R: return R.finish(item_id, failed, note, slug, worker)
     worker = worker or worker_name()
     def fn(q):
         for it in q["items"]:
@@ -128,6 +137,8 @@ def finish(item_id, failed=False, note="", slug=None, worker=None):
 
 
 def release(item_id, worker=None):
+    R = _remote()
+    if R: return R.release(item_id, worker)
     worker = worker or worker_name()
     def fn(q):
         for it in q["items"]:
@@ -139,7 +150,34 @@ def release(item_id, worker=None):
 
 
 def set_slug(item_id, slug):
+    R = _remote()
+    if R: return R.set_slug(item_id, slug)
     def fn(q):
         for it in q["items"]:
             if it["id"] == item_id: it["slug"] = slug; it["updatedAt"] = now_iso(); return dict(it)
     return _transact(fn, "slug " + item_id)
+
+
+# ---- despacho: fila remota (API do app) quando FACTORY_QUEUE_TOKEN existe; senão arquivo local ----
+def _remote():
+    from tsf import config as _C
+    _C.load()  # carrega .env (não sobrescreve variáveis já definidas)
+    from tsf import queue_remote as R
+    return R if R.remote_enabled() else None
+
+
+def backend_name():
+    return "remote" if _remote() else "local"
+
+
+def heartbeat(item_id, worker=None):
+    """Batida na fila remota (mantém a reserva e marca o agente online). Na fila local não há reserva por tempo: não faz nada."""
+    R = _remote()
+    if R: return R.heartbeat(item_id, worker)
+    return None
+
+
+def agents():
+    R = _remote()
+    if R: return R.agents()
+    return []

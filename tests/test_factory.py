@@ -81,6 +81,7 @@ class Contracts(unittest.TestCase):
 
 class Queue(unittest.TestCase):
     def test_concurrent_claims_never_duplicate(self):
+        saved_token = os.environ.pop("FACTORY_QUEUE_TOKEN", None)  # este teste é da fila local em arquivo
         tmp = tempfile.mkdtemp()
         os.environ["TSF_QUEUE_DIR"] = tmp
         from tsf import config as C; C.load(reload=True)
@@ -97,6 +98,7 @@ class Queue(unittest.TestCase):
         self.assertEqual((st[ids[0]], st[ids[1]], st[ids[2]]), ("done", "failed", "pending"))
         self.assertFalse(os.path.exists(os.path.join(tmp, ".lock")))
         shutil.rmtree(tmp, ignore_errors=True); os.environ.pop("TSF_QUEUE_DIR")
+        if saved_token is not None: os.environ["FACTORY_QUEUE_TOKEN"] = saved_token
 
 
 class Pipeline(unittest.TestCase):

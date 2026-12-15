@@ -122,6 +122,17 @@ def cmd_queue(a):
         print(json.dumps(Q.finish(a.id, failed=a.qcmd == "fail", note=a.note or "", slug=a.slug, worker=a.worker), ensure_ascii=False, indent=1))
     elif a.qcmd == "release":
         print(json.dumps(Q.release(a.id, worker=a.worker), ensure_ascii=False, indent=1))
+    elif a.qcmd == "heartbeat":
+        it = Q.heartbeat(a.id, worker=a.worker)
+        if it is None: print("fila local: heartbeat não é necessário (sem reserva por tempo)"); return 0
+        print(json.dumps(it, ensure_ascii=False, indent=1))
+    elif a.qcmd == "agents":
+        for ag in Q.agents():
+            cur = ag.get("currentItem") or {}
+            print("%-12s %-7s última batida: %s  item: %s" % (ag["id"], "online" if ag.get("online") else "offline", ag.get("lastHeartbeat") or "-", cur.get("id") or "-"))
+        if Q.backend_name() == "local": print("fila local: sem agentes remotos")
+    elif a.qcmd == "backend":
+        print(Q.backend_name())
     return 0
 
 
@@ -165,6 +176,9 @@ def build_parser():
     for n in ("done", "fail"):
         x = qs.add_parser(n); x.add_argument("id"); x.add_argument("--note"); x.add_argument("--slug"); x.add_argument("--worker")
     x = qs.add_parser("release"); x.add_argument("id"); x.add_argument("--worker")
+    x = qs.add_parser("heartbeat", help="fila remota: renova a reserva do item e marca o agente online"); x.add_argument("id"); x.add_argument("--worker")
+    qs.add_parser("agents", help="fila remota: agentes online/offline")
+    qs.add_parser("backend", help="mostra 'remote' ou 'local'")
     q.set_defaults(fn=cmd_queue)
     d = sub.add_parser("doctor", help="checar dependências"); d.add_argument("--json", action="store_true"); d.add_argument("--fast", action="store_true", help="não abre o Blender para ler a versão")
     d.set_defaults(fn=lambda a: __import__("tsf.doctor", fromlist=["main"]).main(a.json, a.fast))
