@@ -11,6 +11,7 @@ Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual,
 | % | Beat | O que aparece |
 |---|---|---|
 | 0–4% (0–2 s) | Gancho | close 3D estranho do problema + título "Como funciona o/a X?" (ding de lâmpada) |
+| 4–11% | Personagem | o boneco identificável vivendo a dor exata do espectador ("é eu!") |
 | 4–17% | Problema por dentro | de onde vem o problema (ex.: fibras virando bolinha) em corte transversal |
 | 17–38% | Mecanismo | o produto em 3D, a peça escondida, o mecanismo agindo em CORTE TRANSVERSAL, resultado satisfatório |
 | 38–52% | Mito | "X estraga/dói/…?" → "Não!" + explicação visual (ícone riscado / check) |
@@ -20,6 +21,15 @@ Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual,
 | 80–88% | Como usar | passo a passo rápido em 3D (vista de cima) |
 | 88–92% | Prova social | selo "+X mil vendidos" |
 | 92–100% | CTA | "tá baratinho, toca em <PRODUTO> aqui embaixo" + seta animada pro canto inferior esquerdo + pílula "<PRODUTO> AQUI" + pergunta pra comentar |
+
+## Personagem identificável (obrigatório desde 14/12/2026, pedido do Arthur)
+Referência: @ashleyzinhaxz "o que acontece se você usar hand grip por 30 dias" (3,1 mi views, 44,5 mil likes, 6,2 mil saves; `factory analyze https://vt.tiktok.com/ZSGU5V9JN/`). O que funciona nela e copiamos:
+- **Quem**: um boneco simples e simpático que É o espectador (lá: magrinho de cabelo cacheado, regata branca, bermuda azul, no quarto). Fala na 2ª pessoa ("teu braço", "tu aperta"): o personagem é "você".
+- **Quando**: aparece do 1º ao último segundo da referência; no nosso formato entra logo depois do gancho (2–6 s) com a dor, volta no meio (o corpo dele por dentro / o resultado / o jeito errado) e fecha **resolvido** (perto do CTA e/ou comparação Dia 1 cinza x Dia 30 colorido).
+- **Dor**: a situação concreta e um pouco vergonhosa que o público vive (perder pro pote de palmito, braço palito, mão tremendo). Mostre com o corpo: tremedeira, gota de suor, boca de esforço, desistir com flash vermelho.
+- **Ligação com o produto**: o mesmo personagem usa o produto no dia a dia (vendo série, no ônibus) e vence a dor (abre o pote fácil, confete). A pergunta final volta para a dor ("qual pote já te venceu?").
+- **Como fazer**: `lib/blender/character3d.py` (`person`, `hold_front`, `shake`, materiais normal e cinza). Registre todo gesto com `EVF` (vira som).
+- `prerenderChecks.relatableCharacter = true` + `prerenderNotes.relatableCharacter` dizendo onde ele aparece; `deliverable.character` com quem/dor/onde aparece/ligação.
 
 ## Regras visuais
 - 3D feito à mão no Blender (`blender/clay3d.py`): massinha fosca, cores sólidas suaves, céu em gradiente + chão, luz de estúdio macia (área grande), sombras suaves, câmera com zoom/pan LINEAR suave. Nada de textura realista.

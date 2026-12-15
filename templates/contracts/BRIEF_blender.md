@@ -5,7 +5,8 @@ O `factory blender` já gerou `timeline.json` (tempos de cada shot, a partir da 
 Para cada shot:
 1. Leia `desc`/`kind` no `timeline.json` e o que a voz diz naquele trecho.
 2. Modele em massinha fosca com `clay3d` e os helpers do template (`scene`, `camera`, `pop`, `vanish`, `flash`, `glow_disc`, `cutout_plane`, `product_set`). Câmera sempre se movendo.
-3. Corte transversal para mostrar o mecanismo invisível; momento satisfatório; jeito errado com flash vermelho.
+3. Personagem identificável (`lib/blender/character3d.py`): dor logo depois do gancho, resolvido no fim.
+4. Corte transversal para mostrar o mecanismo invisível; momento satisfatório; jeito errado com flash vermelho.
 4. Shot do produto: `product_set(ROOT + '/assets/cutout/<arquivo>.png', ...)` — foto REAL recortada.
 5. Registre todo movimento/aparição com `EV`/`EVF` (vira efeito sonoro).
 6. Teste um frame: `factory render <slug> --test sNN:FRAME` e olhe `qa/test/`. Compare com a referência (`analysis/contact_*.jpg`).

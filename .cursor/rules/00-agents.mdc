@@ -25,6 +25,7 @@ Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md
 - **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli.
 - **Proibido gerar imagem ou vídeo com IA** (nada de GenerateImage/GenerateVideo/Veo/Sora/Midjourney/SD). Visual = geometria procedural no Blender + **fotos reais** do produto, sem textos/selos de marketplace.
 - **Gancho em 2 s**: close 3D estranho + título "Como funciona X?".
+- **Personagem identificável (obrigatório desde 14/12/2026)**: um boneco de massinha 3D vivendo a dor EXATA de quem assiste (ex.: o magrinho de braço "palito" que perde pro pote de palmito), para a pessoa pensar "é eu!". Entra logo depois do gancho (até ~6 s) mostrando a dor, volta no meio (resultado/jeito errado) e aparece **resolvido** no fim (antes do CTA ou Dia 1 x Dia 30). Helper: `lib/blender/character3d.py`. Referência: @ashleyzinhaxz hand grip 30 dias (3,1 mi views; `factory analyze https://vt.tiktok.com/ZSGU5V9JN/`).
 - Meio: **corte transversal** do mecanismo invisível, **resultado satisfatório**, **mito derrubado**, **jeito errado comparado**.
 - **Produto real entra em ~75%** do vídeo (aceito 65–85%) como foto recortada + prova social "+X mil vendidos" (só com número REAL e fonte; sem número = sem selo, nunca inventar), depois como usar.
 - Final: **seta animada para o carrinho** (canto inferior esquerdo) + **pergunta para comentar**.

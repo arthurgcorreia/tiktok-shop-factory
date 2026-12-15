@@ -16,6 +16,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 11. `noAiImageVideo`: zero imagem/vídeo de IA.
 12. `sfxLayerStandard`: camada `padrao-v1` aplicada.
 13. `cartCtaFormat` / `maxFiveHashtags` / `coverDeliverable`.
+14. `relatableCharacter` (desde 14/12/2026): personagem de massinha vivendo a dor exata do espectador logo depois do gancho e resolvido no fim (ver FORMATO_3D_PADRAO › Personagem identificável).
 
 ## Som
 Voz Will `CstacWqMhJQlnfLPxRG4` no eleven_v4 (padrão permanente desde 14/12/2026; `voice` no deliverable.json), música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.

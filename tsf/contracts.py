@@ -10,8 +10,10 @@ from tsf.util import has_placeholder
 FORBIDDEN_TAGS = {"#fyp", "#foryou", "#foryoupage", "#viral", "#fy", "#parati", "#pravoce"}
 CHECK_KEYS = ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared",
               "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard",
-              "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
-SHOT_KINDS = ["hook", "problem", "mechanism", "satisfying", "myth", "wrong", "tip", "product", "proof", "howto", "cta", "other"]
+              "cartCtaFormat", "maxFiveHashtags", "coverDeliverable", "relatableCharacter"]
+# regra nova só vale para roteiros criados a partir desta data (createdAt no script.json; sem data = vale)
+CHECK_REQUIRED_FROM = {"relatableCharacter": "2026-12-15"}
+SHOT_KINDS = ["hook", "character", "problem", "mechanism", "satisfying", "myth", "wrong", "tip", "product", "proof", "howto", "cta", "other"]
 PILL_STYLES = ["white", "blue", "red", "yellow", "green", "orange"]
 
 
@@ -55,6 +57,7 @@ def script_template(research, analysis):
     sold = ((research or {}).get("soldCount") or {}).get("text")
     return {
         "status": "draft",
+        "createdAt": __import__("datetime").date.today().isoformat(),
         "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4), começa com 'Como funciona ...?'. "
                        "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
@@ -142,6 +145,7 @@ def validate_script(s, research=None):
         if len(str(p.get("text", "")).split()) > 4 and p.get("text") != cta: warns.append("pílula longa: '%s' (1–3 palavras)" % p.get("text"))
     ch = s.get("checks") or {}
     for k in CHECK_KEYS:
+        if k in CHECK_REQUIRED_FROM and str(s.get("createdAt") or "9999") < CHECK_REQUIRED_FROM[k]: continue
         v = ch.get(k)
         if not (isinstance(v, dict) and v.get("ok") is True and str(v.get("note", "")).strip()):
             errs.append("checks.%s precisa de ok=true + nota" % k)

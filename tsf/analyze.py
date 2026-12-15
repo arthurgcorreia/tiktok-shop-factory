@@ -113,9 +113,13 @@ def transcribe(video, outdir):
     run([ffmpeg(), "-v", "error", "-y", "-i", video, "-ac", "1", "-ar", "16000", wav])
     dev = C.get("analysis.whisper_device") or "cpu"
     model = WhisperModel(str(C.get("analysis.whisper_model") or "small"), device=dev, compute_type="int8" if dev == "cpu" else "auto")
-    import soundfile as sf
-    audio_np, _ = sf.read(wav, dtype="float32", always_2d=False)
-    segs, info = model.transcribe(audio_np, language="pt", word_timestamps=True, vad_filter=False)
+    audio = wav
+    try:  # PyAV novo removeu 'metadata_errors' do decode_audio do faster-whisper: passa o áudio já decodificado
+        import soundfile as sf
+        audio, _ = sf.read(wav, dtype="float32", always_2d=False)
+    except Exception as e:  # noqa: BLE001
+        log(f"wav direto falhou ({e}); usando o caminho do arquivo", kind="warn")
+    segs, info = model.transcribe(audio, language="pt", word_timestamps=True, vad_filter=False)
     out = []
     for s in segs:
         out.append(dict(start=round(s.start, 2), end=round(s.end, 2), text=s.text,
