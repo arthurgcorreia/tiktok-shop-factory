@@ -7,7 +7,8 @@ import json, os, signal, subprocess, threading, time, uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SPEC = json.load(open(os.path.join(os.path.dirname(HERE), 'docs', 'openapi-v2.json')))
+with open(os.path.join(os.path.dirname(HERE), 'docs', 'openapi-v2.json'), encoding='utf-8') as _f:
+    SPEC = json.load(_f)
 try:
     import jsonschema
     VALIDATOR = jsonschema.Draft202012Validator({'components': SPEC['components'], '$ref': '#/components/schemas/CreatePodRequest'})

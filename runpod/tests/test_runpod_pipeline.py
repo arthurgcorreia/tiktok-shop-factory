@@ -11,6 +11,7 @@ from runpod_api import RunpodClient, ApiError
 
 BLENDER = os.environ.get('BLENDER_BIN', pack_project.DEFAULT_BLENDER)
 needs_blender = unittest.skipUnless(os.path.isfile(BLENDER), 'Blender local ausente')
+needs_posix = unittest.skipIf(os.name != 'posix', 'testes do pipeline RunPod requerem sistema POSIX (bash, killpg, ssh)')
 
 
 def base_args(st, tmp, extra=(), transport='local'):
@@ -19,6 +20,7 @@ def base_args(st, tmp, extra=(), transport='local'):
             '--nice', '19', '--chunk', '2', '--no-verify', '--gpus', 'NVIDIA GeForce RTX 4090,NVIDIA GeForce RTX 3090'] + list(extra)
 
 
+@needs_posix
 class ApiLayer(unittest.TestCase):
     def setUp(self):
         self.st = mock_runpod.start(); self.c = RunpodClient('test-key', base_url=self.st.url, sleep=lambda s: None)
@@ -62,6 +64,7 @@ class ApiLayer(unittest.TestCase):
         self.assertTrue(self.c.terminate_pod('nao-existe'))
 
 
+@needs_posix
 class Planning(unittest.TestCase):
     def test_shots_parse_and_plan(self):
         self.assertEqual(R.parse_shots('s03,s05:10-20,s07:4'), {'s03': None, 's05': (10, 20), 's07': (4, 4)})
@@ -98,6 +101,7 @@ class Planning(unittest.TestCase):
         finally: shutil.rmtree(tmp, ignore_errors=True)
 
 
+@needs_posix
 @needs_blender
 class PackAndRender(unittest.TestCase):
     def test_pack_and_verify_renders_frame(self):
@@ -130,6 +134,7 @@ class PackAndRender(unittest.TestCase):
         finally: shutil.rmtree(tmp, ignore_errors=True)
 
 
+@needs_posix
 @needs_blender
 class EndToEnd(unittest.TestCase):
     """Orquestrador real + servidor falso + 'pod' local (o comando do container roda de verdade, com Blender em CPU)."""
@@ -213,6 +218,7 @@ except Exception:
     fake_sshd = None
 
 
+@needs_posix
 @needs_blender
 @unittest.skipUnless(fake_sshd, 'asyncssh ausente (pip install asyncssh num venv)')
 class RealSshTransport(unittest.TestCase):
