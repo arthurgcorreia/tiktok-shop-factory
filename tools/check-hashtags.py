@@ -51,11 +51,11 @@ def extract_video_count(payload: dict) -> int | None:
         st = payload.get(key)
         if isinstance(st, dict):
             candidates.append(st.get("videoCount"))
-    for val in candidates:
-        n = _parse_int_count(val)
-        if n is not None:
-            return n
-    return None
+    parsed = [n for val in candidates if (n := _parse_int_count(val)) is not None]
+    if not parsed:
+        return None
+    pos = [n for n in parsed if n > 0]
+    return max(pos) if pos else 0
 
 
 def fetch_tag_count(tag: str, base_url: str = DEFAULT_ENDPOINT, timeout: int = 15) -> int:
