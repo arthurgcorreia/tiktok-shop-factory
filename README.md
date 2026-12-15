@@ -20,7 +20,7 @@ Regras do projeto (para pessoas e agentes de IA): **[AGENTS.md](AGENTS.md)**. To
 | Pacotes Python | ver `requirements.txt` | numpy, scipy, pillow, opencv-python-headless, librosa, soundfile, pyloudnorm, matplotlib, jiwer, pyyaml, **yt-dlp**, **faster-whisper** | `python scripts/setup.py` (cria `.venv`) |
 | Fonte Noto Color Emoji | 2.x | emojis das pílulas | `python scripts/setup.py --fonts` (Baloo 2 já vem no repo) |
 | Chave ElevenLabs | — | voz Will `CstacWqMhJQlnfLPxRG4`, modelo `eleven_v4` | `.env` → `ELEVENLABS_API_KEY` |
-| Chave RunPod (opcional) | — | render em GPU na nuvem (RTX 4090) | `.env` → `RUNPOD_API_KEY` — ver `runpod/README.md` |
+| Chave RunPod (recomendada) | — | render padrão em GPU na nuvem (RTX 4090 ou fallback) | `.env` → `RUNPOD_API_KEY` — ver `runpod/README.md` |
 | Git | 2.30+ | versionamento (obrigatório para entregar) | git-scm.com |
 
 Opcionais: GPU NVIDIA/AMD/Apple Silicon para `render.backend: local-gpu`; `demucs` para separar voz/efeitos na análise (`pip install demucs`); vendors de áudio (`python scripts/fetch_vendor.py`, ver `vendor/MANIFEST.md`).
@@ -57,7 +57,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 ./factory status [slug]              # onde parou e o próximo comando
 ./factory <estágio> <slug>           # analyze | research | script | voice | blender | render | compose | sfx | mix | qa | deliver
 ./factory render <slug> --test s05:40          # 1 frame de teste
-./factory render <slug> --backend runpod       # GPU na nuvem (pod sempre apagado; teto de US$)
+./factory render <slug>                        # RunPod se RUNPOD_API_KEY existir, senão Blender local (--backend local-cpu força o local)
 ./factory queue add <link> [--priority 5]      # fila compartilhada
 ./factory queue list | claim | done <id> | fail <id> | release <id>
 ./factory run --next                           # pega o próximo da fila e roda

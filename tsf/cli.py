@@ -154,7 +154,7 @@ def build_parser():
         s = sub.add_parser(name, help=h); s.add_argument("slug"); s.add_argument("--dry-run", action="store_true")
         if name == "render":
             s.add_argument("--test", help="SHOT:FRAME, ex.: s01:20 (renderiza 1 frame em qa/test/)")
-            s.add_argument("--backend", choices=["local-cpu", "local-gpu", "runpod"]); s.add_argument("--shots", help="só estes shots: s03,s05")
+            s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"]); s.add_argument("--shots", help="só estes shots: s03,s05")
         if name == "deliver": s.add_argument("--to", help="pasta de assets do app (sobrescreve paths.app_export_dir)")
         s.set_defaults(fn=cmd_stage)
     st = sub.add_parser("status", help="estado dos projetos"); st.add_argument("slug", nargs="?"); st.set_defaults(fn=cmd_status)

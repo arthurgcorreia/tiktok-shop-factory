@@ -39,7 +39,7 @@ class Config(unittest.TestCase):
         cfg = C.load(reload=True)
         self.assertEqual(cfg["voice"]["voice_id"], "CstacWqMhJQlnfLPxRG4")
         self.assertEqual(cfg["voice"]["model_id"], "eleven_v4")
-        self.assertIn(cfg["render"]["backend"], ("local-cpu", "local-gpu", "runpod"))
+        self.assertIn(cfg["render"]["backend"], ("auto", "local-cpu", "local-gpu", "runpod"))
 
     def test_no_hardcoded_workspace_paths(self):
         bad = []

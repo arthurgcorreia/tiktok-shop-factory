@@ -20,8 +20,18 @@ from runpod_api import RunpodClient, ApiError, BASE_URL
 from transport import SshTransport, LocalTransport, TransportError
 
 DEFAULT_GPUS = ['NVIDIA GeForce RTX 4090', 'NVIDIA GeForce RTX 5090', 'NVIDIA GeForce RTX 3090 Ti', 'NVIDIA GeForce RTX 3090', 'NVIDIA RTX A5000']
+# GPUs de fallback (>= ~16 GB, com RT cores/OptiX). Depois da preferida, a ordem e por preco (mais barata primeiro), sempre abaixo de --max-rate.
+FALLBACK_GPUS = ['NVIDIA GeForce RTX 3090', 'NVIDIA GeForce RTX 3090 Ti', 'NVIDIA RTX A5000', 'NVIDIA GeForce RTX 4090',
+                 'NVIDIA RTX A4500', 'NVIDIA RTX 4000 Ada Generation', 'NVIDIA GeForce RTX 4080 SUPER', 'NVIDIA GeForce RTX 4080',
+                 'NVIDIA RTX A6000', 'NVIDIA GeForce RTX 5080', 'NVIDIA L4', 'NVIDIA RTX 5000 Ada Generation', 'NVIDIA A40',
+                 'NVIDIA GeForce RTX 5090', 'NVIDIA L40', 'NVIDIA RTX 6000 Ada Generation', 'NVIDIA L40S']
+EXCLUDE_GPU_WORDS = ('MIG', 'H100', 'H200', 'B200', 'B300', 'A100', 'PRO 6000')
 DEFAULT_IMAGE = 'runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04'
 EXIT_OK, EXIT_ERR, EXIT_ARGS, EXIT_COST, EXIT_INCOMPLETE, EXIT_INT = 0, 1, 2, 3, 4, 130
+
+
+class NoCapacity(Exception):
+    pass
 
 
 class Abort(Exception):
@@ -217,38 +227,67 @@ class Orchestrator:
             if e.status == 401: raise Abort('RUNPOD_API_KEY recusada (401). Confira a chave.', EXIT_ARGS)
             self.log('aviso: nao consegui ler o saldo (%s); seguindo' % e)
         prices, avail = {}, {}
-        cloud = 'COMMUNITY'
-        try:
-            for g in self.client.list_gpus(cloud, True):
-                prices[g['id']] = (g.get('price') or {}); avail[g['id']] = g.get('availability')
-        except ApiError as e:
-            self.log('aviso: catalogo de GPUs indisponivel (%s); seguindo sem precos' % e)
-        self.prices, self.avail = prices, avail
-        gpus = [g.strip() for g in a.gpus.split(',') if g.strip()]
+        listed = [g.strip() for g in a.gpus.split(',') if g.strip()]
         clouds = {'community': ['COMMUNITY'], 'secure': ['SECURE'], 'any': ['COMMUNITY', 'SECURE']}[a.cloud]
+        cat = {}
+        for c in clouds:
+            try:
+                for g in self.client.list_gpus(c, True):
+                    cat[(g['id'], c)] = dict(price=(g.get('price') or {}).get(c.lower()), avail=g.get('availability'), mem=g.get('memory') or 0)
+            except ApiError as e:
+                self.log('aviso: catalogo de GPUs (%s) indisponivel (%s); seguindo sem precos' % (c, e))
+        self.prices = {}
+        for (gid, c), v in cat.items(): self.prices.setdefault(gid, {})[c.lower()] = v['price']
+        self.avail = {gid: v['avail'] for (gid, c), v in cat.items() if c == 'COMMUNITY'}
+        pref = listed[0] if listed else DEFAULT_GPUS[0]
+        pool = list(dict.fromkeys(listed + ([] if a.no_fallback_gpus else FALLBACK_GPUS)))
+        if not a.no_fallback_gpus:
+            for (gid, c), v in cat.items():
+                if gid not in pool and v['mem'] >= 16 and not any(w in gid for w in EXCLUDE_GPU_WORDS): pool.append(gid)
         cands = []
         for c in clouds:
-            for g in gpus:
-                pr = (prices.get(g) or {}).get(c.lower())
-                cands.append(dict(gpu=g, cloud=c, price=pr, availability=avail.get(g) if c == 'COMMUNITY' else None))
-        self.log('GPUs candidatas (em ordem):')
-        for c in cands:
-            self.log('  %-30s %-9s %s  disponibilidade=%s' % (c['gpu'], c['cloud'], ('US$ %.2f/h' % c['price']) if c['price'] is not None else 'preco n/d', c['availability'] or 'n/d'))
-        ok = [c for c in cands if c['price'] is None or c['price'] <= a.max_rate]
-        for c in cands:
-            if c not in ok: self.log('  descartada por preco acima de --max-rate (%.2f): %s %s' % (a.max_rate, c['gpu'], c['cloud']))
-        if any(c['availability'] != 'NONE' for c in ok):
-            for c in ok:
-                if c['availability'] == 'NONE': self.log('  pulando (sem estoque segundo o catalogo): %s' % c['gpu'])
-            ok = [c for c in ok if c['availability'] != 'NONE']
+            for g in pool:
+                v = cat.get((g, c))
+                if v is None and cat: continue
+                cands.append(dict(gpu=g, cloud=c, price=(v or {}).get('price'), availability=(v or {}).get('avail'), mem=(v or {}).get('mem')))
+        first = [x for x in cands if x['gpu'] == pref and x['cloud'] == clouds[0]]
+        rest = sorted([x for x in cands if x not in first], key=lambda x: (x['price'] if x['price'] is not None else 9, x['cloud'] != 'COMMUNITY'))
+        cands = first + rest
+        ok = [x for x in cands if x['price'] is None or x['price'] <= a.max_rate]
+        if any(x['availability'] != 'NONE' for x in ok):
+            skipped = [x for x in ok if x['availability'] == 'NONE']
+            if skipped: self.log('  sem estoque segundo o catalogo (puladas nesta rodada): ' + ', '.join('%s %s' % (x['gpu'].replace('NVIDIA ', ''), x['cloud'][:4]) for x in skipped))
+            ok = [x for x in ok if x['availability'] != 'NONE']
+        self.log('GPUs candidatas (%d; preferida primeiro, depois por preco; teto US$ %.2f/h):' % (len(ok), a.max_rate))
+        for x in ok[:14]:
+            self.log('  %-38s %-9s %s  disponibilidade=%s' % (x['gpu'], x['cloud'], ('US$ %.2f/h' % x['price']) if x['price'] is not None else 'preco n/d', x['availability'] or 'n/d'))
+        if len(ok) > 14: self.log('  ... +%d' % (len(ok) - 14))
         self.summary['candidates'] = cands
         if not ok: raise Abort('nenhuma GPU candidata dentro do preco maximo', EXIT_ERR)
-        first = next((c['price'] for c in ok if c['price'] is not None), None)
-        if self.balance0 is not None and first is not None and self.balance0 < first:
-            raise Abort('saldo US$ %.2f menor que 1 hora da GPU (US$ %.2f). Adicione credito em console.runpod.io/user/billing e rode de novo.' % (self.balance0, first), EXIT_ERR)
+        ps = [x['price'] for x in ok if x['price'] is not None]
+        cheapest = min(ps) if ps else None
+        if self.balance0 is not None and cheapest is not None and self.balance0 < cheapest:
+            raise Abort('saldo US$ %.2f menor que 1 hora da GPU mais barata (US$ %.2f). Adicione credito em console.runpod.io/user/billing e rode de novo.' % (self.balance0, cheapest), EXIT_ERR)
         return ok
 
     def create_pod(self, cands):
+        """Tenta as candidatas; se nenhuma tiver instancia, espera e tenta de novo (ate --gpu-wait-min minutos), relendo o catalogo."""
+        a = self.a; t0 = time.time(); rnd = 0
+        while True:
+            rnd += 1
+            try:
+                return self._create_pod_once(cands)
+            except NoCapacity as e:
+                left = a.gpu_wait_min * 60 - (time.time() - t0)
+                if left <= 0 or a.dry_run:
+                    raise Abort('nao consegui um pod em nenhuma GPU candidata apos %d rodada(s) em %.0f min (%s)' % (rnd, (time.time() - t0) / 60, e), EXIT_ERR)
+                wait = min(60, left)
+                self.log('nenhuma GPU disponivel agora (rodada %d). Nova tentativa em %.0fs (desisto apos %g min)...' % (rnd, wait, a.gpu_wait_min))
+                self.sleep(wait)
+                try: cands = self.preflight()
+                except Abort: pass
+
+    def _create_pod_once(self, cands):
         a = self.a
         last = None
         for c in cands:
@@ -281,7 +320,7 @@ class Orchestrator:
                 self.log('  pod nao ficou utilizavel: %s' % e); self.ev('ready_fail', pod=self.pod_id, reason=str(e))
                 self.terminate_current()
                 last = e
-        raise Abort('nao consegui um pod em nenhuma GPU candidata (%s)' % last, EXIT_ERR)
+        raise NoCapacity(str(last))
 
     def wait_ready(self):
         a = self.a; t0 = time.time(); t_running = None
@@ -574,7 +613,9 @@ def parser():
     p.add_argument('--shots', default='', help='so estes shots: s03,s05:10-20 (padrao: todos)')
     p.add_argument('--res', default='1080x1920'); p.add_argument('--samples', type=int, default=64)
     p.add_argument('--gpus', default=','.join(DEFAULT_GPUS), help='ordem de preferencia (ids da API)')
-    p.add_argument('--cloud', default='community', choices=['community', 'secure', 'any'])
+    p.add_argument('--cloud', default='any', choices=['community', 'secure', 'any'], help='any (padrao) = comunitaria primeiro, depois Secure Cloud')
+    p.add_argument('--no-fallback-gpus', action='store_true', help='usa somente as GPUs de --gpus')
+    p.add_argument('--gpu-wait-min', type=float, default=15, help='minutos tentando conseguir um pod quando nao ha GPU disponivel (padrao 15)')
     p.add_argument('--max-hours', type=float, default=3.0, help='teto de tempo do pod'); p.add_argument('--max-usd', type=float, default=2.0, help='teto de gasto do pod')
     p.add_argument('--max-rate', type=float, default=0.90, help='ignora GPU mais cara que isso (US$/h)')
     p.add_argument('--existing', default='lowres', choices=['skip', 'lowres', 'overwrite'], help='frames que ja existem: skip=so os que faltam; lowres=tambem refaz os de outra resolucao; overwrite=tudo')

@@ -11,11 +11,15 @@ Renderiza os frames de um vídeo 3D (Blender 4.5.17, Cycles + OptiX) numa 4090 a
 ## Um comando por vídeo
 ```bash
 # RUNPOD_API_KEY no .env (nunca no git)
-python runpod/render_on_runpod.py work/<slug>   # ou: factory render <slug> com render.backend: runpod
+python runpod/render_on_runpod.py work/<slug> --res 720x1280 --samples 6 --denoiser oidn --existing skip
+# ou simplesmente: ./factory render <slug>   (usa o RunPod quando RUNPOD_API_KEY existe)
 ```
-Padrão: 1080x1920, 64 amostras, denoiser OptiX, todos os shots do `timeline.json`. Os frames que já existem em outra resolução (ex.: os de 720p do render local) são **refeitos e substituídos**; os antigos vão para `frames_substituidos/`. Antes de gastar, o script renderiza 1 frame de teste localmente para confirmar que o pacote funciona.
+Padrão do comando direto: 1080x1920, 64 amostras. **Para ficar idêntico aos vídeos aprovados use `--res 720x1280 --samples 6 --denoiser oidn`** (é o que o `factory render` passa). Todos os shots do `timeline.json`. Os frames que já existem em outra resolução (ex.: os de 720p do render local) são **refeitos e substituídos**; os antigos vão para `frames_substituidos/`. Antes de gastar, o script renderiza 1 frame de teste localmente para confirmar que o pacote funciona.
 
 Para ver o plano e as chamadas de API **sem gastar nada**: `--dry-run`. Opções úteis: `--shots s03,s05:10-20`, `--samples 32`, `--res 720x1280`, `--existing skip` (só o que falta), `--max-usd 1`, `--max-hours 1.5`, `--out-dir`, `--gpus "NVIDIA GeForce RTX 4090,NVIDIA GeForce RTX 3090"`.
+
+## Escolha de GPU (fallback automático)
+Tenta primeiro a RTX 4090 na nuvem comunitária. Se não houver vaga, tenta as outras GPUs com OptiX (3090, A5000, 4080, L4, A40, 5000 Ada, 5090, L40S...), na comunidade e na Secure Cloud, da mais barata para a mais cara, sempre abaixo de `--max-rate` (US$ 0,90/h). Se nenhuma aceitar, espera e tenta de novo por até `--gpu-wait-min` (15 min). O preço de cada tentativa fica no log. `--cloud community` restringe à comunidade; `--no-fallback-gpus` usa só a lista de `--gpus`.
 
 ## O que acontece
 empacota o projeto (`pack_project.py`) → confere saldo e preços → cria o pod (nuvem comunitária; se faltar 4090 tenta 5090, 3090 Ti, 3090, A5000, sempre com o preço no log) → espera o SSH → envia o pacote → o pod baixa o Blender 4.5.17 (sha256 conferido), liga OptiX e renderiza em blocos de 30 frames (retomável) → o script baixa os frames conforme ficam prontos e mostra progresso, ETA e custo → **termina o pod** → grava o custo (`runs/<slug>-<data>/summary.json` e `run.log`).

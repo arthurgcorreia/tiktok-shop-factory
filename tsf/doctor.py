@@ -48,7 +48,7 @@ def checks(skip_blender_version=False):
     except Exception: n = "?"
     add("biblioteca de SFX", os.path.isfile(man), "%s efeitos (%s)" % (n, man))
     add("config", True, os.environ.get("TSF_CONFIG") or os.path.join(C.REPO, "factory.config.yaml"), required=False)
-    add("backend de render", C.get("render.backend") in ("local-cpu", "local-gpu", "runpod"), str(C.get("render.backend")))
+    add("backend de render", C.get("render.backend") in ("auto", "local-cpu", "local-gpu", "runpod"), str(C.get("render.backend")))
     add("git", shutil.which("git"), shutil.which("git") or "-", required=False)
     return rows
 

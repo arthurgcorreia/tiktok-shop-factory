@@ -265,6 +265,27 @@ def blender(P, dry=False):
     return tl
 
 
+def _render_runpod(P, dry=False, only=None):
+    """Roda runpod/render_on_runpod.py e devolve o código de saída (0 = ok)."""
+    rp = C.get("render.runpod") or {}
+    # mesmas amostras/resolução do render local aprovado (6 amostras + OIDN, 720x1280), para os frames ficarem idênticos
+    cmd = [sys.executable, os.path.join(C.REPO, "runpod", "render_on_runpod.py"), P.root,
+           "--samples", str(rp.get("samples") or C.get("render.samples") or 6),
+           "--res", str(rp.get("resolution") or C.get("render.resolution") or "720x1280"),
+           "--denoiser", str(rp.get("denoiser") or "oidn"), "--existing", "skip",
+           "--max-usd", str(rp.get("max_usd", 2)), "--max-hours", str(rp.get("max_hours", 3)),
+           "--cloud", str(rp.get("cloud") or "any"), "--gpu-wait-min", str(rp.get("gpu_wait_min", 15))]
+    if rp.get("gpus"): cmd += ["--gpus", str(rp.get("gpus"))]
+    if only: cmd += ["--shots", only]
+    if dry: cmd.append("--dry-run")
+    if dry and not os.environ.get("RUNPOD_API_KEY"):
+        log("dry-run RunPod: " + " ".join(cmd) + " (precisa de RUNPOD_API_KEY)", kind="warn")
+    try:
+        return run(cmd, dry=False, check=False).returncode
+    except Exception as e:  # noqa: BLE001
+        log("não consegui executar o render no RunPod: %s" % e, kind="warn"); return 1
+
+
 # ------------------------------------------------------------------ render
 def _job_done(P, shot, a, b):
     d = P.p("frames", shot)
@@ -274,20 +295,23 @@ def _job_done(P, shot, a, b):
 def render(P, dry=False, test=None, backend=None, only=None):
     tl = read_json(P.p("timeline.json"))
     if not tl: raise StageError("timeline.json ausente: rode 'factory blender %s'" % P.slug)
-    backend = backend or C.get("render.backend") or "local-cpu"
+    backend = backend or C.get("render.backend") or "auto"
+    if backend == "auto":
+        # padrão: RunPod (GPU) quando há RUNPOD_API_KEY; senão, Blender local em CPU
+        backend = "runpod" if os.environ.get("RUNPOD_API_KEY") else "local-cpu"
+        if not test: log("backend de render: %s (%s)" % (backend, "RUNPOD_API_KEY definida" if backend == "runpod" else "sem RUNPOD_API_KEY, render local"))
+    if test and backend == "runpod": backend = "local-cpu"   # 1 frame de teste é sempre local (vai para qa/test/)
     script = P.script_py()
     if not os.path.isfile(script): raise StageError("script de cenas ausente: " + script)
     if SCAFFOLD_MARK in open(script, encoding="utf-8").read() and not test and not dry:
         raise StageWaiting("as cenas ainda são esqueleto (%s)" % SCAFFOLD_MARK)
     if backend == "runpod":
-        rp = C.get("render.runpod") or {}
-        cmd = [sys.executable, os.path.join(C.REPO, "runpod", "render_on_runpod.py"), P.root, "--samples", str(rp.get("samples", 64)),
-               "--res", str(rp.get("resolution", "1080x1920")), "--max-usd", str(rp.get("max_usd", 2)), "--max-hours", str(rp.get("max_hours", 3)),
-               "--gpus", str(rp.get("gpus"))]
-        if dry: cmd.append("--dry-run")
-        if dry and not os.environ.get("RUNPOD_API_KEY"):
-            log("dry-run RunPod: " + " ".join(cmd) + " (precisa de RUNPOD_API_KEY)", kind="warn"); return
-        run(cmd, dry=False); return
+        rc = _render_runpod(P, dry, only)
+        if rc == 0: return
+        if rc in (130, -2) or C.get("render.runpod.fallback_local") is False:
+            raise StageError("render no RunPod terminou com código %s" % rc)
+        log("RunPod falhou (código %s): continuando no Blender local (CPU), que pula os frames já prontos" % rc, kind="warn")
+        backend = "local-cpu"
     bl = C.detect_blender()
     if not bl and not dry: raise StageError("Blender não encontrado: rode scripts/setup.py ou configure tools.blender / BLENDER_BIN")
     bl = bl or "blender"

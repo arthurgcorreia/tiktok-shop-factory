@@ -38,20 +38,24 @@ video:
   final_lufs: -14
 
 render:
-  backend: local-cpu              # local-cpu | local-gpu | runpod
+  backend: auto                   # auto = RunPod se RUNPOD_API_KEY existir, senão local-cpu | local-cpu | local-gpu | runpod
   samples: 6                      # Cycles; 6 + OpenImageDenoise = padrão dos vídeos aprovados em CPU
-  resolution: 720x1280            # render 3D; o compose sobe para 1080x1920 (lanczos + unsharp). GPU/RunPod: 1080x1920
+  resolution: 720x1280            # render 3D; o compose sobe para 1080x1920 (lanczos + unsharp). O RunPod usa o mesmo padrão.
   processes: 2                    # processos Blender em paralelo
   threads: 4                      # threads por processo
   chunk_frames: 30                # tamanho de bloco (retomável)
   low_priority: true              # nice/BELOW_NORMAL para não travar o computador
   gpu_device: auto                # auto | OPTIX | CUDA | HIP | METAL | ONEAPI
   runpod:
-    samples: 64
-    resolution: 1080x1920
-    max_usd: 2
+    samples: 6                    # igual ao render local aprovado (frames idênticos)
+    resolution: 720x1280
+    denoiser: oidn
+    max_usd: 2                    # teto por vídeo
     max_hours: 3
-    gpus: "NVIDIA GeForce RTX 4090,NVIDIA GeForce RTX 5090,NVIDIA GeForce RTX 3090"
+    cloud: any                    # comunidade primeiro; se faltar GPU, Secure Cloud
+    gpu_wait_min: 15              # tenta conseguir GPU (com fallback) por até 15 min
+    fallback_local: true          # se o RunPod falhar, termina no Blender local
+    gpus: "NVIDIA GeForce RTX 4090,NVIDIA GeForce RTX 3090,NVIDIA RTX A5000"   # preferida primeiro; o resto entra por preço
 
 analysis:
   frames_every_s: 1.0             # 1 frame por segundo para as folhas de contato
