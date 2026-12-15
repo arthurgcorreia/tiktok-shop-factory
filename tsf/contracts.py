@@ -13,6 +13,9 @@ CHECK_KEYS = ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", 
               "cartCtaFormat", "maxFiveHashtags", "coverDeliverable", "relatableCharacter"]
 # regra nova só vale para roteiros criados a partir desta data (createdAt no script.json; sem data = vale)
 CHECK_REQUIRED_FROM = {"relatableCharacter": "2026-12-15"}
+HASHTAG_RULE_FROM = "2026-12-15"
+HASHTAG_MIN_POSTS = 15_000
+HASHTAG_TARGET_POSTS = 50_000
 SHOT_KINDS = ["hook", "character", "problem", "mechanism", "satisfying", "myth", "wrong", "tip", "product", "proof", "howto", "cta", "other"]
 PILL_STYLES = ["white", "blue", "red", "yellow", "green", "orange"]
 
@@ -63,7 +66,8 @@ def script_template(research, analysis):
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
         "searchTerm": (research or {}).get("searchTerm"),
-        "caption": "<PREENCHER texto curto (≤100 caracteres) + até 5 hashtags: 1 #tiktokshop... + nicho + produto>",
+        "caption": "<PREENCHER texto curto (≤100 caracteres) + até 5 hashtags: exatamente 1 #tiktokshopbrasil + tags do nicho ≥ 50 mil posts (nunca < 15 mil)>",
+        "hashtagCounts": {"#tiktokshopbrasil": "<PREENCHER stats.videoCount do TikTok>"},
         "cartCta": "<PREENCHER NOME EM CAIXA ALTA AQUI (≤30)>",
         "spokenCta": "<PREENCHER ... toca em <produto> aqui embaixo>",
         "commentQuestion": "<PREENCHER pergunta que puxa comentário?>",
@@ -97,6 +101,21 @@ def speech_text(voice_text):
     return re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", voice_text or "")).strip()
 
 
+def _extract_hashtag_count(raw_map, tag):
+    if not isinstance(raw_map, dict):
+        return None
+    norm_map = {str(k).strip().lstrip("#").lower(): v for k, v in raw_map.items()}
+    val = norm_map.get(str(tag).strip().lstrip("#").lower())
+    if isinstance(val, int) and not isinstance(val, bool) and val >= 0:
+        return val
+    if isinstance(val, dict):
+        for k in ("videoCount", "posts", "count"):
+            sub = val.get(k)
+            if isinstance(sub, int) and not isinstance(sub, bool) and sub >= 0:
+                return sub
+    return None
+
+
 def validate_script(s, research=None):
     errs, warns = [], []
     if s.get("status") != "ready": errs.append("status != 'ready'")
@@ -113,9 +132,35 @@ def validate_script(s, research=None):
         errs.append("spokenCta deve usar o nome do cartCta (%s)" % cta.replace(" AQUI", "").lower())
     cap = s.get("caption") or ""
     tags = re.findall(r"#[\w\u00C0-\u017F]+", cap)
+    tags_low = [t.lower() for t in tags]
+    strict_tags = str(s.get("createdAt") or "9999") >= HASHTAG_RULE_FROM
     if not 1 <= len(tags) <= 5: errs.append("caption com 1–5 hashtags (tem %d)" % len(tags))
-    if any(t.lower() in FORBIDDEN_TAGS for t in tags): errs.append("hashtag proibida (#fyp/#viral/#foryou...)")
-    if not any("tiktokshop" in t.lower() for t in tags): errs.append("falta 1 hashtag de TikTok Shop")
+    if len(set(tags_low)) != len(tags_low): errs.append("hashtags repetidas na caption")
+    if any(t in FORBIDDEN_TAGS for t in tags_low): errs.append("hashtag proibida (#fyp/#viral/#foryou...)")
+    if strict_tags:
+        shop_tags = [t for t in tags_low if "tiktokshop" in t]
+        if tags_low.count("#tiktokshopbrasil") != 1 or len(shop_tags) != 1:
+            errs.append("exige exatamente 1 hashtag #tiktokshopbrasil (sem outra tag de tiktokshop)")
+    elif not any("tiktokshop" in t for t in tags_low):
+        errs.append("falta 1 hashtag de TikTok Shop")
+    hc = s.get("hashtagCounts")
+    if strict_tags or hc is not None:
+        if not isinstance(hc, dict):
+            errs.append("hashtagCounts deve ser um mapa {'#tag': <stats.videoCount>}")
+        else:
+            seen_tags = set()
+            for t in tags:
+                tl = t.lower()
+                if tl in seen_tags:
+                    continue
+                seen_tags.add(tl)
+                cnt = _extract_hashtag_count(hc, t)
+                if cnt is None:
+                    errs.append("hashtagCounts sem contagem inteira válida para %s" % t)
+                elif cnt < HASHTAG_MIN_POSTS:
+                    errs.append("hashtag %s tem %d posts (mínimo: 15.000; alvo: ≥ 50.000)" % (t, cnt))
+                elif cnt < HASHTAG_TARGET_POSTS:
+                    warns.append("hashtag %s tem %d posts (alvo: ≥ 50.000)" % (t, cnt))
     if len(re.sub(r"#[\w\u00C0-\u017F]+", "", cap).strip()) > 110: errs.append("texto da legenda > ~100 caracteres")
     if not (s.get("commentQuestion") or "").strip().endswith("?"): errs.append("commentQuestion termina com '?'")
     vt = speech_text(s.get("voiceText"))

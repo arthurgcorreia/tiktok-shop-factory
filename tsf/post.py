@@ -148,6 +148,9 @@ def build_deliverable(P, qa_passed=None, dry=False):
         render=dict(backend=C.get("render.backend"), samples=C.get("render.samples"), resolution=C.get("render.resolution")),
         sfxTimelinePlaced=checks["sfxTimelinePlaced"], audioQaPassed=checks["audioQaPassed"], audioQaReport="qa/audio/report.json",
     )
+    hc = s.get("hashtagCounts") if s.get("hashtagCounts") is not None else old.get("hashtagCounts")
+    if hc is not None:
+        d["hashtagCounts"] = hc
     if dry: d["dryRun"] = True
     write_json(P.p("deliverable.json"), d)
     return d

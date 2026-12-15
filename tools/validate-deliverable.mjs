@@ -2,10 +2,27 @@
 // Uso: node tools/validate-deliverable.mjs <pasta-do-video>   (falha com exit 1 se qualquer regra for violada)
 import fs from "node:fs"; import path from "node:path"; import { execFileSync } from "node:child_process";
 const dir = process.argv[2]; if (!dir) { console.error("uso: validate-deliverable.mjs <pasta>"); process.exit(2); }
-const errs = [], ok = [];
+const errs = [], ok = [], warns = [];
 const chk = (c, msg) => (c ? ok : errs).push(msg);
 let d; try { d = JSON.parse(fs.readFileSync(path.join(dir, "deliverable.json"), "utf8")); } catch (e) { console.error("FALHA: deliverable.json ausente/inválido: " + e.message); process.exit(1); }
 const s = (v) => typeof v === "string" && v.trim().length > 0;
+const is3d = d.format === "3d-explainer";
+const strictTags = is3d && String(d.createdAt || "9999") >= "2026-12-15";
+const extractTagCount = (map, tag) => {
+  if (!map || typeof map !== "object" || Array.isArray(map)) return null;
+  const norm = {};
+  for (const [k, v] of Object.entries(map)) {
+    norm[String(k).trim().replace(/^#+/, "").toLowerCase()] = v;
+  }
+  const v = norm[String(tag).trim().replace(/^#+/, "").toLowerCase()];
+  if (Number.isInteger(v) && v >= 0) return v;
+  if (v && typeof v === "object" && !Array.isArray(v)) {
+    for (const k of ["videoCount", "posts", "count"]) {
+      if (Number.isInteger(v[k]) && v[k] >= 0) return v[k];
+    }
+  }
+  return null;
+};
 chk(s(d.productName), "productName presente");
 chk(s(d.searchTerm), "searchTerm presente");
 chk(s(d.caption), "caption presente");
@@ -15,7 +32,31 @@ const forbidden = ["#fyp", "#foryou", "#foryoupage", "#viral", "#fy", "#parati",
 const bad = tags.filter((t) => forbidden.includes(t.toLowerCase()));
 chk(bad.length === 0, "sem hashtags proibidas" + (bad.length ? " (achou " + bad.join(" ") + ")" : ""));
 chk(new Set(tags.map((t) => t.toLowerCase())).size === tags.length, "hashtags sem repetição");
-chk(tags.some((t) => /tiktokshop/i.test(t)), "1 hashtag de TikTok Shop");
+if (strictTags) {
+  const brCount = tags.filter((t) => t.toLowerCase() === "#tiktokshopbrasil").length;
+  const shopCount = tags.filter((t) => /tiktokshop/i.test(t)).length;
+  chk(brCount === 1 && shopCount === 1, "exatamente 1 hashtag #tiktokshopbrasil (sem outra tag de tiktokshop)");
+} else {
+  chk(tags.some((t) => /tiktokshop/i.test(t)), "1 hashtag de TikTok Shop");
+}
+if (strictTags || (d.hashtagCounts !== undefined && d.hashtagCounts !== null)) {
+  const hc = d.hashtagCounts && typeof d.hashtagCounts === "object" && !Array.isArray(d.hashtagCounts) ? d.hashtagCounts : null;
+  chk(!!hc, "hashtagCounts presente no deliverable.json");
+  if (hc) {
+    const seenTags = new Set();
+    for (const t of tags) {
+      const tl = t.toLowerCase();
+      if (seenTags.has(tl)) continue;
+      seenTags.add(tl);
+      const n = extractTagCount(hc, t);
+      chk(n !== null, `hashtagCounts tem contagem inteira para ${t}`);
+      if (n !== null) {
+        chk(n >= 15000, `hashtag ${t} ≥ 15.000 posts (tem ${n})`);
+        if (n < 50000) warns.push(`hashtag ${t} tem ${n} posts (alvo ≥ 50.000)`);
+      }
+    }
+  }
+}
 const text = (d.caption || "").replace(/#[\p{L}\p{N}_]+/gu, "").trim();
 chk([...text].length <= 110, `texto da legenda curto (≤ ~100 caracteres, tem ${[...text].length})`);
 const cta = d.cartCta || "";
@@ -24,7 +65,6 @@ chk(cta.length <= 30, "cartCta ≤ 30 caracteres");
 chk(!/CARRINHO|LARANJA|VERMELHO|BOT[AÃ]O|AMARELO|VERDE|ROSA/.test(cta), "cartCta não cita carrinho/cor/botão");
 const pc = d.prerenderChecks || {};
 // Formato obrigatório desde 14/12/2026: explicador 3D (FORMATO_3D_PADRAO.md). O formato antigo só passa se marcado como legado.
-const is3d = d.format === "3d-explainer";
 chk(is3d || d.format === "legacy-pain-hook", `format = "3d-explainer" (obrigatório; tem ${d.format})`);
 const req = is3d
   ? ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
@@ -109,6 +149,7 @@ for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-w
 const cv = path.join(dir, "cover.jpg"); const cex = fs.existsSync(cv); chk(cex, "cover.jpg existe");
 if (cex) { chk(fs.statSync(cv).size <= 300 * 1024, "cover.jpg ≤ 300 KB"); chk(probe(cv, ["-show_entries", "stream=width,height", "-of", "csv=p=0"]) === "1080,1920", "cover.jpg 1080x1920"); }
 for (const m of ok) console.log("ok    " + m);
+for (const m of warns) console.log("AVISO " + m);
 for (const m of errs) console.log("FALHA " + m);
 console.log(errs.length ? `\n${errs.length} regra(s) violada(s)` : `\nPASSOU: ${ok.length} regras`);
 process.exit(errs.length ? 1 : 0);

@@ -46,9 +46,9 @@ Referência: @ashleyzinhaxz "o que acontece se você usar hand grip por 30 dias"
 - Música `music/lofi-bed-v1.mp3` em loop com crossfade, ~23 dB sob a voz. Master -14 LUFS, pico ≤ -1,5 dBTP.
 
 ## Regras mantidas
-- Legenda do post: texto curto + no máximo 5 hashtags (1 TikTok Shop + nicho + produto); nunca #fyp #foryou #viral.
+- Legenda do post (obrigatório desde 15/12/2026): texto curto + no máximo 5 hashtags — exatamente uma `#tiktokshopbrasil` e as outras tags grandes e ativas do nicho, com 50 mil posts ou mais (nunca abaixo de 15 mil); nunca `#fyp`, `#foryou`, `#viral` (nem `#fy`, `#parati`, `#pravoce`, `#foryoupage`). Antes de entregar, confira o volume real de CADA hashtag no endpoint público `https://www.tiktok.com/api/challenge/detail/?challengeName=<tag>` (campo `stats.videoCount`, helper `tools/check-hashtags.py`) e grave em `hashtagCounts` no `deliverable.json`.
 - `cartCta`: CAIXA ALTA "<PRODUTO> AQUI" ≤ 30 caracteres; nunca "carrinho laranja" nem cor. O CTA falado usa o nome do produto.
-- Entrega: video.mp4, video-web.mp4 (≤ 8 MB), cover.jpg (frame 3D forte + título), deliverable.json (searchTerm, caption, productName, cartCta, checks).
+- Entrega: video.mp4, video-web.mp4 (≤ 8 MB), cover.jpg (frame 3D forte + título), deliverable.json (searchTerm, caption, hashtagCounts, productName, cartCta, checks).
 
 ## Ferramentas
 - Blender 4.5.17 LTS: detectado pelo `factory doctor` (instalado por `python scripts/setup.py --blender` em `.tools/`, ou `BLENDER_BIN`) (headless: `blender -b -P script.py -- args`).

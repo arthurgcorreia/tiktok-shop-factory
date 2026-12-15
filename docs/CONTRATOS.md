@@ -25,7 +25,8 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 | Campo | Regra |
 |---|---|
 | `voiceText` | 140–170 palavras, começa com "Como funciona ...?", audio tags do V4, números por extenso, contém o CTA falado |
-| `caption` | ≤ ~100 caracteres + 1–5 hashtags (1 de TikTok Shop), nunca #fyp/#viral/#foryou |
+| `caption` | ≤ ~100 caracteres + 1–5 hashtags: exatamente 1 `#tiktokshopbrasil` + tags grandes/ativas do nicho (≥ 50 mil posts, nunca < 15 mil), nunca `#fyp/#viral/#foryou` |
+| `hashtagCounts` | mapa `{"#tag": <stats.videoCount>}` com o volume real conferido no endpoint público do TikTok (`tools/check-hashtags.py`); obrigatório a partir de `2026-12-15` e copiado para `deliverable.json` |
 | `cartCta` | CAIXA ALTA + " AQUI", ≤ 30, sem cor/carrinho/botão |
 | `spokenCta` | "... toca em <produto> aqui embaixo" (usa o nome do cartCta) |
 | `commentQuestion` | termina com "?" |

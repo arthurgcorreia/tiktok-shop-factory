@@ -10,4 +10,5 @@ Boas práticas do V4 na `voiceText`: `[curious]` no gancho, `[excited]` na virad
 
 Shots: um a cada 2–3 s (~18–24). `startWord` = palavras exatas da fala onde o corte acontece. O shot `product` (foto real) tem que cair perto de 75% do vídeo.
 Pílulas de 1–3 palavras em cada ideia; a pílula do `cartCta` entra no CTA e fica até o fim.
+Hashtags na `caption`: no máximo 5 — exatamente uma `#tiktokshopbrasil` e as outras grandes e ativas do nicho, com ≥ 50 mil posts (nunca < 15 mil), nunca `#fyp/#viral/#foryou`. Confira o volume real de cada tag no TikTok (`tools/check-hashtags.py --from contracts/script.json --write`, endpoint `stats.videoCount`) e preencha `hashtagCounts`.
 Preencha `checks` dizendo onde cada item do checklist acontece. Troque `status` para `ready` e rode `factory script <slug>`, depois `factory voice <slug>`.

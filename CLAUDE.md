@@ -42,7 +42,8 @@ Regras completas: `docs/SFX_STANDARD.md`.
 ## 5. Texto, legenda e botão
 - **cartCta**: NOME DO PRODUTO EM CAIXA ALTA + " AQUI", até 30 caracteres. **Nunca "laranja"** nem cor/carrinho/botão.
 - CTA falado: "toca em <produto> aqui embaixo".
-- **Hashtags: no máximo 5** por legenda (1 de TikTok Shop + nicho + produto). **Nunca #fyp, #viral, #foryou** (nem #fy, #parati, #pravoce).
+- **Hashtags (obrigatório desde 15/12/2026)**: no máximo **5** por legenda — **exatamente uma `#tiktokshopbrasil`** e as demais tags grandes e ativas do nicho, com **50 mil posts ou mais** (**nunca abaixo de 15 mil**). **Nunca `#fyp`, `#viral`, `#foryou`** (nem `#fy`, `#parati`, `#pravoce`, `#foryoupage`).
+- **Volume real antes de entregar (obrigatório)**: confira o volume real de **CADA** hashtag no TikTok pelo endpoint público `https://www.tiktok.com/api/challenge/detail/?challengeName=<tag>` (sem `#`), campo `stats.videoCount` (helper: `tools/check-hashtags.py`). Grave no `deliverable.json` (e no `contracts/script.json`) o número de posts de cada tag no campo `hashtagCounts` (ex.: `{"#tiktokshopbrasil": 1234567, "#dicasdecasa": 450000}`).
 - Legenda curta (≤ ~100 caracteres sem as hashtags). Termo de busca = o termo REAL que o comprador digita.
 
 ## 6. O app (PWA) mostra SÓ
@@ -59,7 +60,27 @@ Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + h
 - Fila compartilhada entre orquestradores: `factory queue add|list|claim|done|fail|release` (trava atômica). Veja `docs/GEMINI_ANTIGRAVITY.md`.
 - Configuração única: `factory.config.yaml` (+ `.env`). Nunca escreva caminho absoluto de máquina no código (o projeto roda em macOS, Windows e Linux).
 - Script de cenas: gerado de `templates/blender-3d-explainer/scenes_template.py`; caminhos sempre relativos a `ROOT`; registre todo movimento com `EV`/`EVF` (vira SFX).
-- Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render na nuvem: `runpod/` (pod sempre apagado; teto de custo).
+- Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render na nuvem: `runpod/` (pod sempre apagado; teto de custo).
 - **Render padrão = RunPod** (desde 14/12/2026): `factory render <slug>` usa o RunPod quando `RUNPOD_API_KEY` está definida e cai no Blender local (CPU) quando não está ou quando o RunPod falha. Ele usa as mesmas configurações do render local aprovado (720x1280, 6 amostras, OIDN), então os frames ficam idênticos. Se a GPU preferida (RTX 4090) não tiver vaga, o orquestrador tenta outras GPUs com OptiX (comunidade e Secure Cloud), da mais barata para a mais cara, por até 15 min. Force com `--backend local-cpu|local-gpu|runpod`. Para completar um render local parado, pare antes o processo local (um só escritor em `frames/`) e rode com `--existing skip`. Detalhes: `runpod/README.md`.
 - Antes de cada vídeo: ler `docs/PRE_RENDER_CHECKLIST.md`.
 - Mudou uma regra? Atualize este arquivo, rode `python scripts/sync_agent_docs.py` e commite junto.
+
+## Fila remota (API do app)
+
+A fila compartilhada pode ser a do app (https://tiktok-shop-app-eta.vercel.app, painel em `/painel`), guardada no Upstash Redis.
+Os comandos são os mesmos: `factory queue add|list|claim|done|fail`, mais `factory queue heartbeat <id>` e `factory queue agents`.
+
+- **Quando usa a remota:** se `FACTORY_QUEUE_TOKEN` estiver definido (no ambiente ou no `.env`, que fica fora do git).
+  `FACTORY_QUEUE_URL` é opcional; o padrão é `https://tiktok-shop-app-eta.vercel.app`.
+- **Sem o token:** usa a fila local em arquivo (`queue/queue.json`), como antes.
+- `factory queue backend` mostra `remote` ou `local`.
+- A API só conhece dois agentes: `grok` e `antigravity`. O CLI deduz pelo `--worker`/`TSF_WORKER`
+  (se tiver "antigravity" ou "gemini" vira `antigravity`; senão `grok`). `FACTORY_QUEUE_AGENT=grok|antigravity` força.
+- Os itens remotos saem no formato da fila local: `link` (= `url`) e `status` `pending|in_progress|done|failed`
+  (`pronto`/`entregue` = done, `falhou` = failed, com `claimedBy` = in_progress). Os campos originais ficam em `remoteStatus` e `stage`.
+- `done` marca `stage=entregue` e `status=pronto`; `fail` marca `status=falhou`.
+- Enquanto trabalha num item, mande `factory queue heartbeat <id>` a cada poucos segundos (até ~30 s).
+  Uma reserva sem batida há mais de 30 minutos volta a poder ser assumida.
+- Limitações da remota: não há `release` nem `claim --id` (a API não oferece); a API não apaga itens.
+- `factory run --next` também usa a fila remota quando o token está definido.
+- O token vai só no cabeçalho `Authorization: Bearer ...`. Nunca imprima, registre ou versione o token.
