@@ -36,6 +36,10 @@ JOIN_REL_RE = re.compile(r"""os\.path\.join\(\s*ROOT\s*,\s*['"]([^'"\n]+)['"]"""
 SKIP_DIRS = {'__pycache__', 'scenes', 'logs', 'events', '.git'}
 
 
+def _posix(p):
+    return str(p).replace('\\', '/')
+
+
 def sha256(path):
     h = hashlib.sha256()
     with open(path, 'rb') as f:
@@ -49,11 +53,11 @@ def find_script(root, forced=None):
     if forced:
         p = forced if os.path.isabs(forced) else os.path.join(root, forced)
         if not os.path.isfile(p): raise SystemExit('script nao encontrado: ' + p)
-        return os.path.relpath(p, root)
+        return _posix(os.path.relpath(p, root))
     cands = sorted(f for f in os.listdir(bdir) if f.endswith('_3d.py')) if os.path.isdir(bdir) else []
     if len(cands) != 1:
         raise SystemExit('nao consegui escolher o script de cenas em %s (candidatos: %s). Use --script.' % (bdir, cands))
-    return os.path.join('blender', cands[0])
+    return 'blender/' + cands[0]
 
 
 def read_timeline(root):
@@ -74,7 +78,7 @@ def scan_python(files, root, pipeline_blender):
             p = m.group(1)
             if p.startswith(root) or p.startswith(pipeline_blender): 
                 if p.startswith(root) and p != root:
-                    rel = os.path.relpath(p, root); refs.add(rel)
+                    rel = _posix(os.path.relpath(p, root)); refs.add(rel)
                 continue
             unresolved.append(dict(file=f, path=p))
         for m in ROOT_REL_RE.finditer(txt): refs.add(m.group(1).lstrip('/'))
@@ -108,6 +112,7 @@ def build(project, out_dir=None, script=None, blender=None, with_blends=True, st
     # arquivos do projeto que entram
     include = {}   # relpath (dentro do projeto) -> abs
     def add(rel, absp):
+        rel = _posix(rel).lstrip('/')
         if os.path.isfile(absp): include[rel] = absp
     add('timeline.json', os.path.join(root, 'timeline.json'))
     bdir = os.path.join(root, 'blender')
@@ -117,17 +122,21 @@ def build(project, out_dir=None, script=None, blender=None, with_blends=True, st
     refs, unresolved, notes = scan_python(py_files, root, pipe)
     missing_refs, ref_files = [], []
     def add_tree(rel):
+        rel = _posix(rel).lstrip('/')
         absd = os.path.join(root, rel)
         if os.path.isdir(absd):
             for dp, dn, fn in os.walk(absd):
                 dn[:] = [d for d in dn if d not in SKIP_DIRS]
                 for fnm in sorted(fn):
-                    ap = os.path.join(dp, fnm); add(os.path.relpath(ap, root), ap)
+                    ap = os.path.join(dp, fnm); add(_posix(os.path.relpath(ap, root)), ap)
             return True
         if os.path.isfile(absd): add(rel, absd); return True
         return False
     if os.path.isdir(os.path.join(root, 'assets')): add_tree('assets')
     for rel in sorted(refs):
+        rel = _posix(rel).lstrip('/')
+        if rel in ('', '.', '..') or rel.startswith('../'):
+            continue
         top = rel.split('/')[0]
         if top in ('frames', 'blender', 'qa', 'audio') and not rel.startswith('assets'):
             continue   # saidas/geradas pelo proprio script
@@ -205,7 +214,8 @@ def verify(tarball, blender=None, shot=None, frame=1, res='180x320', samples=2, 
         job = json.load(open(os.path.join(d, 'job.json')))
         if shot is None:
             shot = min(job['shots'], key=lambda s: s['frames'])['id']
-        cmd = ['nice', '-n', '19', blender, '-b', '--factory-startup', '-P', os.path.join(d, 'pod', 'blender_runner.py'), '--',
+        cmd = (['nice', '-n', '19'] if shutil.which('nice') else []) + [
+               blender, '-b', '--factory-startup', '-P', os.path.join(d, 'pod', 'blender_runner.py'), '--',
                '--root', d, '--shot', shot, '--range', str(frame), str(frame), '--samples', str(samples), '--res', res,
                '--device', 'cpu', '--threads', str(threads), '--mode', mode]
         log('verificando: render de %s frame %d (%s, %d amostras, modo %s) em %s' % (shot, frame, res, samples, mode, d))

@@ -109,7 +109,7 @@ def run_script_mode(job, root):
     s = job['script']
     new_root = os.path.join(root, 'project')
     new_pipe = os.path.join(root, 'pipeline', 'blender')
-    path = os.path.join(new_root, s['path'])
+    path = os.path.join(new_root, s['path'].replace('\\', '/'))
     src = open(path, encoding='utf-8').read()
     for old, new in ((job['orig_root'], new_root), (job['orig_pipeline_blender'], new_pipe)):
         src = src.replace(old, new)
@@ -131,7 +131,7 @@ def run_blend_mode(job, root):
     bl = job['blends'].get(OPT['shot'])
     if not bl:
         raise SystemExit('RUNNER: sem .blend para o shot ' + str(OPT['shot']))
-    path = os.path.join(root, 'project', bl)
+    path = os.path.join(root, 'project', bl.replace('\\', '/'))
     bpy.ops.wm.open_mainfile(filepath=path)
     sc = bpy.context.scene
     prof = job.get('blend_profile', {})
