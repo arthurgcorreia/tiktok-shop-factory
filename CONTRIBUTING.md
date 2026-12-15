@@ -15,6 +15,14 @@
 6. Regras de produto/estilo mudaram? Edite **só** o `AGENTS.md` e rode `python scripts/sync_agent_docs.py` (atualiza `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/`).
 7. Vídeo novo aprovado que vira referência: copie para `examples/<slug>/` só os arquivos pequenos (script de cenas, `timeline.json`, `deliverable.json`, `audio/sfx_timeline.json`, transcrição, `research/sources.txt`). Nunca frames ou mp4.
 
-## Fluxo de branch
-- `main` é a verdade. Mudança grande: branch `feat/<assunto>`, PR para `main`, merge depois dos testes.
-- Dois orquestradores ao mesmo tempo (Grok Bot e Gemini): cada um trabalha em `work/<slug>` próprio (pego pela fila) e só commita código/docs, nunca `work/`.
+## Fluxo de branch e worktree
+- `origin/main` é a verdade. O Antigravity lê o GitHub, não o checkout local de outro agente. Sem `git push origin main`, a mudança não existe.
+- Ninguém edita o checkout principal. Cada tarefa abre um worktree (regra em `AGENTS.md` › 0.1):
+
+  ```bash
+  git fetch origin
+  git worktree add .worktrees/<papel>-<assunto> -b agente/<papel>/<assunto> origin/main
+  ```
+
+- O agente commita e dá push da branch `agente/<papel>/<assunto>`. O orquestrador confere, faz merge na `main` e `git push origin main`. Depois: `git worktree remove .worktrees/<papel>-<assunto>`.
+- Dois orquestradores ao mesmo tempo (Grok Bot e Gemini): worktrees diferentes e `work/<slug>` diferente (item pego pela fila). Nunca commitar `work/`.

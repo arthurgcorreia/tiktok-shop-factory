@@ -34,6 +34,13 @@ def _make_script_2026_12_15():
     s = _load_json(os.path.join(FIX, "script.json"))
     s = copy.deepcopy(s)
     s["createdAt"] = "2026-12-15"
+    s["voiceText"] = s["voiceText"].replace(
+        "Como funciona uma extratora de sujeira?",
+        "Seu sofá parece limpo.",
+        1,
+    )
+    s["title"] = ["seu sofá", "mente"]
+    s["cover"]["titleLines"] = ["seu sofá", "mente"]
     s["shots"].insert(1, {
         "id": "s22",
         "kind": "character",

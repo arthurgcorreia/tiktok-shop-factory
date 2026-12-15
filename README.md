@@ -69,7 +69,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 |---|---|---|---|
 | 1 | **analyze** | sim | `yt-dlp` baixa a referência (fica em `work/_refs/`), metadados (views, likes, autor, legenda), **âncora do produto** do TikTok Shop, folhas de contato (1 frame/s), cortes (ffmpeg scene), transcrição com tempo por palavra (faster-whisper), densidade de efeitos (librosa), movimentos (motion-scan), loudness → `analysis/analysis.json` |
 | 2 | **research** | **agente** | nome exato no TikTok Shop BR, vendas só com fonte real (ou nenhuma), preço, tendência, fotos reais e recortes |
-| 3 | **script** | **agente** | roteiro "como funciona" (140–170 palavras, audio tags V4), shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
+| 3 | **script** | **agente** | roteiro do explicador 3D (140–170 palavras, audio tags V4). Gancho no meio da cena, nunca "como funciona" / "você sabe". Shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
 | 4 | **voice** | sim | ElevenLabs Will `CstacWqMhJQlnfLPxRG4` + `eleven_v4` com timestamps → `atempo` + loudnorm -16 → palavras alinhadas |
 | 5 | **blender** | sim + **agente** | gera `timeline.json` (cortes nas palavras), `overlay.json`, jobs de render e o esqueleto das cenas; o agente modela cada shot |
 | 6 | **render** | sim | Blender local CPU/GPU em blocos retomáveis, ou RunPod (`runpod/`) |

@@ -5,12 +5,12 @@ Referência viral: @dicasdaloli, adesivo de espinha (60 s, 3,9 mi views), em `ex
 Primeiro vídeo no padrão: `examples/papa-bolinhas-3d-v2/` (aprovado) e `examples/extratora-wap-3d-v1/` (mais recente).
 
 ## Por que funciona
-Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual, abre com curiosidade educativa ("Como funciona X") + imagem estranha, derruba um mito, compara com o jeito errado, troca de visual a cada 2–3 s e só mostra o produto real no fim, com prova social. Parece aula, não anúncio.
+Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual, abre **no meio da cena** (paradoxo concreto + imagem estranha, sem anunciar o formato), derruba um mito, compara com o jeito errado, troca de visual a cada 2–3 s e só mostra o produto real no fim, com prova social. A abertura não pode parecer aula de anúncio.
 
 ## Estrutura (45–60 s; % do tempo)
 | % | Beat | O que aparece |
 |---|---|---|
-| 0–4% (0–2 s) | Gancho | close 3D estranho do problema + título "Como funciona o/a X?" (ding de lâmpada) |
+| 0–4% (0–2 s) | Gancho | close 3D estranho do problema + fala e título **no meio da cena** (paradoxo concreto). Proibido "Como funciona o/a X?", "Você sabe como funciona...?" e "Você sabia...?". Ding de lâmpada no impacto da cena, não numa pergunta de anúncio. |
 | 4–11% | Personagem | o boneco identificável vivendo a dor exata do espectador ("é eu!") |
 | 4–17% | Problema por dentro | de onde vem o problema (ex.: fibras virando bolinha) em corte transversal |
 | 17–38% | Mecanismo | o produto em 3D, a peça escondida, o mecanismo agindo em CORTE TRANSVERSAL, resultado satisfatório |

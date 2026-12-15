@@ -74,6 +74,43 @@ class Contracts(unittest.TestCase):
             errs, _ = K.validate_script(s, self.r)
             self.assertTrue(any(frag.lower() in e.lower() for e in errs), (field, value, errs))
 
+    def test_new_hook_rejects_ad_openers(self):
+        from tsf import contracts as K
+        checks = dict(self.s["checks"])
+        checks["relatableCharacter"] = {"ok": True, "note": "boneco no sofá no início e resolvido no fim"}
+        base = dict(self.s, createdAt="2026-12-15", title=["seu sofá", "mente"], checks=checks, hashtagCounts={
+            "#tiktokshopbrasil": 2500000, "#limpezadesofa": 180000, "#extratora": 95000,
+            "#spotcleaner": 64000, "#dicasdecasa": 4200000,
+        })
+        base["cover"] = dict(self.s["cover"], titleLines=["seu sofá", "mente"])
+        base["voiceText"] = self.s["voiceText"].replace(
+            "Como funciona uma extratora de sujeira?", "Seu sofá parece limpo.", 1)
+        errs, _ = K.validate_script(base, self.r)
+        self.assertEqual(errs, [])
+        for opener in (
+            "Como funciona uma extratora de sujeira?",
+            "Você sabe como funciona uma extratora?",
+            "Sabe como funciona isso?",
+            "Você sabia que o sofá guarda isso?",
+        ):
+            s = dict(base, voiceText=base["voiceText"].replace("Seu sofá parece limpo.", opener, 1))
+            errs, _ = K.validate_script(s, self.r)
+            self.assertTrue(any("gancho falado" in e for e in errs), (opener, errs))
+        titled = dict(base, title=["como funciona a", "extratora?"])
+        errs, _ = K.validate_script(titled, self.r)
+        self.assertTrue(any("title do gancho" in e for e in errs), errs)
+        covered = dict(base)
+        covered["cover"] = dict(base["cover"], titleLines=["você sabe", "como funciona?"])
+        errs, _ = K.validate_script(covered, self.r)
+        self.assertTrue(any("titleLines" in e for e in errs), errs)
+
+    def test_legacy_hook_still_requires_como_funciona(self):
+        from tsf import contracts as K
+        s = dict(self.s, voiceText=self.s["voiceText"].replace(
+            "Como funciona uma extratora de sujeira?", "Seu sofá parece limpo.", 1))
+        errs, _ = K.validate_script(s, self.r)
+        self.assertTrue(any("Como funciona" in e for e in errs), errs)
+
     def test_no_invented_social_proof(self):
         from tsf import contracts as K
         r = dict(self.r, soldCount=None)
@@ -145,12 +182,12 @@ class Pipeline(unittest.TestCase):
         write_json(P.p("audio", "voice.json"), dict(name="Will", voiceId="CstacWqMhJQlnfLPxRG4", model="eleven_v4"))
         produce.research(P); produce.script(P)
         produce.blender(P, dry=True)
-        tl = json.load(open(P.p("timeline.json"))); ref = json.load(open(os.path.join(EX, "timeline.json")))
+        tl = json.load(open(P.p("timeline.json"), encoding="utf-8")); ref = json.load(open(os.path.join(EX, "timeline.json"), encoding="utf-8"))
         self.assertEqual([s["id"] for s in tl["shots"]], [s["id"] for s in ref["shots"]])
         diffs = [abs(a - b) for a, b in zip(tl["cuts"], ref["cuts"])]
         self.assertLessEqual(max(diffs), 0.6, diffs)
         self.assertLessEqual(abs(tl["duration"] - ref["duration"]), 1.5)
-        ov = json.load(open(P.p("overlay.json")))
+        ov = json.load(open(P.p("overlay.json"), encoding="utf-8"))
         self.assertTrue(0.65 <= ov["productRevealPct"] <= 0.85, ov["productRevealPct"])
         self.assertEqual(len(ov["pills"]), 39)
         self.assertTrue(os.path.isfile(P.script_py()))

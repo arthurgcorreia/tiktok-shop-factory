@@ -2,6 +2,15 @@
 
 O Gemini usa **exatamente o mesmo CLI e a mesma fila** que o Grok Bot. Não existe caminho paralelo: tudo passa por `factory` (Python, roda em macOS/Windows/Linux) e pelos contratos em `work/<slug>/contracts/`. Regras: `GEMINI.md` (= `AGENTS.md`).
 
+O Antigravity lê o GitHub (`origin/main`), não o disco de outra sessão. A thread que recebe o pedido é o orquestrador: abre um worktree, despacha um papel padronizado (`AGENTS.md` › 0.1) e só dá a tarefa por feita depois do `git push origin main`.
+
+```bash
+git fetch origin
+git worktree add .worktrees/<papel>-<assunto> -b agente/<papel>/<assunto> origin/main
+```
+
+O executor trabalha só nessa pasta, commita na branch e dá push dela. O orquestrador faz o merge na `main`, o push, e `git worktree remove`. Copie o `.env` para o worktree no disco (não commite). Não edite o checkout principal.
+
 ## Papéis
 - **Orquestrador (Antigravity)**: pega um item da fila, roda os estágios automáticos, despacha executores para os estágios criativos, confere a validação e fecha o item.
 - **Executores (Hydrogen)**: recebem UM contrato (pesquisa, roteiro ou cenas de alguns shots), preenchem e rodam o estágio correspondente para validar. Nunca mexem em outro `work/<slug>`.
@@ -49,10 +58,11 @@ Dica de paralelismo: as cenas são independentes por shot. O orquestrador pode d
 
 ## Evitando colisões entre os dois orquestradores
 1. Cada um tem nome próprio: `TSF_WORKER=gemini-antigravity` / `TSF_WORKER=grok-bot` (ou `queue.worker_name`).
-2. Só trabalhe em `work/<slug>` de item que **você** pegou (`claimedBy`). O `factory queue list` mostra o dono.
-3. Slugs únicos: o `analyze` cria `<produto>-3d-vN` com o próximo N livre; para variações do mesmo produto use `--slug produto-3d-v2`.
-4. Render pesado: um render por máquina (`render.processes` já paraleliza). RunPod é por vídeo e apaga o pod no fim.
-5. Código e docs: commits pequenos, `git pull --rebase` antes do push, testes passando (`CONTRIBUTING.md`). `work/` nunca vai pro git.
+2. Cada tarefa num worktree próprio (`.worktrees/<papel>-<assunto>`). Ninguém edita o checkout principal.
+3. Só trabalhe em `work/<slug>` de item que **você** pegou (`claimedBy`). O `factory queue list` mostra o dono. O `work/` do worktree não é o do outro agente.
+4. Slugs únicos: o `analyze` cria `<produto>-3d-vN` com o próximo N livre; para variações do mesmo produto use `--slug produto-3d-v2`.
+5. Render pesado: um render por máquina (`render.processes` já paraleliza). RunPod é por vídeo e apaga o pod no fim. Um só escritor em `frames/`.
+6. Código e docs: branch `agente/<papel>/<assunto>`, push da branch, merge na `main` pelo orquestrador, `git pull --rebase` antes do push da `main`, testes passando (`CONTRIBUTING.md`). `work/` nunca vai pro git. Sem push na `main`, o Antigravity não vê.
 
 ## Onde ficam as saídas
 `work/<slug>/` (fora do git): `analysis/`, `contracts/`, `research/`, `assets/`, `audio/`, `blender/`, `frames/`, `build-tmp/`, `qa/`, `video.mp4`, `video-web.mp4`, `cover.jpg`, `deliverable.json`, `app/card.json`. Vídeos de referência baixados: `work/_refs/<id>/`.

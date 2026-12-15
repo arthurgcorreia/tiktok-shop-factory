@@ -5,5 +5,5 @@ alwaysApply: false
 ---
 - Formato e regras de cada campo: @docs/CONTRATOS.md. Exemplo válido real: @tests/fixtures/extratora-wap-3d-v1/script.json
 - Dados reais apenas: número de vendas só com fonte (`soldCount.sourceUrl`); sem fonte -> `soldCount: null` e `socialProofUnavailable: true`.
-- `cartCta` CAIXA ALTA + " AQUI" (≤ 30, nunca cor); até 5 hashtags, nunca #fyp/#viral/#foryou; roteiro começa com "Como funciona ...?".
+- `cartCta` CAIXA ALTA + " AQUI" (≤ 30, nunca cor); até 5 hashtags, nunca #fyp/#viral/#foryou. Desde 15/12/2026 o gancho entra no meio da cena: proibido abrir com "Como funciona ...?", "Você sabe como funciona...?" ou "Você sabia...?".
 - Depois de preencher, troque `status` para `ready` e rode o próprio estágio (`factory research|script|blender <slug>`) para validar.

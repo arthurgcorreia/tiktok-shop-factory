@@ -20,6 +20,43 @@ Vídeo que não está no app não existe para o Arthur. Uma entrega de vídeo s�
 
 **Proibido mexer no código do app ou fazer deploy na Vercel**: o Grok Bot vigia `deliveries/` e publica no app sozinho.
 
+## 0.1 Orquestrador, GitHub e worktree (obrigatório desde 15/12/2026)
+
+Este repo é um **orquestrador de agentes**. A thread que recebe o pedido do Arthur é o orquestrador: ela não implementa no checkout principal. Ela escolhe o papel, abre um worktree, despacha o agente certo e só integra na `main` depois de conferir.
+
+**GitHub é a única fonte que o outro agente enxerga.** O Antigravity lê `github.com/arthurgcorreia/tiktok-shop-factory` na `origin/main`, não o disco local de outra sessão. Regra, código ou entrega sem `git push` não existe para ele. Antes de despachar: `git fetch origin`. A tarefa só termina com a mudança em `origin/main`.
+
+**Worktree sempre**, para um agente não sujar o trabalho do outro:
+
+```bash
+git fetch origin
+git worktree add .worktrees/<papel>-<assunto> -b agente/<papel>/<assunto> origin/main
+```
+
+- Pasta `.worktrees/` (no `.gitignore`). Confirme com `git check-ignore -q .worktrees` antes de criar.
+- Um worktree por tarefa. Proibido editar o checkout principal. Proibido dois agentes no mesmo worktree.
+- O `.env` não vai junto. Copie o `.env` do checkout principal para o worktree só no disco. Nunca commite.
+- O `work/` de cada worktree é separado. O agente só mexe no `work/<slug>` da tarefa dele.
+- O agente commita na branch `agente/<papel>/<assunto>` e faz `git push -u origin` dessa branch.
+- O orquestrador confere, faz o merge na `main` (`git pull --rebase origin main` antes), `git push origin main` e remove o worktree (`git worktree remove`).
+
+### Papéis
+
+O orquestrador despacha um destes. O agente não troca de papel no meio da tarefa.
+
+| Papel | Faz | Não faz |
+|---|---|---|
+| orquestrador | recebe o pedido, abre o worktree, despacha, confere, merge na `main`, push, fecha a fila | não preenche contrato, não edita cena, não commita no checkout principal |
+| pesquisa | `contracts/research.json` e `factory research <slug>` | roteiro, cena, render |
+| roteiro | `contracts/script.json` e `factory script <slug>` | blender, render |
+| cenas | `blender/*_3d.py`, `factory blender`, `factory render --test` | render completo, outro slug |
+| render | `factory render <slug>` (um só escritor em `frames/`) | editar regra, segundo render no mesmo `frames/` |
+| audio | `factory voice`, `sfx`, `mix` | cena, regra |
+| entrega | `factory qa`, copiar `deliveries/<slug>/`, commit do vídeo, `factory queue done` | código do app, deploy na Vercel |
+| regras | `AGENTS.md`, docs, `python scripts/sync_agent_docs.py`, testes | produzir vídeo |
+
+O despacho diz, por escrito: papel, caminho do worktree, branch, slug ou pedido, e "só trabalhe aí; push da branch; não toque no checkout principal". Operação da fila: `docs/GEMINI_ANTIGRAVITY.md`.
+
 ## 1. O que é
 Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo novo no formato explicador 3D "como funciona", pronto para o app (PWA) do Arthur: vídeo, capa, termo de busca, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`.
 
@@ -27,7 +64,7 @@ Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo nov
 Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md` e `docs/PRE_RENDER_CHECKLIST.md`:
 - **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli.
 - **Proibido gerar imagem ou vídeo com IA** (nada de GenerateImage/GenerateVideo/Veo/Sora/Midjourney/SD). Visual = geometria procedural no Blender + **fotos reais** do produto, sem textos/selos de marketplace.
-- **Gancho em 2 s**: close 3D estranho + título "Como funciona X?".
+- **Gancho em 2 s** (desde 15/12/2026): close 3D estranho + fala e título que entram **no meio da cena** (paradoxo concreto, como @curiio.lab: "Você escova os dentes todo dia."). **Proibido** abrir falando ou escrevendo "Como funciona o/a X?", "Você sabe como funciona...?", "Sabe como funciona...?" ou "Você sabia...?". Quem vê isso já identifica anúncio. O miolo continua explicando o mecanismo; só a abertura para de se anunciar.
 - **Personagem identificável (obrigatório desde 14/12/2026)**: um boneco de massinha 3D vivendo a dor EXATA de quem assiste (ex.: o magrinho de braço "palito" que perde pro pote de palmito), para a pessoa pensar "é eu!". Entra logo depois do gancho (até ~6 s) mostrando a dor, volta no meio (resultado/jeito errado) e aparece **resolvido** no fim (antes do CTA ou Dia 1 x Dia 30). Helper: `lib/blender/character3d.py`. Referência: @ashleyzinhaxz hand grip 30 dias (3,1 mi views; `factory analyze https://vt.tiktok.com/ZSGU5V9JN/`).
 - Meio: **corte transversal** do mecanismo invisível, **resultado satisfatório**, **mito derrubado**, **jeito errado comparado**.
 - **Produto real entra em ~75%** do vídeo (aceito 65–85%) como foto recortada + prova social "+X mil vendidos" (só com número REAL e fonte; sem número = sem selo, nunca inventar), depois como usar.
@@ -71,7 +108,7 @@ Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + h
 - Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render na nuvem: `runpod/` (pod sempre apagado; teto de custo).
 - **Render padrão = RunPod (720x1280, 6 amostras, OIDN)** (desde 14/12/2026): `factory render <slug>` usa o RunPod quando `RUNPOD_API_KEY` está definida e cai no Blender local (CPU) quando não está ou quando o RunPod falha. Ele usa as configurações fixas e obrigatórias do render aprovado (**`720x1280`, `6 amostras`, `OIDN`**, `--existing skip`) — **proibido reduzir resolução (ex.: `540x960`) ou amostras abaixo do padrão**. Se a GPU preferida (RTX 4090) não tiver vaga, o orquestrador tenta outras GPUs com OptiX (comunidade e Secure Cloud), da mais barata para a mais cara, por até 15 min. Force com `--backend local-cpu|local-gpu|runpod`. Para completar um render local parado, pare antes o processo local (um só escritor em `frames/`) e rode com `--existing skip`. Detalhes: `runpod/README.md`.
 - Antes de cada vídeo: ler `docs/PRE_RENDER_CHECKLIST.md`.
-- Mudou uma regra? Atualize este arquivo, rode `python scripts/sync_agent_docs.py` e commite junto.
+- Mudou uma regra? O papel `regras` edita este arquivo num worktree, roda `python scripts/sync_agent_docs.py` e o orquestrador dá push na `main`. Sem isso o Antigravity continua na regra velha.
 
 ## Fila remota (API do app)
 

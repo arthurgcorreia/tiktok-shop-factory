@@ -14,6 +14,12 @@ CHECK_KEYS = ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", 
 # regra nova só vale para roteiros criados a partir desta data (createdAt no script.json; sem data = vale)
 CHECK_REQUIRED_FROM = {"relatableCharacter": "2026-12-15"}
 HASHTAG_RULE_FROM = "2026-12-15"
+# Gancho que entrega anúncio. Vale na fala (primeiras palavras), no título e na capa.
+# Pedido do Arthur em 15/12/2026: parar de abrir com "você sabe como funciona um X?".
+HOOK_RULE_FROM = "2026-12-15"
+_AD_HOOK = re.compile(
+    r"\b(?:como funcionam?|voce sabe|sabe como|voce sabia|sabia como|sabia que)\b"
+)
 HASHTAG_MIN_POSTS = 15_000
 HASHTAG_TARGET_POSTS = 50_000
 SHOT_KINDS = ["hook", "character", "problem", "mechanism", "satisfying", "myth", "wrong", "tip", "product", "proof", "howto", "cta", "other"]
@@ -61,7 +67,8 @@ def script_template(research, analysis):
     return {
         "status": "draft",
         "createdAt": __import__("datetime").date.today().isoformat(),
-        "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4), começa com 'Como funciona ...?'. "
+        "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4). "
+                       "Gancho: entre no meio da cena (paradoxo concreto). Proibido abrir com 'Como funciona ...?', 'Você sabe como funciona...?' ou 'Você sabia...?'. "
                        "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
@@ -73,10 +80,10 @@ def script_template(research, analysis):
         "commentQuestion": "<PREENCHER pergunta que puxa comentário?>",
         "socialProofText": sold,
         "socialProofUnavailable": sold is None,
-        "voiceText": "<PREENCHER [curious] Como funciona ...? ... (audio tags do V4, números por extenso)>",
-        "title": ["como funciona", "<PREENCHER>?"],
+        "voiceText": "<PREENCHER [curious] frase de cena ou paradoxo, sem anunciar o formato. ... (audio tags do V4, números por extenso)>",
+        "title": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
         "shots": [
-            {"id": "s01", "kind": "hook", "startWord": None, "desc": "<PREENCHER close 3D estranho + título 'Como funciona X?'>"},
+            {"id": "s01", "kind": "hook", "startWord": None, "desc": "<PREENCHER close 3D estranho + título da cena, sem 'como funciona'>"},
             {"id": "s02", "kind": "problem", "startWord": "<PREENCHER>", "desc": "<PREENCHER>"},
         ],
         "productShotId": "<PREENCHER id do primeiro shot com a FOTO REAL do produto (~75%)>",
@@ -85,7 +92,7 @@ def script_template(research, analysis):
         "arrowAt": "toca",
         "captionFixes": {},
         "captionSkip": [],
-        "cover": {"atShot": "<PREENCHER shot mais bonito/satisfatório>", "titleLines": ["como funciona", "<PREENCHER>?"],
+        "cover": {"atShot": "<PREENCHER shot mais bonito/satisfatório>", "titleLines": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
                   "pill": {"text": sold or "<PREENCHER ou null>", "style": "yellow", "emoji": "🔥"}},
         "checks": {k: {"ok": False, "note": "<PREENCHER onde/como isso acontece no vídeo>"} for k in CHECK_KEYS},
         "referenceNotes": {"hookCopied": "<PREENCHER o que foi copiado da referência>", "analysisSummary": analysis or {}},
@@ -99,6 +106,20 @@ def _norm(s):
 
 def speech_text(voice_text):
     return re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", voice_text or "")).strip()
+
+
+def _joined_title(lines):
+    if isinstance(lines, str):
+        return lines
+    if isinstance(lines, list):
+        return " ".join(str(x) for x in lines)
+    return ""
+
+
+def _ad_hook(text, words=12):
+    """True se as primeiras palavras são o gancho que entrega anúncio."""
+    opening = " ".join(_norm(text or "").split()[:words])
+    return bool(_AD_HOOK.search(opening))
 
 
 def _extract_hashtag_count(raw_map, tag):
@@ -164,7 +185,17 @@ def validate_script(s, research=None):
     if len(re.sub(r"#[\w\u00C0-\u017F]+", "", cap).strip()) > 110: errs.append("texto da legenda > ~100 caracteres")
     if not (s.get("commentQuestion") or "").strip().endswith("?"): errs.append("commentQuestion termina com '?'")
     vt = speech_text(s.get("voiceText"))
-    if not _norm(vt).strip().startswith("como funciona"): errs.append("voiceText deve começar com 'Como funciona ...?' (gancho em 2 s)")
+    new_hook = str(s.get("createdAt") or "9999") >= HOOK_RULE_FROM
+    if new_hook:
+        if _ad_hook(vt):
+            errs.append("gancho falado não pode abrir com 'como funciona', 'você sabe' ou 'você sabia' (soa anúncio). Entre no meio da cena.")
+        if _AD_HOOK.search(_norm(_joined_title(s.get("title")))):
+            errs.append("title do gancho não pode ser 'como funciona' / 'você sabe'. Use a frase curta da cena.")
+        cover = s.get("cover") if isinstance(s.get("cover"), dict) else {}
+        if _AD_HOOK.search(_norm(_joined_title(cover.get("titleLines")))):
+            errs.append("cover.titleLines não pode ser 'como funciona' / 'você sabe'. Use a frase curta da cena.")
+    elif not _norm(vt).strip().startswith("como funciona"):
+        errs.append("voiceText deve começar com 'Como funciona ...?' (gancho em 2 s)")
     n = len(vt.split())
     if not 120 <= n <= 175: errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
     if re.search(r"\d", vt): warns.append("voiceText tem dígitos: no V4 prefira números por extenso (ex.: 'mil quatrocentos e cinquenta')")
