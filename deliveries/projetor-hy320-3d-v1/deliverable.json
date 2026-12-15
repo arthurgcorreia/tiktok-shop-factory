@@ -1,0 +1,102 @@
+{
+ "slug": "projetor-hy320-3d-v1",
+ "createdAt": "2026-12-14",
+ "format": "3d-explainer",
+ "productName": "Atualizado Projetor Smart HY 320 Android Full HD",
+ "searchTerm": "projetor smart hy 320",
+ "searchTermEvidence": {
+  "verified": false,
+  "notes": "Termo derivado dos títulos reais no TikTok Shop BR (TokConnect Best Sellers BR) e páginas do produto na KaBuM/Mercado Livre. Não confirmado no Creator Search Insights (exige sessão logada): conferir no app antes de postar.",
+  "urls": [
+   "https://tokconnect.com/trends/products/best-sellers-brazil/",
+   "https://www.tiktok.com/view/product/1731289539049719477",
+   "https://www.kabum.com.br/produto/885306/projetor-magcubic-hy320-1080p",
+   "https://lista.mercadolivre.com.br/projetor-magcubic-hy320"
+  ]
+ },
+ "caption": "Cinema em casa nesse Natal por menos do que você imagina 🎄🎬 #tiktokshopbrasil #projetorsmart #hy320 #presentedenatal #cinemaemcasa",
+ "cartCta": "PROJETOR SMART AQUI",
+ "spokenCta": "tá com um preço bom pro Natal, toca em projetor smart aqui embaixo",
+ "commentQuestion": "E aí, qual filme você assistiria primeiro nesse Natal?",
+ "socialProofText": "+7 mil vendidos",
+ "socialProofUnavailable": false,
+ "productRevealPct": 0.708,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.05, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Formato explicador 3D massinha Cycles no Blender 4.5.17 LTS seguindo docs/FORMATO_3D_PADRAO.md",
+  "hookHowItWorks2s": "s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding",
+  "crossSectionMechanism": "s05–s08: corte transversal da carcaça mostrando placa LED -> refletor -> micro-tela LCD RGB -> duas lentes curvas esticando o feixe",
+  "satisfyingResult": "s09: parede inteira da sala de Natal virando telão de cinema iluminado com partículas",
+  "mythBusting": "s10–s12: 'Mas queima a lâmpada rápido? Não!' comparando lâmpada comum vs módulo LED frio",
+  "wrongWayCompared": "s13–s14: luz do teto acesa lavando imagem e traseira encostada na almofada esquentando (tom vermelho)",
+  "realProductCutoutLate": "s16 (~72% do vídeo): recorte PNG transparente da foto real do HY 320 + controle sobre fundo 3D animado",
+  "socialProof": "s17: pílula amarela '+7 mil vendidos' (TokConnect Best Sellers BR 7,8K em 30 dias)",
+  "commentQuestion": "s20: 'E aí, qual filme você assistiria primeiro nesse Natal?'",
+  "visualChangeEvery3s": "20 shots de ~2–3 s em ~52–56 s + movimento contínuo em 30 fps",
+  "noAiImageVideo": "Zero imagem/vídeo de IA: geometria 100% procedural no Blender + fotos reais recortadas com OpenCV/Pillow",
+  "sfxLayerStandard": "SFX v3 (padrao-v3): visualEvents do Blender + overlay + motion-scan no vídeo renderizado + audio-qa",
+  "cartCtaFormat": "cartCta = 'PROJETOR SMART AQUI' (19 chars, caixa alta, sem cor/carrinho/botão) + spokenCta correspondente",
+  "maxFiveHashtags": "5 hashtags: #tiktokshopbrasil #projetorsmart #hy320 #presentedenatal #cinemaemcasa",
+  "coverDeliverable": "cover.jpg gerada do shot s09 com título e pílula '+7 mil vendidos', deliverable.json e app/card.json validados"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Como funciona um mini projetor? Olha a sala no Natal: a família junta, apertada na telinha do celular. Esse aparelho transforma qualquer parede num cinema gigante. Primeiro, lá atrás, um led dispara luz forte pro refletor. Depois, ela passa por uma telinha minúscula colorida. E aí vem o segredo: lentes curvas esticam o feixe até cem polegadas! Olha a parede virando telão! Mas queima a lâmpada rápido? Não! Ele usa led frio em vez de lâmpada comum, então dura anos sem trocar. O erro é deixar a luz acesa ou tampar a saída atrás: a imagem lava e esquenta. Só um detalhe: apague o quarto e gire a base em cento e oitenta graus. Esse é o Projetor Smart trezentos e vinte, mais de sete mil vendidos em trinta dias. Liga, entra na rede e escolhe o filme pelo controle. Tá com um preço bom pro Natal, toca em projetor smart aqui embaixo. E aí, qual filme você assistiria primeiro nesse Natal?",
+ "research": {
+  "whyProduct": "TikTok Shop BR (TokConnect, 08/11–07/12/2026): #33 em receita (New this week), R$ 1,85M, 7,8K unidades em 30 dias, +77% vs mês anterior, 692 criadores postando (comissão 8%); categoria irmã (#7 Rising BR) em +619% na semana pré-Natal. Mecanismo óptico invisível (LED + condensador + micro-LCD + lente convexa + ajuste 180°) ideal para corte transversal 3D e tema de presente/cinema de Natal.",
+  "priceRange": "R$ 238,03 (preço médio TikTok Shop BR via TokConnect) · R$ 370–600 (faixa no Mercado Livre / KaBuM!)",
+  "soldCount": {
+   "value": 7800,
+   "text": "+7 mil vendidos",
+   "window": "30 dias",
+   "sourceUrl": "https://tokconnect.com/trends/products/best-sellers-brazil/",
+   "checkedAt": "2026-12-14"
+  },
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.youtube.com/shorts/uflU81dFAMI",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "local-cpu",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json"
+}
