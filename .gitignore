@@ -45,6 +45,8 @@ qa-tests/sfx-v3/motion-events.json
 # fila (estado de execução; com queue.git_sync ela é adicionada com -f)
 queue/queue.json
 queue/.lock
+# worktree de cada agente (não suja o checkout principal)
+.worktrees
 # sistema
 .DS_Store
 Thumbs.db
