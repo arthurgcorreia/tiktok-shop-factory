@@ -80,9 +80,9 @@ class RemoteQueue(unittest.TestCase):
 
     def setUp(self):
         FakeQueue.items = {}; FakeQueue.calls = []; FakeQueue.agents = {}
-        self.saved = {k: os.environ.get(k) for k in ("FACTORY_QUEUE_TOKEN", "FACTORY_QUEUE_URL", "FACTORY_QUEUE_AGENT", "TSF_WORKER", "TSF_QUEUE_DIR")}
+        self.saved = {k: os.environ.get(k) for k in ("FACTORY_QUEUE_TOKEN", "FACTORY_QUEUE_URL", "FACTORY_QUEUE_AGENT", "TSF_WORKER", "TSF_QUEUE_DIR", "TSF_NO_DOTENV")}
         self.tmp = tempfile.mkdtemp()
-        os.environ.update(FACTORY_QUEUE_TOKEN=TOKEN, FACTORY_QUEUE_URL=self.url, TSF_QUEUE_DIR=self.tmp)
+        os.environ.update(FACTORY_QUEUE_TOKEN=TOKEN, FACTORY_QUEUE_URL=self.url, TSF_QUEUE_DIR=self.tmp, TSF_NO_DOTENV="1")
         os.environ.pop("FACTORY_QUEUE_AGENT", None); os.environ.pop("TSF_WORKER", None)
         from tsf import config as C; C.load(reload=True)
 
@@ -144,7 +144,8 @@ class RemoteQueue(unittest.TestCase):
             Q.claim(item_id="q_1")
 
     def test_cli_remote(self):
-        env = dict(os.environ, FACTORY_QUEUE_TOKEN=TOKEN, FACTORY_QUEUE_URL=self.url)
+        env = dict(os.environ, FACTORY_QUEUE_TOKEN=TOKEN, FACTORY_QUEUE_URL=self.url, TSF_NO_DOTENV="1")
+        env.pop("FACTORY_QUEUE_AGENT", None)
         def run(*args, e=env):
             return subprocess.run([sys.executable, os.path.join(REPO, "factory.py"), "queue", *args], capture_output=True, text=True, env=e, encoding="utf-8")
         self.assertEqual(run("backend").stdout.strip(), "remote")

@@ -70,13 +70,16 @@ def _merge(a, b):
 
 
 def load_dotenv(path=None):
+    if path is None and (os.environ.get("TSF_NO_DOTENV") or "").strip().lower() in ("1", "true", "yes"):
+        return
     path = path or os.path.join(REPO, ".env")
     if not os.path.isfile(path): return
-    for line in open(path, encoding="utf-8"):
-        line = line.strip()
-        if not line or line.startswith("#") or "=" not in line: continue
-        k, v = line.split("=", 1); k = k.strip().removeprefix("export ").strip(); v = v.strip().strip('"').strip("'")
-        if k and k not in os.environ: os.environ[k] = v
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line: continue
+            k, v = line.split("=", 1); k = k.strip().removeprefix("export ").strip(); v = v.strip().strip('"').strip("'")
+            if k and k not in os.environ: os.environ[k] = v
 
 
 _CFG = None

@@ -13,6 +13,8 @@ def _factory(*args, env=None):
 
 
 def _claimer(qdir, n, out):
+    os.environ["TSF_NO_DOTENV"] = "1"
+    os.environ.pop("FACTORY_QUEUE_TOKEN", None)
     os.environ["TSF_QUEUE_DIR"] = qdir
     from tsf import config as C; C.load(reload=True)
     from tsf import queue as Q
@@ -82,23 +84,30 @@ class Contracts(unittest.TestCase):
 class Queue(unittest.TestCase):
     def test_concurrent_claims_never_duplicate(self):
         saved_token = os.environ.pop("FACTORY_QUEUE_TOKEN", None)  # este teste é da fila local em arquivo
+        saved_no_dotenv = os.environ.get("TSF_NO_DOTENV")
+        os.environ["TSF_NO_DOTENV"] = "1"
         tmp = tempfile.mkdtemp()
-        os.environ["TSF_QUEUE_DIR"] = tmp
-        from tsf import config as C; C.load(reload=True)
-        from tsf import queue as Q
-        ids = [Q.add("https://vt.tiktok.com/T%02d/" % i)["id"] for i in range(12)]
-        ctx = multiprocessing.get_context("spawn"); out = ctx.Queue()
-        ps = [ctx.Process(target=_claimer, args=(tmp, 6, out)) for _ in range(3)]
-        for p in ps: p.start()
-        got = [x for _ in ps for x in out.get(timeout=60)]
-        for p in ps: p.join(30)
-        self.assertEqual(sorted(got), sorted(ids)); self.assertEqual(len(set(got)), len(got))
-        Q.finish(ids[0]); Q.finish(ids[1], failed=True, note="teste"); Q.release(ids[2])
-        st = {i["id"]: i["status"] for i in Q.list_items()}
-        self.assertEqual((st[ids[0]], st[ids[1]], st[ids[2]]), ("done", "failed", "pending"))
-        self.assertFalse(os.path.exists(os.path.join(tmp, ".lock")))
-        shutil.rmtree(tmp, ignore_errors=True); os.environ.pop("TSF_QUEUE_DIR")
-        if saved_token is not None: os.environ["FACTORY_QUEUE_TOKEN"] = saved_token
+        try:
+            os.environ["TSF_QUEUE_DIR"] = tmp
+            from tsf import config as C; C.load(reload=True)
+            from tsf import queue as Q
+            ids = [Q.add("https://vt.tiktok.com/T%02d/" % i)["id"] for i in range(12)]
+            ctx = multiprocessing.get_context("spawn"); out = ctx.Queue()
+            ps = [ctx.Process(target=_claimer, args=(tmp, 6, out)) for _ in range(3)]
+            for p in ps: p.start()
+            got = [x for _ in ps for x in out.get(timeout=60)]
+            for p in ps: p.join(30)
+            self.assertEqual(sorted(got), sorted(ids)); self.assertEqual(len(set(got)), len(got))
+            Q.finish(ids[0]); Q.finish(ids[1], failed=True, note="teste"); Q.release(ids[2])
+            st = {i["id"]: i["status"] for i in Q.list_items()}
+            self.assertEqual((st[ids[0]], st[ids[1]], st[ids[2]]), ("done", "failed", "pending"))
+            self.assertFalse(os.path.exists(os.path.join(tmp, ".lock")))
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+            os.environ.pop("TSF_QUEUE_DIR", None)
+            if saved_no_dotenv is None: os.environ.pop("TSF_NO_DOTENV", None)
+            else: os.environ["TSF_NO_DOTENV"] = saved_no_dotenv
+            if saved_token is not None: os.environ["FACTORY_QUEUE_TOKEN"] = saved_token
 
 
 class Pipeline(unittest.TestCase):
