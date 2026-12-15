@@ -10,6 +10,16 @@ Dono: Arthur Gonçalves (perfil TikTok "Faro de Produtos"). Tudo em **português
 - Nunca commitar `work/`, `.venv/`, `.tools/` (Blender), frames, vídeos de referência baixados ou renders.
 - Antes de commitar: `python -m unittest discover -s tests` e `python -m unittest discover -s runpod/tests` passando.
 
+### Entrega de vídeo (5 passos obrigatórios — sem pular nenhum)
+Vídeo que não está no app não existe para o Arthur. Uma entrega de vídeo só está **PRONTA** quando TODOS estes 5 passos foram concluídos:
+1. **QA passou de verdade**: `tools/validate-deliverable.mjs` e `tools/audio-qa.py` sem falhas (`factory qa <slug>` exit 0).
+2. **Copiar para `deliveries/<slug>/`**: copie `work/<slug>/app/` (`video-web.mp4` até 8 MB, `cover.jpg`, `card.json`) mais `work/<slug>/deliverable.json` para `deliveries/<slug>/` no repo `tiktok-shop-factory` (nunca copie o master `video.mp4` grande nem nada de `work/`). Se o `.gitignore` bloquear `.mp4` ou `.jpg`, use `git add -f deliveries/<slug>/` **só** nessa pasta.
+3. **Commit e push na `main`**: rode `git pull --rebase origin main` antes, faça o commit em pt-BR e `git push origin main`. Sem push, não conta.
+4. **Fechar na fila**: marque o item na fila com o slug: `factory queue done <id> --slug <slug>` (se o vídeo não veio da fila, crie e assuma o item primeiro com `factory queue add` + `claim`).
+5. **Comprovar ao Arthur**: no fim, mostre o **hash do commit** e o caminho **`deliveries/<slug>/`**.
+
+**Proibido mexer no código do app ou fazer deploy na Vercel**: o Grok Bot vigia `deliveries/` e publica no app sozinho.
+
 ## 1. O que é
 Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo novo no formato explicador 3D "como funciona", pronto para o app (PWA) do Arthur: vídeo, capa, termo de busca, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`.
 
@@ -59,7 +69,7 @@ Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + h
 - Configuração única: `factory.config.yaml` (+ `.env`). Nunca escreva caminho absoluto de máquina no código (o projeto roda em macOS, Windows e Linux).
 - Script de cenas: gerado de `templates/blender-3d-explainer/scenes_template.py`; caminhos sempre relativos a `ROOT`; registre todo movimento com `EV`/`EVF` (vira SFX).
 - Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render na nuvem: `runpod/` (pod sempre apagado; teto de custo).
-- **Render padrão = RunPod** (desde 14/12/2026): `factory render <slug>` usa o RunPod quando `RUNPOD_API_KEY` está definida e cai no Blender local (CPU) quando não está ou quando o RunPod falha. Ele usa as mesmas configurações do render local aprovado (720x1280, 6 amostras, OIDN), então os frames ficam idênticos. Se a GPU preferida (RTX 4090) não tiver vaga, o orquestrador tenta outras GPUs com OptiX (comunidade e Secure Cloud), da mais barata para a mais cara, por até 15 min. Force com `--backend local-cpu|local-gpu|runpod`. Para completar um render local parado, pare antes o processo local (um só escritor em `frames/`) e rode com `--existing skip`. Detalhes: `runpod/README.md`.
+- **Render padrão = RunPod (720x1280, 6 amostras, OIDN)** (desde 14/12/2026): `factory render <slug>` usa o RunPod quando `RUNPOD_API_KEY` está definida e cai no Blender local (CPU) quando não está ou quando o RunPod falha. Ele usa as configurações fixas e obrigatórias do render aprovado (**`720x1280`, `6 amostras`, `OIDN`**, `--existing skip`) — **proibido reduzir resolução (ex.: `540x960`) ou amostras abaixo do padrão**. Se a GPU preferida (RTX 4090) não tiver vaga, o orquestrador tenta outras GPUs com OptiX (comunidade e Secure Cloud), da mais barata para a mais cara, por até 15 min. Force com `--backend local-cpu|local-gpu|runpod`. Para completar um render local parado, pare antes o processo local (um só escritor em `frames/`) e rode com `--existing skip`. Detalhes: `runpod/README.md`.
 - Antes de cada vídeo: ler `docs/PRE_RENDER_CHECKLIST.md`.
 - Mudou uma regra? Atualize este arquivo, rode `python scripts/sync_agent_docs.py` e commite junto.
 
