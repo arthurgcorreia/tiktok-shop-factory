@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "timezone": "America/Sao_Paulo",
+  "jobs": [
+    {
+      "id": "insights-daily",
+      "title": "Insights de retenção",
+      "owner": "GitHub Actions",
+      "workflow": ".github/workflows/insights-daily.yml",
+      "cron": "0 12 * * *",
+      "cronHuman": "todo dia 09:00 America/Sao_Paulo (12:00 UTC; Brasília não tem horário de verão)",
+      "workflowDispatch": true,
+      "does": "Roda python factory.py insights daily. Sem os secrets, sai 0 e grava analytics/STATUS.md dizendo que espera credencial ou aprovação da API. Se analytics/ mudou, commita na main.",
+      "command": "python factory.py insights daily",
+      "writes": ["analytics"],
+      "reads": ["factory.py", "tools/tiktok_insights/job.py", "AGENTS.md", "orchestrator/SCHEDULES.md"],
+      "secrets": ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN", "TIKTOK_BUSINESS_ID"]
+    }
+  ],
+  "notJobs": [
+    {
+      "id": "grok-vigia-deliveries",
+      "note": "Não é cron deste repositório. O Grok vigia deliveries/ e publica no app fora daqui. Não crie um workflow de 15 minutos para isso."
+    },
+    {
+      "id": "queue-heartbeat",
+      "note": "Não é agenda. Enquanto um item está em andamento, o agente manda factory queue heartbeat <id> a cada poucos segundos (até 30 s). Não há radar de fila a cada 15 minutos no GitHub Actions."
+    }
+  ]
+}

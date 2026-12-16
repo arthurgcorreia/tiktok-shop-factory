@@ -1,5 +1,7 @@
 # AGENTS.md — regras ÚNICAS para qualquer agente de código
 
+Operação para qualquer IA (Claude, Grok, Gemini/Antigravity, Codex): [orchestrator/README.md](orchestrator/README.md). Comece por essa pasta; a `main` é a fonte da verdade.
+
 Vale para Grok Bot, Claude Code, Gemini (Antigravity/Hydrogen), Cursor e qualquer outro agente. `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/` são cópias/ponteiros deste arquivo: **edite só este** e rode `python scripts/sync_agent_docs.py`.
 
 Dono: Arthur Gonçalves (perfil TikTok "Faro de Produtos"). Tudo em **português do Brasil**: docs, commits, mensagens e respostas. Fuso: America/Sao_Paulo.
