@@ -1,0 +1,96 @@
+{
+  "slug": "hand-grip-3d-v1",
+  "caption": "Teu braço é palito? Olha o que o hand grip faz por dentro 💪",
+  "views": 238,
+  "avgWatch": 4.64,
+  "fullWatch": 0.004,
+  "publishedAt": "2026-12-15T14:00:00-03:00",
+  "postId": "7719445271502998805",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719445271502998805",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 25.08,
+  "firstScene": "",
+  "hasTimeline": false,
+  "duration": 58.0,
+  "at1": 0.54,
+  "at2": 0.36,
+  "at3": 0.2,
+  "dropAt1": 0.45999999999999996,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.36,
+      "drop": 0.64,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.2,
+      "atEnd": 0.11,
+      "drop": 0.09000000000000001,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 52.0,
+      "end": 58.0,
+      "atStart": 0.0125,
+      "atEnd": 0.0,
+      "drop": 0.0125,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.45999999999999996,
+      "perSecond": 0.45999999999999996,
+      "fromPct": 1.0,
+      "toPct": 0.54,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.18000000000000005,
+      "perSecond": 0.18000000000000005,
+      "fromPct": 0.54,
+      "toPct": 0.36,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.15999999999999998,
+      "perSecond": 0.15999999999999998,
+      "fromPct": 0.36,
+      "toPct": 0.2,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

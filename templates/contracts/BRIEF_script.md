@@ -1,6 +1,6 @@
 # Brief: roteiro e plano de cenas (script.json)
 
-Siga `AGENTS.md` e `docs/FORMATO_3D_PADRAO.md`. Copie o que converteu na referência (gancho, ritmo, estrutura), adaptado ao formato 3D.
+Siga `AGENTS.md`, `docs/FORMATO_3D_PADRAO.md` e `analytics/LEARNINGS.md`. O CLI acrescenta no fim a seção "O que a retenção mostrou". Nas notas (`checks` e `retentionFixes`) diga como o primeiro frame deste vídeo corrige o gancho fraco do catálogo: close de um objeto que a pessoa já tem, frase de paradoxo nos 2 s, o segundo 2 no mesmo close, personagem só depois. Copie o que converteu na referência (gancho, ritmo, estrutura), adaptado ao formato 3D.
 
 Estrutura da fala (~140–170 palavras ≈ 45–60 s com Will V4):
 Gancho no meio da cena, sem anunciar o formato ("Seu sofá parece limpo." / "O pote ganhou de novo." — nunca "Como funciona X?", "Você sabe como funciona...?" nem "Você sabia...?") → **personagem identificável vivendo a dor** ("Se o teu braço é fininho assim... e até o pote de palmito te vence") → de onde vem o problema → o mecanismo (corte transversal) → resultado satisfatório → "Mas ...? Não!" (mito) → jeito errado → "Só um detalhe: ..." (dica) → "Esse aqui é o <produto>, mais de X mil vendidos" (só com número real) → como usar → "tá com um preço bom, toca em <produto> aqui embaixo" → "E aí, ...?" (pergunta que volta para a dor do personagem).

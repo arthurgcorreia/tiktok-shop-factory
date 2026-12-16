@@ -1,0 +1,278 @@
+{
+  "slug": "papa-bolinhas-3d-v2",
+  "caption": "Agora eu sei por que a blusa faz bolinha 🤯",
+  "views": 237,
+  "avgWatch": 9.32,
+  "fullWatch": 0.011000000000000001,
+  "publishedAt": "2026-12-14T09:20:00-03:00",
+  "postId": "7719133484073127188",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719133484073127188",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": false,
+  "ageHours": 53.75,
+  "firstScene": "s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
+  "hasTimeline": true,
+  "duration": 54.7,
+  "at1": 0.7,
+  "at2": 0.54,
+  "at3": 0.46,
+  "dropAt1": 0.30000000000000004,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.54,
+      "drop": 0.45999999999999996,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.46,
+      "atEnd": 0.27,
+      "drop": 0.19,
+      "sceneId": "s02",
+      "sceneDesc": "blusa 3D cheia de bolinhas"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 39.8763,
+      "end": 42.8763,
+      "atStart": 0.0622474,
+      "atEnd": 0.031236999999999994,
+      "drop": 0.031010400000000007,
+      "sceneId": "s15",
+      "sceneDesc": "PRODUTO REAL (recorte) entra aos 73%"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 48.4,
+      "end": 54.7,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": "s18",
+      "sceneDesc": "CTA: produto real + seta + PAPA BOLINHAS AQUI + pergunta"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.30000000000000004,
+      "perSecond": 0.30000000000000004,
+      "fromPct": 1.0,
+      "toPct": 0.7,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.15999999999999992,
+      "perSecond": 0.15999999999999992,
+      "fromPct": 0.7,
+      "toPct": 0.54,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.09000000000000002,
+      "perSecond": 0.09000000000000002,
+      "fromPct": 0.46,
+      "toPct": 0.37,
+      "sceneId": "s02",
+      "sceneDesc": "blusa 3D cheia de bolinhas",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
+      "kind": null,
+      "start": 0.0,
+      "end": 2.15,
+      "atStart": 1.0,
+      "atEnd": 0.528,
+      "drop": 0.472
+    },
+    {
+      "id": "s02",
+      "desc": "blusa 3D cheia de bolinhas",
+      "kind": null,
+      "start": 2.15,
+      "end": 4.15,
+      "atStart": 0.528,
+      "atEnd": 0.358,
+      "drop": 0.17000000000000004
+    },
+    {
+      "id": "s03",
+      "desc": "atrito: manga esfregando, fibrinhas soltando",
+      "kind": null,
+      "start": 4.15,
+      "end": 6.55,
+      "atStart": 0.358,
+      "atEnd": 0.259,
+      "drop": 0.09899999999999998
+    },
+    {
+      "id": "s04",
+      "desc": "corte transversal: fibras se enroscam e viram bolinha",
+      "kind": null,
+      "start": 6.55,
+      "end": 9.45,
+      "atStart": 0.259,
+      "atEnd": 0.2155,
+      "drop": 0.04350000000000001
+    },
+    {
+      "id": "s05",
+      "desc": "o aparelho: telinha cheia de furinhos",
+      "kind": null,
+      "start": 9.45,
+      "end": 12.4,
+      "atStart": 0.2155,
+      "atEnd": 0.19600000000000004,
+      "drop": 0.019499999999999962
+    },
+    {
+      "id": "s06",
+      "desc": "tela sai: lâmina girando embaixo",
+      "kind": null,
+      "start": 12.4,
+      "end": 15.5,
+      "atStart": 0.19600000000000004,
+      "atEnd": 0.16900000000000004,
+      "drop": 0.026999999999999996
+    },
+    {
+      "id": "s07",
+      "desc": "corte: bolinha entra no furo, lâmina corta; (18,15 corte de câmera) fiapo voa pro compartimento",
+      "kind": null,
+      "start": 15.5,
+      "end": 20.65,
+      "atStart": 0.16900000000000004,
+      "atEnd": 0.15675,
+      "drop": 0.012250000000000039
+    },
+    {
+      "id": "s09",
+      "desc": "mito: 'ele estraga o tecido?'",
+      "kind": null,
+      "start": 20.65,
+      "end": 23.6,
+      "atStart": 0.15675,
+      "atEnd": 0.134,
+      "drop": 0.022749999999999992
+    },
+    {
+      "id": "s10",
+      "desc": "mito desmentido em corte: lâmina atrás da tela, só pega o que tá pra fora",
+      "kind": null,
+      "start": 23.6,
+      "end": 28.1,
+      "atStart": 0.134,
+      "atEnd": 0.09266666666666665,
+      "drop": 0.04133333333333336
+    },
+    {
+      "id": "s11",
+      "desc": "jeito errado: puxar com os dedos",
+      "kind": null,
+      "start": 28.1,
+      "end": 31.05,
+      "atStart": 0.09266666666666665,
+      "atEnd": 0.07825,
+      "drop": 0.014416666666666647
+    },
+    {
+      "id": "s12",
+      "desc": "jeito errado em corte: arranca fibra, bolinha volta pior",
+      "kind": null,
+      "start": 31.05,
+      "end": 34.25,
+      "atStart": 0.07825,
+      "atEnd": 0.07291666666666667,
+      "drop": 0.005333333333333329
+    },
+    {
+      "id": "s13",
+      "desc": "dica: tecido esticado, passar de leve",
+      "kind": null,
+      "start": 34.25,
+      "end": 37.5,
+      "atStart": 0.07291666666666667,
+      "atEnd": 0.067,
+      "drop": 0.005916666666666667
+    },
+    {
+      "id": "s14",
+      "desc": "dica: esvaziar o compartimento",
+      "kind": null,
+      "start": 37.5,
+      "end": 39.85,
+      "atStart": 0.067,
+      "atEnd": 0.062299999999999994,
+      "drop": 0.00470000000000001
+    },
+    {
+      "id": "s15",
+      "desc": "PRODUTO REAL (recorte) entra aos 73%",
+      "kind": null,
+      "start": 39.85,
+      "end": 42.9,
+      "atStart": 0.062299999999999994,
+      "atEnd": 0.031000000000000014,
+      "drop": 0.03129999999999998
+    },
+    {
+      "id": "s16",
+      "desc": "como usar: liga, passa, blusa lisinha",
+      "kind": null,
+      "start": 42.9,
+      "end": 45.85,
+      "atStart": 0.031000000000000014,
+      "atEnd": 0.015374999999999996,
+      "drop": 0.015625000000000017
+    },
+    {
+      "id": "s17",
+      "desc": "prova social: +30 mil vendidos",
+      "kind": null,
+      "start": 45.85,
+      "end": 48.4,
+      "atStart": 0.015374999999999996,
+      "atEnd": 0.01,
+      "drop": 0.005374999999999996
+    },
+    {
+      "id": "s18",
+      "desc": "CTA: produto real + seta + PAPA BOLINHAS AQUI + pergunta",
+      "kind": null,
+      "start": 48.4,
+      "end": 54.7,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    }
+  ]
+}

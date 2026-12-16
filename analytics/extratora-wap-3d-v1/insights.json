@@ -1,0 +1,371 @@
+{
+  "slug": "extratora-wap-3d-v1",
+  "caption": "Eu não fazia ideia do que sai de dentro do sofá 😳",
+  "views": 78,
+  "avgWatch": 5.01,
+  "fullWatch": 0.034,
+  "publishedAt": "2026-12-14T16:11:00-03:00",
+  "postId": "7719239356145323284",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719239356145323284",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 46.9,
+  "firstScene": "s01: gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
+  "hasTimeline": true,
+  "duration": 59.1,
+  "at1": 0.69,
+  "at2": 0.47,
+  "at3": 0.37,
+  "dropAt1": 0.31000000000000005,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.47,
+      "drop": 0.53,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.37,
+      "atEnd": 0.09,
+      "drop": 0.28,
+      "sceneId": "s02",
+      "sceneDesc": "sofá 3D manchado, zoom no assento"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 42.7884,
+      "end": 45.7884,
+      "atStart": 0.021164,
+      "atEnd": 0.02,
+      "drop": 0.0011639999999999984,
+      "sceneId": "s17",
+      "sceneDesc": "PRODUTO REAL (foto oficial recortada) flutuando"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 52.8,
+      "end": 59.1,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0,
+      "sceneId": "s21",
+      "sceneDesc": "CTA: produto real + seta + 'EXTRATORA WAP AQUI' + pergunta (corte 55.85)"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.31000000000000005,
+      "perSecond": 0.31000000000000005,
+      "fromPct": 1.0,
+      "toPct": 0.69,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
+      "moment": "hook",
+      "events": [
+        {
+          "t": 0.97,
+          "type": "grow",
+          "label": "s01: sujeira cresce"
+        },
+        {
+          "t": 0.13,
+          "type": "zoom_in",
+          "label": "motion-scan zoom_in (força 0.62)"
+        },
+        {
+          "t": 0.1,
+          "type": "text_pop",
+          "label": "título \"como funciona a extratora?\""
+        },
+        {
+          "t": 0.1,
+          "type": "appear",
+          "label": "motion-scan appear (força 5.25)"
+        }
+      ]
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.21999999999999997,
+      "perSecond": 0.21999999999999997,
+      "fromPct": 0.69,
+      "toPct": 0.47,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
+      "moment": "hook",
+      "events": [
+        {
+          "t": 2.8,
+          "type": "transition",
+          "label": "corte de cena"
+        },
+        {
+          "t": 3.0,
+          "type": "zoom_in",
+          "label": "motion-scan zoom_in (força 1.07)"
+        },
+        {
+          "t": 0.97,
+          "type": "grow",
+          "label": "s01: sujeira cresce"
+        }
+      ]
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.18,
+      "perSecond": 0.18,
+      "fromPct": 0.37,
+      "toPct": 0.19,
+      "sceneId": "s02",
+      "sceneDesc": "sofá 3D manchado, zoom no assento",
+      "moment": "character",
+      "events": [
+        {
+          "t": 4.2,
+          "type": "transition",
+          "label": "corte de cena"
+        },
+        {
+          "t": 3.0,
+          "type": "zoom_in",
+          "label": "motion-scan zoom_in (força 1.07)"
+        },
+        {
+          "t": 2.8,
+          "type": "transition",
+          "label": "corte de cena"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
+      "kind": null,
+      "start": 0.0,
+      "end": 2.8,
+      "atStart": 1.0,
+      "atEnd": 0.39,
+      "drop": 0.61
+    },
+    {
+      "id": "s02",
+      "desc": "sofá 3D manchado, zoom no assento",
+      "kind": null,
+      "start": 2.8,
+      "end": 4.2,
+      "atStart": 0.39,
+      "atEnd": 0.178,
+      "drop": 0.21200000000000002
+    },
+    {
+      "id": "s03",
+      "desc": "corte transversal do assento: tecido + espuma; poeira, suor, gordura aparecem (corte de câmera 6.15)",
+      "kind": null,
+      "start": 4.2,
+      "end": 7.95,
+      "atStart": 0.178,
+      "atEnd": 0.0835,
+      "drop": 0.09449999999999999
+    },
+    {
+      "id": "s04",
+      "desc": "pano esfregando espalha a mancha",
+      "kind": null,
+      "start": 7.95,
+      "end": 9.65,
+      "atStart": 0.0835,
+      "atEnd": 0.0735,
+      "drop": 0.010000000000000009
+    },
+    {
+      "id": "s05",
+      "desc": "a extratora 3D entra girando: 3 coisas",
+      "kind": null,
+      "start": 9.65,
+      "end": 11.55,
+      "atStart": 0.0735,
+      "atEnd": 0.06483333333333333,
+      "drop": 0.00866666666666667
+    },
+    {
+      "id": "s06",
+      "desc": "1 · borrifa: jato de água com detergente desce nas fibras (corte)",
+      "kind": null,
+      "start": 11.55,
+      "end": 14.7,
+      "atStart": 0.06483333333333333,
+      "atEnd": 0.05811111111111111,
+      "drop": 0.006722222222222213
+    },
+    {
+      "id": "s07",
+      "desc": "2 · escova esfrega e solta a sujeira",
+      "kind": null,
+      "start": 14.7,
+      "end": 17.55,
+      "atStart": 0.05811111111111111,
+      "atEnd": 0.05494444444444445,
+      "drop": 0.003166666666666665
+    },
+    {
+      "id": "s08",
+      "desc": "o segredo: câmera entra na máquina",
+      "kind": null,
+      "start": 17.55,
+      "end": 18.95,
+      "atStart": 0.05494444444444445,
+      "atEnd": 0.05338888888888889,
+      "drop": 0.00155555555555556
+    },
+    {
+      "id": "s09",
+      "desc": "motor 1450 W: hélice girando, ar saindo (vácuo)",
+      "kind": null,
+      "start": 18.95,
+      "end": 22.4,
+      "atStart": 0.05338888888888889,
+      "atEnd": 0.04800000000000001,
+      "drop": 0.005388888888888881
+    },
+    {
+      "id": "s10",
+      "desc": "3 · puxa: água suja sobe das fibras pelo bico até o tanque (corte transversal satisfatório)",
+      "kind": null,
+      "start": 22.4,
+      "end": 25.9,
+      "atStart": 0.04800000000000001,
+      "atEnd": 0.030500000000000006,
+      "drop": 0.0175
+    },
+    {
+      "id": "s11",
+      "desc": "tanque de água suja enchendo marrom ao lado do limpo",
+      "kind": null,
+      "start": 25.9,
+      "end": 27.5,
+      "atStart": 0.030500000000000006,
+      "atEnd": 0.02921052631578947,
+      "drop": 0.0012894736842105348
+    },
+    {
+      "id": "s12",
+      "desc": "mito: molhar o sofá dá mofo? (esporos verdes)",
+      "kind": null,
+      "start": 27.5,
+      "end": 29.75,
+      "atStart": 0.02921052631578947,
+      "atEnd": 0.028026315789473684,
+      "drop": 0.0011842105263157876
+    },
+    {
+      "id": "s13",
+      "desc": "mito derrubado em corte: sucção puxa a água, tecido só úmido (corte de câmera 31.8)",
+      "kind": null,
+      "start": 29.75,
+      "end": 33.75,
+      "atStart": 0.028026315789473684,
+      "atEnd": 0.025921052631578942,
+      "drop": 0.002105263157894742
+    },
+    {
+      "id": "s14",
+      "desc": "jeito errado: pano e balde esfregando (vermelho)",
+      "kind": null,
+      "start": 33.75,
+      "end": 36.15,
+      "atStart": 0.025921052631578942,
+      "atEnd": 0.024657894736842108,
+      "drop": 0.001263157894736834
+    },
+    {
+      "id": "s15",
+      "desc": "jeito errado em corte: água suja desce e empoça na espuma",
+      "kind": null,
+      "start": 36.15,
+      "end": 38.95,
+      "atStart": 0.024657894736842108,
+      "atEnd": 0.023184210526315786,
+      "drop": 0.0014736842105263215
+    },
+    {
+      "id": "s16",
+      "desc": "dica: no final passa devagar só com a sucção (vista de cima, faixa limpa; corte 39.95)",
+      "kind": null,
+      "start": 38.95,
+      "end": 42.8,
+      "atStart": 0.023184210526315786,
+      "atEnd": 0.021157894736842108,
+      "drop": 0.002026315789473678
+    },
+    {
+      "id": "s17",
+      "desc": "PRODUTO REAL (foto oficial recortada) flutuando",
+      "kind": null,
+      "start": 42.8,
+      "end": 45.45,
+      "atStart": 0.021157894736842108,
+      "atEnd": 0.02,
+      "drop": 0.0011578947368421078
+    },
+    {
+      "id": "s18",
+      "desc": "produto real 2º ângulo + '+5 mil vendidos'",
+      "kind": null,
+      "start": 45.45,
+      "end": 47.85,
+      "atStart": 0.02,
+      "atEnd": 0.019999999999999997,
+      "drop": 3.469446951953614e-18
+    },
+    {
+      "id": "s19",
+      "desc": "como usar em 3D: enche, borrifa, esfrega, puxa",
+      "kind": null,
+      "start": 47.85,
+      "end": 50.9,
+      "atStart": 0.019999999999999997,
+      "atEnd": 0.02,
+      "drop": -3.469446951953614e-18
+    },
+    {
+      "id": "s20",
+      "desc": "bico se limpa sozinho",
+      "kind": null,
+      "start": 50.9,
+      "end": 52.8,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
+    },
+    {
+      "id": "s21",
+      "desc": "CTA: produto real + seta + 'EXTRATORA WAP AQUI' + pergunta (corte 55.85)",
+      "kind": null,
+      "start": 52.8,
+      "end": 59.1,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
+    }
+  ]
+}

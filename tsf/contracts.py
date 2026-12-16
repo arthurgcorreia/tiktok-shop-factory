@@ -94,6 +94,7 @@ def script_template(research, analysis):
         "captionSkip": [],
         "cover": {"atShot": "<PREENCHER shot mais bonito/satisfatório>", "titleLines": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
                   "pill": {"text": sold or "<PREENCHER ou null>", "style": "yellow", "emoji": "🔥"}},
+        "retentionFixes": [],
         "checks": {k: {"ok": False, "note": "<PREENCHER onde/como isso acontece no vídeo>"} for k in CHECK_KEYS},
         "referenceNotes": {"hookCopied": "<PREENCHER o que foi copiado da referência>", "analysisSummary": analysis or {}},
     }
@@ -225,4 +226,6 @@ def validate_script(s, research=None):
         v = ch.get(k)
         if not (isinstance(v, dict) and v.get("ok") is True and str(v.get("note", "")).strip()):
             errs.append("checks.%s precisa de ok=true + nota" % k)
+    from tools.tiktok_insights.gate import script_errors
+    errs.extend(script_errors(s))
     return errs, warns

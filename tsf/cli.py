@@ -183,6 +183,22 @@ def build_parser():
     d = sub.add_parser("doctor", help="checar dependências"); d.add_argument("--json", action="store_true"); d.add_argument("--fast", action="store_true", help="não abre o Blender para ler a versão")
     d.set_defaults(fn=lambda a: __import__("tsf.doctor", fromlist=["main"]).main(a.json, a.fast))
     c = sub.add_parser("config", help="mostrar configuração resolvida"); c.set_defaults(fn=cmd_config)
+    ins = sub.add_parser("insights", help="retenção por vídeo (API Business ou curva do Studio)")
+    iss = ins.add_subparsers(dest="icmd", required=True)
+    auth = iss.add_parser("auth", help="imprime a URL de autorização ou troca o code por tokens (não grava segredo no git)")
+    auth.add_argument("--code", help="auth_code de volta do redirect (vale 10 min)")
+    auth.add_argument("--redirect-uri", help="sobrescreve TIKTOK_REDIRECT_URI")
+    auth.add_argument("--out", help="grava o refresh token FORA do repositório")
+    daily = iss.add_parser("daily", help="job diário: casa posts, grava snapshot, sai 0 se faltam credenciais")
+    daily.add_argument("--as-of"); daily.add_argument("--app-json"); daily.add_argument("--no-app", action="store_true"); daily.add_argument("--refresh", action="store_true")
+    back = iss.add_parser("backfill", help="todas as entregas, inclusive as já postadas; sem API, relê analytics/")
+    back.add_argument("--as-of"); back.add_argument("--app-json"); back.add_argument("--no-app", action="store_true"); back.add_argument("--refresh", action="store_true")
+    imp = iss.add_parser("import", help="importa curva JSON/CSV do Studio e gera insights")
+    imp.add_argument("file"); imp.add_argument("--as-of"); imp.add_argument("--app-json"); imp.add_argument("--no-app", action="store_true")
+    imp.add_argument("--slug", help="slug único quando o CSV não tem a coluna")
+    imp.add_argument("--as", dest="slot", choices=["auto", "48h", "7d"], default="auto")
+    iss.add_parser("status", help="mostra analytics/STATUS.md")
+    ins.set_defaults(fn=lambda a: __import__("tools.tiktok_insights.job", fromlist=["run_cli"]).run_cli(a))
     return ap
 
 

@@ -1,0 +1,96 @@
+{
+  "slug": "ent_escova_v3",
+  "caption": "Parei de esfregar o box de joelho 🙌",
+  "views": 70,
+  "avgWatch": 3.06,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-13T18:54:00-03:00",
+  "postId": "7718910407133449493",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7718910407133449493",
+  "matchConfidence": 0.99,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": false,
+  "ageHours": 68.18,
+  "firstScene": "",
+  "hasTimeline": false,
+  "duration": 41.0,
+  "at1": 0.67,
+  "at2": 0.29,
+  "at3": 0.14,
+  "dropAt1": 0.32999999999999996,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.29,
+      "drop": 0.71,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.14,
+      "atEnd": 0.06,
+      "drop": 0.08000000000000002,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 35.0,
+      "end": 41.0,
+      "atStart": 0.020399999999999998,
+      "atEnd": 0.01,
+      "drop": 0.010399999999999998,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.38000000000000006,
+      "perSecond": 0.38000000000000006,
+      "fromPct": 0.67,
+      "toPct": 0.29,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.32999999999999996,
+      "perSecond": 0.32999999999999996,
+      "fromPct": 1.0,
+      "toPct": 0.67,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.14999999999999997,
+      "perSecond": 0.14999999999999997,
+      "fromPct": 0.29,
+      "toPct": 0.14,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

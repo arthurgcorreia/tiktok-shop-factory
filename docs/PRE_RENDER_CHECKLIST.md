@@ -17,6 +17,12 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 12. `sfxLayerStandard`: camada `padrao-v1` aplicada.
 13. `cartCtaFormat` / `maxFiveHashtags` (≤ 5 tags: exatamente 1 `#tiktokshopbrasil` + tags grandes/ativas do nicho ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, conferidas via `stats.videoCount` com `tools/check-hashtags.py` e gravadas em `hashtagCounts`) / `coverDeliverable`.
 14. `relatableCharacter` (desde 14/12/2026): personagem de massinha vivendo a dor exata do espectador logo depois do gancho e resolvido no fim (ver FORMATO_3D_PADRAO › Personagem identificável).
+15. `retentionLearnings` (desde 16/12/2026, obrigatório em toda produção): antes de research, roteiro e cenas, ler `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. O CLI cola a seção **O que a retenção mostrou** no brief. No catálogo lido no Studio em 16/12/2026, todo vídeo perde 30–64% no primeiro segundo e 8 de 9 já estão abaixo da metade aos 2 s. O gancho é o momento fraco nº 1.
+    - Primeiro frame = close estranho de uma coisa que a pessoa já tem e que está errada. Papa-bolinhas (`s01`, tecido com bolinha) segurou 70% em 1 s e média de 9,3 s; extratora (macro da fibra suja) segurou 69%. Projetor v1 abre dentro da lente com o título "como funciona um mini projetor?" e ficou em 36% (média 2,6 s). Vitamina C ("Pele oleosa… olha o que esse kit faz") também 36% e média 1,7 s.
+    - A frase dos 2 s nomeia essa coisa. Modelo: "Agora eu sei por que a blusa faz bolinha". Não serve preço, Natal-oferta ("por menos do que você imagina") nem "kit" como assunto.
+    - O segundo 2 continua no mesmo close. A escova elétrica ainda tem 67% em 1 s e cai para 29% em 2 s: o frame 1 sozinho não segura.
+    - Personagem só depois do gancho (~3 s). Vitamina C está em 9% aos 3 s: o boneco não chega a ser visto.
+    - Roteiro/deliverable com `createdAt` ≥ 2026-12-17: as notas (`checks`, `retentionFixes` ou `prerenderNotes`) precisam citar como este vídeo corrige cada momento recorrente (gancho: as palavras "gancho", "primeiro frame" ou "primeiro segundo"). Sem `analytics/learnings.json`, ou em entrega mais antiga, o validador não reprova.
 
 ## Som
 Voz Will `CstacWqMhJQlnfLPxRG4` no eleven_v4 (padrão permanente desde 14/12/2026; `voice` no deliverable.json), música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.

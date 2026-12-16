@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-16T18:05:00+00:00",
+  "linked": [
+    {
+      "slug": "corda-pular-3d-v1",
+      "tiktokPostId": "7719439834787564820",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "ent_escova_v3",
+      "tiktokPostId": "7718910407133449493",
+      "matchConfidence": 0.99,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "extratora-wap-3d-v1",
+      "tiktokPostId": "7719239356145323284",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "hand-grip-3d-v1",
+      "tiktokPostId": "7719445271502998805",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "kit-morango-natal-3d-v1",
+      "tiktokPostId": "7719293707870178581",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "papa-bolinhas-3d-v2",
+      "tiktokPostId": "7719133484073127188",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "projetor-hy320-3d-v1",
+      "tiktokPostId": "7719438885851303189",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "raspador-lingua-3d-v1",
+      "tiktokPostId": "7719440599883009300",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "skincare-vitc-3d-v1",
+      "tiktokPostId": "7719637993958542612",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    }
+  ],
+  "pending": [
+    {
+      "slug": "barbeador-3em1-3d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "ent_papa_bolinhas_v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "fronha-cetim-3d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "hand-grip-3d-v2",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "kit-salicilico-3d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "kit-salicilico-3d-v2",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "pasta-roxa-3d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "projetor-hy320-3d-v2",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    }
+  ]
+}

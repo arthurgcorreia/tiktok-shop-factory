@@ -1,6 +1,6 @@
 # Brief: cenas 3D no Blender
 
-O `factory blender` já gerou `timeline.json` (tempos de cada shot, a partir da voz), `overlay.json` e o esqueleto `blender/<slug>_3d.py` com um `def sNN()` por shot marcado com `TODO_AGENT`.
+Leia a seção "O que a retenção mostrou" (o CLI cola abaixo, a partir de `analytics/LEARNINGS.md`). O `s01` é o close do objeto da pessoa, não a peça abstrata do aparelho, e o segundo 2 continua nesse close. O `factory blender` já gerou `timeline.json` (tempos de cada shot, a partir da voz), `overlay.json`, `scene-plan.json` e o esqueleto `blender/<slug>_3d.py` com um `def sNN()` por shot marcado com `TODO_AGENT`.
 
 Para cada shot:
 1. Leia `desc`/`kind` no `timeline.json` e o que a voz diz naquele trecho.

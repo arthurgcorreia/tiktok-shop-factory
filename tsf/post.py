@@ -157,6 +157,11 @@ def build_deliverable(P, qa_passed=None, dry=False):
     hc = s.get("hashtagCounts") if s.get("hashtagCounts") is not None else old.get("hashtagCounts")
     if hc is not None:
         d["hashtagCounts"] = hc
+    from tools.tiktok_insights.gate import section_markdown
+    d["retentionReport"] = section_markdown().strip()
+    os.makedirs(P.p("qa"), exist_ok=True)
+    with open(P.p("qa", "retencao.md"), "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(d["retentionReport"] + "\n")
     if dry: d["dryRun"] = True
     write_json(P.p("deliverable.json"), d)
     return d
@@ -200,5 +205,10 @@ def deliver(P, dry=False, to=None):
         dest = os.path.join(C.repo_path(dest), P.slug); os.makedirs(dest, exist_ok=True)
         for f in os.listdir(app): shutil.copy2(os.path.join(app, f), os.path.join(dest, f))
         log("card copiado para " + dest, kind="ok")
+    if not dry:
+        from tools.tiktok_insights.timeline import archive_for_delivery
+        copied = archive_for_delivery(P.root, P.slug, C.REPO)
+        if copied:
+            log("timeline para a retenção em deliveries/%s/: %s" % (P.slug, ", ".join(copied)), kind="ok")
     log("entrega: %s (card.json com vídeo, capa, termo de busca, legenda, nome do produto e texto do botão)" % os.path.relpath(app, C.REPO), kind="ok")
     return card

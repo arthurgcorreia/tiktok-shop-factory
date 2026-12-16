@@ -1,0 +1,107 @@
+{
+  "slug": "projetor-hy320-3d-v1",
+  "caption": "Cinema em casa nesse Natal por menos do que você imagina 🎄🎬",
+  "views": 186,
+  "avgWatch": 2.61,
+  "fullWatch": 0.01,
+  "publishedAt": "2026-12-15T10:00:00-03:00",
+  "postId": "7719438885851303189",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719438885851303189",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 29.08,
+  "firstScene": "s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding",
+  "hasTimeline": false,
+  "duration": 60.0,
+  "at1": 0.36,
+  "at2": 0.19,
+  "at3": 0.13,
+  "dropAt1": 0.64,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.19,
+      "drop": 0.81,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.13,
+      "atEnd": 0.060000000000000005,
+      "drop": 0.07,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 42.48,
+      "end": 45.48,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 54.0,
+      "end": 60.0,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.64,
+      "perSecond": 0.64,
+      "fromPct": 1.0,
+      "toPct": 0.36,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.16999999999999998,
+      "perSecond": 0.16999999999999998,
+      "fromPct": 0.36,
+      "toPct": 0.19,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.06,
+      "perSecond": 0.06,
+      "fromPct": 0.19,
+      "toPct": 0.13,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

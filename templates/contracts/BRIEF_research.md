@@ -1,6 +1,6 @@
 # Brief: pesquisa do produto (research.json)
 
-Objetivo: confirmar o produto da referência (ou o produto em alta escolhido) com dados REAIS do TikTok Shop BR.
+Antes de escolher o produto, leia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. O CLI cola embaixo o que a retenção já mostrou. Objetivo: confirmar o produto da referência (ou o produto em alta escolhido) com dados REAIS do TikTok Shop BR.
 1. Abra `analysis/metadata.json` (âncora do produto) e `analysis/analysis.json` (números da referência).
 2. Ache o nome exato, o id e a URL no TikTok Shop BR. Fontes públicas: TokConnect (best-sellers BR / CSV), FastMoss, Kalodata, página do produto; Shopee/Mercado Livre/Amazon só como apoio.
 3. Número de vendas: só com fonte (`soldCount.sourceUrl`). Sem fonte -> `soldCount: null` e explique em `soldCountNote`. **Nunca invente.**

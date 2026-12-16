@@ -85,6 +85,42 @@ if (is3d) {
   chk(vo.model === "eleven_v4" || (vo.model === "eleven_v3" && vo.v4Unavailable === true), `modelo de voz eleven_v4 (tem ${vo.model})`);
 }
 for (const [k, v] of Object.entries(pc)) chk(v === true, `prerenderChecks.${k} não pode ser false`);
+function repoRoot(start) {
+  let d = path.resolve(start);
+  for (let i = 0; i < 8; i++) {
+    if (fs.existsSync(path.join(d, "factory.py")) && fs.existsSync(path.join(d, "tools", "tiktok_insights"))) return d;
+    const parent = path.dirname(d);
+    if (parent === d) break;
+    d = parent;
+  }
+  return null;
+}
+function ingestGate(out) {
+  for (const line of String(out || "").split(/\r?\n/)) {
+    if (line.startsWith("FALHA ")) errs.push(line.slice(6));
+    else if (line.startsWith("ok ")) ok.push(line.slice(3));
+    else if (line.startsWith("AVISO ")) warns.push(line.slice(6));
+  }
+}
+{
+  const root = repoRoot(dir);
+  if (!root) warns.push("retenção: pasta fora do repo, checagem ignorada");
+  else {
+    const bins = [process.env.PYTHON, "python3", "python"].filter(Boolean);
+    let ran = false;
+    for (const bin of bins) {
+      try {
+        ingestGate(execFileSync(bin, ["-m", "tools.tiktok_insights.gate", path.resolve(dir)], { encoding: "utf8", cwd: root }));
+        ran = true;
+        break;
+      } catch (e) {
+        if (e && e.status === 1) { ingestGate((e.stdout || "") + "\n" + (e.stderr || "")); ran = true; break; }
+        if (e && e.code === "ENOENT") continue;
+      }
+    }
+    if (!ran) warns.push("retenção: gate não rodou (python ausente ou módulo indisponível)");
+  }
+}
 chk(["padrao-v1", "padrao-v2", "padrao-v3"].includes(d.sfxProfile), `sfxProfile = padrao-v1, padrao-v2 ou padrao-v3 (tem ${d.sfxProfile})`);
 // SFX v3 — densidade (14/12/2026): no formato 3D o perfil padrao-v3 é OBRIGATÓRIO (SFX_STANDARD.md › SFX v3)
 if (is3d) chk(d.sfxProfile === "padrao-v3", `sfxProfile = padrao-v3 no formato 3d-explainer (tem ${d.sfxProfile})`);

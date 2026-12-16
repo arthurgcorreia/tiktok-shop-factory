@@ -89,6 +89,43 @@ O app (PWA pessoal no iPhone) mostra **só**: vídeo (+ Salvar vídeo), capa (+ 
 ```
 Copiar para o projeto do app: `./factory deliver <slug> --to <pasta-de-assets-do-app>` (ou `paths.app_export_dir`). O deploy do app (Vercel, sempre a mesma URL) acontece no repositório do app, não aqui.
 
+## Retenção, todo dia (local ou na nuvem)
+
+O `main` já traz a rotina. Ela é obrigatória em todo vídeo: o brief de research, roteiro e cenas lê `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Relatórios em `analytics/<slug>/insights.md`. Agenda: GitHub Actions, 09:00 America/Sao_Paulo (12:00 UTC). Sem os secrets o job não falha: grava `analytics/STATUS.md` dizendo que espera credencial/aprovação da API.
+
+Secrets (nomes exatos): `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN`, `TIKTOK_BUSINESS_ID`. No GitHub: Settings → Secrets and variables → Actions. Na máquina, o redirect é `TIKTOK_REDIRECT_URI` (https, termina em `/`).
+
+Bash:
+
+```bash
+read -rs TIKTOK_CLIENT_KEY; export TIKTOK_CLIENT_KEY; echo
+read -rs TIKTOK_CLIENT_SECRET; export TIKTOK_CLIENT_SECRET; echo
+read -rs TIKTOK_REFRESH_TOKEN; export TIKTOK_REFRESH_TOKEN; echo
+read -rs TIKTOK_BUSINESS_ID; export TIKTOK_BUSINESS_ID; echo
+python factory.py insights backfill
+python factory.py insights daily
+python factory.py insights import curva.json
+```
+
+PowerShell (o valor não aparece na tela e não vai para o histórico como texto puro):
+
+```powershell
+function Set-TsfSecret([string]$Name) {
+  $sec = Read-Host $Name -AsSecureString
+  $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec)
+  try { Set-Item -Path "Env:$Name" -Value ([Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr)) }
+  finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
+}
+Set-TsfSecret TIKTOK_CLIENT_KEY
+Set-TsfSecret TIKTOK_CLIENT_SECRET
+Set-TsfSecret TIKTOK_REFRESH_TOKEN
+Set-TsfSecret TIKTOK_BUSINESS_ID
+python factory.py insights backfill
+python factory.py insights daily
+```
+
+Setup único: app em https://business-api.tiktok.com/ , formulário Accounts API Access (desde 20/03/2026), escopos `video.list` e `video.insights`, `python factory.py insights auth` e depois `python factory.py insights auth --code CODIGO`. O código imprime o refresh token e o open_id. Não commite. Enquanto a API não aprova, `factory insights import` aceita o JSON/CSV do Studio (formato em `AGENTS.md`) e gera o mesmo baseline.
+
 ## Estrutura de pastas
 ```
 factory, factory.cmd, factory.py   entrada do CLI (POSIX, Windows, qualquer)
@@ -96,7 +133,7 @@ factory.config.yaml                configuração única (caminhos, voz, render,
 tsf/                               código do CLI: config, analyze, produce (research/script/voice/blender/render), post (compose/sfx/mix/qa/deliver), queue, doctor, contracts
 lib/blender/                       clay3d.py (geometria massinha) e overlay_lib.py (legendas/pílulas/seta)
 lib/compose/compose.py             composição genérica frames + overlay
-tools/                             validate-deliverable.mjs, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs
+tools/                             validate-deliverable.mjs, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs, tiktok_insights/
 runpod/                            render em GPU na nuvem (+ testes com API falsa)
 templates/                         blender-3d-explainer/scenes_template.py, contracts/BRIEF_*.md, hyperframes-starter (legado)
 assets/                            sound-library/ (efeitos + licenças), music/, fonts/

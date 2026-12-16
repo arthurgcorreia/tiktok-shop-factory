@@ -1,0 +1,62 @@
+{
+  "slot": "48h",
+  "available": true,
+  "early": false,
+  "ageHours": 68.18,
+  "fetchedAt": "2026-12-16T18:05:00+00:00",
+  "source": "studio-curves-2026-12-16.json",
+  "publishedAt": "2026-12-13T18:54:00-03:00",
+  "videoViews": 70,
+  "averageTimeWatched": 3.06,
+  "fullVideoWatchedRate": 0.0,
+  "durationS": 41.0,
+  "impressionSources": [],
+  "engagementLikes": [],
+  "retention": [
+    {
+      "second": 0.0,
+      "percentage": 1.0
+    },
+    {
+      "second": 1.0,
+      "percentage": 0.67
+    },
+    {
+      "second": 2.0,
+      "percentage": 0.29
+    },
+    {
+      "second": 3.0,
+      "percentage": 0.14
+    },
+    {
+      "second": 4.0,
+      "percentage": 0.09
+    },
+    {
+      "second": 6.0,
+      "percentage": 0.06
+    },
+    {
+      "second": 8.0,
+      "percentage": 0.05
+    },
+    {
+      "second": 11.0,
+      "percentage": 0.03
+    },
+    {
+      "second": 36.0,
+      "percentage": 0.02
+    },
+    {
+      "second": 39.0,
+      "percentage": 0.01
+    },
+    {
+      "second": 41.0,
+      "percentage": 0.01
+    }
+  ],
+  "reason": null
+}

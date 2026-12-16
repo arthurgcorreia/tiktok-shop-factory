@@ -1,0 +1,96 @@
+{
+  "slug": "corda-pular-3d-v1",
+  "caption": "No minuto 1 você já para? Olha o que tem dentro dessa corda 👀",
+  "views": 1126,
+  "avgWatch": 5.13,
+  "fullWatch": 0.009000000000000001,
+  "publishedAt": "2026-12-15T10:30:00-03:00",
+  "postId": "7719439834787564820",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719439834787564820",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 28.58,
+  "firstScene": "",
+  "hasTimeline": false,
+  "duration": 58.0,
+  "at1": 0.57,
+  "at2": 0.4,
+  "at3": 0.31,
+  "dropAt1": 0.43000000000000005,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.4,
+      "drop": 0.6,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.31,
+      "atEnd": 0.12,
+      "drop": 0.19,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 52.0,
+      "end": 58.0,
+      "atStart": 0.010000000000000002,
+      "atEnd": 0.01,
+      "drop": 1.734723475976807e-18,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.43000000000000005,
+      "perSecond": 0.43000000000000005,
+      "fromPct": 1.0,
+      "toPct": 0.57,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.16999999999999993,
+      "perSecond": 0.16999999999999993,
+      "fromPct": 0.57,
+      "toPct": 0.4,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.10999999999999999,
+      "perSecond": 0.10999999999999999,
+      "fromPct": 0.31,
+      "toPct": 0.2,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

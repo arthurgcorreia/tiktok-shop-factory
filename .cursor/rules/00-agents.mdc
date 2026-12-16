@@ -71,7 +71,7 @@ Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo nov
 Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md` e `docs/PRE_RENDER_CHECKLIST.md`:
 - **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli.
 - **Proibido gerar imagem ou vídeo com IA** (nada de GenerateImage/GenerateVideo/Veo/Sora/Midjourney/SD). Visual = geometria procedural no Blender + **fotos reais** do produto, sem textos/selos de marketplace.
-- **Gancho em 2 s** (desde 15/12/2026): close 3D estranho + fala e título que entram **no meio da cena** (paradoxo concreto, como @curiio.lab: "Você escova os dentes todo dia."). **Proibido** abrir falando ou escrevendo "Como funciona o/a X?", "Você sabe como funciona...?", "Sabe como funciona...?" ou "Você sabia...?". Quem vê isso já identifica anúncio. O miolo continua explicando o mecanismo; só a abertura para de se anunciar.
+- **Gancho em 2 s** (desde 15/12/2026): close 3D estranho + fala e título que entram **no meio da cena** (paradoxo concreto, como @curiio.lab: "Você escova os dentes todo dia."). **Proibido** abrir falando ou escrevendo "Como funciona o/a X?", "Você sabe como funciona...?", "Sabe como funciona...?" ou "Você sabia...?". Quem vê isso já identifica anúncio. O miolo continua explicando o mecanismo; só a abertura para de se anunciar. A leitura do Studio em 16/12/2026 (`analytics/LEARNINGS.md`) mede isso: todo vídeo postado perde 30–64% no primeiro segundo. O que segurou ~70% foi o close de um objeto que a pessoa já tem (tecido com bolinha, fibra suja do sofá). O que ficou em 36% foi a lente abstrata do projetor e a pergunta genérica de "kit".
 - **Personagem identificável (obrigatório desde 14/12/2026)**: um boneco de massinha 3D vivendo a dor EXATA de quem assiste (ex.: o magrinho de braço "palito" que perde pro pote de palmito), para a pessoa pensar "é eu!". Entra logo depois do gancho (até ~6 s) mostrando a dor, volta no meio (resultado/jeito errado) e aparece **resolvido** no fim (antes do CTA ou Dia 1 x Dia 30). Helper: `lib/blender/character3d.py`. Referência: @ashleyzinhaxz hand grip 30 dias (3,1 mi views; `factory analyze https://vt.tiktok.com/ZSGU5V9JN/`).
 - Meio: **corte transversal** do mecanismo invisível, **resultado satisfatório**, **mito derrubado**, **jeito errado comparado**.
 - **Produto real entra em ~75%** do vídeo (aceito 65–85%) como foto recortada + prova social "+X mil vendidos" (só com número REAL e fonte; sem número = sem selo, nunca inventar), depois como usar.
@@ -114,8 +114,60 @@ Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + h
 - Script de cenas: gerado de `templates/blender-3d-explainer/scenes_template.py`; caminhos sempre relativos a `ROOT`; registre todo movimento com `EV`/`EVF` (vira SFX).
 - Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render na nuvem: `runpod/` (pod sempre apagado; teto de custo).
 - **Render padrão = RunPod (720x1280, 6 amostras, OIDN)** (desde 14/12/2026): `factory render <slug>` usa o RunPod quando `RUNPOD_API_KEY` está definida e cai no Blender local (CPU) quando não está ou quando o RunPod falha. Ele usa as configurações fixas e obrigatórias do render aprovado (**`720x1280`, `6 amostras`, `OIDN`**, `--existing skip`) — **proibido reduzir resolução (ex.: `540x960`) ou amostras abaixo do padrão**. Se a GPU preferida (RTX 4090) não tiver vaga, o orquestrador tenta outras GPUs com OptiX (comunidade e Secure Cloud), da mais barata para a mais cara, por até 15 min. Force com `--backend local-cpu|local-gpu|runpod`. Para completar um render local parado, pare antes o processo local (um só escritor em `frames/`) e rode com `--existing skip`. Detalhes: `runpod/README.md`.
-- Antes de cada vídeo: ler `docs/PRE_RENDER_CHECKLIST.md`.
+- Antes de cada vídeo: ler `docs/PRE_RENDER_CHECKLIST.md`, `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. O brief de research, roteiro e cenas recebe sozinho a seção "O que a retenção mostrou". Roteiro com `createdAt` a partir de 17/12/2026 reprova se as notas não disserem como o vídeo corrige os momentos fracos recorrentes (gancho em primeiro lugar). Entrega anterior a essa data não quebra.
 - Mudou uma regra? O papel `regras` edita este arquivo num worktree, roda `python scripts/sync_agent_docs.py` e o orquestrador dá push na `main`. Sem isso o Antigravity continua na regra velha.
+
+## 9. Retenção (obrigatório em toda produção, local ou na nuvem)
+
+Isto é padrão do factory, não um extra. Um clone novo do `main` já traz o workflow, as ferramentas, o baseline e as entregas. Research, roteiro e cenas **leem** `analytics/LEARNINGS.md` antes de produzir. O job não posta no TikTok e não muda QA, app nem fila, fora o que está escrito aqui.
+
+- **Onde fica:** `analytics/BASELINE.md` (catálogo), `analytics/LEARNINGS.md` (regras do próximo vídeo), `analytics/<slug>/insights.md` (seção "O que a retenção mostrou"), `analytics/<slug>/post.json` (tiktokPostId, shareUrl, publishedAt, matchConfidence), `analytics/<slug>/snapshot-48h.json` e, no 7º dia, `snapshot-7d.json`. Entrega ainda sem post entra em `analytics/catalog.json` como pendente e é tentada de novo todo dia.
+- **Agenda:** GitHub Actions `.github/workflows/insights-daily.yml`, todo dia **09:00 America/Sao_Paulo** (cron `0 12 * * *`, 12:00 UTC) e `workflow_dispatch`. Sem os secrets, o job sai 0 e grava `analytics/STATUS.md` com "aguardando credenciais/aprovação da API". Não apaga curva já importada.
+- **Backfill:** a primeira rodada e qualquer entrega sem `post.json` percorrem `deliveries/`, `examples/` e `GET https://tiktok-shop-app-eta.vercel.app/api/deliverables`. Casam pela legenda (texto sem hashtag; prefixo longo conta). Override manual: `analytics/<slug>/override.json` ou `deliveries/<slug>/post-override.json` com `{"tiktokPostId":"..."}`. Vídeo com 7 dias ou mais grava a curva atual como `snapshot-7d` e marca o de 48 h como indisponível se a janela já passou. Vídeo mais novo grava `snapshot-48h` (se a leitura foi antes de 48 h, o arquivo diz `early: true`).
+- **Timeline:** `factory blender` grava `scene-plan.json`. `factory deliver` copia `timeline.json` e `scene-plan.json` para `deliveries/<slug>/`. Sem timeline, o relatório ainda marca gancho (0–2 s), personagem (3–6 s) e CTA.
+
+Comandos (bash e PowerShell). Segredos nunca em texto puro no comando e nunca no git.
+
+```bash
+read -rs TIKTOK_CLIENT_KEY; export TIKTOK_CLIENT_KEY; echo
+read -rs TIKTOK_CLIENT_SECRET; export TIKTOK_CLIENT_SECRET; echo
+read -rs TIKTOK_REFRESH_TOKEN; export TIKTOK_REFRESH_TOKEN; echo
+read -rs TIKTOK_BUSINESS_ID; export TIKTOK_BUSINESS_ID; echo
+export TIKTOK_REDIRECT_URI="https://exemplo.com/auth/callback/"
+python factory.py insights auth
+python factory.py insights auth --code CODIGO
+python factory.py insights backfill
+python factory.py insights daily
+python factory.py insights import curva.json --as-of 2026-12-16T15:05:00-03:00
+```
+
+```powershell
+function Set-TsfSecret([string]$Name) {
+  $sec = Read-Host $Name -AsSecureString
+  $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($sec)
+  try { Set-Item -Path "Env:$Name" -Value ([Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr)) }
+  finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
+}
+Set-TsfSecret TIKTOK_CLIENT_KEY
+Set-TsfSecret TIKTOK_CLIENT_SECRET
+Set-TsfSecret TIKTOK_REFRESH_TOKEN
+Set-TsfSecret TIKTOK_BUSINESS_ID
+$env:TIKTOK_REDIRECT_URI = "https://exemplo.com/auth/callback/"
+python factory.py insights auth
+python factory.py insights backfill
+python factory.py insights daily
+```
+
+Secrets do GitHub (Settings → Secrets and variables → Actions), com estes nomes: `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_REFRESH_TOKEN`, `TIKTOK_BUSINESS_ID`. O redirect fica só na máquina de quem autoriza (`TIKTOK_REDIRECT_URI`).
+
+Setup único do Arthur: app em https://business-api.tiktok.com/ com o formulário Accounts API Access (obrigatório desde 20/03/2026); escopos `video.list`, `video.insights` e `user.info.basic`; redirect https terminando em `/`; `factory insights auth` na conta @farodeprodutos; o `--code` imprime refresh token e open_id (`TIKTOK_BUSINESS_ID`). Enquanto a API não aprova, a curva do Studio entra pelo importador e gera o mesmo baseline.
+
+Formatos do importador (`factory insights import <arquivo>`):
+
+- Lote do Studio: `{"posts":[{"slugGuess","postId","postUrl","postDate","caption","views","avgWatchTime","fullWatchPct","durationS","curve":[[segundo,percentual],...]}],"notFound":["slug-ainda-nao-postado"]}`. `postDate` sem fuso é America/Sao_Paulo. Percentual 0–100 ou 0–1. A curva é de pontos de mudança; o relatório interpola.
+- Lote genérico: `{"curves":[{"slug":"...","shareUrl":"...","video_view_retention":[{"second":0,"percentage":1}]}]}` ou um mapa `{"slug-ou-url":{"curve":[[0,100],[1,70]]}}`.
+- CSV com cabeçalho: `slug,second,percentage` (opcionais: `share_url`, `published_at`, `views`, `avg_watch`, `full_watch_pct`, `post_id`). Sem coluna `slug`, use `--slug`.
+- `--as auto` (padrão) grava `snapshot-48h` se o post tem menos de 7 dias e `snapshot-7d` se já passou. `--as 48h` ou `--as 7d` força o arquivo. `--app-json` usa uma lista local em vez de chamar o app.
 
 ## Fila remota (API do app)
 

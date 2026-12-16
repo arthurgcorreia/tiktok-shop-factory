@@ -1,0 +1,43 @@
+name: Insights de retenção
+
+on:
+  schedule:
+    # 12:00 UTC = 09:00 America/Sao_Paulo (Brasília não tem horário de verão)
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: insights-retencao
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rodar a rotina diária
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_BUSINESS_ID: ${{ secrets.TIKTOK_BUSINESS_ID }}
+        run: python factory.py insights daily
+      - name: Publicar analytics
+        if: always()
+        run: |
+          git config user.name "factory-insights"
+          git config user.email "noreply@users.noreply.github.com"
+          git add -A analytics
+          if git diff --cached --quiet; then
+            echo "analytics sem mudança"
+          else
+            git commit -m "chore(analytics): rotina diária de retenção"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

@@ -12,6 +12,8 @@ def _copy_brief(P, name):
     src = os.path.join(TEMPLATES, "contracts", name)
     dst = P.contract(name)
     if os.path.isfile(src) and not os.path.isfile(dst): shutil.copy2(src, dst)
+    from tools.tiktok_insights.gate import inject_brief
+    inject_brief(dst)
     return dst
 
 
@@ -19,6 +21,7 @@ def _copy_brief(P, name):
 def research(P, dry=False):
     path = P.contract("research.json")
     meta = read_json(P.p("analysis", "metadata.json"), {})
+    _copy_brief(P, "BRIEF_research.md")
     if not os.path.isfile(path):
         write_json(path, K.research_template(meta)); _copy_brief(P, "BRIEF_research.md")
     r = read_json(path)
@@ -37,6 +40,7 @@ def research(P, dry=False):
 def script(P, dry=False):
     path = P.contract("script.json")
     r = read_json(P.contract("research.json"), {})
+    _copy_brief(P, "BRIEF_script.md")
     if not os.path.isfile(path):
         write_json(path, K.script_template(r, read_json(P.p("analysis", "analysis.json"))))
         _copy_brief(P, "BRIEF_script.md")
@@ -249,6 +253,8 @@ def blender(P, dry=False):
         if dry: log(msg + " (dry-run segue)", kind="warn")
         else: raise StageWaiting(msg)
     write_json(P.p("overlay.json"), ov)
+    from tools.tiktok_insights.timeline import write_scene_plan
+    write_scene_plan(P.root, tl, ov)
     jobs = write_jobs(P, tl)
     path, created = scaffold_scenes(P, tl)
     _copy_brief(P, "BRIEF_blender.md")

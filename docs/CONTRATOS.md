@@ -39,7 +39,8 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 | `arrowAt` | palavra onde a seta pro carrinho começa (padrão "toca") |
 | `captionFixes`, `captionSkip` | correções de palavras na legenda (ex.: {"VAP": "wap"}) e palavras a não mostrar |
 | `cover` | `{atShot ou t, titleLines, pill}` |
-| `checks` | os 15 itens do `docs/PRE_RENDER_CHECKLIST.md`, cada um `{ok: true, note: "onde acontece"}` — atestado honesto do agente |
+| `checks` | os itens do `docs/PRE_RENDER_CHECKLIST.md`, cada um `{ok: true, note: "onde acontece"}` — atestado honesto do agente |
+| `retentionFixes` | lista de frases dizendo como este vídeo corrige os momentos fracos de `analytics/LEARNINGS.md` (gancho / primeiro frame em primeiro lugar). Obrigatório nas notas quando `createdAt` ≥ 2026-12-17 e já existe aprendizado; entrega antiga passa sem esse campo |
 
 Exemplo real válido: `tests/fixtures/extratora-wap-3d-v1/script.json` (reproduz o vídeo aprovado; o teste confere que a timeline gerada bate com a feita à mão).
 
@@ -50,4 +51,4 @@ Gerado por `factory blender` de `templates/blender-3d-explainer/scenes_template.
 Ajuste fino depois de ouvir/rodar o audio-qa: lista de `{"t": 6.17, "type": "transition", "levelDb": -1, "shift": 0, "file": "transition/x.wav", "add": false}`. Rode `factory sfx <slug>`, `mix` e `qa` de novo.
 
 ## Arquivos gerados automaticamente (não editar à mão)
-`timeline.json` (shots/cortes a partir das palavras da voz), `overlay.json` (tempos de título/pílulas/ícones/seta/capa), `audio/tx/transcript.json` (alinhamento da ElevenLabs), `audio/sfx_timeline.json`, `audio/out/plan.json`, `deliverable.json`, `app/card.json`.
+`timeline.json` (shots/cortes a partir das palavras da voz), `scene-plan.json` (o que a retenção mapeia), `overlay.json` (tempos de título/pílulas/ícones/seta/capa), `audio/tx/transcript.json` (alinhamento da ElevenLabs), `audio/sfx_timeline.json`, `audio/out/plan.json`, `deliverable.json`, `app/card.json`.
