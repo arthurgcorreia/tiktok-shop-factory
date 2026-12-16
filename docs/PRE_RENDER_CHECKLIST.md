@@ -4,7 +4,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 
 ## Conteúdo (prerenderChecks no deliverable.json, todos true com honestidade)
 1. `format3dExplainer`: 3D feito à mão no Blender, estilo massinha, estrutura do FORMATO_3D_PADRAO, 45–60 s.
-2. `hookHowItWorks2s`: nos 2 primeiros s, close 3D estranho + gancho no meio da cena (paradoxo concreto). Proibido abrir falando ou titulando "Como funciona X?", "Você sabe como funciona...?" ou "Você sabia...?" (desde 15/12/2026; roteiro com `createdAt` anterior ainda pode usar o título antigo).
+2. `hookHowItWorks2s`: nos 2 primeiros s, close 3D estranho + gancho no meio da cena (paradoxo concreto). Proibido abrir falando ou titulando "Como funciona X?", "Você sabe como funciona...?" ou "Você sabia...?" (desde 15/12/2026; roteiro com `createdAt` anterior ainda pode usar o título antigo). Desde 16/12/2026 o gancho também mira a ferida emocional/insegurança real do público, em 2ª pessoa ("Eu sei que, quando você se olha no espelho, …"), com `painPoint` preenchido no roteiro.
 3. `crossSectionMechanism`: mecanismo mostrado em corte transversal.
 4. `satisfyingResult`: momento satisfatório (corte, sucção, enchendo…).
 5. `mythBusting`: mito derrubado.

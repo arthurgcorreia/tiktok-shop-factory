@@ -104,6 +104,31 @@ class Contracts(unittest.TestCase):
         errs, _ = K.validate_script(covered, self.r)
         self.assertTrue(any("titleLines" in e for e in errs), errs)
 
+    def test_wound_hook_rule_from_17_12(self):
+        from tsf import contracts as K
+        checks = dict(self.s["checks"])
+        checks["relatableCharacter"] = {"ok": True, "note": "boneco no sofá no início e resolvido no fim"}
+        base = dict(self.s, createdAt="2026-12-17", title=["seu sofá", "mente"], checks=checks, hashtagCounts={
+            "#tiktokshopbrasil": 2500000, "#limpezadesofa": 180000, "#extratora": 95000,
+            "#spotcleaner": 64000, "#dicasdecasa": 4200000,
+        })
+        base["cover"] = dict(self.s["cover"], titleLines=["seu sofá", "mente"])
+        base["voiceText"] = self.s["voiceText"].replace(
+            "Como funciona uma extratora de sujeira?", "Eu sei: você esconde esse sofá.", 1)
+        errs, _ = K.validate_script(base, self.r)
+        self.assertTrue(any("painPoint" in e for e in errs), errs)
+        ok = dict(base, painPoint="vergonha do sofá manchado quando chega visita")
+        errs, _ = K.validate_script(ok, self.r)
+        # a trava de retenção (createdAt >= 17/12) é testada à parte
+        self.assertEqual([e for e in errs if "notas não dizem" not in e], [])
+        third = dict(ok, voiceText=self.s["voiceText"].replace(
+            "Como funciona uma extratora de sujeira?", "O sofá guarda poeira, suor e gordura escondidas.", 1))
+        errs, _ = K.validate_script(third, self.r)
+        self.assertTrue(any("2ª pessoa" in e for e in errs), errs)
+        older = dict(base, createdAt="2026-12-16")
+        errs, _ = K.validate_script(older, self.r)
+        self.assertFalse(any("painPoint" in e for e in errs), errs)
+
     def test_legacy_hook_still_requires_como_funciona(self):
         from tsf import contracts as K
         s = dict(self.s, voiceText=self.s["voiceText"].replace(

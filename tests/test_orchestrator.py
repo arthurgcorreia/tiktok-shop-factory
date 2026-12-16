@@ -20,6 +20,9 @@ class OrchestratorSchedule(unittest.TestCase):
     def test_checker_passes_on_repo(self):
         self.assertEqual(_checker().check(REPO), [])
 
+    def test_hook_policy_on_repo(self):
+        self.assertEqual(_checker().check_hook_policy(REPO), [])
+
     def test_script_exit_zero(self):
         proc = subprocess.run(
             [sys.executable, os.path.join(REPO, "tools", "check-orchestrator.py")],

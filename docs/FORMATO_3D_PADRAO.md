@@ -10,7 +10,7 @@ Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual,
 ## Estrutura (45–60 s; % do tempo)
 | % | Beat | O que aparece |
 |---|---|---|
-| 0–4% (0–2 s) | Gancho | close 3D estranho do problema + fala e título **no meio da cena** (paradoxo concreto). Proibido "Como funciona o/a X?", "Você sabe como funciona...?" e "Você sabia...?". Ding de lâmpada no impacto da cena, não numa pergunta de anúncio. Retenção real (16/12/2026): o primeiro frame tem que ser o objeto da pessoa (bolinha no tecido, 70% em 1 s), não a lente do aparelho nem um "kit" (36%). Ver `analytics/LEARNINGS.md`. |
+| 0–4% (0–2 s) | Gancho | close 3D estranho do problema + fala e título **no meio da cena**, batendo na **ferida emocional** de quem assiste (desde 16/12/2026: "Eu sei que, quando você se olha no espelho, …"; 2ª pessoa, forte e até polêmico, sem ofensa gratuita). Proibido "Como funciona o/a X?", "Você sabe como funciona...?" e "Você sabia...?". Ding de lâmpada no impacto da cena, não numa pergunta de anúncio. Retenção real (16/12/2026): o primeiro frame tem que ser o objeto da pessoa (bolinha no tecido, 70% em 1 s), não a lente do aparelho nem um "kit" (36%). Ver `analytics/LEARNINGS.md`. |
 | 4–11% | Personagem | o boneco identificável vivendo a dor exata do espectador ("é eu!") |
 | 4–17% | Problema por dentro | de onde vem o problema (ex.: fibras virando bolinha) em corte transversal |
 | 17–38% | Mecanismo | o produto em 3D, a peça escondida, o mecanismo agindo em CORTE TRANSVERSAL, resultado satisfatório |

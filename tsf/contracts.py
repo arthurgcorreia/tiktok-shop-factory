@@ -20,6 +20,10 @@ HOOK_RULE_FROM = "2026-12-15"
 _AD_HOOK = re.compile(
     r"\b(?:como funcionam?|voce sabe|sabe como|voce sabia|sabia como|sabia que)\b"
 )
+# Pedido do Arthur em 16/12/2026: gancho na ferida emocional ("Eu sei que, quando você se olha no espelho, ...").
+# Roteiros com createdAt >= esta data precisam de painPoint e de fala em 2ª pessoa nas primeiras palavras.
+WOUND_HOOK_RULE_FROM = "2026-12-17"
+_SECOND_PERSON = re.compile(r"\b(?:voce|voces|seu|sua|seus|suas|te|tu)\b")
 HASHTAG_MIN_POSTS = 15_000
 HASHTAG_TARGET_POSTS = 50_000
 SHOT_KINDS = ["hook", "character", "problem", "mechanism", "satisfying", "myth", "wrong", "tip", "product", "proof", "howto", "cta", "other"]
@@ -68,11 +72,12 @@ def script_template(research, analysis):
         "status": "draft",
         "createdAt": __import__("datetime").date.today().isoformat(),
         "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4). "
-                       "Gancho: entre no meio da cena (paradoxo concreto). Proibido abrir com 'Como funciona ...?', 'Você sabe como funciona...?' ou 'Você sabia...?'. "
+                       "Gancho: entre no meio da cena e bata na ferida emocional/insegurança real do público, em 2ª pessoa, forte e até polêmico (modelo: 'Eu sei que, quando você se olha no espelho, ...'). Proibido abrir com 'Como funciona ...?', 'Você sabe como funciona...?' ou 'Você sabia...?'. "
                        "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
         "searchTerm": (research or {}).get("searchTerm"),
+        "painPoint": "<PREENCHER a ferida emocional/insegurança real que o gancho toca (ex.: evita o espelho e as fotos por causa do peso)>",
         "caption": "<PREENCHER texto curto (≤100 caracteres) + até 5 hashtags: exatamente 1 #tiktokshopbrasil + tags do nicho ≥ 50 mil posts (nunca < 15 mil)>",
         "hashtagCounts": {"#tiktokshopbrasil": "<PREENCHER stats.videoCount do TikTok>"},
         "cartCta": "<PREENCHER NOME EM CAIXA ALTA AQUI (≤30)>",
@@ -197,6 +202,12 @@ def validate_script(s, research=None):
             errs.append("cover.titleLines não pode ser 'como funciona' / 'você sabe'. Use a frase curta da cena.")
     elif not _norm(vt).strip().startswith("como funciona"):
         errs.append("voiceText deve começar com 'Como funciona ...?' (gancho em 2 s)")
+    if str(s.get("createdAt") or "9999") >= WOUND_HOOK_RULE_FROM:
+        pp = str(s.get("painPoint") or "").strip()
+        if len(pp) < 10 or has_placeholder(pp):
+            errs.append("painPoint obrigatório: descreva a ferida emocional/insegurança real que o gancho toca (AGENTS.md › Gancho de ferida emocional)")
+        if not _SECOND_PERSON.search(" ".join(_norm(vt).split()[:8])):
+            errs.append("gancho tem que falar com o espectador em 2ª pessoa nas primeiras palavras (ex.: 'Eu sei que, quando você se olha no espelho, ...')")
     n = len(vt.split())
     if not 120 <= n <= 175: errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
     if re.search(r"\d", vt): warns.append("voiceText tem dígitos: no V4 prefira números por extenso (ex.: 'mil quatrocentos e cinquenta')")

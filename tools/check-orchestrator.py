@@ -116,14 +116,32 @@ def check_render_policy(repo=None):
     return errors
 
 
+def check_hook_policy(repo=None):
+    """Gancho de ferida emocional (16/12/2026): AGENTS.md e o validador do roteiro têm que carregar a regra."""
+    repo = repo or REPO
+    errors = []
+    path = os.path.join(repo, "AGENTS.md")
+    agents = open(path, encoding="utf-8").read().replace("**", "") if os.path.isfile(path) else ""
+    if "ferida emocional" not in agents or "Eu sei que, quando você se olha no espelho" not in agents:
+        errors.append("AGENTS.md precisa da regra do gancho de ferida emocional (\"Eu sei que, quando você se olha no espelho, …\")")
+    for forbidden in ("Como funciona", "Você sabe como funciona", "Você sabia"):
+        if forbidden not in agents:
+            errors.append("AGENTS.md perdeu a proibição de abrir com \"%s\"" % forbidden)
+    cpath = os.path.join(repo, "tsf", "contracts.py")
+    contracts = open(cpath, encoding="utf-8").read() if os.path.isfile(cpath) else ""
+    if "WOUND_HOOK_RULE_FROM" not in contracts or "painPoint" not in contracts:
+        errors.append("tsf/contracts.py precisa validar painPoint e a fala em 2ª pessoa (WOUND_HOOK_RULE_FROM)")
+    return errors
+
+
 def main():
-    errors = check() + check_render_policy()
+    errors = check() + check_render_policy() + check_hook_policy()
     for err in errors:
         print("FALHA " + err)
     if errors:
         print("%d falha(s) no orquestrador" % len(errors))
         return 1
-    print("ok: schedules.json bate com os workflows e a ordem do render (local-cpu > RunPod A5000; 3D padrão) confere")
+    print("ok: schedules.json bate com os workflows, a ordem do render (local-cpu > RunPod A5000; 3D padrão) e o gancho de ferida emocional conferem")
     return 0
 
 
