@@ -1,0 +1,121 @@
+{
+ "slug": "hand-grip-3d-v2",
+ "createdAt": "2026-12-15",
+ "format": "3d-explainer",
+ "productName": "Hand Grip Metal 5-165kg com Contador – Resistente Fortalecedor Exercício Braço Antebraço Mola com Ajuste de Força",
+ "productId": "1733463343323907972",
+ "searchTerm": "hand grip com contador",
+ "searchTermEvidence": {
+  "verified": true,
+  "method": "endpoint público de sugestões de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) em 15/12/2026 22:50 BRT",
+  "notes": "Digitando 'hand grip com contador' e também 'hand grip contador' o TikTok devolve exatamente 'hand grip com contador' como sugestão.",
+  "urls": [
+   "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=hand%20grip%20com%20contador"
+  ]
+ },
+ "caption": "Teu aperto de mão escorrega? A culpa nem é da mão 👀 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #academia",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3062722,
+  "#handgrip": 369065,
+  "#treinoemcasa": 1139004,
+  "#musculacao": 1083225,
+  "#academia": 11200118
+ },
+ "hashtagStats": {
+  "method": "TikTok https://www.tiktok.com/api/challenge/detail/?aid=1988&challengeName=<tag> (statsV2.videoCount), 15/12/2026 22:47 BRT | reconferido 16/12/2026 02:52 BRT",
+  "rejected": {
+   "antebraco": 2753,
+   "antebraço": 7689,
+   "pegada": 49153,
+   "sogro": 38575,
+   "apertodemao": 589,
+   "treinoantebraco": 54,
+   "fortalecedordemao": "banida (nicho minúsculo)"
+  }
+ },
+ "cartCta": "HAND GRIP AQUI",
+ "spokenCta": "toca em hand grip aqui embaixo",
+ "commentQuestion": "E aí, teu aperto de mão passa no teste do sogro?",
+ "socialProofText": "+300 vendidos",
+ "socialProofSource": "Shopee BR (fallback, mesmo produto FuturoFit): 317 vendas, nota 4,9, R$ 23,80 — lido em 02/12/2026 via https://treino.net.br/equipamentos/hand-grip/ ; contagem do TikTok Shop não acessível do box. Leitura antiga de 884 (23/10/2026, academiacerta.com/hand-grip-ate-30-reais/) é contraditória, então foi usado o número mais recente e conservador.",
+ "productRevealPct": 0.668,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg",
+  "appAssets": {
+   "video": "/workspace/tts-app-assets/hand-grip-3d-v2.mp4",
+   "cover": "/workspace/tts-app-assets/hand-grip-3d-v2-cover.jpg"
+  }
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "settings": "audio tags [serious]/[surprised]/[curious]/[excited]/[short pause], números por extenso; frase 'Dá pra treinar vendo série ou no ônibus.' cortada por duração; silêncios >0,26 s cortados, atempo 1.15, loudnorm -16",
+  "flowId": "fapGbxTAiiLd92CylCZy"
+ },
+ "character": {
+  "who": "o genro do aperto mole: rapaz de massinha 3D (lib/blender/character3d.py), boné vermelho e camiseta laranja; e o sogro careca de bigode, óculos e camisa azul",
+  "pain": "o aperto de mão escorrega igual sabonete e o sogro olha torto o almoço inteiro (3,3–8,3 s)",
+  "appears": "0–3,3 s (mãos no gancho), 3,3–10,4 s (almoço + mergulho no braço), 30,7–33,8 s (jeito errado), 47,7–52,6 s (ceia de Natal, aperto firme, sogro arregala o olho), 52,6–58 s (CTA ao lado do produto e brinde com o sogro)",
+  "tieToProduct": "o mesmo genro volta resolvido na ceia, ao lado do hand grip real no CTA, e a pergunta final volta pra dor (passa no teste do sogro?)"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true,
+  "relatableCharacter": true
+ },
+ "prerenderNotes": "Gancho paradoxo sem 'como funciona': macro estranho de duas mãos de massinha num aperto, a mão do genro escorrega igual sabonete com bolhas; fala 'Teu aperto de mão escorrega... e a culpa nem é da mão' e título 'a culpa nem é da mão' no meio da cena (1,72 s). Personagem aos 3,3 s (almoço com o sogro), no meio (30,7 s jeito errado) e resolvido no fim (ceia, aperto firme, sogro arregala o olho). Corte transversal do antebraço com músculos e tendões (cordinhas) que dobram os dedos; mito da bolinha de borracha; sobrecarga progressiva 5→10→20 kg com fibras grandes (≥8% da largura); jeito errado x certo; produto real (recorte da foto) aos 38,77 s (66,8%), +300 vendidos com fonte, produto ≥45% da altura no CTA, seta no canto inferior esquerdo livre.",
+ "sfxProfile": "padrao-v3",
+ "script": "Teu aperto de mão escorrega... e a culpa nem é da mão. Sabe quando o sogro aperta e a tua mão escapa igual sabonete? E ele te olha torto o almoço inteiro? Olha o que acontece dentro do teu braço. Os músculos que fecham a mão nem ficam na mão: ficam no antebraço. Eles puxam uns tendões, tipo cordinhas, que dobram os dedos. Antebraço fraco, cordinha frouxa, aperto mole. Mito: apertar bolinha de borracha resolve? Não! A bolinha é leve demais: o músculo acostuma e para de crescer. Ele só engrossa quando a carga aumenta aos pouquinhos. Jeito errado: apertar rapidinho, só pela metade. O certo é fechar até o fim, segurar um segundo e soltar devagar. E aqui entra o hand grip com regulagem: começa leve, vai subindo a carga, e o contador mostra quantas você fez. Esse hand grip com contador já passou de trezentos vendidos. Dois meses depois, na ceia de Natal: aperto firme, e o sogro arregalou o olho. Toca em hand grip aqui embaixo. E aí, teu aperto de mão passa no teste do sogro?",
+ "reference": {
+  "url": "https://vt.tiktok.com/ZSGPDYnsH/",
+  "resolved": "https://www.tiktok.com/@ashleyzinhaxz/video/7715546964862962951",
+  "views": 1000000,
+  "likes": 19300,
+  "saves": 2134,
+  "shares": 596,
+  "comments": 136,
+  "posted": "2026-12-04",
+  "analysis": "/workspace/tiktok-shop-factory-main/work/ref-7715546964862962951-3d-v1/analysis/",
+  "whatWorks": "história universal e engraçada (sogro reprova aperto de mão mole), explicação simples de que os músculos que fecham a mão ficam no antebraço, produto com regulagem e contador, final feliz na ceia de Natal"
+ },
+ "research": {
+  "whyProduct": "Mesmo produto da referência (hand grip pistola com regulagem e contador), já usado no hand-grip-3d-v1; v2 com o ângulo viral da referência (teste do sogro) e personagem identificável.",
+  "priceRange": "R$ 23,80 na Shopee (02/12)",
+  "sources": "research/sources.txt"
+ },
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "music": "sem música (padrão 3D: voz + SFX)",
+  "finalLufs": -14.1,
+  "sfx": "tools/sfx-place.py padrao-v3 da main (audio/sfx_timeline.json + audio/motion-events.json), plano em audio/out/plan.json",
+  "credits": "assets/sound-library da main (CC0); nenhum arquivo novo"
+ },
+ "render": {
+  "engine": "Blender 4.5.17 LTS, Cycles na GPU do RunPod, 6 amostras + OpenImageDenoise, 720x1280, 30 fps, 1740 frames; upscale lanczos+unsharp para 1080x1920",
+  "cost": "RunPod: 11 pods (principal + 5 re-renders), todos terminados; custo estimado taxa x tempo ≈ US$ 0,42"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "sfxPlan": "audio/out/plan.json"
+}
