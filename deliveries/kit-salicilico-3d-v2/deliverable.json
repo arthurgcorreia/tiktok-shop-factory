@@ -1,0 +1,117 @@
+{
+  "slug": "kit-salicilico-3d-v2",
+  "createdAt": "2026-12-15",
+  "format": "3d-explainer",
+  "productName": "Kit Skincare Anti-Oleosidade Salicílico Dermachem Espinhas/Cravos/acne + Sérum Secativo",
+  "productId": "1732260043594237335",
+  "searchTerm": "kit acido salicilico dermachem",
+  "searchTermEvidence": {
+    "verified": true,
+    "method": "endpoint público de sugestões de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) em 15/12/2026 19:55 BRT",
+    "notes": "Digitando 'kit acido salicilico dermachem' o TikTok devolve exatamente esse termo como sugestão; 'kit dermachem' também é sugestão real.",
+    "urls": [
+      "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=kit%20acido%20salicilico%20dermachem"
+    ]
+  },
+  "caption": "Espremeu o cravo e ele voltou maior? Olha o que acontece dentro do poro 👀 #tiktokshopbrasil #cravos #limpezadepele #peleoleosa #skincare",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3061501,
+    "#cravos": 149861,
+    "#limpezadepele": 266175,
+    "#peleoleosa": 206937,
+    "#skincare": 65952838
+  },
+  "hashtagStats": {
+    "method": "TikTok https://www.tiktok.com/api/challenge/detail/?aid=1988&challengeName=<tag> (statsV2.videoCount), 15/12/2026 19:55 BRT | reconferido 15/12/2026 22:45 BRT",
+    "rejected": {
+      "acidosalicilico": 33489,
+      "cravo": 31861,
+      "dermachem": 20278,
+      "cravosnonariz": 1586
+    }
+  },
+  "cartCta": "KIT SALICÍLICO AQUI",
+  "spokenCta": "toca em kit salicílico aqui embaixo",
+  "commentQuestion": "E aí, você já espremeu um cravo e virou espinha?",
+  "socialProofText": "+1 mil vendidos",
+  "socialProofSource": "Shopee BR (fallback): 1.385 vendidos, nota 4,9 — lido via Lupinha em 15/12/2026 19:55 (https://lupinha.com.br/produto/kit-skincare-anti-oleosidade-e-acne-salicilico-serum-secativo-s22098548284/); contagem do TikTok Shop não acessível do box",
+  "productRevealPct": 0.752,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg",
+    "appAssets": {
+      "video": "/workspace/tts-app-assets/kit-salicilico-3d-v2.mp4",
+      "cover": "/workspace/tts-app-assets/kit-salicilico-3d-v2-cover.jpg"
+    }
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "settings": "audio tags [serious]/[surprised]/[curious]/[excited]/[short pause], MAIÚSCULA rara (MAIOR), números por extenso; silêncios >0,26 s cortados, atempo 1.10, loudnorm -16",
+    "flowId": "fapGbxTAiiLd92CylCZy"
+  },
+  "character": {
+    "who": "o espremedor de espelho: menino de massinha 3D (lib/blender/character3d.py), regata branca e short azul, nariz vermelho com cravos pretos",
+    "pain": "toda noite espreme o nariz no espelho e o cravo volta maior (3–6,3 s)",
+    "appears": "3–8,4 s (dor no espelho + mergulho no nariz), 25,1–28,2 s (jeito errado: unha e bucha, rosto vermelho), 48,5–50,6 s (CTA resolvido, nariz limpo, ao lado do kit), 50,6–54,6 s (feliz no espelho com a pergunta)",
+    "tieToProduct": "o mesmo personagem volta resolvido ao lado do kit real no CTA e no espelho; a pergunta final volta pra dor (espremeu e virou espinha?)"
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "relatableCharacter": true
+  },
+  "prerenderNotes": "Gancho sem 'como funciona' (regra da main cbea4ac): macro estranho do nariz com dedos gigantes espremendo, só sai a pontinha e o cravo volta MAIOR; fala 'Você espreme o cravo... e ele volta MAIOR' e título 'e ele volta MAIOR' entram no meio da cena (1,44 s). Corte transversal do poro (sebo + células mortas, oxidação, espremer empurra o resto pro fundo, inflama, bactérias, espinha; ácido salicílico dissolve de dentro pra fora). Produto real em 41,03 s (75,2%).",
+  "sfxProfile": "padrao-v3",
+  "script": "Você espreme o cravo... e ele volta MAIOR. Esse aí é você no espelho, né? Apertando o nariz toda noite. Olha o que acontece por dentro do poro. O cravo é oleosidade e célula morta acumuladas lá no fundo. A pontinha encosta no ar, oxida e fica preta. Mito: espremer limpa o poro? Não! Quando você aperta, só sai a pontinha. O resto é empurrado pra dentro, o poro inflama, as bactérias crescem e vira espinha. Jeito errado: apertar com a unha e esfregar forte. O segredo é o ácido salicílico: ele entra na oleosidade e dissolve o tampão de dentro pra fora. Primeiro, o sabonete tira a oleosidade. Depois, o esfoliante solta as células mortas. O gel de chá verde acalma a pele. E o sérum secativo seca a espinha. Esse é o kit Dermachem com ácido salicílico, quatro passos. Já passou de mil vendidos. Toca em kit salicílico aqui embaixo. E aí, você já espremeu um cravo e virou espinha?",
+  "reference": {
+    "url": "https://vt.tiktok.com/ZSGPDh4Do/",
+    "resolved": "https://www.tiktok.com/@felpera_s/video/7719183755541318964",
+    "views": 717900,
+    "likes": 11400,
+    "saves": 1662,
+    "shares": 552,
+    "comments": 28,
+    "posted": "2026-12-14",
+    "analysis": "/workspace/tiktok-shop-factory/work/ref-7719183755541318964-3d-v1/analysis/analysis.json",
+    "whatWorks": "dor universal (espremer cravo), mecanismo invisível no corte do poro (só sai a ponta, o resto vai pro fundo e vira espinha), ácido salicílico como segredo, kit Dermachem 4 passos com passo a passo, CTA carrinho"
+  },
+  "research": {
+    "whyProduct": "Mesmo produto da referência (kit Dermachem ácido salicílico 4 passos), já validado no kit-salicilico-3d-v1; v2 com o ângulo da referência viral (espremer cravo) e personagem identificável.",
+    "priceRange": "R$ 40,99 na Shopee (13/12)",
+    "sources": "research/sources.txt"
+  },
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "music": "sem música (padrão 3D: voz + SFX)",
+    "finalLufs": -14,
+    "sfx": "tools/sfx-place.py padrao-v3 da main (audio/sfx_timeline.json + audio/motion-events.json), plano em audio/out/plan.json",
+    "credits": "assets/sound-library da main (CC0); nenhum arquivo novo"
+  },
+  "render": {
+    "engine": "Blender 4.5.17 LTS, Cycles na GPU do RunPod, 6 amostras + OpenImageDenoise, 720x1280, 30 fps, 1638 frames; upscale lanczos+unsharp para 1080x1920"
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "sfxPlan": "audio/out/plan.json"
+}
