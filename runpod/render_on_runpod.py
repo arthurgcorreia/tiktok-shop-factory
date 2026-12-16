@@ -19,9 +19,10 @@ import pack_project
 from runpod_api import RunpodClient, ApiError, BASE_URL
 from transport import SshTransport, LocalTransport, TransportError
 
-DEFAULT_GPUS = ['NVIDIA GeForce RTX 4090', 'NVIDIA GeForce RTX 5090', 'NVIDIA GeForce RTX 3090 Ti', 'NVIDIA GeForce RTX 3090', 'NVIDIA RTX A5000']
+# 16/12/2026: A5000 é a preferida (community ~US$ 0,16/h, depois secure ~US$ 0,27/h); sem vaga, A4000 e as outras OptiX mais baratas
+DEFAULT_GPUS = ['NVIDIA RTX A5000', 'NVIDIA RTX A4000']
 # GPUs de fallback (>= ~16 GB, com RT cores/OptiX). Depois da preferida, a ordem e por preco (mais barata primeiro), sempre abaixo de --max-rate.
-FALLBACK_GPUS = ['NVIDIA GeForce RTX 3090', 'NVIDIA GeForce RTX 3090 Ti', 'NVIDIA RTX A5000', 'NVIDIA GeForce RTX 4090',
+FALLBACK_GPUS = ['NVIDIA RTX A4000', 'NVIDIA GeForce RTX 3090', 'NVIDIA GeForce RTX 3090 Ti', 'NVIDIA RTX A5000', 'NVIDIA GeForce RTX 4090',
                  'NVIDIA RTX A4500', 'NVIDIA RTX 4000 Ada Generation', 'NVIDIA GeForce RTX 4080 SUPER', 'NVIDIA GeForce RTX 4080',
                  'NVIDIA RTX A6000', 'NVIDIA GeForce RTX 5080', 'NVIDIA L4', 'NVIDIA RTX 5000 Ada Generation', 'NVIDIA A40',
                  'NVIDIA GeForce RTX 5090', 'NVIDIA L40', 'NVIDIA RTX 6000 Ada Generation', 'NVIDIA L40S']
@@ -250,7 +251,7 @@ class Orchestrator:
                 v = cat.get((g, c))
                 if v is None and cat: continue
                 cands.append(dict(gpu=g, cloud=c, price=(v or {}).get('price'), availability=(v or {}).get('avail'), mem=(v or {}).get('mem')))
-        first = [x for x in cands if x['gpu'] == pref and x['cloud'] == clouds[0]]
+        first = [x for c in clouds for x in cands if x['gpu'] == pref and x['cloud'] == c]  # preferida: community, depois secure
         rest = sorted([x for x in cands if x not in first], key=lambda x: (x['price'] if x['price'] is not None else 9, x['cloud'] != 'COMMUNITY'))
         cands = first + rest
         ok = [x for x in cands if x['price'] is None or x['price'] <= a.max_rate]

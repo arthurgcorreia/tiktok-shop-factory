@@ -299,13 +299,29 @@ def _job_done(P, shot, a, b):
 
 
 def render(P, dry=False, test=None, backend=None, only=None):
+    """Ordem do render 3D (16/12/2026): 1º Blender local-cpu na nuvem do Grok Bot (este box, 8 vCPU, sem GPU);
+    2º RunPod (RTX A5000 community, depois secure; sem vaga: A4000 e outras OptiX mais baratas) como fallback automático
+    quando o local falha, ou quando pedido com --backend runpod. A RUNPOD_API_KEY sozinha NÃO troca o padrão."""
+    try:
+        return _render(P, dry=dry, test=test, backend=backend, only=only)
+    except StageError as e:
+        explicit = (backend or C.get("render.backend") or "local-cpu") == "runpod"
+        rp = C.get("render.runpod") or {}
+        if test or explicit or dry or not rp.get("fallback_on_local_failure", True) or not os.environ.get("RUNPOD_API_KEY"):
+            raise
+        log("render local falhou (%s): fallback automático para o RunPod (A5000)" % str(e)[:300], kind="warn")
+        rc = _render_runpod(P, dry, only)
+        if rc != 0: raise StageError("render local falhou e o fallback no RunPod terminou com código %s" % rc)
+
+
+def _render(P, dry=False, test=None, backend=None, only=None):
     tl = read_json(P.p("timeline.json"))
     if not tl: raise StageError("timeline.json ausente: rode 'factory blender %s'" % P.slug)
-    backend = backend or C.get("render.backend") or "auto"
+    backend = backend or C.get("render.backend") or "local-cpu"
     if backend == "auto":
-        # padrão: RunPod (GPU) quando há RUNPOD_API_KEY; senão, Blender local em CPU
-        backend = "runpod" if os.environ.get("RUNPOD_API_KEY") else "local-cpu"
-        if not test: log("backend de render: %s (%s)" % (backend, "RUNPOD_API_KEY definida" if backend == "runpod" else "sem RUNPOD_API_KEY, render local"))
+        # padrão desde 16/12/2026: Blender local-cpu na nuvem do Grok Bot. A RUNPOD_API_KEY NÃO aciona o RunPod sozinha.
+        backend = "local-cpu"
+    if not test: log("backend de render: %s" % (backend if backend != "runpod" else "runpod (pedido explícito; A5000 primeiro)"))
     if test and backend == "runpod": backend = "local-cpu"   # 1 frame de teste é sempre local (vai para qa/test/)
     script = P.script_py()
     if not os.path.isfile(script): raise StageError("script de cenas ausente: " + script)
@@ -314,10 +330,7 @@ def render(P, dry=False, test=None, backend=None, only=None):
     if backend == "runpod":
         rc = _render_runpod(P, dry, only)
         if rc == 0: return
-        if rc in (130, -2) or C.get("render.runpod.fallback_local") is False:
-            raise StageError("render no RunPod terminou com código %s" % rc)
-        log("RunPod falhou (código %s): continuando no Blender local (CPU), que pula os frames já prontos" % rc, kind="warn")
-        backend = "local-cpu"
+        raise StageError("render no RunPod terminou com código %s; 'factory render %s' segue no local-cpu e pula os frames prontos" % (rc, P.slug))
     bl = C.detect_blender()
     if not bl and not dry: raise StageError("Blender não encontrado: rode scripts/setup.py ou configure tools.blender / BLENDER_BIN")
     bl = bl or "blender"
