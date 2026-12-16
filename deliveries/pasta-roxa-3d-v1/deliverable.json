@@ -1,0 +1,120 @@
+{
+ "slug": "pasta-roxa-3d-v1",
+ "createdAt": "2026-12-16",
+ "format": "3d-explainer",
+ "productName": "TOYADENT Pasta de Dente Ultravioleta Hidroxiapatita Prevenir cáries 90g",
+ "productId": "1734800729707611534",
+ "searchTerm": "pasta de dente ultravioleta",
+ "searchTermEvidence": {
+  "verified": true,
+  "method": "endpoint público de sugestões de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) em 16/12/2026 03:20 BRT",
+  "notes": "Digitando 'pasta de dente ultravioleta' o TikTok devolve exatamente esse termo como 1ª sugestão (e também 'pasta de dente ultravioleta toyadent'); 'toyadent' sugere 'toyadent pasta de dente ultravioleta'.",
+  "urls": [
+   "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=pasta%20de%20dente%20ultravioleta"
+  ]
+ },
+ "caption": "Escovar com mais força deixa o dente MAIS amarelo 😬 #tiktokshopbrasil #dentesbrancos #higienebucal #clareamentodental #sorriso",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3063286,
+  "#dentesbrancos": 107041,
+  "#higienebucal": 199915,
+  "#clareamentodental": 83861,
+  "#sorriso": 987997
+ },
+ "hashtagStats": {
+  "method": "TikTok https://www.tiktok.com/api/challenge/detail/?aid=1988&challengeName=<tag> (statsV2.videoCount), 16/12/2026 03:20 BRT | reconferido 16/12/2026 05:41 BRT",
+  "checkedNotUsed": {
+   "dentista": 1730916,
+   "odontologia": 2109788,
+   "achadinhos": 7025353,
+   "dentes": 129709,
+   "saudebucal": 116049,
+   "cuidadospessoais": 113965,
+   "toyadent": 51312
+  },
+  "rejected": {
+   "pastadedente": 48723,
+   "clareamento": 48141,
+   "sorrisobranco": 13591,
+   "dentesamarelos": 4100,
+   "pastaroxa": 3169,
+   "clareamentodentario": 1016
+  }
+ },
+ "cartCta": "PASTA ROXA AQUI",
+ "spokenCta": "toca em pasta roxa aqui embaixo",
+ "commentQuestion": "E você, escova com força?",
+ "socialProofText": "+100 mil vendidos",
+ "socialProofSource": "TokConnect 'TikTok Shop Best Sellers Brazil' (https://tokconnect.com/trends/products/best-sellers-brazil/, atualizado 15/12/2026, dados do TikTok Shop BR): #19 'TOYADENT PASTA DE DENTE ULTRAVIOLETA', 109 mil unidades em 30 dias até 13/12/2026 (R$ 1,91 mi, 4.908 criadores). Fala/tela usam o arredondamento conservador '+100 mil vendidos' / 'mais de cem mil vendidas só no último mês'. Shopee (lupinha.com.br, 13/12/2026): 10.890 vendidos, nota 4,8, R$ 19,90.",
+ "productRevealPct": 0.666,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg",
+  "appAssets": {
+   "video": "/workspace/tts-app-assets/pasta-roxa-3d-v1.mp4",
+   "cover": "/workspace/tts-app-assets/pasta-roxa-3d-v1-cover.jpg"
+  }
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "settings": "audio tags [serious]/[surprised]/[curious]/[excited]/[short pause], números por extenso; silêncios >0,26 s cortados, atempo 1.12, loudnorm -16; CTA regravado e emendado: 'Toca em pasta roxa aqui embaixo.' (o validador exige o nome do cartCta e proíbe 'carrinho')",
+  "flowId": "fapGbxTAiiLd92CylCZy"
+ },
+ "character": {
+  "who": "Lucas, rapaz de massinha 3D (lib/blender/character3d.py) de camiseta verde-água e topete castanho; amigo de camiseta amarela nas fotos",
+  "pain": "escova com força todo dia, sorri pro espelho e o amarelado continua; passa a esconder o sorriso nas fotos",
+  "appears": "3,0–9,3 s (escovando forte no espelho, close no sorriso amarelo, mergulho no dente), 24,6–27,1 s (tapa a boca na foto), 47,6–49,3 s (mesma foto, sorriso branco), 49,3–54,5 s (CTA ao lado do produto)",
+  "tieToProduct": "a mesma foto volta com o sorriso de volta; no CTA ele aponta a pasta e a pergunta final volta pra dor (escova com força?)"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true,
+  "relatableCharacter": true
+ },
+ "prerenderNotes": "Gancho paradoxo sem 'como funciona': macro estranho de um dente gigante de massinha esfregado com força por uma escova gigante, ficando MAIS amarelo a cada esfregada; fala 'Escovar com mais força deixa o seu dente mais amarelo' e título 'mais força = mais amarelo?' no meio da cena desde 0,25 s. Personagem aos 3,0 s (Lucas escovando forte no espelho), no meio (24,6 s esconde o sorriso na foto) e resolvido no fim (47,6 s sorriso branco na foto, CTA). Corte transversal de livro do dente (tampa abre: esmalte, dentina amarela, polpa); mito/jeito errado (esfregar forte lixa o esmalte e a dentina aparece); pigmentos de café/refri/molho grudam; teoria das cores (roda 3D, amarelo x roxo, bolas se fundem); mecanismo: partículas roxas grandes (≥8% da largura) pousam nas pintas e elas somem; produto real (recorte da foto oficial) aos 36,3 s (66,6%), +100 mil vendidos com fonte, produto ≥45% da altura no CTA, seta no canto inferior esquerdo livre.",
+ "sfxProfile": "padrao-v3",
+ "script": "Escovar com mais força deixa o seu dente mais amarelo. Você escova, escova, sorri pro espelho... e o amarelado continua lá. Olha o que acontece dentro do dente. O esmalte é uma camada meio transparente, e embaixo dele fica a dentina, que é amarelada por natureza. Quando você esfrega com força, você lixa o esmalte, e a dentina aparece ainda mais. E o café, o refri e o molho deixam pigmentos amarelos grudados por cima. Aí você começa a esconder o sorriso nas fotos. Só que a teoria das cores tem um truque: o oposto do amarelo é o roxo. Quando os dois se misturam, o amarelo perde força. É isso que a pasta de dente ultravioleta da Toyadent faz: ela é roxa, e enquanto você escova, as partículas roxas disfarçam o amarelado, sem agente clareador e sem lixar o esmalte. Já são mais de cem mil vendidas só no último mês. E o sorriso volta pra foto. Toca em pasta roxa aqui embaixo. E você, escova com força? Comenta aí.",
+ "reference": {
+  "url": "https://vt.tiktok.com/ZSGPDBP4q/",
+  "resolved": "https://www.tiktok.com/@milly._indica/video/7709311040638717202",
+  "uploader": "octodicas",
+  "views": 1400000,
+  "likes": 17800,
+  "saves": 2097,
+  "shares": 635,
+  "comments": 159,
+  "posted": "2026-11-18",
+  "analysis": "/workspace/tiktok-shop-factory-main/work/ref-7709311040638717202-3d-v1/analysis/",
+  "whatWorks": "dor universal (dente amarelo mesmo escovando), teoria das cores simples (amarelo x roxo se anulam), produto visualmente diferente (pasta roxa), CTA direto"
+ },
+ "research": {
+  "whyProduct": "mesmo produto da referência (Toyadent Ultravioleta, pasta roxa com teoria das cores), #19 entre os mais vendidos do TikTok Shop BR em 30 dias",
+  "sources": "research/sources.txt"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "audioQaReportWeb": "qa/audio-web/report.json",
+ "sfxPlan": "audio/out/plan.json",
+ "durationS": 54.5
+}
