@@ -76,14 +76,54 @@ def check(repo=None):
     return errors
 
 
+def check_render_policy(repo=None):
+    """Ordem do render 3D (16/12/2026): local-cpu padrão; RunPod A5000 só 2ª opção; 3D é o formato padrão; 2D só por flag."""
+    repo = repo or REPO
+    errors = []
+    try:
+        data = json.load(open(os.path.join(repo, "orchestrator", "schedules.json"), encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return errors  # check() já acusa
+    pol = data.get("renderPolicy")
+    if not isinstance(pol, dict):
+        return ["schedules.json sem renderPolicy (ordem do render 3D)"]
+    cfg_path = os.path.join(repo, "factory.config.yaml")
+    cfg = open(cfg_path, encoding="utf-8").read() if os.path.isfile(cfg_path) else ""
+    m = re.search(r"(?m)^\s{2}backend:\s*([\w-]+)", cfg)
+    backend = m.group(1) if m else None
+    if pol.get("default3d") != "local-cpu" or backend != "local-cpu":
+        errors.append("render 3D padrão tem que ser local-cpu (renderPolicy=%s, factory.config.yaml=%s)" % (pol.get("default3d"), backend))
+    g = re.search(r'(?m)^\s+gpus:\s*"([^"]*)"', cfg)
+    gpus = [x.strip() for x in (g.group(1) if g else "").split(",") if x.strip()]
+    if not gpus or gpus[0] != "NVIDIA RTX A5000" or (pol.get("runpodGpus") or [None])[0] != "NVIDIA RTX A5000":
+        errors.append("RunPod (2ª opção) tem que preferir a NVIDIA RTX A5000 (config: %s; renderPolicy: %s)" % (gpus, pol.get("runpodGpus")))
+    fx = pol.get("fixed") or {}
+    if fx.get("resolution") != "720x1280" or fx.get("samples") != 6 or fx.get("denoiser") != "oidn" or fx.get("existing") != "skip":
+        errors.append("renderPolicy.fixed tem que ser 720x1280, 6 amostras, oidn, --existing skip")
+    if (pol.get("format") or {}).get("default") != "3d":
+        errors.append("formato padrão tem que ser 3d (2D só por flag)")
+    agents = open(os.path.join(repo, "AGENTS.md"), encoding="utf-8").read() if os.path.isfile(os.path.join(repo, "AGENTS.md")) else ""
+    if "nunca no RunPod" not in agents.replace("**", "") or "1ª opção (padrão)" not in agents:
+        errors.append("AGENTS.md precisa da ordem do render (1ª opção local-cpu) e da regra do Antigravity (nunca no RunPod)")
+    try:
+        import sys as _s
+        _s.path.insert(0, repo)
+        from tsf.cli import build_parser
+        if build_parser().parse_args(["run", "x"]).format not in (None, "3d"):
+            errors.append("factory run precisa ser 3D por padrão")
+    except Exception as exc:  # noqa: BLE001
+        errors.append("não consegui conferir o padrão do factory run: %s" % exc)
+    return errors
+
+
 def main():
-    errors = check()
+    errors = check() + check_render_policy()
     for err in errors:
         print("FALHA " + err)
     if errors:
         print("%d falha(s) no orquestrador" % len(errors))
         return 1
-    print("ok: schedules.json bate com os workflows")
+    print("ok: schedules.json bate com os workflows e a ordem do render (local-cpu > RunPod A5000; 3D padrão) confere")
     return 0
 
 

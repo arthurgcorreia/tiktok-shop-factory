@@ -61,7 +61,7 @@ Dica de paralelismo: as cenas são independentes por shot. O orquestrador pode d
 2. Cada tarefa num worktree próprio (`.worktrees/<papel>-<assunto>`). Ninguém edita o checkout principal.
 3. Só trabalhe em `work/<slug>` de item que **você** pegou (`claimedBy`). O `factory queue list` mostra o dono. O `work/` do worktree não é o do outro agente.
 4. Slugs únicos: o `analyze` cria `<produto>-3d-vN` com o próximo N livre; para variações do mesmo produto use `--slug produto-3d-v2`.
-5. Render pesado: um render por máquina (`render.processes` já paraleliza). RunPod é por vídeo e apaga o pod no fim. Um só escritor em `frames/`.
+5. Render pesado: o Antigravity renderiza **só na nuvem dele** (`factory render <slug> --backend local-cpu`), nunca no PC do Arthur e nunca no RunPod. Um render por máquina (`render.processes` já paraleliza). Um só escritor em `frames/`.
 6. Código e docs: branch `agente/<papel>/<assunto>`, push da branch, merge na `main` pelo orquestrador, `git pull --rebase` antes do push da `main`, testes passando (`CONTRIBUTING.md`). `work/` nunca vai pro git. Sem push na `main`, o Antigravity não vê.
 
 ## Onde ficam as saídas

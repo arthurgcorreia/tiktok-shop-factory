@@ -44,6 +44,12 @@ git worktree add .worktrees/<papel>-<assunto> -b agente/<papel>/<assunto> origin
 - O agente commita na branch `agente/<papel>/<assunto>` e faz `git push -u origin` dessa branch.
 - O orquestrador confere, faz o merge na `main` (`git pull --rebase origin main` antes), `git push origin main` e remove o worktree (`git worktree remove`).
 
+### Onde cada agente trabalha (obrigatório desde 16/12/2026)
+
+- **Antigravity (Gemini) faz TODO o trabalho dele, render incluso, exclusivamente na nuvem dele** (o ambiente de nuvem do próprio Antigravity). **Nunca** no PC local do Arthur e **nunca** no RunPod. Ele puxa a `origin/main`, produz, renderiza com `factory render <slug> --backend local-cpu` no ambiente de nuvem dele e devolve por branch + push.
+- **Grok Bot** trabalha na nuvem dele (o box do Grok Bot): Blender local-cpu é o padrão; o RunPod (A5000) é só a 2ª opção, como diz a seção 8.
+- O PC do Arthur não é máquina de produção de nenhum agente.
+
 ### Papéis
 
 O orquestrador despacha um destes. O agente não troca de papel no meio da tarefa.
@@ -64,7 +70,9 @@ O despacho diz, por escrito: papel, caminho do worktree, branch, slug ou pedido,
 ## 1. O que é
 Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo novo no formato explicador 3D "como funciona", pronto para o app (PWA) do Arthur: vídeo, capa, termo de busca, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`.
 
-## 2. Formato do vídeo (sem desvio)
+## 2. Formato do vídeo (sem desvio) — 3D é o PADRÃO
+
+**Link de referência 3D vira vídeo 3D.** O `factory run <link>` produz no 3D do Blender por padrão. O modo 2D da `library/` (seção 10) é uma **opção secundária** e só roda com flag explícita (`--format 2d`), quando pedida.
 Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md` e `docs/PRE_RENDER_CHECKLIST.md`:
 - **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli.
 - **Proibido gerar imagem ou vídeo com IA** (nada de GenerateImage/GenerateVideo/Veo/Sora/Midjourney/SD). Visual = geometria procedural no Blender + **fotos reais** do produto, sem textos/selos de marketplace.
@@ -109,8 +117,11 @@ Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + h
 - Fila compartilhada entre orquestradores: `factory queue add|list|claim|done|fail|release` (trava atômica). Veja `docs/GEMINI_ANTIGRAVITY.md`.
 - Configuração única: `factory.config.yaml` (+ `.env`). Nunca escreva caminho absoluto de máquina no código (o projeto roda em macOS, Windows e Linux).
 - Script de cenas: gerado de `templates/blender-3d-explainer/scenes_template.py`; caminhos sempre relativos a `ROOT`; registre todo movimento com `EV`/`EVF` (vira SFX).
-- Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render na nuvem: `runpod/` (pod sempre apagado; teto de custo).
-- **Render padrão = RunPod (720x1280, 6 amostras, OIDN)** (desde 14/12/2026): `factory render <slug>` usa o RunPod quando `RUNPOD_API_KEY` está definida e cai no Blender local (CPU) quando não está ou quando o RunPod falha. Ele usa as configurações fixas e obrigatórias do render aprovado (**`720x1280`, `6 amostras`, `OIDN`**, `--existing skip`) — **proibido reduzir resolução (ex.: `540x960`) ou amostras abaixo do padrão**. Se a GPU preferida (RTX 4090) não tiver vaga, o orquestrador tenta outras GPUs com OptiX (comunidade e Secure Cloud), da mais barata para a mais cara, por até 15 min. Force com `--backend local-cpu|local-gpu|runpod`. Para completar um render local parado, pare antes o processo local (um só escritor em `frames/`) e rode com `--existing skip`. Detalhes: `runpod/README.md`.
+- Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render: Blender local-cpu no box do Grok Bot (padrão); `runpod/` só como 2ª opção (pod sempre apagado; teto de custo).
+- **Render 3D (ordem obrigatória desde 16/12/2026), sempre com as configurações fixas do render aprovado: `720x1280`, `6 amostras`, `OIDN`, `--existing skip`** — **proibido reduzir resolução (ex.: `540x960`) ou amostras abaixo do padrão**.
+  1. **1ª opção (padrão): a infraestrutura de nuvem do Grok Bot** — o box do Grok Bot com Blender **local-cpu** (8 vCPU, sem GPU; `render.processes: 2` × `render.threads: 4`). `factory render <slug>` usa isso sem flag. A `RUNPOD_API_KEY` definida **não** troca o padrão.
+  2. **2ª opção: RunPod** — fallback automático quando o render local falha (e a `RUNPOD_API_KEY` existe), ou quando pedido com `factory render <slug> --backend runpod`. GPU padrão **RTX A5000**: primeiro community (~US$ 0,16/h), depois Secure Cloud (~US$ 0,27/h). Só a A5000 é preferida; sem vaga, aí sim a **A4000** e as outras OptiX mais baratas, por até 15 min. O pod se desliga sozinho no fim, em erro ou no teto (`max_usd 2`, `max_hours 3`). O saldo é limitado: confira o custo em `runpod/runs/<slug>-<data>/summary.json`.
+  - Para completar um render local parado, pare antes o processo local (um só escritor em `frames/`) e rode com `--existing skip`. Detalhes: `runpod/README.md`.
 - Antes de cada vídeo: ler `docs/PRE_RENDER_CHECKLIST.md`, `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. O brief de research, roteiro e cenas recebe sozinho a seção "O que a retenção mostrou". Roteiro com `createdAt` a partir de 17/12/2026 reprova se as notas não disserem como o vídeo corrige os momentos fracos recorrentes (gancho em primeiro lugar). Entrega anterior a essa data não quebra.
 - Mudou uma regra? O papel `regras` edita este arquivo num worktree, roda `python scripts/sync_agent_docs.py` e o orquestrador dá push na `main`. Sem isso o Antigravity continua na regra velha.
 
@@ -185,3 +196,14 @@ Os comandos são os mesmos: `factory queue add|list|claim|done|fail`, mais `fact
 - Limitações da remota: não há `release` nem `claim --id` (a API não oferece); a API não apaga itens.
 - `factory run --next` também usa a fila remota quando o token está definido.
 - O token vai só no cabeçalho `Authorization: Bearer ...`. Nunca imprima, registre ou versione o token.
+
+## 10. Modo 2D opcional (secundário, só com flag)
+
+O padrão continua sendo o 3D (seção 2). O 2D existe como opção secundária, para quando o Arthur pedir explicitamente.
+
+- **Como rodar:** `python factory.py run <link> --format 2d` (ou `factory scenes2d <slug>` e `factory render2d <slug>` num projeto 2D). Sem a flag, nada muda: `factory run` é 3D.
+- **Abordagem "Lego":** o vídeo é montado só com peças **validadas** de `library/pieces/<peça>/` (`piece.html` HyperFrames/GSAP + `manifest.json` com parâmetros, duração e eventos de SFX + `preview.mp4`). O contrato é `work/<slug>/contracts/scenes2d.json` (peça e parâmetros por shot do `timeline.json`). O montador recusa peça que não passou no validador.
+- **Validar peças:** `python tools/validate-pieces.py [peça ...]` renderiza cada peça (1080x1920, 30 fps) e confere duração, quadro não vazio, cor viva (nada pálido), movimento real e se todo movimento detectado pelo `motion-scan` tem SFX declarado. Grava `library/index.json` (hash da versão aprovada).
+- **Render 2D:** HyperFrames (Chromium headless + ffmpeg) na nuvem de quem produz (Grok Bot na dele; Antigravity na dele). CLI: `TSF_HF_CLI` (caminho do `plugin-cli.mjs`) ou `npx hyperframes@0.10.46`. Saída `build-tmp/video_noaudio.mp4`, que segue o fluxo atual de `sfx`, `mix`, `qa` e `deliver`.
+- **Todas as outras regras valem igual:** gancho em 2 s sem "Como funciona", personagem identificável (2D), mecanismo, mito, jeito errado, produto REAL recortado em 65–85%, "+X vendidos" só com número real, seta para o carrinho + pergunta, troca a cada 2–3 s, legendas de 1–2 palavras, 45–60 s a 30 fps, nada de imagem ou vídeo gerado por IA, voz Will `eleven_v4`, SFX v3 (-14 LUFS, pico ≤ -1 dBTP), hashtags, cartCta e os 5 passos de entrega. O `deliverable.json` sai com `format: "2d-hyperframes"` e `checks.format2dLego` no lugar de `format3dExplainer`.
+

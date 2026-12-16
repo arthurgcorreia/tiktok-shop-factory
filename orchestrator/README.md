@@ -11,6 +11,12 @@ Qualquer IA (Claude, Grok, Gemini/Antigravity, Codex ou outra) começa **aqui**,
 5. Para saber o que roda sozinho, leia [SCHEDULES.md](SCHEDULES.md) e o arquivo de máquina [schedules.json](schedules.json).
 6. Para mudar uma regra ou um horário, siga [CHANGING-RULES.md](CHANGING-RULES.md).
 
+## Onde cada um trabalha e renderiza
+
+- **Formato:** 3D do Blender é o padrão (link 3D vira vídeo 3D). O 2D da `library/` é opção secundária, só com `--format 2d` ([AGENTS.md](../AGENTS.md) seção 10).
+- **Render 3D:** 1º Blender local-cpu na nuvem do Grok Bot (padrão do `factory render`); 2º RunPod RTX A5000 (community, depois secure; sem vaga, A4000 e outras OptiX mais baratas), como fallback automático ou com `--backend runpod`. Sempre 720x1280, 6 amostras, OIDN, `--existing skip`.
+- **Antigravity:** faz todo o trabalho, render incluso, exclusivamente na nuvem dele. Nunca no PC do Arthur, nunca no RunPod.
+
 ## O que não fazer
 
 - Não postar no TikTok.

@@ -12,9 +12,21 @@
       "workflowDispatch": true,
       "does": "Roda python factory.py insights daily. Sem os secrets, sai 0 e grava analytics/STATUS.md dizendo que espera credencial ou aprovação da API. Se analytics/ mudou, commita na main.",
       "command": "python factory.py insights daily",
-      "writes": ["analytics"],
-      "reads": ["factory.py", "tools/tiktok_insights/job.py", "AGENTS.md", "orchestrator/SCHEDULES.md"],
-      "secrets": ["TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN", "TIKTOK_BUSINESS_ID"]
+      "writes": [
+        "analytics"
+      ],
+      "reads": [
+        "factory.py",
+        "tools/tiktok_insights/job.py",
+        "AGENTS.md",
+        "orchestrator/SCHEDULES.md"
+      ],
+      "secrets": [
+        "TIKTOK_CLIENT_KEY",
+        "TIKTOK_CLIENT_SECRET",
+        "TIKTOK_REFRESH_TOKEN",
+        "TIKTOK_BUSINESS_ID"
+      ]
     }
   ],
   "notJobs": [
@@ -26,5 +38,29 @@
       "id": "queue-heartbeat",
       "note": "Não é agenda. Enquanto um item está em andamento, o agente manda factory queue heartbeat <id> a cada poucos segundos (até 30 s). Não há radar de fila a cada 15 minutos no GitHub Actions."
     }
-  ]
+  ],
+  "renderPolicy": {
+    "default3d": "local-cpu",
+    "defaultHost": "nuvem do Grok Bot (box, 8 vCPU, sem GPU)",
+    "fallback": "runpod",
+    "runpodGpus": [
+      "NVIDIA RTX A5000",
+      "NVIDIA RTX A4000"
+    ],
+    "runpodClouds": [
+      "COMMUNITY",
+      "SECURE"
+    ],
+    "fixed": {
+      "resolution": "720x1280",
+      "samples": 6,
+      "denoiser": "oidn",
+      "existing": "skip"
+    },
+    "antigravity": "só na nuvem dele; nunca no PC do Arthur, nunca no RunPod",
+    "format": {
+      "default": "3d",
+      "optional": "2d (--format 2d)"
+    }
+  }
 }

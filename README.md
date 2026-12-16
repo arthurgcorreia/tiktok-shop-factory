@@ -20,7 +20,7 @@ Regras do projeto (para pessoas e agentes de IA): **[AGENTS.md](AGENTS.md)**. To
 | Pacotes Python | ver `requirements.txt` | numpy, scipy, pillow, opencv-python-headless, librosa, soundfile, pyloudnorm, matplotlib, jiwer, pyyaml, **yt-dlp**, **faster-whisper** | `python scripts/setup.py` (cria `.venv`) |
 | Fonte Noto Color Emoji | 2.x | emojis das pílulas | `python scripts/setup.py --fonts` (Baloo 2 já vem no repo) |
 | Chave ElevenLabs | — | voz Will `CstacWqMhJQlnfLPxRG4`, modelo `eleven_v4` | `.env` → `ELEVENLABS_API_KEY` |
-| Chave RunPod (recomendada) | — | render padrão em GPU na nuvem (RTX 4090 ou fallback) | `.env` → `RUNPOD_API_KEY` — ver `runpod/README.md` |
+| Chave RunPod (opcional) | — | 2ª opção de render: fallback em GPU (RTX A5000) quando o local-cpu falha | `.env` → `RUNPOD_API_KEY` — ver `runpod/README.md` |
 | Git | 2.30+ | versionamento (obrigatório para entregar) | git-scm.com |
 
 Opcionais: GPU NVIDIA/AMD/Apple Silicon para `render.backend: local-gpu`; `demucs` para separar voz/efeitos na análise (`pip install demucs`); vendors de áudio (`python scripts/fetch_vendor.py`, ver `vendor/MANIFEST.md`).
@@ -57,7 +57,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 ./factory status [slug]              # onde parou e o próximo comando
 ./factory <estágio> <slug>           # analyze | research | script | voice | blender | render | compose | sfx | mix | qa | deliver
 ./factory render <slug> --test s05:40          # 1 frame de teste
-./factory render <slug>                        # RunPod se RUNPOD_API_KEY existir, senão Blender local (--backend local-cpu força o local)
+./factory render <slug>                        # Blender local-cpu (padrão); RunPod A5000 só se o local falhar ou com --backend runpod
 ./factory queue add <link> [--priority 5]      # fila compartilhada
 ./factory queue list | claim | done <id> | fail <id> | release <id>
 ./factory run --next                           # pega o próximo da fila e roda
@@ -72,7 +72,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 | 3 | **script** | **agente** | roteiro do explicador 3D (140–170 palavras, audio tags V4). Gancho no meio da cena, nunca "como funciona" / "você sabe". Shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
 | 4 | **voice** | sim | ElevenLabs Will `CstacWqMhJQlnfLPxRG4` + `eleven_v4` com timestamps → `atempo` + loudnorm -16 → palavras alinhadas |
 | 5 | **blender** | sim + **agente** | gera `timeline.json` (cortes nas palavras), `overlay.json`, jobs de render e o esqueleto das cenas; o agente modela cada shot |
-| 6 | **render** | sim | Blender local CPU/GPU em blocos retomáveis, ou RunPod (`runpod/`) |
+| 6 | **render** | sim | Blender local-cpu em blocos retomáveis (padrão); RunPod A5000 como 2ª opção (`runpod/`) |
 | 7 | **compose** | sim | frames + legendas 1 palavra + pílulas + ícones + seta → vídeo sem áudio 1080x1920 |
 | 8 | **sfx** | sim | eventos visuais (cenas + overlay + motion-scan) → `sfx-place.py` (SFX v3, um efeito por evento) → mix -14 LUFS |
 | 9 | **mix** | sim | junta áudio, gera `video-web.mp4` (≤ 8 MB) e `cover.jpg` |
@@ -134,7 +134,8 @@ tsf/                               código do CLI: config, analyze, produce (res
 lib/blender/                       clay3d.py (geometria massinha) e overlay_lib.py (legendas/pílulas/seta)
 lib/compose/compose.py             composição genérica frames + overlay
 tools/                             validate-deliverable.mjs, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs, tiktok_insights/
-runpod/                            render em GPU na nuvem (+ testes com API falsa)
+runpod/                            2ª opção de render em GPU (A5000) (+ testes com API falsa)
+library/                           modo 2D opcional: peças HyperFrames validadas (tools/validate-pieces.py)
 templates/                         blender-3d-explainer/scenes_template.py, contracts/BRIEF_*.md, hyperframes-starter (legado)
 assets/                            sound-library/ (efeitos + licenças), music/, fonts/
 examples/                          vídeos aprovados (scripts de cena, timeline, deliverable, SFX) + análises de referência

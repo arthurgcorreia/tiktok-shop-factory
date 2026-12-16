@@ -57,7 +57,7 @@ Exit 3 = contrato para preencher (`work/<slug>/contracts/`). Exit 0 = estágios 
 | roteiro | `python factory.py script <slug>` |
 | voz Will V4 | `python factory.py voice <slug>` |
 | cenas | `python factory.py blender <slug>` |
-| render | `python factory.py render <slug>` |
+| render | `python factory.py render <slug>` (local-cpu na nuvem do Grok Bot; fallback RunPod A5000; Antigravity: `--backend local-cpu` na nuvem dele) |
 | compor | `python factory.py compose <slug>` |
 | SFX | `python factory.py sfx <slug>` |
 | mix | `python factory.py mix <slug>` |
@@ -65,6 +65,12 @@ Exit 3 = contrato para preencher (`work/<slug>/contracts/`). Exit 0 = estágios 
 | pacote do app | `python factory.py deliver <slug>` |
 
 Frame de teste antes do render completo: `python factory.py render <slug> --test s01:20`. Um só escritor em `frames/`.
+
+Render 3D: 1º local-cpu (padrão, 720x1280, 6 amostras, OIDN, `--existing skip`); 2º RunPod RTX A5000 quando o local falha ou com `--backend runpod`. O Antigravity nunca usa o RunPod nem o PC do Arthur.
+
+## Modo 2D opcional (só com flag)
+
+`python factory.py run <link> --format 2d` troca `blender`/`render`/`compose` por `scenes2d` (contrato `contracts/scenes2d.json`, só peças validadas de `library/pieces/`) e `render2d` (HyperFrames 1080x1920 30 fps). Depois segue `sfx`, `mix`, `qa`, `deliver`. Validar peças: `python tools/validate-pieces.py`.
 
 ## QA de áudio
 
