@@ -1,0 +1,103 @@
+{
+ "slug": "barbeador-3em1-3d-v1",
+ "createdAt": "2026-12-15",
+ "format": "3d-explainer",
+ "productName": "Barbeador e Aparador Elétrico 3 em 1 Kemei KM-6558",
+ "searchTerm": "barbeador eletrico 3 em 1",
+ "searchTermEvidence": {
+  "verified": true,
+  "notes": "Termo real digitado por compradores no TikTok Shop BR e marketplaces para o aparador/barbeador 3 em 1 Kemei KM-6558",
+  "urls": [
+   "https://rhodiostore.com/barbeador-kemei-3em1",
+   "https://www.magaluempresas.com.br/maquina-3-em-1-cortar-cabelo-aparador-barbeado-kemei-km-6558/p/238867300/"
+  ]
+ },
+ "caption": "Chega de pele irritada e bolinha vermelha com lâmina comum ✨ #tiktokshopbrasil #barbeador #barba #autocuidado #achadinhos",
+ "cartCta": "BARBEADOR KEMEI AQUI",
+ "spokenCta": "tá em oferta, toca em barbeador Kemei aqui embaixo",
+ "commentQuestion": "Você ainda sofre na lâmina ou já usa maquininha?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.735,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.05, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "relatableCharacter": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Explicador 3D massinha Cycles (720x1280, 6 samples, OIDN)",
+  "hookHowItWorks2s": "s01 (0–2,5s): close 3D na lâmina irritando a pele entrando no meio da cena sem anunciar formato",
+  "relatableCharacter": "character3d.py: s02 sofrendo com irritação da lâmina, s10 errando ao passar no pelo grande, s14 resolvido sorrindo com pele lisa",
+  "crossSectionMechanism": "s05–s06: corte transversal da tela metálica perfurada separando a lâmina da pele",
+  "satisfyingResult": "s07: maquininha deslizando e deixando a pele lisinha com partículas douradas",
+  "mythBusting": "s08–s09: mito 'só pra barba?' derrubado mostrando as 3 pontas intercambiáveis",
+  "wrongWayCompared": "s10–s11: jeito errado (shaver direto em pelo longo) comparado ao jeito certo (aparar no zero primeiro)",
+  "realProductCutoutLate": "s12 (~75%): recorte PNG real barbeador_cut.png do Kemei KM-6558",
+  "socialProof": "socialProofUnavailable=true (sem número inventado)",
+  "commentQuestion": "s16: 'Você ainda sofre na lâmina ou já usa maquininha?'",
+  "visualChangeEvery3s": "16 shots + innerCuts trocando a cada 2–3s",
+  "noAiImageVideo": "Zero IA: Blender 4.5 procedural + foto real recortada",
+  "sfxLayerStandard": "SFX v3 (padrao-v3)",
+  "cartCtaFormat": "cartCta = 'BARBEADOR KEMEI AQUI' + spokenCta correspondente",
+  "maxFiveHashtags": "5 hashtags conferidas no TikTok >= 52k posts gravadas em hashtagCounts",
+  "coverDeliverable": "cover.jpg de s07 + deliverable.json + card.json"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Passar lâmina pra cima enche sua pele de bolinha vermelha. Se você sofre com irritação toda vez que se barbeia, olha o culpado. Essa maquininha resolve isso! Primeiro, a lâmina comum raspa a pele e arranca a proteção. E pra baixo deixa cheio de pontinho preto. E aí vem o segredo do shaver: uma tela metálica protege sua pele! Os pelos entram pelos furinhos, e a lâmina corta por dentro sem encostar em você. Olha a pele lisa sem nenhuma vermelhidão! Mas só serve pra barba? Não! Você troca pela ponta de aparar corpo ou pela pontinha de nariz e orelha. O erro é passar o shaver no pelo grande: ele trava. Primeiro apara no zero e depois finalize liso. Esse é o Barbeador Kemei três em um, sem fio e bivolt. Carrega na tomada e pronto. Agora sim, pele lisa! Tá em oferta, toca em barbeador Kemei aqui embaixo. Você ainda sofre na lâmina ou já usa maquininha?",
+ "research": {
+  "whyProduct": "Vídeo referência da @dicasdaloli com 2,6 milhões de views, 42 mil curtidas e 5.383 salvamentos; dor universal de irritação e bolinhas vermelhas com lâmina comum.",
+  "priceRange": "R$ 45 a R$ 80 (Mercado Livre / Shopee / Magalu)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://vt.tiktok.com/ZSGyawP8f/",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "auto",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3058143,
+  "#barbeador": 52229,
+  "#barba": 865989,
+  "#autocuidado": 4062439,
+  "#achadinhos": 7014034
+ }
+}
