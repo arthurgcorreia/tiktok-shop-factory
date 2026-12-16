@@ -7,7 +7,10 @@ const chk = (c, msg) => (c ? ok : errs).push(msg);
 let d; try { d = JSON.parse(fs.readFileSync(path.join(dir, "deliverable.json"), "utf8")); } catch (e) { console.error("FALHA: deliverable.json ausente/inválido: " + e.message); process.exit(1); }
 const s = (v) => typeof v === "string" && v.trim().length > 0;
 const is3d = d.format === "3d-explainer";
-const strictTags = is3d && String(d.createdAt || "9999") >= "2026-12-15";
+// 2D (library/pieces + HyperFrames) é modo OPCIONAL secundário: mesmas regras do 3D, só troca o formato visual
+const is2d = d.format === "2d-hyperframes";
+const isNew = is3d || is2d;
+const strictTags = isNew && String(d.createdAt || "9999") >= "2026-12-15";
 const extractTagCount = (map, tag) => {
   if (!map || typeof map !== "object" || Array.isArray(map)) return null;
   const norm = {};
@@ -65,12 +68,12 @@ chk(cta.length <= 30, "cartCta ≤ 30 caracteres");
 chk(!/CARRINHO|LARANJA|VERMELHO|BOT[AÃ]O|AMARELO|VERDE|ROSA/.test(cta), "cartCta não cita carrinho/cor/botão");
 const pc = d.prerenderChecks || {};
 // Formato obrigatório desde 14/12/2026: explicador 3D (FORMATO_3D_PADRAO.md). O formato antigo só passa se marcado como legado.
-chk(is3d || d.format === "legacy-pain-hook", `format = "3d-explainer" (obrigatório; tem ${d.format})`);
-const req = is3d
-  ? ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
+chk(is3d || is2d || d.format === "legacy-pain-hook", `format = "3d-explainer" (padrão) ou "2d-hyperframes" (opcional) (tem ${d.format})`);
+const req = isNew
+  ? [is2d ? "format2dLego" : "format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
   : ["hookRealPain2s", "beforeAfterInUse", "friendStoryVoice", "sfxLayerStandard"];
 for (const k of req) chk(pc[k] === true, `prerenderChecks.${k} = true`);
-if (is3d) {
+if (isNew) {
   chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.65 && d.productRevealPct <= 0.85, `produto real entra entre 65–85% (${d.productRevealPct})`);
   // Sem número real de vendas NÃO se inventa selo (AGENTS.md): aceita socialProofUnavailable = true sem socialProofText
   chk(/vendid/i.test(d.socialProofText || "") || (d.socialProofUnavailable === true && !d.socialProofText), "socialProofText com '+X mil vendidos' (ou socialProofUnavailable sem selo inventado)");
@@ -78,11 +81,19 @@ if (is3d) {
   chk(!/laranja|carrinho/i.test(d.spokenCta || ""), "CTA falado sem 'carrinho laranja'/cor");
   chk(new RegExp(cta.replace(/ AQUI$/, ""), "i").test(d.spokenCta || ""), "CTA falado usa o nome do produto do cartCta");
 }
-if (is3d) {
+if (isNew) {
   // Voz padrão permanente desde 14/12/2026: Will no eleven_v4 (FORMATO_3D_PADRAO.md › Áudio)
   const vo = d.voice || {};
   chk(vo.voiceId === "CstacWqMhJQlnfLPxRG4", `voz Will (voiceId CstacWqMhJQlnfLPxRG4; tem ${vo.voiceId})`);
   chk(vo.model === "eleven_v4" || (vo.model === "eleven_v3" && vo.v4Unavailable === true), `modelo de voz eleven_v4 (tem ${vo.model})`);
+}
+if (is2d) {
+  // Modo 2D: só peças validadas pelo tools/validate-pieces.py (library/index.json)
+  const pcs = d.render?.pieces || [];
+  chk(pcs.length >= 1, "render.pieces lista as peças 2D usadas");
+  const rootDir = (() => { let x = path.resolve(dir); for (let i = 0; i < 8; i++) { if (fs.existsSync(path.join(x, "library", "index.json"))) return x; const up = path.dirname(x); if (up === x) break; x = up; } return null; })();
+  if (!rootDir) chk(false, "library/index.json encontrado (peças 2D validadas)");
+  else { const idx = JSON.parse(fs.readFileSync(path.join(rootDir, "library", "index.json"), "utf8")).pieces || {}; for (const pc of pcs) chk(idx[pc]?.passed === true, "peça 2D " + pc + " validada no library/index.json"); }
 }
 for (const [k, v] of Object.entries(pc)) chk(v === true, `prerenderChecks.${k} não pode ser false`);
 function repoRoot(start) {
@@ -123,7 +134,7 @@ function ingestGate(out) {
 }
 chk(["padrao-v1", "padrao-v2", "padrao-v3"].includes(d.sfxProfile), `sfxProfile = padrao-v1, padrao-v2 ou padrao-v3 (tem ${d.sfxProfile})`);
 // SFX v3 — densidade (14/12/2026): no formato 3D o perfil padrao-v3 é OBRIGATÓRIO (SFX_STANDARD.md › SFX v3)
-if (is3d) chk(d.sfxProfile === "padrao-v3", `sfxProfile = padrao-v3 no formato 3d-explainer (tem ${d.sfxProfile})`);
+if (isNew) chk(d.sfxProfile === "padrao-v3", `sfxProfile = padrao-v3 no formato 3d-explainer (tem ${d.sfxProfile})`);
 // Som v2 (14/12/2026): timeline colocada + gate de escuta aprovado (SFX_STANDARD.md › SFX v2)
 chk(pc.sfxTimelinePlaced === true || d.sfxTimelinePlaced === true, "sfxTimelinePlaced = true (efeitos colocados pela timeline, 0 frames de erro)");
 chk(pc.audioQaPassed === true || d.audioQaPassed === true, "audioQaPassed = true");
@@ -171,14 +182,14 @@ if (d.sfxProfile === "padrao-v3") {
   }
 }
 const probe = (f, args) => execFileSync("ffprobe", ["-v", "error", ...args, f]).toString().trim();
-const webMax = (is3d ? 8 : 10) * 1024 * 1024;
+const webMax = (isNew ? 8 : 10) * 1024 * 1024;
 for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-web.mp4", webMax]]) {
   const p = path.join(dir, f); const ex = fs.existsSync(p); chk(ex, `${f} existe`); if (!ex) continue;
   const sz = fs.statSync(p).size; if (max) chk(sz <= max, `${f} ≤ ${max / 1048576} MB (${(sz / 1048576).toFixed(1)} MB)`);
   const v = probe(p, ["-select_streams", "v:0", "-show_entries", "stream=codec_name,profile,pix_fmt,width,height", "-of", "csv=p=0"]);
   chk(/^h264,High,1080,1920,yuv420p/.test(v), `${f} H.264 High 1080x1920 yuv420p (${v})`);
   const a = probe(p, ["-select_streams", "a:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0"]); chk(a === "aac", `${f} áudio AAC`);
-  const dur = parseFloat(probe(p, ["-show_entries", "format=duration", "-of", "csv=p=0"])); if (is3d) chk(dur >= 45 && dur <= 60.5, `${f} 45–60 s (${dur.toFixed(1)} s)`); else chk(dur >= 30 && dur <= 45.5, `${f} 30–45 s (${dur.toFixed(1)} s)`);
+  const dur = parseFloat(probe(p, ["-show_entries", "format=duration", "-of", "csv=p=0"])); if (isNew) chk(dur >= 45 && dur <= 60.5, `${f} 45–60 s (${dur.toFixed(1)} s)`); else chk(dur >= 30 && dur <= 45.5, `${f} 30–45 s (${dur.toFixed(1)} s)`);
   const head = fs.readFileSync(p).subarray(0, 4096).toString("latin1"); const mo = head.indexOf("moov"), md = head.indexOf("mdat");
   chk(mo >= 0 && (md < 0 || mo < md), `${f} faststart (moov antes de mdat)`);
 }

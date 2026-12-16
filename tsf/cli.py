@@ -4,10 +4,14 @@ import argparse, json, os, sys, traceback
 from tsf import config as C, util as U
 from tsf.util import STAGES, WAITING, Project, StageError, StageWaiting, log
 
+# Modo 2D OPCIONAL (secundário). O padrão é o 3D (STAGES). Só entra com --format 2d.
+STAGES_2D = ["analyze", "research", "script", "voice", "scenes2d", "render2d", "sfx", "mix", "qa", "deliver"]
+ALL_STAGES = STAGES + ["scenes2d", "render2d"]
+
 
 def _stage_fn(name):
-    from tsf import produce, post
-    return {"research": produce.research, "script": produce.script, "voice": produce.voice, "blender": produce.blender,
+    from tsf import produce, post, twod
+    return {"scenes2d": twod.scenes2d, "render2d": twod.render2d,"research": produce.research, "script": produce.script, "voice": produce.voice, "blender": produce.blender,
             "render": produce.render, "compose": post.compose, "sfx": post.sfx, "mix": post.mix, "qa": post.qa, "deliver": post.deliver}[name]
 
 
@@ -45,9 +49,16 @@ def cmd_run(a):
             P = Project(slug); P.set_stage("analyze", "dry_run" if dry else "done")
             if qitem:
                 from tsf import queue as Q; Q.set_slug(qitem["id"], slug)
-        start = STAGES.index(a.from_stage) if a.from_stage else 1
-        for name in STAGES[start:]:
-            if a.until and STAGES.index(name) > STAGES.index(a.until): break
+        fmt = a.format or P.state().get("format") or "3d"
+        if fmt == "2d":
+            st = P.state(); st["format"] = "2d"; U.write_json(P.state_path, st)
+            log("modo 2D OPCIONAL (secundário) por --format 2d; o padrão de produção é o 3D", kind="warn")
+        stages = STAGES_2D if fmt == "2d" else STAGES
+        if a.from_stage and a.from_stage not in stages: raise StageError("--from %s não existe no formato %s" % (a.from_stage, fmt))
+        if a.until and a.until not in stages: raise StageError("--until %s não existe no formato %s" % (a.until, fmt))
+        start = stages.index(a.from_stage) if a.from_stage else 1
+        for name in stages[start:]:
+            if a.until and stages.index(name) > stages.index(a.until): break
             st = P.stage_status(name)
             if st == "done" and not a.force and not a.from_stage: log("── %s já feito (use --from %s para refazer)" % (name, name)); continue
             try:
@@ -97,7 +108,7 @@ def cmd_status(a):
         P = Project(s); st = P.state().get("stages", {})
         print("\n%s  (%s)" % (s, os.path.relpath(P.root, C.REPO)))
         nxt = None
-        for name in STAGES:
+        for name in (STAGES_2D if P.state().get("format") == "2d" else STAGES):
             x = st.get(name, {}); status = x.get("status", "pending")
             if nxt is None and status not in ("done",): nxt = name
             print("  %-8s %-14s %s" % (name, status, (x.get("message") or "")[:150]))
@@ -144,14 +155,15 @@ def cmd_config(a):
 
 
 def build_parser():
-    ap = argparse.ArgumentParser(prog="factory", description="TikTok Shop Factory: link do TikTok -> vídeo 3D explicador no app.")
+    ap = argparse.ArgumentParser(prog="factory", description="TikTok Shop Factory: link do TikTok -> vídeo 3D explicador no app (2D só com --format 2d).")
     ap.add_argument("--config", help="caminho do factory.config.yaml (padrão: raiz do repo)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run", help="fluxo completo (retomável): analyze -> ... -> deliver")
     r.add_argument("target", nargs="?", help="link do TikTok ou slug de um projeto existente")
     r.add_argument("--slug"); r.add_argument("--from-analysis", help="usar análise existente (pasta com metadata.json/transcript.json)")
-    r.add_argument("--from", dest="from_stage", choices=STAGES[1:], help="recomeçar a partir deste estágio")
-    r.add_argument("--until", choices=STAGES, help="parar depois deste estágio")
+    r.add_argument("--from", dest="from_stage", choices=ALL_STAGES[1:], help="recomeçar a partir deste estágio")
+    r.add_argument("--until", choices=ALL_STAGES, help="parar depois deste estágio")
+    r.add_argument("--format", choices=["3d", "2d"], help="3d = padrão (Blender). 2d = modo OPCIONAL secundário (peças de library/, HyperFrames)")
     r.add_argument("--next", action="store_true", help="pegar o próximo item da fila (claim) e rodar")
     r.add_argument("--force", action="store_true"); r.add_argument("--dry-run", action="store_true", help="não baixa, não gasta API, não renderiza")
     r.set_defaults(fn=cmd_run)
@@ -159,13 +171,15 @@ def build_parser():
     an.add_argument("link", nargs="?"); an.add_argument("--slug"); an.add_argument("--from-analysis"); an.add_argument("--dry-run", action="store_true")
     an.set_defaults(fn=cmd_analyze)
     for name, h in (("research", "contrato research.json (agente)"), ("script", "contrato script.json (agente)"), ("voice", "ElevenLabs Will V4"),
-                    ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "Blender local CPU/GPU ou RunPod"),
+                    ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "Blender local-cpu (padrão, nuvem do Grok Bot); RunPod A5000 = fallback"),
+                    ("scenes2d", "[2D opcional] contrato scenes2d.json -> projeto HyperFrames com peças validadas"), ("render2d", "[2D opcional] render HyperFrames 1080x1920 30 fps local"),
                     ("compose", "frames + overlay -> vídeo sem áudio"), ("sfx", "SFX v3 + mix -14 LUFS"), ("mix", "mux + web + capa"),
                     ("qa", "deliverable + audio-qa + validador"), ("deliver", "pacote do app")):
         s = sub.add_parser(name, help=h); s.add_argument("slug"); s.add_argument("--dry-run", action="store_true")
         if name == "render":
             s.add_argument("--test", help="SHOT:FRAME, ex.: s01:20 (renderiza 1 frame em qa/test/)")
-            s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"]); s.add_argument("--shots", help="só estes shots: s03,s05")
+            s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"], help="padrão local-cpu (nuvem do Grok Bot); runpod = 2ª opção (A5000), também fallback automático")
+            s.add_argument("--shots", help="só estes shots: s03,s05")
         if name == "deliver": s.add_argument("--to", help="pasta de assets do app (sobrescreve paths.app_export_dir)")
         s.set_defaults(fn=cmd_stage)
     st = sub.add_parser("status", help="estado dos projetos"); st.add_argument("slug", nargs="?"); st.set_defaults(fn=cmd_status)

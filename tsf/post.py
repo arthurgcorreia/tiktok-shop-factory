@@ -42,13 +42,13 @@ def make_sfx_timeline(P):
     ev.append(dict(type="cta", t=cta[0] if cta else ov["arrowT0"], source=ov["cartCta"] + " + seta"))
     vis = [dict(type="transition", t=c, label="corte de cena") for c in tl["cuts"]]
     vis += [dict(type="transition", t=c, label="corte interno") for c in tl.get("innerCuts", [])]
-    for f in sorted(glob.glob(P.p("blender", "events", "*.json"))):
+    for f in sorted(glob.glob(P.p("blender", "events", "*.json")) + glob.glob(P.p("events", "*.json"))):  # events/ = peças 2D (modo opcional)
         for e in read_json(f, []):
             e = dict(e); e["label"] = "%s: %s" % (e.pop("shot", "?"), e.get("label"))
             if e["type"] == "cut": e["type"] = "transition"
             if e["type"] == "transition" and any(abs(e["t"] - v["t"]) < 0.05 and v["type"] == "transition" for v in vis): continue
             vis.append(e)
-    vis.append(dict(type="text_pop", t=0.10, label="título"))
+    vis.append(dict(type="text_pop", t=ov.get("titleT") or 0.10, label="título"))
     skip = {ov["cartCta"], ov.get("socialProofText")}
     for (t0, t1, txt, st, em, pos) in ov["pills"]:
         if txt not in skip: vis.append(dict(type="appear", t=t0, label="pílula: " + txt))
@@ -124,7 +124,12 @@ def mix(P, dry=False):
          "-shortest", "-movflags", "+faststart", P.p("video.mp4")], dry=dry)
     run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "950k",
          "-bufsize", "1900k", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", P.p("video-web.mp4")], dry=dry)
-    run([_py(), os.path.join(C.REPO, "lib", "compose", "compose.py"), P.root, "cover"], dry=dry)
+    if (read_json(P.p("overlay.json"), {}) or {}).get("format") == "2d":
+        if not dry:
+            from tsf.twod import cover2d
+            cover2d(P)
+    else:
+        run([_py(), os.path.join(C.REPO, "lib", "compose", "compose.py"), P.root, "cover"], dry=dry)
     if not dry:
         os.makedirs(P.p("qa"), exist_ok=True)
         run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-vf", "fps=1/2,scale=180:-1,tile=6x5", P.p("qa", "our_sheet.png")])
@@ -139,7 +144,7 @@ def build_deliverable(P, qa_passed=None, dry=False):
     checks.update(sfxTimelinePlaced=os.path.isfile(P.p("audio", "out", "plan.json")) and not (read_json(P.p("audio", "out", "plan.json"), {}) or {}).get("errors"),
                   audioQaPassed=bool(qa_passed if qa_passed is not None else old.get("audioQaPassed")), fps30AllScenes=True, singleEngine=True)
     d = dict(
-        slug=P.slug, createdAt=(old.get("createdAt") or __import__("datetime").date.today().isoformat()), format="3d-explainer",
+        slug=P.slug, createdAt=(old.get("createdAt") or __import__("datetime").date.today().isoformat()), format="2d-hyperframes" if ov.get("format") == "2d" else "3d-explainer",
         productName=s.get("productName") or r.get("productName"), searchTerm=s.get("searchTerm") or r.get("searchTerm"),
         searchTermEvidence=r.get("searchTermEvidence"), caption=s.get("caption"), cartCta=s.get("cartCta"), spokenCta=s.get("spokenCta"),
         commentQuestion=s.get("commentQuestion"), socialProofText=s.get("socialProofText"), socialProofUnavailable=bool(s.get("socialProofUnavailable")),
@@ -151,7 +156,8 @@ def build_deliverable(P, qa_passed=None, dry=False):
         research=dict(whyProduct=r.get("whyProduct"), priceRange=r.get("priceRange"), soldCount=r.get("soldCount"), sources="contracts/research.json"),
         reference=read_json(P.p("analysis", "analysis.json"), {}).get("link"),
         audio=dict(voice="ElevenLabs %s %s, %s" % (vo.get("name"), vo.get("voiceId"), vo.get("model")), finalLufs=C.get("video.final_lufs") or -14),
-        render=dict(backend=C.get("render.backend"), samples=C.get("render.samples"), resolution=C.get("render.resolution")),
+        render=(dict(backend="hyperframes-local", resolution="1080x1920", fps=30, pieces=ov.get("pieces")) if ov.get("format") == "2d"
+                else dict(backend=C.get("render.backend"), samples=C.get("render.samples"), resolution=C.get("render.resolution"))),
         sfxTimelinePlaced=checks["sfxTimelinePlaced"], audioQaPassed=checks["audioQaPassed"], audioQaReport="qa/audio/report.json",
     )
     hc = s.get("hashtagCounts") if s.get("hashtagCounts") is not None else old.get("hashtagCounts")

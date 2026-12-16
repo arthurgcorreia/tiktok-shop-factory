@@ -221,7 +221,8 @@ def validate_script(s, research=None):
         if p.get("style") not in PILL_STYLES: errs.append("pílula '%s' com estilo inválido" % p.get("text"))
         if len(str(p.get("text", "")).split()) > 4 and p.get("text") != cta: warns.append("pílula longa: '%s' (1–3 palavras)" % p.get("text"))
     ch = s.get("checks") or {}
-    for k in CHECK_KEYS:
+    keys = [("format2dLego" if (k == "format3dExplainer" and s.get("format") == "2d") else k) for k in CHECK_KEYS]  # 2D = modo opcional
+    for k in keys:
         if k in CHECK_REQUIRED_FROM and str(s.get("createdAt") or "9999") < CHECK_REQUIRED_FROM[k]: continue
         v = ch.get(k)
         if not (isinstance(v, dict) and v.get("ok") is True and str(v.get("note", "")).strip()):
