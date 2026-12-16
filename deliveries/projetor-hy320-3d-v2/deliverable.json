@@ -1,0 +1,111 @@
+{
+ "slug": "projetor-hy320-3d-v2",
+ "createdAt": "2026-12-15",
+ "format": "3d-explainer",
+ "productName": "Atualizado Projetor Smart HY 320 Android Full HD",
+ "searchTerm": "projetor smart hy 320",
+ "searchTermEvidence": {
+  "verified": false,
+  "notes": "Termo derivado dos títulos reais no TikTok Shop BR (TokConnect Best Sellers BR) e páginas do produto na KaBuM/Mercado Livre. Não confirmado no Creator Search Insights (exige sessão logada): conferir no app antes de postar.",
+  "urls": [
+   "https://tokconnect.com/trends/products/best-sellers-brazil/",
+   "https://www.tiktok.com/view/product/1731289539049719477",
+   "https://www.kabum.com.br/produto/885306/projetor-magcubic-hy320-1080p",
+   "https://lista.mercadolivre.com.br/projetor-magcubic-hy320"
+  ]
+ },
+ "caption": "Chega de apertar os olhos na telinha nesse Natal 🎄🎬 #tiktokshopbrasil #projetor #cinemaemcasa #presentedenatal #achadinhos",
+ "cartCta": "PROJETOR SMART AQUI",
+ "spokenCta": "tá com preço bom pro Natal, toca em projetor smart aqui embaixo",
+ "commentQuestion": "Vai continuar na telinha ou quer telão nesse Natal?",
+ "socialProofText": "+7 mil vendidos",
+ "socialProofUnavailable": false,
+ "productRevealPct": 0.679,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.05, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "relatableCharacter": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Formato explicador 3D massinha Cycles (720x1280, 6 samples, OIDN)",
+  "hookHowItWorks2s": "s01 (0–2,5 s): close 3D na lente azulada brilhante com feixe e título de cena 'sua parede vira cinema em casa'",
+  "relatableCharacter": "Personagem 3D de massinha (character3d.py): s02–s03 apertando os olhos e tremendo na telinha do celular no Natal; s13 frustrado com luz acesa; s19 resolvido sorrindo diante do telão de Natal",
+  "crossSectionMechanism": "s05–s08: corte transversal mostrando placa LED -> refletor -> micro-LCD RGB -> duas lentes curvas",
+  "satisfyingResult": "s09: parede inteira virando telão vibrante de cinema natalino com partículas douradas",
+  "mythBusting": "s10–s12: 'Mas queima a lâmpada rápido? Não!' comparando lâmpada incandescente vs LED frio",
+  "wrongWayCompared": "s13–s14: luz acesa lavando imagem (com personagem frustrado) e almofada tampando ventilação traseira",
+  "realProductCutoutLate": "s16 (~70% do vídeo): recorte PNG transparente real do HY 320 + controle remoto sobre fundo 3D animado",
+  "socialProof": "s17: '+7 mil vendidos' em 30 dias (TokConnect Best Sellers BR)",
+  "commentQuestion": "s21: 'Vai continuar na telinha ou quer telão nesse Natal?'",
+  "visualChangeEvery3s": "21 shots + innerCuts trocando de visual a cada 2–3 s em 30 fps",
+  "noAiImageVideo": "Zero imagem/vídeo de IA: Blender 4.5 procedural + character3d.py + fotos reais recortadas",
+  "sfxLayerStandard": "SFX v3 (padrao-v3): visualEvents + overlay + motion-scan + audio-qa",
+  "cartCtaFormat": "cartCta = 'PROJETOR SMART AQUI' + spokenCta correspondente",
+  "maxFiveHashtags": "5 hashtags verificadas com check-hashtags.py >= 52 mil posts (#tiktokshopbrasil + 4 do nicho/Natal)",
+  "coverDeliverable": "cover.jpg gerada do shot s09, deliverable.json com hashtagCounts e card.json"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Uma lente desse tamanho vira cinema. Se você aperta os olhos na telinha do celular tentando ver filme no Natal, olha isso. Esse aparelho transforma qualquer parede num telão gigante! Primeiro, um led forte dispara luz pro refletor. Depois, ela passa por uma telinha minúscula colorida. E aí vem o segredo: lentes curvas esticam o feixe até cem polegadas! Olha a parede virando cinema! Mas queima a lâmpada rápido? Não! Ele usa led frio, dura anos sem trocar. O erro é deixar a luz acesa ou tampar atrás: a imagem lava e esquenta. Só um detalhe: apague o quarto e gire a base em cento e oitenta graus. Esse é o Projetor Smart trezentos e vinte, mais de sete mil vendidos em trinta dias. Liga, conecta e dá play pelo controle. Agora sim, telão pra família! Tá com preço bom pro Natal, toca em projetor smart aqui embaixo. Vai continuar na telinha ou quer telão nesse Natal?",
+ "research": {
+  "whyProduct": "TikTok Shop BR (TokConnect, 08/11–07/12/2026): #33 em receita (New this week), R$ 1,85M, 7,8K unidades em 30 dias, +77% vs mês anterior, 692 criadores postando (comissão 8%); categoria irmã (#7 Rising BR) em +619% na semana pré-Natal. Mecanismo óptico invisível (LED + condensador + micro-LCD + lente convexa + ajuste 180°) ideal para corte transversal 3D e tema de presente/cinema de Natal.",
+  "priceRange": "R$ 238,03 (preço médio TikTok Shop BR via TokConnect) · R$ 370–600 (faixa no Mercado Livre / KaBuM!)",
+  "soldCount": {
+   "value": 7800,
+   "text": "+7 mil vendidos",
+   "window": "30 dias",
+   "sourceUrl": "https://tokconnect.com/trends/products/best-sellers-brazil/",
+   "checkedAt": "2026-12-14"
+  },
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.youtube.com/shorts/uflU81dFAMI",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "auto",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3046475,
+  "#projetor": 108757,
+  "#cinemaemcasa": 52541,
+  "#presentedenatal": 191741,
+  "#achadinhos": 6990643
+ }
+}
