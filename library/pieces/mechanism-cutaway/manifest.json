@@ -1,0 +1,135 @@
+{
+ "id": "mechanism-cutaway",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "mechanism",
+  "satisfying"
+ ],
+ "description": "Corte/raio-X do mecanismo invisível: prop externo (SVG) e uma lente que abre e mostra o interior (SVG alinhado no mesmo viewBox 1000x600). Até 3 rótulos que entram no tempo, dedos que dobram (.finger), fluxo animado (.flow) e pulso (.pulse) dentro do SVG interno.",
+ "duration": {
+  "min": 1.8,
+  "max": 5,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#7fd1ff"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#3a7bd5"
+  },
+  "OUTER": {
+   "type": "svg",
+   "default": "prop:forearm-out"
+  },
+  "INNER": {
+   "type": "svg",
+   "default": "prop:forearm-in"
+  },
+  "BOX_Y": {
+   "type": "number",
+   "default": 560
+  },
+  "T_OPEN": {
+   "type": "number",
+   "default": 0.45
+  },
+  "HEADLINE": {
+   "type": "text",
+   "default": "",
+   "maxLen": 16
+  },
+  "T_HEAD": {
+   "type": "number",
+   "default": 0.3
+  },
+  "LABELS": {
+   "type": "json",
+   "default": [],
+   "doc": "até 3: {text,x,y,t,color} (x,y em px da tela)"
+  },
+  "CURL": {
+   "type": "bool",
+   "default": false
+  },
+  "T_CURL": {
+   "type": "number",
+   "default": 1.5
+  },
+  "FLOW": {
+   "type": "bool",
+   "default": false
+  },
+  "PULSE": {
+   "type": "bool",
+   "default": false
+  },
+  "T_PULSE": {
+   "type": "number",
+   "default": 1.2
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_OPEN",
+   "type": "grow",
+   "label": "lente do corte abre"
+  },
+  {
+   "t": "T_HEAD",
+   "type": "text_pop",
+   "label": "título",
+   "if": "HEADLINE"
+  },
+  {
+   "t": "LABELS.0.t",
+   "type": "appear",
+   "label": "rótulo 1",
+   "if": "LABELS.0"
+  },
+  {
+   "t": "LABELS.1.t",
+   "type": "appear",
+   "label": "rótulo 2",
+   "if": "LABELS.1"
+  },
+  {
+   "t": "LABELS.2.t",
+   "type": "appear",
+   "label": "rótulo 3",
+   "if": "LABELS.2"
+  },
+  {
+   "t": "T_CURL",
+   "type": "rotate",
+   "label": "dedos dobram",
+   "if": "CURL"
+  },
+  {
+   "t": "T_PULSE",
+   "type": "grow",
+   "label": "pulso",
+   "if": "PULSE"
+  }
+ ],
+ "preview": {
+  "duration": 3.2,
+  "params": {
+   "HEADLINE": "NO ANTEBRAÇO",
+   "LABELS": [
+    {
+     "text": "MÚSCULOS",
+     "x": 330,
+     "y": 1260,
+     "t": 1.2
+    }
+   ],
+   "CURL": true,
+   "T_CURL": 2,
+   "FLOW": true
+  }
+ }
+}

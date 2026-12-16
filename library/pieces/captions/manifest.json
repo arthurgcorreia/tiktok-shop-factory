@@ -1,0 +1,58 @@
+{
+ "id": "captions",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "captions"
+ ],
+ "layer": "overlay",
+ "description": "Legendas de 1–2 palavras na faixa do meio-baixo (Y≈1290), troca suave (0,12 s) para não virar 'pop' falso no motion-scan. GROUPS vem do montador a partir das palavras da voz.",
+ "duration": {
+  "min": 1,
+  "max": 120,
+  "default": 10
+ },
+ "params": {
+  "GROUPS": {
+   "type": "captions",
+   "auto": true,
+   "default": []
+  },
+  "Y": {
+   "type": "number",
+   "default": 1290
+  },
+  "SIZE": {
+   "type": "number",
+   "default": 110
+  },
+  "HL": {
+   "type": "color",
+   "default": "#ffd23f"
+  }
+ },
+ "sfx": [],
+ "preview": {
+  "duration": 3,
+  "params": {
+   "GROUPS": [
+    {
+     "t0": 0.2,
+     "t1": 0.9,
+     "text": "APERTO"
+    },
+    {
+     "t0": 0.9,
+     "t1": 1.7,
+     "text": "MOLE?",
+     "hl": true
+    },
+    {
+     "t0": 1.7,
+     "t1": 2.8,
+     "text": "OLHA ISSO"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "pieces": {
+  "hook-closeup": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "hook"
+   ],
+   "hash": "ad08b437fdbe61cd",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.3,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.261,
+     0.265,
+     0.264
+    ],
+    "saturation": [
+     0.619,
+     0.603,
+     0.601
+    ],
+    "motion": 0.0656,
+    "sfxEvents": [
+     {
+      "t": 0.55,
+      "type": "text_pop",
+      "label": "hook-closeup: título linha 1"
+     },
+     {
+      "t": 0.9,
+      "type": "text_pop",
+      "label": "hook-closeup: título linha 2"
+     },
+     {
+      "t": 1.5,
+      "type": "impact",
+      "label": "hook-closeup: ação do objeto (escorrega)"
+     }
+    ],
+    "motionScan": {
+     "events": 3,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:06:49-0300"
+  },
+  "character": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "character",
+    "problem",
+    "result"
+   ],
+   "hash": "774664662b4425ab",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.7,
+    "probe": "1080,1920,30/1",
+    "duration": 4.0,
+    "std": [
+     0.248,
+     0.247,
+     0.247
+    ],
+    "saturation": [
+     0.561,
+     0.559,
+     0.559
+    ],
+    "motion": 0.0092,
+    "sfxEvents": [
+     {
+      "t": 0.35,
+      "type": "appear",
+      "label": "character: selo"
+     },
+     {
+      "t": 2.2,
+      "type": "appear",
+      "label": "character: troca de expressão"
+     },
+     {
+      "t": 2.4,
+      "type": "rotate",
+      "label": "character: braço levanta"
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:06:40-0300"
+  },
+  "captions": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "captions"
+   ],
+   "hash": "3b583bd1ec54f350",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.4,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.228,
+     0.241,
+     0.241
+    ],
+    "saturation": [
+     0.577,
+     0.595,
+     0.589
+    ],
+    "motion": 0.0309,
+    "sfxEvents": [
+     {
+      "t": 1.0,
+      "type": "impact",
+      "label": "myth-wrong: carimbo do veredito"
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:06:20-0300"
+  },
+  "cart-cta": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "cta"
+   ],
+   "hash": "82cba7dd764f407f",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 7.5,
+    "probe": "1080,1920,30/1",
+    "duration": 4.0,
+    "std": [
+     0.205,
+     0.208,
+     0.212
+    ],
+    "saturation": [
+     0.495,
+     0.495,
+     0.484
+    ],
+    "motion": 0.0153,
+    "sfxEvents": [
+     {
+      "t": 0.95,
+      "type": "appear",
+      "label": "cart-cta: carrinho"
+     },
+     {
+      "t": 2.0,
+      "type": "text_pop",
+      "label": "cart-cta: pergunta para comentar"
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:06:30-0300"
+  },
+  "mechanism-cutaway": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "mechanism",
+    "satisfying"
+   ],
+   "hash": "ee3f89ce24af36cb",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.6,
+    "probe": "1080,1920,30/1",
+    "duration": 3.2,
+    "std": [
+     0.227,
+     0.233,
+     0.233
+    ],
+    "saturation": [
+     0.549,
+     0.561,
+     0.561
+    ],
+    "motion": 0.0406,
+    "sfxEvents": [
+     {
+      "t": 0.3,
+      "type": "text_pop",
+      "label": "mechanism-cutaway: título"
+     },
+     {
+      "t": 0.45,
+      "type": "grow",
+      "label": "mechanism-cutaway: lente do corte abre"
+     },
+     {
+      "t": 1.2,
+      "type": "appear",
+      "label": "mechanism-cutaway: rótulo 1"
+     },
+     {
+      "t": 2.0,
+      "type": "rotate",
+      "label": "mechanism-cutaway: dedos dobram"
+     }
+    ],
+    "motionScan": {
+     "events": 2,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:06:58-0300"
+  },
+  "myth-wrong": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "myth",
+    "wrong",
+    "tip",
+    "howto"
+   ],
+   "hash": "00982cc09acd4ada",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.4,
+    "probe": "1080,1920,30/1",
+    "duration": 3.2,
+    "std": [
+     0.229,
+     0.228,
+     0.245
+    ],
+    "saturation": [
+     0.576,
+     0.575,
+     0.585
+    ],
+    "motion": 0.0417,
+    "sfxEvents": [
+     {
+      "t": 0.25,
+      "type": "text_pop",
+      "label": "myth-wrong: título"
+     },
+     {
+      "t": 0.7,
+      "type": "stroke",
+      "label": "myth-wrong: amassa",
+      "count": 2,
+      "every": 0.45
+     },
+     {
+      "t": 2.0,
+      "type": "impact",
+      "label": "myth-wrong: carimbo do veredito"
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:07:07-0300"
+  },
+  "product-reveal": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "product",
+    "proof"
+   ],
+   "hash": "bf7a0f0c0586c8cd",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.6,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.257,
+     0.262,
+     0.262
+    ],
+    "saturation": [
+     0.496,
+     0.492,
+     0.493
+    ],
+    "motion": 0.0438,
+    "sfxEvents": [
+     {
+      "t": 0.8,
+      "type": "text_pop",
+      "label": "product-reveal: nome do produto"
+     }
+    ],
+    "motionScan": {
+     "events": 2,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:07:17-0300"
+  },
+  "transition-swipe": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "transition"
+   ],
+   "hash": "0e12d8f0a112c8a2",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.9,
+    "probe": "1080,1920,30/1",
+    "duration": 1.8,
+    "std": [
+     0.309,
+     0.226,
+     0.239
+    ],
+    "saturation": [
+     0.729,
+     0.582,
+     0.595
+    ],
+    "motion": 0.4126,
+    "sfxEvents": [
+     {
+      "t": 0.25,
+      "type": "transition",
+      "label": "transition-swipe: faixa da transição"
+     },
+     {
+      "t": 1.0,
+      "type": "impact",
+      "label": "myth-wrong: carimbo do veredito"
+     }
+    ],
+    "motionScan": {
+     "events": 3,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-16T17:11:47-0300"
+  }
+ },
+ "updatedAt": "2026-12-16T17:11:47-0300"
+}

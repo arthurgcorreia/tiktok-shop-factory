@@ -1,0 +1,40 @@
+<template>
+<style>
+/*@include clay.css*/
+
+#{{ID}}-A,#{{ID}}-B{position:absolute;width:600px;height:820px}
+#{{ID}}-badge{top:150px}
+#{{ID}}-propw{position:absolute;left:{{PROP_X}}px;top:{{PROP_YPOS}}px;width:0;height:0}
+#{{ID}}-prop{position:absolute;width:{{PROP_W}}px;left:calc({{PROP_W}}px / -2);top:calc({{PROP_W}}px / -2.6)}
+
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include bg.html-->
+  <div id="{{ID}}-B"><!--@char b--></div>
+  <div id="{{ID}}-A"><!--@char a--></div>
+  <div id="{{ID}}-propw"><img id="{{ID}}-prop" src="{{PROP}}" alt=""/></div>
+  <div id="{{ID}}-badge" class="center"><div class="chip" style="background:{{BADGE_COLOR}}">{{BADGE}}</div></div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+function on(v){return !(v===undefined||v===null||v===false||v===''||v==='none'||v==='false'||v===0);}
+tl.to("#"+I+"-b1",{x:120,y:80,duration:D,ease:"none"},0);tl.to("#"+I+"-b2",{x:-90,y:-60,duration:D,ease:"none"},0);
+
+//@include character.js
+var A=I+"-a",B=I+"-b",duo=on(P.PARTNER);
+setupChar(A,P.CHAR);
+var fr=P.FRAMING||"full";
+var LA={full:{x:90,y:330,s:1.5},close:{x:15,y:300,s:1.75},duo:{x:-40,y:520,s:1.12}}[duo?"duo":fr];
+gsap.set("#"+I+"-A",{x:LA.x,y:LA.y,scale:LA.s,transformOrigin:"0 0"});
+if(duo){setupChar(B,P.PARTNER);gsap.set("#"+I+"-B",{x:470,y:500,scale:1.12,transformOrigin:"0 0"});}else{document.getElementById(I+"-B").style.opacity=0;}
+document.getElementById(I+"-badge").style.opacity=on(P.BADGE)?1:0;
+document.getElementById(I+"-propw").style.opacity=on(P.PROP)?1:0;
+tl.fromTo("#"+I+"-a",{y:160,opacity:0},{y:0,opacity:1,duration:.4,ease:"back.out(1.5)"},0);
+animChar(tl,A,P.CHAR,D,on(P.SPEAKING)&&!(duo&&P.TALKER==="b")?P.TALK:null);
+if(duo){tl.fromTo("#"+I+"-b",{y:160,opacity:0},{y:0,opacity:1,duration:.4,ease:"back.out(1.5)"},.2);animChar(tl,B,P.PARTNER,D,on(P.SPEAKING)&&P.TALKER==="b"?P.TALK:null);}
+if(on(P.BADGE)){tl.fromTo("#"+I+"-badge .chip",{scale:0,rotation:-8},{scale:1,rotation:-3,duration:.3,ease:"back.out(2.4)"},.35);}
+if(on(P.PROP)){var TP=+P.T_PROP;tl.fromTo("#"+I+"-prop",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},TP);
+ if(P.PROP_ACTION==="slip"){tl.to("#"+I+"-propw",{y:110,rotation:10,duration:.2,ease:"power2.in"},TP+.6);tl.to("#"+I+"-propw",{y:80,rotation:7,duration:.25,ease:"back.out(2)"},TP+.8);}
+ if(P.PROP_ACTION==="firm"){tl.to("#"+I+"-propw",{scale:1.12,duration:.15,yoyo:true,repeat:1,ease:"power2.out"},TP+.6);}}
+
+window.__timelines[I]=tl;})();</script>
+</template>

@@ -1,0 +1,191 @@
+{
+ "id": "character",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "character",
+  "problem",
+  "result"
+ ],
+ "description": "Personagem 2D identificável (massinha 2D): pele, camiseta, cabelo/boné, bigode, óculos; expressões neutral/worried/angry/happy/proud/shocked com troca no tempo; boca sincronizada com a fala (TALK é preenchido pelo montador a partir das palavras); dupla opcional (PARTNER) e prop no meio (ex.: aperto de mão que escorrega). Cabeça sempre inteira no quadro.",
+ "duration": {
+  "min": 1.5,
+  "max": 8,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#ffd08a"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#ff8f5a"
+  },
+  "CHAR": {
+   "type": "json",
+   "default": {
+    "skin": "#f2b48c",
+    "shirt": "#ff7a3d",
+    "hair": "#4a2c1d",
+    "cap": "#e63946",
+    "expr": "worried",
+    "pose": "idle"
+   },
+   "doc": "skin, shirt, hair|none, cap|none, mustache, mustacheColor, glasses, expr, expr2, t_expr2, pose idle|up|wave, t_pose"
+  },
+  "PARTNER": {
+   "type": "json",
+   "default": "none",
+   "doc": "segundo personagem (mesmos campos) ou 'none'"
+  },
+  "FRAMING": {
+   "type": "enum",
+   "values": [
+    "full",
+    "close"
+   ],
+   "default": "full",
+   "doc": "ignorado quando há PARTNER (dupla)"
+  },
+  "SPEAKING": {
+   "type": "bool",
+   "default": true
+  },
+  "TALKER": {
+   "type": "enum",
+   "values": [
+    "a",
+    "b"
+   ],
+   "default": "a"
+  },
+  "TALK": {
+   "type": "talk",
+   "auto": true,
+   "default": [],
+   "doc": "intervalos de fala relativos à cena; o montador preenche"
+  },
+  "BADGE": {
+   "type": "text",
+   "default": "",
+   "maxLen": 22
+  },
+  "BADGE_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "PROP": {
+   "type": "image",
+   "default": ""
+  },
+  "PROP_W": {
+   "type": "number",
+   "default": 420
+  },
+  "PROP_X": {
+   "type": "number",
+   "default": 540
+  },
+  "PROP_YPOS": {
+   "type": "number",
+   "default": 1080
+  },
+  "PROP_ACTION": {
+   "type": "enum",
+   "values": [
+    "slip",
+    "firm",
+    "none"
+   ],
+   "default": "none"
+  },
+  "T_PROP": {
+   "type": "number",
+   "default": 0.5
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.2,
+   "type": "slide_in",
+   "label": "segundo personagem entra",
+   "if": "PARTNER"
+  },
+  {
+   "t": 0.35,
+   "type": "appear",
+   "label": "selo",
+   "if": "BADGE"
+  },
+  {
+   "t": "T_PROP",
+   "type": "appear",
+   "label": "prop aparece",
+   "if": "PROP"
+  },
+  {
+   "t": "T_PROP+0.6",
+   "type": "impact",
+   "label": "prop escorrega",
+   "if": "PROP_ACTION=slip"
+  },
+  {
+   "t": "T_PROP+0.6",
+   "type": "squish",
+   "label": "aperto firme",
+   "if": "PROP_ACTION=firm"
+  },
+  {
+   "t": "CHAR.t_expr2",
+   "type": "appear",
+   "label": "troca de expressão",
+   "if": "CHAR.expr2"
+  },
+  {
+   "t": "PARTNER.t_expr2",
+   "type": "appear",
+   "label": "troca de expressão do parceiro",
+   "if": "PARTNER.expr2"
+  },
+  {
+   "t": "CHAR.t_pose",
+   "type": "rotate",
+   "label": "braço levanta",
+   "if": "CHAR.pose=up"
+  },
+  {
+   "t": "CHAR.t_pose",
+   "type": "rotate",
+   "label": "acena",
+   "if": "CHAR.pose=wave"
+  }
+ ],
+ "preview": {
+  "duration": 4,
+  "params": {
+   "CHAR": {
+    "skin": "#f2b48c",
+    "shirt": "#ff7a3d",
+    "hair": "#4a2c1d",
+    "cap": "#e63946",
+    "expr": "worried",
+    "pose": "up",
+    "expr2": "proud",
+    "t_expr2": 2.2,
+    "t_pose": 2.4
+   },
+   "TALK": [
+    [
+     0.4,
+     1.9
+    ],
+    [
+     2.6,
+     3.6
+    ]
+   ],
+   "BADGE": "EU TODO DIA"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+<template>
+<style>
+#root{position:absolute;inset:0;overflow:hidden;background:transparent}
+#{{ID}}-band{position:absolute;left:-1900px;top:-200px;width:1700px;height:2400px;background:{{COLOR}};transform:rotate(12deg);border-radius:120px;box-shadow:0 0 0 60px {{COLOR2}}}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <div id="{{ID}}-band"></div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+tl.fromTo("#"+I+"-band",{x:0},{x:3600,duration:D*.95,ease:"power2.inOut"},0);
+window.__timelines[I]=tl;})();</script>
+</template>

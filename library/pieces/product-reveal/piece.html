@@ -1,0 +1,33 @@
+<template>
+<style>
+/*@include clay.css*/
+
+#{{ID}}-spot{position:absolute;left:90px;top:220px;width:900px;height:1200px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,230,.85),rgba(255,255,230,0))}
+#{{ID}}-pw{position:absolute;left:540px;top:{{PHOTO_Y}}px;width:0;height:0}
+#{{ID}}-photo{position:absolute;height:{{HEIGHT}}px;transform:translate(-50%,-50%);filter:drop-shadow(0 40px 40px rgba(0,0,0,.35))}
+#{{ID}}-name{top:170px}
+#{{ID}}-sold{position:absolute;left:{{SOLD_X}}px;top:{{SOLD_Y}}px;width:0;height:0}
+#{{ID}}-sold .chip{position:absolute;transform:translate(-50%,-50%) rotate(-6deg);font-size:84px;background:#ffd23f}
+
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include bg.html-->
+  <div id="{{ID}}-spot"></div>
+  <div id="{{ID}}-pw"><img id="{{ID}}-photo" src="{{PHOTO}}" alt=""/></div>
+  <div id="{{ID}}-name" class="center"><div class="tx" style="font-size:104px">{{NAME}}</div></div>
+  <div id="{{ID}}-sold"><div class="chip">{{SOLD}}</div></div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+function on(v){return !(v===undefined||v===null||v===false||v===''||v==='none'||v==='false'||v===0);}
+tl.to("#"+I+"-b1",{x:120,y:80,duration:D,ease:"none"},0);tl.to("#"+I+"-b2",{x:-90,y:-60,duration:D,ease:"none"},0);
+
+document.getElementById(I+"-sold").style.opacity=on(P.SOLD)?1:0;document.getElementById(I+"-name").style.opacity=on(P.NAME)?1:0;
+var TI=+P.T_IN;gsap.set("#"+I+"-pw",{scale:0});
+tl.fromTo("#"+I+"-spot",{opacity:.3,scale:.7},{opacity:1,scale:1,duration:.5,ease:"power2.out"},0);
+tl.fromTo("#"+I+"-pw",{scale:0,rotation:-12},{scale:1,rotation:0,duration:.5,ease:"back.out(1.7)"},TI);
+tl.to("#"+I+"-pw",{y:-18,duration:1.2,ease:"sine.inOut",yoyo:true,repeat:Math.max(0,Math.floor((D-TI-.5)/1.2)-1)},TI+.5);
+if(on(P.NAME))tl.fromTo("#"+I+"-name .tx",{scale:.2,opacity:0},{scale:1,opacity:1,duration:.28,ease:"back.out(2.2)"},+P.T_NAME);
+if(on(P.SOLD))tl.fromTo("#"+I+"-sold .chip",{scale:0},{scale:1,duration:.3,ease:"back.out(2.6)"},+P.T_SOLD);
+
+window.__timelines[I]=tl;})();</script>
+</template>

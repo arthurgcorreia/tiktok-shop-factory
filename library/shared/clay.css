@@ -1,0 +1,8 @@
+@font-face{font-family:'Baloo 2';src:url('assets/fonts/Baloo2.ttf') format('truetype');font-weight:400 800;font-style:normal}
+#root{position:absolute;inset:0;overflow:hidden;font-family:'Baloo 2',Nunito,sans-serif}
+.bg{position:absolute;inset:0}
+.blob{position:absolute;border-radius:50%}
+.tx{font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;color:#fff;-webkit-text-stroke:18px #1d2446;paint-order:stroke fill;text-align:center;line-height:.92;letter-spacing:-1px;text-shadow:0 12px 0 rgba(20,24,60,.35)}
+.chip{display:inline-block;padding:10px 40px 16px;border-radius:999px;font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:66px;line-height:1.05;color:#1d2446;white-space:nowrap;box-shadow:0 12px 0 rgba(0,0,0,.25),inset 0 -8px 0 rgba(0,0,0,.12),inset 0 8px 0 rgba(255,255,255,.45)}
+.clay{box-shadow:0 30px 50px rgba(20,20,50,.30),inset 0 -18px 30px rgba(0,0,0,.18),inset 0 18px 30px rgba(255,255,255,.40)}
+.center{position:absolute;left:0;right:0;display:flex;justify-content:center}

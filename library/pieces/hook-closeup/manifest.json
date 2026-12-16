@@ -1,0 +1,125 @@
+{
+ "id": "hook-closeup",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "hook"
+ ],
+ "description": "Gancho dos 2 primeiros segundos: close estranho e gigante de um objeto que a pessoa já tem (prop ou foto), empurrão de câmera, ação (escorrega/aperta/balança) e título de 2 linhas que entra NO MEIO da cena (T_TITLE). Nunca 'Como funciona'.",
+ "duration": {
+  "min": 1.8,
+  "max": 4,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#ffb067"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#ff6a3d"
+  },
+  "PROP": {
+   "type": "image",
+   "default": "prop:handshake",
+   "doc": "prop:<nome> (library/props) ou foto real recortada"
+  },
+  "PROP_W": {
+   "type": "number",
+   "default": 1500,
+   "min": 900,
+   "max": 2200,
+   "doc": "largura do prop em px (maior que a tela = close estranho)"
+  },
+  "PROP_Y": {
+   "type": "number",
+   "default": 1080,
+   "doc": "centro vertical do prop"
+  },
+  "TITLE_A": {
+   "type": "text",
+   "default": "APERTO",
+   "maxLen": 16
+  },
+  "TITLE_B": {
+   "type": "text",
+   "default": "ESCORREGA?",
+   "maxLen": 16
+  },
+  "TITLE_SIZE": {
+   "type": "number",
+   "default": 150,
+   "min": 110,
+   "max": 190
+  },
+  "TITLE_COLOR_B": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "T_TITLE": {
+   "type": "number",
+   "default": 0.55,
+   "min": 0.3,
+   "max": 1.2,
+   "doc": "título entra no meio da cena"
+  },
+  "ACTION": {
+   "type": "enum",
+   "values": [
+    "slip",
+    "squeeze",
+    "wobble",
+    "none"
+   ],
+   "default": "slip"
+  },
+  "T_ACTION": {
+   "type": "number",
+   "default": 1.5
+  },
+  "BUBBLES": {
+   "type": "bool",
+   "default": false
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_TITLE",
+   "type": "text_pop",
+   "label": "título linha 1"
+  },
+  {
+   "t": "T_TITLE+0.35",
+   "type": "text_pop",
+   "label": "título linha 2"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "impact",
+   "label": "ação do objeto (escorrega)",
+   "if": "ACTION=slip"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "squish",
+   "label": "ação do objeto (aperta)",
+   "if": "ACTION=squeeze"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "rotate",
+   "label": "ação do objeto (balança)",
+   "if": "ACTION=wobble"
+  }
+ ],
+ "semantic": {
+  "title": "T_TITLE"
+ },
+ "preview": {
+  "duration": 3,
+  "params": {
+   "BUBBLES": true
+  }
+ }
+}

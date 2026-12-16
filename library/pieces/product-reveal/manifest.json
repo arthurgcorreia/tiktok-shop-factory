@@ -1,0 +1,95 @@
+{
+ "id": "product-reveal",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "product",
+  "proof"
+ ],
+ "description": "Entrada do produto REAL (foto recortada) com holofote, nome e selo '+X vendidos' (só com número real e fonte; vazio = sem selo). Produto com pelo menos 45% da altura (HEIGHT ≥ 864).",
+ "duration": {
+  "min": 1.5,
+  "max": 5,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#ffe08a"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#ff9f43"
+  },
+  "PHOTO": {
+   "type": "image",
+   "required": true,
+   "default": "",
+   "doc": "foto real recortada (PNG com transparência); nunca imagem gerada por IA"
+  },
+  "HEIGHT": {
+   "type": "number",
+   "default": 900,
+   "min": 864,
+   "max": 1300
+  },
+  "PHOTO_Y": {
+   "type": "number",
+   "default": 820
+  },
+  "T_IN": {
+   "type": "number",
+   "default": 0.3
+  },
+  "NAME": {
+   "type": "text",
+   "default": "",
+   "maxLen": 18
+  },
+  "T_NAME": {
+   "type": "number",
+   "default": 0.8
+  },
+  "SOLD": {
+   "type": "text",
+   "default": "",
+   "doc": "'+300 vendidos' só com número real e fonte"
+  },
+  "T_SOLD": {
+   "type": "number",
+   "default": 1.2
+  },
+  "SOLD_X": {
+   "type": "number",
+   "default": 700
+  },
+  "SOLD_Y": {
+   "type": "number",
+   "default": 1180
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_NAME",
+   "type": "text_pop",
+   "label": "nome do produto",
+   "if": "NAME"
+  }
+ ],
+ "semantic": {
+  "productReveal": "T_IN",
+  "proof": {
+   "t": "T_SOLD",
+   "text": "SOLD",
+   "if": "SOLD"
+  }
+ },
+ "preview": {
+  "duration": 3,
+  "params": {
+   "PHOTO": "preview:product.png",
+   "NAME": "HAND GRIP",
+   "SOLD": "+300 vendidos"
+  }
+ }
+}

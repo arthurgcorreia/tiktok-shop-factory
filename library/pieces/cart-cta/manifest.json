@@ -1,0 +1,111 @@
+{
+ "id": "cart-cta",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "cta"
+ ],
+ "description": "Final: produto real + personagem resolvido (opcional) + botão com o cartCta + seta amarela animada até o carrinho no canto inferior esquerdo (não cobre personagem nem produto) + pergunta para comentar.",
+ "duration": {
+  "min": 2.5,
+  "max": 7,
+  "default": 4.5
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#8fe3b0"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#1fa37a"
+  },
+  "PHOTO": {
+   "type": "image",
+   "required": true,
+   "default": ""
+  },
+  "HEIGHT": {
+   "type": "number",
+   "default": 760
+  },
+  "PHOTO_X": {
+   "type": "number",
+   "default": 700
+  },
+  "PHOTO_Y": {
+   "type": "number",
+   "default": 820
+  },
+  "CTA": {
+   "type": "text",
+   "default": "PRODUTO AQUI",
+   "maxLen": 30
+  },
+  "T_BUTTON": {
+   "type": "number",
+   "default": 0.3
+  },
+  "T_ARROW": {
+   "type": "number",
+   "default": 0.6
+  },
+  "QUESTION": {
+   "type": "text",
+   "default": "",
+   "maxLen": 70
+  },
+  "Q_SIZE": {
+   "type": "number",
+   "default": 84
+  },
+  "T_QUESTION": {
+   "type": "number",
+   "default": 1.6
+  },
+  "BTN_Y": {
+   "type": "number",
+   "default": 1240
+  },
+  "CHAR": {
+   "type": "json",
+   "default": "none"
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_QUESTION",
+   "type": "text_pop",
+   "label": "pergunta para comentar",
+   "if": "QUESTION"
+  },
+  {
+   "t": "T_ARROW+0.35",
+   "type": "appear",
+   "label": "carrinho"
+  }
+ ],
+ "semantic": {
+  "cta": {
+   "t": "T_BUTTON",
+   "text": "CTA"
+  },
+  "arrow": "T_ARROW"
+ },
+ "preview": {
+  "duration": 4,
+  "params": {
+   "PHOTO": "preview:product.png",
+   "CTA": "HAND GRIP AQUI",
+   "QUESTION": "Teu aperto passa no teste do sogro?",
+   "CHAR": {
+    "skin": "#f2b48c",
+    "shirt": "#ff7a3d",
+    "hair": "#4a2c1d",
+    "cap": "#e63946",
+    "expr": "proud"
+   },
+   "T_QUESTION": 2
+  }
+ }
+}

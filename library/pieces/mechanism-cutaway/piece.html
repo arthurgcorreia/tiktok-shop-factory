@@ -1,0 +1,47 @@
+<template>
+<style>
+/*@include clay.css*/
+
+#{{ID}}-box{position:absolute;left:40px;top:{{BOX_Y}}px;width:1000px;height:600px}
+#{{ID}}-box svg{position:absolute;inset:0;width:1000px;height:600px;overflow:visible}
+#{{ID}}-in{position:absolute;inset:0;clip-path:circle(0% at 50% 50%)}
+#{{ID}}-ring{position:absolute;left:500px;top:300px;width:0;height:0}
+#{{ID}}-ring div{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border-radius:50%;border:16px solid #fff;box-shadow:0 0 40px rgba(255,255,255,.8)}
+#{{ID}}-head{top:190px}
+.lb{position:absolute;width:0;height:0}
+.lb .chip{position:absolute;transform:translate(-50%,-50%);font-size:58px}
+
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include bg.html-->
+  <div id="{{ID}}-head" class="center"><div class="tx" style="font-size:118px">{{HEADLINE}}</div></div>
+  <div id="{{ID}}-box">
+    <div id="{{ID}}-out">{{OUTER|svg}}</div>
+    <div id="{{ID}}-in">{{INNER|svg}}</div>
+    <div id="{{ID}}-ring"><div></div></div>
+  </div>
+  <div id="{{ID}}-lbs">
+    <div id="{{ID}}-l0" class="lb"><div class="chip"></div></div><div id="{{ID}}-l1" class="lb"><div class="chip"></div></div><div id="{{ID}}-l2" class="lb"><div class="chip"></div></div>
+  </div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+function on(v){return !(v===undefined||v===null||v===false||v===''||v==='none'||v==='false'||v===0);}
+tl.to("#"+I+"-b1",{x:120,y:80,duration:D,ease:"none"},0);tl.to("#"+I+"-b2",{x:-90,y:-60,duration:D,ease:"none"},0);
+
+document.getElementById(I+"-head").style.opacity=on(P.HEADLINE)?1:0;
+tl.fromTo("#"+I+"-box",{scale:.86},{scale:1,duration:.4,ease:"power3.out"},0);
+if(on(P.HEADLINE))tl.fromTo("#"+I+"-head .tx",{scale:.2,opacity:0},{scale:1,opacity:1,duration:.28,ease:"back.out(2.2)"},+P.T_HEAD);
+var TO=+P.T_OPEN;
+tl.to("#"+I+"-in",{clipPath:"circle(75% at 50% 50%)",duration:.55,ease:"power2.inOut"},TO);
+tl.fromTo("#"+I+"-ring div",{scale:0,opacity:1},{scale:9,opacity:0,duration:.6,ease:"power2.out"},TO);
+var labs=P.LABELS||[];
+for(var k=0;k<3;k++){var el=document.getElementById(I+"-l"+k);if(!labs[k]){el.style.opacity=0;continue;}
+ var lb=labs[k];el.style.left=lb.x+"px";el.style.top=lb.y+"px";var c=el.querySelector(".chip");c.textContent=lb.text;c.style.background=lb.color||"#ffd23f";
+ tl.fromTo(c,{scale:0},{scale:1,duration:.28,ease:"back.out(2.4)"},+lb.t);}
+var inner=document.getElementById(I+"-in");
+if(on(P.CURL)){var fs=inner.querySelectorAll(".finger");fs.forEach(function(f){tl.to(f,{rotation:28,duration:.35,ease:"power2.inOut",yoyo:true,repeat:1,svgOrigin:f.getAttribute("data-o")||"800 300"},+P.T_CURL);});}
+if(on(P.FLOW)){inner.querySelectorAll(".flow").forEach(function(f){tl.fromTo(f,{strokeDashoffset:0},{strokeDashoffset:-240,duration:Math.max(.5,D-TO),ease:"none"},TO);});}
+if(on(P.PULSE)){inner.querySelectorAll(".pulse").forEach(function(f){tl.to(f,{scale:1.12,duration:.25,yoyo:true,repeat:1,ease:"power2.out",transformOrigin:"50% 50%"},+P.T_PULSE);});}
+
+window.__timelines[I]=tl;})();</script>
+</template>

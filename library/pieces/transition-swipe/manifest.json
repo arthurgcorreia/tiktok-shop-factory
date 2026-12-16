@@ -1,0 +1,36 @@
+{
+  "id": "transition-swipe",
+  "version": 1,
+  "status": "validated",
+  "roles": [
+    "transition"
+  ],
+  "layer": "overlay",
+  "description": "Faixa colorida diagonal que atravessa a tela e esconde o corte. O montador centraliza a peça no corte (começa 0,25 s antes).",
+  "duration": {
+    "min": 0.4,
+    "max": 0.8,
+    "default": 0.5
+  },
+  "params": {
+    "COLOR": {
+      "type": "color",
+      "default": "#ffd23f"
+    },
+    "COLOR2": {
+      "type": "color",
+      "default": "#ff7a3d"
+    }
+  },
+  "sfx": [
+    {
+      "t": 0.25,
+      "type": "transition",
+      "label": "faixa da transição"
+    }
+  ],
+  "preview": {
+    "duration": 0.6,
+    "params": {}
+  }
+}

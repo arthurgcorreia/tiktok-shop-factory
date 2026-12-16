@@ -1,0 +1,40 @@
+<template>
+<style>
+/*@include clay.css*/
+
+#{{ID}}-propw{position:absolute;left:50%;top:{{PROP_Y}}px;width:0;height:0}
+#{{ID}}-prop{position:absolute;width:{{PROP_W}}px;left:calc({{PROP_W}}px / -2);top:calc({{PROP_W}}px / -2.2)}
+.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95) 0 10%,rgba(214,238,255,.75) 24%,rgba(160,205,245,.45) 60%,rgba(255,255,255,.85) 72%,rgba(255,255,255,0) 75%)}
+#{{ID}}-t1,#{{ID}}-t2{position:absolute;left:40px;right:40px}
+#{{ID}}-t1{top:210px;font-size:{{TITLE_SIZE}}px}
+#{{ID}}-t2{top:calc(210px + {{TITLE_SIZE}}px * 0.98);font-size:{{TITLE_SIZE}}px;color:{{TITLE_COLOR_B}}}
+
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include bg.html-->
+  <div id="{{ID}}-propw"><img id="{{ID}}-prop" src="{{PROP}}" alt=""/></div>
+  <div id="{{ID}}-bubs">
+    <div class="bub" style="left:110px;top:1220px;width:150px;height:150px"></div><div class="bub" style="left:820px;top:1080px;width:190px;height:190px"></div>
+    <div class="bub" style="left:690px;top:1500px;width:120px;height:120px"></div><div class="bub" style="left:300px;top:1560px;width:200px;height:200px"></div>
+    <div class="bub" style="left:880px;top:640px;width:110px;height:110px"></div><div class="bub" style="left:40px;top:760px;width:130px;height:130px"></div>
+  </div>
+  <div id="{{ID}}-t1" class="tx">{{TITLE_A}}</div>
+  <div id="{{ID}}-t2" class="tx">{{TITLE_B}}</div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+function on(v){return !(v===undefined||v===null||v===false||v===''||v==='none'||v==='false'||v===0);}
+tl.to("#"+I+"-b1",{x:120,y:80,duration:D,ease:"none"},0);tl.to("#"+I+"-b2",{x:-90,y:-60,duration:D,ease:"none"},0);
+
+document.getElementById(I+"-bubs").style.opacity=on(P.BUBBLES)?1:0;
+tl.fromTo("#"+I+"-prop",{scale:1.25,rotation:-4},{scale:1.0,rotation:0,duration:.45,ease:"power3.out"},0);
+tl.to("#"+I+"-prop",{scale:1.08,duration:Math.max(.5,D-.45),ease:"sine.inOut"},.45);
+tl.fromTo("#"+I+"-bubs .bub",{y:0},{y:-260,duration:D,ease:"none",stagger:0},0);
+tl.fromTo("#"+I+"-t1",{scale:.2,opacity:0},{scale:1,opacity:1,duration:.28,ease:"back.out(2.2)"},P.T_TITLE);
+tl.fromTo("#"+I+"-t2",{scale:.2,opacity:0},{scale:1,opacity:1,duration:.28,ease:"back.out(2.2)"},P.T_TITLE+.35);
+var A=P.ACTION,TA=+P.T_ACTION;
+if(A==="slip"){tl.to("#"+I+"-propw",{y:170,rotation:9,duration:.22,ease:"power2.in"},TA);tl.to("#"+I+"-propw",{y:120,rotation:6,duration:.3,ease:"back.out(2)"},TA+.22);}
+if(A==="squeeze"){tl.to("#"+I+"-propw",{scaleX:1.12,scaleY:.86,duration:.14,ease:"power2.out",yoyo:true,repeat:1},TA);}
+if(A==="wobble"){tl.to("#"+I+"-propw",{rotation:7,duration:.12,yoyo:true,repeat:3,ease:"sine.inOut"},TA);}
+
+window.__timelines[I]=tl;})();</script>
+</template>

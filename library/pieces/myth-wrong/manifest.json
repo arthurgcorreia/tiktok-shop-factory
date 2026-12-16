@@ -1,0 +1,173 @@
+{
+ "id": "myth-wrong",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "myth",
+  "wrong",
+  "tip",
+  "howto"
+ ],
+ "description": "Mito derrubado / jeito errado x certo: prop grande (SVG ou foto), ação (amassa/pulsa/treme, repetível), carimbo de veredito (MITO? / NÃO! / ERRADO / CERTO) com X vermelho ou ✓ verde, e até 3 passos em chips.",
+ "duration": {
+  "min": 1.8,
+  "max": 5,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#7fd1ff"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#3a7bd5"
+  },
+  "PROP": {
+   "type": "image",
+   "default": "prop:rubber-ball"
+  },
+  "PROP_W": {
+   "type": "number",
+   "default": 620
+  },
+  "PROP_Y": {
+   "type": "number",
+   "default": 880
+  },
+  "HEADLINE": {
+   "type": "text",
+   "default": "",
+   "maxLen": 18
+  },
+  "T_HEAD": {
+   "type": "number",
+   "default": 0.25
+  },
+  "VERDICT": {
+   "type": "text",
+   "default": "MITO?",
+   "maxLen": 10
+  },
+  "VERDICT_KIND": {
+   "type": "enum",
+   "values": [
+    "bad",
+    "good",
+    "question"
+   ],
+   "default": "question"
+  },
+  "T_VERDICT": {
+   "type": "number",
+   "default": 1
+  },
+  "MARK": {
+   "type": "bool",
+   "default": false
+  },
+  "STAMP_Y": {
+   "type": "number",
+   "default": 880
+  },
+  "ACTION": {
+   "type": "enum",
+   "values": [
+    "squash",
+    "pulse",
+    "shake",
+    "none"
+   ],
+   "default": "none"
+  },
+  "T_ACTION": {
+   "type": "number",
+   "default": 0.6
+  },
+  "ACTION_REPEAT": {
+   "type": "number",
+   "default": 1,
+   "min": 1,
+   "max": 4
+  },
+  "STEPS": {
+   "type": "json",
+   "default": []
+  },
+  "T_STEPS": {
+   "type": "json",
+   "default": []
+  },
+  "STEPS_Y": {
+   "type": "number",
+   "default": 1240
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_HEAD",
+   "type": "text_pop",
+   "label": "título",
+   "if": "HEADLINE"
+  },
+  {
+   "t": "T_VERDICT",
+   "type": "impact",
+   "label": "carimbo do veredito",
+   "if": "VERDICT"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "squish",
+   "label": "amassa",
+   "if": "ACTION=squash",
+   "train": "ACTION_REPEAT"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "grow",
+   "label": "pulsa",
+   "if": "ACTION=pulse",
+   "train": "ACTION_REPEAT"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "impact",
+   "label": "treme",
+   "if": "ACTION=shake"
+  },
+  {
+   "t": "T_STEPS.0",
+   "type": "appear",
+   "label": "passo 1",
+   "if": "STEPS.0"
+  },
+  {
+   "t": "T_STEPS.1",
+   "type": "appear",
+   "label": "passo 2",
+   "if": "STEPS.1"
+  },
+  {
+   "t": "T_STEPS.2",
+   "type": "appear",
+   "label": "passo 3",
+   "if": "STEPS.2"
+  }
+ ],
+ "preview": {
+  "duration": 3.2,
+  "params": {
+   "HEADLINE": "BOLINHA?",
+   "VERDICT": "NÃO!",
+   "VERDICT_KIND": "bad",
+   "MARK": true,
+   "T_VERDICT": 2,
+   "ACTION": "squash",
+   "T_ACTION": 0.7,
+   "ACTION_REPEAT": 2,
+   "STAMP_Y": 1180,
+   "PROP_Y": 820
+  }
+ }
+}

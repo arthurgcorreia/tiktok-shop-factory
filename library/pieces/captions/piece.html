@@ -1,0 +1,16 @@
+<template>
+<style>
+/*@include clay.css*/
+#root{background:transparent}
+.cg{position:absolute;left:40px;right:40px;top:{{Y}}px;font-size:{{SIZE}}px;opacity:0}
+.cg b{color:{{HL}}}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <div id="{{ID}}-wrap"></div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+var w=document.getElementById(I+"-wrap");
+(P.GROUPS||[]).forEach(function(g,k){var d=document.createElement("div");d.className="cg tx";d.id=I+"-g"+k;d.innerHTML=g.hl?"<b></b>":"";if(g.hl)d.firstChild.textContent=g.text;else d.textContent=g.text;w.appendChild(d);
+ tl.fromTo(d,{opacity:0,scale:.9},{opacity:1,scale:1,duration:.12,ease:"power2.out"},g.t0);tl.to(d,{opacity:0,duration:.1,ease:"power1.in"},Math.max(g.t0+.12,g.t1-.1));});
+window.__timelines[I]=tl;})();</script>
+</template>
