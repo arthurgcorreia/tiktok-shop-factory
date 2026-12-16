@@ -88,7 +88,7 @@ MUSIC_UNDER_VOICE = -23.0
 OVERLAP_TRIM = -2.0     # efeito que cai em cima de fala: -2 dB extra (além do sidechain)
 DUCK_SFX_DB = 4.0       # sidechain: até 4 dB de redução nos efeitos quando a voz fala
 DUCK_MUSIC_DB = 3.0     # sidechain: até 3 dB na música quando a voz fala
-FINAL_LUFS, FINAL_TP = -14.0, -1.5
+FINAL_LUFS, FINAL_TP = -14.0, -2.5  # -2,5 no wav: o AAC do mp4 sobe ~1 dB e o QA mede o arquivo final (teto -1,0)
 
 def decode(path, sr=SR, ch=2):
     out = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", path, "-f", "f32le", "-ac", str(ch), "-ar", str(sr), "-"], capture_output=True, check=True).stdout
@@ -349,6 +349,27 @@ def plan_v2(tl, base):
     if hooks and hooks[0]["start"] > HOOK_MAX_T: errors.append("gancho começa em %.2f s (máx. %.2f s)" % (hooks[0]["start"], HOOK_MAX_T))
     return keep, dropped, errors
 
+def _apply_after_motion(ve, base):
+    """Ajustes com afterMotion no contracts/sfx_adjust.json: o motion-scan ainda não existia quando o pós montou a timeline."""
+    path = os.path.join(os.path.dirname(base), "contracts", "sfx_adjust.json")
+    if not os.path.isfile(path): return
+    try: adj = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError): return
+    for a in adj or []:
+        if not a.get("afterMotion"): continue
+        m = [v for v in ve if str(v.get("label", "")).startswith("motion-scan") and canon(v.get("type", "")) == canon(a["type"]) and v.get("t") is not None and abs(float(v["t"]) - float(a["t"])) < 0.15]
+        m.sort(key=lambda v: abs(float(v["t"]) - float(a["t"])))
+        if a.get("drop"):
+            for x in m[:1]: ve.remove(x)
+            continue
+        if m and not a.get("add"):
+            hit = m[0]
+            if "levelDb" in a: hit["levelDb"] = a["levelDb"]
+            hit["t"] = round(float(hit["t"]) + float(a.get("shift") or 0), 3)
+            if a.get("file"): hit["file"] = a["file"]
+        else:
+            ve.append({k: v for k, v in dict(type=a["type"], t=round(float(a["t"]) + float(a.get("shift") or 0), 3), label=a.get("label") or "ajuste motion-scan", levelDb=a.get("levelDb"), file=a.get("file")).items() if v is not None})
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("timeline", nargs="?"); ap.add_argument("--from-hyperframes"); ap.add_argument("--out", required=True)
     ap.add_argument("--video"); ap.add_argument("--plan-only", action="store_true"); ap.add_argument("--keep-levels", action="store_true", help="importado: mantém o nível do projeto (não reaplica as regras de nível)")
@@ -362,15 +383,16 @@ def main():
             typ = {"cut": "transition"}.get(e["type"], e["type"])
             if not any(abs(float(v.get("t", -9)) - e["t"]) < 0.10 and canon(v["type"]) == typ for v in ve if v.get("t") is not None): ve.append(dict(type=typ, t=e["t"], label="motion-scan %s (força %.2f)" % (e["type"], e.get("strength", 0))))
         tl.setdefault("duration", me.get("duration"))
+        _apply_after_motion(ve, base)
     os.makedirs(a.out, exist_ok=True)
-    json.dump(tl, open(os.path.join(a.out, "timeline.json"), "w"), ensure_ascii=False, indent=2)
+    json.dump(tl, open(os.path.join(a.out, "timeline.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     cues, dropped, errors = plan(tl, base)
     prof = tl.get("sfxProfile") or DEFAULT_PROFILE; PR = PROFILES[prof]
     rep = dict(fps=tl.get("fps", 30), profile=prof, coverage=getattr(plan_v3, "last", None) if prof == "padrao-v3" else None,
                rules=dict(minGap=PR["minGap"], tickGap=PR["tickGap"], maxPer10s=PR["maxPer10s"], hookMaxT=HOOK_MAX_T, overlapTrimDb=OVERLAP_TRIM, duckSfxDb=DUCK_SFX_DB, duckMusicDb=DUCK_MUSIC_DB, musicUnderVoiceDb=MUSIC_UNDER_VOICE, finalLufs=FINAL_LUFS, finalTp=FINAL_TP),
                cues=cues, dropped=dropped, errors=errors, cuts=tl.get("cuts", []))
     if a.plan_only or not tl.get("voice"):
-        json.dump(rep, open(os.path.join(a.out, "plan.json"), "w"), ensure_ascii=False, indent=2); print(json.dumps(dict(cues=len(cues), dropped=len(dropped), errors=errors, profile=prof))); sys.exit(1 if errors else 0)
+        json.dump(rep, open(os.path.join(a.out, "plan.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2); print(json.dumps(dict(cues=len(cues), dropped=len(dropped), errors=errors, profile=prof))); sys.exit(1 if errors else 0)
     vp = tl["voice"] if os.path.isabs(tl["voice"]) else os.path.join(base, tl["voice"])
     voice = decode(vp); voice *= 10 ** ((VOICE_LUFS - lufs(voice)) / 20)
     dur = float(tl.get("duration") or 0) or len(voice) / SR + 0.8
@@ -403,7 +425,7 @@ def main():
     for nm, x in (("voice", voice), ("sfx", sfx), ("music", music)): write_wav(os.path.join(a.out, "stems", nm + ".wav"), x * 10 ** (g / 20))
     write_wav(os.path.join(a.out, "mix.wav"), mix)
     rep.update(masterGainDb=round(g, 2), finalLufs=round(lufs(mix), 2), voiceActiveThresholdDb=round(active_db, 1))
-    json.dump(rep, open(os.path.join(a.out, "plan.json"), "w"), ensure_ascii=False, indent=2)
+    json.dump(rep, open(os.path.join(a.out, "plan.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     vid = a.video or "<video-sem-audio.mp4>"
     open(os.path.join(a.out, "mux.sh"), "w").write("#!/bin/sh\nffmpeg -y -i '%s' -i '%s' -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart -shortest '%s'\n" % (vid, os.path.join(os.path.abspath(a.out), "mix.wav"), os.path.join(os.path.abspath(a.out), "video-mix.mp4")))
     print(json.dumps(dict(cues=len(cues), dropped=[(d["type"], d["t"], d["reason"]) for d in dropped], errors=errors, finalLufs=rep["finalLufs"], out=a.out), ensure_ascii=False))

@@ -79,8 +79,14 @@ def make_sfx_timeline(P):
         if all(abs(w["start"] - v["t"]) > 1.0 for v in vis): vis.append(dict(type="text_pop", t=w["start"], label="legenda: " + w["text"]))
     adj = read_json(P.contract("sfx_adjust.json"), []) or []
     for a in adj:  # [{"t":6.17,"type":"transition","levelDb":-1,"shift":0,"file":null,"add":false,"label":"..."}]
+        if a.get("afterMotion"): continue  # aplicado em sfx-place, depois do motion-scan
         m = [v for v in vis if v["type"] == a["type"] and abs(v["t"] - a["t"]) < 0.15]
+        m.sort(key=lambda v: abs(v["t"] - a["t"]))
+        if a.get("drop"):
+            for x in m[:1]: vis.remove(x)
+            continue
         if m and not a.get("add"):
+            m = m[:1]
             if "levelDb" in a: m[0]["levelDb"] = a["levelDb"]
             m[0]["t"] = round(m[0]["t"] + a.get("shift", 0), 3)
             if a.get("file"): m[0]["file"] = a["file"]

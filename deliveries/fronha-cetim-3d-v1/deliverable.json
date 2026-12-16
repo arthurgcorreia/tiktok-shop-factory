@@ -1,0 +1,104 @@
+{
+ "slug": "fronha-cetim-3d-v1",
+ "createdAt": "2026-12-15",
+ "format": "3d-explainer",
+ "productName": "Kit 2 Fronhas de Cetim Antifrizz Toque de Seda 50x70 cm",
+ "searchTerm": "fronha de cetim antifrizz",
+ "searchTermEvidence": {
+  "verified": false,
+  "notes": "Termo derivado do vídeo viral da fila (@gabi.angelless, 1,1M views, #fronhadecetim #cabelo #pele) e títulos reais no Mercado Livre, Shopee, Amazon BR e Camicado (kits de 2 fronhas de cetim antifrizz 50x70 cm). Não confirmado no Creator Search Insights (exige login).",
+  "urls": [
+   "https://vt.tiktok.com/ZSGyah7wh/",
+   "https://www.tiktok.com/@gabi.angelless/video/7710794431829478664",
+   "https://cdn.leroymerlin.com.br/products/fronha_de_cetim_rosa_1571111109_89e6_600x600.jpg"
+  ]
+ },
+ "caption": "Acordou com cabelo arrepiado e rosto marcado? Olha o motivo ✨ #tiktokshopbrasil #antifrizz #cabelo #skincare #achadinhos",
+ "cartCta": "FRONHA DE CETIM AQUI",
+ "spokenCta": "tá em oferta, toca em fronha de cetim aqui embaixo",
+ "commentQuestion": "Vai continuar no algodão ou mudar pro cetim?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.693,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.05, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "relatableCharacter": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Formato explicador 3D massinha Cycles (720x1280, 6 samples, OIDN)",
+  "hookHowItWorks2s": "s01: close 3D com lupa na trama brilhante de cetim + título 'acordou arrepiado' (sem 'como funciona')",
+  "relatableCharacter": "Personagem 3D (character3d.py): s02–s03 acordando com cabelo arrepiado e rosto marcado no algodão; s11 frustrado com água quente; s17 resolvido comemorando com cabelo alinhado",
+  "crossSectionMechanism": "s05–s07: corte microscópico comparando fibras ásperas de algodão (cutícula abrindo e creme sugado) vs trama polida do cetim",
+  "satisfyingResult": "s08: fios alinhados brilhando + gotas hidratantes intactas com partículas douradas",
+  "mythBusting": "s09–s10: 'Só pra cabelo cacheado? Não!' mostrando todos os tipos de fio + pele protegida",
+  "wrongWayCompared": "s11–s12: lavar em água quente com personagem frustrado e passar semanas sem trocar acumulando óleo",
+  "realProductCutoutLate": "s14 (~73% do vídeo): recorte PNG transparente real do kit 2 fronhas de cetim sobre fundo 3D animado",
+  "socialProof": "Sem número inventado (socialProofUnavailable=true, research.soldCount=null); s15 destaca tamanho real 50x70 cm toque de seda",
+  "commentQuestion": "s19: 'Vai continuar no algodão ou mudar pro cetim?'",
+  "visualChangeEvery3s": "19 shots + innerCuts trocando de visual a cada 2–3 s em 30 fps",
+  "noAiImageVideo": "Zero imagem/vídeo de IA: Blender 4.5 procedural + character3d.py + fotos reais recortadas",
+  "sfxLayerStandard": "SFX v3 (padrao-v3): visualEvents + overlay + motion-scan + audio-qa",
+  "cartCtaFormat": "cartCta = 'FRONHA DE CETIM AQUI' + spokenCta correspondente",
+  "maxFiveHashtags": "5 hashtags verificadas com check-hashtags.py >= 210 mil posts (#tiktokshopbrasil + 4 do nicho)",
+  "coverDeliverable": "cover.jpg gerada do shot s08, deliverable.json com hashtagCounts e card.json"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Seu cabelo acordou arrepiado. Se você acorda com o cabelo arrepiado e o rosto marcado, olha o culpado. Essa fronha salva a sua noite! Primeiro, no algodão comum, fibras ásperas criam atrito nos fios. Isso abre as cutículas, gera frizz e suga o creme da pele. E aí vem o segredo: a trama polida faz o fio deslizar! Olha o cabelo alinhado e brilhando! Só pra cabelo cacheado? Não! Ajuda liso, ondulado e até a pele. O erro é lavar em água quente ou passar semanas sem trocar: junta óleo e perde o brilho. Lave no saquinho delicado e troque toda semana. Esse é o kit com duas fronhas de cetim cinquenta por setenta, toque de seda. Veste no travesseiro e dorme tranquilo. Agora sim, zero frizz! Tá em oferta, toca em fronha de cetim aqui embaixo. Vai continuar no algodão ou mudar pro cetim?",
+ "research": {
+  "whyProduct": "Vídeo de referência da fila (@gabi.angelless, 1,1M views, 62,5K likes, 6,96K salvamentos em 22/11/2026) mostra dor universal e imediata de acordar com cabelo arrepiado/quebrado e pele marcada por dormir em fronha de algodão comum. A diferença física entre trama áspera do algodão (atrito + absorção de hidratação/skincare) e trama lisa do cetim charmeuse 50x70 cm (deslizamento sem atrito) é perfeita para explicação em corte 3D microscópico + personagem de massinha antes/depois.",
+  "priceRange": "R$ 15–25 (pares 50x70 cm em promoções na Shopee BR) · R$ 25–40 (kits 2 unidades no Mercado Livre / Amazon BR)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://vt.tiktok.com/ZSGyah7wh/",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "auto",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3053226,
+  "#antifrizz": 210870,
+  "#cabelo": 4777847,
+  "#skincare": 65928031,
+  "#achadinhos": 7002253
+ }
+}

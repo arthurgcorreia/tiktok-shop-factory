@@ -188,13 +188,13 @@ def main():
     c.add_argument("--fps", type=float); c.add_argument("--out", required=True); c.add_argument("--no-asr", action="store_true")
     c.add_argument("--motion-events"); c.add_argument("--no-motion-scan", action="store_true")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
-    plan = json.load(open(a.plan)) if a.plan else {"cues": [], "cuts": []}
+    plan = json.load(open(a.plan, encoding="utf-8")) if a.plan else {"cues": [], "cuts": []}
     fps = a.fps or float(plan.get("fps", 30))
     cues = plan.get("cues", []); plan_cuts = [float(x) for x in plan.get("cuts", [])]
     v3 = plan.get("profile") == "padrao-v3"
     if v3: TH.update(maxPer10s=TH_V3["maxPer10s"])
     script = a.script
-    if not script and a.deliverable: script = json.load(open(a.deliverable)).get("script")
+    if not script and a.deliverable: script = json.load(open(a.deliverable, encoding="utf-8")).get("script")
     video = a.video or (a.file if a.file.lower().endswith((".mp4", ".mov", ".webm")) else None)
     fails, warns, oks, items = [], [], [], []
     def F(t, msg, kind): (fails if kind == "FAIL" else warns if kind == "WARN" else oks).append(msg); items.append(dict(t=t, kind=kind, msg=msg))
@@ -304,12 +304,12 @@ def main():
             cov_rows.append(dict(v, covered=bool(near)))
         if pv and all(r["covered"] for r in cov_rows): F(None, "cobertura do plano: %d/%d eventos visuais com efeito" % (len(cov_rows), len(cov_rows)), "OK")
         me = None
-        if a.motion_events: me = json.load(open(a.motion_events)); motion_src = a.motion_events
+        if a.motion_events: me = json.load(open(a.motion_events, encoding="utf-8")); motion_src = a.motion_events
         elif video and not a.no_motion_scan:
             import importlib.util
             sp = importlib.util.spec_from_file_location("motion_scan", os.path.join(ROOT, "tools", "motion-scan.py")); mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod)
             me = mod.scan(video); motion_src = "scan do vídeo " + os.path.basename(video)
-            json.dump(me, open(os.path.join(a.out, "motion-events.json"), "w"), indent=1)
+            json.dump(me, open(os.path.join(a.out, "motion-events.json"), "w", encoding="utf-8"), indent=1)
         if me is None: F(None, "cobertura de movimento NÃO verificada no vídeo (passe --video ou --motion-events): v3 exige a prova independente", "FAIL")
         else:
             mva = assign(me["events"])
@@ -387,13 +387,13 @@ def main():
                profile=plan.get("profile", "padrao-v2"), coverage=dict(profile="padrao-v3" if v3 else None, planEvents=len(cov_rows), planMissing=[r for r in cov_rows if not r["covered"]],
                motionEvents=len(motion_rows), motionMissing=[r for r in motion_rows if r["cue"] is None], motionSource=motion_src, missing=sum(1 for r in cov_rows if not r["covered"]) + sum(1 for r in motion_rows if r["cue"] is None)),
                fails=fails, warnings=warns, ok=oks, png=os.path.join(os.path.abspath(a.out), "qa.png"))
-    json.dump(rep, open(os.path.join(a.out, "report.json"), "w"), ensure_ascii=False, indent=2)
+    json.dump(rep, open(os.path.join(a.out, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     md = ["# audio-qa — %s" % os.path.basename(a.file), "", "**%s** — %d falha(s), %d aviso(s)" % ("PASSOU" if not fails else "REPROVADO", len(fails), len(warns)), "",
           "- Loudness: %s LUFS · pico %s dBTP · LRA %s LU · clipping %d" % (st["I"], st["TP"], st["LRA"], clip),
           "- Perfil: %s · cobertura v3: %s" % (plan.get("profile", "padrao-v2"), ("%d/%d eventos do plano e %d/%d movimentos do vídeo com efeito" % (sum(1 for r in cov_rows if r["covered"]), len(cov_rows), sum(1 for r in motion_rows if r["cue"]), len(motion_rows))) if v3 else "n/a (v2)"),
           "- Densidade por 10 s: " + ", ".join("%s: %d" % (d["window"], d["sfx"]) for d in dens),
           "- Música sob a voz: %s dB" % music_rel, "- WER mix/voz: %s / %s" % (asr.get("werMix"), asr.get("werVoice")), "", "## Falhas"] + ["- " + x for x in fails] + ["", "## Avisos"] + ["- " + x for x in warns] + ["", "## OK"] + ["- " + x for x in oks] + ["", "![qa](qa.png)"]
-    open(os.path.join(a.out, "report.md"), "w").write("\n".join(md) + "\n")
+    open(os.path.join(a.out, "report.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
     print("\n".join(["FALHA " + x for x in fails] + ["AVISO " + x for x in warns]))
     print(("PASSOU" if not fails else "REPROVADO: %d falha(s)" % len(fails)) + " — " + os.path.join(a.out, "report.md"))
     sys.exit(1 if fails else 0)
