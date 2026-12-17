@@ -1,0 +1,358 @@
+{
+  "slug": "hand-grip-2d-v1",
+  "caption": "Eu sei que você tem vergonha de pedir ajuda pro pote… 💪 #handgrip",
+  "views": 2,
+  "avgWatch": 1.23,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-17T08:45:00-03:00",
+  "postId": "7720237637054893333",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720237637054893333",
+  "matchConfidence": 0.88,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 0.92,
+  "firstScene": "s01: tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS",
+  "hasTimeline": true,
+  "duration": 57.11,
+  "at1": 0.5,
+  "at2": 0.0,
+  "at3": 0.0,
+  "dropAt1": 0.5,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.0,
+      "drop": 1.0,
+      "sceneId": "s01",
+      "sceneDesc": "tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 0.0,
+      "end": 3.38,
+      "atStart": 1.0,
+      "atEnd": 0.0,
+      "drop": 1.0,
+      "sceneId": "s01",
+      "sceneDesc": "tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 41.63319,
+      "end": 44.63319,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s20",
+      "sceneDesc": "produto REAL recortado com régua de carga subindo 5→15 kg"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.22,
+      "end": 57.11,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s23",
+      "sceneDesc": "pedestal laranja com o produto, botão HAND GRIP AQUI, seta pro carrinho e pergunta"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.5,
+      "perSecond": 0.5,
+      "fromPct": 1.0,
+      "toPct": 0.5,
+      "sceneId": "s01",
+      "sceneDesc": "tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS",
+      "moment": "hook",
+      "events": [
+        {
+          "t": 1.2,
+          "type": "counter",
+          "label": "?: split-vs: contador de dias"
+        },
+        {
+          "t": 0.33,
+          "type": "appear",
+          "label": "?: split-vs: selo VS"
+        },
+        {
+          "t": 0.33,
+          "type": "text_pop",
+          "label": "título"
+        },
+        {
+          "t": 0.07,
+          "type": "transition",
+          "label": "motion-scan cut (força 0.26)"
+        }
+      ]
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.5,
+      "perSecond": 0.5,
+      "fromPct": 0.5,
+      "toPct": 0.0,
+      "sceneId": "s01",
+      "sceneDesc": "tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS",
+      "moment": "hook",
+      "events": [
+        {
+          "t": 1.2,
+          "type": "counter",
+          "label": "?: split-vs: contador de dias"
+        },
+        {
+          "t": 3.37,
+          "type": "transition",
+          "label": "corte de cena"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.38,
+      "atStart": 1.0,
+      "atEnd": 0.0,
+      "drop": 1.0
+    },
+    {
+      "id": "s02",
+      "desc": "tela dividida DIA 01 (5 KG) x DIA 100 (40 KG) com hand grip nas mãos, contador de dias e apertos",
+      "kind": "hook",
+      "start": 3.38,
+      "end": 5.54,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s03",
+      "desc": "linha do tempo 100 DIAS: marcos DIA 1/15/30/60/100 acendem",
+      "kind": "other",
+      "start": 5.54,
+      "end": 7.94,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s04",
+      "desc": "personagem no fundo verde com raios segurando o hand grip, capítulo DIA 1 · PARECE LEVE, contador de apertos",
+      "kind": "myth",
+      "start": 7.94,
+      "end": 9.94,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s05",
+      "desc": "close do personagem: apertos com contador 01→05, selo LEVE",
+      "kind": "character",
+      "start": 9.94,
+      "end": 11.94,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s06",
+      "desc": "raio-X do antebraço: antebraço acende vermelho, ANTEBRAÇO NO LIMITE, barra de esforço enche",
+      "kind": "wrong",
+      "start": 11.94,
+      "end": 14.5,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s07",
+      "desc": "raio-X: dedos acendem, DEDOS CANSANDO",
+      "kind": "problem",
+      "start": 14.5,
+      "end": 16.18,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s08",
+      "desc": "raio-X azul DIA 15 · MÚSCULOS ATIVOS: fibras acendem, ANTEBRAÇO",
+      "kind": "mechanism",
+      "start": 16.18,
+      "end": 18.34,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s09",
+      "desc": "raio-X: PUNHO FIRME e FLEXORES DOS DEDOS",
+      "kind": "mechanism",
+      "start": 18.34,
+      "end": 19.94,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s10",
+      "desc": "personagem treinando vendo TV e PC (telas flutuando), barra da série, DIA 15 · EM QUALQUER LUGAR",
+      "kind": "character",
+      "start": 19.94,
+      "end": 22.34,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s11",
+      "desc": "medidor de força sobe: DIA 30 · NO DIA A DIA, MAIS FORÇA",
+      "kind": "proof",
+      "start": 22.34,
+      "end": 24.66,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "duas sacolas de 10 KG sobem leves, LEVE NA MÃO",
+      "kind": "proof",
+      "start": 24.66,
+      "end": 26.34,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "pote com a tampa saltando, ABRE DE PRIMEIRA",
+      "kind": "satisfying",
+      "start": 26.34,
+      "end": 28.58,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "personagem em pose de força, raios, DIA 30 · PEGADA FIRME",
+      "kind": "character",
+      "start": 28.58,
+      "end": 30.18,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "raio-X da barra com as mãos acendendo, DIA 60 · SALTO NO TREINO",
+      "kind": "mechanism",
+      "start": 30.18,
+      "end": 32.5,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s16",
+      "desc": "barra com as mãos firmes: etiquetas +FIRMEZA e ZERO ESCORREGÃO",
+      "kind": "mechanism",
+      "start": 32.5,
+      "end": 34.66,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s17",
+      "desc": "personagem confiante em pose de força, fundo escuro com raios, DIA 60 · ANTEBRAÇO MARCADO",
+      "kind": "character",
+      "start": 34.66,
+      "end": 37.06,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s18",
+      "desc": "medalhão dourado com o raio-X do antebraço: DIA 100 · PEGADA DE AÇO, SÓ 5 MIN POR DIA",
+      "kind": "mechanism",
+      "start": 37.06,
+      "end": 39.22,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s19",
+      "desc": "medalhão: antebraço e dedos acesos, FORÇA E RESISTÊNCIA",
+      "kind": "mechanism",
+      "start": 39.22,
+      "end": 41.54,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s20",
+      "desc": "produto REAL recortado com régua de carga subindo 5→15 kg",
+      "kind": "product",
+      "start": 41.54,
+      "end": 44.58,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s21",
+      "desc": "produto real: selos MOLA DE AÇO e REGULAGEM DE CARGA; régua sobe até 40 kg",
+      "kind": "product",
+      "start": 44.58,
+      "end": 47.94,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s22",
+      "desc": "produto real maior: selos CABO COM TEXTURA e CONTADOR NO CABO",
+      "kind": "product",
+      "start": 47.94,
+      "end": 51.22,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s23",
+      "desc": "pedestal laranja com o produto, botão HAND GRIP AQUI, seta pro carrinho e pergunta",
+      "kind": "cta",
+      "start": 51.22,
+      "end": 57.11,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

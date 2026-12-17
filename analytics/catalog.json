@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-16T18:05:00+00:00",
+  "generatedAt": "2026-12-17T12:40:00+00:00",
   "linked": [
+    {
+      "slug": "corda-pular-2d-v1",
+      "tiktokPostId": "7720091019358014740",
+      "matchConfidence": 0.9,
+      "matchSource": "caption"
+    },
     {
       "slug": "corda-pular-3d-v1",
       "tiktokPostId": "7719439834787564820",
@@ -20,9 +26,21 @@
       "matchSource": "caption"
     },
     {
+      "slug": "hand-grip-2d-v1",
+      "tiktokPostId": "7720237637054893333",
+      "matchConfidence": 0.88,
+      "matchSource": "caption"
+    },
+    {
       "slug": "hand-grip-3d-v1",
       "tiktokPostId": "7719445271502998805",
       "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "hand-grip-3d-v2",
+      "tiktokPostId": "7719993587945065749",
+      "matchConfidence": 0.86,
       "matchSource": "caption"
     },
     {
@@ -32,10 +50,28 @@
       "matchSource": "caption"
     },
     {
+      "slug": "kit-salicilico-3d-v1",
+      "tiktokPostId": "7719437788504116501",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "kit-salicilico-3d-v2",
+      "tiktokPostId": "7719995552355618068",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "papa-bolinhas-3d-v2",
       "tiktokPostId": "7719133484073127188",
       "matchConfidence": 1.0,
       "matchSource": "caption"
+    },
+    {
+      "slug": "pasta-roxa-3d-v1",
+      "tiktokPostId": "7719992610190036244",
+      "matchConfidence": 0.3621,
+      "matchSource": "slugGuess"
     },
     {
       "slug": "projetor-hy320-3d-v1",
@@ -63,32 +99,22 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "calca-wideleg-2d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
       "slug": "ent_papa_bolinhas_v1",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
+      "slug": "escova-ions-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "fronha-cetim-3d-v1",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
-    },
-    {
-      "slug": "hand-grip-3d-v2",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
-    },
-    {
-      "slug": "kit-salicilico-3d-v1",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
-    },
-    {
-      "slug": "kit-salicilico-3d-v2",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
-    },
-    {
-      "slug": "pasta-roxa-3d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },

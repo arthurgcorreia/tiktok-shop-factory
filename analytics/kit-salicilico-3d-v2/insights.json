@@ -1,0 +1,107 @@
+{
+  "slug": "kit-salicilico-3d-v2",
+  "caption": "Espremeu o cravo e ele voltou maior? Olha o que acontece dentro do poro 👀",
+  "views": 79,
+  "avgWatch": 8.33,
+  "fullWatch": 0.023,
+  "publishedAt": "2026-12-16T17:05:00-03:00",
+  "postId": "7719995552355618068",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719995552355618068",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 16.58,
+  "firstScene": "Gancho sem 'como funciona' (regra da main cbea4ac): macro estranho do nariz com dedos gigantes espremendo, só sai a pontinha e o cravo volta MAIOR; fala 'Você espreme o cravo... e ele volta MAIOR' e título 'e ele volta MAIOR' entram no meio da cena (1,44 s). Corte transversal do poro (sebo + células mortas, oxidação, espremer empurra o resto pro fundo, inflama, bactérias, espinha; ácido salicílico dissolve de dentro pra fora). Produto real em 41,03 s (75,2%).",
+  "hasTimeline": false,
+  "duration": 54.0,
+  "at1": 0.71,
+  "at2": 0.52,
+  "at3": 0.44,
+  "dropAt1": 0.29000000000000004,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.52,
+      "drop": 0.48,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.44,
+      "atEnd": 0.27,
+      "drop": 0.16999999999999998,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 40.608,
+      "end": 43.608,
+      "atStart": 0.04797333333333334,
+      "atEnd": 0.03797333333333334,
+      "drop": 0.010000000000000002,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 48.0,
+      "end": 54.0,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.29000000000000004,
+      "perSecond": 0.29000000000000004,
+      "fromPct": 1.0,
+      "toPct": 0.71,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.18999999999999995,
+      "perSecond": 0.18999999999999995,
+      "fromPct": 0.71,
+      "toPct": 0.52,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.09999999999999998,
+      "perSecond": 0.09999999999999998,
+      "fromPct": 0.44,
+      "toPct": 0.34,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

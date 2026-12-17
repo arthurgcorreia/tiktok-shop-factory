@@ -1,8 +1,8 @@
 {
   "slug": "papa-bolinhas-3d-v2",
   "caption": "Agora eu sei por que a blusa faz bolinha 🤯",
-  "views": 237,
-  "avgWatch": 9.32,
+  "views": 243,
+  "avgWatch": 9.44,
   "fullWatch": 0.011000000000000001,
   "publishedAt": "2026-12-14T09:20:00-03:00",
   "postId": "7719133484073127188",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 53.75,
+  "ageHours": 72.33,
   "firstScene": "s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
   "hasTimeline": true,
   "duration": 54.7,
-  "at1": 0.7,
+  "at1": 0.71,
   "at2": 0.54,
   "at3": 0.46,
-  "dropAt1": 0.30000000000000004,
+  "dropAt1": 0.29000000000000004,
   "moments": [
     {
       "id": "hook",
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 39.8763,
       "end": 42.8763,
-      "atStart": 0.0622474,
-      "atEnd": 0.031236999999999994,
-      "drop": 0.031010400000000007,
+      "atStart": 0.06280925,
+      "atEnd": 0.02247399999999999,
+      "drop": 0.04033525,
       "sceneId": "s15",
       "sceneDesc": "PRODUTO REAL (recorte) entra aos 73%"
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.30000000000000004,
-      "perSecond": 0.30000000000000004,
+      "drop": 0.29000000000000004,
+      "perSecond": 0.29000000000000004,
       "fromPct": 1.0,
-      "toPct": 0.7,
+      "toPct": 0.71,
       "sceneId": "s01",
       "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
       "moment": "hook",
@@ -81,9 +81,9 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.15999999999999992,
-      "perSecond": 0.15999999999999992,
-      "fromPct": 0.7,
+      "drop": 0.16999999999999993,
+      "perSecond": 0.16999999999999993,
+      "fromPct": 0.71,
       "toPct": 0.54,
       "sceneId": "s01",
       "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
@@ -131,8 +131,8 @@
       "start": 4.15,
       "end": 6.55,
       "atStart": 0.358,
-      "atEnd": 0.259,
-      "drop": 0.09899999999999998
+      "atEnd": 0.2535,
+      "drop": 0.10449999999999998
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": null,
       "start": 6.55,
       "end": 9.45,
-      "atStart": 0.259,
+      "atStart": 0.2535,
       "atEnd": 0.2155,
-      "drop": 0.04350000000000001
+      "drop": 0.038000000000000006
     },
     {
       "id": "s05",
@@ -151,8 +151,8 @@
       "start": 9.45,
       "end": 12.4,
       "atStart": 0.2155,
-      "atEnd": 0.19600000000000004,
-      "drop": 0.019499999999999962
+      "atEnd": 0.202,
+      "drop": 0.013499999999999984
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": null,
       "start": 12.4,
       "end": 15.5,
-      "atStart": 0.19600000000000004,
-      "atEnd": 0.16900000000000004,
-      "drop": 0.026999999999999996
+      "atStart": 0.202,
+      "atEnd": 0.175,
+      "drop": 0.027000000000000024
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": null,
       "start": 15.5,
       "end": 20.65,
-      "atStart": 0.16900000000000004,
-      "atEnd": 0.15675,
-      "drop": 0.012250000000000039
+      "atStart": 0.175,
+      "atEnd": 0.1545,
+      "drop": 0.02049999999999999
     },
     {
       "id": "s09",
@@ -180,9 +180,9 @@
       "kind": null,
       "start": 20.65,
       "end": 23.6,
-      "atStart": 0.15675,
-      "atEnd": 0.134,
-      "drop": 0.022749999999999992
+      "atStart": 0.1545,
+      "atEnd": 0.14200000000000002,
+      "drop": 0.012499999999999983
     },
     {
       "id": "s10",
@@ -190,9 +190,9 @@
       "kind": null,
       "start": 23.6,
       "end": 28.1,
-      "atStart": 0.134,
-      "atEnd": 0.09266666666666665,
-      "drop": 0.04133333333333336
+      "atStart": 0.14200000000000002,
+      "atEnd": 0.103,
+      "drop": 0.03900000000000002
     },
     {
       "id": "s11",
@@ -200,9 +200,9 @@
       "kind": null,
       "start": 28.1,
       "end": 31.05,
-      "atStart": 0.09266666666666665,
-      "atEnd": 0.07825,
-      "drop": 0.014416666666666647
+      "atStart": 0.103,
+      "atEnd": 0.08789999999999999,
+      "drop": 0.015100000000000002
     },
     {
       "id": "s12",
@@ -210,9 +210,9 @@
       "kind": null,
       "start": 31.05,
       "end": 34.25,
-      "atStart": 0.07825,
-      "atEnd": 0.07291666666666667,
-      "drop": 0.005333333333333329
+      "atStart": 0.08789999999999999,
+      "atEnd": 0.0815,
+      "drop": 0.006399999999999989
     },
     {
       "id": "s13",
@@ -220,9 +220,9 @@
       "kind": null,
       "start": 34.25,
       "end": 37.5,
-      "atStart": 0.07291666666666667,
-      "atEnd": 0.067,
-      "drop": 0.005916666666666667
+      "atStart": 0.0815,
+      "atEnd": 0.06875,
+      "drop": 0.012749999999999997
     },
     {
       "id": "s14",
@@ -230,9 +230,9 @@
       "kind": null,
       "start": 37.5,
       "end": 39.85,
-      "atStart": 0.067,
-      "atEnd": 0.062299999999999994,
-      "drop": 0.00470000000000001
+      "atStart": 0.06875,
+      "atEnd": 0.06287499999999999,
+      "drop": 0.005875000000000019
     },
     {
       "id": "s15",
@@ -240,9 +240,9 @@
       "kind": null,
       "start": 39.85,
       "end": 42.9,
-      "atStart": 0.062299999999999994,
-      "atEnd": 0.031000000000000014,
-      "drop": 0.03129999999999998
+      "atStart": 0.06287499999999999,
+      "atEnd": 0.022000000000000026,
+      "drop": 0.04087499999999996
     },
     {
       "id": "s16",
@@ -250,9 +250,9 @@
       "kind": null,
       "start": 42.9,
       "end": 45.85,
-      "atStart": 0.031000000000000014,
-      "atEnd": 0.015374999999999996,
-      "drop": 0.015625000000000017
+      "atStart": 0.022000000000000026,
+      "atEnd": 0.014299999999999997,
+      "drop": 0.00770000000000003
     },
     {
       "id": "s17",
@@ -260,9 +260,9 @@
       "kind": null,
       "start": 45.85,
       "end": 48.4,
-      "atStart": 0.015374999999999996,
+      "atStart": 0.014299999999999997,
       "atEnd": 0.01,
-      "drop": 0.005374999999999996
+      "drop": 0.0042999999999999965
     },
     {
       "id": "s18",

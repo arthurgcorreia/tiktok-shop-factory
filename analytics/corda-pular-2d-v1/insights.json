@@ -1,0 +1,107 @@
+{
+  "slug": "corda-pular-2d-v1",
+  "caption": "Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda",
+  "views": 19,
+  "avgWatch": 2.65,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-17T07:00:00-03:00",
+  "postId": "7720091019358014740",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720091019358014740",
+  "matchConfidence": 0.9,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 2.67,
+  "firstScene": "s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'.",
+  "hasTimeline": false,
+  "duration": 58.0,
+  "at1": 0.42,
+  "at2": 0.32,
+  "at3": 0.29000000000000004,
+  "dropAt1": 0.5800000000000001,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.32,
+      "drop": 0.6799999999999999,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.29000000000000004,
+      "atEnd": 0.21,
+      "drop": 0.08000000000000004,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 42.397999999999996,
+      "end": 45.397999999999996,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 52.0,
+      "end": 58.0,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.5800000000000001,
+      "perSecond": 0.5800000000000001,
+      "fromPct": 1.0,
+      "toPct": 0.42,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 6.0,
+      "toS": 7.0,
+      "drop": 0.09999999999999999,
+      "perSecond": 0.09999999999999999,
+      "fromPct": 0.21,
+      "toPct": 0.11,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.09999999999999998,
+      "perSecond": 0.09999999999999998,
+      "fromPct": 0.42,
+      "toPct": 0.32,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

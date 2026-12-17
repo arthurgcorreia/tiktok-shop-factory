@@ -1,0 +1,107 @@
+{
+  "slug": "hand-grip-3d-v2",
+  "caption": "Teu aperto de mão escorrega? A culpa nem é da mão 👀 #handgrip",
+  "views": 128,
+  "avgWatch": 14.43,
+  "fullWatch": 0.026000000000000002,
+  "publishedAt": "2026-12-16T19:00:00-03:00",
+  "postId": "7719993587945065749",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719993587945065749",
+  "matchConfidence": 0.86,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 14.67,
+  "firstScene": "Gancho paradoxo sem 'como funciona': macro estranho de duas mãos de massinha num aperto, a mão do genro escorrega igual sabonete com bolhas; fala 'Teu aperto de mão escorrega... e a culpa nem é da mão' e título 'a culpa nem é da mão' no meio da cena (1,72 s). Personagem aos 3,3 s (almoço com o sogro), no meio (30,7 s jeito errado) e resolvido no fim (ceia, aperto firme, sogro arregala o olho). Corte transversal do antebraço com músculos e tendões (cordinhas) que dobram os dedos; mito da bolinha de borracha; sobrecarga progressiva 5→10→20 kg com fibras grandes (≥8% da largura); jeito errado x certo; produto real (recorte da foto) aos 38,77 s (66,8%), +300 vendidos com fonte, produto ≥45% da altura no CTA, seta no canto inferior esquerdo livre.",
+  "hasTimeline": false,
+  "duration": 58.0,
+  "at1": 0.72,
+  "at2": 0.54,
+  "at3": 0.5,
+  "dropAt1": 0.28,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.54,
+      "drop": 0.45999999999999996,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.5,
+      "atEnd": 0.37,
+      "drop": 0.13,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 38.744,
+      "end": 41.744,
+      "atStart": 0.12314,
+      "atEnd": 0.10628000000000001,
+      "drop": 0.016859999999999986,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 52.0,
+      "end": 58.0,
+      "atStart": 0.064,
+      "atEnd": 0.02,
+      "drop": 0.044,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.28,
+      "perSecond": 0.28,
+      "fromPct": 1.0,
+      "toPct": 0.72,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.17999999999999994,
+      "perSecond": 0.17999999999999994,
+      "fromPct": 0.72,
+      "toPct": 0.54,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.08000000000000002,
+      "perSecond": 0.08000000000000002,
+      "fromPct": 0.5,
+      "toPct": 0.42,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

@@ -5,9 +5,9 @@
 - Post: `7719239356145323284`
 - Legenda que foi ao ar: Eu não fazia ideia do que sai de dentro do sofá 😳
 - Publicado em: 2026-12-14T16:11:00-03:00
-- Views: 78 · tempo médio: 5 s · viram até o fim: 3,4%
+- Views: 79 · tempo médio: 5 s · viram até o fim: 3,4%
 - No segundo 1 ainda estão 69% (saíram 31%). No segundo 2: 47%. No segundo 3: 37%.
-- Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
+- Snapshot: `48h`
 - Primeira cena: s01: gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'
 
 ### Momentos-chave
