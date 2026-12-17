@@ -10,7 +10,7 @@
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.3,
+    "renderSeconds": 6.7,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -46,7 +46,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:11:40-0300"
+   "validatedAt": "2026-12-16T21:27:22-0300"
   },
   "character": {
    "version": 1,
@@ -60,7 +60,7 @@
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.4,
+    "renderSeconds": 7.1,
     "probe": "1080,1920,30/1",
     "duration": 4.0,
     "std": [
@@ -96,7 +96,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:11:31-0300"
+   "validatedAt": "2026-12-16T21:27:12-0300"
   },
   "captions": {
    "version": 1,
@@ -108,7 +108,7 @@
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.6,
+    "renderSeconds": 7.2,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -134,7 +134,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:11:11-0300"
+   "validatedAt": "2026-12-16T21:26:50-0300"
   },
   "cart-cta": {
    "version": 1,
@@ -142,11 +142,11 @@
    "roles": [
     "cta"
    ],
-   "hash": "fa3ea7fdf8bc3300",
+   "hash": "39ae802b092eed5b",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 7.3,
+    "renderSeconds": 8.0,
     "probe": "1080,1920,30/1",
     "duration": 4.0,
     "std": [
@@ -177,7 +177,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:11:21-0300"
+   "validatedAt": "2026-12-16T21:27:02-0300"
   },
   "mechanism-cutaway": {
    "version": 1,
@@ -190,7 +190,7 @@
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.7,
+    "renderSeconds": 7.3,
     "probe": "1080,1920,30/1",
     "duration": 3.2,
     "std": [
@@ -231,7 +231,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:11:49-0300"
+   "validatedAt": "2026-12-16T21:27:32-0300"
   },
   "myth-wrong": {
    "version": 1,
@@ -246,7 +246,7 @@
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.5,
+    "renderSeconds": 6.7,
     "probe": "1080,1920,30/1",
     "duration": 3.2,
     "std": [
@@ -284,7 +284,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:11:58-0300"
+   "validatedAt": "2026-12-16T21:27:42-0300"
   },
   "product-reveal": {
    "version": 1,
@@ -297,7 +297,7 @@
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.8,
+    "renderSeconds": 7.6,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -323,7 +323,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:12:08-0300"
+   "validatedAt": "2026-12-16T21:27:52-0300"
   },
   "transition-swipe": {
    "version": 1,
@@ -366,8 +366,8 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:12:16-0300"
+   "validatedAt": "2026-12-16T21:28:01-0300"
   }
  },
- "updatedAt": "2026-12-16T21:12:16-0300"
+ "updatedAt": "2026-12-16T21:28:01-0300"
 }

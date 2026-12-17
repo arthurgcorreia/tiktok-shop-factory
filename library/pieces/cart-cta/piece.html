@@ -26,7 +26,7 @@ function on(v){return !(v===undefined||v===null||v===false||v===''||v==='none'||
 tl.to("#"+I+"-b1",{x:120,y:80,duration:D,ease:"none"},0);tl.to("#"+I+"-b2",{x:-90,y:-60,duration:D,ease:"none"},0);
 
 //@include character.js
-var hasC=on(P.CHAR);if(hasC){setupChar(I+"-a",P.CHAR);gsap.set("#"+I+"-A",{x:-60,y:640,scale:.8,transformOrigin:"0 0"});animChar(tl,I+"-a",P.CHAR,D,null);}else document.getElementById(I+"-A").style.opacity=0;
+var hasC=on(P.CHAR);if(hasC){setupChar(I+"-a",P.CHAR);gsap.set("#"+I+"-A",{x:(P.CHAR_X!=null?+P.CHAR_X:-60),y:(P.CHAR_Y!=null?+P.CHAR_Y:640),scale:(P.CHAR_S!=null?+P.CHAR_S:.8),transformOrigin:"0 0"});animChar(tl,I+"-a",P.CHAR,D,null);}else document.getElementById(I+"-A").style.opacity=0;
 tl.fromTo("#"+I+"-pw",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.4,ease:"back.out(1.6)"},0);
 tl.fromTo("#"+I+"-btn .chip",{scale:0},{scale:1,duration:.3,ease:"back.out(2.4)"},+P.T_BUTTON);
 var TA=+P.T_ARROW;tl.to("#"+I+"-ap",{strokeDashoffset:0,duration:.4,ease:"power2.out"},TA);tl.to("#"+I+"-ah",{opacity:1,duration:.05},TA+.35);

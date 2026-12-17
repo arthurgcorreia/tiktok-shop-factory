@@ -71,6 +71,21 @@
    "type": "json",
    "default": "none",
    "doc": "build normal|wide (corpo largo, para temas de peso)"
+  },
+  "CHAR_X": {
+   "type": "number",
+   "default": -60,
+   "doc": "posição x do personagem (padrão -60)"
+  },
+  "CHAR_Y": {
+   "type": "number",
+   "default": 640,
+   "doc": "posição y do personagem (padrão 640); suba para o botão/seta não cobrirem o corpo"
+  },
+  "CHAR_S": {
+   "type": "number",
+   "default": 0.8,
+   "doc": "escala do personagem (padrão 0.8)"
   }
  },
  "sfx": [
