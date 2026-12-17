@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 800"><defs>
+<radialGradient id="fk" cx="50%" cy="72%" r="72%"><stop offset="0" stop-color="#fff6b0"/><stop offset=".45" stop-color="#ffb12e"/><stop offset="1" stop-color="#ff4119"/></radialGradient></defs>
+<ellipse cx="350" cy="780" rx="240" ry="18" fill="rgba(0,0,0,.18)"/>
+<path d="M350 760 C150 760 90 590 160 450 C190 390 230 360 240 290 C300 340 300 410 300 440 C330 360 360 270 330 140 C460 220 560 360 560 520 C560 660 480 760 350 760Z" fill="url(#fk)" stroke="#d6370f" stroke-width="10"/>
+<path d="M350 730 C260 730 230 650 260 590 C280 550 300 540 305 500 C350 540 345 580 345 600 C365 560 385 520 380 470 C440 520 470 580 460 640 C450 700 410 730 350 730Z" fill="#fff2a8" opacity=".9"/>
+<rect x="215" y="610" width="270" height="96" rx="48" fill="#fff" stroke="#d6370f" stroke-width="8"/>
+<text x="350" y="675" font-family="Arial Black,Arial" font-weight="900" font-size="58" fill="#d6370f" text-anchor="middle">KCAL</text>
+</svg>

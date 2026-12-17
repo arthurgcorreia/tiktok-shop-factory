@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800"><defs>
+<linearGradient id="rh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3b5"/><stop offset="1" stop-color="#cfd5e0"/></linearGradient></defs>
+<ellipse cx="450" cy="775" rx="380" ry="20" fill="rgba(0,0,0,.18)"/>
+<path d="M160 560 C220 300 520 260 600 360 C680 460 470 560 400 450 C330 340 560 230 700 300 C820 360 760 560 620 600 C480 640 300 520 360 420 C420 320 640 420 560 520 C500 600 380 600 300 650" fill="none" stroke="#2e7de8" stroke-width="22" stroke-linecap="round"/>
+<path d="M160 560 C220 300 520 260 600 360 C680 460 470 560 400 450 C330 340 560 230 700 300 C820 360 760 560 620 600 C480 640 300 520 360 420 C420 320 640 420 560 520 C500 600 380 600 300 650" fill="none" stroke="#9ccaff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+<g transform="rotate(-30 140 600)"><rect x="60" y="570" width="170" height="64" rx="32" fill="url(#rh)" stroke="#6b7590" stroke-width="7"/></g>
+<g transform="rotate(25 320 680)"><rect x="240" y="650" width="170" height="64" rx="32" fill="url(#rh)" stroke="#6b7590" stroke-width="7"/></g>
+<g fill="#e63946"><path d="M560 300 l20 -60 l20 60z"/><path d="M710 250 l40 -40 l10 50z"/><path d="M440 400 l-50 -30 l60 -10z"/></g>
+</svg>

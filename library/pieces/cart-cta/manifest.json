@@ -69,7 +69,8 @@
   },
   "CHAR": {
    "type": "json",
-   "default": "none"
+   "default": "none",
+   "doc": "build normal|wide (corpo largo, para temas de peso)"
   }
  },
  "sfx": [

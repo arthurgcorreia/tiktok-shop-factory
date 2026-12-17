@@ -16,6 +16,8 @@ function setupChar(p,c){var sk=c.skin||'#f2b48c',hr=c.hair||'none',cp=c.cap||'no
  document.getElementById(p+'-cap').style.opacity=on(cp)?1:0;
  document.getElementById(p+'-glasses').style.opacity=on(c.glasses)?1:0;
  document.getElementById(p+'-mustache').style.opacity=on(c.mustache)?1:0;
+ var bw=document.getElementById(p+'-build');if(bw){var wide=c.build==='wide';bw.setAttribute('transform',wide?'translate(300 0) scale(1.34 1) translate(-300 0)':'');
+  document.getElementById(p+'-armLw').setAttribute('transform',wide?'translate(-58 6)':'');document.getElementById(p+'-armRw').setAttribute('transform',wide?'translate(58 6)':'');}
 }
 function exprSet(tl,p,name,t,talkMouth){var e=EXPR[name]||EXPR.neutral;
  q(p,'.'+p+'-brow').forEach(function(g){tl.set(g,{opacity:g.getAttribute('data-e')===e.b?1:0},t)});

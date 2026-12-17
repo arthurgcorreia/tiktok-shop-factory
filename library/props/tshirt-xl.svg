@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800"><defs>
+<linearGradient id="tt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f9bb3"/><stop offset="1" stop-color="#5d6880"/></linearGradient></defs>
+<ellipse cx="400" cy="780" rx="300" ry="18" fill="rgba(0,0,0,.18)"/>
+<path d="M400 40 q0 -30 30 -30 q30 0 30 30 q0 24 -24 34 L400 92" fill="none" stroke="#6b4a2b" stroke-width="12" stroke-linecap="round"/>
+<path d="M120 150 L400 92 L680 150 Z" fill="none" stroke="#6b4a2b" stroke-width="14" stroke-linejoin="round"/>
+<path d="M150 160 L300 120 Q400 175 500 120 L650 160 L780 330 L660 400 L640 340 L650 760 L150 760 L160 340 L140 400 L20 330 Z" fill="url(#tt)" stroke="#47506a" stroke-width="10" stroke-linejoin="round"/>
+<path d="M300 120 Q400 200 500 120" fill="none" stroke="#47506a" stroke-width="10"/>
+<rect x="330" y="300" width="140" height="110" rx="20" fill="#ffd23f" stroke="#c99a00" stroke-width="6" transform="rotate(-6 400 355)"/>
+<text x="400" y="385" font-family="Arial Black,Arial" font-weight="900" font-size="72" fill="#3a2a00" text-anchor="middle" transform="rotate(-6 400 355)">GG</text>
+</svg>

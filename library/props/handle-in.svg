@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600"><defs>
+<radialGradient id="ba" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9d2e0"/><stop offset="1" stop-color="#7d889c"/></radialGradient>
+<linearGradient id="hi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6072"/><stop offset="1" stop-color="#2a2d38"/></linearGradient></defs>
+<ellipse cx="500" cy="575" rx="440" ry="22" fill="rgba(0,0,0,.18)"/>
+<path d="M0 300 Q120 290 200 300" stroke="#9aa3b5" stroke-width="22" stroke-linecap="round" fill="none"/>
+<rect x="370" y="215" width="560" height="170" rx="85" fill="url(#hi)" stroke="#0d0e12" stroke-width="8"/>
+<rect x="400" y="245" width="500" height="110" rx="55" fill="#3b4050"/>
+<path d="M200 300 L900 300" stroke="#c0c7d4" stroke-width="18" stroke-linecap="round"/>
+<circle cx="290" cy="300" r="150" fill="#ffd23f" stroke="#c99a00" stroke-width="10"/>
+<circle cx="290" cy="300" r="118" fill="#7d889c" stroke="#4d5669" stroke-width="8"/>
+<circle class="flow" cx="290" cy="300" r="98" fill="none" stroke="#fff" stroke-width="10" stroke-dasharray="30 22"/>
+<g class="pulse"><circle cx="388.0" cy="300.0" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/><circle cx="359.3" cy="369.3" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/><circle cx="290.0" cy="398.0" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/><circle cx="220.7" cy="369.3" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/><circle cx="192.0" cy="300.0" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/><circle cx="220.7" cy="230.7" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/><circle cx="290.0" cy="202.0" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/><circle cx="359.3" cy="230.7" r="26" fill="url(#ba)" stroke="#5b6476" stroke-width="4"/></g>
+<circle cx="290" cy="300" r="56" fill="#c0c7d4" stroke="#7d889c" stroke-width="8"/>
+<circle cx="290" cy="300" r="20" fill="#5b6476"/>
+<path class="flow" d="M450 300 L880 300" stroke="#ffd23f" stroke-width="8" stroke-dasharray="26 22" fill="none"/>
+</svg>

@@ -32,7 +32,7 @@
     "expr": "worried",
     "pose": "idle"
    },
-   "doc": "skin, shirt, hair|none, cap|none, mustache, mustacheColor, glasses, expr, expr2, t_expr2, pose idle|up|wave, t_pose"
+   "doc": "skin, shirt, hair|none, cap|none, mustache, mustacheColor, glasses, expr, expr2, t_expr2, pose idle|up|wave, t_pose, build normal|wide (corpo largo, para temas de peso)"
   },
   "PARTNER": {
    "type": "json",
