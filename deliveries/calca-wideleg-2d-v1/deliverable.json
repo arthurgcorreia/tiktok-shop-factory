@@ -1,0 +1,62 @@
+{
+ "slug": "calca-wideleg-2d-v1",
+ "createdAt": "2026-12-17",
+ "format": "legacy-pain-hook",
+ "productName": "Calça Moletom Wide Leg",
+ "searchTerm": "calça moletom wide leg",
+ "searchTermEvidence": {
+  "verified": true,
+  "notes": "A legenda viral usa 'calça moletom wide leg'. A sugestão de busca do TikTok (aid 1988, region BR) devolve 'calça moletom wide leg feminina' e 'calça moletom wide leg baggy'."
+ },
+ "caption": "Eu sei o que falaram da sua calça larga. #tiktokshopbrasil #moda #calcawideleg #streetwear #moletom",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3078847,
+  "#moda": 20673757,
+  "#calcawideleg": 59238,
+  "#streetwear": 14128432,
+  "#moletom": 314482
+ },
+ "cartCta": "CALÇA WIDE LEG AQUI",
+ "spokenCta": "toca em calça wide leg aqui embaixo",
+ "commentQuestion": "Já te zoaram por causa da calça?",
+ "socialProofUnavailable": true,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.05, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "hookRealPain2s": true,
+  "beforeAfterInUse": true,
+  "friendStoryVoice": true,
+  "sfxLayerStandard": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true
+ },
+ "prerenderNotes": "Gancho: o primeiro frame já é o close da perna da calça larga, e os 2 primeiros segundos ficam nesse close com a frase da dor, sem oferta e sem corte. Personagem: a pessoa da foto real entra só aos 6 segundos, depois do gancho, vivendo a história.",
+ "sfxProfile": "padrao-v2",
+ "sfxPlan": "audio/plan.json",
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "script": "Eu sei que, quando você põe a calça larga, alguém solta: parece que tá pedindo pra apanhar. Foi isso que o Diego falou no aniversário dele, quando eu cheguei de calça moletom wide leg. Todo mundo riu. Eu fiquei calado. Só que a irmã dele trabalha com moda. Abriu a porta e falou na frente de todo mundo: finalmente alguém que sabe se vestir. O Diego ficou vermelho a noite inteira. No dia seguinte ele pediu o link, escondido da irmã. Toca em calça wide leg aqui embaixo. Me conta: já te zoaram por causa da calça?",
+ "reference": "https://vt.tiktok.com/ZSGuD2syD/",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4 eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "format": "legacy-pain-hook"
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 30% a 64% dos espectadores no primeiro segundo.\n- Aos 2 s, 8 de 9 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `papa-bolinhas-3d-v2` — 70% ainda assistem em 1 s, 54% em 2 s, média 9,3 s. Legenda que foi ao ar: \"Agora eu sei por que a blusa faz bolinha 🤯\".\n- Primeira cena desse vídeo: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'.\n- O segundo melhor é `extratora-wap-3d-v1` (69% em 1 s). Legenda: \"Eu não fazia ideia do que sai de dentro do sofá 😳\". Primeira cena: s01: gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'\n- Piores ganchos: `skincare-vitc-3d-v1` (36% em 1 s, média 1,7 s); no mesmo patamar: `projetor-hy320-3d-v1` (36% em 1 s, média 2,6 s). Legenda: \"Pele oleosa e cheia de manchinha? Olha o que esse kit faz por dentro 🍊\".\n- Primeira cena de `projetor-hy320-3d-v1`: s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding.\n- Regra 1 — primeiro frame. Close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá: cerca de 70% em 1 s). Proibido abrir no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto (esses abriram em 36%).\n- Regra 2 — a frase dos 2 primeiros segundos nomeia essa coisa, no meio da cena. Servem de modelo \"Agora eu sei por que a blusa faz bolinha 🤯\" e o segundo melhor acima. Não servem \"Pele oleosa e cheia de manchinha? Olha o que esse kit faz por dentro 🍊\" nem a pergunta genérica de pele + kit.\n- Regra 3 — o segundo 2 continua no mesmo close. `papa-bolinhas-3d-v2` ainda tem 54% aos 2 s; `skincare-vitc-3d-v1` cai para 19%.\n- O frame 1 sozinho não segura: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s. Não corte para oferta, explicação genérica ou personagem nesse segundo.\n- Regra 4 — não abrir falando nem escrevendo \"Como funciona...?\", \"Você sabe...?\" ou \"Você sabia...?\". Os dois melhores ainda tinham \"como funciona\" escrito na cena e seguraram pelo close do objeto; o próximo vídeo junta as duas coisas: close do objeto + paradoxo, sem anunciar o formato.\n- Regra 5 — o personagem entra depois do gancho (por volta de 3 s). `skincare-vitc-3d-v1` está em 9% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}
