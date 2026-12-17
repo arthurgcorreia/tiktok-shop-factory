@@ -123,8 +123,15 @@
   "sfx": "tools/sfx-place.py padrao-v3 (audio/sfx_timeline.json + audio/motion-events.json), plano em audio/out/plan.json",
   "audioQa": {
    "master": "PASSOU — 0 falha(s), 9 aviso(s)",
-   "web": "PASSOU — 0 falha(s), 9 aviso(s)"
+   "web": "PASSOU — 0 falha(s), 9 aviso(s)",
+   "checkedAt": "16/12/2026 21:45 BRT, depois da correção da prova social"
   },
   "fixes": "desfoque temporal 1-2-3-2-1 (motion blur) em compose.py nos trechos de faíscas piscando (s03, 9,4–10,5 s) e escova varrendo (s05, 13,3–14,7 s), que o motion-scan lia como cortes falsos; swoop de 22,6 s trocado por slide-swipe-whoosh-ov9 (mascarado pelo whoosh de zoom no mesmo frame); pops duplicados removidos (33,1 s e 34,2 s) para densidade; ajustes de nível/tempo em audio/sfx_adjust.json"
- }
+ },
+ "revisions": [
+  {
+   "at": "2026-12-16 21:45 BRT",
+   "what": "Revisão antes do app: no plano da prova social '+25 mil vendidas' (49,7–52,5 s, s16) as caixinhas pretas foram trocadas pelo recorte da foto REAL da escova (assets/cutout/gokoco_cut.png), grande, ao lado da Bia sem cobri-la nem o selo; câmera afastada para o produto caber inteiro. Entrada do produto real em 44,3 s (s14) agora já entra grande (antes crescia do zero em ~0,3 s). Final com seta mantido."
+  }
+ ]
 }
