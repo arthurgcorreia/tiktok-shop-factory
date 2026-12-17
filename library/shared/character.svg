@@ -4,6 +4,10 @@
   <linearGradient id="PFX-gshirt" x1="0" y1="0" x2="0" y2="1"><stop id="PFX-t1" offset="0%" stop-color="#ff8a4c"/><stop id="PFX-t2" offset="100%" stop-color="#d9622b"/></linearGradient>
  </defs>
  <ellipse cx="300" cy="808" rx="210" ry="22" fill="rgba(0,0,0,.20)"/>
+ <g id="PFX-legs" style="display:none"><rect x="186" y="880" width="80" height="140" rx="30" class="PFX-skinf"/><rect x="334" y="880" width="80" height="140" rx="30" class="PFX-skinf"/>
+  <rect x="182" y="990" width="88" height="34" rx="10" fill="#ffffff"/><rect x="330" y="990" width="88" height="34" rx="10" fill="#ffffff"/>
+  <path d="M160 1060 Q160 1016 210 1016 L262 1016 Q284 1016 284 1040 L284 1060 Z" fill="#ffffff" stroke="#1d2446" stroke-width="8"/><path d="M316 1060 L316 1040 Q316 1016 338 1016 L390 1016 Q440 1016 440 1060 Z" fill="#ffffff" stroke="#1d2446" stroke-width="8"/>
+  <path d="M120 760 L480 760 L476 900 Q476 912 462 912 L318 912 L300 850 L282 912 L138 912 Q124 912 124 900 Z" fill="#1d2446"/></g>
  <g id="PFX-armLw"><g id="PFX-armL"><rect x="62" y="478" width="92" height="250" rx="46" class="PFX-skinf"/><circle cx="108" cy="728" r="50" class="PFX-skinf"/></g></g>
  <g id="PFX-armRw"><g id="PFX-armR"><rect x="446" y="478" width="92" height="250" rx="46" class="PFX-skinf"/><circle cx="492" cy="728" r="50" class="PFX-skinf"/></g></g>
  <g id="PFX-build"><g id="PFX-body"><path d="M104 820 L104 610 Q104 470 300 470 Q496 470 496 610 L496 820 Z" fill="url(#PFX-gshirt)"/>

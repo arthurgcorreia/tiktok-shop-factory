@@ -1,0 +1,46 @@
+<template>
+<style>
+/*@include clay.css*/
+/*@include stage.css*/
+.sv-half{position:absolute;top:0;height:1920px;width:540px;overflow:hidden}
+#{{ID}}-L{left:0;background:radial-gradient(120% 70% at 50% 45%, {{BG_L1}} 0%, {{BG_L2}} 100%)}
+#{{ID}}-R{left:540px;background:radial-gradient(120% 70% at 50% 45%, {{BG_R1}} 0%, {{BG_R2}} 100%)}
+#{{ID}}-div{position:absolute;left:533px;top:0;width:14px;height:1920px;background:#fff;box-shadow:0 0 34px rgba(255,255,255,.7);z-index:4}
+.sv-lab{position:absolute;top:236px;width:540px;display:flex;flex-direction:column;align-items:center;gap:6px;z-index:5}
+.sv-pill{font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:46px;line-height:1.1;color:#fff;padding:4px 32px 8px;border-radius:999px;border:4px solid rgba(255,255,255,.92);white-space:nowrap;box-shadow:0 8px 0 rgba(0,0,0,.3)}
+.sv-val{font-size:{{V_SIZE}}px}
+#{{ID}}-vs{position:absolute;left:465px;top:236px;width:150px;height:150px;border-radius:50%;background:#ffd23f;border:9px solid #1d2446;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:68px;color:#1d2446;box-shadow:0 12px 0 rgba(0,0,0,.3);z-index:6}
+.sv-c{position:absolute;left:0;top:0;width:600px;height:820px}
+.sv-hold{position:absolute}
+#{{ID}}-glow{left:560px;top:520px;width:520px;height:1000px;background:radial-gradient(closest-side,rgba(120,200,255,.6),rgba(120,200,255,0))}
+.sv-floor{position:absolute;top:1268px;width:380px;height:60px;border-radius:50%;background:rgba(0,0,0,.28)}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <div id="{{ID}}-L" class="sv-half"></div>
+  <div id="{{ID}}-R" class="sv-half"></div>
+  <div id="{{ID}}-glow" class="st-glow"></div>
+  <div id="{{ID}}-fl" class="sv-floor"></div><div id="{{ID}}-fr" class="sv-floor"></div>
+  <div id="{{ID}}-CL" class="sv-c"><img id="{{ID}}-hl" class="sv-hold" src="{{HOLD_L}}" alt=""/><!--@char l--></div>
+  <div id="{{ID}}-CR" class="sv-c"><img id="{{ID}}-hr" class="sv-hold" src="{{HOLD_R}}" alt=""/><!--@char r--></div>
+  <div id="{{ID}}-div"></div>
+  <div class="sv-lab" style="left:0"><div class="sv-pill" style="background:{{L_COLOR}}">{{L_LABEL}}</div><div class="tx sv-val" style="color:{{L_VALUE_COLOR}}">{{L_VALUE}}</div></div>
+  <div class="sv-lab" style="left:540px"><div id="{{ID}}-rl" class="sv-pill" style="background:{{R_COLOR}}">{{R_LABEL}}</div><div id="{{ID}}-rv" class="tx sv-val" style="color:{{R_VALUE_COLOR}}">{{R_VALUE}}</div></div>
+  <div id="{{ID}}-vs">VS</div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+//@include character.js
+//@include stage.js
+function $(s){return document.getElementById(I+'-'+s);}
+var S=+P.CHAR_S,W=+P.HOLD_W,Y0=1300-1060*S;P.CHAR_L=Object.assign({legs:true},P.CHAR_L);P.CHAR_R=Object.assign({legs:true},P.CHAR_R);
+setupChar(I+'-l',P.CHAR_L);setupChar(I+'-r',P.CHAR_R);holdPose(I+'-l',$('hl'),P.HOLD_L,W);holdPose(I+'-r',$('hr'),P.HOLD_R,W);$('fl').style.left=(+P.L_X-190)+'px';$('fr').style.left=(+P.R_X-190)+'px';
+gsap.set('#'+I+'-CL',{x:+P.L_X-300*S,scale:S,transformOrigin:'0 0'});gsap.set('#'+I+'-CR',{x:+P.R_X-300*S,scale:S,transformOrigin:'0 0'});
+if(on(P.CONT)){gsap.set(['#'+I+'-CL','#'+I+'-CR'],{y:Y0});}else{tl.fromTo('#'+I+'-CL',{y:Y0+120,opacity:.35},{y:Y0,opacity:1,duration:.25,ease:'back.out(1.5)'},0);
+tl.fromTo('#'+I+'-CR',{y:Y0+120,opacity:.35},{y:Y0,opacity:1,duration:.25,ease:'back.out(1.5)'},.03);}
+animChar(tl,I+'-l',P.CHAR_L,D,null);animChar(tl,I+'-r',P.CHAR_R,D,null);
+$('glow').style.display=on(P.GLOW_R)?'block':'none';
+if(on(P.GLOW_R)){tl.fromTo('#'+I+'-glow',{opacity:.7},{opacity:1,duration:.9,ease:'sine.inOut',yoyo:true,repeat:Math.max(0,Math.floor(D/.9)-1)},0);}
+if(on(P.CONT))gsap.set('#'+I+'-vs',{scale:1});else tl.fromTo('#'+I+'-vs',{scale:0,rotation:-25},{scale:1,rotation:0,duration:.3,ease:'back.out(2.2)'},+P.T_VS);
+var N=Math.round(+P.SQ);for(var k=0;k<N;k++){['hl','hr'].forEach(function(h){if($(h).style.display!=='none')tl.to('#'+I+'-'+h,{scaleX:.8,scaleY:.95,duration:.12,yoyo:true,repeat:1,transformOrigin:'50% 30%'},+P.T_SQ+k*.45);});}
+if(+P.COUNT_TO>0){var pre=P.COUNT_PREFIX||'',suf=P.COUNT_SUFFIX||'',cel=P.COUNT_EL==='value'?$('rv'):$('rl');counterTo(tl,cel,+P.COUNT_FROM,+P.COUNT_TO,+P.T_COUNT,Math.max(1,+P.COUNT_TICKS)*.1,function(v){return pre+(P.COUNT_EL==='value'?v:(v<10?'0'+v:v))+suf;});}
+window.__timelines[I]=tl;})();</script>
+</template>

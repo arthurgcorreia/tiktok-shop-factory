@@ -1,0 +1,128 @@
+{
+ "id": "day-timeline",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "timeline",
+  "hook",
+  "transition"
+ ],
+ "family": "2d-v2-infografico",
+ "description": "Linha do tempo de dias (DIA 1 → DIA 100): trilho com marcos que acendem em sequência, barra que avança e título grande. Abre capítulos e mostra a jornada da referência.",
+ "duration": {
+  "min": 1.5,
+  "max": 6,
+  "default": 2.5
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#1b2d57"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#0a1430"
+  },
+  "STAGE": {
+   "type": "enum",
+   "values": [
+    "grid",
+    "rays",
+    "plain"
+   ],
+   "default": "grid",
+   "doc": "grid = grade + cantoneiras (cenas de mecanismo/infográfico); rays = raios + brilhos (conquista, resultado, CTA); plain = só o gradiente"
+  },
+  "CHAPTER": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
+  },
+  "CH_COLOR": {
+   "type": "color",
+   "default": "#1f8f5f"
+  },
+  "SUB": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "pílula amarela abaixo do capítulo"
+  },
+  "SUB_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "TITLE": {
+   "type": "text",
+   "default": "100 DIAS",
+   "maxLen": 16
+  },
+  "TITLE_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "TITLE_SIZE": {
+   "type": "number",
+   "default": 170
+  },
+  "TITLE_Y": {
+   "type": "number",
+   "default": 520
+  },
+  "DAYS": {
+   "type": "json",
+   "default": [
+    "DIA 1",
+    "DIA 15",
+    "DIA 30",
+    "DIA 60",
+    "DIA 100"
+   ],
+   "doc": "rótulos dos marcos (2 a 6)"
+  },
+  "LIT": {
+   "type": "number",
+   "default": 5,
+   "doc": "quantos marcos acendem"
+  },
+  "T_START": {
+   "type": "number",
+   "default": 0.3
+  },
+  "STEP": {
+   "type": "number",
+   "default": 0.35,
+   "doc": "segundos entre marcos (>= 0,1)"
+  },
+  "NODE_COLOR": {
+   "type": "color",
+   "default": "#2ecc71"
+  },
+  "TRACK_Y": {
+   "type": "number",
+   "default": 960
+  },
+  "CONT": {
+   "type": "bool",
+   "default": false,
+   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_START",
+   "type": "appear",
+   "label": "marcos acendem",
+   "count": "LIT",
+   "every": "STEP"
+  }
+ ],
+ "preview": {
+  "duration": 2.5,
+  "params": {
+   "CHAPTER": "TODO DIA",
+   "SUB": "5 MINUTOS"
+  }
+ }
+}

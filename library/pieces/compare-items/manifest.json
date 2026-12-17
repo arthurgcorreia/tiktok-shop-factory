@@ -1,0 +1,217 @@
+{
+ "id": "compare-items",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "comparison",
+  "result",
+  "problem"
+ ],
+ "family": "2d-v2-infografico",
+ "description": "Comparação de 1 a 3 objetos ilustrados (sacolas, pote, pesos) com etiqueta de carga em cada um, ação (lift = levantam leves; open = a tampa .lid salta) e pílula de conclusão.",
+ "duration": {
+  "min": 1.5,
+  "max": 6,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#1b2d57"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#0a1430"
+  },
+  "STAGE": {
+   "type": "enum",
+   "values": [
+    "grid",
+    "rays",
+    "plain"
+   ],
+   "default": "grid",
+   "doc": "grid = grade + cantoneiras (cenas de mecanismo/infográfico); rays = raios + brilhos (conquista, resultado, CTA); plain = só o gradiente"
+  },
+  "CHAPTER": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
+  },
+  "CH_COLOR": {
+   "type": "color",
+   "default": "#1f8f5f"
+  },
+  "SUB": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "pílula amarela abaixo do capítulo"
+  },
+  "SUB_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "ITEM1": {
+   "type": "svg",
+   "required": true,
+   "default": "prop:bag"
+  },
+  "ITEM2": {
+   "type": "svg",
+   "default": ""
+  },
+  "ITEM3": {
+   "type": "svg",
+   "default": ""
+  },
+  "TINT1": {
+   "type": "color",
+   "default": "#ff9f1c"
+  },
+  "TINT2": {
+   "type": "color",
+   "default": "#2ecc71"
+  },
+  "TINT3": {
+   "type": "color",
+   "default": "#2f8cff"
+  },
+  "TAG1": {
+   "type": "text",
+   "default": "",
+   "maxLen": 10
+  },
+  "TAG2": {
+   "type": "text",
+   "default": "",
+   "maxLen": 10
+  },
+  "TAG3": {
+   "type": "text",
+   "default": "",
+   "maxLen": 10
+  },
+  "TAGC1": {
+   "type": "color",
+   "default": "#1d2446"
+  },
+  "TAGC2": {
+   "type": "color",
+   "default": "#1d2446"
+  },
+  "TAGC3": {
+   "type": "color",
+   "default": "#1d2446"
+  },
+  "T1": {
+   "type": "number",
+   "default": 0.15
+  },
+  "T2": {
+   "type": "number",
+   "default": 0.45
+  },
+  "T3": {
+   "type": "number",
+   "default": 0.75
+  },
+  "ITEM_W": {
+   "type": "number",
+   "default": 380
+  },
+  "ITEM_Y": {
+   "type": "number",
+   "default": 800
+  },
+  "ACTION": {
+   "type": "enum",
+   "values": [
+    "none",
+    "lift",
+    "open"
+   ],
+   "default": "none"
+  },
+  "T_ACTION": {
+   "type": "number",
+   "default": 1.2
+  },
+  "FOOT": {
+   "type": "text",
+   "default": "",
+   "maxLen": 30
+  },
+  "FOOT_COLOR": {
+   "type": "color",
+   "default": "#2ecc71"
+  },
+  "FOOT_Y": {
+   "type": "number",
+   "default": 1130
+  },
+  "T_FOOT": {
+   "type": "number",
+   "default": 1.5
+  },
+  "CONT": {
+   "type": "bool",
+   "default": false,
+   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+  }
+ },
+ "sfx": [
+  {
+   "t": "T1",
+   "type": "appear",
+   "label": "objeto 1"
+  },
+  {
+   "t": "T2",
+   "type": "appear",
+   "label": "objeto 2",
+   "if": "ITEM2"
+  },
+  {
+   "t": "T3",
+   "type": "appear",
+   "label": "objeto 3",
+   "if": "ITEM3"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "grow",
+   "label": "objetos sobem leves",
+   "if": "ACTION=lift"
+  },
+  {
+   "t": "T_ACTION",
+   "type": "impact",
+   "label": "tampa salta",
+   "if": "ACTION=open"
+  },
+  {
+   "t": "T_FOOT",
+   "type": "text_pop",
+   "label": "pílula de conclusão",
+   "if": "FOOT"
+  }
+ ],
+ "preview": {
+  "duration": 3,
+  "params": {
+   "STAGE": "rays",
+   "BG1": "#1f5f8f",
+   "BG2": "#0b2a4a",
+   "CHAPTER": "DIA 30 · SACOLA PESADA",
+   "ITEM2": "prop:bag",
+   "TAG1": "10 KG",
+   "TAG2": "10 KG",
+   "ACTION": "lift",
+   "T_ACTION": 1.1,
+   "FOOT": "LEVE NA MÃO",
+   "T_FOOT": 1.8
+  }
+ }
+}

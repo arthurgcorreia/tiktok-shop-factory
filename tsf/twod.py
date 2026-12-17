@@ -66,6 +66,7 @@ def truthy(v):
 
 def cond(expr, params):
     if not expr: return True
+    if isinstance(expr, list): return all(cond(e, params) for e in expr)  # lista = todas as condições
     if "=" in expr:
         k, v = expr.split("=", 1); return str(_get(params, k)) == v
     return truthy(_get(params, expr))
@@ -121,8 +122,10 @@ def render_piece(pid, inst, dur, params, proj, base_dir):
     m = manifest(pid); spec = m.get("params", {})
     tpl = open(os.path.join(PIECES, pid, "piece.html"), encoding="utf-8").read()
     shared = lambda f: open(os.path.join(LIB, "shared", f), encoding="utf-8").read()
-    tpl = tpl.replace("/*@include clay.css*/", shared("clay.css")).replace("<!--@include bg.html-->", shared("bg.html"))
-    tpl = tpl.replace("//@include character.js", shared("character.js"))
+    # includes genéricos de library/shared: /*@include x.css*/, <!--@include x.html-->, //@include x.js
+    tpl = re.sub(r"/\*@include ([\w.-]+\.css)\*/", lambda mm: shared(mm.group(1)), tpl)
+    tpl = re.sub(r"<!--@include ([\w.-]+\.html)-->", lambda mm: shared(mm.group(1)), tpl)
+    tpl = re.sub(r"//@include ([\w.-]+\.js)", lambda mm: shared(mm.group(1)), tpl)
     tpl = re.sub(r"<!--@char (\w+)-->", lambda mm: shared("character.svg").replace("PFX", "{{ID}}-" + mm.group(1)), tpl)
     vals, svgs = dict(params), {}
     for k, s in spec.items():
@@ -154,6 +157,11 @@ def piece_events(pid, params, start, dur):
         t = evalt(e["t"], params)
         if t < 0.12 or t > dur - 0.05: continue  # t≈0 é coberto pelo som do corte
         x = dict(t=round(start + t, 3), type=e["type"], label="%s: %s" % (pid, e.get("label", e["type"])))
+        for k in ("count", "every", "dur"):  # trem declarado na peça: {"count": "PARAM", "every": 0.45}
+            if k in e: x[k] = round(evalt(e[k], params), 3)
+        if "count" in x:
+            x["count"] = int(x["count"])
+            if x["count"] <= 1: x.pop("count", None); x.pop("every", None)
         if e.get("train"):
             n = int(float(_get(params, e["train"]) or 1))
             if n > 1: x.update(type="stroke", count=n, every=0.45)
@@ -222,20 +230,32 @@ def render(proj, out, fps=30, quality="delivery"):
 
 
 # ------------------------------------------------------------------ legendas
-def caption_groups(words, start, skip=(), fixes=None, max_words=2, max_chars=14):
+def _plain(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", str(t).lower()); t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
+def caption_groups(words, start, skip=(), fixes=None, max_words=2, max_chars=14, highlights=None):
+    """Legendas de 1–2 palavras. Quebra em pontuação (. ! ? … : , ;) para não juntar o fim de uma frase com o começo da outra.
+    highlights: palavras-chave (script.json › captionHighlights) que deixam o grupo em amarelo (HL)."""
     groups, cur = [], []
+    hl = {_plain(h) for h in (highlights or [])}
     def flush():
         if cur:
             txt = " ".join(w["text"] for w in cur)
             txt = re.sub(r"[.,:;!?…]+$", "", txt).strip().upper()
-            groups.append(dict(t0=round(cur[0]["start"], 3), t1=round(cur[-1]["end"], 3), text=txt))
+            g = dict(t0=round(cur[0]["start"], 3), t1=round(cur[-1]["end"], 3), text=txt)
+            if hl and any(_plain(w["text"]) in hl for w in cur): g["hl"] = True
+            groups.append(g)
         cur.clear()
     for w in words:
         if w["start"] < start or any(a <= w["start"] < b for a, b in skip): flush(); continue
         t = (fixes or {}).get(w["text"], w["text"])
+        if t == "": continue  # captionFixes {"grip": ""} junta "hand grip" na palavra anterior
         if cur and (len(cur) >= max_words or len(" ".join(x["text"] for x in cur) + " " + t) > max_chars or w["start"] - cur[-1]["end"] > 0.35): flush()
         cur.append(dict(w, text=t))
-        if re.search(r"[.!?…:]$", t): flush()
+        if re.search(r"[.!?…:,;]$", t): flush()
     flush()
     for a, b in zip(groups, groups[1:]): a["t1"] = round(max(a["t1"], min(b["t0"], a["t1"] + 0.3)), 3)
     if groups and groups[-1]["t1"] - groups[-1]["t0"] < 0.5: groups[-1]["t1"] = groups[-1]["t0"] + 0.5
@@ -277,7 +297,7 @@ def scenes2d(P, dry=False):
     cap = c.get("captions") or {}
     cstart = cap.get("start") if cap.get("start") is not None else (tl["cuts"][0] if tl["cuts"] else 2.75)
     overlays = [dict(id="captions", piece="captions", start=0, duration=tl["duration"],
-                     params=dict(cap.get("params") or {}, GROUPS=caption_groups(ws, cstart, cap.get("skip") or [], s.get("captionFixes"))))]
+                     params=dict(cap.get("params") or {}, GROUPS=caption_groups(ws, cstart, cap.get("skip") or [], s.get("captionFixes"), highlights=s.get("captionHighlights"))))]
     for k, t in enumerate(c.get("transitions") or []):
         overlays.append(dict(id="tr%02d" % k, piece="transition-swipe", start=round(t - 0.25, 3), duration=0.5, params=c.get("transitionParams") or {}))
     spec = dict(fps=tl["fps"], width=1080, height=1920, duration=tl["duration"], scenes=scenes, overlays=overlays)

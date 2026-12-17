@@ -1,0 +1,47 @@
+<template>
+<style>
+/*@include clay.css*/
+/*@include stage.css*/
+#{{ID}}-pw{position:absolute;left:{{PHOTO_X}}px;top:{{PHOTO_Y}}px;width:0;height:0;z-index:4}
+#{{ID}}-ph{position:absolute;height:{{HEIGHT}}px;transform:translate(-50%,-50%);filter:drop-shadow(0 0 1.5px rgba(255,255,255,.7)) drop-shadow(0 18px 30px rgba(0,0,0,.45)) drop-shadow(0 0 40px rgba(120,210,255,.55))}
+#{{ID}}-halo{left:calc({{PHOTO_X}}px - 420px);top:calc({{PHOTO_Y}}px - 420px);width:840px;height:840px;background:radial-gradient(closest-side,rgba(110,190,255,.55),rgba(110,190,255,0));z-index:3}
+#{{ID}}-sc{position:absolute;left:{{SCALE_X}}px;top:{{SCALE_TOP}}px;width:0;height:{{SCALE_H}}px;z-index:5}
+#{{ID}}-rail{position:absolute;left:-5px;top:0;width:10px;height:100%;border-radius:5px;background:#ffd23f}
+#{{ID}}-ticks{position:absolute;left:0;top:0;width:0;height:100%}
+#{{ID}}-ticks i{position:absolute;left:-22px;width:44px;height:6px;border-radius:3px;background:rgba(255,210,63,.75)}
+#{{ID}}-mk{position:absolute;left:-26px;width:52px;height:52px;margin-top:-26px;border-radius:50%;background:#2ecc71;border:7px solid #ffffff;box-shadow:0 0 26px rgba(46,204,113,.9)}
+#{{ID}}-val{position:absolute;right:40px;margin-top:-34px;font-size:60px;color:#ffd23f;-webkit-text-stroke:12px #1d2446;white-space:nowrap}
+.ps-f{position:absolute;left:0;right:0;top:{{FEAT_Y}}px;display:flex;justify-content:center;z-index:7}
+.ps-f .st-tag{position:relative;font-size:48px;background:#1f8f5f}
+#{{ID}}-sold{position:absolute;left:{{SOLD_X}}px;top:{{SOLD_Y}}px;z-index:8}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include stage.html-->
+  <div id="{{ID}}-halo" class="st-glow"></div>
+  <div id="{{ID}}-pw"><img id="{{ID}}-ph" src="{{PHOTO}}" alt=""/></div>
+  <div id="{{ID}}-sc"><div id="{{ID}}-rail"></div><div id="{{ID}}-ticks"></div><div id="{{ID}}-mk"></div><div id="{{ID}}-val" class="tx"></div></div>
+  <div id="{{ID}}-f1" class="ps-f"><div class="st-tag">{{F1}}</div></div>
+  <div id="{{ID}}-f2" class="ps-f"><div class="st-tag">{{F2}}</div></div>
+  <div id="{{ID}}-f3" class="ps-f"><div class="st-tag">{{F3}}</div></div>
+  <div id="{{ID}}-sold" class="chip" style="background:#ffd23f">{{SOLD}}</div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+//@include stage.js
+function $(s){return document.getElementById(I+'-'+s);}
+stageSetup(tl,I,P,D);
+var TI=+P.T_IN;if(on(P.CONT))gsap.set('#'+I+'-pw',{scale:1,opacity:1});else tl.fromTo('#'+I+'-pw',{scale:.7,opacity:.45},{scale:1,opacity:1,duration:.22,ease:'back.out(1.6)'},TI);
+tl.to('#'+I+'-pw',{scale:1.05,duration:Math.max(.5,D-TI-.3),ease:'none'},TI+.3);
+tl.fromTo('#'+I+'-halo',{opacity:.6},{opacity:1,duration:.8,ease:'sine.inOut',yoyo:true,repeat:Math.max(0,Math.floor(D/.8)-1)},0);
+var so=on(P.SCALE);$('sc').style.display=so?'block':'none';
+if(so){var mn=+P.S_MIN,mx=+P.S_MAX,H=+P.SCALE_H,u=P.UNIT||'';function yv(v){return H*(1-(v-mn)/(mx-mn));}
+ for(var v=mn;v<=mx+1e-6;v+=+P.S_STEP){var i=document.createElement('i');i.style.top=(yv(v)-3)+'px';$('ticks').appendChild(i);}
+ var o={v:+P.S_FROM},mk=$('mk'),vl=$('val');function upd(){var y=yv(o.v);mk.style.top=y+'px';vl.style.top=y+'px';vl.textContent=Math.round(o.v)+' '+u;}
+ upd();if(!on(P.CONT))tl.fromTo('#'+I+'-sc',{opacity:0},{opacity:1,duration:.15},0);
+ tl.to(o,{v:+P.S_TO,duration:Math.max(1,+P.S_TICKS)*.1,ease:'none',onUpdate:upd},+P.T_SCALE);}
+var fs=[1,2,3].filter(function(k){return on(P['F'+k]);});[1,2,3].forEach(function(k){if(fs.indexOf(k)<0)$('f'+k).style.display='none';});
+fs.forEach(function(k,j){var e='#'+I+'-f'+k+' .st-tag',t=+P['T_F'+k];tl.fromTo(e,{scale:0,opacity:1},{scale:1,duration:.25,ease:'back.out(2.2)'},t);
+ var nx=fs[j+1];if(nx)tl.to(e,{opacity:0,duration:.08},+P['T_F'+nx]-.02);});
+$('sold').style.display=on(P.SOLD)?'inline-block':'none';
+if(on(P.SOLD))tl.fromTo('#'+I+'-sold',{scale:0,rotation:-12},{scale:1,rotation:-5,duration:.3,ease:'back.out(2.4)'},+P.T_SOLD);
+window.__timelines[I]=tl;})();</script>
+</template>

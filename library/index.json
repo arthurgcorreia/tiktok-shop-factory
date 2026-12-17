@@ -6,11 +6,11 @@
    "roles": [
     "hook"
    ],
-   "hash": "6ca5e1e2d12fc6ca",
+   "hash": "03847ac97ab53e34",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.7,
+    "renderSeconds": 6.2,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -46,7 +46,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:27:22-0300"
+   "validatedAt": "2026-12-17T08:27:00-0300"
   },
   "character": {
    "version": 1,
@@ -56,11 +56,11 @@
     "problem",
     "result"
    ],
-   "hash": "0dbf37e771471354",
+   "hash": "c2358997180c77f7",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 7.1,
+    "renderSeconds": 6.3,
     "probe": "1080,1920,30/1",
     "duration": 4.0,
     "std": [
@@ -96,7 +96,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:27:12-0300"
+   "validatedAt": "2026-12-17T08:26:03-0300"
   },
   "captions": {
    "version": 1,
@@ -104,11 +104,11 @@
    "roles": [
     "captions"
    ],
-   "hash": "c3bb7f03af2a40a7",
+   "hash": "6901c0153ed6814f",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 7.2,
+    "renderSeconds": 6.2,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -134,7 +134,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:26:50-0300"
+   "validatedAt": "2026-12-17T08:25:44-0300"
   },
   "cart-cta": {
    "version": 1,
@@ -142,11 +142,11 @@
    "roles": [
     "cta"
    ],
-   "hash": "39ae802b092eed5b",
+   "hash": "d7d60e0b2c208e1d",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 8.0,
+    "renderSeconds": 6.9,
     "probe": "1080,1920,30/1",
     "duration": 4.0,
     "std": [
@@ -177,7 +177,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:27:02-0300"
+   "validatedAt": "2026-12-17T08:25:54-0300"
   },
   "mechanism-cutaway": {
    "version": 1,
@@ -186,11 +186,11 @@
     "mechanism",
     "satisfying"
    ],
-   "hash": "c92287987d5e5887",
+   "hash": "7c9b9527e43d0fcd",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 7.3,
+    "renderSeconds": 6.5,
     "probe": "1080,1920,30/1",
     "duration": 3.2,
     "std": [
@@ -231,7 +231,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:27:32-0300"
+   "validatedAt": "2026-12-17T08:27:09-0300"
   },
   "myth-wrong": {
    "version": 1,
@@ -242,11 +242,11 @@
     "tip",
     "howto"
    ],
-   "hash": "4e3c255f7249a581",
+   "hash": "9c2d39e930121646",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.7,
+    "renderSeconds": 5.9,
     "probe": "1080,1920,30/1",
     "duration": 3.2,
     "std": [
@@ -284,7 +284,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:27:42-0300"
+   "validatedAt": "2026-12-17T08:27:17-0300"
   },
   "product-reveal": {
    "version": 1,
@@ -293,11 +293,11 @@
     "product",
     "proof"
    ],
-   "hash": "863b0393ae7d0791",
+   "hash": "446fee8439f3e9c2",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 7.6,
+    "renderSeconds": 6.3,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -323,7 +323,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:27:52-0300"
+   "validatedAt": "2026-12-17T08:27:26-0300"
   },
   "transition-swipe": {
    "version": 1,
@@ -331,11 +331,11 @@
    "roles": [
     "transition"
    ],
-   "hash": "0b33f8322ebccd76",
+   "hash": "b9f15f9211c633fb",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.5,
+    "renderSeconds": 6.1,
     "probe": "1080,1920,30/1",
     "duration": 1.8,
     "std": [
@@ -366,8 +366,419 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-16T21:28:01-0300"
+   "validatedAt": "2026-12-17T08:27:56-0300"
+  },
+  "split-vs": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "hook",
+    "comparison",
+    "result"
+   ],
+   "hash": "e12aa1d7d53621f4",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.3,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.22,
+     0.22,
+     0.22
+    ],
+    "saturation": [
+     0.699,
+     0.699,
+     0.698
+    ],
+    "motion": 0.0057,
+    "sfxEvents": [
+     {
+      "t": 0.35,
+      "type": "appear",
+      "label": "split-vs: selo VS"
+     },
+     {
+      "t": 0.6,
+      "type": "counter",
+      "label": "split-vs: contador de dias",
+      "count": 6,
+      "every": 0.1
+     },
+     {
+      "t": 1.6,
+      "type": "squish",
+      "label": "split-vs: apertos",
+      "count": 2,
+      "every": 0.45
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:27:48-0300"
+  },
+  "xray-mechanism": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "mechanism",
+    "problem",
+    "result"
+   ],
+   "hash": "9c5ce33ab076ef3d",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.4,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.145,
+     0.156,
+     0.169
+    ],
+    "saturation": [
+     0.707,
+     0.697,
+     0.696
+    ],
+    "motion": 0.0195,
+    "sfxEvents": [
+     {
+      "t": 0.5,
+      "type": "grow",
+      "label": "xray-mechanism: brilho 1 acende"
+     },
+     {
+      "t": 0.9,
+      "type": "appear",
+      "label": "xray-mechanism: etiqueta 1"
+     },
+     {
+      "t": 1.5,
+      "type": "appear",
+      "label": "xray-mechanism: etiqueta 2"
+     },
+     {
+      "t": 2.0,
+      "type": "grow",
+      "label": "xray-mechanism: barra enche"
+     }
+    ],
+    "motionScan": {
+     "events": 0,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:28:05-0300"
+  },
+  "gauge-meter": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "result",
+    "proof"
+   ],
+   "hash": "34390dfd810b12cc",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.4,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.131,
+     0.157,
+     0.157
+    ],
+    "saturation": [
+     0.723,
+     0.723,
+     0.723
+    ],
+    "motion": 0.0219,
+    "sfxEvents": [
+     {
+      "t": 0.4,
+      "type": "grow",
+      "label": "gauge-meter: ponteiro sobe"
+     },
+     {
+      "t": 1.1,
+      "type": "text_pop",
+      "label": "gauge-meter: rótulo"
+     }
+    ],
+    "motionScan": {
+     "events": 0,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:26:42-0300"
+  },
+  "compare-items": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "comparison",
+    "result",
+    "problem"
+   ],
+   "hash": "3a959db92c9db292",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.6,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.178,
+     0.184,
+     0.185
+    ],
+    "saturation": [
+     0.768,
+     0.763,
+     0.763
+    ],
+    "motion": 0.0433,
+    "sfxEvents": [
+     {
+      "t": 0.15,
+      "type": "appear",
+      "label": "compare-items: objeto 1"
+     },
+     {
+      "t": 0.45,
+      "type": "appear",
+      "label": "compare-items: objeto 2"
+     },
+     {
+      "t": 1.1,
+      "type": "grow",
+      "label": "compare-items: objetos sobem leves"
+     },
+     {
+      "t": 1.8,
+      "type": "text_pop",
+      "label": "compare-items: pílula de conclusão"
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:26:13-0300"
+  },
+  "hero-scene": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "character",
+    "problem",
+    "result"
+   ],
+   "hash": "1b25c603fb00ccf9",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.7,
+    "probe": "1080,1920,30/1",
+    "duration": 3.0,
+    "std": [
+     0.199,
+     0.205,
+     0.206
+    ],
+    "saturation": [
+     0.718,
+     0.711,
+     0.711
+    ],
+    "motion": 0.0248,
+    "sfxEvents": [
+     {
+      "t": 0.4,
+      "type": "appear",
+      "label": "hero-scene: objeto da esquerda"
+     },
+     {
+      "t": 0.5,
+      "type": "appear",
+      "label": "hero-scene: objeto da direita"
+     },
+     {
+      "t": 0.7,
+      "type": "squish",
+      "label": "hero-scene: apertos",
+      "count": 3,
+      "every": 0.45
+     },
+     {
+      "t": 1.0,
+      "type": "grow",
+      "label": "hero-scene: barra da série"
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:26:51-0300"
+  },
+  "product-scale": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "product",
+    "proof"
+   ],
+   "hash": "ebd01a6bf70de719",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 10.1,
+    "probe": "1080,1920,30/1",
+    "duration": 3.5,
+    "std": [
+     0.137,
+     0.141,
+     0.145
+    ],
+    "saturation": [
+     0.654,
+     0.649,
+     0.646
+    ],
+    "motion": 0.0171,
+    "sfxEvents": [
+     {
+      "t": 0.6,
+      "type": "counter",
+      "label": "product-scale: régua de carga sobe",
+      "count": 8,
+      "every": 0.1
+     },
+     {
+      "t": 0.6,
+      "type": "appear",
+      "label": "product-scale: selo 1"
+     },
+     {
+      "t": 2.0,
+      "type": "appear",
+      "label": "product-scale: selo 2"
+     }
+    ],
+    "motionScan": {
+     "events": 0,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:27:39-0300"
+  },
+  "cta-pedestal": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "cta"
+   ],
+   "hash": "23d43bfa14b6bc55",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 8.1,
+    "probe": "1080,1920,30/1",
+    "duration": 4.0,
+    "std": [
+     0.311,
+     0.311,
+     0.311
+    ],
+    "saturation": [
+     0.709,
+     0.707,
+     0.696
+    ],
+    "motion": 0.0197,
+    "sfxEvents": [
+     {
+      "t": 0.3,
+      "type": "appear",
+      "label": "cta-pedestal: botão"
+     },
+     {
+      "t": 0.6,
+      "type": "slide_in",
+      "label": "cta-pedestal: seta"
+     },
+     {
+      "t": 0.95,
+      "type": "appear",
+      "label": "cta-pedestal: carrinho"
+     },
+     {
+      "t": 2.0,
+      "type": "text_pop",
+      "label": "cta-pedestal: pergunta"
+     }
+    ],
+    "motionScan": {
+     "events": 1,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:26:24-0300"
+  },
+  "day-timeline": {
+   "version": 1,
+   "status": "validated",
+   "roles": [
+    "timeline",
+    "hook",
+    "transition"
+   ],
+   "hash": "5bf268c1cd0b73e8",
+   "passed": true,
+   "errors": [],
+   "checks": {
+    "renderSeconds": 6.2,
+    "probe": "1080,1920,30/1",
+    "duration": 2.5,
+    "std": [
+     0.143,
+     0.144,
+     0.146
+    ],
+    "saturation": [
+     0.718,
+     0.721,
+     0.723
+    ],
+    "motion": 0.0079,
+    "sfxEvents": [
+     {
+      "t": 0.3,
+      "type": "appear",
+      "label": "day-timeline: marcos acendem",
+      "count": 5,
+      "every": 0.35
+     }
+    ],
+    "motionScan": {
+     "events": 0,
+     "uncovered": []
+    }
+   },
+   "validatedAt": "2026-12-17T08:26:33-0300"
   }
  },
- "updatedAt": "2026-12-16T21:28:01-0300"
+ "updatedAt": "2026-12-17T08:28:05-0300"
 }

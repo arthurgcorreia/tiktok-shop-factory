@@ -1,0 +1,225 @@
+{
+ "id": "split-vs",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "hook",
+  "comparison",
+  "result"
+ ],
+ "family": "2d-v2-infografico",
+ "description": "Tela dividida ANTES x DEPOIS (DIA 01 VS DIA 100): duas metades com fundos próprios, divisória branca, selo VS, rótulo e valor de cada lado, o mesmo personagem nos dois lados (cansado x confiante) segurando o objeto, brilho atrás do lado bom, contador opcional no rótulo da direita e apertos sincronizados. Gancho da referência @achadinhostikkot (3,6 mi).",
+ "duration": {
+  "min": 1.5,
+  "max": 6,
+  "default": 3
+ },
+ "params": {
+  "BG_L1": {
+   "type": "color",
+   "default": "#2aa865"
+  },
+  "BG_L2": {
+   "type": "color",
+   "default": "#0e5a36"
+  },
+  "BG_R1": {
+   "type": "color",
+   "default": "#1e3a78"
+  },
+  "BG_R2": {
+   "type": "color",
+   "default": "#0a1430"
+  },
+  "L_LABEL": {
+   "type": "text",
+   "default": "DIA 01",
+   "maxLen": 14
+  },
+  "L_COLOR": {
+   "type": "color",
+   "default": "#1f8f5f"
+  },
+  "L_VALUE": {
+   "type": "text",
+   "default": "5 KG",
+   "maxLen": 10
+  },
+  "L_VALUE_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "R_LABEL": {
+   "type": "text",
+   "default": "DIA 100",
+   "maxLen": 14
+  },
+  "R_COLOR": {
+   "type": "color",
+   "default": "#2f6bd8"
+  },
+  "R_VALUE": {
+   "type": "text",
+   "default": "60 KG",
+   "maxLen": 10
+  },
+  "R_VALUE_COLOR": {
+   "type": "color",
+   "default": "#6fd3ff"
+  },
+  "CHAR_L": {
+   "type": "json",
+   "default": {
+    "skin": "#f2b48c",
+    "shirt": "#1f9e55",
+    "hair": "#3b2416",
+    "cap": "none",
+    "expr": "worried"
+   },
+   "doc": "skin, shirt, hair|none, cap|none, glasses, mustache, expr neutral|worried|angry|happy|proud|shocked, expr2, t_expr2, pose idle|up|wave|flex, t_pose, build normal|wide; corpo inteiro (shorts, pernas e tênis) ligado por padrão nas peças 2D v2"
+  },
+  "CHAR_R": {
+   "type": "json",
+   "default": {
+    "skin": "#f2b48c",
+    "shirt": "#1f9e55",
+    "hair": "#3b2416",
+    "cap": "none",
+    "expr": "proud"
+   },
+   "doc": "skin, shirt, hair|none, cap|none, glasses, mustache, expr neutral|worried|angry|happy|proud|shocked, expr2, t_expr2, pose idle|up|wave|flex, t_pose, build normal|wide; corpo inteiro (shorts, pernas e tênis) ligado por padrão nas peças 2D v2"
+  },
+  "CHAR_S": {
+   "type": "number",
+   "default": 0.72,
+   "doc": "escala dos personagens"
+  },
+  "HOLD_L": {
+   "type": "image",
+   "default": ""
+  },
+  "HOLD_R": {
+   "type": "image",
+   "default": ""
+  },
+  "HOLD_W": {
+   "type": "number",
+   "default": 150,
+   "doc": "largura do objeto na mão"
+  },
+  "GLOW_R": {
+   "type": "bool",
+   "default": true
+  },
+  "T_VS": {
+   "type": "number",
+   "default": 0.35
+  },
+  "SQ": {
+   "type": "number",
+   "default": 0,
+   "doc": "apertos sincronizados nas duas mãos (0 = nenhum)"
+  },
+  "T_SQ": {
+   "type": "number",
+   "default": 0.8
+  },
+  "COUNT_FROM": {
+   "type": "number",
+   "default": 1
+  },
+  "COUNT_TO": {
+   "type": "number",
+   "default": 0,
+   "doc": "0 = sem contador; >0 conta o rótulo da direita até esse número"
+  },
+  "COUNT_PREFIX": {
+   "type": "text",
+   "default": "DIA ",
+   "maxLen": 8
+  },
+  "T_COUNT": {
+   "type": "number",
+   "default": 0.6
+  },
+  "COUNT_TICKS": {
+   "type": "number",
+   "default": 8,
+   "doc": "ticks de 0,1 s (duração do contador)"
+  },
+  "V_SIZE": {
+   "type": "number",
+   "default": 112,
+   "doc": "tamanho do texto dos valores"
+  },
+  "CONT": {
+   "type": "bool",
+   "default": false,
+   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+  },
+  "L_X": {
+   "type": "number",
+   "default": 240,
+   "doc": "centro do personagem da esquerda (a mão com o objeto fica à direita dele: não deixe cruzar a divisória)"
+  },
+  "R_X": {
+   "type": "number",
+   "default": 770
+  },
+  "COUNT_EL": {
+   "type": "enum",
+   "default": "label",
+   "doc": "label = conta os dias na pílula da direita; value = conta a carga (R_VALUE) e a pílula fica fixa (ex.: DIA 100)",
+   "values": [
+    "label",
+    "value"
+   ]
+  },
+  "COUNT_SUFFIX": {
+   "type": "text",
+   "default": "",
+   "maxLen": 6,
+   "doc": "sufixo do contador, ex. ' KG'"
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_VS",
+   "type": "appear",
+   "label": "selo VS",
+   "if": "CONT=False"
+  },
+  {
+   "t": "T_SQ",
+   "type": "squish",
+   "label": "apertos",
+   "count": "SQ",
+   "every": 0.45,
+   "if": "SQ"
+  },
+  {
+   "t": "T_COUNT",
+   "type": "counter",
+   "label": "contador de dias",
+   "count": "COUNT_TICKS",
+   "every": 0.1,
+   "if": "COUNT_TO"
+  }
+ ],
+ "semantic": {
+  "title": "T_VS"
+ },
+ "preview": {
+  "duration": 3,
+  "params": {
+   "HOLD_L": "prop:handgrip",
+   "HOLD_R": "prop:handgrip",
+   "SQ": 2,
+   "T_SQ": 1.6,
+   "COUNT_TO": 100,
+   "COUNT_FROM": 59,
+   "COUNT_TICKS": 6,
+   "T_COUNT": 0.6
+  }
+ }
+}

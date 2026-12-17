@@ -70,7 +70,7 @@ Render 3D: 1º local-cpu (padrão, 720x1280, 6 amostras, OIDN, `--existing skip`
 
 ## Modo 2D opcional (só com flag)
 
-`python factory.py run <link> --format 2d` troca `blender`/`render`/`compose` por `scenes2d` (contrato `contracts/scenes2d.json`, só peças validadas de `library/pieces/`) e `render2d` (HyperFrames 1080x1920 30 fps). Depois segue `sfx`, `mix`, `qa`, `deliver`. Validar peças: `python tools/validate-pieces.py`.
+`python factory.py run <link> --format 2d` troca `blender`/`render`/`compose` por `scenes2d` (contrato `contracts/scenes2d.json`, só peças validadas de `library/pieces/`) e `render2d` (HyperFrames 1080x1920 30 fps). Depois segue `sfx`, `mix`, `qa`, `deliver`. Validar peças: `python tools/validate-pieces.py`. Padrão visual obrigatório do 2D (desde 17/12/2026): [docs/FORMATO_2D_PADRAO.md](../docs/FORMATO_2D_PADRAO.md), família de peças `2d-v2-infografico`. Não existem comandos `/2d` nem `/3d`; a escolha é a flag `--format 2d`.
 
 ## QA de áudio
 

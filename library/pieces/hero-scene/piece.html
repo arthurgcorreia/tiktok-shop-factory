@@ -1,0 +1,49 @@
+<template>
+<style>
+/*@include clay.css*/
+/*@include stage.css*/
+#{{ID}}-C{position:absolute;left:0;top:0;width:600px;height:820px;z-index:4}
+#{{ID}}-hold{position:absolute}
+.hs-it{position:absolute;width:{{ITEM_W}}px;z-index:3}
+#{{ID}}-cnt{position:absolute;left:{{CNT_X}}px;top:{{CNT_Y}}px;transform:translate(-50%,-50%);z-index:6}
+#{{ID}}-bar{position:absolute;left:290px;width:500px;height:30px;border-radius:15px;background:rgba(255,255,255,.18);overflow:hidden;z-index:5}
+#{{ID}}-barf{position:absolute;left:0;top:0;height:30px;width:500px;border-radius:15px;background:{{BAR_COLOR}};transform-origin:0 50%}
+#{{ID}}-floor{position:absolute;width:420px;height:64px;border-radius:50%;background:rgba(0,0,0,.3);z-index:2}
+#{{ID}}-badge{position:absolute;left:0;right:0;top:{{BADGE_Y}}px;display:flex;justify-content:center;z-index:7}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include stage.html-->
+  <img id="{{ID}}-il" class="hs-it" src="{{ITEM_L}}" alt=""/>
+  <img id="{{ID}}-ir" class="hs-it" src="{{ITEM_R}}" alt=""/>
+  <div id="{{ID}}-floor"></div>
+  <div id="{{ID}}-C"><img id="{{ID}}-hold" src="{{HOLD}}" alt=""/><!--@char a--></div>
+  <div id="{{ID}}-bar"><div id="{{ID}}-barf"></div></div>
+  <div id="{{ID}}-cnt" class="st-sub" style="background:#ffffff">{{CNT_PREFIX}}</div>
+  <div id="{{ID}}-badge"><div class="chip" style="background:{{BADGE_COLOR}}">{{BADGE}}</div></div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+//@include character.js
+//@include stage.js
+function $(s){return document.getElementById(I+'-'+s);}
+stageSetup(tl,I,P,D);
+P.CHAR=Object.assign({legs:true},P.CHAR);var S=+P.CHAR_S,CX=+P.CHAR_X,CY=+P.CHAR_Y,W=+P.HOLD_W,Y0=CY-1060*S;
+setupChar(I+'-a',P.CHAR);
+gsap.set('#'+I+'-C',{x:CX-300*S,scale:S,transformOrigin:'0 0'});
+var fl=$('floor');fl.style.left=(CX-210)+'px';fl.style.top=(CY-36)+'px';
+if(on(P.CONT))gsap.set('#'+I+'-C',{y:Y0});else tl.fromTo('#'+I+'-C',{y:Y0+120,opacity:.35},{y:Y0,opacity:1,duration:.25,ease:'back.out(1.5)'},0);
+animChar(tl,I+'-a',P.CHAR,D,on(P.SPEAKING)?P.TALK:null);
+var hd=$('hold');holdPose(I+'-a',hd,P.HOLD,W);
+var N=Math.round(+P.SQ);if(on(P.HOLD))for(var k=0;k<N;k++)tl.to(hd,{scaleX:.8,scaleY:.95,duration:.12,yoyo:true,repeat:1,transformOrigin:'50% 30%'},+P.T_SQ+k*.45);
+var iw=+P.ITEM_W;[['il',P.ITEM_L,+P.ITEM_LX],['ir',P.ITEM_R,+P.ITEM_RX]].forEach(function(a,j){var e=$(a[0]);if(!on(a[1])){e.style.display='none';return;}
+ e.style.left=(a[2]-iw/2)+'px';e.style.top=(+P.ITEM_Y-iw*0.36)+'px';
+ tl.fromTo(e,{scale:0,rotation:j?8:-8},{scale:1,rotation:0,duration:.3,ease:'back.out(2)'},+P.T_ITEMS+j*.1);
+ tl.to(e,{y:-14,duration:.7,ease:'sine.inOut',yoyo:true,repeat:Math.max(0,Math.floor((D-+P.T_ITEMS-.4)/.7)-1)},+P.T_ITEMS+.4+j*.1);});
+var bo=+P.BAR_TO>0;$('bar').style.display=bo?'block':'none';$('bar').style.top=(CY+30)+'px';
+if(bo){gsap.set('#'+I+'-barf',{scaleX:+P.BAR_FROM});tl.to('#'+I+'-barf',{scaleX:+P.BAR_TO,duration:Math.max(.6,D-+P.T_BAR-.3),ease:'power1.inOut'},+P.T_BAR);}
+var co=+P.CNT_TO>0;$('cnt').style.display=co?'inline-block':'none';
+if(co){var pre=P.CNT_PREFIX||'';tl.fromTo('#'+I+'-cnt',{scale:0},{scale:1,duration:.2,ease:'back.out(2)'},0);
+ counterTo(tl,$('cnt'),+P.CNT_FROM,+P.CNT_TO,+P.T_CNT,Math.max(1,+P.CNT_TICKS)*.45,function(v){return pre+(v<10?'0'+v:v);});}
+$('badge').style.display=on(P.BADGE)?'flex':'none';
+if(on(P.BADGE))tl.fromTo('#'+I+'-badge .chip',{scale:0,rotation:-8},{scale:1,rotation:-3,duration:.3,ease:'back.out(2.4)'},+P.T_BADGE);
+window.__timelines[I]=tl;})();</script>
+</template>

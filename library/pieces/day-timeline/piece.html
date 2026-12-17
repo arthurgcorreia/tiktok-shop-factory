@@ -1,0 +1,31 @@
+<template>
+<style>
+/*@include clay.css*/
+/*@include stage.css*/
+#{{ID}}-title{position:absolute;left:0;right:0;top:{{TITLE_Y}}px;font-size:{{TITLE_SIZE}}px;z-index:5}
+#{{ID}}-trk{position:absolute;left:150px;top:{{TRACK_Y}}px;width:780px;height:22px;margin-top:-11px;border-radius:11px;background:rgba(255,255,255,.16);z-index:3}
+#{{ID}}-fill{position:absolute;left:0;top:0;height:22px;width:780px;border-radius:11px;background:{{NODE_COLOR}};transform-origin:0 50%;box-shadow:0 0 24px {{NODE_COLOR}}}
+.dt-n{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:#1d2446;border:8px solid #fff;z-index:4;box-shadow:0 8px 0 rgba(0,0,0,.3)}
+.dt-l{position:absolute;width:200px;margin-left:-100px;text-align:center;font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:40px;color:#fff;z-index:4}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include stage.html-->
+  <div id="{{ID}}-title" class="tx" style="color:{{TITLE_COLOR}}">{{TITLE}}</div>
+  <div id="{{ID}}-trk"><div id="{{ID}}-fill"></div></div>
+  <div id="{{ID}}-nodes"></div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+//@include stage.js
+function $(s){return document.getElementById(I+'-'+s);}
+stageSetup(tl,I,P,D);
+var ds=P.DAYS||[],n=ds.length,Y=+P.TRACK_Y,lit=Math.min(n,Math.round(+P.LIT)),T0=+P.T_START,ST=+P.STEP,C=P.NODE_COLOR;
+gsap.set('#'+I+'-fill',{scaleX:0});
+document.getElementById(I+'-title').style.display=on(P.TITLE)?'block':'none';
+if(on(P.TITLE))tl.fromTo('#'+I+'-title',{scale:.5,opacity:0},{scale:1,opacity:1,duration:.22,ease:'back.out(2)'},0);
+ds.forEach(function(d,k){var x=150+(n>1?780*k/(n-1):390);var nd=document.createElement('div');nd.className='dt-n';nd.style.left=x+'px';nd.style.top=Y+'px';$('nodes').appendChild(nd);
+ var lb=document.createElement('div');lb.className='dt-l';lb.textContent=d;lb.style.left=x+'px';lb.style.top=(Y+(k%2?-130:62))+'px';$('nodes').appendChild(lb);
+ if(k<lit){var t=T0+k*ST;tl.to(nd,{backgroundColor:C,scale:1.25,duration:.12,ease:'power2.out'},t);tl.to(nd,{scale:1,duration:.2,ease:'back.out(2)'},t+.12);
+  tl.fromTo(lb,{color:'#ffffff'},{color:'#ffd23f',duration:.1},t);
+  if(k>0)tl.to('#'+I+'-fill',{scaleX:k/(n-1),duration:Math.min(.3,ST*.8),ease:'power1.inOut'},t-Math.min(.3,ST*.8));}});
+window.__timelines[I]=tl;})();</script>
+</template>

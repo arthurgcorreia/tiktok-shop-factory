@@ -1,0 +1,239 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 57.11,
+ "cuts": [
+  3.38,
+  5.54,
+  7.94,
+  9.94,
+  11.94,
+  14.5,
+  16.18,
+  18.34,
+  19.94,
+  22.34,
+  24.66,
+  26.34,
+  28.58,
+  30.18,
+  32.5,
+  34.66,
+  37.06,
+  39.22,
+  41.54,
+  44.58,
+  47.94,
+  51.22
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.38,
+   "frames": 101,
+   "kind": "hook",
+   "desc": "tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS",
+   "piece": "split-vs"
+  },
+  {
+   "id": "s02",
+   "start": 3.38,
+   "end": 5.54,
+   "frames": 65,
+   "kind": "hook",
+   "desc": "tela dividida DIA 01 (5 KG) x DIA 100 (40 KG) com hand grip nas mãos, contador de dias e apertos",
+   "piece": "split-vs"
+  },
+  {
+   "id": "s03",
+   "start": 5.54,
+   "end": 7.94,
+   "frames": 72,
+   "kind": "other",
+   "desc": "linha do tempo 100 DIAS: marcos DIA 1/15/30/60/100 acendem",
+   "piece": "day-timeline"
+  },
+  {
+   "id": "s04",
+   "start": 7.94,
+   "end": 9.94,
+   "frames": 60,
+   "kind": "myth",
+   "desc": "personagem no fundo verde com raios segurando o hand grip, capítulo DIA 1 · PARECE LEVE, contador de apertos",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s05",
+   "start": 9.94,
+   "end": 11.94,
+   "frames": 60,
+   "kind": "character",
+   "desc": "close do personagem: apertos com contador 01→05, selo LEVE",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s06",
+   "start": 11.94,
+   "end": 14.5,
+   "frames": 77,
+   "kind": "wrong",
+   "desc": "raio-X do antebraço: antebraço acende vermelho, ANTEBRAÇO NO LIMITE, barra de esforço enche",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s07",
+   "start": 14.5,
+   "end": 16.18,
+   "frames": 50,
+   "kind": "problem",
+   "desc": "raio-X: dedos acendem, DEDOS CANSANDO",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s08",
+   "start": 16.18,
+   "end": 18.34,
+   "frames": 65,
+   "kind": "mechanism",
+   "desc": "raio-X azul DIA 15 · MÚSCULOS ATIVOS: fibras acendem, ANTEBRAÇO",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s09",
+   "start": 18.34,
+   "end": 19.94,
+   "frames": 48,
+   "kind": "mechanism",
+   "desc": "raio-X: PUNHO FIRME e FLEXORES DOS DEDOS",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s10",
+   "start": 19.94,
+   "end": 22.34,
+   "frames": 72,
+   "kind": "character",
+   "desc": "personagem treinando vendo TV e PC (telas flutuando), barra da série, DIA 15 · EM QUALQUER LUGAR",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s11",
+   "start": 22.34,
+   "end": 24.66,
+   "frames": 70,
+   "kind": "proof",
+   "desc": "medidor de força sobe: DIA 30 · NO DIA A DIA, MAIS FORÇA",
+   "piece": "gauge-meter"
+  },
+  {
+   "id": "s12",
+   "start": 24.66,
+   "end": 26.34,
+   "frames": 50,
+   "kind": "proof",
+   "desc": "duas sacolas de 10 KG sobem leves, LEVE NA MÃO",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s13",
+   "start": 26.34,
+   "end": 28.58,
+   "frames": 67,
+   "kind": "satisfying",
+   "desc": "pote com a tampa saltando, ABRE DE PRIMEIRA",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s14",
+   "start": 28.58,
+   "end": 30.18,
+   "frames": 48,
+   "kind": "character",
+   "desc": "personagem em pose de força, raios, DIA 30 · PEGADA FIRME",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s15",
+   "start": 30.18,
+   "end": 32.5,
+   "frames": 70,
+   "kind": "mechanism",
+   "desc": "raio-X da barra com as mãos acendendo, DIA 60 · SALTO NO TREINO",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s16",
+   "start": 32.5,
+   "end": 34.66,
+   "frames": 65,
+   "kind": "mechanism",
+   "desc": "barra com as mãos firmes: etiquetas +FIRMEZA e ZERO ESCORREGÃO",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s17",
+   "start": 34.66,
+   "end": 37.06,
+   "frames": 72,
+   "kind": "character",
+   "desc": "personagem confiante em pose de força, fundo escuro com raios, DIA 60 · ANTEBRAÇO MARCADO",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s18",
+   "start": 37.06,
+   "end": 39.22,
+   "frames": 65,
+   "kind": "mechanism",
+   "desc": "medalhão dourado com o raio-X do antebraço: DIA 100 · PEGADA DE AÇO, SÓ 5 MIN POR DIA",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s19",
+   "start": 39.22,
+   "end": 41.54,
+   "frames": 69,
+   "kind": "mechanism",
+   "desc": "medalhão: antebraço e dedos acesos, FORÇA E RESISTÊNCIA",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s20",
+   "start": 41.54,
+   "end": 44.58,
+   "frames": 91,
+   "kind": "product",
+   "desc": "produto REAL recortado com régua de carga subindo 5→15 kg",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s21",
+   "start": 44.58,
+   "end": 47.94,
+   "frames": 101,
+   "kind": "product",
+   "desc": "produto real: selos MOLA DE AÇO e REGULAGEM DE CARGA; régua sobe até 40 kg",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s22",
+   "start": 47.94,
+   "end": 51.22,
+   "frames": 99,
+   "kind": "product",
+   "desc": "produto real maior: selos CABO COM TEXTURA e CONTADOR NO CABO",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s23",
+   "start": 51.22,
+   "end": 57.11,
+   "frames": 176,
+   "kind": "cta",
+   "desc": "pedestal laranja com o produto, botão HAND GRIP AQUI, seta pro carrinho e pergunta",
+   "piece": "cta-pedestal"
+  }
+ ]
+}

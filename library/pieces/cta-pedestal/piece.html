@@ -1,0 +1,40 @@
+<template>
+<style>
+/*@include clay.css*/
+/*@include stage.css*/
+#{{ID}}-ped{position:absolute;left:220px;top:{{PED_Y}}px;width:640px;height:1000px;z-index:3}
+#{{ID}}-ped .body{position:absolute;left:0;top:55px;width:640px;height:1000px;background:linear-gradient(90deg,#141c38,#26345e 50%,#141c38)}
+#{{ID}}-ped .top{position:absolute;left:0;top:0;width:640px;height:110px;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#3a4d86,#1d2446);border:6px solid rgba(255,255,255,.35)}
+#{{ID}}-pw{position:absolute;left:540px;top:calc({{PED_Y}}px + 40px);width:0;height:0;z-index:4}
+#{{ID}}-ph{position:absolute;height:{{HEIGHT}}px;left:0;bottom:0;transform:translateX(-50%);filter:drop-shadow(0 0 1.5px rgba(255,255,255,.7)) drop-shadow(0 16px 26px rgba(0,0,0,.4))}
+#{{ID}}-btn{position:absolute;left:0;right:0;top:{{BTN_Y}}px;display:flex;justify-content:center;z-index:6}
+#{{ID}}-btn .chip{background:#ff2d55;color:#fff;font-size:70px;border:6px solid #fff}
+#{{ID}}-q{position:absolute;left:90px;right:90px;top:{{Q_Y}}px;font-size:{{Q_SIZE}}px;z-index:6}
+#{{ID}}-ar{position:absolute;left:0;top:0;overflow:visible;z-index:7}
+#{{ID}}-cart{position:absolute;left:52px;top:1660px;width:128px;height:128px;border-radius:50%;background:#ff7a00;border:7px solid #fff;display:flex;align-items:center;justify-content:center;z-index:8;box-shadow:0 10px 0 rgba(0,0,0,.3)}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include stage.html-->
+  <div id="{{ID}}-ped"><div class="body"></div><div class="top"></div></div>
+  <div id="{{ID}}-pw"><img id="{{ID}}-ph" src="{{PHOTO}}" alt=""/></div>
+  <div id="{{ID}}-btn"><div class="chip">{{CTA}}</div></div>
+  <div id="{{ID}}-q" class="tx">{{QUESTION}}</div>
+  <svg id="{{ID}}-ar" width="1080" height="1920" viewBox="0 0 1080 1920"><path id="{{ID}}-ap" d="M330 1420 Q120 1460 140 1640" fill="none" stroke="#ffd23f" stroke-width="22" stroke-linecap="round" stroke-dasharray="420" stroke-dashoffset="420"/><path id="{{ID}}-ah" d="M100 1600 L140 1660 L184 1604" fill="none" stroke="#ffd23f" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div id="{{ID}}-cart"><svg width="74" height="74" viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6.2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.7" fill="#fff"/><circle cx="17" cy="19" r="1.7" fill="#fff"/></svg></div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+//@include stage.js
+function $(s){return document.getElementById(I+'-'+s);}
+stageSetup(tl,I,P,D);
+tl.fromTo('#'+I+'-ped',{y:300},{y:0,duration:.25,ease:'power3.out'},0);
+tl.fromTo('#'+I+'-pw',{y:-260,opacity:0},{y:0,opacity:1,duration:.25,ease:'back.out(1.4)'},0);
+tl.to('#'+I+'-pw',{y:-14,duration:.8,ease:'sine.inOut',yoyo:true,repeat:Math.max(0,Math.floor((D-.4)/.8)-1)},.4);
+tl.fromTo('#'+I+'-btn .chip',{scale:0},{scale:1,duration:.28,ease:'back.out(2.2)'},+P.T_BUTTON);
+var TA=+P.T_ARROW;gsap.set('#'+I+'-ah',{opacity:0});
+tl.to('#'+I+'-ap',{attr:{'stroke-dashoffset':0},duration:.35,ease:'power2.out'},TA);tl.to('#'+I+'-ah',{opacity:1,duration:.05},TA+.3);
+tl.fromTo('#'+I+'-cart',{scale:0},{scale:1,duration:.25,ease:'back.out(2.4)'},TA+.35);
+tl.to('#'+I+'-cart',{scale:1.1,duration:.4,ease:'sine.inOut',yoyo:true,repeat:Math.max(0,Math.floor((D-TA-.6)/.4)-1)},TA+.6);
+$('q').style.display=on(P.QUESTION)?'block':'none';
+if(on(P.QUESTION))tl.fromTo('#'+I+'-q',{scale:0},{scale:1,duration:.25,ease:'back.out(2.2)'},+P.T_QUESTION);
+window.__timelines[I]=tl;})();</script>
+</template>

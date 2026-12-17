@@ -1,0 +1,293 @@
+{
+ "id": "hero-scene",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "character",
+  "problem",
+  "result"
+ ],
+ "family": "2d-v2-infografico",
+ "description": "Personagem chapado em cena cheia (raios ou grade), segurando o objeto (HOLD) com apertos, contador de repetições, telas/objetos flutuando dos lados (TV, notebook), barra de progresso da série, selo, pose flex de conquista. Substitui o boneco sozinho em fundo liso.",
+ "duration": {
+  "min": 1.5,
+  "max": 7,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#1b2d57"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#0a1430"
+  },
+  "STAGE": {
+   "type": "enum",
+   "values": [
+    "grid",
+    "rays",
+    "plain"
+   ],
+   "default": "grid",
+   "doc": "grid = grade + cantoneiras (cenas de mecanismo/infográfico); rays = raios + brilhos (conquista, resultado, CTA); plain = só o gradiente"
+  },
+  "CHAPTER": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
+  },
+  "CH_COLOR": {
+   "type": "color",
+   "default": "#1f8f5f"
+  },
+  "SUB": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "pílula amarela abaixo do capítulo"
+  },
+  "SUB_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "CHAR": {
+   "type": "json",
+   "default": {
+    "skin": "#f2b48c",
+    "shirt": "#1f9e55",
+    "hair": "#3b2416",
+    "cap": "none",
+    "expr": "neutral"
+   },
+   "doc": "skin, shirt, hair|none, cap|none, glasses, mustache, expr neutral|worried|angry|happy|proud|shocked, expr2, t_expr2, pose idle|up|wave|flex, t_pose, build normal|wide; corpo inteiro (shorts, pernas e tênis) ligado por padrão nas peças 2D v2"
+  },
+  "TALK": {
+   "type": "talk",
+   "auto": true,
+   "default": [],
+   "doc": "o montador preenche"
+  },
+  "SPEAKING": {
+   "type": "bool",
+   "default": false
+  },
+  "CHAR_X": {
+   "type": "number",
+   "default": 540
+  },
+  "CHAR_Y": {
+   "type": "number",
+   "default": 1270,
+   "doc": "y dos pés (personagem de corpo inteiro tem 1060*CHAR_S de altura)"
+  },
+  "CHAR_S": {
+   "type": "number",
+   "default": 0.8
+  },
+  "HOLD": {
+   "type": "image",
+   "default": ""
+  },
+  "HOLD_W": {
+   "type": "number",
+   "default": 150
+  },
+  "SQ": {
+   "type": "number",
+   "default": 0
+  },
+  "T_SQ": {
+   "type": "number",
+   "default": 0.6
+  },
+  "CNT_PREFIX": {
+   "type": "text",
+   "default": "APERTO ",
+   "maxLen": 10
+  },
+  "CNT_FROM": {
+   "type": "number",
+   "default": 1
+  },
+  "CNT_TO": {
+   "type": "number",
+   "default": 0,
+   "doc": "0 = sem contador"
+  },
+  "T_CNT": {
+   "type": "number",
+   "default": 0.6
+  },
+  "CNT_TICKS": {
+   "type": "number",
+   "default": 3,
+   "doc": "um tick a cada 0,45 s (acompanha os apertos)"
+  },
+  "CNT_X": {
+   "type": "number",
+   "default": 800
+  },
+  "CNT_Y": {
+   "type": "number",
+   "default": 520
+  },
+  "ITEM_L": {
+   "type": "image",
+   "default": ""
+  },
+  "ITEM_R": {
+   "type": "image",
+   "default": ""
+  },
+  "ITEM_LX": {
+   "type": "number",
+   "default": 250
+  },
+  "ITEM_RX": {
+   "type": "number",
+   "default": 830
+  },
+  "ITEM_Y": {
+   "type": "number",
+   "default": 560
+  },
+  "ITEM_W": {
+   "type": "number",
+   "default": 300
+  },
+  "T_ITEMS": {
+   "type": "number",
+   "default": 0.35
+  },
+  "BAR_FROM": {
+   "type": "number",
+   "default": 0.05
+  },
+  "BAR_TO": {
+   "type": "number",
+   "default": 0,
+   "doc": "0 = sem barra"
+  },
+  "BAR_COLOR": {
+   "type": "color",
+   "default": "#2ecc71"
+  },
+  "T_BAR": {
+   "type": "number",
+   "default": 0.5
+  },
+  "BADGE": {
+   "type": "text",
+   "default": "",
+   "maxLen": 24
+  },
+  "BADGE_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "BADGE_Y": {
+   "type": "number",
+   "default": 400
+  },
+  "T_BADGE": {
+   "type": "number",
+   "default": 0.4
+  },
+  "CNT_SFX": {
+   "type": "bool",
+   "default": true,
+   "doc": "false quando o contador anda junto com os apertos (o squish já cobre o som)"
+  },
+  "CONT": {
+   "type": "bool",
+   "default": false,
+   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_SQ",
+   "type": "squish",
+   "label": "apertos",
+   "count": "SQ",
+   "every": 0.45,
+   "if": "SQ"
+  },
+  {
+   "t": "T_CNT",
+   "type": "counter",
+   "label": "contador de apertos",
+   "count": "CNT_TICKS",
+   "every": 0.45,
+   "if": [
+    "CNT_TO",
+    "CNT_SFX"
+   ]
+  },
+  {
+   "t": "T_ITEMS",
+   "type": "appear",
+   "label": "objeto da esquerda",
+   "if": "ITEM_L"
+  },
+  {
+   "t": "T_ITEMS+0.1",
+   "type": "appear",
+   "label": "objeto da direita",
+   "if": "ITEM_R"
+  },
+  {
+   "t": "T_BAR",
+   "type": "grow",
+   "label": "barra da série",
+   "if": "BAR_TO"
+  },
+  {
+   "t": "T_BADGE",
+   "type": "appear",
+   "label": "selo",
+   "if": "BADGE"
+  },
+  {
+   "t": "CHAR.t_pose",
+   "type": "rotate",
+   "label": "pose",
+   "if": "CHAR.pose=flex"
+  },
+  {
+   "t": "CHAR.t_pose",
+   "type": "rotate",
+   "label": "pose",
+   "if": "CHAR.pose=up"
+  },
+  {
+   "t": "CHAR.t_expr2",
+   "type": "appear",
+   "label": "troca de expressão",
+   "if": "CHAR.expr2"
+  }
+ ],
+ "preview": {
+  "duration": 3,
+  "params": {
+   "STAGE": "rays",
+   "BG1": "#2aa865",
+   "BG2": "#0e5a36",
+   "CHAPTER": "DIA 15 · EM QUALQUER LUGAR",
+   "SUB": "TV · COMPUTADOR · SOFÁ",
+   "HOLD": "prop:handgrip",
+   "SQ": 3,
+   "T_SQ": 0.7,
+   "ITEM_L": "prop:tv",
+   "ITEM_R": "prop:laptop",
+   "T_ITEMS": 0.4,
+   "BAR_TO": 0.9,
+   "T_BAR": 1.0,
+   "CHAR_S": 0.8,
+   "CHAR_Y": 1250
+  }
+ }
+}

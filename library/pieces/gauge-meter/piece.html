@@ -1,0 +1,33 @@
+<template>
+<style>
+/*@include clay.css*/
+/*@include stage.css*/
+#{{ID}}-g{position:absolute;left:0;top:0;overflow:visible;z-index:3}
+#{{ID}}-lab{position:absolute;left:0;right:0;top:{{LABEL_Y}}px;font-size:{{LABEL_SIZE}}px;z-index:5}
+.gm-end{position:absolute;top:1010px;font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:40px;color:#fff;opacity:.85;z-index:4}
+</style>
+<div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
+  <!--@include stage.html-->
+  <svg id="{{ID}}-g" width="1080" height="1920" viewBox="0 0 1080 1920">
+    <defs><linearGradient id="{{ID}}-gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4d4d"/><stop offset=".5" stop-color="#ffd23f"/><stop offset="1" stop-color="#2ecc71"/></linearGradient></defs>
+    <path d="M200 940 A340 340 0 0 1 880 940" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="70" stroke-linecap="round"/>
+    <path id="{{ID}}-arc" d="M200 940 A340 340 0 0 1 880 940" fill="none" stroke="url(#{{ID}}-gr)" stroke-width="70" stroke-linecap="round" stroke-dasharray="1068" stroke-dashoffset="1068"/>
+    <g stroke="rgba(255,255,255,.55)" stroke-width="8" stroke-linecap="round"><path d="M300 940 L330 940"/><path d="M369 770 L390 791"/><path d="M540 700 L540 730"/><path d="M711 770 L690 791"/><path d="M780 940 L750 940"/></g>
+    <g id="{{ID}}-nd"><path d="M540 952 L540 650" stroke="#ffd23f" stroke-width="22" stroke-linecap="round"/><path d="M540 952 L540 650" stroke="#fff6c8" stroke-width="7" stroke-linecap="round"/></g>
+    <circle cx="540" cy="940" r="42" fill="#ffd23f" stroke="#1d2446" stroke-width="10"/>
+  </svg>
+  <div class="gm-end" style="left:150px">{{LOW}}</div><div class="gm-end" style="right:150px">{{HIGH}}</div>
+  <div id="{{ID}}-lab" class="tx" style="color:{{LABEL_COLOR}}">{{LABEL}}</div>
+</div>
+<script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
+//@include stage.js
+stageSetup(tl,I,P,D);
+var F=+P.FROM,T=+P.TO,ND=+P.NEEDLE_DUR,TN=+P.T_NEEDLE;
+gsap.set('#'+I+'-nd',{rotation:-90+180*F,svgOrigin:'540 940'});gsap.set('#'+I+'-arc',{attr:{'stroke-dashoffset':1068*(1-F)}});
+tl.to('#'+I+'-nd',{rotation:-90+180*T,duration:ND,ease:'back.out(1.4)',svgOrigin:'540 940'},TN);
+tl.to('#'+I+'-arc',{attr:{'stroke-dashoffset':1068*(1-T)},duration:ND,ease:'power2.out'},TN);
+tl.fromTo('#'+I+'-g',{scale:.85,opacity:0},{scale:1,opacity:1,duration:.2,ease:'back.out(1.6)',transformOrigin:'540px 900px'},0);
+document.getElementById(I+'-lab').style.opacity=on(P.LABEL)?1:0;
+if(on(P.LABEL))tl.fromTo('#'+I+'-lab',{scale:0},{scale:1,duration:.25,ease:'back.out(2.2)'},+P.T_LABEL);
+window.__timelines[I]=tl;})();</script>
+</template>

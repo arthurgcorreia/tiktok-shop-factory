@@ -1,0 +1,250 @@
+{
+ "id": "xray-mechanism",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "mechanism",
+  "problem",
+  "result"
+ ],
+ "family": "2d-v2-infografico",
+ "description": "Corte anatômico / raio-X ilustrado do mecanismo (antebraço, barra, objeto) em fundo escuro com grade: SVG com fibras (.fib) que mudam de cor e pulsam, fluxo animado (.flow), pontos de brilho que acendem (GLOW), etiquetas com linha guia (LABELS), barra de progresso e pílula inferior. FRAME=circle põe o corte num medalhão dourado (conquista).",
+ "duration": {
+  "min": 1.5,
+  "max": 7,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#1b2d57"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#0a1430"
+  },
+  "STAGE": {
+   "type": "enum",
+   "values": [
+    "grid",
+    "rays",
+    "plain"
+   ],
+   "default": "grid",
+   "doc": "grid = grade + cantoneiras (cenas de mecanismo/infográfico); rays = raios + brilhos (conquista, resultado, CTA); plain = só o gradiente"
+  },
+  "CHAPTER": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
+  },
+  "CH_COLOR": {
+   "type": "color",
+   "default": "#1f8f5f"
+  },
+  "SUB": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "pílula amarela abaixo do capítulo"
+  },
+  "SUB_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "PROP": {
+   "type": "svg",
+   "required": true,
+   "default": "prop:forearm-xray",
+   "doc": "SVG com classes opcionais .fib (fibras/músculos) e .flow (tendões com tracejado)"
+  },
+  "PROP_W": {
+   "type": "number",
+   "default": 900
+  },
+  "PROP_X": {
+   "type": "number",
+   "default": 540
+  },
+  "PROP_Y": {
+   "type": "number",
+   "default": 800
+  },
+  "FRAME": {
+   "type": "enum",
+   "values": [
+    "none",
+    "circle"
+   ],
+   "default": "none"
+  },
+  "FRAME_D": {
+   "type": "number",
+   "default": 760
+  },
+  "FIBER": {
+   "type": "color",
+   "default": "#ff8a3d"
+  },
+  "FIBER_PULSE": {
+   "type": "bool",
+   "default": true
+  },
+  "GLOW": {
+   "type": "json",
+   "default": [],
+   "doc": "lista de brilhos {x,y,r,color,t} em px do quadro 1080x1920; até 4 recebem SFX"
+  },
+  "LABELS": {
+   "type": "json",
+   "default": [],
+   "doc": "lista de etiquetas {text,x,y,color,t,tx,ty}; tx/ty = ponta da linha guia; até 4 recebem SFX"
+  },
+  "BAR_FROM": {
+   "type": "number",
+   "default": 0
+  },
+  "BAR_TO": {
+   "type": "number",
+   "default": 0,
+   "doc": "0 = sem barra; 0–1 = quanto enche"
+  },
+  "BAR_COLOR": {
+   "type": "color",
+   "default": "#ff4d4d"
+  },
+  "BAR_Y": {
+   "type": "number",
+   "default": 1150
+  },
+  "T_BAR": {
+   "type": "number",
+   "default": 0.6
+  },
+  "BOTTOM": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34
+  },
+  "BOTTOM_COLOR": {
+   "type": "color",
+   "default": "#2ecc71"
+  },
+  "BOTTOM_Y": {
+   "type": "number",
+   "default": 1200
+  },
+  "T_BOTTOM": {
+   "type": "number",
+   "default": 0.9
+  },
+  "CONT": {
+   "type": "bool",
+   "default": false,
+   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+  }
+ },
+ "sfx": [
+  {
+   "t": "GLOW.0.t",
+   "type": "grow",
+   "label": "brilho 1 acende",
+   "if": "GLOW.0"
+  },
+  {
+   "t": "GLOW.1.t",
+   "type": "grow",
+   "label": "brilho 2 acende",
+   "if": "GLOW.1"
+  },
+  {
+   "t": "GLOW.2.t",
+   "type": "grow",
+   "label": "brilho 3 acende",
+   "if": "GLOW.2"
+  },
+  {
+   "t": "GLOW.3.t",
+   "type": "grow",
+   "label": "brilho 4 acende",
+   "if": "GLOW.3"
+  },
+  {
+   "t": "LABELS.0.t",
+   "type": "appear",
+   "label": "etiqueta 1",
+   "if": "LABELS.0"
+  },
+  {
+   "t": "LABELS.1.t",
+   "type": "appear",
+   "label": "etiqueta 2",
+   "if": "LABELS.1"
+  },
+  {
+   "t": "LABELS.2.t",
+   "type": "appear",
+   "label": "etiqueta 3",
+   "if": "LABELS.2"
+  },
+  {
+   "t": "LABELS.3.t",
+   "type": "appear",
+   "label": "etiqueta 4",
+   "if": "LABELS.3"
+  },
+  {
+   "t": "T_BAR",
+   "type": "grow",
+   "label": "barra enche",
+   "if": "BAR_TO"
+  },
+  {
+   "t": "T_BOTTOM",
+   "type": "text_pop",
+   "label": "pílula inferior",
+   "if": "BOTTOM"
+  }
+ ],
+ "preview": {
+  "duration": 3,
+  "params": {
+   "CHAPTER": "15º APERTO · QUEIMAÇÃO",
+   "CH_COLOR": "#c0392b",
+   "SUB": "REPETIÇÃO 15",
+   "GLOW": [
+    {
+     "x": 330,
+     "y": 780,
+     "r": 190,
+     "color": "#ff5a1f",
+     "t": 0.5
+    }
+   ],
+   "LABELS": [
+    {
+     "text": "ANTEBRAÇO NO LIMITE",
+     "x": 300,
+     "y": 1010,
+     "color": "#c0392b",
+     "t": 0.9,
+     "tx": 330,
+     "ty": 840
+    },
+    {
+     "text": "DEDOS CANSANDO",
+     "x": 800,
+     "y": 1010,
+     "color": "#e67e22",
+     "t": 1.5,
+     "tx": 880,
+     "ty": 800
+    }
+   ],
+   "BAR_TO": 0.85,
+   "BAR_FROM": 0.1,
+   "T_BAR": 2.0
+  }
+ }
+}

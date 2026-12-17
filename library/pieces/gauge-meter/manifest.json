@@ -1,0 +1,134 @@
+{
+ "id": "gauge-meter",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "result",
+  "proof"
+ ],
+ "family": "2d-v2-infografico",
+ "description": "Medidor semicircular (vermelho→amarelo→verde) com ponteiro que sobe de FROM a TO e rótulo grande embaixo. Sem número inventado: use rótulo qualitativo (MAIS FORÇA) a menos que haja fonte para o número.",
+ "duration": {
+  "min": 1.5,
+  "max": 6,
+  "default": 3
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#1b2d57"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#0a1430"
+  },
+  "STAGE": {
+   "type": "enum",
+   "values": [
+    "grid",
+    "rays",
+    "plain"
+   ],
+   "default": "grid",
+   "doc": "grid = grade + cantoneiras (cenas de mecanismo/infográfico); rays = raios + brilhos (conquista, resultado, CTA); plain = só o gradiente"
+  },
+  "CHAPTER": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
+  },
+  "CH_COLOR": {
+   "type": "color",
+   "default": "#1f8f5f"
+  },
+  "SUB": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "pílula amarela abaixo do capítulo"
+  },
+  "SUB_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "FROM": {
+   "type": "number",
+   "default": 0.2,
+   "min": 0,
+   "max": 1,
+   "doc": "0–1"
+  },
+  "TO": {
+   "type": "number",
+   "default": 0.85,
+   "min": 0,
+   "max": 1,
+   "doc": "0–1"
+  },
+  "T_NEEDLE": {
+   "type": "number",
+   "default": 0.4
+  },
+  "NEEDLE_DUR": {
+   "type": "number",
+   "default": 0.9
+  },
+  "LOW": {
+   "type": "text",
+   "default": "FRACA",
+   "maxLen": 12
+  },
+  "HIGH": {
+   "type": "text",
+   "default": "FIRME",
+   "maxLen": 12
+  },
+  "LABEL": {
+   "type": "text",
+   "default": "MAIS FORÇA",
+   "maxLen": 22
+  },
+  "LABEL_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "LABEL_SIZE": {
+   "type": "number",
+   "default": 120
+  },
+  "LABEL_Y": {
+   "type": "number",
+   "default": 1090
+  },
+  "T_LABEL": {
+   "type": "number",
+   "default": 1.1
+  },
+  "CONT": {
+   "type": "bool",
+   "default": false,
+   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_NEEDLE",
+   "type": "grow",
+   "label": "ponteiro sobe"
+  },
+  {
+   "t": "T_LABEL",
+   "type": "text_pop",
+   "label": "rótulo",
+   "if": "LABEL"
+  }
+ ],
+ "preview": {
+  "duration": 3,
+  "params": {
+   "CHAPTER": "DIA 30 · NO DIA A DIA",
+   "CH_COLOR": "#2f6bd8"
+  }
+ }
+}

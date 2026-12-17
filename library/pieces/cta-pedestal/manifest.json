@@ -1,0 +1,146 @@
+{
+ "id": "cta-pedestal",
+ "version": 1,
+ "status": "validated",
+ "roles": [
+  "cta"
+ ],
+ "family": "2d-v2-infografico",
+ "description": "Final: fundo laranja com raios, produto real no pedestal, botão com o cartCta, seta amarela curva até o carrinho no canto inferior esquerdo e pergunta para comentar.",
+ "duration": {
+  "min": 2.5,
+  "max": 8,
+  "default": 4.5
+ },
+ "params": {
+  "BG1": {
+   "type": "color",
+   "default": "#ffa53d"
+  },
+  "BG2": {
+   "type": "color",
+   "default": "#e8590c"
+  },
+  "STAGE": {
+   "type": "enum",
+   "values": [
+    "grid",
+    "rays",
+    "plain"
+   ],
+   "default": "rays"
+  },
+  "CHAPTER": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
+  },
+  "CH_COLOR": {
+   "type": "color",
+   "default": "#1d2446"
+  },
+  "SUB": {
+   "type": "text",
+   "default": "",
+   "maxLen": 34,
+   "doc": "pílula amarela abaixo do capítulo"
+  },
+  "SUB_COLOR": {
+   "type": "color",
+   "default": "#ffd23f"
+  },
+  "PHOTO": {
+   "type": "image",
+   "required": true,
+   "default": ""
+  },
+  "HEIGHT": {
+   "type": "number",
+   "default": 620
+  },
+  "PED_Y": {
+   "type": "number",
+   "default": 1080
+  },
+  "CTA": {
+   "type": "text",
+   "default": "PRODUTO AQUI",
+   "maxLen": 30
+  },
+  "BTN_Y": {
+   "type": "number",
+   "default": 1190
+  },
+  "T_BUTTON": {
+   "type": "number",
+   "default": 0.3
+  },
+  "T_ARROW": {
+   "type": "number",
+   "default": 0.6
+  },
+  "QUESTION": {
+   "type": "text",
+   "default": "",
+   "maxLen": 70
+  },
+  "Q_SIZE": {
+   "type": "number",
+   "default": 70
+  },
+  "Q_Y": {
+   "type": "number",
+   "default": 1330
+  },
+  "T_QUESTION": {
+   "type": "number",
+   "default": 1.6
+  },
+  "CONT": {
+   "type": "bool",
+   "default": false,
+   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+  }
+ },
+ "sfx": [
+  {
+   "t": "T_BUTTON",
+   "type": "appear",
+   "label": "botão"
+  },
+  {
+   "t": "T_ARROW",
+   "type": "slide_in",
+   "label": "seta"
+  },
+  {
+   "t": "T_ARROW+0.35",
+   "type": "appear",
+   "label": "carrinho"
+  },
+  {
+   "t": "T_QUESTION",
+   "type": "text_pop",
+   "label": "pergunta",
+   "if": "QUESTION"
+  }
+ ],
+ "semantic": {
+  "cta": {
+   "t": "T_BUTTON",
+   "text": "CTA"
+  },
+  "arrow": "T_ARROW"
+ },
+ "preview": {
+  "duration": 4,
+  "params": {
+   "PHOTO": "preview:product.png",
+   "CHAPTER": "HAND GRIP AJUSTÁVEL",
+   "CTA": "HAND GRIP AQUI",
+   "QUESTION": "No dia 1 você começa com quanto?",
+   "T_QUESTION": 2
+  }
+ }
+}

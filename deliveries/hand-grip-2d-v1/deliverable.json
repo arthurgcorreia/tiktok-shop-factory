@@ -1,0 +1,114 @@
+{
+ "slug": "hand-grip-2d-v1",
+ "createdAt": "2026-12-17",
+ "format": "2d-hyperframes",
+ "productName": "Hand Grip Metal 5-165kg com Contador – Resistente Fortalecedor Exercício Braço Antebraço Mola com Ajuste de Força",
+ "searchTerm": "hand grip com contador",
+ "searchTermEvidence": {
+  "verified": true,
+  "notes": "Sugestão de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) devolve exatamente 'hand grip com contador' com ecom_intent=2; conferido de novo em 17/12/2026 07:40 (BRT). Mesmo termo das entregas hand-grip-3d-v1/v2.",
+  "urls": [
+   "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=hand%20grip%20com%20contador"
+  ]
+ },
+ "caption": "Eu sei que você tem vergonha de pedir ajuda pro pote… 💪 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #academia",
+ "cartCta": "HAND GRIP AQUI",
+ "spokenCta": "toca em hand grip aqui embaixo",
+ "commentQuestion": "E me conta: no dia um, você começa com quanto?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.729,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.1, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format2dLego": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format2dLego": "2D v2 infográfico (pedido do Arthur 17/12): só peças validadas da library (split-vs, day-timeline, hero-scene, xray-mechanism, gauge-meter, compare-items, product-scale, cta-pedestal + captions), render HyperFrames no box.",
+  "hookHowItWorks2s": "Gancho de ferida em 2ª pessoa nas primeiras palavras ('Eu sei que você tem vergonha de pedir pra alguém abrir o pote.') sobre a tela dividida DIA 01 x DIA 100 da referência; sem 'como funciona'.",
+  "crossSectionMechanism": "Raio-X do antebraço (fibras, tendões, dedos acendendo) em s06–s09 e s18–s19, e da barra com as mãos em s15–s16.",
+  "satisfyingResult": "s13: a tampa do pote salta (ABRE DE PRIMEIRA); s12 sacolas sobem leves; s14/s17 pose de força.",
+  "mythBusting": "A referência não tem mito explícito; mapeado o mito da própria história: 'parece brincadeira' no dia 1 (s04), desmentido no 15º aperto com o antebraço no limite (s06–s07).",
+  "wrongWayCompared": "s06–s07: forçar até queimar no 15º aperto (dedos perdem a força) x s08–s10 a progressão diária com carga regulável; tela dividida DIA 01 x DIA 100 no gancho.",
+  "realProductCutoutLate": "Foto oficial recortada do anúncio (assets/cutout/handgrip_cut.png) entra em s20, ~74% do vídeo, com régua de carga e selos.",
+  "socialProof": "Sem número de vendas confirmado hoje: socialProofUnavailable=true, nenhum '+X vendidos' na tela (research.json › soldCountNote).",
+  "commentQuestion": "Pergunta final na fala e na tela: 'E me conta: no dia um, você começa com quanto?'",
+  "visualChangeEvery3s": "23 shots em ~57 s + animações internas (contadores, brilhos, etiquetas, ponteiro, régua) a cada ~1 s.",
+  "noAiImageVideo": "Tudo vetorial feito à mão na library + foto oficial do produto; nenhuma imagem ou vídeo gerado por IA.",
+  "sfxLayerStandard": "SFX v3 a partir dos eventos declarados pelas peças + motion-scan; audio-qa no master e no web.",
+  "cartCtaFormat": "Botão 'HAND GRIP AQUI' no pedestal + seta amarela até o carrinho no canto inferior esquerdo; fala 'Toca em hand grip aqui embaixo'.",
+  "maxFiveHashtags": "5 hashtags conferidas em 17/12/2026 com tools/check-hashtags.py (todas acima de 360 mil posts).",
+  "coverDeliverable": "Capa do quadro da tela dividida DIA 01 x DIA 100 (s02).",
+  "relatableCharacter": "Personagem chapado de camiseta verde em todas as fases (preocupado no dia 1, confiante no dia 100), igual à referência."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Eu sei que você tem vergonha de pedir pra alguém abrir o pote. Então olha o que acontece se você apertar um hand grip todo dia, por cem dias. No dia um, parece brincadeira: cinco apertos e você acha leve. Mas no décimo quinto, o antebraço queima e os dedos perdem a força. No dia quinze, a mão fraca some. Dedos e punho acordam: você fecha a série vendo TV ou PC. No dia trinta, aparece no dia a dia: sacola pesada não cansa, a tampa emperrada abre de primeira, e a pegada fica mais firme. No dia sessenta, quem treina sente: a barra não escorrega na última série, e o antebraço chama atenção na manga curta. E no dia cem, cinco minutinhos por dia viraram uma pegada de aço. Esse hand grip com contador acompanha essa evolução: mola de aço, regulagem pra subir a carga toda semana, cabo com textura e contador pra marcar cada repetição. Toca em hand grip aqui embaixo. E me conta: no dia um, você começa com quanto?",
+ "research": {
+  "whyProduct": "Recriação pedida pelo Arthur (17/12/2026, [t159u]) da referência @achadinhostikkot 7717913526580317460 (~3,6 mi views): hand grip em motion 2D infográfico. Usamos o hand grip com contador que já está no nosso catálogo (hand-grip-3d-v1/v2), com regulagem de carga e contador no cabo, igual ao produto da referência.",
+  "priceRange": "R$ 23,80 (Shopee FuturoFit, 02/12/2026, treino.net.br) — referência, não exibida no vídeo",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://vt.tiktok.com/ZSGHyBnoP/",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "compare-items",
+   "cta-pedestal",
+   "day-timeline",
+   "gauge-meter",
+   "hero-scene",
+   "product-scale",
+   "split-vs",
+   "xray-mechanism"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3080720,
+  "#handgrip": 369682,
+  "#treinoemcasa": 1140486,
+  "#musculacao": 1084248,
+  "#academia": 11207803
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 30% a 64% dos espectadores no primeiro segundo.\n- Aos 2 s, 8 de 9 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `papa-bolinhas-3d-v2` — 70% ainda assistem em 1 s, 54% em 2 s, média 9,3 s. Legenda que foi ao ar: \"Agora eu sei por que a blusa faz bolinha 🤯\".\n- Primeira cena desse vídeo: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'.\n- O segundo melhor é `extratora-wap-3d-v1` (69% em 1 s). Legenda: \"Eu não fazia ideia do que sai de dentro do sofá 😳\". Primeira cena: s01: gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'\n- Piores ganchos: `skincare-vitc-3d-v1` (36% em 1 s, média 1,7 s); no mesmo patamar: `projetor-hy320-3d-v1` (36% em 1 s, média 2,6 s). Legenda: \"Pele oleosa e cheia de manchinha? Olha o que esse kit faz por dentro 🍊\".\n- Primeira cena de `projetor-hy320-3d-v1`: s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding.\n- Regra 1 — primeiro frame. Close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá: cerca de 70% em 1 s). Proibido abrir no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto (esses abriram em 36%).\n- Regra 2 — a frase dos 2 primeiros segundos nomeia essa coisa, no meio da cena. Servem de modelo \"Agora eu sei por que a blusa faz bolinha 🤯\" e o segundo melhor acima. Não servem \"Pele oleosa e cheia de manchinha? Olha o que esse kit faz por dentro 🍊\" nem a pergunta genérica de pele + kit.\n- Regra 3 — o segundo 2 continua no mesmo close. `papa-bolinhas-3d-v2` ainda tem 54% aos 2 s; `skincare-vitc-3d-v1` cai para 19%.\n- O frame 1 sozinho não segura: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s. Não corte para oferta, explicação genérica ou personagem nesse segundo.\n- Regra 4 — não abrir falando nem escrevendo \"Como funciona...?\", \"Você sabe...?\" ou \"Você sabia...?\". Os dois melhores ainda tinham \"como funciona\" escrito na cena e seguraram pelo close do objeto; o próximo vídeo junta as duas coisas: close do objeto + paradoxo, sem anunciar o formato.\n- Regra 5 — o personagem entra depois do gancho (por volta de 3 s). `skincare-vitc-3d-v1` está em 9% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

@@ -1,0 +1,15 @@
+.st-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(140,190,255,.11) 2px,transparent 2px),linear-gradient(90deg,rgba(140,190,255,.11) 2px,transparent 2px);background-size:80px 80px}
+.st-rays{position:absolute;left:-760px;top:-560px;width:2600px;height:2600px;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.10) 0deg 6deg,rgba(255,255,255,0) 6deg 15deg);-webkit-mask-image:radial-gradient(circle,#000 6%,rgba(0,0,0,.85) 30%,rgba(0,0,0,0) 60%);mask-image:radial-gradient(circle,#000 6%,rgba(0,0,0,.85) 30%,rgba(0,0,0,0) 60%)}
+.st-brk{position:absolute;left:70px;top:340px;width:940px;height:940px}
+.st-brk i{position:absolute;width:80px;height:80px;border:0 solid rgba(130,200,255,.6)}
+.st-brk .a{left:0;top:0;border-left-width:6px;border-top-width:6px;border-top-left-radius:14px}
+.st-brk .b{right:0;top:0;border-right-width:6px;border-top-width:6px;border-top-right-radius:14px}
+.st-brk .c{left:0;bottom:0;border-left-width:6px;border-bottom-width:6px;border-bottom-left-radius:14px}
+.st-brk .d{right:0;bottom:0;border-right-width:6px;border-bottom-width:6px;border-bottom-right-radius:14px}
+.st-spk{position:absolute;inset:0}
+.st-spk svg{position:absolute;overflow:visible}
+.st-hdr{position:absolute;left:0;right:0;top:168px;display:flex;flex-direction:column;align-items:center;gap:14px;z-index:20}
+.st-ch{font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:46px;line-height:1.1;color:#fff;padding:6px 34px 10px;border-radius:999px;border:4px solid rgba(255,255,255,.92);box-shadow:0 8px 0 rgba(0,0,0,.32);letter-spacing:.5px;white-space:nowrap}
+.st-sub{font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:38px;line-height:1.1;color:#1d2446;padding:4px 28px 8px;border-radius:999px;box-shadow:0 7px 0 rgba(0,0,0,.3);white-space:nowrap}
+.st-tag{position:absolute;font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:40px;line-height:1.1;color:#fff;padding:4px 24px 8px;border-radius:16px;box-shadow:0 7px 0 rgba(0,0,0,.32);white-space:nowrap;border:3px solid rgba(255,255,255,.85)}
+.st-glow{position:absolute;border-radius:50%;mix-blend-mode:screen;pointer-events:none}
