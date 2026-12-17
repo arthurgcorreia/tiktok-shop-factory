@@ -1,0 +1,130 @@
+{
+ "slug": "escova-ions-3d-v1",
+ "createdAt": "2026-12-16",
+ "format": "3d-explainer",
+ "productName": "GOKOCO Escova Modeladora de Íons Negativos 38 mm",
+ "productId": "1734909824886146496",
+ "searchTerm": "escova modeladora gokoco",
+ "searchTermEvidence": {
+  "verified": true,
+  "method": "endpoint público de sugestões de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) em 16/12/2026 17:20 BRT",
+  "notes": "Digitando 'escova modeladora' o TikTok sugere 'escova modeladora gokoco' (3ª sugestão); também aparece para 'escova modeladora de ions'.",
+  "urls": [
+   "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=escova%20modeladora"
+  ]
+ },
+ "caption": "Quanto mais você escova, mais o cabelo arrepia 🦁 #tiktokshopbrasil #escovamodeladora #frizz #dicasdecabelo #cabelo",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3077050,
+  "#escovamodeladora": 79625,
+  "#frizz": 184392,
+  "#dicasdecabelo": 200381,
+  "#cabelo": 4788226
+ },
+ "hashtagStats": {
+  "method": "tools/check-hashtags.py (TikTok challenge/detail, stats.videoCount), 16/12/2026 ~21:10 BRT: PASSOU",
+  "checkedNotUsed": {
+   "cabelos": 1463022,
+   "cachos": 1882894,
+   "cabelolongo": 138872,
+   "gokoco": 175034,
+   "cabeloliso": 360089,
+   "modeladordecachos": 96038,
+   "ondas": 256652,
+   "babyliss": 268063
+  },
+  "rejected": {
+   "escovatermica": 2719,
+   "cabelobonito": 35899
+  }
+ },
+ "cartCta": "ESCOVA MODELADORA AQUI",
+ "spokenCta": "toca em escova modeladora aqui embaixo",
+ "commentQuestion": "E o seu cabelo, arma em quantos minutos?",
+ "socialProofText": "+25 mil vendidas",
+ "socialProofSource": "TokConnect 'TikTok Shop Best Sellers Brazil' (https://tokconnect.com/trends/products/best-sellers-brazil/, atualizado 15/12/2026, CSV BR.csv): #3 'GOKOCO Escova Modeladora de Íons Negativos 38 mm', 25.833 unidades estimadas em 30 dias até 13/12/2026 (R$ 3,87 mi, +25,6%, 2.874 criadores). Arredondado para baixo: +25 mil.",
+ "productRevealPct": 0.764,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg",
+  "appAssets": {
+   "video": "/workspace/tts-app-assets/escova-ions-3d-v1.mp4",
+   "cover": "/workspace/tts-app-assets/escova-ions-3d-v1-cover.jpg"
+  }
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "settings": "audio tags [curious]/[excited]/[short pause], pontuação para ritmo, números por extenso; silêncios >0,21 s comprimidos, atempo 1.14, loudnorm -16 (67,6 s -> 56,35 s); ElevenLabs flow oWg0ub3YLAjXlSPwbZMM sessão R8R77qukbjq4x2t13Fc9 (497 créditos)"
+ },
+ "character": {
+  "who": "Bia, moça de massinha 3D (lib/blender/character3d.py + cabelo castanho comprido), blusa rosa e calça azul",
+  "pain": "penteia o cabelo no espelho e em segundos ele arma numa juba de leão com faíscas (3,3–10,5 s)",
+  "appears": "3,3–10,5 s (penteia, juba de leão, faíscas), 31,6–34,1 s (no meio: gira o dial da temperatura até o máximo, no mito), 37,9–44,3 s (jeito errado de cabelo molhado + dica de cabelo seco), 49,7–52,5 s (resolvida: cabelo liso brilhante ao lado das caixinhas vendidas), 54,5–58 s (CTA acenando ao lado do produto)",
+  "tieToProduct": "a juba do começo vira cabelo liso e brilhante no fim; a pergunta final volta para a dor (arma em quantos minutos?)"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "relatableCharacter": true,
+  "noAiGeneration": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": "Gancho paradoxo sem 'como funciona': macro estranho de um fio de cabelo gigante com as escamas levantando como pinha enquanto uma escova gigante raspa e solta faíscas; fala 'Quanto mais você escova, mais o cabelo arrepia' e título 'mais escova = mais frizz?' entram no meio da cena (0,25 s). Personagem Bia mostra a dor até 6,4 s (juba de leão), volta no meio (31,6 s, gira o dial no mito) e resolvida no fim (49,7 s e CTA). Corte transversal da escova térmica (metade da frente abre: resistência, cerâmica e emissor de íons); mecanismo no fio (escamas abrem, cargas +, fios se empurram, íons anulam, escamas fecham e refletem luz); mito 'mais quente = mais liso' derrubado (água do fio ferve e quebra); jeito errado (molhado + máximo + puxando); dica; produto real (recorte da foto oficial) aos 44,3 s (76,4%), +25 mil vendidas com fonte, seta no canto inferior esquerdo livre. Correções da retenção (analytics/LEARNINGS.md): o gancho é o close de um objeto que a pessoa já tem (o próprio fio de cabelo) e não lente abstrata nem pergunta genérica.",
+ "sfxProfile": "padrao-v3",
+ "script": "Quanto mais você escova... mais o cabelo arrepia. Você penteia, sai de casa... e em cinco minutos tá parecendo um leão. Calma: não é o seu cabelo. É eletricidade. Cada fio é coberto de escaminhas, tipo telhado. A escova comum esfrega, as escamas levantam e o fio fica carregado. Carga igual se empurra... e os fios fogem um do outro. Isso é o frizz. Agora olha por dentro dessa escova: o tambor de cerâmica esquenta por igual e solta íons negativos. Eles anulam a carga, as escamas fecham... e o fio volta a refletir a luz. Mito: quanto mais quente, mais liso? Não! No máximo, a água do fio ferve, e ele quebra. Jeito errado: cabelo molhado, temperatura no talo, puxando com força. Dica: cabelo seco, mecha fina, gira e segura cinco segundos. Essa é a escova modeladora de íons negativos da Gokoco. Vendeu mais de vinte e cinco mil só no último mês. Toca em escova modeladora aqui embaixo. E o seu? Arma em quantos?",
+ "reference": {
+  "url": "deliveries/corda-pular-3d-v1 (base interna)",
+  "basedOn": "corda-pular-3d-v1, fila q_mxobwe11_9qgegj, ~15 mil views",
+  "whatWorks": "macro estranho do mecanismo no gancho, personagem com a dor até 6 s, corte do mecanismo, mito + jeito errado, produto real em ~74%, prova social, CTA com seta e pergunta"
+ },
+ "research": {
+  "whyProduct": "#3 em faturamento no TikTok Shop BR em 30 dias (TokConnect, 15/12/2026), +25,6% de crescimento, 2.874 criadores vendendo",
+  "sources": "research/sources.txt"
+ },
+ "sfxPlan": "audio/out/plan.json",
+ "durationS": 58,
+ "render": {
+  "engine": "Blender 4.5.17 LTS, Cycles, 6 amostras + OpenImageDenoise, 720x1280, 30 fps, 1740 frames; upscale lanczos+unsharp para 1080x1920 na composição",
+  "backend": "RunPod RTX A5000 SECURE (US$ 0,27/h) em paralelo com Blender CPU no box do Grok Bot",
+  "split": "pod renderizou do começo (s01→s09, 818 frames baixados); box (8 vCPU) renderizou de trás para frente s18→s05 a partir de 19:08 e terminou s09",
+  "frames": "1740/1740, todos 720x1280",
+  "timing": "pod criado 18:33:36 e terminado 19:54:09 BRT (~80,5 min ligado); box 19:08:14–20:02:40 BRT; último frame 20:02:40 BRT",
+  "cost": "RunPod: saldo US$ 1,85 (18:33) -> US$ 1,47 (fim), ≈ US$ 0,38 no total incluindo pods anteriores que falharam (RTX 3090 sem instância, A4500 sem SSH). Pod taxa x tempo ≈ 1,34 h x 0,27 ≈ US$ 0,36",
+  "podsAfter": "pods: [] (pod rgq1m105odby4s terminado às 19:54:09 BRT)",
+  "finalBalanceUsd": 1.47
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "music": "sem música (padrão 3D: voz + SFX)",
+  "finalLufs": -14.1,
+  "truePeakDbtp": -1.6,
+  "sfx": "tools/sfx-place.py padrao-v3 (audio/sfx_timeline.json + audio/motion-events.json), plano em audio/out/plan.json",
+  "audioQa": {
+   "master": "PASSOU — 0 falha(s), 9 aviso(s)",
+   "web": "PASSOU — 0 falha(s), 9 aviso(s)"
+  },
+  "fixes": "desfoque temporal 1-2-3-2-1 (motion blur) em compose.py nos trechos de faíscas piscando (s03, 9,4–10,5 s) e escova varrendo (s05, 13,3–14,7 s), que o motion-scan lia como cortes falsos; swoop de 22,6 s trocado por slide-swipe-whoosh-ov9 (mascarado pelo whoosh de zoom no mesmo frame); pops duplicados removidos (33,1 s e 34,2 s) para densidade; ajustes de nível/tempo em audio/sfx_adjust.json"
+ }
+}
