@@ -6,11 +6,11 @@
    "roles": [
     "hook"
    ],
-   "hash": "03847ac97ab53e34",
+   "hash": "c58a9414d3e9ef6f",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.2,
+    "renderSeconds": 6.1,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -46,7 +46,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:27:00-0300"
+   "validatedAt": "2026-12-18T14:16:51-0300"
   },
   "character": {
    "version": 1,
@@ -56,24 +56,24 @@
     "problem",
     "result"
    ],
-   "hash": "c2358997180c77f7",
+   "hash": "ae6ad6c5df9e69c4",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.3,
+    "renderSeconds": 6.6,
     "probe": "1080,1920,30/1",
     "duration": 4.0,
     "std": [
-     0.248,
      0.247,
-     0.247
+     0.246,
+     0.246
     ],
     "saturation": [
-     0.561,
-     0.559,
-     0.559
+     0.558,
+     0.557,
+     0.556
     ],
-    "motion": 0.0092,
+    "motion": 0.0112,
     "sfxEvents": [
      {
       "t": 0.35,
@@ -92,11 +92,11 @@
      }
     ],
     "motionScan": {
-     "events": 1,
+     "events": 2,
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:26:03-0300"
+   "validatedAt": "2026-12-18T14:15:52-0300"
   },
   "captions": {
    "version": 1,
@@ -104,11 +104,11 @@
    "roles": [
     "captions"
    ],
-   "hash": "6901c0153ed6814f",
+   "hash": "2124e9ede330118b",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.2,
+    "renderSeconds": 6.4,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -134,7 +134,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:25:44-0300"
+   "validatedAt": "2026-12-18T14:15:32-0300"
   },
   "cart-cta": {
    "version": 1,
@@ -142,24 +142,24 @@
    "roles": [
     "cta"
    ],
-   "hash": "d7d60e0b2c208e1d",
+   "hash": "91a38da48a565691",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.9,
+    "renderSeconds": 7.2,
     "probe": "1080,1920,30/1",
     "duration": 4.0,
     "std": [
-     0.205,
-     0.208,
-     0.212
+     0.204,
+     0.207,
+     0.211
     ],
     "saturation": [
-     0.495,
-     0.495,
-     0.484
+     0.494,
+     0.494,
+     0.483
     ],
-    "motion": 0.0153,
+    "motion": 0.0154,
     "sfxEvents": [
      {
       "t": 0.95,
@@ -177,7 +177,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:25:54-0300"
+   "validatedAt": "2026-12-18T14:15:42-0300"
   },
   "mechanism-cutaway": {
    "version": 1,
@@ -186,11 +186,11 @@
     "mechanism",
     "satisfying"
    ],
-   "hash": "7c9b9527e43d0fcd",
+   "hash": "3412f6c457f6d9a8",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.5,
+    "renderSeconds": 7.0,
     "probe": "1080,1920,30/1",
     "duration": 3.2,
     "std": [
@@ -231,7 +231,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:27:09-0300"
+   "validatedAt": "2026-12-18T14:17:00-0300"
   },
   "myth-wrong": {
    "version": 1,
@@ -242,11 +242,11 @@
     "tip",
     "howto"
    ],
-   "hash": "9c2d39e930121646",
+   "hash": "6c1d8b37299ea0ce",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 5.9,
+    "renderSeconds": 6.8,
     "probe": "1080,1920,30/1",
     "duration": 3.2,
     "std": [
@@ -284,7 +284,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:27:17-0300"
+   "validatedAt": "2026-12-18T14:17:10-0300"
   },
   "product-reveal": {
    "version": 1,
@@ -293,11 +293,11 @@
     "product",
     "proof"
    ],
-   "hash": "446fee8439f3e9c2",
+   "hash": "a5fd803851251657",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.3,
+    "renderSeconds": 6.9,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
@@ -323,7 +323,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:27:26-0300"
+   "validatedAt": "2026-12-18T14:17:20-0300"
   },
   "transition-swipe": {
    "version": 1,
@@ -331,11 +331,11 @@
    "roles": [
     "transition"
    ],
-   "hash": "b9f15f9211c633fb",
+   "hash": "a446dc7f628ad023",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.1,
+    "renderSeconds": 6.4,
     "probe": "1080,1920,30/1",
     "duration": 1.8,
     "std": [
@@ -366,7 +366,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:27:56-0300"
+   "validatedAt": "2026-12-18T14:17:53-0300"
   },
   "split-vs": {
    "version": 1,
@@ -376,24 +376,24 @@
     "comparison",
     "result"
    ],
-   "hash": "e12aa1d7d53621f4",
+   "hash": "f9527d946d7b6096",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.3,
+    "renderSeconds": 7.4,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
-     0.22,
-     0.22,
-     0.22
+     0.217,
+     0.217,
+     0.217
     ],
     "saturation": [
-     0.699,
-     0.699,
-     0.698
+     0.697,
+     0.697,
+     0.696
     ],
-    "motion": 0.0057,
+    "motion": 0.0063,
     "sfxEvents": [
      {
       "t": 0.35,
@@ -420,7 +420,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:27:48-0300"
+   "validatedAt": "2026-12-18T14:17:44-0300"
   },
   "xray-mechanism": {
    "version": 1,
@@ -430,24 +430,24 @@
     "problem",
     "result"
    ],
-   "hash": "9c5ce33ab076ef3d",
+   "hash": "71be5cd445cac602",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.4,
+    "renderSeconds": 7.0,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
-     0.145,
-     0.156,
-     0.169
+     0.155,
+     0.169,
+     0.185
     ],
     "saturation": [
-     0.707,
-     0.697,
-     0.696
+     0.704,
+     0.694,
+     0.693
     ],
-    "motion": 0.0195,
+    "motion": 0.0223,
     "sfxEvents": [
      {
       "t": 0.5,
@@ -475,7 +475,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:28:05-0300"
+   "validatedAt": "2026-12-18T14:18:03-0300"
   },
   "gauge-meter": {
    "version": 1,
@@ -484,7 +484,7 @@
     "result",
     "proof"
    ],
-   "hash": "34390dfd810b12cc",
+   "hash": "35e1acafcfc28384",
    "passed": true,
    "errors": [],
    "checks": {
@@ -492,14 +492,14 @@
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
-     0.131,
-     0.157,
-     0.157
+     0.141,
+     0.165,
+     0.165
     ],
     "saturation": [
-     0.723,
-     0.723,
-     0.723
+     0.72,
+     0.72,
+     0.721
     ],
     "motion": 0.0219,
     "sfxEvents": [
@@ -515,11 +515,11 @@
      }
     ],
     "motionScan": {
-     "events": 0,
+     "events": 1,
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:26:42-0300"
+   "validatedAt": "2026-12-18T14:16:31-0300"
   },
   "compare-items": {
    "version": 1,
@@ -529,7 +529,7 @@
     "result",
     "problem"
    ],
-   "hash": "3a959db92c9db292",
+   "hash": "386c7f52e35c07bd",
    "passed": true,
    "errors": [],
    "checks": {
@@ -537,16 +537,16 @@
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
-     0.178,
-     0.184,
-     0.185
+     0.181,
+     0.187,
+     0.188
     ],
     "saturation": [
-     0.768,
-     0.763,
-     0.763
+     0.765,
+     0.76,
+     0.76
     ],
-    "motion": 0.0433,
+    "motion": 0.043,
     "sfxEvents": [
      {
       "t": 0.15,
@@ -574,7 +574,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:26:13-0300"
+   "validatedAt": "2026-12-18T14:16:01-0300"
   },
   "hero-scene": {
    "version": 1,
@@ -584,24 +584,24 @@
     "problem",
     "result"
    ],
-   "hash": "1b25c603fb00ccf9",
+   "hash": "f6d8fa1e8bff6cb7",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.7,
+    "renderSeconds": 7.5,
     "probe": "1080,1920,30/1",
     "duration": 3.0,
     "std": [
-     0.199,
-     0.205,
-     0.206
+     0.201,
+     0.207,
+     0.208
     ],
     "saturation": [
-     0.718,
-     0.711,
-     0.711
+     0.713,
+     0.706,
+     0.707
     ],
-    "motion": 0.0248,
+    "motion": 0.0247,
     "sfxEvents": [
      {
       "t": 0.4,
@@ -631,7 +631,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:26:51-0300"
+   "validatedAt": "2026-12-18T14:16:42-0300"
   },
   "product-scale": {
    "version": 1,
@@ -640,24 +640,24 @@
     "product",
     "proof"
    ],
-   "hash": "ebd01a6bf70de719",
+   "hash": "81950cdbb6c8eea3",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 10.1,
+    "renderSeconds": 11.2,
     "probe": "1080,1920,30/1",
     "duration": 3.5,
     "std": [
-     0.137,
-     0.141,
-     0.145
+     0.144,
+     0.148,
+     0.151
     ],
     "saturation": [
-     0.654,
-     0.649,
-     0.646
+     0.65,
+     0.646,
+     0.642
     ],
-    "motion": 0.0171,
+    "motion": 0.0174,
     "sfxEvents": [
      {
       "t": 0.6,
@@ -682,7 +682,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:27:39-0300"
+   "validatedAt": "2026-12-18T14:17:34-0300"
   },
   "cta-pedestal": {
    "version": 1,
@@ -690,24 +690,24 @@
    "roles": [
     "cta"
    ],
-   "hash": "23d43bfa14b6bc55",
+   "hash": "49d38da82d5f6e87",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 8.1,
+    "renderSeconds": 8.6,
     "probe": "1080,1920,30/1",
     "duration": 4.0,
     "std": [
-     0.311,
+     0.31,
      0.311,
      0.311
     ],
     "saturation": [
-     0.709,
-     0.707,
-     0.696
+     0.704,
+     0.702,
+     0.691
     ],
-    "motion": 0.0197,
+    "motion": 0.0196,
     "sfxEvents": [
      {
       "t": 0.3,
@@ -735,7 +735,7 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:26:24-0300"
+   "validatedAt": "2026-12-18T14:16:13-0300"
   },
   "day-timeline": {
    "version": 1,
@@ -745,22 +745,22 @@
     "hook",
     "transition"
    ],
-   "hash": "5bf268c1cd0b73e8",
+   "hash": "82d8b71285d42751",
    "passed": true,
    "errors": [],
    "checks": {
-    "renderSeconds": 6.2,
+    "renderSeconds": 6.7,
     "probe": "1080,1920,30/1",
     "duration": 2.5,
     "std": [
-     0.143,
-     0.144,
-     0.146
+     0.149,
+     0.15,
+     0.152
     ],
     "saturation": [
-     0.718,
-     0.721,
-     0.723
+     0.717,
+     0.719,
+     0.722
     ],
     "motion": 0.0079,
     "sfxEvents": [
@@ -777,8 +777,8 @@
      "uncovered": []
     }
    },
-   "validatedAt": "2026-12-17T08:26:33-0300"
+   "validatedAt": "2026-12-18T14:16:22-0300"
   }
  },
- "updatedAt": "2026-12-17T08:28:05-0300"
+ "updatedAt": "2026-12-18T14:18:03-0300"
 }

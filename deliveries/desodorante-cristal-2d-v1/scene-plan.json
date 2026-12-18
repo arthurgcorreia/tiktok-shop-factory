@@ -1,0 +1,193 @@
+{
+  "fps": 30,
+  "duration": 51.21,
+  "productRevealT": 39.32,
+  "productRevealPct": 0.768,
+  "cuts": [
+    1.98,
+    3.8,
+    5.88,
+    8.42,
+    10.58,
+    12.2,
+    14.44,
+    15.98,
+    17.8,
+    19.38,
+    21.46,
+    24.56,
+    26.08,
+    28.12,
+    30.04,
+    31.58,
+    34.5,
+    37.3,
+    39.12,
+    41.5,
+    43.78,
+    46.06
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 1.98,
+      "kind": "hook",
+      "desc": "Gancho retenção (Regra 1-5): close macro estranho 100x da axila na camisa com bactérias e odor antes do personagem"
+    },
+    {
+      "id": "s02",
+      "start": 1.98,
+      "end": 3.8,
+      "kind": "hook",
+      "desc": "Entrada do personagem expressivo em Split VS: SPRAY COMUM (vergonha) vs PEDRA CRISTAL (sem cheiro)"
+    },
+    {
+      "id": "s03",
+      "start": 3.8,
+      "end": 5.88,
+      "kind": "hook",
+      "desc": "Personagem passando desodorante spray repetidamente, contador subindo"
+    },
+    {
+      "id": "s04",
+      "start": 5.88,
+      "end": 8.42,
+      "kind": "problem",
+      "desc": "Axila fedendo por um erro diário, barra de odor subindo em vermelho"
+    },
+    {
+      "id": "s05",
+      "start": 8.42,
+      "end": 10.58,
+      "kind": "myth",
+      "desc": "Raio-X da pele com gotas limpas: derrubando o mito de que o suor fede"
+    },
+    {
+      "id": "s06",
+      "start": 10.58,
+      "end": 12.2,
+      "kind": "mechanism",
+      "desc": "Continuação raio-X da pele: suor limpo, sem odor"
+    },
+    {
+      "id": "s07",
+      "start": 12.2,
+      "end": 14.44,
+      "kind": "mechanism",
+      "desc": "Raio-X da pele com colônias de bactérias e nuvens verdes de odor"
+    },
+    {
+      "id": "s08",
+      "start": 14.44,
+      "end": 15.98,
+      "kind": "wrong",
+      "desc": "Jeito errado em vermelho: spray perfumado jogado por cima das bactérias"
+    },
+    {
+      "id": "s09",
+      "start": 15.98,
+      "end": 17.8,
+      "kind": "wrong",
+      "desc": "Continuação jeito errado: perfume + bactéria só mistura tudo na camisa"
+    },
+    {
+      "id": "s10",
+      "start": 17.8,
+      "end": 19.38,
+      "kind": "mechanism",
+      "desc": "Personagem confiante erguendo a pedra de cristal mineral na mão"
+    },
+    {
+      "id": "s11",
+      "start": 19.38,
+      "end": 21.46,
+      "kind": "mechanism",
+      "desc": "Continuação personagem com brilho ciano: alúmen de potássio"
+    },
+    {
+      "id": "s12",
+      "start": 21.46,
+      "end": 24.56,
+      "kind": "mechanism",
+      "desc": "Raio-X da pele: cristal mineral criando camada invisível contra bactérias"
+    },
+    {
+      "id": "s13",
+      "start": 24.56,
+      "end": 26.08,
+      "kind": "mechanism",
+      "desc": "Continuação raio-X: poros livres respirando e barra verde subindo"
+    },
+    {
+      "id": "s14",
+      "start": 26.08,
+      "end": 28.12,
+      "kind": "satisfying",
+      "desc": "Compare items: 1. Molha na torneira, 2. Passa cristal, 3. Protege"
+    },
+    {
+      "id": "s15",
+      "start": 28.12,
+      "end": 30.04,
+      "kind": "satisfying",
+      "desc": "Continuação compare items: passa na axila limpa e pronto"
+    },
+    {
+      "id": "s16",
+      "start": 30.04,
+      "end": 31.58,
+      "kind": "satisfying",
+      "desc": "Personagem confiante ao lado da camisa branca impecável sem manchas"
+    },
+    {
+      "id": "s17",
+      "start": 31.58,
+      "end": 34.5,
+      "kind": "satisfying",
+      "desc": "Day timeline: DIA 1 -> DIA 4 -> DIA 7 -> DIA 14 adaptação do corpo"
+    },
+    {
+      "id": "s18",
+      "start": 34.5,
+      "end": 37.3,
+      "kind": "satisfying",
+      "desc": "Gauge meter: proteção subindo de FRACA para FORTE no treino de perna"
+    },
+    {
+      "id": "s19",
+      "start": 37.3,
+      "end": 39.12,
+      "kind": "satisfying",
+      "desc": "Personagem orgulhoso com cristal na mão, ampulheta de meses e mochila"
+    },
+    {
+      "id": "s20",
+      "start": 39.12,
+      "end": 41.5,
+      "kind": "product",
+      "desc": "Reveal do produto REAL recortado Hi Cool 60g + régua 1-12 MÊS + 100% NATURAL"
+    },
+    {
+      "id": "s21",
+      "start": 41.5,
+      "end": 43.78,
+      "kind": "product",
+      "desc": "Continuação produto real recortado com selos 100% NATURAL, VEGANO, SEM PERFUME"
+    },
+    {
+      "id": "s22",
+      "start": 43.78,
+      "end": 46.06,
+      "kind": "product",
+      "desc": "Continuação produto real recortado: chega de esconder o braço"
+    },
+    {
+      "id": "s23",
+      "start": 46.06,
+      "end": 51.21,
+      "kind": "cta",
+      "desc": "CTA pedestal contínuo: produto no pedestal + CRISTAL AQUI + seta + pergunta"
+    }
+  ]
+}

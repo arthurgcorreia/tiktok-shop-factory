@@ -1,40 +1,134 @@
 <svg id="PFX" viewBox="0 0 600 820" width="600" height="820" style="overflow:visible">
  <defs>
-  <radialGradient id="PFX-gskin" cx="38%" cy="30%" r="75%"><stop id="PFX-s1" offset="0%" stop-color="#ffd9bd"/><stop id="PFX-s2" offset="100%" stop-color="#e9a77f"/></radialGradient>
-  <linearGradient id="PFX-gshirt" x1="0" y1="0" x2="0" y2="1"><stop id="PFX-t1" offset="0%" stop-color="#ff8a4c"/><stop id="PFX-t2" offset="100%" stop-color="#d9622b"/></linearGradient>
+  <radialGradient id="PFX-gskin" cx="35%" cy="28%" r="72%">
+    <stop id="PFX-s1" offset="0%" stop-color="#ffe2c8"/>
+        <stop id="PFX-s2" offset="100%" stop-color="#d98c62"/>
+  </radialGradient>
+  <linearGradient id="PFX-gshirt" x1="0.15" y1="0" x2="0.85" y2="1">
+    <stop id="PFX-t1" offset="0%" stop-color="#ff9559"/>
+        <stop id="PFX-t2" offset="100%" stop-color="#b84819"/>
+  </linearGradient>
+  <linearGradient id="PFX-gshort" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2a3561"/>
+    <stop offset="100%" stop-color="#141a36"/>
+  </linearGradient>
+  <linearGradient id="PFX-ghair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#5e3a28"/>
+    <stop offset="100%" stop-color="#2b170e"/>
+  </linearGradient>
+  <radialGradient id="PFX-gblush" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ff6b78" stop-opacity="0.62"/>
+    <stop offset="100%" stop-color="#ff6b78" stop-opacity="0"/>
+  </radialGradient>
  </defs>
- <ellipse cx="300" cy="808" rx="210" ry="22" fill="rgba(0,0,0,.20)"/>
- <g id="PFX-legs" style="display:none"><rect x="186" y="880" width="80" height="140" rx="30" class="PFX-skinf"/><rect x="334" y="880" width="80" height="140" rx="30" class="PFX-skinf"/>
-  <rect x="182" y="990" width="88" height="34" rx="10" fill="#ffffff"/><rect x="330" y="990" width="88" height="34" rx="10" fill="#ffffff"/>
-  <path d="M160 1060 Q160 1016 210 1016 L262 1016 Q284 1016 284 1040 L284 1060 Z" fill="#ffffff" stroke="#1d2446" stroke-width="8"/><path d="M316 1060 L316 1040 Q316 1016 338 1016 L390 1016 Q440 1016 440 1060 Z" fill="#ffffff" stroke="#1d2446" stroke-width="8"/>
-  <path d="M120 760 L480 760 L476 900 Q476 912 462 912 L318 912 L300 850 L282 912 L138 912 Q124 912 124 900 Z" fill="#1d2446"/></g>
- <g id="PFX-armLw"><g id="PFX-armL"><rect x="62" y="478" width="92" height="250" rx="46" class="PFX-skinf"/><circle cx="108" cy="728" r="50" class="PFX-skinf"/></g></g>
- <g id="PFX-armRw"><g id="PFX-armR"><rect x="446" y="478" width="92" height="250" rx="46" class="PFX-skinf"/><circle cx="492" cy="728" r="50" class="PFX-skinf"/></g></g>
- <g id="PFX-build"><g id="PFX-body"><path d="M104 820 L104 610 Q104 470 300 470 Q496 470 496 610 L496 820 Z" fill="url(#PFX-gshirt)"/>
-  <path d="M235 474 Q300 545 365 474" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="14" stroke-linecap="round"/></g></g>
- <rect x="252" y="395" width="96" height="100" rx="34" class="PFX-skind"/>
+ <!-- Ground shadow -->
+ <ellipse cx="300" cy="810" rx="220" ry="26" fill="rgba(0,0,0,.32)"/>
+ <!-- Legs & detailed athletic sneakers (shown when full body) -->
+ <g id="PFX-legs" style="display:none">
+  <ellipse cx="300" cy="1068" rx="210" ry="24" fill="rgba(0,0,0,.34)"/>
+  <!-- Left & right calves with knee shading -->
+  <path d="M188 876 Q182 950 192 1004 L260 1004 Q268 950 264 876 Z" class="PFX-skinf"/>
+  <path d="M336 876 Q332 950 340 1004 L408 1004 Q418 950 412 876 Z" class="PFX-skinf"/>
+  <ellipse cx="226" cy="912" rx="28" ry="12" fill="rgba(0,0,0,.10)"/>
+  <ellipse cx="374" cy="912" rx="28" ry="12" fill="rgba(0,0,0,.10)"/>
+  <!-- Crew gym socks with double stripe -->
+  <rect x="184" y="982" width="82" height="40" rx="10" fill="#f8fafc" stroke="#1d2446" stroke-width="5"/>
+  <rect x="186" y="994" width="78" height="6" fill="#38bdf8"/>
+  <rect x="334" y="982" width="82" height="40" rx="10" fill="#f8fafc" stroke="#1d2446" stroke-width="5"/>
+  <rect x="336" y="994" width="78" height="6" fill="#38bdf8"/>
+  <!-- Detailed athletic sneakers -->
+  <path d="M150 1062 Q150 1014 204 1014 L264 1014 Q286 1014 286 1042 L286 1062 Z" fill="#ffffff" stroke="#1d2446" stroke-width="8"/>
+  <rect x="150" y="1048" width="136" height="16" rx="7" fill="#38bdf8" stroke="#1d2446" stroke-width="6"/>
+  <path d="M202 1024 L234 1024 M206 1034 L238 1034" stroke="#1d2446" stroke-width="5" stroke-linecap="round"/>
+  <path d="M314 1062 L314 1042 Q314 1014 336 1014 L396 1014 Q450 1014 450 1062 Z" fill="#ffffff" stroke="#1d2446" stroke-width="8"/>
+  <rect x="314" y="1048" width="136" height="16" rx="7" fill="#38bdf8" stroke="#1d2446" stroke-width="6"/>
+  <path d="M362 1024 L394 1024 M366 1034 L398 1034" stroke="#1d2446" stroke-width="5" stroke-linecap="round"/>
+  <!-- Athletic shorts with side stripe & drawstring -->
+  <path d="M118 756 L482 756 L478 902 Q478 916 462 916 L320 916 L300 848 L280 916 L138 916 Q122 916 122 902 Z" fill="url(#PFX-gshort)" stroke="#0f152e" stroke-width="6"/>
+  <path d="M134 764 L138 906" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  <path d="M466 764 L462 906" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  <path d="M286 766 Q292 802 280 818 M314 766 Q308 802 320 818" stroke="#e2e8f0" stroke-width="5" fill="none" stroke-linecap="round"/>
+ </g>
+ <!-- Sculpted athletic left arm & hand -->
+ <g id="PFX-armLw"><g id="PFX-armL">
+  <path d="M126 488 Q68 494 60 558 Q54 622 68 712 Q72 738 108 738 Q144 738 148 708 Q158 624 156 544 Q154 488 126 488 Z" class="PFX-skinf" stroke="rgba(90,40,20,.22)" stroke-width="5"/>
+  <path d="M78 538 Q74 604 82 684" stroke="rgba(255,255,255,.32)" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- Palm + thumb -->
+  <ellipse cx="108" cy="730" rx="46" ry="44" class="PFX-skinf" stroke="rgba(90,40,20,.22)" stroke-width="5"/>
+  <ellipse cx="146" cy="718" rx="18" ry="13" class="PFX-skinf" transform="rotate(-20 146 718)"/>
+ </g></g>
+ <!-- Sculpted athletic right arm & hand -->
+ <g id="PFX-armRw"><g id="PFX-armR">
+  <path d="M474 488 Q532 494 540 558 Q546 622 532 712 Q528 738 492 738 Q456 738 452 708 Q442 624 444 544 Q446 488 474 488 Z" class="PFX-skinf" stroke="rgba(90,40,20,.22)" stroke-width="5"/>
+  <path d="M518 538 Q522 604 514 684" stroke="rgba(255,255,255,.26)" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- Palm + thumb -->
+  <ellipse cx="492" cy="730" rx="46" ry="44" class="PFX-skinf" stroke="rgba(90,40,20,.22)" stroke-width="5"/>
+  <ellipse cx="454" cy="718" rx="18" ry="13" class="PFX-skinf" transform="rotate(20 454 718)"/>
+ </g></g>
+ <!-- Sculpted athletic torso & gym shirt -->
+ <g id="PFX-build"><g id="PFX-body">
+  <path d="M112 818 L106 604 Q106 472 300 472 Q494 472 494 604 L488 818 Q300 834 112 818 Z" fill="url(#PFX-gshirt)" stroke="rgba(15,23,42,.26)" stroke-width="6"/>
+  <!-- Soft chest specular & fabric folds -->
+  <ellipse cx="230" cy="590" rx="68" ry="52" fill="rgba(255,255,255,.12)"/>
+  <ellipse cx="370" cy="590" rx="68" ry="52" fill="rgba(255,255,255,.08)"/>
+  <path d="M148 742 Q220 760 280 746" stroke="rgba(0,0,0,.14)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M452 742 Q388 758 334 748" stroke="rgba(0,0,0,.12)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Crew neck collar -->
+  <path d="M226 474 Q300 554 374 474" fill="none" stroke="rgba(0,0,0,.26)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M232 474 Q300 544 368 474" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="6" stroke-linecap="round"/>
+ </g></g>
+ <!-- Neck with chin cast shadow -->
+ <rect x="252" y="392" width="96" height="106" rx="34" class="PFX-skind"/>
+ <ellipse cx="300" cy="436" rx="48" ry="20" fill="rgba(80,30,10,.22)"/>
+ <!-- Expressive 3D-shaded head -->
  <g id="PFX-head">
-  <circle cx="116" cy="268" r="40" class="PFX-skind"/><circle cx="484" cy="268" r="40" class="PFX-skind"/>
-  <ellipse cx="300" cy="250" rx="186" ry="196" fill="url(#PFX-gskin)"/>
-  <path id="PFX-hair" d="M116 250 Q100 52 300 46 Q500 52 484 250 Q452 140 300 132 Q160 140 116 250 Z" fill="#4a2c1d"/>
+  <!-- Ears with inner ear detail -->
+  <circle cx="114" cy="270" r="42" class="PFX-skind"/><path d="M104 256 Q120 270 106 286" stroke="rgba(90,40,20,.32)" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="486" cy="270" r="42" class="PFX-skind"/><path d="M496 256 Q480 270 494 286" stroke="rgba(90,40,20,.32)" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- Head base with soft rim & forehead specular -->
+  <ellipse cx="300" cy="252" rx="188" ry="198" fill="url(#PFX-gskin)" stroke="rgba(90,40,20,.18)" stroke-width="5"/>
+  <ellipse cx="250" cy="172" rx="74" ry="34" fill="rgba(255,255,255,.22)" transform="rotate(-12 250 172)"/>
+  <!-- Sculpted layered hair -->
+  <path id="PFX-hair" d="M110 250 Q94 48 300 38 Q506 48 490 250 Q462 156 382 136 Q320 120 274 148 Q220 126 162 158 Q130 186 110 250 Z" fill="url(#PFX-ghair)"/>
+  <path d="M196 86 Q296 58 394 92" stroke="rgba(255,255,255,.18)" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Cap (optional) -->
   <g id="PFX-cap"><path d="M112 206 Q110 40 300 34 Q490 40 488 206 Z" class="PFX-capf"/><ellipse cx="300" cy="204" rx="214" ry="30" class="PFX-capd"/><circle cx="300" cy="40" r="14" class="PFX-capd"/></g>
-  <ellipse cx="300" cy="312" rx="20" ry="15" class="PFX-skind"/>
-  <ellipse id="PFX-blushL" cx="186" cy="332" rx="32" ry="16" fill="#ff6f73" opacity=".38"/><ellipse id="PFX-blushR" cx="414" cy="332" rx="32" ry="16" fill="#ff6f73" opacity=".38"/>
+  <!-- Sculpted nose with highlight -->
+  <ellipse cx="300" cy="314" rx="22" ry="16" class="PFX-skind"/>
+  <ellipse cx="295" cy="309" rx="9" ry="5" fill="rgba(255,255,255,.32)"/>
+  <!-- Soft radial cheek blush -->
+  <ellipse id="PFX-blushL" cx="182" cy="332" rx="44" ry="24" fill="url(#PFX-gblush)"/>
+  <ellipse id="PFX-blushR" cx="418" cy="332" rx="44" ry="24" fill="url(#PFX-gblush)"/>
+  <!-- Expressive eyes with iris, pupil, dual speculars & upper lid -->
   <g id="PFX-eyes">
-   <g id="PFX-eyeL"><ellipse cx="228" cy="262" rx="36" ry="42" fill="#fff"/><circle id="PFX-pL" cx="234" cy="270" r="19" fill="#23202b"/><circle cx="240" cy="262" r="6" fill="#fff"/></g>
-   <g id="PFX-eyeR"><ellipse cx="372" cy="262" rx="36" ry="42" fill="#fff"/><circle id="PFX-pR" cx="378" cy="270" r="19" fill="#23202b"/><circle cx="384" cy="262" r="6" fill="#fff"/></g>
+   <g id="PFX-eyeL">
+    <ellipse cx="228" cy="262" rx="38" ry="44" fill="#ffffff" stroke="rgba(30,25,40,.18)" stroke-width="4"/>
+    <circle id="PFX-pL" cx="234" cy="270" r="22" fill="#3a2a24"/>
+    <circle cx="234" cy="270" r="13" fill="#17141f"/>
+    <circle cx="242" cy="259" r="7" fill="#ffffff"/><circle cx="226" cy="278" r="3.5" fill="rgba(255,255,255,.75)"/>
+    <path d="M192 246 Q228 214 264 246" fill="none" stroke="#3b2416" stroke-width="7" stroke-linecap="round"/>
+   </g>
+   <g id="PFX-eyeR">
+    <ellipse cx="372" cy="262" rx="38" ry="44" fill="#ffffff" stroke="rgba(30,25,40,.18)" stroke-width="4"/>
+    <circle id="PFX-pR" cx="378" cy="270" r="22" fill="#3a2a24"/>
+    <circle cx="378" cy="270" r="13" fill="#17141f"/>
+    <circle cx="386" cy="259" r="7" fill="#ffffff"/><circle cx="370" cy="278" r="3.5" fill="rgba(255,255,255,.75)"/>
+    <path d="M336 246 Q372 214 408 246" fill="none" stroke="#3b2416" stroke-width="7" stroke-linecap="round"/>
+   </g>
   </g>
   <g id="PFX-glasses" fill="none" stroke="#24232e" stroke-width="9"><circle cx="228" cy="264" r="54"/><circle cx="372" cy="264" r="54"/><path d="M282 262 Q300 250 318 262"/></g>
-  <g class="PFX-brow" data-e="neutral" stroke-width="15" stroke-linecap="round" fill="none"><path d="M188 200 Q228 186 268 198"/><path d="M332 198 Q372 186 412 200"/></g>
-  <g class="PFX-brow" data-e="worried" stroke-width="15" stroke-linecap="round" fill="none"><path d="M190 210 Q230 204 266 184"/><path d="M334 184 Q370 204 410 210"/></g>
-  <g class="PFX-brow" data-e="angry" stroke-width="16" stroke-linecap="round" fill="none"><path d="M190 186 Q230 194 270 214"/><path d="M330 214 Q370 194 410 186"/></g>
-  <g class="PFX-brow" data-e="happy" stroke-width="15" stroke-linecap="round" fill="none"><path d="M188 198 Q228 176 268 192"/><path d="M332 192 Q372 176 412 198"/></g>
-  <g class="PFX-brow" data-e="shocked" stroke-width="15" stroke-linecap="round" fill="none"><path d="M190 176 Q228 156 266 170"/><path d="M334 170 Q372 156 410 176"/></g>
+  <!-- Expressive sculpted eyebrows -->
+  <g class="PFX-brow" data-e="neutral" stroke-width="17" stroke-linecap="round" fill="none"><path d="M184 198 Q228 182 270 196"/><path d="M330 196 Q372 182 416 198"/></g>
+  <g class="PFX-brow" data-e="worried" stroke-width="17" stroke-linecap="round" fill="none"><path d="M186 212 Q230 204 268 180"/><path d="M332 180 Q370 204 414 212"/></g>
+  <g class="PFX-brow" data-e="angry" stroke-width="18" stroke-linecap="round" fill="none"><path d="M186 184 Q230 192 272 216"/><path d="M328 216 Q370 192 414 184"/></g>
+  <g class="PFX-brow" data-e="happy" stroke-width="17" stroke-linecap="round" fill="none"><path d="M184 196 Q228 172 270 190"/><path d="M330 190 Q372 172 416 196"/></g>
+  <g class="PFX-brow" data-e="shocked" stroke-width="17" stroke-linecap="round" fill="none"><path d="M186 172 Q228 150 268 168"/><path d="M332 168 Q372 150 414 172"/></g>
   <g id="PFX-mustache"><path d="M232 340 Q266 312 300 332 Q334 312 368 340 Q334 360 300 344 Q266 360 232 340 Z" class="PFX-hairf"/></g>
-  <g class="PFX-mouth" data-m="smile"><path d="M244 352 Q300 402 356 352" fill="none" stroke="#6b1f2a" stroke-width="14" stroke-linecap="round"/></g>
-  <g class="PFX-mouth" data-m="frown"><path d="M252 378 Q300 344 348 378" fill="none" stroke="#6b1f2a" stroke-width="14" stroke-linecap="round"/></g>
-  <g class="PFX-mouth" data-m="neutral"><path d="M264 362 L336 362" fill="none" stroke="#6b1f2a" stroke-width="14" stroke-linecap="round"/></g>
-  <g class="PFX-mouth" data-m="grin"><path d="M238 344 Q300 430 362 344 Z" fill="#6b1f2a"/><path d="M252 348 L348 348 L340 366 L260 366 Z" fill="#fff"/><ellipse cx="300" cy="392" rx="30" ry="12" fill="#ff7b86"/></g>
+  <!-- Expressive mouths -->
+  <g class="PFX-mouth" data-m="smile"><path d="M242 352 Q300 404 358 352" fill="none" stroke="#6b1f2a" stroke-width="15" stroke-linecap="round"/></g>
+  <g class="PFX-mouth" data-m="frown"><path d="M248 382 Q300 340 352 382" fill="none" stroke="#6b1f2a" stroke-width="15" stroke-linecap="round"/></g>
+  <g class="PFX-mouth" data-m="neutral"><path d="M262 364 L338 364" fill="none" stroke="#6b1f2a" stroke-width="15" stroke-linecap="round"/></g>
+  <g class="PFX-mouth" data-m="grin"><path d="M236 344 Q300 434 364 344 Z" fill="#6b1f2a"/><path d="M248 348 L352 348 L344 370 L256 370 Z" fill="#ffffff"/><ellipse cx="300" cy="396" rx="34" ry="14" fill="#ff7b86"/></g>
   <g class="PFX-mouth" data-m="small"><ellipse cx="300" cy="364" rx="28" ry="15" fill="#6b1f2a"/></g>
   <g class="PFX-mouth" data-m="big"><ellipse cx="300" cy="368" rx="38" ry="32" fill="#6b1f2a"/><ellipse cx="300" cy="386" rx="22" ry="11" fill="#ff7b86"/></g>
   <g class="PFX-mouth" data-m="o"><ellipse cx="300" cy="372" rx="26" ry="34" fill="#6b1f2a"/></g>

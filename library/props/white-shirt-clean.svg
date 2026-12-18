@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500">
+  <rect x="14" y="14" width="332" height="472" rx="36" fill="#0d294a" stroke="#ffd23f" stroke-width="8"/>
+  <circle cx="76" cy="76" r="34" fill="#ffd23f" stroke="#ffffff" stroke-width="5"/>
+  <text x="76" y="89" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="36" font-weight="900" fill="#0f172a">3</text>
+  <!-- Crisp white t-shirt -->
+  <path d="M122 140 Q180 168 238 140 L318 186 L288 248 L254 230 L254 416 L106 416 L106 230 L72 248 L42 186 Z" fill="#f8fafc" stroke="#0f294a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M136 146 Q180 180 224 146" fill="none" stroke="#94a3b8" stroke-width="7"/>
+  <!-- Clean underarm highlights -->
+  <circle cx="118" cy="248" r="28" fill="#34d399" opacity="0.32" stroke="#10b981" stroke-width="5" stroke-dasharray="7 5"/>
+  <circle cx="242" cy="248" r="28" fill="#34d399" opacity="0.32" stroke="#10b981" stroke-width="5" stroke-dasharray="7 5"/>
+  <!-- Green check badge -->
+  <circle cx="180" cy="306" r="46" fill="#1f9e55" stroke="#ffffff" stroke-width="7"/>
+  <path d="M158 306 L174 322 L206 288" stroke="#ffffff" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276 124 L284 104 L292 124 L312 132 L292 140 L284 160 L276 140 L256 132 Z" fill="#ffd23f"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 360">
+  <defs>
+    <linearGradient id="cH" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="50%" stop-color="#d8f6ff"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+  </defs>
+  <ellipse cx="110" cy="140" rx="84" ry="110" fill="#6fd3ff" opacity="0.28"/>
+  <path d="M58 210 L58 100 Q58 36 110 36 Q162 36 162 100 L162 210 Z" fill="url(#cH)" stroke="#0f294a" stroke-width="8"/>
+  <polygon points="110,44 74,108 110,138 146,108" fill="#ffffff" opacity="0.72"/>
+  <rect x="46" y="206" width="128" height="28" rx="10" fill="#e2f1ff" stroke="#0f294a" stroke-width="7"/>
+  <rect x="40" y="232" width="140" height="106" rx="20" fill="#2563eb" stroke="#0f294a" stroke-width="8"/>
+  <text x="110" y="294" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="25" font-weight="900" fill="#ffd23f">CRISTAL</text>
+</svg>

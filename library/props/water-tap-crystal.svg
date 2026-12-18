@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500">
+  <rect x="14" y="14" width="332" height="472" rx="36" fill="#0d294a" stroke="#38bdf8" stroke-width="8"/>
+  <!-- Step badge -->
+  <circle cx="76" cy="76" r="34" fill="#38bdf8" stroke="#ffffff" stroke-width="5"/>
+  <text x="76" y="89" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="36" font-weight="900" fill="#0f172a">1</text>
+  <!-- Chrome faucet -->
+  <path d="M326 126 L204 126 Q152 126 152 178 L152 208 L188 208 L188 178 Q188 162 204 162 L326 162 Z" fill="#e2e8f0" stroke="#0f172a" stroke-width="7"/>
+  <rect x="226" y="88" width="60" height="22" rx="9" fill="#94a3b8" stroke="#0f172a" stroke-width="6"/>
+  <rect x="250" y="108" width="12" height="20" fill="#64748b"/>
+  <!-- Glossy water stream & splashes -->
+  <path d="M160 212 L180 212 L192 346 L148 346 Z" fill="#38bdf8" opacity="0.9"/>
+  <circle cx="132" cy="306" r="11" fill="#7dd3fc"/><circle cx="206" cy="296" r="10" fill="#7dd3fc"/><circle cx="218" cy="334" r="8" fill="#bae6fd"/>
+  <!-- Crystal stick being wetted -->
+  <g transform="translate(100,296) rotate(-12)">
+    <path d="M22 114 L22 38 Q22 8 58 8 Q94 8 94 38 L94 114 Z" fill="#e0f7ff" stroke="#0f294a" stroke-width="7"/>
+    <rect x="14" y="110" width="88" height="42" rx="12" fill="#2563eb" stroke="#0f294a" stroke-width="7"/>
+  </g>
+</svg>

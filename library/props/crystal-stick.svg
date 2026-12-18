@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500">
+  <defs>
+    <linearGradient id="crystGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="48%" stop-color="#d8f6ff"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="baseGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#1e4b8f"/><stop offset="50%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#132d5e"/></linearGradient>
+  </defs>
+  <rect x="14" y="14" width="332" height="472" rx="36" fill="#0d294a" stroke="#34d399" stroke-width="8"/>
+  <circle cx="76" cy="76" r="34" fill="#10b981" stroke="#ffffff" stroke-width="5"/>
+  <text x="76" y="89" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="36" font-weight="900" fill="#ffffff">2</text>
+  <ellipse cx="180" cy="210" rx="108" ry="136" fill="#6fd3ff" opacity="0.22"/>
+  <path d="M116 300 L116 172 Q116 92 180 92 Q244 92 244 172 L244 300 Z" fill="url(#crystGrad)" stroke="#0f294a" stroke-width="8"/>
+  <polygon points="180,102 136,178 180,214 224,178" fill="#ffffff" opacity="0.65"/>
+  <rect x="104" y="294" width="152" height="32" rx="10" fill="#e2f1ff" stroke="#0f294a" stroke-width="7"/>
+  <rect x="96" y="324" width="168" height="122" rx="22" fill="url(#baseGrad)" stroke="#0f294a" stroke-width="8"/>
+  <text x="180" y="382" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="28" font-weight="900" fill="#ffd23f">CRISTAL</text>
+  <text x="180" y="416" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="20" font-weight="900" fill="#ffffff">ALÚMEN 60G</text>
+  <path d="M278 144 L286 124 L294 144 L314 152 L294 160 L286 180 L278 160 L258 152 Z" fill="#ffd23f"/>
+</svg>
