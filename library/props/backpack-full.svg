@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460">
+  <defs>
+    <linearGradient id="bpBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2ecc71"/><stop offset="100%" stop-color="#177a47"/></linearGradient>
+    <linearGradient id="bpPocket" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#25a95c"/><stop offset="100%" stop-color="#115c36"/></linearGradient>
+  </defs>
+  <!-- Overflowing items popping out the top -->
+  <g stroke="#1d2446" stroke-width="8" stroke-linejoin="round">
+    <rect x="112" y="34" width="66" height="124" rx="14" transform="rotate(-14 145 96)" fill="#ff5c77"/>
+    <rect x="182" y="20" width="68" height="132" rx="14" fill="#ffd23f"/>
+    <circle cx="288" cy="86" r="46" fill="#4cc9f0"/>
+  </g>
+  <!-- Open wide backpack mouth -->
+  <ellipse cx="210" cy="148" rx="134" ry="34" fill="#0d3b24" stroke="#1d2446" stroke-width="9"/>
+  <!-- Bulging backpack body -->
+  <path d="M74 152 C46 238 48 362 82 406 C106 436 314 436 338 406 C372 362 374 238 346 152 Z" fill="url(#bpBody)" stroke="#1d2446" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Open zipper flaps -->
+  <path d="M76 150 Q140 184 210 184 Q280 184 344 150" fill="none" stroke="#ffd23f" stroke-width="10" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <!-- Front pocket bulging -->
+  <rect x="108" y="256" width="204" height="128" rx="28" fill="url(#bpPocket)" stroke="#1d2446" stroke-width="9"/>
+  <line x1="130" y1="292" x2="290" y2="292" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>
+  <!-- Tension lines -->
+  <g stroke="#ffd23f" stroke-width="8" stroke-linecap="round">
+    <line x1="26" y1="220" x2="48" y2="228"/><line x1="20" y1="266" x2="44" y2="266"/>
+    <line x1="394" y1="220" x2="372" y2="228"/><line x1="400" y1="266" x2="376" y2="266"/>
+  </g>
+</svg>

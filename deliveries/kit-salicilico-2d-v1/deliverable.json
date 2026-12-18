@@ -1,0 +1,114 @@
+{
+ "slug": "kit-salicilico-2d-v1",
+ "createdAt": "2026-12-17",
+ "format": "2d-hyperframes",
+ "productName": "Kit Skincare Anti-Oleosidade Salicílico Dermachem Espinhas/Cravos/acne + Sérum Secativo",
+ "searchTerm": "kit acido salicilico dermachem",
+ "searchTermEvidence": {
+  "verified": true,
+  "notes": "Termo real validado no endpoint público de sugestões do TikTok (api/search/general/sug, region=BR, lang=pt-BR), já usado em kit-salicilico-3d-v2.",
+  "urls": [
+   "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=kit%20acido%20salicilico%20dermachem"
+  ]
+ },
+ "caption": "Eu sei que você odeia ver o nariz cheio de cravo no espelho… 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #limpezadepele",
+ "cartCta": "KIT SALICÍLICO AQUI",
+ "spokenCta": "toca em kit salicílico aqui embaixo",
+ "commentQuestion": "Você ainda passava gelo no nariz?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.746,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.13, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format2dLego": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format2dLego": "Vídeo 100% montado com 8 peças validadas da família 2d-v2-infografico + props SVG dedicados desenhados em código, estética clínico-skincare unificada.",
+  "hookHowItWorks2s": "Abre direto na ferida emocional em 2a pessoa ('Eu sei que você odeia chegar perto do espelho...') + paradoxo ('seus poros não abrem nem fecham'), sem 'Como funciona', com personagem e close do nariz.",
+  "crossSectionMechanism": "Corte transversal da pele (epiderme, derme, glândula sebácea, tubinho do poro) mostrando enchimento de óleo, oxidação no ar (cravo) e dissolução pelo ácido salicílico.",
+  "satisfyingResult": "Gotas de ácido salicílico dissolvendo o óleo de dentro pra fora até esvaziar o poro, além da analogia da mochila vazia.",
+  "mythBusting": "Derruba o mito de abrir/fechar poros com água quente/vapor e gelo, mostrando relógio 4->13->15 min voltando tudo igual.",
+  "wrongWayCompared": "Compara tentar fechar vs esvaziar, alerta protetor solar de dia e espremer nunca (inflamação e marca).",
+  "realProductCutoutLate": "Recorte real do Kit Dermachem 4 passos entra em s14 (~75% do vídeo) e segue com fotos reais recortadas dos 4 passos até o CTA pedestal.",
+  "socialProof": "Sem número de vendas do TikTok Shop acessível hoje do box; socialProofUnavailable=true, nenhum '+X vendidos' exibido.",
+  "commentQuestion": "Pergunta final na fala e na tela: 'Você ainda passava gelo no nariz?'",
+  "visualChangeEvery3s": "17+ shots em ~56 s (troca a cada 2-3 s) + animações contínuas internas em cada peça.",
+  "noAiImageVideo": "100% vetorial SVG desenhado em código + fotos reais recortadas do Kit Dermachem; zero imagem/vídeo gerado por IA.",
+  "sfxLayerStandard": "SFX v3 denso sobre todos os eventos visuais + motion-scan; audio-qa passando no master e no web.",
+  "cartCtaFormat": "Botão 'KIT SALICÍLICO AQUI' no pedestal + seta curva amarela até o carrinho laranja; fala 'Toca em kit salicílico aqui embaixo'.",
+  "maxFiveHashtags": "5 hashtags validadas com tools/check-hashtags.py em 17/12/2026 (todas >= 150 mil posts).",
+  "coverDeliverable": "Capa extraída do quadro de impacto do vídeo.",
+  "relatableCharacter": "Personagem 2D de corpo inteiro no espelho no gancho, voltando na solução e resolvido."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Eu sei que você odeia chegar perto do espelho e ver o nariz cheio de pontinho preto. Só que seus poros não abrem nem fecham: eles nem têm músculo. Cada poro é um tubinho que estica quando enche de óleo. E o ponto preto não é sujeira, é óleo que escureceu no ar. Isso é o cravo. Aí falam que vapor abre e gelo fecha. Mas o vapor só amolece o óleo, e o gelo só tensiona por quinze minutos. Depois, tudo igual. É como uma mochila: cheia, fica toda aberta; vazia, quase nem aparece. O segredo não é fechar, é esvaziar. Pra isso existe o ácido salicílico: se mistura com o óleo, entra no poro e limpa por dentro. De dia, protetor solar, porque ácido e sol não combinam. E espremer, nunca: deixa marca. Esse kit da Dermachem tem quatro passos: sabonete limpa, esfoliante tira células mortas, sérum com niacinamida segura o óleo e gel finaliza sem pesar. Toca em kit salicílico aqui embaixo. Você ainda passava gelo no nariz?",
+ "research": {
+  "whyProduct": "Recriação em 2D infográfico pedida pelo Arthur (17/12/2026) da referência viral @dicasdaloli 7715307686547574036 (6 mi views). Mesmo produto validado no catálogo (kit-salicilico-3d-v1/v2), agora em estética 2D v2 infográfico unificada, corrigindo todos os erros da referência.",
+  "priceRange": "R$ 40,99 (referência Shopee BR — não exibida no vídeo)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "compare-items",
+   "cta-pedestal",
+   "day-timeline",
+   "gauge-meter",
+   "hero-scene",
+   "product-scale",
+   "split-vs",
+   "xray-mechanism"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3092896,
+  "#skincare": 66084164,
+  "#cravos": 150222,
+  "#peleoleosa": 208294,
+  "#limpezadepele": 266779
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 28% a 64% dos espectadores no primeiro segundo.\n- Aos 2 s, 10 de 15 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `hand-grip-3d-v2` — 72% ainda assistem em 1 s, 54% em 2 s, média 14,4 s. Legenda que foi ao ar: \"Teu aperto de mão escorrega? A culpa nem é da mão 👀 #handgrip\".\n- Primeira cena desse vídeo: Gancho paradoxo sem 'como funciona': macro estranho de duas mãos de massinha num aperto, a mão do genro escorrega igual sabonete com bolhas; fala 'Teu aperto de mão escorrega... e a culpa nem é da mão' e título 'a culpa nem é da mão' no meio da cena (1,72 s). Personagem aos 3,3 s (almoço com o sogro), no meio (30,7 s jeito errado) e resolvido no fim (ceia, aperto firme, sogro arregala o olho). Corte transversal do antebraço com músculos e tendões (cordinhas) que dobram os dedos; mito da bolinha de borracha; sobrecarga progressiva 5→10→20 kg com fibras grandes (≥8% da largura); jeito errado x certo; produto real (recorte da foto) aos 38,77 s (66,8%), +300 vendidos com fonte, produto ≥45% da altura no CTA, seta no canto inferior esquerdo livre..\n- O segundo melhor é `papa-bolinhas-3d-v2` (71% em 1 s). Legenda: \"Agora eu sei por que a blusa faz bolinha 🤯\". Primeira cena: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'\n- Piores ganchos: `projetor-hy320-3d-v1` (36% em 1 s, média 2,5 s). Legenda: \"Cinema em casa nesse Natal por menos do que você imagina 🎄🎬\".\n- Primeira cena de `projetor-hy320-3d-v1`: s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding.\n- Regra 1 — primeiro frame. Close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá: cerca de 70% em 1 s). Proibido abrir no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto (esses abriram em 36%).\n- Regra 2 — a frase dos 2 primeiros segundos nomeia essa coisa, no meio da cena. Servem de modelo \"Teu aperto de mão escorrega? A culpa nem é da mão 👀 #handgrip\" e o segundo melhor acima. Não servem \"Cinema em casa nesse Natal por menos do que você imagina 🎄🎬\" nem a pergunta genérica de pele + kit.\n- Regra 3 — o segundo 2 continua no mesmo close. `hand-grip-3d-v2` ainda tem 54% aos 2 s; `projetor-hy320-3d-v1` cai para 19%.\n- O frame 1 sozinho não segura: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s. Não corte para oferta, explicação genérica ou personagem nesse segundo.\n- Regra 4 — não abrir falando nem escrevendo \"Como funciona...?\", \"Você sabe...?\" ou \"Você sabia...?\". Os dois melhores ainda tinham \"como funciona\" escrito na cena e seguraram pelo close do objeto; o próximo vídeo junta as duas coisas: close do objeto + paradoxo, sem anunciar o formato.\n- Regra 5 — o personagem entra depois do gancho (por volta de 3 s). `projetor-hy320-3d-v1` está em 12% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

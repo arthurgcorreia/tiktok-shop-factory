@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560">
+  <defs>
+    <linearGradient id="epi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd4b3"/><stop offset="100%" stop-color="#f0a97f"/>
+    </linearGradient>
+    <linearGradient id="derm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e87a84"/><stop offset="100%" stop-color="#c95062"/>
+    </linearGradient>
+    <linearGradient id="oilG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe066"/><stop offset="55%" stop-color="#f7b731"/><stop offset="100%" stop-color="#e58e26"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect x="24" y="24" width="592" height="512" rx="36"/></clipPath>
+  </defs>
+  <rect x="20" y="20" width="600" height="520" rx="38" fill="#10213d" stroke="#6fd3ff" stroke-width="8"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Sky/air above skin -->
+    <rect x="24" y="24" width="592" height="120" fill="#17345e"/>
+    <!-- Epidermis -->
+    <rect x="24" y="138" width="592" height="84" fill="url(#epi)"/>
+    <!-- Epidermal cell pattern -->
+    <g fill="#e49469" opacity=".35">
+      <circle cx="66" cy="184" r="14"/><circle cx="104" cy="184" r="14"/><circle cx="142" cy="184" r="14"/><circle cx="180" cy="184" r="14"/><circle cx="218" cy="184" r="14"/>
+      <circle cx="422" cy="184" r="14"/><circle cx="460" cy="184" r="14"/><circle cx="498" cy="184" r="14"/><circle cx="536" cy="184" r="14"/><circle cx="574" cy="184" r="14"/>
+    </g>
+    <!-- Dermis -->
+    <rect x="24" y="222" width="592" height="236" fill="url(#derm)"/>
+    <!-- Collagen waves -->
+    <g stroke="#f7a1aa" stroke-width="4" fill="none" opacity=".3">
+      <path d="M24 270 Q110 250 200 272"/><path d="M440 272 Q530 250 616 270"/>
+      <path d="M24 340 Q120 320 210 342"/><path d="M430 342 Q520 320 616 340"/>
+      <path d="M24 410 Q120 390 210 412"/><path d="M430 412 Q520 390 616 410"/>
+    </g>
+    <!-- Hypodermis fat cells -->
+    <rect x="24" y="458" width="592" height="78" fill="#f5c451"/>
+    <g fill="#ffd97a" stroke="#d99b26" stroke-width="3">
+      <circle cx="60" cy="496" r="24"/><circle cx="114" cy="496" r="24"/><circle cx="168" cy="496" r="24"/><circle cx="222" cy="496" r="24"/>
+      <circle cx="276" cy="496" r="24"/><circle cx="330" cy="496" r="24"/><circle cx="384" cy="496" r="24"/><circle cx="438" cy="496" r="24"/>
+      <circle cx="492" cy="496" r="24"/><circle cx="546" cy="496" r="24"/><circle cx="596" cy="496" r="24"/>
+    </g>
+    <!-- Sebaceous gland lobes -->
+    <g class="fib" fill="#ff9f43" stroke="#d35400" stroke-width="5">
+      <circle cx="234" cy="378" r="32"/><circle cx="256" cy="416" r="30"/>
+      <circle cx="406" cy="378" r="32"/><circle cx="384" cy="416" r="30"/>
+    </g>
+    <!-- Pore tube wall (dilated) -->
+    <path d="M250 134 C256 170 256 360 264 412 C270 444 370 444 376 412 C384 360 384 170 390 134" fill="#7a2434" stroke="#ffd4b3" stroke-width="10" stroke-linecap="round"/>
+    <!-- Golden oil filling the pore -->
+    <path d="M262 162 C264 230 264 362 272 408 C278 432 362 432 368 408 C376 362 376 230 378 162 Z" fill="url(#oilG)"/>
+    <!-- Specular shine on oil -->
+    <rect x="278" y="176" width="18" height="218" rx="9" fill="#fff7cc" opacity=".55"/>
+    <!-- Oil flow rising arrows + elastic stretch arrows -->
+    <g class="flow">
+      <path d="M320 412 L320 170" fill="none" stroke="#fff3a8" stroke-width="8" stroke-linecap="round" stroke-dasharray="16 14"/>
+      <path d="M242 250 L176 250" fill="none" stroke="#ffd23f" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 10"/>
+      <path d="M398 250 L464 250" fill="none" stroke="#ffd23f" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 10"/>
+    </g>
+    <!-- Stretch arrowheads -->
+    <polygon points="164,250 188,236 188,264" fill="#ffd23f"/>
+    <polygon points="476,250 452,236 452,264" fill="#ffd23f"/>
+  </g>
+</svg>

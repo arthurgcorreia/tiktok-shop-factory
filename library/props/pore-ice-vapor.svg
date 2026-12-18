@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560">
+  <defs>
+    <linearGradient id="epi3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffd4b3"/><stop offset="100%" stop-color="#f0a97f"/></linearGradient>
+    <linearGradient id="derm3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e87a84"/><stop offset="100%" stop-color="#c95062"/></linearGradient>
+    <linearGradient id="iceGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e3f8ff"/><stop offset="50%" stop-color="#7cd4ff"/><stop offset="100%" stop-color="#2998e0"/></linearGradient>
+    <linearGradient id="ox3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#231916"/><stop offset="28%" stop-color="#b87324"/><stop offset="100%" stop-color="#ffd23f"/></linearGradient>
+    <clipPath id="c3"><rect x="24" y="24" width="592" height="512" rx="36"/></clipPath>
+  </defs>
+  <rect x="20" y="20" width="600" height="520" rx="38" fill="#10213d" stroke="#6fd3ff" stroke-width="8"/>
+  <g clip-path="url(#c3)">
+    <rect x="24" y="24" width="592" height="170" fill="#16325c"/>
+    <rect x="24" y="190" width="592" height="76" fill="url(#epi3)"/>
+    <rect x="24" y="266" width="592" height="202" fill="url(#derm3)"/>
+    <rect x="24" y="468" width="592" height="68" fill="#f5c451"/>
+    <!-- Pore still full -->
+    <path d="M250 186 C256 230 256 380 264 424 C272 454 368 454 376 424 C384 380 384 230 390 186" fill="#7a2434" stroke="#ffd4b3" stroke-width="10"/>
+    <path d="M262 190 C264 250 266 382 272 420 C278 442 362 442 368 420 C374 382 376 250 378 190 Z" fill="url(#ox3)"/>
+    <!-- Left: 2D Vapor waves -->
+    <g class="flow">
+      <path d="M112 178 C96 146 132 126 114 94 C100 70 124 54 114 40" fill="none" stroke="#ff9f68" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 12"/>
+      <path d="M158 178 C142 146 178 126 160 94 C146 70 170 54 160 40" fill="none" stroke="#ffd2a6" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 12"/>
+      <path d="M204 178 C188 146 224 126 206 94" fill="none" stroke="#ff9f68" stroke-width="8" stroke-linecap="round" stroke-dasharray="16 12"/>
+    </g>
+    <!-- Right: 2D vector Ice Cube (unified flat-infographic style) -->
+    <g class="fib" transform="translate(425,46) rotate(8)">
+      <rect x="0" y="0" width="122" height="122" rx="22" fill="url(#iceGrad)" stroke="#ffffff" stroke-width="7"/>
+      <path d="M24 30 L56 22 L42 54 Z" fill="#ffffff" opacity=".65"/>
+      <rect x="68" y="64" width="32" height="32" rx="8" fill="#ffffff" opacity=".32"/>
+      <circle cx="90" cy="30" r="8" fill="#ffffff" opacity=".75"/>
+    </g>
+    <!-- Cold aura lines -->
+    <g class="flow">
+      <path d="M446 184 L388 198" fill="none" stroke="#8be0ff" stroke-width="7" stroke-linecap="round" stroke-dasharray="10 10"/>
+    </g>
+  </g>
+</svg>

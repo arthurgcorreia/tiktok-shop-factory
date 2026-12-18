@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480">
+  <defs>
+    <radialGradient id="sunG" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff3a0"/><stop offset="65%" stop-color="#ffd23f"/><stop offset="100%" stop-color="#ff8c00"/></radialGradient>
+    <linearGradient id="shieldG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4cc9f0"/><stop offset="100%" stop-color="#1d63b8"/></linearGradient>
+  </defs>
+  <!-- Sun on left -->
+  <g class="fib">
+    <circle cx="152" cy="178" r="78" fill="url(#sunG)" stroke="#ffffff" stroke-width="7"/>
+    <g stroke="#ffd23f" stroke-width="11" stroke-linecap="round">
+      <line x1="152" y1="54" x2="152" y2="82"/><line x1="152" y1="274" x2="152" y2="302"/>
+      <line x1="28" y1="178" x2="56" y2="178"/><line x1="66" y1="92" x2="86" y2="112"/>
+      <line x1="218" y1="112" x2="238" y2="92"/><line x1="66" y1="264" x2="86" y2="244"/>
+    </g>
+  </g>
+  <!-- UV rays hitting shield -->
+  <g class="flow">
+    <path d="M236 164 L318 190" fill="none" stroke="#ffd23f" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 10"/>
+    <path d="M230 212 L318 238" fill="none" stroke="#ff9f43" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 10"/>
+  </g>
+  <!-- SPF 50 Shield on right -->
+  <path d="M416 96 L516 134 L506 254 C500 326 462 374 416 400 C370 374 332 326 326 254 L316 134 Z" fill="url(#shieldG)" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+  <text x="416" y="232" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="48" fill="#ffffff">FPS</text>
+  <text x="416" y="294" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="68" fill="#ffd23f">50</text>
+</svg>

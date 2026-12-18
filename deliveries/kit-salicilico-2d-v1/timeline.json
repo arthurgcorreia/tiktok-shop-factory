@@ -1,0 +1,209 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 57.59,
+ "cuts": [
+  2.42,
+  4.5,
+  6.02,
+  8.1,
+  11.14,
+  13.38,
+  16.18,
+  18.82,
+  22.1,
+  24.42,
+  29.14,
+  31.94,
+  35.22,
+  37.22,
+  40.58,
+  42.9,
+  45.22,
+  48.1,
+  51.94
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.42,
+   "frames": 73,
+   "kind": "hook",
+   "desc": "gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s02",
+   "start": 2.42,
+   "end": 4.5,
+   "frames": 62,
+   "kind": "hook",
+   "desc": "continuação do gancho no espelho: close clínico do nariz com pontinhos pretos",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s03",
+   "start": 4.5,
+   "end": 6.02,
+   "frames": 46,
+   "kind": "myth",
+   "desc": "paradoxo viral: close do nariz com selos ABRE? X e FECHA? X",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s04",
+   "start": 6.02,
+   "end": 8.1,
+   "frames": 62,
+   "kind": "myth",
+   "desc": "continuação: selo SEM MÚSCULO no close do nariz",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s05",
+   "start": 8.1,
+   "end": 11.14,
+   "frames": 91,
+   "kind": "mechanism",
+   "desc": "corte transversal da pele: poro em tubinho enchendo de óleo dourado e esticando",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s06",
+   "start": 11.14,
+   "end": 13.38,
+   "frames": 67,
+   "kind": "mechanism",
+   "desc": "corte transversal: ponto preto não é sujeira, óleo acumulando na entrada",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s07",
+   "start": 13.38,
+   "end": 16.18,
+   "frames": 84,
+   "kind": "mechanism",
+   "desc": "continuação do corte transversal: oxigênio do ar oxidando a ponta = CRAVO",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s08",
+   "start": 16.18,
+   "end": 18.82,
+   "frames": 80,
+   "kind": "myth",
+   "desc": "mito da água quente e gelo: vapor 2D e cubo de gelo 2D sobre o poro",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s09",
+   "start": 18.82,
+   "end": 22.1,
+   "frames": 98,
+   "kind": "myth",
+   "desc": "continuação: vapor só amolece o óleo e gelo só tensiona a pele",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s10",
+   "start": 22.1,
+   "end": 24.42,
+   "frames": 70,
+   "kind": "wrong",
+   "desc": "linha do tempo / relógio animado 0 -> 4 -> 13 -> 15 MIN: volta tudo igual",
+   "piece": "day-timeline"
+  },
+  {
+   "id": "s11",
+   "start": 24.42,
+   "end": 29.14,
+   "frames": 141,
+   "kind": "mechanism",
+   "desc": "analogia da mochila 2D ilustrada no mesmo traço: CHEIA = ABERTA vs VAZIA = QUASE SOME (sem piscada)",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s12",
+   "start": 29.14,
+   "end": 31.94,
+   "frames": 84,
+   "kind": "satisfying",
+   "desc": "tela dividida com personagem 2D: FECHAR X vs ESVAZIAR V",
+   "piece": "split-vs"
+  },
+  {
+   "id": "s13",
+   "start": 31.94,
+   "end": 35.22,
+   "frames": 99,
+   "kind": "mechanism",
+   "desc": "ácido salicílico: gotas descendo no corte transversal do poro e misturando com o óleo",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s14",
+   "start": 35.22,
+   "end": 37.22,
+   "frames": 60,
+   "kind": "satisfying",
+   "desc": "medidor animado: poro cheio -> PORO VAZIO (limpeza por dentro)",
+   "piece": "gauge-meter"
+  },
+  {
+   "id": "s15",
+   "start": 37.22,
+   "end": 40.58,
+   "frames": 100,
+   "kind": "tip",
+   "desc": "boas práticas 2D: sol + escudo FPS 50 (ácido e sol não combinam)",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s16",
+   "start": 40.58,
+   "end": 42.9,
+   "frames": 70,
+   "kind": "wrong",
+   "desc": "alerta 2D espremer nunca: dedos apertando poro com inflamação vermelha e marca",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s17",
+   "start": 42.9,
+   "end": 45.22,
+   "frames": 70,
+   "kind": "product",
+   "desc": "reveal do kit real Dermachem (kit4.png) com régua 1->4 passos (~75%)",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s18",
+   "start": 45.22,
+   "end": 48.1,
+   "frames": 86,
+   "kind": "howto",
+   "desc": "passos 1 e 2 dinâmicos com fotos reais (sabonete + esfoliante) e régua 1->2",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s19",
+   "start": 48.1,
+   "end": 51.94,
+   "frames": 115,
+   "kind": "howto",
+   "desc": "passos 3 e 4 dinâmicos com fotos reais (sérum com niacinamida + gel) e régua 3->4",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s20",
+   "start": 51.94,
+   "end": 57.59,
+   "frames": 170,
+   "kind": "cta",
+   "desc": "cta-pedestal: kit4.png no pedestal, botão KIT SALICÍLICO AQUI, seta ao carrinho laranja e pergunta",
+   "piece": "cta-pedestal"
+  }
+ ]
+}

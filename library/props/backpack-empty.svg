@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460">
+  <defs>
+    <linearGradient id="bpBody2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2ecc71"/><stop offset="100%" stop-color="#177a47"/></linearGradient>
+    <linearGradient id="bpPocket2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#25a95c"/><stop offset="100%" stop-color="#115c36"/></linearGradient>
+  </defs>
+  <!-- Top handle -->
+  <path d="M174 114 C174 74 246 74 246 114" fill="none" stroke="#1d2446" stroke-width="14" stroke-linecap="round"/>
+  <!-- Slim compact closed backpack -->
+  <path d="M116 144 C116 112 304 112 304 144 L310 388 C310 416 284 428 210 428 C136 428 110 416 110 388 Z" fill="url(#bpBody2)" stroke="#1d2446" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Closed zipper neatly sealed -->
+  <path d="M124 166 Q210 156 296 166" fill="none" stroke="#ffd23f" stroke-width="9" stroke-linecap="round"/>
+  <rect x="200" y="156" width="20" height="28" rx="6" fill="#ffd23f" stroke="#1d2446" stroke-width="5"/>
+  <!-- Flat front pocket -->
+  <rect x="136" y="256" width="148" height="122" rx="22" fill="url(#bpPocket2)" stroke="#1d2446" stroke-width="9"/>
+  <line x1="154" y1="288" x2="266" y2="288" stroke="#ffd23f" stroke-width="7" stroke-linecap="round"/>
+  <!-- Clean sparkles -->
+  <g fill="#6fd3ff">
+    <path d="M74 140 L82 162 L104 170 L82 178 L74 200 L66 178 L44 170 L66 162 Z"/>
+    <path d="M350 194 L356 210 L372 216 L356 222 L350 238 L344 222 L328 216 L344 210 Z"/>
+  </g>
+</svg>

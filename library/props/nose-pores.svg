@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520">
+  <defs>
+    <radialGradient id="skinBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffd5b8"/>
+      <stop offset="70%" stop-color="#f2b48c"/>
+      <stop offset="100%" stop-color="#d89268"/>
+    </radialGradient>
+    <linearGradient id="noseShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d98c62" stop-opacity=".45"/>
+      <stop offset="30%" stop-color="#ffe1cb" stop-opacity=".35"/>
+      <stop offset="70%" stop-color="#ffe1cb" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#c97a52" stop-opacity=".5"/>
+    </linearGradient>
+    <clipPath id="lensClip"><circle cx="260" cy="260" r="218"/></clipPath>
+  </defs>
+  <circle cx="260" cy="260" r="236" fill="#0f2547" stroke="#6fd3ff" stroke-width="10"/>
+  <g clip-path="url(#lensClip)">
+    <rect x="30" y="30" width="460" height="460" fill="url(#skinBg)"/>
+    <!-- Nose bridge & wings -->
+    <path d="M188 40 C192 140 184 225 148 278 C118 322 126 378 182 384 C205 386 226 376 260 376 C294 376 315 386 338 384 C394 378 402 322 372 278 C336 225 328 140 332 40 Z" fill="url(#noseShade)" stroke="#b86b46" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Nostrils -->
+    <ellipse cx="204" cy="364" rx="34" ry="15" fill="#6b3424"/>
+    <ellipse cx="316" cy="364" rx="34" ry="15" fill="#6b3424"/>
+    <!-- Highlight on tip -->
+    <ellipse cx="248" cy="268" rx="38" ry="26" fill="#fff3e8" opacity=".45"/>
+    <!-- Dilated pores / blackheads pulsing -->
+    <g class="fib" fill="#2b1b17" stroke="#8a4d32" stroke-width="2">
+      <circle cx="220" cy="210" r="6"/><circle cx="246" cy="202" r="7"/><circle cx="274" cy="206" r="6.5"/><circle cx="298" cy="216" r="5.5"/>
+      <circle cx="204" cy="238" r="6.5"/><circle cx="232" cy="232" r="8"/><circle cx="260" cy="228" r="8.5"/><circle cx="288" cy="234" r="7.5"/><circle cx="316" cy="242" r="6"/>
+      <circle cx="186" cy="270" r="7"/><circle cx="216" cy="262" r="8.5"/><circle cx="246" cy="258" r="9"/><circle cx="276" cy="260" r="9"/><circle cx="306" cy="266" r="8"/><circle cx="334" cy="274" r="6.5"/>
+      <circle cx="172" cy="304" r="6.5"/><circle cx="202" cy="296" r="8"/><circle cx="232" cy="292" r="9.5"/><circle cx="262" cy="290" r="9.5"/><circle cx="292" cy="294" r="8.5"/><circle cx="322" cy="300" r="7.5"/><circle cx="348" cy="308" r="6"/>
+      <circle cx="192" cy="326" r="7"/><circle cx="224" cy="322" r="8"/><circle cx="256" cy="320" r="8.5"/><circle cx="288" cy="324" r="8"/><circle cx="320" cy="328" r="6.5"/>
+    </g>
+    <!-- Scan ring -->
+    <g class="flow">
+      <circle cx="260" cy="268" r="108" fill="none" stroke="#ff5c77" stroke-width="5" stroke-dasharray="14 10" opacity=".85"/>
+    </g>
+  </g>
+  <!-- Mirror / magnifier rim -->
+  <circle cx="260" cy="260" r="222" fill="none" stroke="#ffffff" stroke-width="8" opacity=".9"/>
+  <path d="M110 140 A195 195 0 0 1 210 74" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".5"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+  <defs>
+    <radialGradient id="inflame" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ff2d55" stop-opacity=".95"/><stop offset="65%" stop-color="#ff4d6d" stop-opacity=".45"/><stop offset="100%" stop-color="#ff2d55" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Skin base -->
+  <rect x="40" y="210" width="520" height="230" rx="34" fill="#f2b48c" stroke="#1d2446" stroke-width="9"/>
+  <!-- Red inflammation glow -->
+  <circle class="fib" cx="300" cy="240" r="136" fill="url(#inflame)"/>
+  <!-- Inflamed pore -->
+  <ellipse cx="300" cy="236" rx="44" ry="26" fill="#a81430" stroke="#ff2d55" stroke-width="8"/>
+  <circle cx="300" cy="236" r="14" fill="#2b1414"/>
+  <!-- Two 2D fingers squeezing from left & right -->
+  <path d="M40 166 L216 166 C248 166 258 228 216 232 L40 232 Z" fill="#ffd4b3" stroke="#1d2446" stroke-width="9" stroke-linejoin="round"/>
+  <rect x="192" y="178" width="38" height="42" rx="14" fill="#fff0e5" stroke="#d89268" stroke-width="4"/>
+  <path d="M560 166 L384 166 C352 166 342 228 384 232 L560 232 Z" fill="#ffd4b3" stroke="#1d2446" stroke-width="9" stroke-linejoin="round"/>
+  <rect x="370" y="178" width="38" height="42" rx="14" fill="#fff0e5" stroke="#d89268" stroke-width="4"/>
+  <!-- Big red prohibited badge -->
+  <circle cx="300" cy="110" r="62" fill="#e63946" stroke="#ffffff" stroke-width="8"/>
+  <path d="M272 82 L328 138 M328 82 L272 138" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+</svg>
