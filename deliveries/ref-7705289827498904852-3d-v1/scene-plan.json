@@ -1,0 +1,185 @@
+{
+  "fps": 30,
+  "duration": 57.49,
+  "productRevealT": 46.46,
+  "productRevealPct": 0.808,
+  "cuts": [
+    4.32,
+    7.96,
+    9.42,
+    10.24,
+    12.4,
+    16.66,
+    18.62,
+    20.74,
+    23.16,
+    25.56,
+    28.12,
+    29.62,
+    34.04,
+    35.92,
+    38.32,
+    42.04,
+    45.28,
+    46.46,
+    48.84,
+    51.54,
+    53.56
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 4.32,
+      "kind": "hook",
+      "desc": "gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida"
+    },
+    {
+      "id": "s02",
+      "start": 4.32,
+      "end": 7.96,
+      "kind": "hook",
+      "desc": "mesmo close continua: olhares/olhinhos de massinha surgem ao redor encarando a olheira, pílula 'NINGUÉM TE FALA'"
+    },
+    {
+      "id": "s03",
+      "start": 7.96,
+      "end": 9.42,
+      "kind": "character",
+      "desc": "personagem: moça de massinha no espelho do banheiro passando corretivo embaixo do olho, expressão insegura"
+    },
+    {
+      "id": "s04",
+      "start": 9.42,
+      "end": 10.24,
+      "kind": "character",
+      "desc": "ela passa de novo, a mancha roxa continua; zoom na olheira; ela murcha os ombros"
+    },
+    {
+      "id": "s05",
+      "start": 10.24,
+      "end": 12.4,
+      "kind": "problem",
+      "desc": "personagem se afasta do espelho triste, ombros caídos, gota de suor; pílula 'A SOMBRA CONTINUA'"
+    },
+    {
+      "id": "s06",
+      "start": 12.4,
+      "end": 16.66,
+      "kind": "problem",
+      "desc": "corte transversal da pele fina abaixo do olho: camadas, vasinhos roxos aparecendo por baixo da pele fina"
+    },
+    {
+      "id": "s07",
+      "start": 16.66,
+      "end": 18.62,
+      "kind": "problem",
+      "desc": "líquido acumulando embaixo do olho, a bolsinha cresce e a sombra escurece"
+    },
+    {
+      "id": "s08",
+      "start": 18.62,
+      "end": 20.74,
+      "kind": "wrong",
+      "desc": "camada grossa de corretivo por cima, rachando nas linhas finas e marcando"
+    },
+    {
+      "id": "s09",
+      "start": 20.74,
+      "end": 23.16,
+      "kind": "wrong",
+      "desc": "macro das rachaduras do corretivo, tom vermelho, X vermelho"
+    },
+    {
+      "id": "s10",
+      "start": 23.16,
+      "end": 25.56,
+      "kind": "mechanism",
+      "desc": "roll-on 3D de massinha com ponta de metal entra em cena girando"
+    },
+    {
+      "id": "s11",
+      "start": 25.56,
+      "end": 28.12,
+      "kind": "mechanism",
+      "desc": "corte transversal: a ponta de metal gelada desliza sobre a pele, partículas de frescor azuis, vasinhos/bolsinha diminuindo"
+    },
+    {
+      "id": "s12",
+      "start": 28.12,
+      "end": 29.62,
+      "kind": "satisfying",
+      "desc": "resultado satisfatório: a bolsinha desincha, a sombra roxa clareia, brilho"
+    },
+    {
+      "id": "s13",
+      "start": 29.62,
+      "end": 34.04,
+      "kind": "mechanism",
+      "desc": "creme saindo do tubo 3D e sendo espalhado; gotas de hidratação preenchendo as linhas finas em corte"
+    },
+    {
+      "id": "s14",
+      "start": 34.04,
+      "end": 35.92,
+      "kind": "myth",
+      "desc": "mito: pote de corretivo gigante empilhando camadas com '?'"
+    },
+    {
+      "id": "s15",
+      "start": 35.92,
+      "end": 38.32,
+      "kind": "myth",
+      "desc": "'NÃO!' com X no corretivo; relógio mostrando que só dura algumas horas e a sombra volta"
+    },
+    {
+      "id": "s16",
+      "start": 38.32,
+      "end": 42.04,
+      "kind": "wrong",
+      "desc": "jeito errado: personagem esfregando o olho com força, pele ficando vermelha e irritada"
+    },
+    {
+      "id": "s17",
+      "start": 42.04,
+      "end": 45.28,
+      "kind": "tip",
+      "desc": "dica: dedo anelar deslizando leve do canto interno para fora, setas suaves"
+    },
+    {
+      "id": "s18",
+      "start": 45.28,
+      "end": 46.46,
+      "kind": "tip",
+      "desc": "rotina: creme + roll-on antes da maquiagem, pincel ao lado"
+    },
+    {
+      "id": "s19",
+      "start": 46.46,
+      "end": 48.84,
+      "kind": "product",
+      "desc": "PRODUTO REAL: recorte da foto do kit (roll-on Adeus Olheiras + tubo Olhos de Gueixa) entra no cenário 3D"
+    },
+    {
+      "id": "s20",
+      "start": 48.84,
+      "end": 51.54,
+      "kind": "product",
+      "desc": "produto real continua; destaque no tubo e no roll-on, personagem resolvida ao lado"
+    },
+    {
+      "id": "s21",
+      "start": 51.54,
+      "end": 53.56,
+      "kind": "cta",
+      "desc": "personagem resolvida, olheira suave, sorrindo no espelho; pergunta para comentar"
+    },
+    {
+      "id": "s22",
+      "start": 53.56,
+      "end": 57.49,
+      "kind": "cta",
+      "desc": "seta animada para o carrinho no canto inferior esquerdo + pílula KIT OLHEIRAS AQUI + pergunta"
+    }
+  ]
+}
