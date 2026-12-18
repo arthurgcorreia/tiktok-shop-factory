@@ -222,7 +222,7 @@ def hook_rules(summaries):
             % (collapse["slug"], pct(collapse["at1"]), pct(collapse.get("at2")))
         )
     lines += [
-        "Regra 4 — não abrir falando nem escrevendo \"Como funciona...?\", \"Você sabe...?\" ou \"Você sabia...?\". Os dois melhores ainda tinham \"como funciona\" escrito na cena e seguraram pelo close do objeto; o próximo vídeo junta as duas coisas: close do objeto + paradoxo, sem anunciar o formato.",
+        'Regra 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando "Como funciona uma corda de pular com rolamento?". Quanto menos parecer anúncio, melhor.',
         "Regra 5 — o personagem entra depois do gancho (por volta de 3 s). `%s` está em %s aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto." % (
             worst["slug"], pct(worst.get("at3")),
         ),

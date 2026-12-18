@@ -5,7 +5,7 @@
  "roles": [
   "hook"
  ],
- "description": "Gancho dos 2 primeiros segundos: close estranho e gigante de um objeto que a pessoa já tem (prop ou foto), empurrão de câmera, ação (escorrega/aperta/balança) e título de 2 linhas que entra NO MEIO da cena (T_TITLE). Nunca 'Como funciona'.",
+ "description": "Gancho dos 2 primeiros segundos: close estranho e gigante de um objeto que a pessoa já tem (prop ou foto), empurrão de câmera, ação (escorrega/aperta/balança) e título de 2 linhas que entra NO MEIO da cena (T_TITLE).",
  "duration": {
   "min": 1.8,
   "max": 4,

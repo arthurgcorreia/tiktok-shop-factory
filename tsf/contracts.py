@@ -14,16 +14,12 @@ CHECK_KEYS = ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", 
 # regra nova só vale para roteiros criados a partir desta data (createdAt no script.json; sem data = vale)
 CHECK_REQUIRED_FROM = {"relatableCharacter": "2026-12-15"}
 HASHTAG_RULE_FROM = "2026-12-15"
-# Gancho que entrega anúncio. Vale na fala (primeiras palavras), no título e na capa.
-# Pedido do Arthur em 15/12/2026: parar de abrir com "você sabe como funciona um X?".
+# Pedido do Arthur em 18/12/2026 (14:50 BRT): o gancho segue o padrão do que já deu certo, sem frase fixa.
+# O vídeo que viralizou (corda-pular-3d-v1) abre com "Como funciona uma corda de pular com rolamento?",
+# então nenhuma abertura é proibida nem obrigatória pelo validador. Roteiros antigos (createdAt < HOOK_RULE_FROM)
+# continuam aceitos só se começam com "Como funciona ...?", como antes.
 HOOK_RULE_FROM = "2026-12-15"
-_AD_HOOK = re.compile(
-    r"\b(?:como funcionam?|voce sabe|sabe como|voce sabia|sabia como|sabia que)\b"
-)
-# Pedido do Arthur em 16/12/2026: gancho na ferida emocional ("Eu sei que, quando você se olha no espelho, ...").
-# Roteiros com createdAt >= esta data precisam de painPoint e de fala em 2ª pessoa nas primeiras palavras.
-WOUND_HOOK_RULE_FROM = "2026-12-17"
-_SECOND_PERSON = re.compile(r"\b(?:voce|voces|seu|sua|seus|suas|te|tu)\b")
+# A regra de 16/12/2026 (painPoint + fala em 2ª pessoa) foi revogada em 18/12/2026 e não é mais validada.
 HASHTAG_MIN_POSTS = 15_000
 HASHTAG_TARGET_POSTS = 50_000
 SHOT_KINDS = ["hook", "character", "problem", "mechanism", "satisfying", "myth", "wrong", "tip", "product", "proof", "howto", "cta", "other"]
@@ -72,12 +68,11 @@ def script_template(research, analysis):
         "status": "draft",
         "createdAt": __import__("datetime").date.today().isoformat(),
         "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4). "
-                       "Gancho: entre no meio da cena e bata na ferida emocional/insegurança real do público, em 2ª pessoa, forte e até polêmico (modelo: 'Eu sei que, quando você se olha no espelho, ...'). Proibido abrir com 'Como funciona ...?', 'Você sabe como funciona...?' ou 'Você sabia...?'. "
+                       "Gancho: siga o padrão do que já deu certo (o vídeo que viralizou, corda-pular-3d-v1, é informativo e de curiosidade e abre com 'Como funciona uma corda de pular com rolamento?') e a referência deste vídeo. Quanto menos parecer anúncio, melhor. Sem frase fixa nem abertura obrigatória. "
                        "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
         "searchTerm": (research or {}).get("searchTerm"),
-        "painPoint": "<PREENCHER a ferida emocional/insegurança real que o gancho toca (ex.: evita o espelho e as fotos por causa do peso)>",
         "caption": "<PREENCHER texto curto (≤100 caracteres) + até 5 hashtags: exatamente 1 #tiktokshopbrasil + tags do nicho ≥ 50 mil posts (nunca < 15 mil)>",
         "hashtagCounts": {"#tiktokshopbrasil": "<PREENCHER stats.videoCount do TikTok>"},
         "cartCta": "<PREENCHER NOME EM CAIXA ALTA AQUI (≤30)>",
@@ -85,10 +80,10 @@ def script_template(research, analysis):
         "commentQuestion": "<PREENCHER pergunta que puxa comentário?>",
         "socialProofText": sold,
         "socialProofUnavailable": sold is None,
-        "voiceText": "<PREENCHER [curious] frase de cena ou paradoxo, sem anunciar o formato. ... (audio tags do V4, números por extenso)>",
+        "voiceText": "<PREENCHER [curious] abertura no padrão do que já deu certo e da referência. ... (audio tags do V4, números por extenso)>",
         "title": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
         "shots": [
-            {"id": "s01", "kind": "hook", "startWord": None, "desc": "<PREENCHER close 3D estranho + título da cena, sem 'como funciona'>"},
+            {"id": "s01", "kind": "hook", "startWord": None, "desc": "<PREENCHER abertura no padrão do que já deu certo + título da cena>"},
             {"id": "s02", "kind": "problem", "startWord": "<PREENCHER>", "desc": "<PREENCHER>"},
         ],
         "productShotId": "<PREENCHER id do primeiro shot com a FOTO REAL do produto (~75%)>",
@@ -122,10 +117,6 @@ def _joined_title(lines):
     return ""
 
 
-def _ad_hook(text, words=12):
-    """True se as primeiras palavras são o gancho que entrega anúncio."""
-    opening = " ".join(_norm(text or "").split()[:words])
-    return bool(_AD_HOOK.search(opening))
 
 
 def _extract_hashtag_count(raw_map, tag):
@@ -192,22 +183,9 @@ def validate_script(s, research=None):
     if not (s.get("commentQuestion") or "").strip().endswith("?"): errs.append("commentQuestion termina com '?'")
     vt = speech_text(s.get("voiceText"))
     new_hook = str(s.get("createdAt") or "9999") >= HOOK_RULE_FROM
-    if new_hook:
-        if _ad_hook(vt):
-            errs.append("gancho falado não pode abrir com 'como funciona', 'você sabe' ou 'você sabia' (soa anúncio). Entre no meio da cena.")
-        if _AD_HOOK.search(_norm(_joined_title(s.get("title")))):
-            errs.append("title do gancho não pode ser 'como funciona' / 'você sabe'. Use a frase curta da cena.")
-        cover = s.get("cover") if isinstance(s.get("cover"), dict) else {}
-        if _AD_HOOK.search(_norm(_joined_title(cover.get("titleLines")))):
-            errs.append("cover.titleLines não pode ser 'como funciona' / 'você sabe'. Use a frase curta da cena.")
-    elif not _norm(vt).strip().startswith("como funciona"):
+    # 18/12/2026: para roteiros novos a abertura é livre (o vídeo que viralizou abre com "Como funciona ...?").
+    if not new_hook and not _norm(vt).strip().startswith("como funciona"):
         errs.append("voiceText deve começar com 'Como funciona ...?' (gancho em 2 s)")
-    if str(s.get("createdAt") or "9999") >= WOUND_HOOK_RULE_FROM:
-        pp = str(s.get("painPoint") or "").strip()
-        if len(pp) < 10 or has_placeholder(pp):
-            errs.append("painPoint obrigatório: descreva a ferida emocional/insegurança real que o gancho toca (AGENTS.md › Gancho de ferida emocional)")
-        if not _SECOND_PERSON.search(" ".join(_norm(vt).split()[:8])):
-            errs.append("gancho tem que falar com o espectador em 2ª pessoa nas primeiras palavras (ex.: 'Eu sei que, quando você se olha no espelho, ...')")
     n = len(vt.split())
     if not 120 <= n <= 175: errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
     if re.search(r"\d", vt): warns.append("voiceText tem dígitos: no V4 prefira números por extenso (ex.: 'mil quatrocentos e cinquenta')")

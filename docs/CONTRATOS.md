@@ -24,14 +24,14 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 ## script.json
 | Campo | Regra |
 |---|---|
-| `voiceText` | 140–170 palavras, audio tags do V4, números por extenso, contém o CTA falado. Desde 15/12/2026 a abertura é cena/paradoxo: as primeiras palavras não podem ser "como funciona", "você sabe" nem "você sabia" (soa anúncio). Roteiro com `createdAt` anterior ainda começa com "Como funciona ...?" |
+| `voiceText` | 140–170 palavras, audio tags do V4, números por extenso, contém o CTA falado. Desde 18/12/2026 a abertura é livre e segue o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, abre com "Como funciona uma corda de pular com rolamento?"): nenhuma abertura é proibida nem obrigatória. Roteiro com `createdAt` anterior a 2026-12-15 ainda precisa começar com "Como funciona ...?". O campo `painPoint` não é mais exigido. |
 | `caption` | ≤ ~100 caracteres + 1–5 hashtags: exatamente 1 `#tiktokshopbrasil` + tags grandes/ativas do nicho (≥ 50 mil posts, nunca < 15 mil), nunca `#fyp/#viral/#foryou` |
 | `hashtagCounts` | mapa `{"#tag": <stats.videoCount>}` com o volume real conferido no endpoint público do TikTok (`tools/check-hashtags.py`); obrigatório a partir de `2026-12-15` e copiado para `deliverable.json` |
 | `cartCta` | CAIXA ALTA + " AQUI", ≤ 30, sem cor/carrinho/botão |
 | `spokenCta` | "... toca em <produto> aqui embaixo" (usa o nome do cartCta) |
 | `commentQuestion` | termina com "?" |
 | `socialProofText` / `socialProofUnavailable` | "+X mil vendidos" só se `research.soldCount` tem fonte; senão `null` + `true` |
-| `title` | 2 linhas do título do gancho. Desde 15/12/2026 é a frase curta da cena (ex.: ["seu sofá", "mente"]), nunca "como funciona" / "você sabe" |
+| `title` | 2 linhas do título do gancho. Frase curta da cena (ex.: ["seu sofá", "mente"]). Desde 18/12/2026 não há título proibido nem obrigatório. |
 | `shots[]` | `{id: "sNN", kind, startWord, desc, innerCuts?}` — `startWord` = 1–3 palavras da fala onde o shot começa; ~18–24 shots (troca a cada 2–3 s). `kind` ∈ hook, problem, mechanism, satisfying, myth, wrong, tip, product, proof, howto, cta, other (precisa ter hook, mechanism, satisfying, myth, wrong, product, cta) |
 | `productShotId` | primeiro shot com a foto real (o CLI exige que caia entre 65–85% do vídeo) |
 | `pills[]` | `{text, style (white/blue/red/yellow/green/orange), emoji, slot S1/S2 ou [x,y], at (palavra da fala) ou t0, dur?}`; a pílula com o texto do `cartCta` fica até o fim |

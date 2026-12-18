@@ -75,60 +75,48 @@ class Contracts(unittest.TestCase):
             errs, _ = K.validate_script(s, self.r)
             self.assertTrue(any(frag.lower() in e.lower() for e in errs), (field, value, errs))
 
-    def test_new_hook_rejects_ad_openers(self):
-        from tsf import contracts as K
+    def _hook_base(self, created):
         checks = dict(self.s["checks"])
         checks["relatableCharacter"] = {"ok": True, "note": "boneco no sofá no início e resolvido no fim"}
-        base = dict(self.s, createdAt="2026-12-15", title=["seu sofá", "mente"], checks=checks, hashtagCounts={
+        base = dict(self.s, createdAt=created, title=["seu sofá", "mente"], checks=checks, hashtagCounts={
             "#tiktokshopbrasil": 2500000, "#limpezadesofa": 180000, "#extratora": 95000,
             "#spotcleaner": 64000, "#dicasdecasa": 4200000,
         })
         base["cover"] = dict(self.s["cover"], titleLines=["seu sofá", "mente"])
-        base["voiceText"] = self.s["voiceText"].replace(
-            "Como funciona uma extratora de sujeira?", "Seu sofá parece limpo.", 1)
-        errs, _ = K.validate_script(base, self.r)
-        self.assertEqual(errs, [])
+        return base
+
+    def test_new_hook_opening_is_free(self):
+        # 18/12/2026: nenhuma abertura é proibida; o vídeo que viralizou abre com "Como funciona ...?".
+        from tsf import contracts as K
+        base = self._hook_base("2026-12-18")
         for opener in (
             "Como funciona uma extratora de sujeira?",
             "Você sabe como funciona uma extratora?",
             "Sabe como funciona isso?",
             "Você sabia que o sofá guarda isso?",
+            "Seu sofá parece limpo.",
+            "Eu sei: você esconde esse sofá.",
         ):
-            s = dict(base, voiceText=base["voiceText"].replace("Seu sofá parece limpo.", opener, 1))
+            s = dict(base, voiceText=self.s["voiceText"].replace("Como funciona uma extratora de sujeira?", opener, 1))
             errs, _ = K.validate_script(s, self.r)
-            self.assertTrue(any("gancho falado" in e for e in errs), (opener, errs))
+            self.assertEqual([e for e in errs if "notas não dizem" not in e], [], (opener, errs))
         titled = dict(base, title=["como funciona a", "extratora?"])
+        titled["cover"] = dict(base["cover"], titleLines=["você sabe", "como funciona?"])
         errs, _ = K.validate_script(titled, self.r)
-        self.assertTrue(any("title do gancho" in e for e in errs), errs)
-        covered = dict(base)
-        covered["cover"] = dict(base["cover"], titleLines=["você sabe", "como funciona?"])
-        errs, _ = K.validate_script(covered, self.r)
-        self.assertTrue(any("titleLines" in e for e in errs), errs)
+        self.assertFalse(any("gancho" in e and "notas não dizem" not in e for e in errs), errs)
 
-    def test_wound_hook_rule_from_17_12(self):
+    def test_wound_hook_rule_revoked_18_12(self):
+        # 18/12/2026: painPoint e fala em 2ª pessoa deixaram de ser exigidos.
         from tsf import contracts as K
-        checks = dict(self.s["checks"])
-        checks["relatableCharacter"] = {"ok": True, "note": "boneco no sofá no início e resolvido no fim"}
-        base = dict(self.s, createdAt="2026-12-17", title=["seu sofá", "mente"], checks=checks, hashtagCounts={
-            "#tiktokshopbrasil": 2500000, "#limpezadesofa": 180000, "#extratora": 95000,
-            "#spotcleaner": 64000, "#dicasdecasa": 4200000,
-        })
-        base["cover"] = dict(self.s["cover"], titleLines=["seu sofá", "mente"])
-        base["voiceText"] = self.s["voiceText"].replace(
-            "Como funciona uma extratora de sujeira?", "Eu sei: você esconde esse sofá.", 1)
-        errs, _ = K.validate_script(base, self.r)
-        self.assertTrue(any("painPoint" in e for e in errs), errs)
-        ok = dict(base, painPoint="vergonha do sofá manchado quando chega visita")
-        errs, _ = K.validate_script(ok, self.r)
-        # a trava de retenção (createdAt >= 17/12) é testada à parte
-        self.assertEqual([e for e in errs if "notas não dizem" not in e], [])
-        third = dict(ok, voiceText=self.s["voiceText"].replace(
-            "Como funciona uma extratora de sujeira?", "O sofá guarda poeira, suor e gordura escondidas.", 1))
-        errs, _ = K.validate_script(third, self.r)
-        self.assertTrue(any("2ª pessoa" in e for e in errs), errs)
-        older = dict(base, createdAt="2026-12-16")
-        errs, _ = K.validate_script(older, self.r)
-        self.assertFalse(any("painPoint" in e for e in errs), errs)
+        base = self._hook_base("2026-12-18")
+        self.assertNotIn("painPoint", base)
+        for opener in ("Eu sei: você esconde esse sofá.", "O sofá guarda poeira, suor e gordura escondidas.",
+                       "Como funciona uma corda de pular com rolamento?"):
+            s = dict(base, voiceText=self.s["voiceText"].replace("Como funciona uma extratora de sujeira?", opener, 1))
+            errs, _ = K.validate_script(s, self.r)
+            self.assertFalse(any("painPoint" in e or "2ª pessoa" in e for e in errs), (opener, errs))
+        tpl = K.script_template({}, {})
+        self.assertNotIn("painPoint", tpl)
 
     def test_legacy_hook_still_requires_como_funciona(self):
         from tsf import contracts as K

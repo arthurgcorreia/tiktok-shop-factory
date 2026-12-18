@@ -5,12 +5,12 @@ Referência viral: @dicasdaloli, adesivo de espinha (60 s, 3,9 mi views), em `ex
 Primeiro vídeo no padrão: `examples/papa-bolinhas-3d-v2/` (aprovado) e `examples/extratora-wap-3d-v1/` (mais recente).
 
 ## Por que funciona
-Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual, abre **no meio da cena** (paradoxo concreto + imagem estranha, sem anunciar o formato), derruba um mito, compara com o jeito errado, troca de visual a cada 2–3 s e só mostra o produto real no fim, com prova social. A abertura não pode parecer aula de anúncio.
+Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual, abre prendendo a atenção nos 2 primeiros segundos (no padrão do que já deu certo e da referência), derruba um mito, compara com o jeito errado, troca de visual a cada 2–3 s e só mostra o produto real no fim, com prova social. A abertura não pode parecer aula de anúncio.
 
 ## Estrutura (45–60 s; % do tempo)
 | % | Beat | O que aparece |
 |---|---|---|
-| 0–4% (0–2 s) | Gancho | close 3D estranho do problema + fala e título **no meio da cena**, batendo na **ferida emocional** de quem assiste (desde 16/12/2026: "Eu sei que, quando você se olha no espelho, …"; 2ª pessoa, forte e até polêmico, sem ofensa gratuita). Proibido "Como funciona o/a X?", "Você sabe como funciona...?" e "Você sabia...?". Ding de lâmpada no impacto da cena, não numa pergunta de anúncio. Retenção real (16/12/2026): o primeiro frame tem que ser o objeto da pessoa (bolinha no tecido, 70% em 1 s), não a lente do aparelho nem um "kit" (36%). Ver `analytics/LEARNINGS.md`. |
+| 0–4% (0–2 s) | Gancho | abertura que prende nos 2 primeiros segundos. Desde 18/12/2026: siga o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade) e a referência do vídeo; quanto menos parecer anúncio, melhor; sem frase fixa. A regra de 16/12/2026 (ferida emocional, "Eu sei que, quando você se olha no espelho, …", 2ª pessoa) e a proibição de "Como funciona...?" foram revogadas: o vídeo que viralizou abre com "Como funciona uma corda de pular com rolamento?". Ding de lâmpada no impacto da cena. Retenção real (16/12/2026, observação, não fórmula): o primeiro frame com o objeto da pessoa segurou melhor (bolinha no tecido, 70% em 1 s), não a lente do aparelho nem um "kit" (36%). Ver `analytics/LEARNINGS.md`. |
 | 4–11% | Personagem | o boneco identificável vivendo a dor exata do espectador ("é eu!") |
 | 4–17% | Problema por dentro | de onde vem o problema (ex.: fibras virando bolinha) em corte transversal |
 | 17–38% | Mecanismo | o produto em 3D, a peça escondida, o mecanismo agindo em CORTE TRANSVERSAL, resultado satisfatório |
