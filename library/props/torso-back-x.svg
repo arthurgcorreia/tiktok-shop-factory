@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760">
+<defs>
+  <linearGradient id="tb_body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fdcff" stop-opacity=".28"/><stop offset="1" stop-color="#2f6bd8" stop-opacity=".16"/></linearGradient>
+  <linearGradient id="tb_tank" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2640"/><stop offset="1" stop-color="#0d1426"/></linearGradient>
+</defs>
+<!-- TRUE BACK VIEW of male torso (shifted slightly left so spine alignment meter sits on right) -->
+<path d="M270 35 L430 35 L448 92 L570 150 L615 340 L545 362 L518 240 L505 700 L195 700 L182 240 L155 362 L85 340 L130 150 L252 92 Z" fill="url(#tb_body)" stroke="#8fe3ff" stroke-width="6" stroke-linejoin="round"/>
+<!-- High back neckline (back view, not low front scoop!) -->
+<path d="M245 102 Q350 132 455 102 L475 255 Q455 345 480 675 L220 675 Q245 345 225 255 Z" fill="url(#tb_tank)" stroke="#58d5ff" stroke-width="7" stroke-linejoin="round"/>
+<!-- Subtle shoulder blades (scapulae) -->
+<path d="M265 185 Q248 255 288 300" fill="none" stroke="#8fe3ff" stroke-width="4" opacity=".4"/>
+<path d="M435 185 Q452 255 412 300" fill="none" stroke="#8fe3ff" stroke-width="4" opacity=".4"/>
+<!-- Spine vertebrae center line -->
+<g fill="#e8f6ff" opacity=".5">
+  <rect x="342" y="135" width="16" height="24" rx="6"/><rect x="342" y="170" width="16" height="24" rx="6"/>
+  <rect x="342" y="205" width="16" height="24" rx="6"/><rect x="342" y="240" width="16" height="24" rx="6"/>
+  <rect x="342" y="275" width="16" height="24" rx="6"/><rect x="342" y="310" width="16" height="24" rx="6"/>
+  <rect x="342" y="345" width="16" height="24" rx="6"/><rect x="342" y="380" width="16" height="24" rx="6"/>
+  <rect x="342" y="415" width="16" height="24" rx="6"/><rect x="342" y="450" width="16" height="24" rx="6"/>
+  <rect x="342" y="485" width="16" height="24" rx="6"/><rect x="342" y="520" width="16" height="24" rx="6"/>
+</g>
+<!-- X-DESIGN POSTURAL STRAPS ON THE BACK (.fib glows!) -->
+<g class="fib" stroke="#00e5ff" stroke-width="26" fill="none" stroke-linecap="round" opacity=".95">
+  <path d="M250 150 L450 530"/>
+  <path d="M450 150 L250 530"/>
+</g>
+<g stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="14 14" opacity=".7">
+  <path d="M250 150 L450 530"/>
+  <path d="M450 150 L250 530"/>
+</g>
+<!-- Right-side spine alignment infographic: curved red -> straight green -->
+<g transform="translate(650, 120)">
+  <rect x="0" y="0" width="215" height="530" rx="28" fill="rgba(13,20,38,.78)" stroke="#58d5ff" stroke-width="4"/>
+  <!-- Curved bad spine (faded red) -->
+  <path d="M62 75 Q118 225 58 445" fill="none" stroke="#ff4d5a" stroke-width="10" stroke-linecap="round" stroke-dasharray="14 12" opacity=".65"/>
+  <!-- Straight aligned spine (green .flow) -->
+  <path class="flow" d="M152 445 L152 75" fill="none" stroke="#2ecc71" stroke-width="12" stroke-linecap="round" stroke-dasharray="22 14"/>
+  <polygon points="152,48 134,82 170,82" fill="#2ecc71"/>
+  <!-- Vertebrae ticks on straight spine -->
+  <g fill="#2ecc71">
+    <circle cx="152" cy="115" r="9"/><circle cx="152" cy="165" r="9"/><circle cx="152" cy="215" r="9"/>
+    <circle cx="152" cy="265" r="9"/><circle cx="152" cy="315" r="9"/><circle cx="152" cy="365" r="9"/><circle cx="152" cy="415" r="9"/>
+  </g>
+  <!-- Transition arrow -->
+  <path d="M90 265 L125 265" stroke="#ffd23f" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="134,265 116,254 116,276" fill="#ffd23f"/>
+  <text x="107" y="498" font-family="Arial Black,Arial" font-weight="900" font-size="28" fill="#2ecc71" text-anchor="middle">ALINHADA</text>
+</g>
+</svg>

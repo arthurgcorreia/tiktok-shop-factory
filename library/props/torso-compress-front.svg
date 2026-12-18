@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760">
+<defs>
+  <linearGradient id="tf_body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fdcff" stop-opacity=".30"/><stop offset="1" stop-color="#2f6bd8" stop-opacity=".18"/></linearGradient>
+  <linearGradient id="tf_tank" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2842"/><stop offset="1" stop-color="#0f172b"/></linearGradient>
+</defs>
+<!-- X-ray torso outline -->
+<path d="M355 30 L545 30 L565 95 L695 155 L745 350 L665 375 L635 250 L620 710 L280 710 L265 250 L235 375 L155 350 L205 155 L335 95 Z" fill="url(#tf_body)" stroke="#8fe3ff" stroke-width="6" stroke-linejoin="round"/>
+<!-- Double-layer compression tank overlay -->
+<path d="M330 110 L385 110 Q450 225 515 110 L570 110 L585 265 Q560 335 588 680 L312 680 Q340 335 315 265 Z" fill="url(#tf_tank)" stroke="#58d5ff" stroke-width="7" stroke-linejoin="round"/>
+<!-- Inner double-layer compression mesh panel (chest + abdomen) -->
+<rect x="348" y="255" width="204" height="365" rx="28" fill="rgba(88,213,255,.12)" stroke="#58d5ff" stroke-width="4" stroke-dasharray="12 8"/>
+<!-- Glowing compression bands (.fib) -->
+<g class="fib" stroke="#2ecc71" stroke-width="11" fill="none" stroke-linecap="round">
+  <path d="M342 295 Q450 320 558 295"/>
+  <path d="M344 365 Q450 385 556 365"/>
+  <path d="M348 435 Q450 455 552 435"/>
+  <path d="M348 505 Q450 525 552 505"/>
+  <path d="M345 575 Q450 595 555 575"/>
+</g>
+<!-- Inward compression arrows (.flow) -->
+<g class="flow" stroke="#ffd23f" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="20 14">
+  <path d="M120 315 L290 315"/><path d="M780 315 L610 315"/>
+  <path d="M120 450 L295 450"/><path d="M780 450 L605 450"/>
+  <path d="M120 575 L295 575"/><path d="M780 575 L605 575"/>
+</g>
+<g fill="#ffd23f">
+  <polygon points="308,315 272,296 272,334"/><polygon points="592,315 628,296 628,334"/>
+  <polygon points="312,450 276,431 276,469"/><polygon points="588,450 624,431 624,469"/>
+  <polygon points="312,575 276,556 276,594"/><polygon points="588,575 624,556 624,594"/>
+</g>
+</svg>

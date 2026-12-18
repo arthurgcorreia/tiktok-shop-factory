@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760">
+<defs>
+  <linearGradient id="ss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4e8df5"/><stop offset="1" stop-color="#2756b0"/></linearGradient>
+</defs>
+<ellipse cx="400" cy="726" rx="195" ry="16" fill="rgba(0,0,0,.26)"/>
+<!-- Tailored straight dress shirt -->
+<path d="M235 90 L335 66 Q400 105 465 66 L565 90 L660 215 L588 272 L555 218 L555 695 L245 695 L245 218 L212 272 L140 215 Z" fill="url(#ss)" stroke="#162d5e" stroke-width="10" stroke-linejoin="round"/>
+<!-- Subtle invisible tank outline inside (dashed) -->
+<path d="M312 130 L358 130 Q400 205 442 130 L488 130 L500 260 L500 650 L300 650 L300 260 Z" fill="rgba(13,20,38,.18)" stroke="#8fe3ff" stroke-width="4" stroke-dasharray="10 10" opacity=".65"/>
+<!-- Crisp collar & placket -->
+<path d="M335 66 L400 155 L465 66 L440 120 L400 155 L360 120 Z" fill="#eef4ff" stroke="#162d5e" stroke-width="7" stroke-linejoin="round"/>
+<line x1="400" y1="155" x2="400" y2="695" stroke="#162d5e" stroke-width="6" opacity=".55"/>
+<g fill="#eef4ff" stroke="#162d5e" stroke-width="5">
+  <circle cx="400" cy="240" r="9"/><circle cx="400" cy="350" r="9"/><circle cx="400" cy="465" r="9"/><circle cx="400" cy="580" r="9"/>
+</g>
+<!-- Green straight plumb lines (.flow & .fib) -->
+<g class="fib" stroke="#2ecc71" stroke-width="10" fill="none" stroke-linecap="round">
+  <line x1="212" y1="215" x2="212" y2="695"/>
+  <line x1="588" y1="215" x2="588" y2="695"/>
+</g>
+<g class="flow" stroke="#a6ffb8" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="22 14">
+  <line x1="212" y1="215" x2="212" y2="695"/>
+  <line x1="588" y1="215" x2="588" y2="695"/>
+</g>
+<!-- Green check badge -->
+<circle cx="588" cy="170" r="42" fill="#2ecc71" stroke="#ffffff" stroke-width="7"/>
+<path d="M568 170 L583 186 L610 154" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

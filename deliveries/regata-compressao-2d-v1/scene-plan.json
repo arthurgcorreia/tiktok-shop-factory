@@ -1,0 +1,177 @@
+{
+  "fps": 30,
+  "duration": 54.15,
+  "productRevealT": 40.04,
+  "productRevealPct": 0.739,
+  "cuts": [
+    2.34,
+    4.42,
+    6.5,
+    8.58,
+    11.22,
+    13.78,
+    15.62,
+    18.42,
+    20.66,
+    23.14,
+    25.54,
+    27.38,
+    30.1,
+    31.62,
+    34.42,
+    37.14,
+    39.94,
+    42.26,
+    44.74,
+    48.02
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 2.34,
+      "kind": "hook",
+      "desc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)"
+    },
+    {
+      "id": "s02",
+      "start": 2.34,
+      "end": 4.42,
+      "kind": "hook",
+      "desc": "personagem na festa prendendo a respiração, barra de fôlego caindo em vermelho, selo FÔLEGO CAINDO"
+    },
+    {
+      "id": "s03",
+      "start": 4.42,
+      "end": 6.5,
+      "kind": "hook",
+      "desc": "tela dividida ESQUERDA (MARCANDO) vs DIREITA (RETA), os dois com a mesma camisa azul"
+    },
+    {
+      "id": "s04",
+      "start": 6.5,
+      "end": 8.58,
+      "kind": "hook",
+      "desc": "continuação tela dividida SEM REGATA (PRESO) vs SEGREDO (POR BAIXO), personagem da direita ergue os braços com brilho"
+    },
+    {
+      "id": "s05",
+      "start": 8.58,
+      "end": 11.22,
+      "kind": "problem",
+      "desc": "o da esquerda trava o fôlego desde que entrou: barra de fôlego despencando para o mínimo, selo SEM AR"
+    },
+    {
+      "id": "s06",
+      "start": 11.22,
+      "end": 13.78,
+      "kind": "problem",
+      "desc": "raio-X da camisa social esticada: linhas vermelhas de tensão, etiquetas BARRIGA MARCANDO e PEITO APARECENDO"
+    },
+    {
+      "id": "s07",
+      "start": 13.78,
+      "end": 15.62,
+      "kind": "character",
+      "desc": "personagem inseguro puxando o tecido toda hora com camisa marcando e espelho ao lado"
+    },
+    {
+      "id": "s08",
+      "start": 15.62,
+      "end": 18.42,
+      "kind": "character",
+      "desc": "o da direita tranquilo curtindo a noite, fundo verde com raios, pose confiante, barra cheia, selo TRANQUILO"
+    },
+    {
+      "id": "s09",
+      "start": 18.42,
+      "end": 20.66,
+      "kind": "myth",
+      "desc": "desmentindo o mito: CAMISA MAIOR (GG) x COM REGATA (caimento reto), rodapé O SEGREDO É POR BAIXO"
+    },
+    {
+      "id": "s10",
+      "start": 20.66,
+      "end": 23.14,
+      "kind": "mechanism",
+      "desc": "linha de 4 benefícios da regata de compressão: BARRIGA · PEITORAL · POSTURA · CAIMENTO acendendo em sequência"
+    },
+    {
+      "id": "s11",
+      "start": 23.14,
+      "end": 25.54,
+      "kind": "mechanism",
+      "desc": "raio-X frontal da camada dupla: faixas verdes de compressão e setas segurando a barriga, barra de firmeza subindo"
+    },
+    {
+      "id": "s12",
+      "start": 25.54,
+      "end": 27.38,
+      "kind": "mechanism",
+      "desc": "continuação raio-X frontal da camada dupla: brilho azul no peitoral, etiqueta DISFARÇA PEITORAL, RESULTADO NA HORA"
+    },
+    {
+      "id": "s13",
+      "start": 27.38,
+      "end": 30.1,
+      "kind": "mechanism",
+      "desc": "visão real das COSTAS em raio-X: design em X ciano brilhando entre os ombros e coluna passando de curvada para alinhada"
+    },
+    {
+      "id": "s14",
+      "start": 30.1,
+      "end": 31.62,
+      "kind": "proof",
+      "desc": "medidor de postura subindo de CURVADA para RETA com rótulo COLUNA RETA"
+    },
+    {
+      "id": "s15",
+      "start": 31.62,
+      "end": 34.42,
+      "kind": "character",
+      "desc": "personagem confiante de camisa social azul: invisível por baixo da roupa, selo NINGUÉM PERCEBE"
+    },
+    {
+      "id": "s16",
+      "start": 34.42,
+      "end": 37.14,
+      "kind": "satisfying",
+      "desc": "medalhão de conquista: camisa social caindo reta com linhas verdes de prumo, CAMISA CAI RETA e ZERO BARRIGA"
+    },
+    {
+      "id": "s17",
+      "start": 37.14,
+      "end": 39.94,
+      "kind": "satisfying",
+      "desc": "personagem feliz com braços erguidos, câmera com flash e celular de fotos ao lado, EM TODAS AS FOTOS"
+    },
+    {
+      "id": "s18",
+      "start": 39.94,
+      "end": 42.26,
+      "kind": "product",
+      "desc": "revelação real da regata de compressão masculina (recorte limpo das 3 cores) em ~75,5% do vídeo, selos CAMADA DUPLA e DESIGN EM X"
+    },
+    {
+      "id": "s19",
+      "start": 42.26,
+      "end": 44.74,
+      "kind": "product",
+      "desc": "continuação do produto real: selos TECIDO RESPIRÁVEL e COMPRESSÃO FIRME"
+    },
+    {
+      "id": "s20",
+      "start": 44.74,
+      "end": 48.02,
+      "kind": "product",
+      "desc": "continuação do produto real destacando as 3 cores uma a uma: PRETA, BRANCA, CINZA"
+    },
+    {
+      "id": "s21",
+      "start": 48.02,
+      "end": 54.15,
+      "kind": "cta",
+      "desc": "pedestal laranja com raios, regata real nas 3 cores, botão REGATA AQUI, seta amarela pro carrinho e pergunta Preta, branca ou cinza?"
+    }
+  ]
+}

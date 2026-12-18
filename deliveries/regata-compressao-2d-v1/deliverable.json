@@ -1,0 +1,114 @@
+{
+  "slug": "regata-compressao-2d-v1",
+  "createdAt": "2026-12-17",
+  "format": "2d-hyperframes",
+  "productName": "Regata de Compressão Masculina Modeladora – Camada Dupla Abdômen e Peitoral com Design em X nas Costas (Preta, Branca e Cinza)",
+  "searchTerm": "regata de compressao masculina",
+  "searchTermEvidence": {
+    "verified": true,
+    "notes": "Sugestão de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) devolve exatamente 'regata de compressao masculina' com ecom_intent=2; conferido em 17/12/2026 21:20 (BRT).",
+    "urls": [
+      "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=regata%20de%20compressao%20masculina"
+    ]
+  },
+  "caption": "Eu sei que você odeia chegar na festa prendendo a respiração… 👔 #tiktokshopbrasil #modamasculina #estilomasculino #lookmasculino #postura",
+  "cartCta": "REGATA AQUI",
+  "spokenCta": "toca em regata aqui embaixo",
+  "commentQuestion": "Você escolheria preta, branca ou cinza?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.739,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.12, loudnorm -16"
+  },
+  "prerenderChecks": {
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format2dLego": "2D v2 infográfico (FORMATO_2D_PADRAO.md): 9 peças validadas da library (todas as 8 da família 2d-v2-infografico + captions), render HyperFrames local no box.",
+    "hookHowItWorks2s": "Gancho de ferida emocional em 2ª pessoa nas 4 primeiras palavras ('Eu sei que você odeia chegar na festa e passar a noite prendendo a respiração.') sobre tela dividida SEM A REGATA x COM A REGATA; sem 'como funciona'.",
+    "crossSectionMechanism": "Raio-X frontal da camada dupla (s11–s12) comprimindo barriga e peitoral + visão real das COSTAS (s13) com design em X alinhando a coluna de curvada para reta (corrigindo o erro da referência que desenhava o X na frente) + gauge de postura (s14).",
+    "satisfyingResult": "s15 invisível por baixo da roupa, s16 medalhão de caimento reto com linhas de prumo verdes e s17 personagem confiante em todas as fotos da festa.",
+    "mythBusting": "s09 desmente o mito de que o segredo é comprar camisa maior (CAMISA GG x COM REGATA).",
+    "wrongWayCompared": "Tela dividida SEM A REGATA x COM A REGATA no gancho (s01, s03–s04), o da esquerda travando o fôlego com barra caindo e camisa marcando (s02, s05–s07) vs o da direita tranquilo (s08).",
+    "realProductCutoutLate": "Recorte limpo em alta resolução das 3 cores reais (assets/cutout/regata_3cores.png) entra em s18 (~73,9% do vídeo) e segue sem buraco até o CTA final (CONT).",
+    "socialProof": "Sem número de vendas verificado ao vivo hoje no TikTok Shop (página retorna shell mínimo sem navegador): socialProofUnavailable=true, sem '+X vendidos' inventado na tela.",
+    "commentQuestion": "Pergunta final na fala e na tela: 'Você escolheria preta, branca ou cinza?'",
+    "visualChangeEvery3s": "21 cenas em 54,15 s (média ~2,5 s) + animações internas contínuas (barras, brilhos, etiquetas, ponteiro, selos).",
+    "noAiImageVideo": "Tudo vetorial SVG desenhado em código na library/props + foto real de catálogo recortada classicamente; nenhuma imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "SFX v3 a partir dos eventos declarados pelas peças + motion-scan; audio-qa aprovado com 0 falhas no master (video.mp4) e no web (video-web.mp4).",
+    "cartCtaFormat": "Botão 'REGATA AQUI' no pedestal laranja + seta amarela curva até o carrinho no canto inferior esquerdo; fala 'Toca em regata aqui embaixo'.",
+    "maxFiveHashtags": "5 hashtags conferidas em 17/12/2026 com tools/check-hashtags.py (todas entre 227 mil e 3,3 milhões de posts).",
+    "coverDeliverable": "Capa 1080x1920 extraída da tela dividida SEM A REGATA vs COM A REGATA (s01).",
+    "relatableCharacter": "Personagem de corpo inteiro em camisa social azul vivendo a dor (preocupado/largo) e o alívio (confiante/tranquilo) na festa."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Eu sei que você odeia chegar na festa e passar a noite prendendo a respiração. Olha esses dois: mesma camisa, só que um tem um segredo por baixo. O da esquerda trava o fôlego desde que entrou. A camisa marca a barriga, o peito aparece, e ele puxa o tecido toda hora. O da direita? Tá tranquilo, curtindo a noite. O segredo não é comprar camisa maior: por baixo, ele usa uma regata de compressão. O tecido de camada dupla segura a barriga e disfarça o peitoral na hora. Nas costas, um design em xis puxa os ombros e mantém a postura alinhada. Por baixo da roupa, ninguém percebe que você tá usando. A camisa cai reta e você nem lembra da barriga. Adivinha quem sai em todas as fotos da festa? Essa é a regata de compressão masculina: respirável, firme e em três cores — preta, branca ou cinza. Para de prender a respiração. Toca em regata aqui embaixo e me conta: você escolheria preta, branca ou cinza?",
+  "research": {
+    "whyProduct": "Recriação em 2D infográfico pedida pelo Arthur (17/12/2026) a partir da referência @jncreator0 (7714881564152270098, 715 mil views, 21,2 mil likes). Dor universal e visualmente fortíssima: prender a respiração na festa por causa da camisa marcando barriga e peitoral.",
+    "priceRange": "R$ 36,51 a R$ 69,90 (Mercado Livre / Amazon BR, 17/12/2026) — referência, não exibida no vídeo",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": null,
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "pieces": [
+      "captions",
+      "compare-items",
+      "cta-pedestal",
+      "day-timeline",
+      "gauge-meter",
+      "hero-scene",
+      "product-scale",
+      "split-vs",
+      "xray-mechanism"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3093271,
+    "#modamasculina": 3314653,
+    "#estilomasculino": 710587,
+    "#lookmasculino": 227347,
+    "#postura": 250288
+  },
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 28% a 64% dos espectadores no primeiro segundo.\n- Aos 2 s, 10 de 15 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `hand-grip-3d-v2` — 72% ainda assistem em 1 s, 54% em 2 s, média 14,4 s. Legenda que foi ao ar: \"Teu aperto de mão escorrega? A culpa nem é da mão 👀 #handgrip\".\n- Primeira cena desse vídeo: Gancho paradoxo sem 'como funciona': macro estranho de duas mãos de massinha num aperto, a mão do genro escorrega igual sabonete com bolhas; fala 'Teu aperto de mão escorrega... e a culpa nem é da mão' e título 'a culpa nem é da mão' no meio da cena (1,72 s). Personagem aos 3,3 s (almoço com o sogro), no meio (30,7 s jeito errado) e resolvido no fim (ceia, aperto firme, sogro arregala o olho). Corte transversal do antebraço com músculos e tendões (cordinhas) que dobram os dedos; mito da bolinha de borracha; sobrecarga progressiva 5→10→20 kg com fibras grandes (≥8% da largura); jeito errado x certo; produto real (recorte da foto) aos 38,77 s (66,8%), +300 vendidos com fonte, produto ≥45% da altura no CTA, seta no canto inferior esquerdo livre..\n- O segundo melhor é `papa-bolinhas-3d-v2` (71% em 1 s). Legenda: \"Agora eu sei por que a blusa faz bolinha 🤯\". Primeira cena: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'\n- Piores ganchos: `projetor-hy320-3d-v1` (36% em 1 s, média 2,5 s). Legenda: \"Cinema em casa nesse Natal por menos do que você imagina 🎄🎬\".\n- Primeira cena de `projetor-hy320-3d-v1`: s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding.\n- Regra 1 — primeiro frame. Close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá: cerca de 70% em 1 s). Proibido abrir no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto (esses abriram em 36%).\n- Regra 2 — a frase dos 2 primeiros segundos nomeia essa coisa, no meio da cena. Servem de modelo \"Teu aperto de mão escorrega? A culpa nem é da mão 👀 #handgrip\" e o segundo melhor acima. Não servem \"Cinema em casa nesse Natal por menos do que você imagina 🎄🎬\" nem a pergunta genérica de pele + kit.\n- Regra 3 — o segundo 2 continua no mesmo close. `hand-grip-3d-v2` ainda tem 54% aos 2 s; `projetor-hy320-3d-v1` cai para 19%.\n- O frame 1 sozinho não segura: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s. Não corte para oferta, explicação genérica ou personagem nesse segundo.\n- Regra 4 — não abrir falando nem escrevendo \"Como funciona...?\", \"Você sabe...?\" ou \"Você sabia...?\". Os dois melhores ainda tinham \"como funciona\" escrito na cena e seguraram pelo close do objeto; o próximo vídeo junta as duas coisas: close do objeto + paradoxo, sem anunciar o formato.\n- Regra 5 — o personagem entra depois do gancho (por volta de 3 s). `projetor-hy320-3d-v1` está em 12% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

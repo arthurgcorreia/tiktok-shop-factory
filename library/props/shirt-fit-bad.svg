@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760">
+<defs>
+  <linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4e8df5"/><stop offset="1" stop-color="#2756b0"/></linearGradient>
+  <radialGradient id="sb_belly" cx="50%" cy="64%" r="32%"><stop offset="0" stop-color="#ff5a5f" stop-opacity=".42"/><stop offset="1" stop-color="#ff5a5f" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="400" cy="726" rx="230" ry="18" fill="rgba(0,0,0,.28)"/>
+<!-- Straining dress shirt silhouette bulging at chest & belly -->
+<path d="M235 90 L335 66 Q400 105 465 66 L565 90 L670 215 L595 275 L560 220 Q608 395 618 525 Q622 625 572 695 L228 695 Q178 625 182 525 Q192 395 240 220 L205 275 L130 215 Z" fill="url(#sb)" stroke="#162d5e" stroke-width="10" stroke-linejoin="round"/>
+<!-- Collar -->
+<path d="M335 66 L400 155 L465 66 L440 120 L400 155 L360 120 Z" fill="#eef4ff" stroke="#162d5e" stroke-width="7" stroke-linejoin="round"/>
+<ellipse cx="400" cy="495" rx="195" ry="145" fill="url(#sb_belly)"/>
+<!-- Straining placket & stretched buttons -->
+<path d="M400 155 Q412 340 400 695" fill="none" stroke="#162d5e" stroke-width="6" opacity=".6"/>
+<g fill="#eef4ff" stroke="#162d5e" stroke-width="5">
+  <circle cx="403" cy="240" r="10"/><circle cx="408" cy="350" r="10"/><circle cx="410" cy="465" r="11"/><circle cx="406" cy="580" r="10"/>
+</g>
+<!-- Red tension lines (.fib pulses!) -->
+<g class="fib" stroke="#ff4d5a" stroke-width="9" fill="none" stroke-linecap="round">
+  <path d="M245 270 Q320 295 385 268"/><path d="M418 268 Q480 295 555 270"/>
+  <path d="M210 435 Q305 468 390 455"/><path d="M422 455 Q505 468 590 435"/>
+  <path d="M205 510 Q305 550 392 532"/><path d="M420 532 Q505 550 595 510"/>
+  <path d="M225 585 Q315 612 390 598"/><path d="M420 598 Q495 612 575 585"/>
+</g>
+<!-- Outward bulge arrows (.flow) -->
+<g class="flow" stroke="#ffd23f" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="18 14">
+  <path d="M190 490 L110 490"/><path d="M610 490 L690 490"/>
+  <path d="M215 290 L145 275"/><path d="M585 290 L655 275"/>
+</g>
+<g fill="#ffd23f">
+  <polygon points="95,490 128,472 128,508"/><polygon points="705,490 672,472 672,508"/>
+  <polygon points="130,272 164,262 156,294"/><polygon points="670,272 636,262 644,294"/>
+</g>
+</svg>
