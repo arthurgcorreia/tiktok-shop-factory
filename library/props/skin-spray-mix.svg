@@ -1,40 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 920">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1560">
+  
   <defs>
-    <linearGradient id="epiM" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffe0c7"/><stop offset="100%" stop-color="#eea175"/></linearGradient>
-    <linearGradient id="dermM" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#eb848e"/><stop offset="100%" stop-color="#ab394c"/></linearGradient>
-    <clipPath id="clM"><rect x="26" y="26" width="808" height="868" rx="42"/></clipPath>
+    <linearGradient id="sp-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b0c18"/><stop offset="1" stop-color="#5b1526"/></linearGradient>
+    <linearGradient id="sp-epi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c8a4"/><stop offset="1" stop-color="#e59e73"/></linearGradient>
+    <linearGradient id="sp-derm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d66c5c"/><stop offset="1" stop-color="#a83e38"/></linearGradient>
+    <linearGradient id="sp-fat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c846"/><stop offset="1" stop-color="#d9941e"/></linearGradient>
+    <linearGradient id="sp-gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7be8ff"/><stop offset="1" stop-color="#0284c7"/></linearGradient>
   </defs>
-  <rect x="20" y="20" width="820" height="880" rx="46" fill="#3b0c16" stroke="#ff4d5a" stroke-width="10"/>
-  <g clip-path="url(#clM)">
-    <rect x="26" y="26" width="808" height="440" fill="#4a101e"/>
-    <rect x="26" y="458" width="808" height="106" fill="url(#epiM)"/>
-    <rect x="26" y="564" width="808" height="330" fill="url(#dermM)"/>
-    <!-- Spray nozzle blasting pink mist from top-left -->
-    <g transform="translate(54,66) rotate(24)">
-      <rect x="0" y="20" width="120" height="72" rx="16" fill="#1e293b" stroke="#ffffff" stroke-width="5"/>
-      <circle cx="116" cy="56" r="12" fill="#ff4d6d"/>
-    </g>
-    <polygon points="184,142 740,260 660,440 165,240" fill="#ff65a3" opacity="0.28"/>
-    <!-- Swirling mixed pink perfume + green bacteria clouds -->
-    <g opacity="0.72">
-      <circle cx="196" cy="290" r="76" fill="#ff65a3"/><circle cx="300" cy="250" r="68" fill="#84cc16"/>
-      <circle cx="430" cy="285" r="84" fill="#ff65a3"/><circle cx="556" cy="255" r="74" fill="#84cc16"/>
-      <circle cx="676" cy="292" r="78" fill="#ff65a3"/><circle cx="366" cy="346" r="60" fill="#a3e635"/>
-      <circle cx="500" cy="348" r="60" fill="#ff7eb6"/>
-    </g>
-    <!-- Bacteria STILL ALIVE underneath -->
-    <g stroke="#240810" stroke-width="6">
-      <rect x="96" y="416" width="100" height="46" rx="23" fill="#84cc16" transform="rotate(-10 146 439)"/>
-      <rect x="236" y="412" width="106" height="48" rx="24" fill="#a855f7" transform="rotate(12 289 436)"/>
-      <rect x="380" y="412" width="110" height="48" rx="24" fill="#84cc16" transform="rotate(-8 435 436)"/>
-      <rect x="526" y="416" width="102" height="46" rx="23" fill="#eab308" transform="rotate(10 577 439)"/>
-      <rect x="664" y="414" width="100" height="46" rx="23" fill="#a855f7" transform="rotate(-12 714 437)"/>
-    </g>
-    <!-- Giant Red X warning -->
-    <circle cx="430" cy="184" r="82" fill="#d92638" stroke="#ffffff" stroke-width="10"/>
-    <path d="M388 142 L472 226 M472 142 L388 226" stroke="#ffffff" stroke-width="18" stroke-linecap="round"/>
-    <!-- Yellow stain warning pill -->
-    <rect x="190" y="742" width="480" height="74" rx="37" fill="#b91c1c" stroke="#ffd23f" stroke-width="6"/>
-    <text x="430" y="791" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="34" font-weight="900" fill="#ffd23f">PERFUME + BACTÉRIA = PIOR</text>
+  <rect x="0" y="0" width="1080" height="1560" fill="url(#sp-sky)"/>
+  <!-- Subtle scientific grid in upper air zone -->
+  <g stroke="rgba(255,255,255,0.08)" stroke-width="2">
+    <path d="M0 160 H1080 M0 320 H1080 M0 480 H1080 M180 0 V680 M360 0 V680 M540 0 V680 M720 0 V680 M900 0 V680"/>
   </g>
+  <!-- Edge-to-edge Epidermis -->
+  <path d="M0 640 Q180 615 360 640 Q540 665 720 640 Q900 615 1080 640 L1080 860 L0 860 Z" fill="url(#sp-epi)"/>
+  <path d="M0 640 Q180 615 360 640 Q540 665 720 640 Q900 615 1080 640" fill="none" stroke="#fff0df" stroke-width="10" opacity="0.65"/>
+  <!-- Epidermal cell mosaic -->
+  <g fill="rgba(180,95,55,0.22)" stroke="rgba(255,235,215,0.28)" stroke-width="3">
+    <rect x="20" y="695" width="90" height="50" rx="18"/><rect x="130" y="705" width="90" height="50" rx="18"/>
+    <rect x="330" y="700" width="90" height="50" rx="18"/><rect x="440" y="710" width="80" height="48" rx="18"/>
+    <rect x="640" y="700" width="90" height="50" rx="18"/><rect x="850" y="698" width="95" height="50" rx="18"/>
+    <rect x="965" y="705" width="95" height="50" rx="18"/>
+  </g>
+  <!-- Edge-to-edge Dermis -->
+  <path d="M0 845 Q270 875 540 845 Q810 815 1080 845 L1080 1290 L0 1290 Z" fill="url(#sp-derm)"/>
+  <!-- Collagen fibers & capillaries -->
+  <g fill="none" stroke="rgba(255,180,170,0.25)" stroke-width="8" stroke-linecap="round">
+    <path d="M20 960 Q200 920 380 970 M680 940 Q880 980 1060 930 M40 1120 Q220 1160 400 1110 M660 1130 Q860 1090 1050 1140"/>
+  </g>
+  <g fill="none" stroke="#ff5d73" stroke-width="9" stroke-linecap="round" opacity="0.6">
+    <path d="M0 1040 Q140 1010 220 1060 Q320 1100 460 1040"/>
+    <path d="M620 1050 Q760 1000 880 1060 Q980 1100 1080 1040"/>
+  </g>
+  <!-- Edge-to-edge Subcutaneous Fat Lobules -->
+  <path d="M0 1275 Q270 1245 540 1275 Q810 1305 1080 1275 L1080 1560 L0 1560 Z" fill="url(#sp-fat)"/>
+  <g fill="#ffe17d" stroke="#b9770e" stroke-width="6" opacity="0.88">
+    <ellipse cx="95" cy="1370" rx="78" ry="52"/><ellipse cx="255" cy="1385" rx="82" ry="54"/>
+    <ellipse cx="425" cy="1372" rx="80" ry="50"/><ellipse cx="595" cy="1385" rx="82" ry="54"/>
+    <ellipse cx="765" cy="1370" rx="80" ry="52"/><ellipse cx="945" cy="1382" rx="92" ry="54"/>
+    <ellipse cx="165" cy="1485" rx="88" ry="52"/><ellipse cx="355" cy="1495" rx="88" ry="50"/>
+    <ellipse cx="545" cy="1485" rx="90" ry="52"/><ellipse cx="735" cy="1495" rx="88" ry="50"/>
+    <ellipse cx="925" cy="1485" rx="95" ry="52"/>
+  </g>
+  <!-- 3 Sweat glands + ducts reaching pores at x=250, 540, 830 -->
+  <g>
+    
+      <path d="M250 642 Q232 760 262 880 Q234 990 250 1105" fill="none" stroke="#18223d" stroke-width="34" stroke-linecap="round"/>
+      <path d="M250 642 Q232 760 262 880 Q234 990 250 1105" fill="none" stroke="url(#sp-gl)" stroke-width="22" stroke-linecap="round"/>
+      <ellipse cx="250" cy="642" rx="34" ry="14" fill="#6b2b2b" stroke="#ffd8bc" stroke-width="5"/>
+      <g transform="translate(250,1155)">
+        <circle cx="-26" cy="-14" r="34" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="26" cy="-10" r="32" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="0" cy="24" r="36" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="-12" cy="-22" r="12" fill="#d8f8ff" opacity="0.7"/>
+      </g>
+    
+      <path d="M540 642 Q522 760 552 880 Q524 990 540 1105" fill="none" stroke="#18223d" stroke-width="34" stroke-linecap="round"/>
+      <path d="M540 642 Q522 760 552 880 Q524 990 540 1105" fill="none" stroke="url(#sp-gl)" stroke-width="22" stroke-linecap="round"/>
+      <ellipse cx="540" cy="642" rx="34" ry="14" fill="#6b2b2b" stroke="#ffd8bc" stroke-width="5"/>
+      <g transform="translate(540,1155)">
+        <circle cx="-26" cy="-14" r="34" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="26" cy="-10" r="32" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="0" cy="24" r="36" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="-12" cy="-22" r="12" fill="#d8f8ff" opacity="0.7"/>
+      </g>
+    
+      <path d="M830 642 Q812 760 842 880 Q814 990 830 1105" fill="none" stroke="#18223d" stroke-width="34" stroke-linecap="round"/>
+      <path d="M830 642 Q812 760 842 880 Q814 990 830 1105" fill="none" stroke="url(#sp-gl)" stroke-width="22" stroke-linecap="round"/>
+      <ellipse cx="830" cy="642" rx="34" ry="14" fill="#6b2b2b" stroke="#ffd8bc" stroke-width="5"/>
+      <g transform="translate(830,1155)">
+        <circle cx="-26" cy="-14" r="34" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="26" cy="-10" r="32" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="0" cy="24" r="36" fill="url(#sp-gl)" stroke="#18223d" stroke-width="8"/>
+        <circle cx="-12" cy="-22" r="12" fill="#d8f8ff" opacity="0.7"/>
+      </g>
+    
+  </g>
+  <!-- Side anatomical layer callout pills -->
+  <g font-family="Nunito,sans-serif" font-weight="900" font-size="24">
+    <rect x="24" y="756" width="168" height="42" rx="14" fill="rgba(14,22,48,0.85)" stroke="#ffd8bc" stroke-width="3"/>
+    <text x="108" y="785" text-anchor="middle" fill="#ffd8bc">EPIDERME</text>
+    <rect x="24" y="1020" width="150" height="42" rx="14" fill="rgba(14,22,48,0.85)" stroke="#ff9aa2" stroke-width="3"/>
+    <text x="99" y="1049" text-anchor="middle" fill="#ff9aa2">DERME</text>
+    <rect x="24" y="1310" width="196" height="42" rx="14" fill="rgba(14,22,48,0.85)" stroke="#ffe17d" stroke-width="3"/>
+    <text x="122" y="1339" text-anchor="middle" fill="#ffe17d">GLÂNDULAS</text>
+  </g>
+  <!-- Heavy synthetic perfume + alcohol mist cloud -->
+  <g fill="#fb7185" opacity="0.28">
+    <ellipse cx="540" cy="360" rx="460" ry="230"/>
+  </g>
+  <!-- Spray mist jets coming from top -->
+  <g stroke="#fda4af" stroke-width="8" stroke-dasharray="16 14" opacity="0.85">
+    <line x1="540" y1="150" x2="220" y2="570"/><line x1="540" y1="150" x2="390" y2="580"/>
+    <line x1="540" y1="150" x2="540" y2="585"/><line x1="540" y1="150" x2="690" y2="580"/>
+    <line x1="540" y1="150" x2="860" y2="570"/>
+  </g>
+  <!-- Thick yellow-white chemical residue & aluminum plugs jamming all 3 pores -->
+  <path d="M0 595 Q270 565 540 595 Q810 625 1080 595 L1080 658 L0 658 Z" fill="#eab308" opacity="0.72"/>
+  
+    <path d="M214 610 L286 610 L272 725 L228 725 Z" fill="#94a3b8" stroke="#18223d" stroke-width="7"/>
+    <text x="250" y="678" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="26" fill="#18223d">✕</text>
+  
+    <path d="M504 610 L576 610 L562 725 L518 725 Z" fill="#94a3b8" stroke="#18223d" stroke-width="7"/>
+    <text x="540" y="678" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="26" fill="#18223d">✕</text>
+  
+    <path d="M794 610 L866 610 L852 725 L808 725 Z" fill="#94a3b8" stroke="#18223d" stroke-width="7"/>
+    <text x="830" y="678" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="26" fill="#18223d">✕</text>
+  
+  <!-- Bacteria STILL alive underneath/around the perfume mist -->
+  <g stroke="#18223d" stroke-width="6">
+    <ellipse cx="380" cy="560" rx="46" ry="24" fill="#a3e635" transform="rotate(-14 380 560)"/>
+    <ellipse cx="700" cy="560" rx="46" ry="24" fill="#a3e635" transform="rotate(14 700 560)"/>
+    <ellipse cx="540" cy="545" rx="48" ry="24" fill="#bef264"/>
+  </g>
+  <!-- Warning callout cards -->
+  <rect x="64" y="275" width="952" height="132" rx="28" fill="rgba(50,10,20,0.92)" stroke="#ff4d5a" stroke-width="6"/>
+  <text x="540" y="335" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="38" fill="#ffd23f">PERFUME + SUOR + RESÍDUO AMARELO</text>
+  <text x="540" y="383" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="800" font-size="30" fill="#fecdd3">DISFARÇA POR HORAS • MANCHA A CAMISETA</text>
 </svg>

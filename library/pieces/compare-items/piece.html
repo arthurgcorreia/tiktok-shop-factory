@@ -25,7 +25,7 @@ ids.forEach(function(k,j){var e=$('i'+k),sv=e.querySelector('svg'),vb=sv.viewBox
  e.style.left=(X[j]-W/2)+'px';e.style.top=(+P.ITEM_Y-h/2)+'px';
  var tc=P['TINT'+k];if(on(tc))e.querySelectorAll('.tint').forEach(function(x){x.setAttribute('fill',tc);});
  var tg=e.querySelector('.ci-tag');if(!on(P['TAG'+k]))tg.style.display='none';
- var t=+P['T'+k];tl.fromTo(e,{scale:.35,rotation:-6},{scale:1,rotation:0,duration:.25,ease:'back.out(1.9)',transformOrigin:'50% 80%'},t);
+ var t=+P['T'+k];tl.fromTo(e,{scale:.84,opacity:.9,rotation:-3},{scale:1,opacity:1,rotation:0,duration:.22,ease:'back.out(1.9)',transformOrigin:'50% 80%'},t);
  if(on(P['TAG'+k]))tl.fromTo(tg,{scale:0},{scale:1,duration:.22,ease:'back.out(2.4)'},t+.12);
  var TA=+P.T_ACTION;
  if(P.ACTION==='lift'){tl.to(e,{y:-70,duration:.3,ease:'power2.out'},TA+j*.05);tl.to(e,{y:-40,duration:.5,ease:'sine.inOut',yoyo:true,repeat:Math.max(0,Math.floor((D-TA-.3)/.5)-1)},TA+.3+j*.05);}

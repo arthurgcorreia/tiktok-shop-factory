@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <rect x="16" y="16" width="228" height="228" rx="40" fill="#1a1026" stroke="#ff4d5a" stroke-width="10"/>
+  <path d="M56 168 A74 74 0 0 1 204 168" fill="none" stroke="#3b2238" stroke-width="24" stroke-linecap="round"/>
+  <path d="M56 168 A74 74 0 0 1 196 132" fill="none" stroke="#ff3b4e" stroke-width="24" stroke-linecap="round"/>
+  <path d="M130 168 L184 114" stroke="#ffd23f" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="130" cy="168" r="16" fill="#ffd23f" stroke="#18223d" stroke-width="5"/>
+  <text x="130" y="218" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="28" fill="#ff9aa2">ODOR ALTO</text>
+</svg>

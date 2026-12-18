@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <rect x="16" y="16" width="228" height="228" rx="40" fill="#10243e" stroke="#38bdf8" stroke-width="10"/>
+  <rect x="44" y="106" width="172" height="28" rx="10" fill="#94a3b8" stroke="#18223d" stroke-width="7"/>
+  <rect x="34" y="74" width="32" height="92" rx="12" fill="#38bdf8" stroke="#18223d" stroke-width="7"/>
+  <rect x="194" y="74" width="32" height="92" rx="12" fill="#38bdf8" stroke="#18223d" stroke-width="7"/>
+  <text x="130" y="218" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="28" fill="#ffd23f">TREINO</text>
+</svg>

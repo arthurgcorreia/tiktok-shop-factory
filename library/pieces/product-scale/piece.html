@@ -14,12 +14,17 @@
 .ps-f{position:absolute;left:0;right:0;top:{{FEAT_Y}}px;display:flex;justify-content:center;z-index:7}
 .ps-f .st-tag{position:relative;font-size:48px;background:#1f8f5f}
 #{{ID}}-sold{position:absolute;left:{{SOLD_X}}px;top:{{SOLD_Y}}px;z-index:8}
+#{{ID}}-specs{position:absolute;top:460px;width:490px;display:flex;flex-direction:column;gap:24px;z-index:6}
+.ps-card{background:rgba(10,22,48,.92);border:5px solid #38bdf8;border-radius:28px;padding:22px 26px;box-shadow:0 10px 0 rgba(0,0,0,.38)}
+.ps-ct{font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:40px;line-height:1.08;color:#ffd23f}
+.ps-cs{font-family:'Baloo 2',Nunito,sans-serif;font-weight:700;font-size:30px;line-height:1.15;color:#eef6ff;margin-top:6px}
 </style>
 <div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
   <!--@include stage.html-->
   <div id="{{ID}}-halo" class="st-glow"></div>
   <div id="{{ID}}-pw"><img id="{{ID}}-ph" src="{{PHOTO}}" alt=""/></div>
   <div id="{{ID}}-sc"><div id="{{ID}}-rail"></div><div id="{{ID}}-ticks"></div><div id="{{ID}}-mk"></div><div id="{{ID}}-val" class="tx"></div></div>
+  <div id="{{ID}}-specs"></div>
   <div id="{{ID}}-f1" class="ps-f"><div class="st-tag">{{F1}}</div></div>
   <div id="{{ID}}-f2" class="ps-f"><div class="st-tag">{{F2}}</div></div>
   <div id="{{ID}}-f3" class="ps-f"><div class="st-tag">{{F3}}</div></div>
@@ -29,15 +34,21 @@
 //@include stage.js
 function $(s){return document.getElementById(I+'-'+s);}
 stageSetup(tl,I,P,D);
-var TI=+P.T_IN;if(on(P.CONT))gsap.set('#'+I+'-pw',{scale:1,opacity:1});else tl.fromTo('#'+I+'-pw',{scale:.7,opacity:.45},{scale:1,opacity:1,duration:.22,ease:'back.out(1.6)'},TI);
+var TI=+P.T_IN;if(on(P.CONT))gsap.set('#'+I+'-pw',{scale:1,opacity:1});else tl.fromTo('#'+I+'-pw',{scale:.82,opacity:.75},{scale:1,opacity:1,duration:.22,ease:'back.out(1.6)'},TI);
 tl.to('#'+I+'-pw',{scale:1.05,duration:Math.max(.5,D-TI-.3),ease:'none'},TI+.3);
 tl.fromTo('#'+I+'-halo',{opacity:.6},{opacity:1,duration:.8,ease:'sine.inOut',yoyo:true,repeat:Math.max(0,Math.floor(D/.8)-1)},0);
 var so=on(P.SCALE);$('sc').style.display=so?'block':'none';
 if(so){var mn=+P.S_MIN,mx=+P.S_MAX,H=+P.SCALE_H,u=P.UNIT||'';function yv(v){return H*(1-(v-mn)/(mx-mn));}
  for(var v=mn;v<=mx+1e-6;v+=+P.S_STEP){var i=document.createElement('i');i.style.top=(yv(v)-3)+'px';$('ticks').appendChild(i);}
  var o={v:+P.S_FROM},mk=$('mk'),vl=$('val');function upd(){var y=yv(o.v);mk.style.top=y+'px';vl.style.top=y+'px';vl.textContent=Math.round(o.v)+' '+u;}
- upd();if(!on(P.CONT))tl.fromTo('#'+I+'-sc',{opacity:0},{opacity:1,duration:.15},0);
+ upd();if(!on(P.CONT))tl.fromTo('#'+I+'-sc',{opacity:.4},{opacity:1,duration:.15},0);
  tl.to(o,{v:+P.S_TO,duration:Math.max(1,+P.S_TICKS)*.1,ease:'none',onUpdate:upd},+P.T_SCALE);}
+var sp=P.SPEC_CARDS||[];
+if(sp.length){var box=$('specs');box.style.left=(P.SPEC_SIDE==='left'?'56px':'534px');
+ sp.forEach(function(c,k){var cd=document.createElement('div');cd.className='ps-card';cd.style.borderColor=c.color||'#38bdf8';
+  cd.innerHTML='<div class="ps-ct" style="color:'+(c.color||'#ffd23f')+'">'+c.title+'</div><div class="ps-cs">'+(c.sub||'')+'</div>';
+  box.appendChild(cd);tl.fromTo(cd,{x:P.SPEC_SIDE==='left'?-30:30,opacity:.75},{x:0,opacity:1,duration:.22,ease:'back.out(1.6)'},.08+k*.18);});}
+else $('specs').style.display='none';
 var fs=[1,2,3].filter(function(k){return on(P['F'+k]);});[1,2,3].forEach(function(k){if(fs.indexOf(k)<0)$('f'+k).style.display='none';});
 fs.forEach(function(k,j){var e='#'+I+'-f'+k+' .st-tag',t=+P['T_F'+k];tl.fromTo(e,{scale:0,opacity:1},{scale:1,duration:.25,ease:'back.out(2.2)'},t);
  var nx=fs[j+1];if(nx)tl.to(e,{opacity:0,duration:.08},+P['T_F'+nx]-.02);});

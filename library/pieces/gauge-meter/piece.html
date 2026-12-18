@@ -4,30 +4,42 @@
 /*@include stage.css*/
 #{{ID}}-g{position:absolute;left:0;top:0;overflow:visible;z-index:3}
 #{{ID}}-lab{position:absolute;left:0;right:0;top:{{LABEL_Y}}px;font-size:{{LABEL_SIZE}}px;z-index:5}
-.gm-end{position:absolute;top:1010px;font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:40px;color:#fff;opacity:.85;z-index:4}
+.gm-end{position:absolute;top:940px;font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:40px;color:#fff;opacity:.92;z-index:4}
+#{{ID}}-stats{position:absolute;left:70px;top:1100px;width:940px;display:grid;grid-template-columns:1fr 1fr;gap:18px;z-index:5}
+.gm-st{background:rgba(8,28,24,.9);border:5px solid #34d399;border-radius:26px;padding:16px 22px;box-shadow:0 10px 0 rgba(0,0,0,.35)}
+.gm-sl{font-family:'Baloo 2',Nunito,sans-serif;font-weight:700;font-size:28px;color:#a7f3d0;letter-spacing:.5px}
+.gm-sv{font-family:'Baloo 2',Nunito,sans-serif;font-weight:800;font-size:40px;color:#ffd23f;line-height:1.08}
 </style>
 <div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DUR}}">
   <!--@include stage.html-->
   <svg id="{{ID}}-g" width="1080" height="1920" viewBox="0 0 1080 1920">
     <defs><linearGradient id="{{ID}}-gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff4d4d"/><stop offset=".5" stop-color="#ffd23f"/><stop offset="1" stop-color="#2ecc71"/></linearGradient></defs>
-    <path d="M200 940 A340 340 0 0 1 880 940" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="70" stroke-linecap="round"/>
-    <path id="{{ID}}-arc" d="M200 940 A340 340 0 0 1 880 940" fill="none" stroke="url(#{{ID}}-gr)" stroke-width="70" stroke-linecap="round" stroke-dasharray="1068" stroke-dashoffset="1068"/>
-    <g stroke="rgba(255,255,255,.55)" stroke-width="8" stroke-linecap="round"><path d="M300 940 L330 940"/><path d="M369 770 L390 791"/><path d="M540 700 L540 730"/><path d="M711 770 L690 791"/><path d="M780 940 L750 940"/></g>
-    <g id="{{ID}}-nd"><path d="M540 952 L540 650" stroke="#ffd23f" stroke-width="22" stroke-linecap="round"/><path d="M540 952 L540 650" stroke="#fff6c8" stroke-width="7" stroke-linecap="round"/></g>
-    <circle cx="540" cy="940" r="42" fill="#ffd23f" stroke="#1d2446" stroke-width="10"/>
+    <path d="M135 870 A405 405 0 0 1 945 870" fill="none" stroke="rgba(111,211,255,.22)" stroke-width="10" stroke-dasharray="18 16"/>
+    <path d="M190 870 A350 350 0 0 1 890 870" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="76" stroke-linecap="round"/>
+    <path id="{{ID}}-arc" d="M190 870 A350 350 0 0 1 890 870" fill="none" stroke="url(#{{ID}}-gr)" stroke-width="76" stroke-linecap="round" stroke-dasharray="1100" stroke-dashoffset="1100"/>
+    <g stroke="rgba(255,255,255,.6)" stroke-width="8" stroke-linecap="round"><path d="M292 870 L324 870"/><path d="M364 694 L386 716"/><path d="M540 622 L540 654"/><path d="M716 694 L694 716"/><path d="M788 870 L756 870"/></g>
+    <g id="{{ID}}-nd"><path d="M540 882 L540 572" stroke="#ffd23f" stroke-width="24" stroke-linecap="round"/><path d="M540 882 L540 572" stroke="#fff6c8" stroke-width="8" stroke-linecap="round"/></g>
+    <circle cx="540" cy="870" r="46" fill="#ffd23f" stroke="#1d2446" stroke-width="10"/>
   </svg>
-  <div class="gm-end" style="left:150px">{{LOW}}</div><div class="gm-end" style="right:150px">{{HIGH}}</div>
+  <div class="gm-end" style="left:120px">{{LOW}}</div><div class="gm-end" style="right:120px">{{HIGH}}</div>
   <div id="{{ID}}-lab" class="tx" style="color:{{LABEL_COLOR}}">{{LABEL}}</div>
+  <div id="{{ID}}-stats"></div>
 </div>
 <script>(function(){var I="{{ID}}",D={{DUR}},P={{PARAMS}};var tl=gsap.timeline({paused:true});
 //@include stage.js
+function $(s){return document.getElementById(I+'-'+s);}
 stageSetup(tl,I,P,D);
 var F=+P.FROM,T=+P.TO,ND=+P.NEEDLE_DUR,TN=+P.T_NEEDLE;
-gsap.set('#'+I+'-nd',{rotation:-90+180*F,svgOrigin:'540 940'});gsap.set('#'+I+'-arc',{attr:{'stroke-dashoffset':1068*(1-F)}});
-tl.to('#'+I+'-nd',{rotation:-90+180*T,duration:ND,ease:'back.out(1.4)',svgOrigin:'540 940'},TN);
-tl.to('#'+I+'-arc',{attr:{'stroke-dashoffset':1068*(1-T)},duration:ND,ease:'power2.out'},TN);
-tl.fromTo('#'+I+'-g',{scale:.85,opacity:0},{scale:1,opacity:1,duration:.2,ease:'back.out(1.6)',transformOrigin:'540px 900px'},0);
-document.getElementById(I+'-lab').style.opacity=on(P.LABEL)?1:0;
-if(on(P.LABEL))tl.fromTo('#'+I+'-lab',{scale:0},{scale:1,duration:.25,ease:'back.out(2.2)'},+P.T_LABEL);
+gsap.set('#'+I+'-nd',{rotation:-90+180*F,svgOrigin:'540 870'});gsap.set('#'+I+'-arc',{attr:{'stroke-dashoffset':1100*(1-F)}});
+tl.to('#'+I+'-nd',{rotation:-90+180*T,duration:ND,ease:'back.out(1.4)',svgOrigin:'540 870'},TN);
+tl.to('#'+I+'-arc',{attr:{'stroke-dashoffset':1100*(1-T)},duration:ND,ease:'power2.out'},TN);
+tl.fromTo('#'+I+'-g',{scale:.9,opacity:.85},{scale:1,opacity:1,duration:.18,ease:'back.out(1.5)',transformOrigin:'540px 830px'},0);
+$('lab').style.opacity=on(P.LABEL)?1:0;
+if(on(P.LABEL))tl.fromTo('#'+I+'-lab',{scale:.75,opacity:.6},{scale:1,opacity:1,duration:.24,ease:'back.out(2)'},+P.T_LABEL);
+var stats=P.STATS||[];
+if(stats.length){stats.forEach(function(s,k){var el=document.createElement('div');el.className='gm-st';el.style.borderColor=s.color||'#34d399';
+ el.innerHTML='<div class="gm-sl">'+s.label+'</div><div class="gm-sv" style="color:'+(s.color||'#ffd23f')+'">'+s.value+'</div>';
+ $('stats').appendChild(el);tl.fromTo(el,{y:22,opacity:.75},{y:0,opacity:1,duration:.22,ease:'back.out(1.6)'},.15+k*.16);});}
+else $('stats').style.display='none';
 window.__timelines[I]=tl;})();</script>
 </template>

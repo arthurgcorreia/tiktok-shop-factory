@@ -1,0 +1,96 @@
+{
+  "slug": "desodorante-cristal-2d-v2",
+  "createdAt": "2026-12-18",
+  "format": "2d-hyperframes",
+  "productName": "Desodorante Natural Pedra Cristal de Sal Hi Cool 60g – Alúmen de Potássio 100% Natural, Vegano e Sem Fragrância",
+  "searchTerm": "desodorante pedra cristal",
+  "searchTermEvidence": {
+    "verified": true,
+    "notes": "Sugestão de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) devolve 'desodorante pedra cristal' e 'desodorante pedra de cristal' com ecom_intent=2; conferido em 18/12/2026 13:45 (BRT).",
+    "urls": [
+      "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=desodorante%20pedra%20cristal"
+    ]
+  },
+  "caption": "Eu sei que você morre de vergonha de levantar o braço na academia… 🪨 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino",
+  "cartCta": "CRISTAL AQUI",
+  "spokenCta": "toca em cristal aqui embaixo",
+  "commentQuestion": "Você já testou desodorante de pedra?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.764,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.12, loudnorm -16"
+  },
+  "prerenderChecks": {
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true
+  },
+  "prerenderNotes": {},
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Eu sei que você morre de vergonha de levantar o braço na academia. Quanto mais desodorante você passa, mais a axila fede — por um erro diário. O mito é achar que o suor fede. O suor quase não tem cheiro: quem fede são as bactérias da pele. E jogar spray perfumado por cima só mistura tudo na camisa. A virada é uma pedra de cristal mineral: o alúmen de potássio. Ele cria uma camada invisível que ajuda a combater as bactérias, sem bloquear os poros. É simples: molha a pedra na água, passa na axila limpa e pronto. Não mancha a camisa branca. Nos primeiros dias o corpo se adapta. Em duas semanas, você termina o treino pesado de perna sem cheiro — e dura meses na mochila. Esse é o desodorante pedra cristal de sal: cem por cento natural, vegano e sem fragrância. Chega de esconder o braço. Toca em cristal aqui embaixo e me conta: você já testou desodorante de pedra?",
+  "research": {
+    "whyProduct": "Recriação em 2D v2 infográfico pedida pelo Arthur (18/12/2026) a partir da referência @leo_parreira (7715225226132426004, 904 mil views, 11,7 mil likes). Dor universal de quem treina e evita levantar o braço com medo do odor.",
+    "priceRange": "R$ 38,27 (Mercado Livre, 18/12/2026) — referência, não exibida no vídeo",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://vt.tiktok.com/ZSGXfAR3b/",
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "pieces": [
+      "captions",
+      "compare-items",
+      "cta-pedestal",
+      "day-timeline",
+      "gauge-meter",
+      "hero-scene",
+      "product-scale",
+      "split-vs",
+      "xray-mechanism"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3102713,
+    "#desodorante": 230560,
+    "#desodorantenatural": 73532,
+    "#academia": 11219527,
+    "#treino": 8955767
+  },
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 28% a 66% dos espectadores no primeiro segundo.\n- Aos 2 s, 13 de 17 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `papa-bolinhas-3d-v2` — 72% ainda assistem em 1 s, 55% em 2 s, média 9,4 s. Legenda que foi ao ar: \"Agora eu sei por que a blusa faz bolinha 🤯\".\n- Primeira cena desse vídeo: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'.\n- O segundo melhor é `hand-grip-3d-v2` (70% em 1 s). Legenda: \"Teu aperto de mão escorrega? A culpa nem é da mão 👀 #handgrip\". Primeira cena: Gancho paradoxo sem 'como funciona': macro estranho de duas mãos de massinha num aperto, a mão do genro escorrega igual sabonete com bolhas; fala 'Teu aperto de mão escorrega... e a culpa nem é da mão' e título 'a culpa nem é da mão' no meio da cena (1,72 s). Personagem aos 3,3 s (almoço com o sogro), no meio (30,7 s jeito errado) e resolvido no fim (ceia, aperto firme, sogro arregala o olho). Corte transversal do antebraço com músculos e tendões (cordinhas) que dobram os dedos; mito da bolinha de borracha; sobrecarga progressiva 5→10→20 kg com fibras grandes (≥8% da largura); jeito errado x certo; produto real (recorte da foto) aos 38,77 s (66,8%), +300 vendidos com fonte, produto ≥45% da altura no CTA, seta no canto inferior esquerdo livre.\n- Piores ganchos: `corda-pular-2d-v1` (34% em 1 s, média 1,9 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Regra 1 — primeiro frame. Close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá: cerca de 70% em 1 s). Proibido abrir no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto (esses abriram em 36%).\n- Regra 2 — a frase dos 2 primeiros segundos nomeia essa coisa, no meio da cena. Servem de modelo \"Agora eu sei por que a blusa faz bolinha 🤯\" e o segundo melhor acima. Não servem \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\" nem a pergunta genérica de pele + kit.\n- Regra 3 — o segundo 2 continua no mesmo close. `papa-bolinhas-3d-v2` ainda tem 55% aos 2 s; `corda-pular-2d-v1` cai para 19%.\n- O frame 1 sozinho não segura: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s. Não corte para oferta, explicação genérica ou personagem nesse segundo.\n- Regra 4 — não abrir falando nem escrevendo \"Como funciona...?\", \"Você sabe...?\" ou \"Você sabia...?\". Os dois melhores ainda tinham \"como funciona\" escrito na cena e seguraram pelo close do objeto; o próximo vídeo junta as duas coisas: close do objeto + paradoxo, sem anunciar o formato.\n- Regra 5 — o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 13% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

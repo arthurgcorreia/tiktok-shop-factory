@@ -1,238 +1,246 @@
 {
- "id": "product-scale",
- "version": 1,
- "status": "validated",
- "roles": [
-  "product",
-  "proof"
- ],
- "family": "2d-v2-infografico",
- "description": "Produto REAL recortado (foto oficial, nunca IA) com contorno e halo em fundo escuro, régua de carga vertical cujo marcador sobe contando (S_FROM→S_TO), selos de característica um por vez e prova social opcional (só com número real e fonte).",
- "duration": {
-  "min": 2,
-  "max": 8,
-  "default": 3.5
- },
- "params": {
-  "BG1": {
-   "type": "color",
-   "default": "#1b2d57"
+  "id": "product-scale",
+  "version": 1,
+  "status": "validated",
+  "roles": [
+    "product",
+    "proof"
+  ],
+  "family": "2d-v2-infografico",
+  "description": "Produto REAL recortado (foto oficial, nunca IA) com contorno e halo em fundo escuro, régua de carga vertical cujo marcador sobe contando (S_FROM→S_TO), selos de característica um por vez e prova social opcional (só com número real e fonte).",
+  "duration": {
+    "min": 2,
+    "max": 8,
+    "default": 3.5
   },
-  "BG2": {
-   "type": "color",
-   "default": "#0a1430"
-  },
-  "STAGE": {
-   "type": "enum",
-   "values": [
-    "grid",
-    "rays",
-    "plain"
-   ],
-   "default": "grid",
-   "doc": "grid = grade + cantoneiras (cenas de mecanismo/infográfico); rays = raios + brilhos (conquista, resultado, CTA); plain = só o gradiente"
-  },
-  "CHAPTER": {
-   "type": "text",
-   "default": "",
-   "maxLen": 34,
-   "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
-  },
-  "CH_COLOR": {
-   "type": "color",
-   "default": "#1f8f5f"
-  },
-  "SUB": {
-   "type": "text",
-   "default": "",
-   "maxLen": 34,
-   "doc": "pílula amarela abaixo do capítulo"
-  },
-  "SUB_COLOR": {
-   "type": "color",
-   "default": "#ffd23f"
-  },
-  "PHOTO": {
-   "type": "image",
-   "required": true,
-   "default": ""
-  },
-  "HEIGHT": {
-   "type": "number",
-   "default": 760
-  },
-  "PHOTO_X": {
-   "type": "number",
-   "default": 430
-  },
-  "PHOTO_Y": {
-   "type": "number",
-   "default": 800
-  },
-  "T_IN": {
-   "type": "number",
-   "default": 0.1
-  },
-  "SCALE": {
-   "type": "bool",
-   "default": true
-  },
-  "S_MIN": {
-   "type": "number",
-   "default": 5
-  },
-  "S_MAX": {
-   "type": "number",
-   "default": 60
-  },
-  "S_STEP": {
-   "type": "number",
-   "default": 5
-  },
-  "S_FROM": {
-   "type": "number",
-   "default": 5
-  },
-  "S_TO": {
-   "type": "number",
-   "default": 20
-  },
-  "UNIT": {
-   "type": "text",
-   "default": "kg",
-   "maxLen": 4
-  },
-  "T_SCALE": {
-   "type": "number",
-   "default": 0.5
-  },
-  "S_TICKS": {
-   "type": "number",
-   "default": 8,
-   "doc": "ticks de 0,1 s"
-  },
-  "SCALE_X": {
-   "type": "number",
-   "default": 900
-  },
-  "SCALE_TOP": {
-   "type": "number",
-   "default": 430
-  },
-  "SCALE_H": {
-   "type": "number",
-   "default": 760
-  },
-  "F1": {
-   "type": "text",
-   "default": "",
-   "maxLen": 28
-  },
-  "F2": {
-   "type": "text",
-   "default": "",
-   "maxLen": 28
-  },
-  "F3": {
-   "type": "text",
-   "default": "",
-   "maxLen": 28
-  },
-  "T_F1": {
-   "type": "number",
-   "default": 0.6
-  },
-  "T_F2": {
-   "type": "number",
-   "default": 1.6
-  },
-  "T_F3": {
-   "type": "number",
-   "default": 2.6
-  },
-  "FEAT_Y": {
-   "type": "number",
-   "default": 1215
-  },
-  "SOLD": {
-   "type": "text",
-   "default": "",
-   "maxLen": 24
-  },
-  "T_SOLD": {
-   "type": "number",
-   "default": 0.8
-  },
-  "SOLD_X": {
-   "type": "number",
-   "default": 90
-  },
-  "SOLD_Y": {
-   "type": "number",
-   "default": 420
-  },
-  "CONT": {
-   "type": "bool",
-   "default": false,
-   "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
-  }
- },
- "sfx": [
-  {
-   "t": "T_IN",
-   "type": "grow",
-   "label": "produto entra"
-  },
-  {
-   "t": "T_SCALE",
-   "type": "counter",
-   "label": "régua de carga sobe",
-   "count": "S_TICKS",
-   "every": 0.1,
-   "if": "SCALE"
-  },
-  {
-   "t": "T_F1",
-   "type": "appear",
-   "label": "selo 1",
-   "if": "F1"
-  },
-  {
-   "t": "T_F2",
-   "type": "appear",
-   "label": "selo 2",
-   "if": "F2"
-  },
-  {
-   "t": "T_F3",
-   "type": "appear",
-   "label": "selo 3",
-   "if": "F3"
-  },
-  {
-   "t": "T_SOLD",
-   "type": "appear",
-   "label": "prova social",
-   "if": "SOLD"
-  }
- ],
- "semantic": {
-  "productReveal": "T_IN",
-  "proof": {
-   "t": "T_SOLD",
-   "text": "SOLD",
-   "if": "SOLD"
-  }
- },
- "preview": {
-  "duration": 3.5,
   "params": {
-   "PHOTO": "preview:product.png",
-   "CHAPTER": "HAND GRIP AJUSTÁVEL",
-   "F1": "MOLA DE AÇO",
-   "F2": "CONTADOR NO CABO",
-   "T_F2": 2.0,
-   "T_SCALE": 0.6
+    "BG1": {
+      "type": "color",
+      "default": "#1b2d57"
+    },
+    "BG2": {
+      "type": "color",
+      "default": "#0a1430"
+    },
+    "STAGE": {
+      "type": "enum",
+      "values": [
+        "grid",
+        "rays",
+        "plain"
+      ],
+      "default": "grid",
+      "doc": "grid = grade + cantoneiras (cenas de mecanismo/infográfico); rays = raios + brilhos (conquista, resultado, CTA); plain = só o gradiente"
+    },
+    "CHAPTER": {
+      "type": "text",
+      "default": "",
+      "maxLen": 34,
+      "doc": "medalhão de capítulo no topo (ex.: DIA 15 · MÚSCULOS ATIVOS)"
+    },
+    "CH_COLOR": {
+      "type": "color",
+      "default": "#1f8f5f"
+    },
+    "SUB": {
+      "type": "text",
+      "default": "",
+      "maxLen": 34,
+      "doc": "pílula amarela abaixo do capítulo"
+    },
+    "SUB_COLOR": {
+      "type": "color",
+      "default": "#ffd23f"
+    },
+    "PHOTO": {
+      "type": "image",
+      "required": true,
+      "default": ""
+    },
+    "HEIGHT": {
+      "type": "number",
+      "default": 760
+    },
+    "PHOTO_X": {
+      "type": "number",
+      "default": 430
+    },
+    "PHOTO_Y": {
+      "type": "number",
+      "default": 800
+    },
+    "T_IN": {
+      "type": "number",
+      "default": 0.1
+    },
+    "SCALE": {
+      "type": "bool",
+      "default": true
+    },
+    "S_MIN": {
+      "type": "number",
+      "default": 5
+    },
+    "S_MAX": {
+      "type": "number",
+      "default": 60
+    },
+    "S_STEP": {
+      "type": "number",
+      "default": 5
+    },
+    "S_FROM": {
+      "type": "number",
+      "default": 5
+    },
+    "S_TO": {
+      "type": "number",
+      "default": 20
+    },
+    "UNIT": {
+      "type": "text",
+      "default": "kg",
+      "maxLen": 4
+    },
+    "T_SCALE": {
+      "type": "number",
+      "default": 0.5
+    },
+    "S_TICKS": {
+      "type": "number",
+      "default": 8,
+      "doc": "ticks de 0,1 s"
+    },
+    "SCALE_X": {
+      "type": "number",
+      "default": 900
+    },
+    "SCALE_TOP": {
+      "type": "number",
+      "default": 430
+    },
+    "SCALE_H": {
+      "type": "number",
+      "default": 760
+    },
+    "F1": {
+      "type": "text",
+      "default": "",
+      "maxLen": 28
+    },
+    "F2": {
+      "type": "text",
+      "default": "",
+      "maxLen": 28
+    },
+    "F3": {
+      "type": "text",
+      "default": "",
+      "maxLen": 28
+    },
+    "T_F1": {
+      "type": "number",
+      "default": 0.6
+    },
+    "T_F2": {
+      "type": "number",
+      "default": 1.6
+    },
+    "T_F3": {
+      "type": "number",
+      "default": 2.6
+    },
+    "FEAT_Y": {
+      "type": "number",
+      "default": 1215
+    },
+    "SOLD": {
+      "type": "text",
+      "default": "",
+      "maxLen": 24
+    },
+    "T_SOLD": {
+      "type": "number",
+      "default": 0.8
+    },
+    "SOLD_X": {
+      "type": "number",
+      "default": 90
+    },
+    "SOLD_Y": {
+      "type": "number",
+      "default": 420
+    },
+    "CONT": {
+      "type": "bool",
+      "default": false,
+      "doc": "continuação da cena anterior (mesmo enquadramento): sem animação de entrada, nada some no corte; eventos com t < 0,12 já começam visíveis"
+    },
+    "SPEC_CARDS": {
+      "default": [],
+      "type": "array"
+    },
+    "SPEC_SIDE": {
+      "default": "right",
+      "type": "string"
+    }
+  },
+  "sfx": [
+    {
+      "t": "T_IN",
+      "type": "grow",
+      "label": "produto entra"
+    },
+    {
+      "t": "T_SCALE",
+      "type": "counter",
+      "label": "régua de carga sobe",
+      "count": "S_TICKS",
+      "every": 0.1,
+      "if": "SCALE"
+    },
+    {
+      "t": "T_F1",
+      "type": "appear",
+      "label": "selo 1",
+      "if": "F1"
+    },
+    {
+      "t": "T_F2",
+      "type": "appear",
+      "label": "selo 2",
+      "if": "F2"
+    },
+    {
+      "t": "T_F3",
+      "type": "appear",
+      "label": "selo 3",
+      "if": "F3"
+    },
+    {
+      "t": "T_SOLD",
+      "type": "appear",
+      "label": "prova social",
+      "if": "SOLD"
+    }
+  ],
+  "semantic": {
+    "productReveal": "T_IN",
+    "proof": {
+      "t": "T_SOLD",
+      "text": "SOLD",
+      "if": "SOLD"
+    }
+  },
+  "preview": {
+    "duration": 3.5,
+    "params": {
+      "PHOTO": "preview:product.png",
+      "CHAPTER": "HAND GRIP AJUSTÁVEL",
+      "F1": "MOLA DE AÇO",
+      "F2": "CONTADOR NO CABO",
+      "T_F2": 2,
+      "T_SCALE": 0.6
+    }
   }
- }
 }

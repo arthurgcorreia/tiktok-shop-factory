@@ -1,61 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 920">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1560">
   <defs>
-    <linearGradient id="hkBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3b0c18"/><stop offset="100%" stop-color="#17050b"/></linearGradient>
-    <linearGradient id="hkShirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#64748b"/><stop offset="55%" stop-color="#475569"/><stop offset="100%" stop-color="#1e293b"/></linearGradient>
-    <radialGradient id="hkStain" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#84cc16" stop-opacity="0.82"/><stop offset="60%" stop-color="#a3e635" stop-opacity="0.45"/><stop offset="100%" stop-color="#84cc16" stop-opacity="0"/></radialGradient>
-    <radialGradient id="hkLens" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#2c1640"/><stop offset="100%" stop-color="#12081c"/></radialGradient>
-    <linearGradient id="hkEpi" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffdec4"/><stop offset="100%" stop-color="#eba076"/></linearGradient>
-    <linearGradient id="hkDerm" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e87a84"/><stop offset="100%" stop-color="#b83e52"/></linearGradient>
-    <clipPath id="hkFrame"><rect x="24" y="24" width="812" height="872" rx="44"/></clipPath>
-    <clipPath id="hkLoupe"><circle cx="430" cy="490" r="272"/></clipPath>
+    <linearGradient id="hk-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0a16"/><stop offset="1" stop-color="#140717"/></linearGradient>
+    <linearGradient id="hk-shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fc"/><stop offset="1" stop-color="#cbd5e1"/></linearGradient>
+    <radialGradient id="hk-stain" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#c9a218" stop-opacity="0.95"/><stop offset="0.6" stop-color="#a58218" stop-opacity="0.7"/><stop offset="1" stop-color="#a58218" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hk-odor" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#84cc16" stop-opacity="0.65"/><stop offset="1" stop-color="#84cc16" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect x="18" y="18" width="824" height="884" rx="48" fill="url(#hkBg)" stroke="#ffd23f" stroke-width="10"/>
-  <g clip-path="url(#hkFrame)">
-    <!-- Gym t-shirt fabric close-up in background -->
-    <path d="M-20 120 L260 60 Q430 130 600 60 L880 140 L880 920 L-20 920 Z" fill="url(#hkShirt)"/>
-    <!-- Fabric weave texture lines -->
-    <g stroke="rgba(255,255,255,.08)" stroke-width="4">
-      <line x1="20" y1="180" x2="840" y2="180"/><line x1="20" y1="240" x2="840" y2="240"/><line x1="20" y1="300" x2="840" y2="300"/>
-      <line x1="20" y1="740" x2="840" y2="740"/><line x1="20" y1="800" x2="840" y2="800"/><line x1="20" y1="860" x2="840" y2="860"/>
-    </g>
-    <!-- Damp sweat stain aura on gym shirt -->
-    <ellipse cx="430" cy="490" rx="340" ry="290" fill="url(#hkStain)"/>
-    <!-- Rising toxic green odor waves -->
-    <g stroke="#bef264" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.88">
-      <path d="M170 300 Q140 220 185 150 Q215 100 175 55"/>
-      <path d="M430 220 Q400 150 445 95 Q470 60 435 35"/>
-      <path d="M690 300 Q660 220 705 150 Q735 100 695 55"/>
-    </g>
-    <!-- Giant macro zoom loupe showing underarm skin + swarming bacteria + perfume clash -->
-    <circle cx="430" cy="490" r="278" fill="url(#hkLens)"/>
-    <g clip-path="url(#hkLoupe)">
-      <rect x="140" y="535" width="580" height="92" fill="url(#hkEpi)"/>
-      <rect x="140" y="627" width="580" height="170" fill="url(#hkDerm)"/>
-      <!-- Thick dark underarm hair shafts -->
-      <g stroke="#2a160e" stroke-width="14" stroke-linecap="round" fill="none">
-        <path d="M270 740 Q276 580 296 340"/><path d="M430 745 Q428 580 444 315"/><path d="M590 740 Q584 580 564 345"/>
-      </g>
-      <!-- Swirling pink spray + green odor clouds -->
-      <g opacity="0.62">
-        <circle cx="290" cy="390" r="68" fill="#84cc16"/><circle cx="430" cy="355" r="76" fill="#ff65a3"/>
-        <circle cx="565" cy="395" r="66" fill="#84cc16"/><circle cx="365" cy="435" r="56" fill="#ff7eb6"/>
-        <circle cx="500" cy="435" r="54" fill="#a3e635"/>
-      </g>
-      <!-- Giant 3D-shaded expressive bacteria colonies -->
-      <g stroke="#1a0b24" stroke-width="6">
-        <rect x="200" y="492" width="88" height="44" rx="22" fill="#84cc16" transform="rotate(-12 244 514)"/>
-        <circle cx="232" cy="508" r="5" fill="#1a0b24"/><circle cx="254" cy="504" r="5" fill="#1a0b24"/>
-        <rect x="318" y="486" width="96" height="46" rx="23" fill="#a855f7" transform="rotate(10 366 509)"/>
-        <circle cx="352" cy="505" r="5" fill="#ffffff"/><circle cx="376" cy="509" r="5" fill="#ffffff"/>
-        <circle cx="462" cy="512" r="32" fill="#22c55e"/>
-        <circle cx="452" cy="506" r="5" fill="#1a0b24"/><circle cx="472" cy="506" r="5" fill="#1a0b24"/>
-        <rect x="516" y="490" width="92" height="44" rx="22" fill="#eab308" transform="rotate(-10 562 512)"/>
-        <circle cx="550" cy="508" r="5" fill="#1a0b24"/><circle cx="574" cy="504" r="5" fill="#1a0b24"/>
-      </g>
-    </g>
-    <!-- Glowing yellow zoom-lens rim -->
-    <circle cx="430" cy="490" r="276" fill="none" stroke="#ffd23f" stroke-width="14"/>
-    <circle cx="430" cy="490" r="292" fill="none" stroke="rgba(255,210,63,.35)" stroke-width="6" stroke-dasharray="22 14"/>
-    
+  <rect width="1080" height="1560" fill="url(#hk-bg)"/>
+  <!-- Dramatic warning radial stripes -->
+  <g stroke="rgba(255,77,90,0.12)" stroke-width="18">
+    <line x1="540" y1="780" x2="0" y2="120"/><line x1="540" y1="780" x2="1080" y2="120"/>
+    <line x1="540" y1="780" x2="0" y2="1440"/><line x1="540" y1="780" x2="1080" y2="1440"/>
   </g>
+  <!-- Big torso + raised arm filling the frame -->
+  <path d="M-20 420 Q160 280 390 250 L620 260 Q790 290 980 120 L1080 280 Q890 520 790 660 L820 1560 L-20 1560 Z" fill="url(#hk-shirt)" stroke="#18223d" stroke-width="14"/>
+  <!-- Raised bare skin arm & armpit crease -->
+  <path d="M620 260 Q780 230 980 120 L1080 290 Q910 470 760 560 Q670 470 620 260 Z" fill="#f3b892" stroke="#18223d" stroke-width="12"/>
+  <path d="M685 385 Q755 415 805 495" fill="none" stroke="#c87e58" stroke-width="12" stroke-linecap="round"/>
+  <!-- Huge yellow-brown sweat & chemical stain spreading across white shirt -->
+  <ellipse cx="640" cy="610" rx="235" ry="265" fill="url(#hk-stain)"/>
+  <ellipse cx="650" cy="590" rx="145" ry="170" fill="#b48a14" opacity="0.45"/>
+  <!-- Green odor clouds wafting up -->
+  <ellipse cx="670" cy="540" rx="340" ry="270" fill="url(#hk-odor)"/>
+  <g fill="none" stroke="#a3e635" stroke-width="14" stroke-linecap="round" opacity="0.9">
+    <path d="M520 620 Q470 500 540 390 Q600 290 530 190"/>
+    <path d="M660 660 Q720 530 650 410 Q590 300 680 180"/>
+    <path d="M800 620 Q855 500 790 385 Q735 280 820 175"/>
+  </g>
+  <!-- Sweat droplets dripping down -->
+  <g fill="#7be8ff" stroke="#18223d" stroke-width="6">
+    <path d="M615 470 Q645 530 615 555 Q585 530 615 470 Z"/>
+    <path d="M720 540 Q748 595 720 618 Q692 595 720 540 Z"/>
+    <path d="M540 675 Q566 725 540 746 Q514 725 540 675 Z"/>
+  </g>
+  <!-- Magnified Bio-Zoom Lens on Bottom-Left showing bacteria close-up -->
+  <line x1="590" y1="610" x2="345" y2="1010" stroke="#ffd23f" stroke-width="10" stroke-dasharray="18 14"/>
+  <circle cx="315" cy="1130" r="245" fill="#1b2614" stroke="#ffd23f" stroke-width="16"/>
+  <circle cx="315" cy="1130" r="218" fill="#2c3e18"/>
+  <!-- Bacteria inside zoom lens -->
+  <g stroke="#18223d" stroke-width="6">
+    <ellipse cx="245" cy="1070" rx="52" ry="30" transform="rotate(-24 245 1070)" fill="#a3e635"/>
+    <ellipse cx="380" cy="1095" rx="56" ry="32" transform="rotate(20 380 1095)" fill="#84cc16"/>
+    <ellipse cx="295" cy="1195" rx="58" ry="32" transform="rotate(-12 295 1195)" fill="#bef264"/>
+    <circle cx="220" cy="1165" r="22" fill="#facc15"/><circle cx="405" cy="1195" r="26" fill="#a3e635"/>
+  </g>
+  
+  <!-- Right HUD Meter Card -->
+  <rect x="615" y="1020" width="415" height="250" rx="28" fill="rgba(16,12,34,0.9)" stroke="#ff4d5a" stroke-width="6"/>
+  <text x="822" y="1082" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="32" fill="#ffd23f">MEIO DO DIA</text>
+  <rect x="655" y="1115" width="335" height="36" rx="18" fill="#2e1a28"/>
+  <rect x="655" y="1115" width="295" height="36" rx="18" fill="#ff3b4e"/>
+  <text x="822" y="1215" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="34" fill="#ff9aa2">MANCHA + MAU CHEIRO</text>
 </svg>

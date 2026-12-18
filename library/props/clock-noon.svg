@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <rect x="16" y="16" width="228" height="228" rx="40" fill="#1a1230" stroke="#ffd23f" stroke-width="10"/>
+  <circle cx="130" cy="116" r="66" fill="#fff7dc" stroke="#18223d" stroke-width="8"/>
+  <path d="M130 116 L130 68 M130 116 L166 116" stroke="#ff3b4e" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="130" cy="116" r="9" fill="#18223d"/>
+  <text x="130" y="222" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="28" fill="#ffd23f">MEIO-DIA</text>
+</svg>

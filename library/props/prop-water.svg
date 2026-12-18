@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <rect x="16" y="16" width="228" height="228" rx="40" fill="#072b42" stroke="#38bdf8" stroke-width="10"/>
+  <path d="M130 42 Q196 122 196 154 A66 66 0 0 1 64 154 Q64 122 130 42 Z" fill="#38bdf8" stroke="#ffffff" stroke-width="7"/>
+  <ellipse cx="106" cy="140" rx="14" ry="26" transform="rotate(-18 106 140)" fill="#e0f2fe" opacity="0.8"/>
+  <text x="130" y="224" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="26" fill="#bae6fd">MOLHAR</text>
+</svg>
