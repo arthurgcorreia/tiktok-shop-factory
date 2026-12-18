@@ -1,0 +1,121 @@
+{
+ "slug": "corda-pular-100dias-3d-v1",
+ "createdAt": "2026-12-18",
+ "format": "3d-explainer",
+ "productName": "Corda de Pular Ajustável 3m com Rolamento, Cabo de Aço PVC, Pegadores Antiderrapantes para Cardio, HIIT, Boxe e Treino em Casa",
+ "searchTerm": "corda de pular com rolamento",
+ "searchTermEvidence": {
+  "verified": true,
+  "notes": "Sugestão de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) devolve exatamente 'corda de pular com rolamento' (ecom_intent), conferido em 15/12/2026 na produção corda-pular-3d-v1 e reaproveitado em corda-pular-2d-v1; é o diferencial do título do anúncio ('com Rolamento').",
+  "urls": [
+   "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=corda%20de%20pular%20com%20rolamento"
+  ]
+ },
+ "caption": "O que acontece se você pular corda por 100 dias? 🔥 #tiktokshopbrasil #pularcorda #treinoemcasa #emagrecimento #cardio",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3095058,
+  "#pularcorda": 92550,
+  "#treinoemcasa": 1141714,
+  "#emagrecimento": 4237411,
+  "#cardio": 3687734
+ },
+ "cartCta": "CORDA DE PULAR AQUI",
+ "spokenCta": "toca em corda de pular aqui embaixo",
+ "commentQuestion": "No dia 1, você fecha 5 minutos ou para no minuto 1?",
+ "socialProofText": "+39 mil vendidas",
+ "socialProofUnavailable": false,
+ "socialProofSource": "SoldTrack, total exibido no TikTok Shop (coleta 30/11/2026), já usado e conferido em corda-pular-2d-v1: https://soldtrack.io/en/blog/best-selling-health-fitness-tiktok-shop-brazil-november-2026. A referência mostrava '+40 mil vendidos' na tela; usamos o número verificado mais conservador.",
+ "productRevealPct": 0.802,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4 [curious]/[excited]/[surprised], números por extenso; silêncios longos encurtados, atempo 1.25, loudnorm -16"
+ },
+ "character": {
+  "who": "atleta de massinha 3D da referência: cabeça branca, faixa vermelha, regata azul, tênis vermelho",
+  "pain": "Dia 1: mal fecha 5 minutos, panturrilha queima, corda bate no pé e ele cai exausto no tapete (2,4–9,6 s)",
+  "appears": "0–2,4 s (gancho), 2,4–9,6 s (dor do dia 1), 29,5–34,8 s (jeito errado, corda de plástico), 46,2–57,6 s (resolvido ao lado do produto real e no CTA)"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Recriação 3D em massinha no Blender 4.5 (Cycles) do viral ZSGQReqNh (@felpera_s, 7,4 mi views), mesmo roteiro '100 dias pulando corda', pedido do Arthur: 'mesmo roteiro, muda poucas coisas'.",
+  "hookHowItWorks2s": "s01 0–2,4 s: primeiro frame/primeiro segundo = close do atleta pulando corda na sala com anéis dourados de energia (objeto que a pessoa conhece), gancho falado da referência 'O que acontece se você pular corda por cem dias?' com 'você' nas primeiras palavras; sem 'como funciona'. A ferida emocional aparece logo em seguida no Dia 1 (cansaço, tropeço, desistência).",
+  "crossSectionMechanism": "s16–s17 corte do pegador mostrando o rolamento de esferas cromadas girando; s18–s19 corte do cabo de aço trançado dentro do PVC.",
+  "satisfyingResult": "s12 ringue de boxe com giro rápido e halo dourado; s13 Dia 100 com troféu dourado.",
+  "mythBusting": "s14–s15: o que faz quase todo mundo parar antes do dia 7 é a corda leve de plástico que enrola e trava.",
+  "wrongWayCompared": "s14–s15 corda de plástico enrolada (X vermelho) x s16–s19 rolamento + cabo de aço/PVC.",
+  "realProductCutoutLate": "s21 em 80,2%: recorte da foto real do anúncio (assets/cutout/corda_cut.png) no pedestal, selos de marketplace fora do quadro.",
+  "socialProof": "s21: '+39 mil vendidas' (SoldTrack, total exibido no TikTok Shop, coleta 30/11/2026).",
+  "commentQuestion": "s24: 'Comenta aí: no dia 1, você fecha 5 minutos ou para no minuto 1?' (mesma pergunta da referência).",
+  "visualChangeEvery3s": "24 shots em 57,6 s (média 2,4 s; maior 3,3 s), cenários da referência: sala, parque, pista, escada, ringue, estúdios azul/verde/laranja.",
+  "noAiImageVideo": "Só geometria procedural no Blender + foto real recortada. Nada de IA.",
+  "sfxLayerStandard": "SFX v3 (padrao-v3): efeito em cada evento visual/movimento detectado, -14,1 LUFS, audio-qa 0 falhas no master e no web.",
+  "cartCtaFormat": "CORDA DE PULAR AQUI (20 caracteres), seta animada no canto inferior esquerdo em s23–s24.",
+  "maxFiveHashtags": "5 tags: #tiktokshopbrasil + #pularcorda #treinoemcasa #emagrecimento #cardio, volume conferido com tools/check-hashtags.py.",
+  "coverDeliverable": "Capa do gancho s01 com título 100 DIAS / PULANDO CORDA?.",
+  "relatableCharacter": "O boneco atleta da referência vive a dor do Dia 1 (não aguenta 5 min, tropeça, cai), volta no erro da corda de plástico e aparece resolvido ao lado do produto real no fim."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "O que acontece se você pular corda por cem dias? No dia um, você mal faz cinco minutos: a panturrilha queima, o fôlego some e a corda bate no pé. É aqui que quase todo mundo desiste. No dia sete, o corpo entende: você sai só dois centímetros do chão, quase sem tropeçar. No dia quinze, o giro entra no automático e você pula dez minutos seguidos. No dia trinta, o fôlego é absurdo! Dez minutos de corda valem meia hora de corrida leve. No dia sessenta, subir escada não cansa e o giro vira ritmo de boxe. No dia cem, fôlego de atleta no cantinho da sala, só dez minutos por dia! O que faz quase todo mundo parar antes do dia sete? Corda leve de plástico! Ela enrola, trava e corta o ritmo. A diferença está em duas peças: o rolamento interno no pegador, que gira sem travar, e o cabo de aço com PVC, no peso certo, que não arrebenta. Dica sincera: regula até três metros e começa de tênis. Essa corda ajustável com rolamento já passou de trinta e nove mil vendidas, cabe na mochila e o preço parece erro no anúncio! Toca em corda de pular aqui embaixo. Comenta aí: no dia um você fecha cinco minutos ou para no minuto um?",
+ "reference": {
+  "url": "https://vt.tiktok.com/ZSGQReqNh/",
+  "resolved": "https://www.tiktok.com/@felpera_s/video/7716022228768296210",
+  "views": 7400000,
+  "likes": 265000,
+  "comments": 836,
+  "duration": 83.4,
+  "whatWorks": "linha do tempo Dia 1 → 100 com selo do dia, atleta de massinha, cenários que mudam, mecanismo em corte (rolamento, cabo de aço), produto real no fim e pergunta nos comentários"
+ },
+ "research": {
+  "whyProduct": "Mesmo produto da referência (corda de pular ajustável 3 m com rolamento), já produzido em corda-pular-3d-v1 e corda-pular-2d-v1.",
+  "soldCount": {
+   "value": 39200,
+   "text": "+39 mil vendidas",
+   "window": "total exibido no TikTok Shop (coleta 30/11/2026)",
+   "sourceUrl": "https://soldtrack.io/en/blog/best-selling-health-fitness-tiktok-shop-brazil-november-2026"
+  }
+ },
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "music": "sem música (voz + SFX)",
+  "finalLufs": -14.1,
+  "sfx": "tools/sfx-place.py padrao-v3 + motion-scan, plano em audio/out/plan.json"
+ },
+ "render": {
+  "backend": "runpod",
+  "engine": "Blender 4.5.17 LTS, Cycles GPU (RunPod RTX A4500, a A5000 estava sem estoque), 6 amostras + OpenImageDenoise, 720x1280, 30 fps, 1728 frames; upscale lanczos para 1080x1920",
+  "note": "CPU do box estava ocupada pelo render ref-7705289827498904852-3d-v1"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json"
+}
