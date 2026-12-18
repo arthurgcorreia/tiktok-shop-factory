@@ -40,9 +40,9 @@
     }
   ],
   "renderPolicy": {
-    "default3d": "local-cpu",
-    "defaultHost": "nuvem do Grok Bot (box, 8 vCPU, sem GPU)",
-    "fallback": "runpod",
+    "default3d": "runpod",
+    "defaultHost": "RunPod GPU (RTX A5000)",
+    "fallback": "local-cpu",
     "runpodGpus": [
       "NVIDIA RTX A5000",
       "NVIDIA RTX A4000"

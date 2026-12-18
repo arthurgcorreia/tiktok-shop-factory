@@ -14,7 +14,7 @@ Qualquer IA (Claude, Grok, Gemini/Antigravity, Codex ou outra) começa **aqui**,
 ## Onde cada um trabalha e renderiza
 
 - **Formato:** 3D do Blender é o padrão (link 3D vira vídeo 3D). O 2D da `library/` é opção secundária, só com `--format 2d` ([AGENTS.md](../AGENTS.md) seção 10).
-- **Render 3D:** 1º Blender local-cpu na nuvem do Grok Bot (padrão do `factory render`); 2º RunPod RTX A5000 (community, depois secure; sem vaga, A4000 e outras OptiX mais baratas), como fallback automático ou com `--backend runpod`. Sempre 720x1280, 6 amostras, OIDN, `--existing skip`.
+- **Render 3D:** 1º RunPod RTX A5000 (padrão do `factory render` desde 18/12/2026; community, depois secure; sem vaga, A4000 e outras OptiX mais baratas); 2º Blender local-cpu na nuvem do Grok Bot, só como fallback (sem RUNPOD_API_KEY ou se o RunPod falhar). Sempre 720x1280, 6 amostras, OIDN, `--existing skip`.
 - **Antigravity:** faz todo o trabalho, render incluso, exclusivamente na nuvem dele. Nunca no PC do Arthur, nunca no RunPod.
 
 ## O que não fazer

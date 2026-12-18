@@ -42,6 +42,7 @@ class Config(unittest.TestCase):
         self.assertEqual(cfg["voice"]["voice_id"], "CstacWqMhJQlnfLPxRG4")
         self.assertEqual(cfg["voice"]["model_id"], "eleven_v4")
         self.assertIn(cfg["render"]["backend"], ("auto", "local-cpu", "local-gpu", "runpod"))
+        self.assertEqual(cfg["render"]["backend"], "runpod")  # padrão desde 18/12/2026
 
     def test_no_hardcoded_workspace_paths(self):
         bad = []
@@ -243,3 +244,49 @@ class Pipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RenderBackendPadrao(unittest.TestCase):
+    """Desde 18/12/2026: RunPod é o padrão do render 3D; local-cpu só fallback (sem chave ou falha do RunPod)."""
+
+    def setUp(self):
+        from unittest import mock
+        from tsf import produce
+        self.produce, self.mock, self.calls = produce, mock, []
+        self.old_key = os.environ.get("RUNPOD_API_KEY")
+
+    def tearDown(self):
+        if self.old_key is None: os.environ.pop("RUNPOD_API_KEY", None)
+        else: os.environ["RUNPOD_API_KEY"] = self.old_key
+
+    def _fake(self, fail_runpod=False):
+        def f(P, dry=False, test=None, backend=None, only=None):
+            b = backend or self.produce.C.get("render.backend")
+            if b == "auto": b = "runpod" if os.environ.get("RUNPOD_API_KEY") else "local-cpu"
+            if test: b = "local-cpu"
+            self.calls.append(b)
+            if b == "runpod" and fail_runpod:
+                raise self.produce.StageError("falha simulada do RunPod")
+        return f
+
+    def _run(self, key=True, fail_runpod=False, **kw):
+        if key: os.environ["RUNPOD_API_KEY"] = "test-key"
+        else: os.environ.pop("RUNPOD_API_KEY", None)
+        self.calls.clear()
+        with self.mock.patch.object(self.produce, "_render", self._fake(fail_runpod)):
+            self.produce.render(None, **kw)
+        return list(self.calls)
+
+    def test_padrao_e_runpod_com_chave(self):
+        self.assertEqual(self._run(), ["runpod"])
+        self.assertEqual(self._run(backend="auto"), ["runpod"])
+
+    def test_sem_chave_cai_para_local_cpu(self):
+        self.assertEqual(self._run(key=False), ["local-cpu"])
+
+    def test_falha_do_runpod_cai_para_local_cpu(self):
+        self.assertEqual(self._run(fail_runpod=True), ["runpod", "local-cpu"])
+
+    def test_local_cpu_explicito_nunca_vai_ao_runpod(self):
+        self.assertEqual(self._run(backend="local-cpu"), ["local-cpu"])
+        self.assertEqual(self._run(test="s01:1"), ["local-cpu"])

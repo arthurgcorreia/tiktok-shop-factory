@@ -38,7 +38,7 @@ video:
   final_lufs: -14
 
 render:
-  backend: local-cpu              # 1ª opção (16/12/2026): Blender local-cpu na nuvem do Grok Bot (8 vCPU, sem GPU). auto = local-cpu. 2ª: runpod
+  backend: runpod                 # 1ª opção (18/12/2026): RunPod GPU (A5000). auto = runpod se houver RUNPOD_API_KEY, senão local-cpu. Fallback: local-cpu
   samples: 6                      # Cycles; 6 + OpenImageDenoise = padrão dos vídeos aprovados em CPU
   resolution: 720x1280            # render 3D; o compose sobe para 1080x1920 (lanczos + unsharp). O RunPod usa o mesmo padrão.
   processes: 2                    # processos Blender em paralelo (2 x 4 threads = 8 vCPU do box)
@@ -46,8 +46,8 @@ render:
   chunk_frames: 30                # tamanho de bloco (retomável)
   low_priority: true              # nice/BELOW_NORMAL para não travar o computador
   gpu_device: auto                # auto | OPTIX | CUDA | HIP | METAL | ONEAPI
-  runpod:                         # 2ª opção: fallback automático quando o local falha, ou --backend runpod. RUNPOD_API_KEY sozinha não troca o padrão
-    fallback_on_local_failure: true
+  runpod:                         # 1ª opção (18/12/2026): padrão do Grok Bot. Sem RUNPOD_API_KEY ou se o RunPod falhar: cai para o local-cpu
+    fallback_on_local_failure: false # desde 18/12/2026 o local-cpu é só fallback; falha local não volta ao RunPod
     samples: 6                    # igual ao render local aprovado (frames idênticos)
     resolution: 720x1280
     denoiser: oidn
@@ -55,7 +55,7 @@ render:
     max_hours: 3
     cloud: any                    # comunidade primeiro; se faltar GPU, Secure Cloud
     gpu_wait_min: 15              # tenta conseguir GPU (com fallback) por até 15 min
-    fallback_local: false         # RunPod pedido explicitamente e falhou: para com erro (o local já é a 1ª opção)
+    fallback_local: true          # RunPod (padrão) falhou: cai automaticamente para o Blender local-cpu (frames prontos são pulados)
     gpus: "NVIDIA RTX A5000,NVIDIA RTX A4000"   # A5000 preferida (community US$ 0,16/h, depois secure US$ 0,27/h); sem vaga: A4000 e outras OptiX mais baratas
 
 analysis:

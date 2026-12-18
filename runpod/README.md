@@ -1,11 +1,11 @@
-# Render 3D na GPU do Runpod — 2ª opção (RTX A5000)
+# Render 3D na GPU do Runpod — padrão desde 18/12/2026 (RTX A5000)
 
-> **Ordem desde 16/12/2026:** 1º Blender **local-cpu** na infraestrutura de nuvem do Grok Bot (padrão do `factory render`). 2º **RunPod**, como fallback automático quando o local falha (com `RUNPOD_API_KEY` definida) ou quando pedido com `factory render <slug> --backend runpod`. A chave sozinha não troca o padrão. GPU preferida: **RTX A5000** (community ~US$ 0,16/h, depois secure ~US$ 0,27/h); sem vaga, A4000 e as outras OptiX mais baratas. Configurações fixas: `--res 720x1280 --samples 6 --denoiser oidn --existing skip`. O pod se desliga sozinho. **O Antigravity nunca usa o RunPod**: ele renderiza só na nuvem dele.
+> **Ordem desde 18/12/2026:** 1º **RunPod** GPU (padrão permanente do `factory render` do Grok Bot, a pedido do Arthur). 2º Blender **local-cpu** na infraestrutura de nuvem do Grok Bot, **só como fallback**: quando a `RUNPOD_API_KEY` está ausente ou o RunPod falha (`render.runpod.fallback_local: true`), ou quando pedido com `factory render <slug> --backend local-cpu`. GPU preferida: **RTX A5000** (community ~US$ 0,16/h, depois secure ~US$ 0,27/h); sem vaga, A4000 e as outras OptiX mais baratas. Configurações fixas: `--res 720x1280 --samples 6 --denoiser oidn --existing skip`. O pod se desliga sozinho. **O Antigravity nunca usa o RunPod**: ele renderiza só na nuvem dele.
 
 Renderiza os frames de um vídeo 3D (Blender 4.5.17, Cycles + OptiX) numa 4090 alugada por hora e devolve os PNGs para a pasta normal `<projeto>/frames/<shot>/f_NNNN.png`. Depois é só rodar `compose.py`, o som e o validador como sempre — nada muda.
 
 ## O que o Arthur precisa fazer (uma vez)
-1. Criar a conta em https://www.runpod.io e **depositar crédito** (o saldo é usado só como 2ª opção; um vídeo custa de centavos a poucos dólares).
+1. Criar a conta em https://www.runpod.io e **depositar crédito** (o saldo é usado no render padrão; um vídeo custa de centavos a poucos dólares).
 2. Criar a **API key**: Console → *Settings* → *API Keys* → *Create API Key* (permissão *All*, ou *Restricted* com Pods = Read/Write e Billing = Read). Copiar a chave (só aparece uma vez).
 3. Opcional, recomendado: em *Billing* ligar a **recarga automática** (ex.: abaixo de US$ 5, adicionar US$ 10) e, em *Settings*, o **aviso de saldo baixo**. Saldo zero para as máquinas na hora.
 4. Passar a chave para mim (formulário seguro) — ela vira a variável `RUNPOD_API_KEY`. Não precisa cadastrar chave SSH: o script cria uma chave temporária por execução.
@@ -14,7 +14,7 @@ Renderiza os frames de um vídeo 3D (Blender 4.5.17, Cycles + OptiX) numa 4090 a
 ```bash
 # RUNPOD_API_KEY no .env (nunca no git)
 python runpod/render_on_runpod.py work/<slug> --res 720x1280 --samples 6 --denoiser oidn --existing skip
-# pelo factory: ./factory render <slug> --backend runpod   (sem a flag, o factory renderiza local-cpu e só cai aqui se o local falhar)
+# pelo factory: ./factory render <slug>   (padrão RunPod desde 18/12/2026; sem RUNPOD_API_KEY ou se o RunPod falhar, cai para o local-cpu)
 ```
 Padrão do comando direto: 1080x1920, 64 amostras. **Para ficar idêntico aos vídeos aprovados use `--res 720x1280 --samples 6 --denoiser oidn`** (é o que o `factory render` passa). Todos os shots do `timeline.json`. Os frames que já existem em outra resolução (ex.: os de 720p do render local) são **refeitos e substituídos**; os antigos vão para `frames_substituidos/`. Antes de gastar, o script renderiza 1 frame de teste localmente para confirmar que o pacote funciona.
 

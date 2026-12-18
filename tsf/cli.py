@@ -171,14 +171,14 @@ def build_parser():
     an.add_argument("link", nargs="?"); an.add_argument("--slug"); an.add_argument("--from-analysis"); an.add_argument("--dry-run", action="store_true")
     an.set_defaults(fn=cmd_analyze)
     for name, h in (("research", "contrato research.json (agente)"), ("script", "contrato script.json (agente)"), ("voice", "ElevenLabs Will V4"),
-                    ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "Blender local-cpu (padrão, nuvem do Grok Bot); RunPod A5000 = fallback"),
+                    ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "RunPod A5000 (padrão desde 18/12/2026); Blender local-cpu = fallback"),
                     ("scenes2d", "[2D opcional] contrato scenes2d.json -> projeto HyperFrames com peças validadas"), ("render2d", "[2D opcional] render HyperFrames 1080x1920 30 fps local"),
                     ("compose", "frames + overlay -> vídeo sem áudio"), ("sfx", "SFX v3 + mix -14 LUFS"), ("mix", "mux + web + capa"),
                     ("qa", "deliverable + audio-qa + validador"), ("deliver", "pacote do app")):
         s = sub.add_parser(name, help=h); s.add_argument("slug"); s.add_argument("--dry-run", action="store_true")
         if name == "render":
             s.add_argument("--test", help="SHOT:FRAME, ex.: s01:20 (renderiza 1 frame em qa/test/)")
-            s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"], help="padrão local-cpu (nuvem do Grok Bot); runpod = 2ª opção (A5000), também fallback automático")
+            s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"], help="padrão runpod (A5000) desde 18/12/2026, com fallback local-cpu; auto = runpod se houver RUNPOD_API_KEY; local-cpu = Blender local (Antigravity)")
             s.add_argument("--shots", help="só estes shots: s03,s05")
         if name == "deliver": s.add_argument("--to", help="pasta de assets do app (sobrescreve paths.app_export_dir)")
         s.set_defaults(fn=cmd_stage)
