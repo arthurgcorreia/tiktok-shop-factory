@@ -118,12 +118,16 @@ class Contracts(unittest.TestCase):
         tpl = K.script_template({}, {})
         self.assertNotIn("painPoint", tpl)
 
-    def test_legacy_hook_still_requires_como_funciona(self):
+    def test_legacy_hook_opening_is_free_too(self):
+        # 18/12/2026: roteiro antigo (fixture de 14/12) também não precisa mais abrir com "Como funciona ...?".
         from tsf import contracts as K
+        self.assertEqual(self.s.get("createdAt"), "2026-12-14")
+        before, _ = K.validate_script(self.s, self.r)
         s = dict(self.s, voiceText=self.s["voiceText"].replace(
             "Como funciona uma extratora de sujeira?", "Seu sofá parece limpo.", 1))
         errs, _ = K.validate_script(s, self.r)
-        self.assertTrue(any("Como funciona" in e for e in errs), errs)
+        self.assertFalse(any("Como funciona" in e for e in errs), errs)
+        self.assertEqual(errs, before)
 
     def test_no_invented_social_proof(self):
         from tsf import contracts as K

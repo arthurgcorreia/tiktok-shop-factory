@@ -169,7 +169,11 @@ def _pick(summaries, key, reverse=True):
 
 
 def hook_rules(summaries):
-    """Regras concretas do gancho, tiradas do melhor e do pior primeiro segundo."""
+    """Observações do gancho, tiradas do melhor e do pior primeiro segundo.
+
+    Desde 18/12/2026 (pedido do Arthur) são observações do que os dados mostraram, não regras:
+    nenhuma frase ou tipo de abertura é obrigatório ou proibido.
+    """
     rows = [s for s in summaries if s.get("dropAt1") is not None and s.get("at1") is not None]
     if not rows:
         return []
@@ -208,22 +212,22 @@ def hook_rules(summaries):
         elif row.get("caption") and row["slug"] != worst["slug"]:
             lines.append("Legenda de `%s`: \"%s\"." % (row["slug"], row["caption"]))
     lines += [
-        "Regra 1 — primeiro frame. Close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá: cerca de 70% em 1 s). Proibido abrir no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto (esses abriram em 36%).",
-        "Regra 2 — a frase dos 2 primeiros segundos nomeia essa coisa, no meio da cena. Servem de modelo \"%s\" e o segundo melhor acima. Não servem \"%s\" nem a pergunta genérica de pele + kit." % (
+        'Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em "por menos do que você imagina", em Natal-oferta ou na palavra "kit" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.',
+        'Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi "%s" e a do segundo melhor está acima. A legenda do pior gancho foi "%s". Não há frase fixa de abertura.' % (
             best.get("caption") or "", worst.get("caption") or "",
         ),
-        "Regra 3 — o segundo 2 continua no mesmo close. `%s` ainda tem %s aos 2 s; `%s` cai para %s." % (
+        "Observação 3 — segundo 2: `%s` ainda tem %s aos 2 s; `%s` cai para %s." % (
             best["slug"], pct(best.get("at2")), worst["slug"], pct(worst.get("at2")),
         ),
     ]
     if collapse and collapse["slug"] != best["slug"]:
         lines.append(
-            "O frame 1 sozinho não segura: `%s` ainda tem %s em 1 s e cai para %s em 2 s. Não corte para oferta, explicação genérica ou personagem nesse segundo."
+            "O frame 1 sozinho não segurou: `%s` ainda tem %s em 1 s e cai para %s em 2 s."
             % (collapse["slug"], pct(collapse["at1"]), pct(collapse.get("at2")))
         )
     lines += [
-        'Regra 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando "Como funciona uma corda de pular com rolamento?". Quanto menos parecer anúncio, melhor.',
-        "Regra 5 — o personagem entra depois do gancho (por volta de 3 s). `%s` está em %s aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto." % (
+        'Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando "Como funciona uma corda de pular com rolamento?". Quanto menos parecer anúncio, melhor.',
+        "Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `%s` está em %s aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto." % (
             worst["slug"], pct(worst.get("at3")),
         ),
     ]
@@ -363,7 +367,7 @@ def brief_markdown():
     lines = ["## O que a retenção mostrou", ""]
     rules = (data or {}).get("rules") or []
     if not rules:
-        lines.append("Ainda não há curva em `analytics/LEARNINGS.md`. Enquanto isso, o primeiro frame continua sendo o close do objeto da pessoa — é o ponto que a primeira leitura do Studio apontou como o furo do catálogo.")
+        lines.append("Ainda não há curva em `analytics/LEARNINGS.md`. Enquanto isso, o gancho segue o padrão do que já deu certo e a referência de cada vídeo, sem frase fixa.")
     else:
         lines.append("Leia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):")
         lines.append("")

@@ -24,7 +24,7 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 ## script.json
 | Campo | Regra |
 |---|---|
-| `voiceText` | 140–170 palavras, audio tags do V4, números por extenso, contém o CTA falado. Desde 18/12/2026 a abertura é livre e segue o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, abre com "Como funciona uma corda de pular com rolamento?"): nenhuma abertura é proibida nem obrigatória. Roteiro com `createdAt` anterior a 2026-12-15 ainda precisa começar com "Como funciona ...?". O campo `painPoint` não é mais exigido. |
+| `voiceText` | 140–170 palavras, audio tags do V4, números por extenso, contém o CTA falado. Desde 18/12/2026 a abertura é livre e segue o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, abre com "Como funciona uma corda de pular com rolamento?"): nenhuma abertura é proibida nem obrigatória. Isso vale para roteiros de qualquer data. O campo `painPoint` não é mais exigido. |
 | `caption` | ≤ ~100 caracteres + 1–5 hashtags: exatamente 1 `#tiktokshopbrasil` + tags grandes/ativas do nicho (≥ 50 mil posts, nunca < 15 mil), nunca `#fyp/#viral/#foryou` |
 | `hashtagCounts` | mapa `{"#tag": <stats.videoCount>}` com o volume real conferido no endpoint público do TikTok (`tools/check-hashtags.py`); obrigatório a partir de `2026-12-15` e copiado para `deliverable.json` |
 | `cartCta` | CAIXA ALTA + " AQUI", ≤ 30, sem cor/carrinho/botão |

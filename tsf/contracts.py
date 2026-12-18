@@ -16,9 +16,7 @@ CHECK_REQUIRED_FROM = {"relatableCharacter": "2026-12-15"}
 HASHTAG_RULE_FROM = "2026-12-15"
 # Pedido do Arthur em 18/12/2026 (14:50 BRT): o gancho segue o padrão do que já deu certo, sem frase fixa.
 # O vídeo que viralizou (corda-pular-3d-v1) abre com "Como funciona uma corda de pular com rolamento?",
-# então nenhuma abertura é proibida nem obrigatória pelo validador. Roteiros antigos (createdAt < HOOK_RULE_FROM)
-# continuam aceitos só se começam com "Como funciona ...?", como antes.
-HOOK_RULE_FROM = "2026-12-15"
+# então nenhuma abertura é proibida nem obrigatória pelo validador, para roteiros de qualquer data.
 # A regra de 16/12/2026 (painPoint + fala em 2ª pessoa) foi revogada em 18/12/2026 e não é mais validada.
 HASHTAG_MIN_POSTS = 15_000
 HASHTAG_TARGET_POSTS = 50_000
@@ -182,10 +180,7 @@ def validate_script(s, research=None):
     if len(re.sub(r"#[\w\u00C0-\u017F]+", "", cap).strip()) > 110: errs.append("texto da legenda > ~100 caracteres")
     if not (s.get("commentQuestion") or "").strip().endswith("?"): errs.append("commentQuestion termina com '?'")
     vt = speech_text(s.get("voiceText"))
-    new_hook = str(s.get("createdAt") or "9999") >= HOOK_RULE_FROM
-    # 18/12/2026: para roteiros novos a abertura é livre (o vídeo que viralizou abre com "Como funciona ...?").
-    if not new_hook and not _norm(vt).strip().startswith("como funciona"):
-        errs.append("voiceText deve começar com 'Como funciona ...?' (gancho em 2 s)")
+    # 18/12/2026: a abertura é livre para roteiros de qualquer data (o vídeo que viralizou abre com "Como funciona ...?").
     n = len(vt.split())
     if not 120 <= n <= 175: errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
     if re.search(r"\d", vt): warns.append("voiceText tem dígitos: no V4 prefira números por extenso (ex.: 'mil quatrocentos e cinquenta')")
