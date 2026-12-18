@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:40:00+00:00",
+  "generatedAt": "2026-12-18T12:40:00+00:00",
   "linked": [
     {
       "slug": "corda-pular-2d-v1",
@@ -17,6 +17,12 @@
       "slug": "ent_escova_v3",
       "tiktokPostId": "7718910407133449493",
       "matchConfidence": 0.99,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "escova-ions-3d-v1",
+      "tiktokPostId": "7720091801629035797",
+      "matchConfidence": 1.0,
       "matchSource": "caption"
     },
     {
@@ -50,6 +56,12 @@
       "matchSource": "caption"
     },
     {
+      "slug": "kit-salicilico-2d-v1",
+      "tiktokPostId": "7720441533526232341",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "kit-salicilico-3d-v1",
       "tiktokPostId": "7719437788504116501",
       "matchConfidence": 1.0,
@@ -70,7 +82,7 @@
     {
       "slug": "pasta-roxa-3d-v1",
       "tiktokPostId": "7719992610190036244",
-      "matchConfidence": 0.3621,
+      "matchConfidence": 0.2833,
       "matchSource": "slugGuess"
     },
     {
@@ -104,12 +116,12 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "ent_papa_bolinhas_v1",
-      "status": "sem_curva",
-      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+      "slug": "corda-pular-100dias-3d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "escova-ions-3d-v1",
+      "slug": "ent_papa_bolinhas_v1",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
@@ -120,6 +132,11 @@
     },
     {
       "slug": "projetor-hy320-3d-v2",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "regata-compressao-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     }

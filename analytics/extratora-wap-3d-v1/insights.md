@@ -5,8 +5,8 @@
 - Post: `7719239356145323284`
 - Legenda que foi ao ar: Eu não fazia ideia do que sai de dentro do sofá 😳
 - Publicado em: 2026-12-14T16:11:00-03:00
-- Views: 79 · tempo médio: 5 s · viram até o fim: 3,4%
-- No segundo 1 ainda estão 69% (saíram 31%). No segundo 2: 47%. No segundo 3: 37%.
+- Views: 80 · tempo médio: 5 s · viram até o fim: 3,4%
+- No segundo 1 ainda estão 68% (saíram 32%). No segundo 2: 47%. No segundo 3: 37%.
 - Snapshot: `48h`
 - Primeira cena: s01: gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'
 
@@ -19,8 +19,8 @@
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−31%): 100% → 69%. Cena `s01` — gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'. Perto dali: 1 s grow (s01: sujeira cresce); 0,1 s zoom_in (motion-scan zoom_in (força 0.62)); 0,1 s text_pop (título "como funciona a extratora?").
-- **1 s → 2 s** (−22%): 69% → 47%. Cena `s01` — gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'. Perto dali: 2,8 s transition (corte de cena); 3 s zoom_in (motion-scan zoom_in (força 1.07)); 1 s grow (s01: sujeira cresce).
+- **0 s → 1 s** (−32%): 100% → 68%. Cena `s01` — gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'. Perto dali: 1 s grow (s01: sujeira cresce); 0,1 s zoom_in (motion-scan zoom_in (força 0.62)); 0,1 s text_pop (título "como funciona a extratora?").
+- **1 s → 2 s** (−21%): 68% → 47%. Cena `s01` — gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'. Perto dali: 2,8 s transition (corte de cena); 3 s zoom_in (motion-scan zoom_in (força 1.07)); 1 s grow (s01: sujeira cresce).
 - **3 s → 4 s** (−18%): 37% → 19%. Cena `s02` — sofá 3D manchado, zoom no assento. Perto dali: 4,2 s transition (corte de cena); 3 s zoom_in (motion-scan zoom_in (força 1.07)); 2,8 s transition (corte de cena).
 
 ### Queda por cena

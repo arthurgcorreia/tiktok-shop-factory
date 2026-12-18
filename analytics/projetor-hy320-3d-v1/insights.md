@@ -7,7 +7,7 @@
 - Publicado em: 2026-12-15T10:00:00-03:00
 - Views: 192 · tempo médio: 2,5 s · viram até o fim: 1,0%
 - No segundo 1 ainda estão 36% (saíram 64%). No segundo 2: 19%. No segundo 3: 12%.
-- Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
+- Snapshot: `48h`
 - Primeira cena: s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
 

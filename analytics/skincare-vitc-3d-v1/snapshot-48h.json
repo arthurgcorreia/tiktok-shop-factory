@@ -1,13 +1,13 @@
 {
   "slot": "48h",
   "available": true,
-  "early": true,
-  "ageHours": 39.7,
-  "fetchedAt": "2026-12-17T12:40:00+00:00",
-  "source": "studio-curves-2026-12-17.json",
+  "early": false,
+  "ageHours": 63.7,
+  "fetchedAt": "2026-12-18T12:40:00+00:00",
+  "source": "studio-curves-2026-12-18.json",
   "publishedAt": "2026-12-15T17:58:00-03:00",
-  "videoViews": 174,
-  "averageTimeWatched": 1.81,
+  "videoViews": 192,
+  "averageTimeWatched": 1.78,
   "fullVideoWatchedRate": 0.0,
   "durationS": 56.0,
   "impressionSources": [],
@@ -19,7 +19,7 @@
     },
     {
       "second": 1.0,
-      "percentage": 0.37
+      "percentage": 0.38
     },
     {
       "second": 2.0,
@@ -31,7 +31,7 @@
     },
     {
       "second": 4.0,
-      "percentage": 0.05
+      "percentage": 0.06
     },
     {
       "second": 5.0,
@@ -58,5 +58,5 @@
       "percentage": 0.0
     }
   ],
-  "reason": "curva lida antes de completar 48 h; vale como snapshot de 48 h porque o vídeo ainda não tem 7 dias. O job não apaga esta curva. O snapshot de 7 dias fica para a próxima leitura."
+  "reason": null
 }
