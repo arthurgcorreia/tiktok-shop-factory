@@ -1,0 +1,239 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 57.51,
+ "cuts": [
+  4.12,
+  7.28,
+  9.98,
+  12.64,
+  15.0,
+  17.02,
+  19.8,
+  21.52,
+  23.64,
+  26.28,
+  28.32,
+  30.98,
+  32.48,
+  34.76,
+  36.9,
+  38.42,
+  40.68,
+  42.38,
+  44.4,
+  46.48,
+  49.16,
+  52.02
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.12,
+   "frames": 124,
+   "kind": "hook",
+   "desc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s02",
+   "start": 4.12,
+   "end": 7.28,
+   "frames": 94,
+   "kind": "hook",
+   "desc": "Split comparativo informativo: não é falta de banho — spray comum vs pedra mineral",
+   "piece": "split-vs"
+  },
+  {
+   "id": "s03",
+   "start": 7.28,
+   "end": 9.98,
+   "frames": 81,
+   "kind": "hook",
+   "desc": "Personagem passando spray de manhã com relógio meio-dia e medidor de odor",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s04",
+   "start": 9.98,
+   "end": 12.64,
+   "frames": 80,
+   "kind": "problem",
+   "desc": "Personagem repetindo o erro diário com camiseta manchada e spray",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s05",
+   "start": 12.64,
+   "end": 15.0,
+   "frames": 71,
+   "kind": "myth",
+   "desc": "Mito derrubado: corte full-bleed da pele mostrando suor limpo saindo das glândulas",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s06",
+   "start": 15.0,
+   "end": 17.02,
+   "frames": 61,
+   "kind": "mechanism",
+   "desc": "Corte full-bleed da pele: 99% água + sais, suor praticamente inodoro",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s07",
+   "start": 17.02,
+   "end": 19.8,
+   "frames": 83,
+   "kind": "mechanism",
+   "desc": "Corte full-bleed da pele: bactérias quebrando o suor e gerando gases de odor",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s08",
+   "start": 19.8,
+   "end": 21.52,
+   "frames": 52,
+   "kind": "wrong",
+   "desc": "Jeito errado: spray perfumado jogado por cima das bactérias vivas",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s09",
+   "start": 21.52,
+   "end": 23.64,
+   "frames": 63,
+   "kind": "wrong",
+   "desc": "Jeito errado: mistura de perfume, suor e resíduo amarelo que mancha a camiseta",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s10",
+   "start": 23.64,
+   "end": 26.28,
+   "frames": 79,
+   "kind": "mechanism",
+   "desc": "Personagem apresentando a pedra de cristal mineral com props minerais",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s11",
+   "start": 26.28,
+   "end": 28.32,
+   "frames": 62,
+   "kind": "mechanism",
+   "desc": "Detalhe do alúmen de potássio mineral sem fragrância",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s12",
+   "start": 28.32,
+   "end": 30.98,
+   "frames": 79,
+   "kind": "mechanism",
+   "desc": "Corte full-bleed da pele: camada mineral invisível freando bactérias",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s13",
+   "start": 30.98,
+   "end": 32.48,
+   "frames": 45,
+   "kind": "mechanism",
+   "desc": "Corte full-bleed da pele: poros livres respirando normalmente",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s14",
+   "start": 32.48,
+   "end": 34.76,
+   "frames": 69,
+   "kind": "satisfying",
+   "desc": "Modo de uso em 3 passos: molha, passa, protege",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s15",
+   "start": 34.76,
+   "end": 36.9,
+   "frames": 64,
+   "kind": "satisfying",
+   "desc": "Modo de uso na axila limpa logo após o banho",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s16",
+   "start": 36.9,
+   "end": 38.42,
+   "frames": 46,
+   "kind": "satisfying",
+   "desc": "Personagem demonstrando aplicação sem manchas na camiseta branca",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s17",
+   "start": 38.42,
+   "end": 40.68,
+   "frames": 67,
+   "kind": "satisfying",
+   "desc": "Linha do tempo de 2 semanas com calendário de 14 dias e 4 cartões de marcos",
+   "piece": "day-timeline"
+  },
+  {
+   "id": "s18",
+   "start": 40.68,
+   "end": 42.38,
+   "frames": 51,
+   "kind": "satisfying",
+   "desc": "Medidor de treino sem cheiro + 4 cartões HUD de indicadores",
+   "piece": "gauge-meter"
+  },
+  {
+   "id": "s19",
+   "start": 42.38,
+   "end": 44.4,
+   "frames": 61,
+   "kind": "satisfying",
+   "desc": "Personagem com props de treino mostrando que a pedra rende meses na mochila",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s20",
+   "start": 44.4,
+   "end": 46.48,
+   "frames": 62,
+   "kind": "product",
+   "desc": "Produto real recortado (par completo) + régua vertical 60 G",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s21",
+   "start": 46.48,
+   "end": 49.16,
+   "frames": 81,
+   "kind": "product",
+   "desc": "Close do frasco à esquerda + 3 cartões de benefícios à direita",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s22",
+   "start": 49.16,
+   "end": 52.02,
+   "frames": 86,
+   "kind": "product",
+   "desc": "Macro do bastão mineral à direita + 3 cartões comparativos à esquerda",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s23",
+   "start": 52.02,
+   "end": 57.51,
+   "frames": 164,
+   "kind": "cta",
+   "desc": "Pedestal CTA laranja-dourado com seta para o carrinho e pergunta de comentário",
+   "piece": "cta-pedestal"
+  }
+ ]
+}
