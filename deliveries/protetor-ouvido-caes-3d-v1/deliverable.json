@@ -1,0 +1,103 @@
+{
+ "slug": "protetor-ouvido-caes-3d-v1",
+ "createdAt": "2026-12-19",
+ "format": "3d-explainer",
+ "productName": "Protetor de Ouvido Abafador de Ruído para Cães",
+ "searchTerm": "protetor de ouvido para cachorro fogos",
+ "searchTermEvidence": {
+  "verified": true,
+  "notes": "Termo direto usado por tutores de pets no Brasil antes do Réveillon para buscar abafadores de ruído para cães contra fogos de artifício.",
+  "urls": [
+   "https://www.tiktok.com/@ledrodasilva/video/7716659780537814279"
+  ]
+ },
+ "caption": "A vida inteira do seu cachorro cabe em 12 Réveillons 🥺🐾 #cachorro #pets #petlover #reveillon #tiktokshopbrasil",
+ "cartCta": "PROTETOR DE OUVIDO PET AQUI",
+ "spokenCta": "Toca em protetor de ouvido pet aqui embaixo. Comenta o nome do seu cachorro!",
+ "commentQuestion": "Qual é o nome do seu cachorro?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.79,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.0, loudnorm None"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "15 cenas 3D em massinha fosca no Blender 4.5 Cycles + foto real recortada no final.",
+  "hookHowItWorks2s": "Gancho em 0-2s com close 3D curioso do cachorro e ondas sonoras dos fogos + título limpo no primeiro frame.",
+  "crossSectionMechanism": "Corte transversal do canal auditivo canino (s03), parede (s06) e concha acústica com espuma densa (s10).",
+  "satisfyingResult": "Cachorro calmo deitado na caminha azul com protetor enquanto tutor sorri e fogos brilham na janela (s12).",
+  "mythBusting": "Derruba o mito de trancar no banheiro ou aumentar a TV (s05-s06).",
+  "wrongWayCompared": "Mostra o jeito errado com algodão solto e pano frouxo caindo quando o cão balança a cabeça (s07-s08).",
+  "realProductCutoutLate": "Foto real recortada (product.png) entra em s13 (~80% do vídeo) sem textos/selos de marketplace.",
+  "socialProof": "Sem número verificado de vendas no TikTok Shop BR; marcado socialProofUnavailable=true sem selo inventado.",
+  "commentQuestion": "Pergunta final: 'Qual é o nome do seu cachorro?'.",
+  "visualChangeEvery3s": "15 shots em ~47 s (~3,1 s/shot) com animação contínua em cada cena.",
+  "noAiImageVideo": "Zero mídia visual por IA: 100% Blender 3D procedural + foto real recortada.",
+  "sfxLayerStandard": "SFX v3 denso colocado via tools/sfx-place.py e validado em 0 falhas no audio-qa.py.",
+  "cartCtaFormat": "cartCta='PROTETOR DE OUVIDO PET AQUI' (27 chars) e spokenCta usa 'toca em protetor de ouvido pet aqui embaixo'.",
+  "maxFiveHashtags": "5 hashtags reais de alto volume verificadas via tools/check-hashtags.py.",
+  "coverDeliverable": "cover.jpg 1080x1920 <=300 KB gerada a partir do frame mais bonito (s12).",
+  "relatableCharacter": "Personagem 3D (character3d) entra em s02 (~3,3s), reaparece em s09 e resolve em s12/s15."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "A vida do seu cachorro cabe em doze Réveillons. Enquanto a casa festeja, ele acha que o mundo está acabando. O ouvido dele capta sons quatro vezes mais longe. Ele treme, se esconde e só procura você. Trancar no banheiro ou aumentar a TV não resolve: o estrondo atravessa a parede. Algodão ou pano frouxo também falha: ele balança a cabeça e cai. Os fogos você não para, mas o medo dele sim. O protetor de ouvido pet tem espuma densa que absorve o estrondo. As conchas macias cobrem a orelhinha sem apertar. Ele passa a virada calmo do seu lado. Um dia a caminha vai estar vazia, mas esse ano ele está aqui. Toca em protetor de ouvido pet aqui embaixo. Comenta o nome do seu cachorro!",
+ "research": {
+  "whyProduct": "Vídeo referência (@ledrodasilva) bateu 2.000.000 views e 83,4 mil likes em dezembro, às vésperas do Réveillon, com forte apelo emocional e prático para donos de cães.",
+  "priceRange": "R$ 90 a R$ 198 (lojas BR / importados)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#cachorro": 5148168,
+  "#pets": 17448128,
+  "#petlover": 12790691,
+  "#reveillon": 387203,
+  "#tiktokshopbrasil": 3115335
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 28% a 66% dos espectadores no primeiro segundo.\n- Aos 2 s, 16 de 20 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `papa-bolinhas-3d-v2` — 72% ainda assistem em 1 s, 54% em 2 s, média 9,1 s. Legenda que foi ao ar: \"Agora eu sei por que a blusa faz bolinha 🤯\".\n- Primeira cena desse vídeo: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'.\n- O segundo melhor é `kit-morango-natal-3d-v1` (71% em 1 s). Legenda: \"O presente de Natal que ela usa de verdade 🎁🍓\". \n- Piores ganchos: `corda-pular-2d-v1` (34% em 1 s, média 2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"Agora eu sei por que a blusa faz bolinha 🤯\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `papa-bolinhas-3d-v2` ainda tem 54% aos 2 s; `corda-pular-2d-v1` cai para 19%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}
