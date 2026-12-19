@@ -71,7 +71,7 @@ Dica de paralelismo: as cenas são independentes por shot. O orquestrador pode d
 | Variável | Para quê |
 |---|---|
 | `ELEVENLABS_API_KEY` | voz (obrigatória para `voice`) |
-| `RUNPOD_API_KEY` | render na nuvem (opcional) |
+| `RUNPOD_API_KEY` | render 3D padrão no RunPod (qualquer IA, exceto Antigravity, que usa local-cpu na nuvem dele). Ver `docs/RUNPOD.md` |
 | `BLENDER_BIN`, `FFMPEG_BIN`, `FFPROBE_BIN`, `NODE_BIN` | caminhos das ferramentas (se a detecção automática não achar) |
 | `TSF_CONFIG` | outro `factory.config.yaml` |
 | `TSF_WORK_DIR`, `TSF_QUEUE_DIR`, `TSF_APP_EXPORT_DIR` | pastas |

@@ -145,8 +145,8 @@ def build_deliverable(P, qa_passed=None, dry=False):
                   audioQaPassed=bool(qa_passed if qa_passed is not None else old.get("audioQaPassed")), fps30AllScenes=True, singleEngine=True)
     d = dict(
         slug=P.slug, createdAt=(old.get("createdAt") or __import__("datetime").date.today().isoformat()), format="2d-hyperframes" if ov.get("format") == "2d" else "3d-explainer",
-        productName=s.get("productName") or r.get("productName"), searchTerm=s.get("searchTerm") or r.get("searchTerm"),
-        searchTermEvidence=r.get("searchTermEvidence"), caption=s.get("caption"), cartCta=s.get("cartCta"), spokenCta=s.get("spokenCta"),
+        productName=s.get("productName") or r.get("productName"),
+        caption=s.get("caption"), cartCta=s.get("cartCta"), spokenCta=s.get("spokenCta"),
         commentQuestion=s.get("commentQuestion"), socialProofText=s.get("socialProofText"), socialProofUnavailable=bool(s.get("socialProofUnavailable")),
         productRevealPct=ov.get("productRevealPct"), files=dict(video="video.mp4", videoWeb="video-web.mp4", cover="cover.jpg"),
         voice=dict(name=vo.get("name", "Will"), voiceId=vo.get("voiceId"), model=vo.get("model"), v4Unavailable=vo.get("v4Unavailable", False),
@@ -159,10 +159,17 @@ def build_deliverable(P, qa_passed=None, dry=False):
         render=(dict(backend="hyperframes-local", resolution="1080x1920", fps=30, pieces=ov.get("pieces")) if ov.get("format") == "2d"
                 else dict(backend=C.get("render.backend"), samples=C.get("render.samples"), resolution=C.get("render.resolution"))),
         sfxTimelinePlaced=checks["sfxTimelinePlaced"], audioQaPassed=checks["audioQaPassed"], audioQaReport="qa/audio/report.json",
+        coverNotes=((s.get("cover") or {}).get("notes") or old.get("coverNotes") or ""),
     )
     hc = s.get("hashtagCounts") if s.get("hashtagCounts") is not None else old.get("hashtagCounts")
     if hc is not None:
         d["hashtagCounts"] = hc
+    # searchTerm só entra se já existia (retrocompatibilidade de card antigo). Entrega nova não exige.
+    legacy_term = s.get("searchTerm") or r.get("searchTerm") or old.get("searchTerm")
+    if legacy_term:
+        d["searchTerm"] = legacy_term
+        if r.get("searchTermEvidence") or old.get("searchTermEvidence"):
+            d["searchTermEvidence"] = r.get("searchTermEvidence") or old.get("searchTermEvidence")
     from tools.tiktok_insights.gate import section_markdown
     d["retentionReport"] = section_markdown().strip()
     os.makedirs(P.p("qa"), exist_ok=True)
@@ -193,15 +200,17 @@ def qa(P, dry=False):
 
 
 # ------------------------------------------------------------------ deliver: pacote do app (só o que o app mostra)
-APP_FIELDS = ("productName", "searchTerm", "caption", "cartCta")
+APP_FIELDS = ("productName", "caption", "cartCta")
 
 
 def deliver(P, dry=False, to=None):
     d = read_json(P.p("deliverable.json"))
     if not d: raise StageError("deliverable.json ausente: rode 'factory qa %s'" % P.slug)
     if not dry and not d.get("audioQaPassed"): raise StageError("QA não passou; não entrego")
-    card = dict(id=P.slug, video="video-web.mp4", cover="cover.jpg", searchTerm=d["searchTerm"], caption=d["caption"],
+    card = dict(id=P.slug, video="video-web.mp4", cover="cover.jpg", caption=d["caption"],
                 productName=d["productName"], cartCta=d["cartCta"])
+    if d.get("searchTerm"):
+        card["searchTerm"] = d["searchTerm"]
     app = P.p("app"); os.makedirs(app, exist_ok=True)
     write_json(os.path.join(app, "card.json"), card)
     for f in ("video-web.mp4", "cover.jpg", "video.mp4"):
@@ -216,5 +225,5 @@ def deliver(P, dry=False, to=None):
         copied = archive_for_delivery(P.root, P.slug, C.REPO)
         if copied:
             log("timeline para a retenção em deliveries/%s/: %s" % (P.slug, ", ".join(copied)), kind="ok")
-    log("entrega: %s (card.json com vídeo, capa, termo de busca, legenda, nome do produto e texto do botão)" % os.path.relpath(app, C.REPO), kind="ok")
+    log("entrega: %s (card.json com vídeo, capa, legenda, nome do produto e texto do botão)" % os.path.relpath(app, C.REPO), kind="ok")
     return card

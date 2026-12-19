@@ -15,7 +15,7 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 |---|---|
 | `productName` | nome EXATO do produto no TikTok Shop BR |
 | `productId`, `tiktokShopUrl` | id/URL do produto (pré-preenchidos pela âncora do vídeo de referência, quando a página expõe) |
-| `searchTerm` + `searchTermEvidence` | termo real que o comprador digita + de onde veio (`verified` true só se conferido no Creator Search Insights) |
+| `searchTerm` + `searchTermEvidence` | opcional e legado. Entrega nova não exige e não usa Creator Search Insights. Card antigo com o campo continua válido. |
 | `soldCount` | `null` ou `{value, text: "+X mil vendidos", window, sourceUrl, checkedAt}` — **sem fonte = null** |
 | `soldCountNote`, `priceRange`, `whyProduct`, `trend` | texto com fontes (TokConnect, FastMoss, Kalodata, Shopee/ML como apoio) |
 | `photos`, `cutouts` | fotos reais em `assets/product/raw/` (com `sourceUrl`) e recortes PNG transparentes em `assets/cutout/`, sem texto de marketplace |
@@ -38,7 +38,7 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 | `icons[]` | `{emoji, at ou t0, dur, pos [x,y], cross?, check?}` |
 | `arrowAt` | palavra onde a seta pro carrinho começa (padrão "toca") |
 | `captionFixes`, `captionSkip` | correções de palavras na legenda (ex.: {"VAP": "wap"}) e palavras a não mostrar |
-| `cover` | `{atShot ou t, titleLines, pill}` |
+| `cover` | `{atShot ou t, titleLines, pill, notes}` — capa dedicada (`docs/CAPA_PADRAO.md`): composição própria, área segura 9:16, texto fora do rosto. `notes` obrigatório em roteiro com `createdAt` ≥ 2026-12-20. |
 | `checks` | os itens do `docs/PRE_RENDER_CHECKLIST.md`, cada um `{ok: true, note: "onde acontece"}` — atestado honesto do agente |
 | `retentionFixes` | lista de frases dizendo como este vídeo corrige os momentos fracos de `analytics/LEARNINGS.md` (gancho / primeiro frame em primeiro lugar). Obrigatório nas notas quando `createdAt` ≥ 2026-12-17 e já existe aprendizado; entrega antiga passa sem esse campo |
 

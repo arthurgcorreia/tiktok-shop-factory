@@ -27,7 +27,10 @@ const extractTagCount = (map, tag) => {
   return null;
 };
 chk(s(d.productName), "productName presente");
-chk(s(d.searchTerm), "searchTerm presente");
+// searchTerm: retrocompatível. Entrega antiga pode ter; entrega nova não exige e não usa Creator Search Insights.
+if (d.searchTerm !== undefined && d.searchTerm !== null && String(d.searchTerm).trim() === "") {
+  chk(false, "searchTerm vazio (omita o campo ou preencha; não é obrigatório em entrega nova)");
+}
 chk(s(d.caption), "caption presente");
 const tags = (d.caption || "").match(/#[\p{L}\p{N}_]+/gu) || [];
 chk(tags.length >= 1 && tags.length <= 5, `no máximo 5 hashtags (tem ${tags.length})`);
@@ -195,6 +198,41 @@ for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-w
 }
 const cv = path.join(dir, "cover.jpg"); const cex = fs.existsSync(cv); chk(cex, "cover.jpg existe");
 if (cex) { chk(fs.statSync(cv).size <= 300 * 1024, "cover.jpg ≤ 300 KB"); chk(probe(cv, ["-show_entries", "stream=width,height", "-of", "csv=p=0"]) === "1080,1920", "cover.jpg 1080x1920"); }
+{
+  const created = String(d.createdAt || "");
+  const slug = d.slug || path.basename(path.resolve(dir));
+  let legacy = false;
+  const root = repoRoot(dir);
+  if (root) {
+    try {
+      const txt = fs.readFileSync(path.join(root, "deliveries", "LEGACY_SLUGS.txt"), "utf8");
+      legacy = txt.split(/\r?\n/).map((l) => l.trim()).includes(slug);
+    } catch {}
+  }
+  const strictNew = !legacy && created >= "2026-12-20";
+  if (strictNew) {
+    const blob = `${d.caption || ""} ${d.script || ""} ${JSON.stringify(d.searchTermEvidence || {})}`.toLowerCase();
+    chk(!/eu sei que voc[eê]/.test(blob), "entrega nova sem gancho fixo 'Eu sei que você...'");
+    chk(!/creator search insights/.test(blob), "entrega nova sem Creator Search Insights");
+    chk(s(d.coverNotes) && String(d.coverNotes).trim().length >= 24, "coverNotes descreve a capa dedicada (docs/CAPA_PADRAO.md)");
+  }
+  if (root) {
+    const bins = [process.env.PYTHON, "python3", "python"].filter(Boolean);
+    for (const bin of bins) {
+      try {
+        execFileSync(bin, [path.join(root, "tools", "validate-cover.py"), path.resolve(dir)], { encoding: "utf8", cwd: root });
+        ok.push("validate-cover.py passou");
+        break;
+      } catch (e) {
+        if (e && e.status === 1) {
+          String(e.stdout || "").split(/\r?\n/).forEach((line) => { if (line.startsWith("FALHA ")) errs.push(line.slice(6)); });
+          break;
+        }
+        if (e && e.code === "ENOENT") continue;
+      }
+    }
+  }
+}
 for (const m of ok) console.log("ok    " + m);
 for (const m of warns) console.log("AVISO " + m);
 for (const m of errs) console.log("FALHA " + m);

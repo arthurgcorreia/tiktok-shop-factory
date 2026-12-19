@@ -68,9 +68,12 @@ Frame de teste antes do render completo: `python factory.py render <slug> --test
 
 Render 3D: 1º RunPod RTX A5000 (padrão desde 18/12/2026, 720x1280, 6 amostras, OIDN, `--existing skip`); 2º local-cpu só como fallback quando falta a RUNPOD_API_KEY ou o RunPod falha. O Antigravity nunca usa o RunPod nem o PC do Arthur.
 
-## Modo 2D opcional (só com flag)
+## Comandos /3d e /2d
 
-`python factory.py run <link> --format 2d` troca `blender`/`render`/`compose` por `scenes2d` (contrato `contracts/scenes2d.json`, só peças validadas de `library/pieces/`) e `render2d` (HyperFrames 1080x1920 30 fps). Depois segue `sfx`, `mix`, `qa`, `deliver`. Validar peças: `python tools/validate-pieces.py`. Padrão visual obrigatório do 2D (desde 17/12/2026): [docs/FORMATO_2D_PADRAO.md](../docs/FORMATO_2D_PADRAO.md), família de peças `2d-v2-infografico`. Não existem comandos `/2d` nem `/3d`; a escolha é a flag `--format 2d`.
+- `/3d` (padrão): `python factory.py 3d <link>` ou `python factory.py run <link>`.
+- `/2d` (só quando pedido): `python factory.py 2d <link>` ou `python factory.py run <link> --format 2d`.
+
+`/2d` troca `blender`/`render`/`compose` por `scenes2d` (contrato `contracts/scenes2d.json`, só peças validadas de `library/pieces/`) e `render2d` (HyperFrames 1080x1920 30 fps). Depois segue `sfx`, `mix`, `qa`, `deliver`. Validar peças: `python tools/validate-pieces.py`. Padrão visual obrigatório do 2D (desde 17/12/2026): [docs/FORMATO_2D_PADRAO.md](../docs/FORMATO_2D_PADRAO.md), família de peças `2d-v2-infografico`. Textos dos comandos: `docs/commands/`.
 
 ## QA de áudio
 

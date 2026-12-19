@@ -10,6 +10,8 @@
    python -m unittest discover -s runpod/tests
    python scripts/secret_scan.py          # falha se achar chave/token
    python scripts/sync_agent_docs.py --check
+   python scripts/run-guards.py           # paridade, entregas, orquestrador
+   git config core.hooksPath .githooks    # ou bash scripts/install-hooks.sh
    ```
 5. Nunca commitar: `.env`, chaves (ElevenLabs, RunPod, Vercel, TikTok), `work/`, `.venv/`, `.tools/`, frames, vídeos baixados ou renders. O `.gitignore` já cobre; não force (`git add -f`) nada disso.
 6. Regras de produto/estilo mudaram? Edite **só** o `AGENTS.md` e rode `python scripts/sync_agent_docs.py` (atualiza `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/`).

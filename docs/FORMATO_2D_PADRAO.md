@@ -1,6 +1,6 @@
 # FORMATO 2D PADRÃO — "2D v2 infográfico" (obrigatório no modo 2D desde 17/12/2026)
 
-O 3D (`docs/FORMATO_3D_PADRAO.md`) continua sendo o PADRÃO. Este documento vale só quando o vídeo é feito com `--format 2d`.
+O 3D (`docs/FORMATO_3D_PADRAO.md`) continua sendo o PADRÃO. Este documento vale só quando o vídeo é feito com `/2d` ou `--format 2d`.
 
 ## Por que mudou
 Pedido do Arthur em 17/12/2026: os vídeos 2D estavam "muito simples, com imagens nada a ver, nada que retenha a atenção". O 2D tem que ter a mesma **densidade de ELEMENTOS NA TELA** que o 3D.
@@ -54,4 +54,7 @@ Gancho (desde 18/12/2026): siga o padrão do que já deu certo (o vídeo que vir
 - Confira: personagem com braços e pernas, objeto na mão, nenhum corte vazio, produto contínuo do reveal até o fim, recorte real (não desenho), legenda legível.
 
 ## Comandos /2d e /3d
-Em 17/12/2026 não existe comando `/2d` nem `/3d` neste repo (nem em branch, PR, issue ou outro repo do Arthur). O jeito de escolher é a flag do CLI: `python factory.py run <link>` (3D, padrão) ou `python factory.py run <link> --format 2d`. Não invente o comando: se ele for criado, entra no CLI com teste.
+Desde 19/12/2026 os comandos universais existem:
+- `/3d` → `python factory.py 3d <link>` (padrão Blender)
+- `/2d` → `python factory.py 2d <link>` (só quando o 2D for pedido; equivale a `--format 2d`)
+Textos: `docs/commands/3d.md`, `docs/commands/2d.md` e `.claude/commands/`. Sem poluição visual: ativos criados e animados.

@@ -4,15 +4,16 @@
 
 Operação para qualquer IA (Claude, Grok, Gemini/Antigravity, Codex): [orchestrator/README.md](orchestrator/README.md). Comece por essa pasta; a `main` é a fonte da verdade.
 
-Vale para Grok Bot, Claude Code, Gemini (Antigravity/Hydrogen), Cursor e qualquer outro agente. `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/` são cópias/ponteiros deste arquivo: **edite só este** e rode `python scripts/sync_agent_docs.py`.
+Vale para Grok Bot, Claude Code, Gemini (Antigravity/Hydrogen), Cursor e qualquer outro agente. `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/` são cópias/ponteiros deste arquivo: **edite só este** e rode `python scripts/sync_agent_docs.py`. Os comandos `/3d` e `/2d` ficam em `.claude/commands/` (Claude Code) e `docs/commands/` (qualquer outra IA).
 
 Dono: Arthur Gonçalves (perfil TikTok "Faro de Produtos"). Tudo em **português do Brasil**: docs, commits, mensagens e respostas. Fuso: America/Sao_Paulo.
 
 ## 0. Regra de entrega (inegociável)
 **Toda implementação nova só conta como entregue depois de commitada E enviada (push) ao GitHub** (`github.com/arthurgcorreia/tiktok-shop-factory`, branch `main`) com mensagem de commit descritiva em pt-BR (o quê + por quê). Sem push = não entregue. Detalhes em `CONTRIBUTING.md`.
-- Nunca commitar segredos (`.env`, chaves ElevenLabs/RunPod/Vercel/TikTok). Rode `python scripts/secret_scan.py` antes do commit.
+- Nunca commitar segredos (`.env`, chaves ElevenLabs/RunPod/Vercel/TikTok, `GH_FACTORY_TOKEN`, `FACTORY_QUEUE_TOKEN`). Rode `python scripts/secret_scan.py` antes do commit.
 - Nunca commitar `work/`, `.venv/`, `.tools/` (Blender), frames, vídeos de referência baixados ou renders.
 - Antes de commitar: `python -m unittest discover -s tests` e `python -m unittest discover -s runpod/tests` passando.
+- Depois de clonar: `git config core.hooksPath .githooks` (ou `bash scripts/install-hooks.sh`). Os hooks `pre-commit` e `pre-push` rodam o secret scan, o guard de paridade das instruções e a validação das entregas modificadas. O GitHub Actions `.github/workflows/factory-guards.yml` repete os mesmos guards em push/PR na `main`.
 
 ### Entrega de vídeo (5 passos obrigatórios — sem pular nenhum)
 Vídeo que não está no app não existe para o Arthur. Uma entrega de vídeo só está **PRONTA** quando TODOS estes 5 passos foram concluídos:
@@ -22,7 +23,7 @@ Vídeo que não está no app não existe para o Arthur. Uma entrega de vídeo s�
 4. **Fechar na fila**: marque o item na fila com o slug: `factory queue done <id> --slug <slug>` (se o vídeo não veio da fila, crie e assuma o item primeiro com `factory queue add` + `claim`).
 5. **Comprovar ao Arthur**: no fim, mostre o **hash do commit** e o caminho **`deliveries/<slug>/`**.
 
-**Proibido mexer no código do app ou fazer deploy na Vercel**: o Grok Bot vigia `deliveries/` e publica no app sozinho.
+**Publicação automática no app PWA:** toda entrega em `deliveries/<slug>/` na `main` é publicada sozinha no app único e universal (`github.com/arthurgcorreia/tiktok-shop-app` → `https://tiktok-shop-app-eta.vercel.app`). Sem separar por IA, sem dono e sem prioridade. **Proibido mexer no código do app ou fazer deploy na Vercel**: o vigia de `deliveries/` publica no app.
 
 ## 0.1 Orquestrador, GitHub e worktree (obrigatório desde 15/12/2026)
 
@@ -68,13 +69,14 @@ O orquestrador despacha um destes. O agente não troca de papel no meio da taref
 O despacho diz, por escrito: papel, caminho do worktree, branch, slug ou pedido, e "só trabalhe aí; push da branch; não toque no checkout principal". Operação da fila: `docs/GEMINI_ANTIGRAVITY.md`.
 
 ## 1. O que é
-Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo novo no formato explicador 3D "como funciona", pronto para o app (PWA) do Arthur: vídeo, capa, termo de busca, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`.
+Um CLI (`factory`) que recebe um link de vídeo do TikTok e produz um vídeo novo no formato explicador 3D "como funciona", pronto para o app (PWA) do Arthur: vídeo, capa dedicada, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`. Comandos universais: `/3d` e `/2d` (`docs/commands/`).
 
 ## 2. Formato do vídeo (sem desvio) — 3D é o PADRÃO
 
-**Link de referência 3D vira vídeo 3D.** O `factory run <link>` produz no 3D do Blender por padrão. O modo 2D da `library/` (seção 10) é uma **opção secundária** e só roda com flag explícita (`--format 2d`), quando pedida.
+**Link de referência 3D vira vídeo 3D.** O `factory run <link>` e o comando `/3d` produzem no 3D do Blender por padrão. O modo 2D da `library/` (seção 10) é uma **opção secundária** e só roda quando pedido explicitamente (`/2d` ou `--format 2d`).
 Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md` e `docs/PRE_RENDER_CHECKLIST.md`:
-- **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli.
+- **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli. Visual do gancho: close-up estranho do objeto; no meio, corte transversal do mecanismo. Render: `720x1280`, `6` amostras, `OIDN`, `--existing skip`.
+- **Sem poluição visual:** proibidos overlays, cards ou etiquetas sobrepostos e imagens prontas jogadas na tela. Cenas organizadas com ativos criados e animados (geometria 3D ou peças 2D da `library/`).
 - **Proibido gerar imagem ou vídeo com IA** (nada de GenerateImage/GenerateVideo/Veo/Sora/Midjourney/SD). Visual = geometria procedural no Blender + **fotos reais** do produto, sem textos/selos de marketplace.
 - **Gancho em 2 s:** a abertura tem que prender nos 2 primeiros segundos, com fala e título juntos no primeiro frame. Não existe frase fixa, modelo obrigatório nem tipo de abertura obrigatório para o gancho (pedido do Arthur em 18/12/2026, 14:50 BRT: "PARA DE COLOCAR AS COISAS FIXAS"). O visual de abertura segue a referência de cada vídeo e o que já deu certo; o close de um objeto que a pessoa já tem segurou bem a retenção em alguns vídeos (`analytics/LEARNINGS.md`), mas não é uma fórmula.
 - **Gancho: seguir o padrão do que já deu certo (desde 18/12/2026, pedido do Arthur)**: "quero que vc sempre busque fazer no padrão do que já deu certo". O vídeo que viralizou foi `corda-pular-3d-v1` (74.000 views): um vídeo **informativo, de curiosidade**, cuja narração começa com "Como funciona uma corda de pular com rolamento?" e cuja legenda publicada é "No minuto 1 você já para? Olha o que tem dentro dessa corda 👀". **Quanto menos o vídeo parecer anúncio, melhor.** Antes de escrever o gancho, olhe os vídeos que deram certo (views e retenção em `analytics/BASELINE.md`) e a referência do vídeo, e siga o tom deles. A regra de 16/12/2026 que obrigava o gancho de ferida emocional e o modelo "Eu sei que, quando você se olha no espelho, …" / "Eu sei que você..." foi **revogada em 18/12/2026**: esse padrão não funcionou. Abrir com "Como funciona...?" é permitido, como no vídeo da corda, mas não é obrigatório; a abertura fica livre. O campo `painPoint` e a fala em 2ª pessoa deixaram de ser exigidos no `script.json`. Vale para 3D e 2D, para o Grok Bot, o Antigravity e qualquer IA.
@@ -102,10 +104,11 @@ Regras completas: `docs/SFX_STANDARD.md`.
 - CTA falado: "toca em <produto> aqui embaixo".
 - **Hashtags (obrigatório desde 15/12/2026)**: no máximo **5** por legenda — **exatamente uma `#tiktokshopbrasil`** e as demais tags grandes e ativas do nicho, com **50 mil posts ou mais** (**nunca abaixo de 15 mil**). **Nunca `#fyp`, `#viral`, `#foryou`** (nem `#fy`, `#parati`, `#pravoce`, `#foryoupage`).
 - **Volume real antes de entregar (obrigatório)**: confira o volume real de **CADA** hashtag no TikTok pelo endpoint público `https://www.tiktok.com/api/challenge/detail/?challengeName=<tag>` (sem `#`), campo `stats.videoCount` (helper: `tools/check-hashtags.py`). Grave no `deliverable.json` (e no `contracts/script.json`) o número de posts de cada tag no campo `hashtagCounts` (ex.: `{"#tiktokshopbrasil": 1234567, "#dicasdecasa": 450000}`).
-- Legenda curta (≤ ~100 caracteres sem as hashtags). Termo de busca = o termo REAL que o comprador digita.
+- Legenda curta (≤ ~100 caracteres sem as hashtags).
+- **Capa dedicada (`cover.jpg`)**: composição própria, 1080x1920, alto contraste, área segura 9:16. Proibido frame cru do vídeo com texto jogado por cima e proibido texto cobrindo o rosto do personagem. Guia: `docs/CAPA_PADRAO.md`.
 
 ## 6. O app (PWA) mostra SÓ
-Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + hashtags, nome exato do produto e texto do botão — tudo com cópia em um toque. **Sem URLs, sem dados falsos, nada técnico.** O `factory deliver` gera exatamente isso em `work/<slug>/app/card.json`. O app é PWA pessoal do iPhone, nunca App Store; o deploy é sempre na mesma URL da Vercel (fora deste repo).
+Vídeo (+ Salvar vídeo), capa (+ Salvar capa), legenda + hashtags, nome exato do produto e texto do botão — tudo com cópia em um toque. **Sem URLs, sem dados falsos, nada técnico.** O `factory deliver` gera exatamente isso em `work/<slug>/app/card.json`. Entregas novas **não** exigem `searchTerm` e **não** usam Creator Search Insights. `card.json` antigo que ainda tenha `searchTerm` continua válido (retrocompatibilidade). O app é PWA pessoal do iPhone, nunca App Store; o deploy é sempre na mesma URL da Vercel (fora deste repo). Toda pasta nova em `deliveries/<slug>/` na `main` entra no app único `https://tiktok-shop-app-eta.vercel.app`.
 
 ## 7. Estratégia
 - **Copiar o que converte**: pesquisar e adotar o que já funciona (vozes, ganchos, roteiros, formatos, efeitos). Nunca inventar do zero. Todo vídeo parte de uma referência analisada (`factory analyze`).
@@ -118,7 +121,8 @@ Vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca real, legenda + h
 - Fila compartilhada entre orquestradores: `factory queue add|list|claim|done|fail|release` (trava atômica). Veja `docs/GEMINI_ANTIGRAVITY.md`.
 - Configuração única: `factory.config.yaml` (+ `.env`). Nunca escreva caminho absoluto de máquina no código (o projeto roda em macOS, Windows e Linux).
 - Script de cenas: gerado de `templates/blender-3d-explainer/scenes_template.py`; caminhos sempre relativos a `ROOT`; registre todo movimento com `EV`/`EVF` (vira SFX).
-- Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`. Render: RunPod GPU A5000 (`runpod/`) é o padrão desde 18/12/2026 (pod sempre apagado; teto de custo); Blender local-cpu no box do Grok Bot só como fallback.
+- Ferramentas: `tools/validate-deliverable.mjs` (tem que PASSAR), `tools/validate-delivery.py`, `tools/validate-cover.py`, `tools/check-hashtags.py`, `tools/audio-qa.py`, `tools/sfx-place.py`, `tools/motion-scan.py`, `tools/sfx-search.mjs`, `tools/check-instruction-parity.py`. Render: RunPod GPU A5000 (`runpod/`) é o padrão desde 18/12/2026 (pod sempre apagado; teto de custo); Blender local-cpu só como fallback.
+- **RunPod depois de clonar (qualquer IA):** copie `.env.example` para `.env`, preencha `RUNPOD_API_KEY` (variável de ambiente, nunca no git nem hardcoded), rode `python scripts/setup.py --all` e `./factory doctor`. O render 3D padrão é `factory render <slug>` ou `factory render <slug> --backend runpod`. Sem a chave, o fallback é `local-cpu`. Passo a passo: `docs/RUNPOD.md` e `runpod/README.md`.
 - **Render 3D (ordem obrigatória desde 18/12/2026; substitui a ordem de 16/12/2026), sempre com as configurações fixas do render aprovado: `720x1280`, `6 amostras`, `OIDN`, `--existing skip`** — **proibido reduzir resolução (ex.: `540x960`) ou amostras abaixo do padrão**.
   1. **1ª opção (padrão): RunPod GPU** — desde 18/12/2026 01:33 BRT, a pedido do Arthur, o RunPod é o padrão permanente dos renders 3D do Grok Bot. `factory render <slug>` usa o RunPod sem flag (`render.backend: runpod`; `auto` = runpod quando há `RUNPOD_API_KEY`). GPU padrão **RTX A5000**: primeiro community (~US$ 0,16/h), depois Secure Cloud (~US$ 0,27/h). Só a A5000 é preferida; sem vaga, aí sim a **A4000** e as outras OptiX mais baratas, por até 15 min. O pod se desliga sozinho no fim, em erro ou no teto (`max_usd 2`, `max_hours 3`). O saldo é limitado: confira o custo em `runpod/runs/<slug>-<data>/summary.json`.
   2. **2ª opção (fallback): Blender local-cpu no box do Grok Bot** (8 vCPU, sem GPU; `render.processes: 2` × `render.threads: 4`) — usado só quando a `RUNPOD_API_KEY` está ausente ou o RunPod falha (`render.runpod.fallback_local: true`; o local pula os frames já prontos). Também com `factory render <slug> --backend local-cpu`. Frames de teste (`--test`) continuam sempre locais.
@@ -202,11 +206,30 @@ Os comandos são os mesmos: `factory queue add|list|claim|done|fail`, mais `fact
 
 O padrão continua sendo o 3D (seção 2). O 2D existe como opção secundária, para quando o Arthur pedir explicitamente. **Regras completas do 2D: `docs/FORMATO_2D_PADRAO.md`** (referência @achadinhostikkot, hand grip, 3,6 mi views; primeiro vídeo: `deliveries/hand-grip-2d-v1/`).
 
-- **Como rodar:** `python factory.py run <link> --format 2d` (ou `factory scenes2d <slug>` e `factory render2d <slug>` num projeto 2D). Sem a flag, nada muda: `factory run` é 3D. **Não existem comandos `/2d` nem `/3d`** (conferido em 17/12/2026); não invente.
+- **Como rodar:** comando universal `/2d` (`python factory.py 2d <link>` ou `python factory.py run <link> --format 2d`; ou `factory scenes2d <slug>` e `factory render2d <slug>` num projeto 2D). Sem esse pedido, nada muda: `factory run` e `/3d` são 3D. Textos dos comandos: `docs/commands/2d.md` e `docs/commands/3d.md` (espelhados em `.claude/commands/`).
+- **Visual 2D:** ativos criados e animados, sem poluição visual (nada de card, etiqueta ou imagem pronta jogada por cima da cena).
 - **Densidade de elementos igual à do 3D (pedido do Arthur, 17/12/2026):** nada de cena simples ou imagem sem relação. Toda cena tem fundo escuro com grade/raios, medalhão de capítulo, e algo se mexendo (contador, brilho, pulso, ponteiro). Use no mínimo 6 das 8 peças da família `2d-v2-infografico`: `split-vs` (antes/depois com VS e contador), `day-timeline`, `hero-scene` (personagem de corpo inteiro segurando o objeto), `xray-mechanism` (raio-x com fibras, brilhos e rótulos), `gauge-meter`, `compare-items` (objetos do dia a dia), `product-scale` (recorte REAL + régua + selos) e `cta-pedestal` (pedestal, botão, seta curva ao carrinho e pergunta).
 - **Sem buraco entre cenas:** cena que continua a anterior leva `"CONT": true`; entradas começam com opacidade de 0,35 a 0,45; o produto fica na tela sem interrupção do reveal até o fim. Revise os cortes quadro a quadro.
 - **Números só reais e com fonte:** percentuais de força da referência viram texto qualitativo ("MAIS FORÇA"); sem venda real, nada de "+X vendidos".
 - **Abordagem "Lego":** o vídeo é montado só com peças **validadas** de `library/pieces/<peça>/` (`piece.html` HyperFrames/GSAP + `manifest.json` com parâmetros, duração e eventos de SFX + `preview.mp4`). Compartilhados em `library/shared/` (`stage.*`, `character.*`) e props SVG em `library/props/`. O contrato é `work/<slug>/contracts/scenes2d.json` (peça e parâmetros por shot do `timeline.json`). O montador recusa peça que não passou no validador.
 - **Validar peças:** `python tools/validate-pieces.py [peça ...]` renderiza cada peça (1080x1920, 30 fps) e confere duração, quadro não vazio, cor viva (nada pálido), movimento real e se todo movimento detectado pelo `motion-scan` tem SFX declarado. Grava `library/index.json` (hash da versão aprovada, que inclui `library/shared/`: mudou um compartilhado, revalide todas).
 - **Render 2D:** HyperFrames (Chromium headless + ffmpeg) na nuvem de quem produz (Grok Bot na dele; Antigravity na dele). CLI: `TSF_HF_CLI` (caminho do `plugin-cli.mjs`) ou `npx hyperframes@0.10.46`. Saída `build-tmp/video_noaudio.mp4`, que segue o fluxo atual de `sfx`, `mix`, `qa` e `deliver`. O audio-qa tem que passar no master e no `app/video-web.mp4`.
-- **Todas as outras regras valem igual:** gancho no padrão do que já deu certo (informativo e de curiosidade, quanto menos parecer anúncio melhor, sem frase fixa), personagem identificável (2D, corpo inteiro), mecanismo, mito, jeito errado, produto REAL recortado em 65–85%, "+X vendidos" só com número real, seta para o carrinho + pergunta, troca a cada 2–3 s, legendas de 1–2 palavras (destaques em amarelo via `captionHighlights`), 45–60 s a 30 fps, nada de imagem ou vídeo gerado por IA, voz Will `eleven_v4`, SFX v3 (-14 LUFS, pico ≤ -1 dBTP), hashtags, cartCta e os 5 passos de entrega. O `deliverable.json` sai com `format: "2d-hyperframes"` e `checks.format2dLego` no lugar de `format3dExplainer`.
+- **Todas as outras regras valem igual:** gancho no padrão do que já deu certo (informativo e de curiosidade, quanto menos parecer anúncio melhor, sem frase fixa), personagem identificável (2D, corpo inteiro), mecanismo, mito, jeito errado, produto REAL recortado em 65–85%, "+X vendidos" só com número real, seta para o carrinho + pergunta, troca a cada 2–3 s, legendas de 1–2 palavras (destaques em amarelo via `captionHighlights`), 45–60 s a 30 fps, nada de imagem ou vídeo gerado por IA, voz Will `eleven_v4`, SFX v3 (-14 LUFS, pico ≤ -1 dBTP), hashtags, cartCta, capa dedicada e os 5 passos de entrega. O `deliverable.json` sai com `format: "2d-hyperframes"` e `checks.format2dLego` no lugar de `format3dExplainer`.
+
+## 11. Clone autossuficiente (qualquer IA)
+
+Quem clona `github.com/arthurgcorreia/tiktok-shop-factory` na `main` encontra o mesmo padrão, os mesmos comandos e os mesmos guards:
+
+```bash
+git clone https://github.com/arthurgcorreia/tiktok-shop-factory.git
+cd tiktok-shop-factory
+git config core.hooksPath .githooks
+python scripts/setup.py --all
+cp .env.example .env    # ELEVENLABS_API_KEY e RUNPOD_API_KEY; nunca commitar
+./factory doctor
+```
+
+- Regras: `AGENTS.md` (Claude lê `CLAUDE.md`, Gemini lê `GEMINI.md`, Cursor lê `.cursor/rules/`).
+- `/3d` = `python factory.py 3d <link>` (Blender, padrão). `/2d` = `python factory.py 2d <link>` (HyperFrames, só se pedido).
+- Render 3D: RunPod com `RUNPOD_API_KEY`; `local-cpu` só fallback. Antigravity continua só na nuvem dele, nunca no RunPod.
+- Guards: `python scripts/run-guards.py`. CI: `.github/workflows/factory-guards.yml`.

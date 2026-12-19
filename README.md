@@ -1,6 +1,6 @@
 # TikTok Shop Factory
 
-Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo do TikTok que está vendendo, e ela produz um vídeo novo no formato **explicador 3D "como funciona"** (Blender, estilo massinha), com voz **Will (ElevenLabs V4)**, efeito sonoro em cada movimento e o produto real entrando em ~75% do vídeo. Sai pronto para o app: vídeo, capa, termo de busca, legenda com hashtags, nome exato do produto e texto do botão.
+Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo do TikTok que está vendendo, e ela produz um vídeo novo no formato **explicador 3D "como funciona"** (Blender, estilo massinha), com voz **Will (ElevenLabs V4)**, efeito sonoro em cada movimento e o produto real entrando em ~75% do vídeo. Sai pronto para o app: vídeo, capa dedicada, legenda com hashtags, nome exato do produto e texto do botão.
 
 ```bash
 ./factory run https://vt.tiktok.com/XXXXXXX/          # macOS/Linux
@@ -29,11 +29,13 @@ Opcionais: GPU NVIDIA/AMD/Apple Silicon para `render.backend: local-gpu`; `demuc
 ```bash
 git clone https://github.com/arthurgcorreia/tiktok-shop-factory.git
 cd tiktok-shop-factory
-python scripts/setup.py --all        # .venv + pacotes + Blender 4.5 + fontes + ffmpeg (quando possível)
+python scripts/setup.py --all        # .venv + pacotes + Blender 4.5 + fontes + ffmpeg (quando possível) + hooks
 #   macOS/Linux: ./scripts/setup.sh --all      Windows (PowerShell): .\scripts\setup.ps1 --all
+git config core.hooksPath .githooks  # ou: bash scripts/install-hooks.sh
 cp .env.example .env                 # Windows: copy .env.example .env  — e coloque as chaves
 ./factory doctor                     # confere tudo; "TUDO PRONTO" no fim
 ```
+Os hooks em `.githooks/` rodam `python scripts/run-guards.py` no commit e no push. O mesmo conjunto entra no GitHub Actions `factory-guards.yml`.
 O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `.venv/` (ambos fora do git). Para usar um Blender já instalado, defina `tools.blender` em `factory.config.yaml` ou `BLENDER_BIN` no `.env`.
 
 ## Rodando no Cursor
@@ -50,6 +52,8 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 
 ## Como rodar
 ```bash
+./factory 3d <link>                  # comando universal /3d (padrão Blender)
+./factory 2d <link>                  # comando universal /2d (só quando o 2D for pedido)
 ./factory run <link>                 # fluxo completo, retomável (para em contratos do agente com exit 3)
 ./factory run <slug>                 # retoma um projeto
 ./factory run <link> --dry-run       # mostra tudo que faria, sem baixar/gastar/renderizar
@@ -82,12 +86,14 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 Contratos dos estágios de agente: `docs/CONTRATOS.md`. Orquestrador Gemini: `docs/GEMINI_ANTIGRAVITY.md`.
 
 ## Entrega no app
-O app (PWA pessoal no iPhone) mostra **só**: vídeo (+ Salvar vídeo), capa (+ Salvar capa), termo de busca, legenda + hashtags, nome exato do produto e texto do botão — cópia em um toque, sem URLs nem nada técnico. O `factory deliver` gera:
+O app (PWA pessoal no iPhone) mostra **só**: vídeo (+ Salvar vídeo), capa (+ Salvar capa), legenda + hashtags, nome exato do produto e texto do botão — cópia em um toque, sem URLs nem nada técnico. O `factory deliver` gera:
 ```json
-{ "id": "<slug>", "video": "video-web.mp4", "cover": "cover.jpg", "searchTerm": "...", "caption": "... #tiktokshopbrasil ...",
+{ "id": "<slug>", "video": "video-web.mp4", "cover": "cover.jpg", "caption": "... #tiktokshopbrasil ...",
   "productName": "...", "cartCta": "PRODUTO AQUI" }
 ```
-Copiar para o projeto do app: `./factory deliver <slug> --to <pasta-de-assets-do-app>` (ou `paths.app_export_dir`). O deploy do app (Vercel, sempre a mesma URL) acontece no repositório do app, não aqui.
+`card.json` antigo com `searchTerm` continua válido. Entrega nova não exige esse campo e não usa Creator Search Insights.
+Toda pasta `deliveries/<slug>/` na `main` é publicada sozinha no app único `https://tiktok-shop-app-eta.vercel.app` (repo `github.com/arthurgcorreia/tiktok-shop-app`), sem separar por IA. Copiar para o projeto do app: `./factory deliver <slug> --to <pasta-de-assets-do-app>` (ou `paths.app_export_dir`). O deploy do app (Vercel, sempre a mesma URL) acontece no repositório do app, não aqui.
+Capa: `docs/CAPA_PADRAO.md`. RunPod: `docs/RUNPOD.md`.
 
 ## Retenção, todo dia (local ou na nuvem)
 
@@ -133,7 +139,7 @@ factory.config.yaml                configuração única (caminhos, voz, render,
 tsf/                               código do CLI: config, analyze, produce (research/script/voice/blender/render), post (compose/sfx/mix/qa/deliver), queue, doctor, contracts
 lib/blender/                       clay3d.py (geometria massinha) e overlay_lib.py (legendas/pílulas/seta)
 lib/compose/compose.py             composição genérica frames + overlay
-tools/                             validate-deliverable.mjs, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs, tiktok_insights/
+tools/                             validate-deliverable.mjs, validate-delivery.py, validate-cover.py, check-instruction-parity.py, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs, tiktok_insights/
 runpod/                            render 3D padrão em GPU (A5000) (+ testes com API falsa)
 library/                           modo 2D opcional: peças HyperFrames validadas (tools/validate-pieces.py)
 templates/                         blender-3d-explainer/scenes_template.py, contracts/BRIEF_*.md, hyperframes-starter (legado)
@@ -142,7 +148,9 @@ examples/                          vídeos aprovados (scripts de cena, timeline,
 docs/                              FORMATO_3D_PADRAO, SFX_STANDARD, PRE_RENDER_CHECKLIST, CONTRATOS, GEMINI_ANTIGRAVITY
 qa-tests/                          testes ponta a ponta do SFX v3
 tests/                             testes do factory (+ fixtures do vídeo aprovado)
-scripts/                           setup.py/.sh/.ps1, secret_scan.py, sync_agent_docs.py, fetch_vendor.py
+scripts/                           setup.py/.sh/.ps1, secret_scan.py, sync_agent_docs.py, fetch_vendor.py, install-hooks.sh, run-guards.py
+.githooks/                         pre-commit e pre-push (git config core.hooksPath .githooks)
+.claude/commands/                  /3d e /2d para o Claude Code (espelho de docs/commands/)
 queue/                             fila compartilhada (queue.json fica fora do git, salvo com git_sync)
 vendor/                            MANIFEST.md (vendors baixados por script)
 .cursor/rules/                     regras do Cursor (apontam para AGENTS.md)

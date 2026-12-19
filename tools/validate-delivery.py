@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Valida pastas deliveries/<slug>/ (arquivos do app). Não exige o master video.mp4.
+
+Uso:
+  python tools/validate-delivery.py                  # todas as entregas
+  python tools/validate-delivery.py deliveries/foo   # uma pasta
+  python tools/validate-delivery.py --changed        # só o que o git marcou
+"""
+import json
+import os
+import subprocess
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REQUIRED = ("video-web.mp4", "cover.jpg", "card.json", "deliverable.json")
+FIXED_HOOKS = (
+    "eu sei que você",
+    "eu sei que voce",
+    "eu sei que, quando você se olha no espelho",
+)
+CSI_MARKERS = (
+    "creator search insights",
+    "creatorsearchinsights",
+)
+
+
+def _legacy():
+    path = os.path.join(REPO, "deliveries", "LEGACY_SLUGS.txt")
+    slugs = set()
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8") as handle:
+            for line in handle:
+                line = line.strip()
+                if line and not line.startswith("#"):
+                    slugs.add(line)
+    return slugs
+
+
+def _load(path):
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def _changed_delivery_dirs():
+    cmds = [
+        ["git", "diff", "--name-only", "--cached"],
+        ["git", "diff", "--name-only"],
+        ["git", "diff", "--name-only", "origin/main...HEAD"],
+    ]
+    names = set()
+    for cmd in cmds:
+        try:
+            out = subprocess.run(cmd, cwd=REPO, capture_output=True, text=True, encoding="utf-8")
+        except OSError:
+            continue
+        if out.returncode == 0:
+            names.update(line.strip() for line in out.stdout.splitlines() if line.strip())
+    dirs = set()
+    for name in names:
+        parts = name.replace("\\", "/").split("/")
+        if len(parts) >= 2 and parts[0] == "deliveries" and parts[1] not in ("LEGACY_SLUGS.txt",):
+            dirs.add(os.path.join(REPO, "deliveries", parts[1]))
+    return sorted(dirs)
+
+
+def check_delivery(folder):
+    errors = []
+    folder = os.path.abspath(folder)
+    slug = os.path.basename(folder)
+    if not os.path.isdir(folder):
+        return ["pasta inexistente: %s" % folder]
+    for name in REQUIRED:
+        path = os.path.join(folder, name)
+        if not os.path.isfile(path):
+            errors.append("%s: falta %s" % (slug, name))
+        elif os.path.getsize(path) <= 0:
+            errors.append("%s: %s vazio" % (slug, name))
+    web = os.path.join(folder, "video-web.mp4")
+    if os.path.isfile(web) and os.path.getsize(web) > 8 * 1024 * 1024 and slug not in _legacy():
+        errors.append("%s: video-web.mp4 > 8 MB" % slug)
+    card, deliverable = {}, {}
+    try:
+        if os.path.isfile(os.path.join(folder, "card.json")):
+            card = _load(os.path.join(folder, "card.json"))
+    except json.JSONDecodeError:
+        errors.append("%s: card.json inválido" % slug)
+    try:
+        if os.path.isfile(os.path.join(folder, "deliverable.json")):
+            deliverable = _load(os.path.join(folder, "deliverable.json"))
+    except json.JSONDecodeError:
+        errors.append("%s: deliverable.json inválido" % slug)
+    for key in ("id", "video", "cover", "caption", "productName", "cartCta"):
+        if key == "id":
+            if not (card.get("id") or card.get("slug")):
+                errors.append("%s: card.json sem id" % slug)
+        elif not str(card.get(key) or "").strip():
+            errors.append("%s: card.json sem %s" % (slug, key))
+    # searchTerm em card antigo é retrocompatível; entrega nova não exige.
+    sys.path.insert(0, os.path.join(REPO, "tools"))
+    from importlib.machinery import SourceFileLoader
+    cover_mod = SourceFileLoader("validate_cover", os.path.join(REPO, "tools", "validate-cover.py")).load_module()
+    cover_errs, _ = cover_mod.check_cover(folder)
+    errors.extend("%s: %s" % (slug, e) for e in cover_errs)
+    legacy = slug in _legacy()
+    if not legacy:
+        blob = " ".join([
+            str(card.get("caption") or ""),
+            str(deliverable.get("caption") or ""),
+            str(deliverable.get("script") or ""),
+            json.dumps(deliverable, ensure_ascii=False),
+        ]).lower()
+        for hook in FIXED_HOOKS:
+            if hook in blob:
+                errors.append("%s: gancho fixo proibido (%s)" % (slug, hook))
+                break
+        if any(m in blob for m in CSI_MARKERS):
+            errors.append("%s: Creator Search Insights não entra em entrega nova" % slug)
+        if "searchTerm" in card and not str(card.get("searchTerm") or "").strip():
+            errors.append("%s: searchTerm vazio no card.json" % slug)
+        notes = str(deliverable.get("coverNotes") or "").strip()
+        if len(notes) < 24:
+            errors.append("%s: coverNotes obrigatório em entrega nova" % slug)
+    return errors
+
+
+def iter_deliveries():
+    root = os.path.join(REPO, "deliveries")
+    if not os.path.isdir(root):
+        return
+    for name in sorted(os.listdir(root)):
+        path = os.path.join(root, name)
+        if os.path.isdir(path):
+            yield path
+
+
+def main(argv=None):
+    argv = list(argv if argv is not None else sys.argv[1:])
+    if argv == ["--changed"]:
+        folders = _changed_delivery_dirs()
+        if not folders:
+            print("ok: nenhuma entrega modificada")
+            return 0
+    elif argv:
+        folders = [a if os.path.isabs(a) else os.path.join(REPO, a) for a in argv]
+    else:
+        folders = list(iter_deliveries())
+    errors = []
+    for folder in folders:
+        errors.extend(check_delivery(folder))
+    for err in errors:
+        print("FALHA " + err)
+    if errors:
+        print("%d falha(s) nas entregas" % len(errors))
+        return 1
+    print("ok: %d entrega(s) conferida(s)" % len(folders))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

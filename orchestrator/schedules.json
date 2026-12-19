@@ -60,7 +60,7 @@
     "antigravity": "só na nuvem dele; nunca no PC do Arthur, nunca no RunPod",
     "format": {
       "default": "3d",
-      "optional": "2d (--format 2d)"
+      "optional": "2d (/2d ou --format 2d)"
     }
   }
 }

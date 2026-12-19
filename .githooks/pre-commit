@@ -1,0 +1,14 @@
+#!/bin/sh
+# Guard de commit: segredos, paridade das instruções e entregas modificadas.
+set -e
+ROOT=$(git rev-parse --show-toplevel)
+cd "$ROOT"
+if command -v python3 >/dev/null 2>&1; then
+  PY=python3
+elif command -v python >/dev/null 2>&1; then
+  PY=python
+else
+  echo "pre-commit: Python não encontrado" >&2
+  exit 1
+fi
+"$PY" scripts/run-guards.py --changed
