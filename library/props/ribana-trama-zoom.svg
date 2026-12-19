@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 540">
+  <defs>
+    <radialGradient id="lensBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0b1730"/>
+    </radialGradient>
+    <linearGradient id="ribCol" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="45%" stop-color="#334155"/>
+      <stop offset="65%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <clipPath id="lensClip"><circle cx="270" cy="270" r="210"/></clipPath>
+  </defs>
+  <circle cx="270" cy="270" r="222" fill="#0ea5e9" opacity="0.22"/>
+  <circle cx="270" cy="270" r="210" fill="url(#lensBg)" stroke="#38bdf8" stroke-width="10"/>
+  <g clip-path="url(#lensClip)">
+    <!-- Vertical 3D-shaded rib columns -->
+    <rect x="85" y="40" width="38" height="460" rx="14" fill="url(#ribCol)"/>
+    <rect x="145" y="40" width="38" height="460" rx="14" fill="url(#ribCol)"/>
+    <rect x="205" y="40" width="38" height="460" rx="14" fill="url(#ribCol)"/>
+    <rect x="265" y="40" width="38" height="460" rx="14" fill="url(#ribCol)"/>
+    <rect x="325" y="40" width="38" height="460" rx="14" fill="url(#ribCol)"/>
+    <rect x="385" y="40" width="38" height="460" rx="14" fill="url(#ribCol)"/>
+    <!-- Glowing elastane horizontal spring threads -->
+    <g fill="none" stroke="#fde047" stroke-width="6" stroke-linecap="round" opacity="0.92">
+      <path d="M60 155 Q110 130 160 155 T260 155 T360 155 T460 155"/>
+      <path d="M60 270 Q110 245 160 270 T260 270 T360 270 T460 270"/>
+      <path d="M60 385 Q110 360 160 385 T260 385 T360 385 T460 385"/>
+    </g>
+    <!-- Elastic stretch-and-return arrows -->
+    <g stroke="#22d3ee" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="120" y1="212" x2="420" y2="212"/>
+      <polyline points="146,194 116,212 146,230"/>
+      <polyline points="394,194 424,212 394,230"/>
+      <line x1="120" y1="328" x2="420" y2="328"/>
+      <polyline points="146,310 116,328 146,346"/>
+      <polyline points="394,310 424,328 394,346"/>
+    </g>
+  </g>
+  <!-- Lens rim highlight -->
+  <path d="M135 120 A195 195 0 0 1 395 110" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+</svg>

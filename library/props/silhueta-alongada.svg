@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520">
+  <defs>
+    <linearGradient id="okGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="badGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+  <!-- Left: Boxy baggy silhouette -->
+  <g transform="translate(30,40)">
+    <rect x="0" y="0" width="225" height="440" rx="26" fill="#1e293b" stroke="#ff3b5c" stroke-width="5"/>
+    <circle cx="112" cy="72" r="28" fill="#cbd5e1"/>
+    <!-- Wide boxy rectangle drape -->
+    <path d="M36 116 L188 116 L204 232 L172 238 L174 360 L50 360 L52 238 L20 232 Z" fill="url(#badGrad)" stroke="#0f172a" stroke-width="4"/>
+    <!-- Horizontal cut arrows -->
+    <line x1="28" y1="240" x2="196" y2="240" stroke="#ff3b5c" stroke-width="5" stroke-dasharray="8 6"/>
+    <circle cx="112" cy="404" r="22" fill="#ff3b5c"/>
+    <path d="M103 395 L121 413 M121 395 L103 413" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Right: Fitted V-taper vertical rib silhouette -->
+  <g transform="translate(305,40)">
+    <rect x="0" y="0" width="225" height="440" rx="26" fill="#0f2942" stroke="#22c55e" stroke-width="5"/>
+    <circle cx="112" cy="72" r="28" fill="#f8fafc"/>
+    <!-- V-taper fitted silhouette -->
+    <path d="M56 112 L168 112 L192 184 L162 194 L152 162 L144 358 L80 358 L72 162 L62 194 L32 184 Z" fill="url(#okGrad)" stroke="#e0f2fe" stroke-width="4"/>
+    <!-- Vertical rib lines -->
+    <g stroke="#e0f2fe" stroke-width="2.5" opacity="0.8">
+      <line x1="92" y1="120" x2="92" y2="352"/>
+      <line x1="112" y1="118" x2="112" y2="354"/>
+      <line x1="132" y1="120" x2="132" y2="352"/>
+    </g>
+    <!-- Upward elongation arrow -->
+    <line x1="202" y1="350" x2="202" y2="114" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+    <polyline points="192,128 202,110 212,128" fill="none" stroke="#fde047" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="112" cy="404" r="22" fill="#22c55e"/>
+    <path d="M101 404 L109 412 L124 396" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

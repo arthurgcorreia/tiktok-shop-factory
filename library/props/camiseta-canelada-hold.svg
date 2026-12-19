@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="hGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="50%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <path d="M74 36 Q110 58 146 36 L190 58 L204 108 L170 118 L162 96 L154 196 Q110 206 66 196 L58 96 L50 118 L16 108 L30 58 Z"
+        fill="url(#hGrad)" stroke="#38bdf8" stroke-width="5" stroke-linejoin="round"/>
+  <g stroke="#9ca3af" stroke-width="2.5" opacity="0.65">
+    <line x1="84" y1="56" x2="80" y2="192"/>
+    <line x1="100" y1="58" x2="98" y2="196"/>
+    <line x1="116" y1="58" x2="116" y2="196"/>
+    <line x1="132" y1="58" x2="134" y2="192"/>
+  </g>
+</svg>

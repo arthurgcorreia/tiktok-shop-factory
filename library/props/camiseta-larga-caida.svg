@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560">
+  <defs>
+    <linearGradient id="bagGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="55%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="bagShadow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="ds1" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <!-- Silhouette ghost of real shoulders inside -->
+  <path d="M180 112 C210 92, 310 92, 340 112 L365 210 L355 420 L165 420 L155 210 Z" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="9 7" opacity="0.55"/>
+  <!-- Oversized drooping baggy shirt -->
+  <g filter="url(#ds1)">
+    <path d="M196 86 Q260 124 324 86 L438 148 L474 294 L394 316 L388 262 L404 478 Q330 498 260 476 Q190 498 116 478 L132 262 L126 316 L46 294 L82 148 Z"
+          fill="url(#bagGrad)" stroke="#1e293b" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M196 86 Q260 124 324 86 L438 148 L474 294 L394 316 L388 262 L404 478 Q330 498 260 476 Q190 498 116 478 L132 262 L126 316 L46 294 L82 148 Z"
+          fill="url(#bagShadow)"/>
+    <!-- Loose wide collar -->
+    <path d="M196 86 Q260 140 324 86" fill="none" stroke="#cbd5e1" stroke-width="9" stroke-linecap="round"/>
+    <!-- Heavy fabric droop folds -->
+    <path d="M150 185 Q172 310 142 465" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M220 175 Q232 320 210 472" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M304 175 Q292 325 318 470" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M368 188 Q348 310 378 465" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <!-- Dropped shoulder seam arrows (red warning) -->
+    <g stroke="#ff3b5c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="94" y1="118" x2="64" y2="176"/>
+      <polyline points="54,158 64,176 84,168"/>
+      <line x1="426" y1="118" x2="456" y2="176"/>
+      <polyline points="436,168 456,176 466,158"/>
+      <!-- Horizontal cut line showing shortened silhouette -->
+      <line x1="95" y1="498" x2="425" y2="498" stroke-dasharray="10 8" stroke-width="5"/>
+    </g>
+  </g>
+  <!-- Red X badge on sag -->
+  <g transform="translate(260,310)">
+    <circle r="44" fill="#ff3b5c" stroke="#fff" stroke-width="5"/>
+    <path d="M-16,-16 L16,16 M16,-16 L-16,16" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

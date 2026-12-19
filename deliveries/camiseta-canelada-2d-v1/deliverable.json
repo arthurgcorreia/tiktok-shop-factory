@@ -1,0 +1,115 @@
+{
+ "slug": "camiseta-canelada-2d-v1",
+ "createdAt": "2026-12-19",
+ "format": "2d-hyperframes",
+ "productName": "Kit Camiseta Americana Canelada Masculina Ribana Premium – Slim Fit (Preta, Branca, Azul e Vermelha)",
+ "searchTerm": "camiseta canelada masculina",
+ "searchTermEvidence": {
+  "verified": true,
+  "notes": "Sugestão de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) devolve 'camiseta canelada masculina adulto' com ecom_intent=2; conferido em 19/12/2026 12:20 (BRT).",
+  "urls": [
+   "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=camiseta%20canelada%20masculina"
+  ]
+ },
+ "caption": "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta? 👀 #tiktokshopbrasil #modamasculina #estilomasculino #camiseta #estilo",
+ "cartCta": "CANELADA AQUI",
+ "spokenCta": "toca em canelada aqui embaixo",
+ "commentQuestion": "Qual cor você usaria primeiro: preta ou branca?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.738,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo None, loudnorm None"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "format2dLego": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Modo 2D v2 infográfico pedido explicitamente pelo Arthur em 19/12/2026 (format: 2d-hyperframes, 8 peças validadas + 5 props SVG autorais detalhados).",
+  "hookHowItWorks2s": "Gancho de curiosidade sem frase fixa logo no primeiro segundo ('Por que a mesma pessoa parece ter outro corpo só trocando a camiseta?') com tela dividida antes/depois já animada no primeiro frame, corrigindo a queda do gancho (0–2 s) do LEARNINGS.md.",
+  "crossSectionMechanism": "Raio-X anatômico da camiseta canelada (s08–s10) mostrando listras verticais e régua de alongamento + zoom macro da trama ribana com elastano (s11–s12).",
+  "satisfyingResult": "Evolução clara em s13–s14: situações do dia a dia (faculdade, rolê, foto) e medidor de presença subindo de APAGADO para DESTAQUE.",
+  "mythBusting": "s05–s06 desmentem o mito de que camisa larga disfarça melhor ou que só quem treina forte fica bem de camiseta justa.",
+  "wrongWayCompared": "s01, s02–s03 e s07 comparam camisa larga caindo no ombro feito lençol contra o caimento estruturado da ribana vertical.",
+  "realProductCutoutLate": "Foto real recortada em alta resolução (assets/cutout/camiseta_canelada.png) entra em s15 (~74% do vídeo) e segue sem interrupção até o CTA final (CONT).",
+  "socialProof": "Sem número de vendas verificado ao vivo na página do TikTok Shop BR; socialProofUnavailable = true e nenhum selo inventado.",
+  "commentQuestion": "Pergunta aberta no fechamento terminando com '?': 'Qual cor você usaria primeiro: preta ou branca?'",
+  "visualChangeEvery3s": "18 shots curtos (~2,5–3,5 s cada) cobrindo os 54 s com troca visual contínua e animações sincronizadas à fala.",
+  "noAiImageVideo": "Zero imagem ou vídeo gerado por IA: ilustrações 100% vetoriais SVG em código + foto real recortada do produto.",
+  "sfxLayerStandard": "SFX v3 densos colocados pela timeline (padrao-v3, -14 LUFS, pico <= -1,0 dBTP, 0 eventos visuais descobertos).",
+  "cartCtaFormat": "cartCta em CAIXA ALTA terminando em ' AQUI' ('CANELADA AQUI') sem citar carrinho, cor ou botão.",
+  "maxFiveHashtags": "5 hashtags validadas com volume real alto no check-hashtags.py (#tiktokshopbrasil, #modamasculina, #estilomasculino, #camiseta, #estilo).",
+  "coverDeliverable": "Capa 1080x1920 <= 300 KB extraída do melhor frame visual do vídeo.",
+  "relatableCharacter": "Personagem 2D de corpo inteiro (boneco identificável) entra já no primeiro frame (0,0 s) na tela dividida e reaparece em s04, s06 e s07, corrigindo a queda na entrada do personagem apontada no LEARNINGS.md.",
+  "format2dLego": "2D v2 infográfico (FORMATO_2D_PADRAO.md): 8 peças validadas (split-vs, hero-scene, xray-mechanism, gauge-meter, compare-items, product-scale, cta-pedestal, captions) + 6 props SVG autorais limpos, render HyperFrames 1080x1920 30 fps."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta? Quando a camisa sobra no ombro e cai feito lençol, ela apaga o peito e derruba a postura. Você chega no lugar, ninguém repara, e acha que o problema é o seu corpo. O mito é achar que camisa larga disfarça melhor, ou que só quem treina forte fica bem de camiseta justa. Não é falta de academia, é geometria do tecido. Olha o que a camiseta americana canelada faz! As listras verticais da ribana guiam o olhar e alongam a silhueta na hora. A malha com elastano abraça o ombro, marca o peito e desenha o braço sem apertar. No rolê, na faculdade ou na foto, a presença muda antes de qualquer palavra. Essa é a camiseta americana canelada masculina, em ribana firme que não deforma ao lavar, nas cores preta, branca, azul e vermelha. Toca em canelada aqui embaixo e me conta: qual cor você usaria primeiro, preta ou branca?",
+ "research": {
+  "whyProduct": "Recriação em 2D v2 infográfico pedida pelo Arthur em 19/12/2026 a partir da referência @gabi.angelless (ZSGbjrmfB, 7712644905973091605, 770,6 mil views, 13,5 mil likes). Dor universal masculina de estilo e caimento: camiseta larga apaga o shape, enquanto a ribana canelada vertical alonga a silhueta e marca ombro, peito e braço.",
+  "priceRange": "R$ 59,90 (unidade) a R$ 149,90 (kit com 3) — referência de mercado (Gym Store / Madassa, 19/12/2026), não exibido no vídeo",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "compare-items",
+   "cta-pedestal",
+   "gauge-meter",
+   "hero-scene",
+   "product-scale",
+   "split-vs",
+   "xray-mechanism"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3115607,
+  "#modamasculina": 3329857,
+  "#estilomasculino": 713785,
+  "#camiseta": 798549,
+  "#estilo": 4668275
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 28% a 66% dos espectadores no primeiro segundo.\n- Aos 2 s, 16 de 20 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `papa-bolinhas-3d-v2` — 72% ainda assistem em 1 s, 54% em 2 s, média 9,1 s. Legenda que foi ao ar: \"Agora eu sei por que a blusa faz bolinha 🤯\".\n- Primeira cena desse vídeo: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'.\n- O segundo melhor é `kit-morango-natal-3d-v1` (71% em 1 s). Legenda: \"O presente de Natal que ela usa de verdade 🎁🍓\". \n- Piores ganchos: `corda-pular-2d-v1` (34% em 1 s, média 2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"Agora eu sei por que a blusa faz bolinha 🤯\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `papa-bolinhas-3d-v2` ainda tem 54% aos 2 s; `corda-pular-2d-v1` cai para 19%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

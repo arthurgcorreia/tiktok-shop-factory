@@ -1,0 +1,179 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 54.97,
+ "cuts": [
+  4.38,
+  7.14,
+  9.56,
+  13.62,
+  16.44,
+  19.62,
+  23.04,
+  25.24,
+  28.18,
+  30.38,
+  32.64,
+  35.52,
+  37.68,
+  40.48,
+  45.96,
+  48.84
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.38,
+   "frames": 131,
+   "kind": "hook",
+   "desc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
+   "piece": "split-vs"
+  },
+  {
+   "id": "s02",
+   "start": 4.38,
+   "end": 7.14,
+   "frames": 83,
+   "kind": "wrong",
+   "desc": "camiseta larga caindo no ombro feito lençol com setas de queda",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s03",
+   "start": 7.14,
+   "end": 9.56,
+   "frames": 73,
+   "kind": "wrong",
+   "desc": "continuação do corte largo destacando ombro caído e peito apagado",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s04",
+   "start": 9.56,
+   "end": 13.62,
+   "frames": 122,
+   "kind": "character",
+   "desc": "personagem 2D de corpo inteiro com camisa larga cinza, expressão desanimada e barra de presença caindo",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s05",
+   "start": 13.62,
+   "end": 16.44,
+   "frames": 84,
+   "kind": "myth",
+   "desc": "comparativo geométrico MITO vs REALIDADE mostrando corte reto achatando a silhueta",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s06",
+   "start": 16.44,
+   "end": 19.62,
+   "frames": 96,
+   "kind": "myth",
+   "desc": "personagem 2D de corpo inteiro confiante de camiseta preta com halter ao lado desmentindo mito de academia",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s07",
+   "start": 19.62,
+   "end": 23.04,
+   "frames": 102,
+   "kind": "wrong",
+   "desc": "tela dividida CORTE RETO (achata) vs RIBANA (alonga) mostrando geometria do tecido",
+   "piece": "split-vs"
+  },
+  {
+   "id": "s08",
+   "start": 23.04,
+   "end": 25.24,
+   "frames": 66,
+   "kind": "mechanism",
+   "desc": "raio-X anatômico da camiseta americana canelada mostrando estrutura de ombro, peito e braço",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s09",
+   "start": 25.24,
+   "end": 28.18,
+   "frames": 88,
+   "kind": "mechanism",
+   "desc": "continuação do raio-X destacando ombro firme e listras verticais",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s10",
+   "start": 28.18,
+   "end": 30.38,
+   "frames": 66,
+   "kind": "mechanism",
+   "desc": "continuação do raio-X destacando régua dourada alongando a silhueta",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s11",
+   "start": 30.38,
+   "end": 32.64,
+   "frames": 68,
+   "kind": "mechanism",
+   "desc": "zoom macro na trama da malha ribana com fios de elastano",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s12",
+   "start": 32.64,
+   "end": 35.52,
+   "frames": 87,
+   "kind": "mechanism",
+   "desc": "continuação da trama ribana destacando ajuste firme sem apertar",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s13",
+   "start": 35.52,
+   "end": 37.68,
+   "frames": 64,
+   "kind": "satisfying",
+   "desc": "comparação de situações do dia a dia: FACULDADE, ROLÊ e NA FOTO",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s14",
+   "start": 37.68,
+   "end": 40.48,
+   "frames": 84,
+   "kind": "satisfying",
+   "desc": "medidor de presença visual subindo de APAGADO para DESTAQUE",
+   "piece": "gauge-meter"
+  },
+  {
+   "id": "s15",
+   "start": 40.48,
+   "end": 45.96,
+   "frames": 165,
+   "kind": "product",
+   "desc": "reveal do recorte real em alta resolução da Camiseta Americana Canelada com selo RIBANA FIRME",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s16",
+   "start": 45.96,
+   "end": 48.84,
+   "frames": 86,
+   "kind": "product",
+   "desc": "continuação sem corte destacando as 4 cores clássicas",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s17",
+   "start": 48.84,
+   "end": 54.97,
+   "frames": 184,
+   "kind": "cta",
+   "desc": "fechamento no pedestal com produto real, botão CANELADA AQUI, seta curva ao carrinho e pergunta PRETA OU BRANCA?",
+   "piece": "cta-pedestal"
+  }
+ ]
+}
