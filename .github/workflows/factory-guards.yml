@@ -1,0 +1,27 @@
+name: Guards do factory
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  guards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependências leves dos guards
+        run: pip install pillow
+      - name: Secret scan, paridade, orquestrador e entregas
+        run: python scripts/run-guards.py
+      - name: Testes
+        run: |
+          python -m unittest discover -s tests
+          python -m unittest discover -s runpod/tests

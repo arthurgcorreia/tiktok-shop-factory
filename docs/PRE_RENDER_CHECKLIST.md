@@ -28,7 +28,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 Voz Will `CstacWqMhJQlnfLPxRG4` no eleven_v4 (padrão permanente desde 14/12/2026; `voice` no deliverable.json), música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.
 
 ## Arquivos
-video.mp4 (H.264 High yuv420p 1080x1920, AAC, faststart, 45–60 s) · video-web.mp4 ≤ 8 MB (CRF ~22) · cover.jpg 1080x1920 ≤ 300 KB · deliverable.json (productName exato, searchTerm + evidência, caption ≤ 5 hashtags com exatamente 1 `#tiktokshopbrasil` e tags ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, `hashtagCounts` com o `stats.videoCount` de cada tag, cartCta "<PRODUTO> AQUI").
+video.mp4 (H.264 High yuv420p 1080x1920, AAC, faststart, 45–60 s) · video-web.mp4 ≤ 8 MB (CRF ~22) · cover.jpg 1080x1920 ≤ 300 KB (capa dedicada, `docs/CAPA_PADRAO.md`) · deliverable.json (productName exato, caption ≤ 5 hashtags com exatamente 1 `#tiktokshopbrasil` e tags ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, `hashtagCounts` com o `stats.videoCount` de cada tag, cartCta "<PRODUTO> AQUI", `coverNotes` em entrega nova). Sem `searchTerm` obrigatório e sem Creator Search Insights.
 
 Formato antigo (gancho de dor + antes/depois com fotos): só como referência histórica (papa-bolinhas-v1); não usar mais como estrutura principal.
 

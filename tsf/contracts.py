@@ -32,8 +32,8 @@ def research_template(meta):
         "productName": a.get("title") or "<PREENCHER nome EXATO do produto no TikTok Shop BR>",
         "productId": a.get("product_id"),
         "tiktokShopUrl": a.get("url") or "<PREENCHER url do produto no TikTok Shop>",
-        "searchTerm": a.get("suggested_search") or a.get("keyword") or "<PREENCHER termo real que o comprador digita>",
-        "searchTermEvidence": {"verified": False, "notes": "<PREENCHER de onde veio o termo>", "urls": []},
+        "searchTerm": None,
+        "searchTermEvidence": None,
         "soldCount": None,
         "soldCountExample": {"value": 5781, "text": "+5 mil vendidos", "window": "30 dias", "sourceUrl": "https://tokconnect.com/...", "checkedAt": "2026-12-14"},
         "soldCountNote": "<PREENCHER: fonte do número, ou por que não há número real>",
@@ -51,7 +51,13 @@ def validate_research(r):
     if r.get("status") != "ready": errs.append("status != 'ready'")
     if has_placeholder({k: v for k, v in r.items() if not k.startswith("_") and k != "soldCountExample"}): errs.append("ainda há <PREENCHER> no contrato")
     if not (r.get("productName") or "").strip(): errs.append("productName vazio")
-    if not (r.get("searchTerm") or "").strip(): errs.append("searchTerm vazio")
+    evidence = r.get("searchTermEvidence") or {}
+    notes = ""
+    if isinstance(evidence, dict):
+        notes = str(evidence.get("notes") or "")
+    blob = " ".join([str(r.get("searchTerm") or ""), notes, str(r.get("_instrucoes") or "")]).lower()
+    if "creator search insights" in blob:
+        errs.append("não use Creator Search Insights; searchTerm não é exigido")
     sc = r.get("soldCount")
     if sc is not None:
         if not isinstance(sc, dict) or not str(sc.get("sourceUrl", "")).startswith("http"): errs.append("soldCount precisa de sourceUrl real (ou null)")
@@ -70,7 +76,6 @@ def script_template(research, analysis):
                        "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
-        "searchTerm": (research or {}).get("searchTerm"),
         "caption": "<PREENCHER texto curto (≤100 caracteres) + até 5 hashtags: exatamente 1 #tiktokshopbrasil + tags do nicho ≥ 50 mil posts (nunca < 15 mil)>",
         "hashtagCounts": {"#tiktokshopbrasil": "<PREENCHER stats.videoCount do TikTok>"},
         "cartCta": "<PREENCHER NOME EM CAIXA ALTA AQUI (≤30)>",
@@ -90,8 +95,9 @@ def script_template(research, analysis):
         "arrowAt": "toca",
         "captionFixes": {},
         "captionSkip": [],
-        "cover": {"atShot": "<PREENCHER shot mais bonito/satisfatório>", "titleLines": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
-                  "pill": {"text": sold or "<PREENCHER ou null>", "style": "yellow", "emoji": "🔥"}},
+        "cover": {"atShot": "<PREENCHER shot da composição da capa>", "titleLines": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
+                  "pill": {"text": sold or "<PREENCHER ou null>", "style": "yellow", "emoji": "🔥"},
+                  "notes": "<PREENCHER composição da capa: assunto, título na área segura, rosto livre, alto contraste>"},
         "retentionFixes": [],
         "checks": {k: {"ok": False, "note": "<PREENCHER onde/como isso acontece no vídeo>"} for k in CHECK_KEYS},
         "referenceNotes": {"hookCopied": "<PREENCHER o que foi copiado da referência>", "analysisSummary": analysis or {}},
@@ -181,6 +187,14 @@ def validate_script(s, research=None):
     if not (s.get("commentQuestion") or "").strip().endswith("?"): errs.append("commentQuestion termina com '?'")
     vt = speech_text(s.get("voiceText"))
     # 18/12/2026: a abertura é livre para roteiros de qualquer data (o vídeo que viralizou abre com "Como funciona ...?").
+    # 20/12/2026: entrega nova não pode voltar a abertura fixa "Eu sei que você...".
+    if str(s.get("createdAt") or "") >= "2026-12-20":
+        opening = (vt[:80] + " " + str(s.get("caption") or "")).lower()
+        if "eu sei que você" in opening or "eu sei que voce" in opening:
+            errs.append("gancho fixo proibido: não abra com 'Eu sei que você...'")
+        cover_notes = str(((s.get("cover") or {}).get("notes") or "")).strip()
+        if len(cover_notes) < 24 or cover_notes.startswith("<PREENCHER"):
+            errs.append("cover.notes descreve a capa dedicada (docs/CAPA_PADRAO.md)")
     n = len(vt.split())
     if not 120 <= n <= 175: errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
     if re.search(r"\d", vt): warns.append("voiceText tem dígitos: no V4 prefira números por extenso (ex.: 'mil quatrocentos e cinquenta')")

@@ -14,7 +14,7 @@ PATTERNS = {
     "AWS key": r"\bAKIA[0-9A-Z]{16}\b",
     "Slack token": r"\bxox[abprs]-[A-Za-z0-9-]{10,}\b",
     "chave privada": r"-----BEGIN [A-Z ]*PRIVATE KEY-----",
-    "atribuição com segredo": r"(?i)\b(ELEVENLABS_API_KEY|RUNPOD_API_KEY|VERCEL_TOKEN|XI_API_KEY|API_KEY|SECRET|TOKEN)\s*[=:]\s*['\"]?[A-Za-z0-9_\-]{16,}",
+    "atribuição com segredo": r"(?i)\b(ELEVENLABS_API_KEY|RUNPOD_API_KEY|VERCEL_TOKEN|XI_API_KEY|FACTORY_QUEUE_TOKEN|GH_FACTORY_TOKEN|TIKTOK_CLIENT_SECRET|TIKTOK_REFRESH_TOKEN|API_KEY|SECRET|TOKEN)[ \t]*[=:][ \t]*['\"]?[A-Za-z0-9_\-]{16,}",
 }
 # Placeholders públicos de documentação (ex.: AKIAIOSFODNN7EXAMPLE é o exemplo oficial da AWS).
 ALLOW = [r"test-key", r"sk_live_example", r"CstacWqMhJQlnfLPxRG4", r"^AKIAIOSFODNN7EXAMPLE$", r"^rpa_(EXAMPLEONLY)+$"]

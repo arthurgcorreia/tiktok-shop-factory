@@ -337,7 +337,38 @@ def render2d(P, dry=False):
 def cover2d(P, t=None):
     ov = read_json(P.p("overlay.json"), {}) or {}
     t = float(t if t is not None else (ov.get("cover") or {}).get("t") or 1.5)
-    src = P.p("video.mp4") if os.path.isfile(P.p("video.mp4")) else P.p("build-tmp", "video_noaudio.mp4")
+    # Capa dedicada: parte do vídeo SEM legendas queimadas. docs/CAPA_PADRAO.md
+    src = P.p("build-tmp", "video_noaudio.mp4") if os.path.isfile(P.p("build-tmp", "video_noaudio.mp4")) else P.p("video.mp4")
     for q in (3, 5, 8, 12):
         subprocess.run([C.detect_tool("ffmpeg") or "ffmpeg", "-loglevel", "error", "-y", "-ss", "%.3f" % t, "-i", src, "-frames:v", "1", "-q:v", str(q), P.p("cover.jpg")], check=True)
         if os.path.getsize(P.p("cover.jpg")) <= 300 * 1024: break
+    cover_meta = ov.get("cover") or {}
+    lines = cover_meta.get("titleLines") or []
+    if lines:
+        try:
+            from PIL import Image, ImageDraw, ImageFont
+            im = Image.open(P.p("cover.jpg")).convert("RGB")
+            draw = ImageDraw.Draw(im)
+            font_path = os.path.join(C.REPO, "assets", "fonts", "Baloo2-VariableFont_wght.ttf")
+            try:
+                font = ImageFont.truetype(font_path, 72)
+            except OSError:
+                font = ImageFont.load_default()
+            y = 220
+            for line in lines[:2]:
+                text = str(line).strip()
+                if not text:
+                    continue
+                bbox = draw.textbbox((0, 0), text, font=font)
+                tw = bbox[2] - bbox[0]
+                x = max(80, (1080 - tw) // 2)
+                for dx, dy in ((-3, 0), (3, 0), (0, -3), (0, 3), (-2, -2), (2, 2)):
+                    draw.text((x + dx, y + dy), text, font=font, fill=(12, 18, 40))
+                draw.text((x, y), text, font=font, fill=(255, 255, 255))
+                y += 90
+            for q in (86, 80, 72, 64):
+                im.save(P.p("cover.jpg"), quality=q, optimize=True, progressive=True)
+                if os.path.getsize(P.p("cover.jpg")) <= 300 * 1024:
+                    break
+        except Exception:
+            pass

@@ -105,6 +105,8 @@ def check_render_policy(repo=None):
     agents = open(os.path.join(repo, "AGENTS.md"), encoding="utf-8").read() if os.path.isfile(os.path.join(repo, "AGENTS.md")) else ""
     if "nunca no RunPod" not in agents.replace("**", "") or "1ª opção (padrão): RunPod GPU" not in agents:
         errors.append("AGENTS.md precisa da ordem do render (1ª opção RunPod GPU) e da regra do Antigravity (nunca no RunPod)")
+    if "/3d" not in agents or "/2d" not in agents:
+        errors.append("AGENTS.md precisa dos comandos universais /3d e /2d")
     try:
         import sys as _s
         _s.path.insert(0, repo)

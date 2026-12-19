@@ -146,7 +146,11 @@ def main():
     if a.all or a.fonts: step_fonts()
     if a.all or a.system: step_system()
     if a.all or a.blender: step_blender()
-    if not os.path.isfile(os.path.join(REPO, ".env")): say("lembre: copie .env.example para .env e coloque ELEVENLABS_API_KEY")
+    if not os.path.isfile(os.path.join(REPO, ".env")): say("lembre: copie .env.example para .env e coloque ELEVENLABS_API_KEY e RUNPOD_API_KEY")
+    try:
+        subprocess.check_call([sys.executable, os.path.join(REPO, "scripts", "install-hooks.py")])
+    except Exception as exc:  # noqa: BLE001
+        say("não instalei os hooks automaticamente (%s). Rode: git config core.hooksPath .githooks" % exc)
     say("pronto. Rode: %s doctor" % ("factory.cmd" if IS_WIN else "./factory"))
 
 
