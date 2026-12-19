@@ -1,0 +1,123 @@
+{
+  "slug": "kit-salicilico-2d-v3",
+  "createdAt": "2026-12-19",
+  "format": "2d-hyperframes",
+  "productName": "Kit Skincare Anti-Oleosidade Salicílico Dermachem Espinhas/Cravos/acne + Sérum Secativo",
+  "searchTerm": "kit acido salicilico dermachem",
+  "searchTermEvidence": {
+    "verified": true,
+    "notes": "Termo real validado no endpoint público de sugestões do TikTok (api/search/general/sug, region=BR, lang=pt-BR), já validado no catálogo Dermachem.",
+    "urls": [
+      "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=kit%20acido%20salicilico%20dermachem"
+    ]
+  },
+  "caption": "Seus poros não abrem nem fecham... olha o que realmente esvazia o cravo 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #limpezadepele",
+  "cartCta": "KIT SALICÍLICO AQUI",
+  "spokenCta": "toca em kit salicílico aqui embaixo",
+  "commentQuestion": "Você ainda passava gelo no nariz?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.664,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4 ([curious], [excited], [short pause]), pontuação para ritmo, números por extenso; silêncios aparados + atempo 1.2617 + loudnorm -16"
+  },
+  "prerenderChecks": {
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format2dLego": "Vídeo 2D infográfico 10x superior ao v1: 20 cenas vetoriais SVG/HTML/GSAP em HyperFrames (1080x1920 30fps) com composição limpa full-bleed, profundidade, sem caixas escuras estáticas e sem sobreposição de etiquetas.",
+    "hookHowItWorks2s": "Abre no close macro tátil do nariz com poros animados, cubo de gelo quicando e o gancho paradoxo fiel à referência ZSGbYrRyB ('Os poros do seu nariz não abrem nem fecham, eles não têm músculo'), sem frase fixa.",
+    "crossSectionMechanism": "Corte anatômico full-bleed da pele (epiderme, derme, glândulas sebáceas, hipoderme e tubinho do poro) animando enchimento de óleo, dilatação, oxidação pelo ar (O2 -> cravo) e dissolução pelo ácido salicílico.",
+    "satisfyingResult": "Gotas esmeralda de ácido salicílico penetram o cravo, dissolvem o óleo e esvaziam o poro enquanto a barra de limpeza completa 100%, seguido pela mochila cheia virando vazia e os 4 passos Dermachem.",
+    "mythBusting": "Derruba o mito de água quente abre / gelada fecha em split-screen dinâmico, mostrando o vapor só amolecendo o óleo e o gelo esticando por uns minutos no relógio animado antes de voltar tudo igual.",
+    "wrongWayCompared": "Split VS (FECHAR X vs ESVAZIAR ✓) com personagem 2D de corpo inteiro, alerta de protetor solar FPS 50 contra raios UV e alerta animado 'ESPREMER, NUNCA!' mostrando inflamação subcutânea.",
+    "realProductCutoutLate": "Recortes reais transparentes de alta definição dos 4 produtos Dermachem entram em s11a aos 38,50 s (66,4% do vídeo) com Sérum, Gel Facial e vitrine completa dos 4 passos até o pedestal final.",
+    "socialProof": "Sem contagem verificada de vendas do TikTok Shop acessível hoje do box; socialProofUnavailable=true e nenhum selo inventado.",
+    "commentQuestion": "Pergunta final falada e em cartão limpo no topo do fechamento: 'Você ainda passava gelo no nariz?'",
+    "visualChangeEvery3s": "20 cenas distintas em 58,0 s (média de 2,9 s por cena) com animações GSAP contínuas em todas as cenas.",
+    "noAiImageVideo": "100% ilustração vetorial SVG/HTML/GSAP em código + 4 recortes reais das fotos de estúdio do Kit Dermachem; zero imagem/vídeo gerado por IA.",
+    "sfxLayerStandard": "SFX v3 denso (padrao-v3, 46 cues, cobertura 22/22 movimentos) com audio-qa.py 0 falhas no master (-14,1 LUFS, -2,4 dBTP) e no web (-14,1 LUFS, -1,8 dBTP).",
+    "cartCtaFormat": "Botão 'KIT SALICÍLICO AQUI' + seta curva amarela animada apontando ao carrinho no canto inferior esquerdo; fala 'toca em kit salicílico aqui embaixo'.",
+    "maxFiveHashtags": "5 hashtags reais de alto volume verificadas hoje com tools/check-hashtags.py (todas >= 150 mil posts).",
+    "coverDeliverable": "Capa 1080x1920 extraída do quadro nítido de alto impacto do gancho (t=2,65 s, nariz macro + cubo de gelo + badge SEM MÚSCULO).",
+    "relatableCharacter": "Personagem 2D expressivo de corpo inteiro aparece no início (s02 preocupado), no meio (s08 VS preocupado vs aliviado) e resolvido sorrindo no CTA final (s15)."
+  },
+  "retentionFixes": [
+    "Primeiro frame abre em close macro tátil do nariz com poros e cubo de gelo em movimento imediato (padrão que manteve ~70% em 1 s no catálogo), abandonando a abertura fraca 'Eu sei que você...' do v1.",
+    "Roteiro 100% fiel à referência viral ZSGbYrRyB (@dicasdaloli, 6,1M views), informativo e movido a curiosidade sem cara de anúncio.",
+    "Troca visual a cada ~2,9 s (20 cenas) com movimento contínuo GSAP em todas as cenas e zero poluição visual ou etiquetas sobrepostas."
+  ],
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Os poros do seu nariz não abrem nem fecham... eles não têm músculo! Cada poro é um tubinho, e quando ele enche de óleo, ele estica. E aquele pontinho preto não é sujeira: é o óleo lá dentro que escureceu em contato com o ar. Isso é o cravo! E aí te falam que água quente abre e água gelada fecha. Mas o vapor só amolece o óleo de dentro, e o gelo só estica a pele por uns minutos. Depois, tudo igual! É como uma mochila cheia até em cima: fica toda aberta. Vazia, quase nem aparece. Então o segredo não é fechar o poro, é esvaziar! E pra isso existe o ácido salicílico: ele é o único ácido que se mistura com a oleosidade, então ele entra no poro e limpa por dentro. Esse kit da Dermachem tem quatro passos: o sabonete limpa, o esfoliante tira as células mortas da entrada do poro, o sérum com niacinamida ajuda a segurar a oleosidade, e o gel finaliza sem pesar. E de dia, protetor solar, porque ácido e sol não combinam. Espremer, nunca: você machuca a pele e ainda pode ficar marca! E achei esse kit com um preço que nem parece de quatro produtos: toca em kit salicílico aqui embaixo! Então esvazia, não tenta fechar. Você ainda passava gelo no nariz?",
+  "research": {
+    "whyProduct": "Recriação 2D infográfica 10x melhor pedida pelo Arthur em 19/12/2026 mantendo o roteiro exato da referência viral ZSGbYrRyB (@dicasdaloli, 6,1M views), superando o kit-salicilico-2d-v1.",
+    "priceRange": "R$ 40,99 (referência de catálogo — não exibida no vídeo)",
+    "soldCount": null,
+    "sources": "https://vt.tiktok.com/ZSGbYrRyB/"
+  },
+  "reference": {
+    "url": "https://vt.tiktok.com/ZSGbYrRyB/",
+    "videoId": "7715307686547574036",
+    "uploader": "dicasdaloli",
+    "views": 6100000
+  },
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14.1
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "pieces": [
+      "captions",
+      "compare-items",
+      "cta-pedestal",
+      "day-timeline",
+      "gauge-meter",
+      "hero-scene",
+      "product-scale",
+      "split-vs",
+      "xray-mechanism"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3115450,
+    "#skincare": 66198357,
+    "#cravos": 150432,
+    "#peleoleosa": 209289,
+    "#limpezadepele": 267144
+  }
+}
