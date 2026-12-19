@@ -1,0 +1,105 @@
+{
+  "slug": "kit-shakan-bodysplash-2d-v1",
+  "createdAt": "2026-12-19",
+  "format": "2d-hyperframes",
+  "referenceUrl": "https://vt.tiktok.com/ZSGbj2GG2/",
+  "productName": "Kit Shakan 3 Body Splash Masculino 60ml – Kayrox (Azul Fresco), Madeira (Âmbar Amadeirado) e Intenso (Preto e Dourado)",
+  "searchTerm": "kit body splash masculino",
+  "searchTermEvidence": {
+    "verified": true,
+    "notes": "Sugestão de busca do TikTok (api/search/general/sug, region=BR, lang=pt-BR) devolve exatamente 'kit body splash masculino' com ecom_intent=2; conferido em 19/12/2026 (BRT).",
+    "urls": [
+      "https://www.tiktok.com/api/search/general/sug/?aid=1988&region=BR&lang=pt-BR&keyword=kit%20body%20splash%20masculino"
+    ]
+  },
+  "caption": "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3115636,
+    "#bodysplash": 1238198,
+    "#perfumemasculino": 339861,
+    "#perfume": 17399174,
+    "#cheiroso": 99557
+  },
+  "cartCta": "KIT BODY SPLASH AQUI",
+  "spokenCta": "toca em kit body splash aqui embaixo",
+  "commentQuestion": "E me conta: qual dos três você usaria primeiro?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.756,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 com audio direction tags, silenceremove stop_duration=0.14, atempo=1.23, loudnorm -16 LUFS"
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/sfx_out/plan.json",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "audio/qa_master/report.json",
+  "audio": {
+    "plan": "audio/sfx_out/plan.json",
+    "qaReport": "audio/qa_master/report.json",
+    "qaReportWeb": "audio/qa_web/report.json"
+  },
+  "render": {
+    "engine": "hyperframes",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "durationSec": 57.8,
+    "scenes": 14,
+    "pieces": [
+      "split-vs",
+      "hero-scene",
+      "xray-mechanism",
+      "gauge-meter",
+      "product-scale",
+      "cta-pedestal",
+      "captions"
+    ]
+  },
+  "prerenderChecks": {
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format2dLego": "2D infográfico sob medida em HyperFrames (14 cenas SVG/HTML/CSS + GSAP), alinhado às peças validadas da biblioteca, sem poluição visual e sem sobreposição de textos/cartões.",
+    "hookHowItWorks2s": "Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'.",
+    "relatableCharacter": "Personagem 2D de corpo inteiro (boneco Caio) entra já no primeiro frame (0,0 s) vivendo o problema de passar despercebido e evoluindo em expressões, roupas e aura ao longo do dia.",
+    "crossSectionMechanism": "Corte transversal ilustrado da epiderme e derme mostrando o calor corporal (36,5 °C) e a projeção das 3 famílias olfativas (manhã fresca, tarde amadeirada, noite intensa).",
+    "mythBusting": "Desmonta o mito de exagerar num único perfume forte o dia inteiro.",
+    "wrongWayCompared": "Comparação lado a lado (VS): jeito errado (nuvem pesada enjoativa + X vermelho) contra a divisão em 3 horários.",
+    "realProductCutoutLate": "Foto real recortada (PNG transparente limpo, sem selos) dos 3 frascos do Kit Shakan entrando aos 43,7 s (75,6% do vídeo) e permanecendo contínua até o final.",
+    "socialProof": "Sem número oficial verificado de vendas; marcado socialProofUnavailable: true sem inventar selo.",
+    "commentQuestion": "Pergunta aberta no topo e na fala final: 'Qual dos três você usaria primeiro?'.",
+    "visualChangeEvery3s": "14 cenas distintas em 57,8 s com animações contínuas em GSAP e legendas de 1–2 palavras com destaques em amarelo."
+  },
+  "retentionFixes": [
+    "Gancho de curiosidade imediato no primeiro frame e primeiro segundo (0–2 s) com o personagem/boneco Caio já em cena e barra de presença em 3%, corrigindo queda inicial sem frase fixa.",
+    "Entrada do personagem já em 0,0 s para o espectador se reconhecer imediatamente antes dos 3 s."
+  ]
+}
