@@ -1,0 +1,318 @@
+{
+  "slug": "regata-compressao-2d-v1",
+  "caption": "Eu sei que você odeia chegar na festa prendendo a respiração… 👔 #tiktokshopbrasil #modamasculina",
+  "views": 1218,
+  "avgWatch": 4.03,
+  "fullWatch": 0.009000000000000001,
+  "publishedAt": "2026-12-18T13:00:00-03:00",
+  "postId": "7720655564363140372",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720655564363140372",
+  "matchConfidence": 0.92,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.83,
+  "firstScene": "s01: gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
+  "hasTimeline": true,
+  "duration": 54.15,
+  "at1": 0.56,
+  "at2": 0.37,
+  "at3": 0.31,
+  "dropAt1": 0.43999999999999995,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.37,
+      "drop": 0.63,
+      "sceneId": "s01",
+      "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 2.34,
+      "end": 4.42,
+      "atStart": 0.3496,
+      "atEnd": 0.2106,
+      "drop": 0.139,
+      "sceneId": "s02",
+      "sceneDesc": "personagem na festa prendendo a respiração, barra de fôlego caindo em vermelho, selo FÔLEGO CAINDO"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 40.01685,
+      "end": 43.01685,
+      "atStart": 0.014152625000000002,
+      "atEnd": 0.011652625000000003,
+      "drop": 0.0024999999999999988,
+      "sceneId": "s18",
+      "sceneDesc": "revelação real da regata de compressão masculina (recorte limpo das 3 cores) em ~75,5% do vídeo, selos CAMADA DUPLA e DESIGN EM X"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 23.14,
+      "end": 25.54,
+      "atStart": 0.028216666666666668,
+      "atEnd": 0.02621666666666667,
+      "drop": 0.0019999999999999983,
+      "sceneId": "s11",
+      "sceneDesc": "raio-X frontal da camada dupla: faixas verdes de compressão e setas segurando a barriga, barra de firmeza subindo"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.43999999999999995,
+      "perSecond": 0.43999999999999995,
+      "fromPct": 1.0,
+      "toPct": 0.56,
+      "sceneId": "s01",
+      "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.19000000000000006,
+      "perSecond": 0.19000000000000006,
+      "fromPct": 0.56,
+      "toPct": 0.37,
+      "sceneId": "s01",
+      "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.07,
+      "perSecond": 0.07,
+      "fromPct": 0.31,
+      "toPct": 0.24,
+      "sceneId": "s02",
+      "sceneDesc": "personagem na festa prendendo a respiração, barra de fôlego caindo em vermelho, selo FÔLEGO CAINDO",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.34,
+      "atStart": 1.0,
+      "atEnd": 0.3496,
+      "drop": 0.6504
+    },
+    {
+      "id": "s02",
+      "desc": "personagem na festa prendendo a respiração, barra de fôlego caindo em vermelho, selo FÔLEGO CAINDO",
+      "kind": "hook",
+      "start": 2.34,
+      "end": 4.42,
+      "atStart": 0.3496,
+      "atEnd": 0.2106,
+      "drop": 0.139
+    },
+    {
+      "id": "s03",
+      "desc": "tela dividida ESQUERDA (MARCANDO) vs DIREITA (RETA), os dois com a mesma camisa azul",
+      "kind": "hook",
+      "start": 4.42,
+      "end": 6.5,
+      "atStart": 0.2106,
+      "atEnd": 0.11000000000000001,
+      "drop": 0.1006
+    },
+    {
+      "id": "s04",
+      "desc": "continuação tela dividida SEM REGATA (PRESO) vs SEGREDO (POR BAIXO), personagem da direita ergue os braços com brilho",
+      "kind": "hook",
+      "start": 6.5,
+      "end": 8.58,
+      "atStart": 0.11000000000000001,
+      "atEnd": 0.0571,
+      "drop": 0.052900000000000016
+    },
+    {
+      "id": "s05",
+      "desc": "o da esquerda trava o fôlego desde que entrou: barra de fôlego despencando para o mínimo, selo SEM AR",
+      "kind": "problem",
+      "start": 8.58,
+      "end": 11.22,
+      "atStart": 0.0571,
+      "atEnd": 0.045933333333333326,
+      "drop": 0.011166666666666672
+    },
+    {
+      "id": "s06",
+      "desc": "raio-X da camisa social esticada: linhas vermelhas de tensão, etiquetas BARRIGA MARCANDO e PEITO APARECENDO",
+      "kind": "problem",
+      "start": 11.22,
+      "end": 13.78,
+      "atStart": 0.045933333333333326,
+      "atEnd": 0.039025000000000004,
+      "drop": 0.006908333333333322
+    },
+    {
+      "id": "s07",
+      "desc": "personagem inseguro puxando o tecido toda hora com camisa marcando e espelho ao lado",
+      "kind": "character",
+      "start": 13.78,
+      "end": 15.62,
+      "atStart": 0.039025000000000004,
+      "atEnd": 0.036725,
+      "drop": 0.0023000000000000034
+    },
+    {
+      "id": "s08",
+      "desc": "o da direita tranquilo curtindo a noite, fundo verde com raios, pose confiante, barra cheia, selo TRANQUILO",
+      "kind": "character",
+      "start": 15.62,
+      "end": 18.42,
+      "atStart": 0.036725,
+      "atEnd": 0.033225,
+      "drop": 0.003500000000000003
+    },
+    {
+      "id": "s09",
+      "desc": "desmentindo o mito: CAMISA MAIOR (GG) x COM REGATA (caimento reto), rodapé O SEGREDO É POR BAIXO",
+      "kind": "myth",
+      "start": 18.42,
+      "end": 20.66,
+      "atStart": 0.033225,
+      "atEnd": 0.030425,
+      "drop": 0.002799999999999997
+    },
+    {
+      "id": "s10",
+      "desc": "linha de 4 benefícios da regata de compressão: BARRIGA · PEITORAL · POSTURA · CAIMENTO acendendo em sequência",
+      "kind": "mechanism",
+      "start": 20.66,
+      "end": 23.14,
+      "atStart": 0.030425,
+      "atEnd": 0.028216666666666668,
+      "drop": 0.002208333333333333
+    },
+    {
+      "id": "s11",
+      "desc": "raio-X frontal da camada dupla: faixas verdes de compressão e setas segurando a barriga, barra de firmeza subindo",
+      "kind": "mechanism",
+      "start": 23.14,
+      "end": 25.54,
+      "atStart": 0.028216666666666668,
+      "atEnd": 0.02621666666666667,
+      "drop": 0.0019999999999999983
+    },
+    {
+      "id": "s12",
+      "desc": "continuação raio-X frontal da camada dupla: brilho azul no peitoral, etiqueta DISFARÇA PEITORAL, RESULTADO NA HORA",
+      "kind": "mechanism",
+      "start": 25.54,
+      "end": 27.38,
+      "atStart": 0.02621666666666667,
+      "atEnd": 0.024683333333333335,
+      "drop": 0.0015333333333333345
+    },
+    {
+      "id": "s13",
+      "desc": "visão real das COSTAS em raio-X: design em X ciano brilhando entre os ombros e coluna passando de curvada para alinhada",
+      "kind": "mechanism",
+      "start": 27.38,
+      "end": 30.1,
+      "atStart": 0.024683333333333335,
+      "atEnd": 0.022416666666666665,
+      "drop": 0.0022666666666666703
+    },
+    {
+      "id": "s14",
+      "desc": "medidor de postura subindo de CURVADA para RETA com rótulo COLUNA RETA",
+      "kind": "proof",
+      "start": 30.1,
+      "end": 31.62,
+      "atStart": 0.022416666666666665,
+      "atEnd": 0.021150000000000002,
+      "drop": 0.0012666666666666625
+    },
+    {
+      "id": "s15",
+      "desc": "personagem confiante de camisa social azul: invisível por baixo da roupa, selo NINGUÉM PERCEBE",
+      "kind": "character",
+      "start": 31.62,
+      "end": 34.42,
+      "atStart": 0.021150000000000002,
+      "atEnd": 0.018816666666666666,
+      "drop": 0.0023333333333333366
+    },
+    {
+      "id": "s16",
+      "desc": "medalhão de conquista: camisa social caindo reta com linhas verdes de prumo, CAMISA CAI RETA e ZERO BARRIGA",
+      "kind": "satisfying",
+      "start": 34.42,
+      "end": 37.14,
+      "atStart": 0.018816666666666666,
+      "atEnd": 0.016550000000000002,
+      "drop": 0.0022666666666666634
+    },
+    {
+      "id": "s17",
+      "desc": "personagem feliz com braços erguidos, câmera com flash e celular de fotos ao lado, EM TODAS AS FOTOS",
+      "kind": "satisfying",
+      "start": 37.14,
+      "end": 39.94,
+      "atStart": 0.016550000000000002,
+      "atEnd": 0.014216666666666669,
+      "drop": 0.002333333333333333
+    },
+    {
+      "id": "s18",
+      "desc": "revelação real da regata de compressão masculina (recorte limpo das 3 cores) em ~75,5% do vídeo, selos CAMADA DUPLA e DESIGN EM X",
+      "kind": "product",
+      "start": 39.94,
+      "end": 42.26,
+      "atStart": 0.014216666666666669,
+      "atEnd": 0.012283333333333335,
+      "drop": 0.0019333333333333338
+    },
+    {
+      "id": "s19",
+      "desc": "continuação do produto real: selos TECIDO RESPIRÁVEL e COMPRESSÃO FIRME",
+      "kind": "product",
+      "start": 42.26,
+      "end": 44.74,
+      "atStart": 0.012283333333333335,
+      "atEnd": 0.010216666666666666,
+      "drop": 0.0020666666666666698
+    },
+    {
+      "id": "s20",
+      "desc": "continuação do produto real destacando as 3 cores uma a uma: PRETA, BRANCA, CINZA",
+      "kind": "product",
+      "start": 44.74,
+      "end": 48.02,
+      "atStart": 0.010216666666666666,
+      "atEnd": 0.01,
+      "drop": 0.00021666666666666536
+    },
+    {
+      "id": "s21",
+      "desc": "pedestal laranja com raios, regata real nas 3 cores, botão REGATA AQUI, seta amarela pro carrinho e pergunta Preta, branca ou cinza?",
+      "kind": "cta",
+      "start": 48.02,
+      "end": 54.15,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    }
+  ]
+}

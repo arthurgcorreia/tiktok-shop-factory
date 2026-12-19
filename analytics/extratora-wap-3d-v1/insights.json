@@ -1,9 +1,9 @@
 {
   "slug": "extratora-wap-3d-v1",
   "caption": "Eu não fazia ideia do que sai de dentro do sofá 😳",
-  "views": 80,
-  "avgWatch": 4.96,
-  "fullWatch": 0.034,
+  "views": 81,
+  "avgWatch": 5.79,
+  "fullWatch": 0.044000000000000004,
   "publishedAt": "2026-12-14T16:11:00-03:00",
   "postId": "7719239356145323284",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719239356145323284",
@@ -11,13 +11,13 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 89.48,
+  "ageHours": 113.65,
   "firstScene": "s01: gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
   "hasTimeline": true,
   "duration": 59.1,
   "at1": 0.68,
-  "at2": 0.47,
-  "at3": 0.37,
+  "at2": 0.48,
+  "at3": 0.38,
   "dropAt1": 0.31999999999999995,
   "moments": [
     {
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.47,
-      "drop": 0.53,
+      "atEnd": 0.48,
+      "drop": 0.52,
       "sceneId": "s01",
       "sceneDesc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'"
     },
@@ -36,8 +36,8 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.37,
-      "atEnd": 0.09,
+      "atStart": 0.38,
+      "atEnd": 0.1,
       "drop": 0.28,
       "sceneId": "s02",
       "sceneDesc": "sofá 3D manchado, zoom no assento"
@@ -47,8 +47,8 @@
       "label": "revelação do produto",
       "start": 42.7884,
       "end": 45.7884,
-      "atStart": 0.021164,
-      "atEnd": 0.02,
+      "atStart": 0.031163999999999997,
+      "atEnd": 0.03,
       "drop": 0.0011639999999999984,
       "sceneId": "s17",
       "sceneDesc": "PRODUTO REAL (foto oficial recortada) flutuando"
@@ -58,8 +58,8 @@
       "label": "CTA / final",
       "start": 52.8,
       "end": 59.1,
-      "atStart": 0.02,
-      "atEnd": 0.02,
+      "atStart": 0.03,
+      "atEnd": 0.03,
       "drop": 0.0,
       "sceneId": "s21",
       "sceneDesc": "CTA: produto real + seta + 'EXTRATORA WAP AQUI' + pergunta (corte 55.85)"
@@ -102,10 +102,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.21000000000000008,
-      "perSecond": 0.21000000000000008,
+      "drop": 0.20000000000000007,
+      "perSecond": 0.20000000000000007,
       "fromPct": 0.68,
-      "toPct": 0.47,
+      "toPct": 0.48,
       "sceneId": "s01",
       "sceneDesc": "gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
       "moment": "hook",
@@ -132,8 +132,8 @@
       "toS": 4.0,
       "drop": 0.18,
       "perSecond": 0.18,
-      "fromPct": 0.37,
-      "toPct": 0.19,
+      "fromPct": 0.38,
+      "toPct": 0.2,
       "sceneId": "s02",
       "sceneDesc": "sofá 3D manchado, zoom no assento",
       "moment": "character",
@@ -164,8 +164,8 @@
       "start": 0.0,
       "end": 2.8,
       "atStart": 1.0,
-      "atEnd": 0.39,
-      "drop": 0.61
+      "atEnd": 0.4,
+      "drop": 0.6
     },
     {
       "id": "s02",
@@ -173,8 +173,8 @@
       "kind": null,
       "start": 2.8,
       "end": 4.2,
-      "atStart": 0.39,
-      "atEnd": 0.178,
+      "atStart": 0.4,
+      "atEnd": 0.188,
       "drop": 0.21200000000000002
     },
     {
@@ -183,9 +183,9 @@
       "kind": null,
       "start": 4.2,
       "end": 7.95,
-      "atStart": 0.178,
-      "atEnd": 0.0835,
-      "drop": 0.09449999999999999
+      "atStart": 0.188,
+      "atEnd": 0.0935,
+      "drop": 0.0945
     },
     {
       "id": "s04",
@@ -193,8 +193,8 @@
       "kind": null,
       "start": 7.95,
       "end": 9.65,
-      "atStart": 0.0835,
-      "atEnd": 0.0735,
+      "atStart": 0.0935,
+      "atEnd": 0.08349999999999999,
       "drop": 0.010000000000000009
     },
     {
@@ -203,9 +203,9 @@
       "kind": null,
       "start": 9.65,
       "end": 11.55,
-      "atStart": 0.0735,
-      "atEnd": 0.06483333333333333,
-      "drop": 0.00866666666666667
+      "atStart": 0.08349999999999999,
+      "atEnd": 0.07483333333333334,
+      "drop": 0.008666666666666656
     },
     {
       "id": "s06",
@@ -213,8 +213,8 @@
       "kind": null,
       "start": 11.55,
       "end": 14.7,
-      "atStart": 0.06483333333333333,
-      "atEnd": 0.05811111111111111,
+      "atStart": 0.07483333333333334,
+      "atEnd": 0.06811111111111112,
       "drop": 0.006722222222222213
     },
     {
@@ -223,9 +223,9 @@
       "kind": null,
       "start": 14.7,
       "end": 17.55,
-      "atStart": 0.05811111111111111,
-      "atEnd": 0.05494444444444445,
-      "drop": 0.003166666666666665
+      "atStart": 0.06811111111111112,
+      "atEnd": 0.06494444444444444,
+      "drop": 0.0031666666666666787
     },
     {
       "id": "s08",
@@ -233,8 +233,8 @@
       "kind": null,
       "start": 17.55,
       "end": 18.95,
-      "atStart": 0.05494444444444445,
-      "atEnd": 0.05338888888888889,
+      "atStart": 0.06494444444444444,
+      "atEnd": 0.06338888888888888,
       "drop": 0.00155555555555556
     },
     {
@@ -243,9 +243,9 @@
       "kind": null,
       "start": 18.95,
       "end": 22.4,
-      "atStart": 0.05338888888888889,
-      "atEnd": 0.04800000000000001,
-      "drop": 0.005388888888888881
+      "atStart": 0.06338888888888888,
+      "atEnd": 0.05800000000000001,
+      "drop": 0.005388888888888874
     },
     {
       "id": "s10",
@@ -253,8 +253,8 @@
       "kind": null,
       "start": 22.4,
       "end": 25.9,
-      "atStart": 0.04800000000000001,
-      "atEnd": 0.030500000000000006,
+      "atStart": 0.05800000000000001,
+      "atEnd": 0.04050000000000001,
       "drop": 0.0175
     },
     {
@@ -263,8 +263,8 @@
       "kind": null,
       "start": 25.9,
       "end": 27.5,
-      "atStart": 0.030500000000000006,
-      "atEnd": 0.02921052631578947,
+      "atStart": 0.04050000000000001,
+      "atEnd": 0.03921052631578947,
       "drop": 0.0012894736842105348
     },
     {
@@ -273,9 +273,9 @@
       "kind": null,
       "start": 27.5,
       "end": 29.75,
-      "atStart": 0.02921052631578947,
-      "atEnd": 0.028026315789473684,
-      "drop": 0.0011842105263157876
+      "atStart": 0.03921052631578947,
+      "atEnd": 0.03802631578947368,
+      "drop": 0.0011842105263157945
     },
     {
       "id": "s13",
@@ -283,9 +283,9 @@
       "kind": null,
       "start": 29.75,
       "end": 33.75,
-      "atStart": 0.028026315789473684,
-      "atEnd": 0.025921052631578942,
-      "drop": 0.002105263157894742
+      "atStart": 0.03802631578947368,
+      "atEnd": 0.035921052631578944,
+      "drop": 0.002105263157894735
     },
     {
       "id": "s14",
@@ -293,8 +293,8 @@
       "kind": null,
       "start": 33.75,
       "end": 36.15,
-      "atStart": 0.025921052631578942,
-      "atEnd": 0.024657894736842108,
+      "atStart": 0.035921052631578944,
+      "atEnd": 0.03465789473684211,
       "drop": 0.001263157894736834
     },
     {
@@ -303,8 +303,8 @@
       "kind": null,
       "start": 36.15,
       "end": 38.95,
-      "atStart": 0.024657894736842108,
-      "atEnd": 0.023184210526315786,
+      "atStart": 0.03465789473684211,
+      "atEnd": 0.03318421052631579,
       "drop": 0.0014736842105263215
     },
     {
@@ -313,9 +313,9 @@
       "kind": null,
       "start": 38.95,
       "end": 42.8,
-      "atStart": 0.023184210526315786,
-      "atEnd": 0.021157894736842108,
-      "drop": 0.002026315789473678
+      "atStart": 0.03318421052631579,
+      "atEnd": 0.031157894736842107,
+      "drop": 0.0020263157894736816
     },
     {
       "id": "s17",
@@ -323,8 +323,8 @@
       "kind": null,
       "start": 42.8,
       "end": 45.45,
-      "atStart": 0.021157894736842108,
-      "atEnd": 0.02,
+      "atStart": 0.031157894736842107,
+      "atEnd": 0.03,
       "drop": 0.0011578947368421078
     },
     {
@@ -333,8 +333,8 @@
       "kind": null,
       "start": 45.45,
       "end": 47.85,
-      "atStart": 0.02,
-      "atEnd": 0.019999999999999997,
+      "atStart": 0.03,
+      "atEnd": 0.029999999999999995,
       "drop": 3.469446951953614e-18
     },
     {
@@ -343,9 +343,9 @@
       "kind": null,
       "start": 47.85,
       "end": 50.9,
-      "atStart": 0.019999999999999997,
-      "atEnd": 0.02,
-      "drop": -3.469446951953614e-18
+      "atStart": 0.029999999999999995,
+      "atEnd": 0.030000000000000002,
+      "drop": -6.938893903907228e-18
     },
     {
       "id": "s20",
@@ -353,9 +353,9 @@
       "kind": null,
       "start": 50.9,
       "end": 52.8,
-      "atStart": 0.02,
-      "atEnd": 0.02,
-      "drop": 0.0
+      "atStart": 0.030000000000000002,
+      "atEnd": 0.03,
+      "drop": 3.469446951953614e-18
     },
     {
       "id": "s21",
@@ -363,8 +363,8 @@
       "kind": null,
       "start": 52.8,
       "end": 59.1,
-      "atStart": 0.02,
-      "atEnd": 0.02,
+      "atStart": 0.03,
+      "atEnd": 0.03,
       "drop": 0.0
     }
   ]

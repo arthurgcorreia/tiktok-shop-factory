@@ -1,0 +1,328 @@
+{
+  "slug": "ref-7705289827498904852-3d-v1",
+  "caption": "Eu sei que você já ouviu 'dormiu mal?' por causa das olheiras 😳 #tiktokshopbrasil #olheiras",
+  "views": 1570,
+  "avgWatch": 3.6,
+  "fullWatch": 0.004,
+  "publishedAt": "2026-12-18T14:00:00-03:00",
+  "postId": "7720655979976740117",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720655979976740117",
+  "matchConfidence": 0.92,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 19.83,
+  "firstScene": "s01: gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida",
+  "hasTimeline": true,
+  "duration": 57.49,
+  "at1": 0.57,
+  "at2": 0.36,
+  "at3": 0.27,
+  "dropAt1": 0.43000000000000005,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.36,
+      "drop": 0.64,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 7.96,
+      "end": 9.42,
+      "atStart": 0.07040000000000002,
+      "atEnd": 0.06290000000000001,
+      "drop": 0.007500000000000007,
+      "sceneId": "s03",
+      "sceneDesc": "personagem: moça de massinha no espelho do banheiro passando corretivo embaixo do olho, expressão insegura"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 46.45192,
+      "end": 49.45192,
+      "atStart": 0.003498523076923076,
+      "atEnd": 0.0011908307692307684,
+      "drop": 0.0023076923076923075,
+      "sceneId": "s19",
+      "sceneDesc": "PRODUTO REAL: recorte da foto do kit (roll-on Adeus Olheiras + tubo Olhos de Gueixa) entra no cenário 3D"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 42.04,
+      "end": 45.28,
+      "atStart": 0.006892307692307693,
+      "atEnd": 0.004399999999999999,
+      "drop": 0.002492307692307694,
+      "sceneId": "s17",
+      "sceneDesc": "dica: dedo anelar deslizando leve do canto interno para fora, setas suaves"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.43000000000000005,
+      "perSecond": 0.43000000000000005,
+      "fromPct": 1.0,
+      "toPct": 0.57,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.20999999999999996,
+      "perSecond": 0.20999999999999996,
+      "fromPct": 0.57,
+      "toPct": 0.36,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.08999999999999997,
+      "perSecond": 0.08999999999999997,
+      "fromPct": 0.36,
+      "toPct": 0.27,
+      "sceneId": "s01",
+      "sceneDesc": "gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 4.32,
+      "atStart": 1.0,
+      "atEnd": 0.1708,
+      "drop": 0.8291999999999999
+    },
+    {
+      "id": "s02",
+      "desc": "mesmo close continua: olhares/olhinhos de massinha surgem ao redor encarando a olheira, pílula 'NINGUÉM TE FALA'",
+      "kind": "hook",
+      "start": 4.32,
+      "end": 7.96,
+      "atStart": 0.1708,
+      "atEnd": 0.07040000000000002,
+      "drop": 0.10039999999999999
+    },
+    {
+      "id": "s03",
+      "desc": "personagem: moça de massinha no espelho do banheiro passando corretivo embaixo do olho, expressão insegura",
+      "kind": "character",
+      "start": 7.96,
+      "end": 9.42,
+      "atStart": 0.07040000000000002,
+      "atEnd": 0.06290000000000001,
+      "drop": 0.007500000000000007
+    },
+    {
+      "id": "s04",
+      "desc": "ela passa de novo, a mancha roxa continua; zoom na olheira; ela murcha os ombros",
+      "kind": "character",
+      "start": 9.42,
+      "end": 10.24,
+      "atStart": 0.06290000000000001,
+      "atEnd": 0.0576,
+      "drop": 0.005300000000000013
+    },
+    {
+      "id": "s05",
+      "desc": "personagem se afasta do espelho triste, ombros caídos, gota de suor; pílula 'A SOMBRA CONTINUA'",
+      "kind": "problem",
+      "start": 10.24,
+      "end": 12.4,
+      "atStart": 0.0576,
+      "atEnd": 0.043,
+      "drop": 0.014600000000000002
+    },
+    {
+      "id": "s06",
+      "desc": "corte transversal da pele fina abaixo do olho: camadas, vasinhos roxos aparecendo por baixo da pele fina",
+      "kind": "problem",
+      "start": 12.4,
+      "end": 16.66,
+      "atStart": 0.043,
+      "atEnd": 0.03268,
+      "drop": 0.010319999999999996
+    },
+    {
+      "id": "s07",
+      "desc": "líquido acumulando embaixo do olho, a bolsinha cresce e a sombra escurece",
+      "kind": "problem",
+      "start": 16.66,
+      "end": 18.62,
+      "atStart": 0.03268,
+      "atEnd": 0.029436363636363636,
+      "drop": 0.003243636363636365
+    },
+    {
+      "id": "s08",
+      "desc": "camada grossa de corretivo por cima, rachando nas linhas finas e marcando",
+      "kind": "wrong",
+      "start": 18.62,
+      "end": 20.74,
+      "atStart": 0.029436363636363636,
+      "atEnd": 0.027509090909090914,
+      "drop": 0.001927272727272722
+    },
+    {
+      "id": "s09",
+      "desc": "macro das rachaduras do corretivo, tom vermelho, X vermelho",
+      "kind": "wrong",
+      "start": 20.74,
+      "end": 23.16,
+      "atStart": 0.027509090909090914,
+      "atEnd": 0.02530909090909091,
+      "drop": 0.002200000000000004
+    },
+    {
+      "id": "s10",
+      "desc": "roll-on 3D de massinha com ponta de metal entra em cena girando",
+      "kind": "mechanism",
+      "start": 23.16,
+      "end": 25.56,
+      "atStart": 0.02530909090909091,
+      "atEnd": 0.02312727272727273,
+      "drop": 0.0021818181818181806
+    },
+    {
+      "id": "s11",
+      "desc": "corte transversal: a ponta de metal gelada desliza sobre a pele, partículas de frescor azuis, vasinhos/bolsinha diminuindo",
+      "kind": "mechanism",
+      "start": 25.56,
+      "end": 28.12,
+      "atStart": 0.02312727272727273,
+      "atEnd": 0.0208,
+      "drop": 0.00232727272727273
+    },
+    {
+      "id": "s12",
+      "desc": "resultado satisfatório: a bolsinha desincha, a sombra roxa clareia, brilho",
+      "kind": "satisfying",
+      "start": 28.12,
+      "end": 29.62,
+      "atStart": 0.0208,
+      "atEnd": 0.019311111111111112,
+      "drop": 0.0014888888888888868
+    },
+    {
+      "id": "s13",
+      "desc": "creme saindo do tubo 3D e sendo espalhado; gotas de hidratação preenchendo as linhas finas em corte",
+      "kind": "mechanism",
+      "start": 29.62,
+      "end": 34.04,
+      "atStart": 0.019311111111111112,
+      "atEnd": 0.0144,
+      "drop": 0.004911111111111113
+    },
+    {
+      "id": "s14",
+      "desc": "mito: pote de corretivo gigante empilhando camadas com '?'",
+      "kind": "myth",
+      "start": 34.04,
+      "end": 35.92,
+      "atStart": 0.0144,
+      "atEnd": 0.01231111111111111,
+      "drop": 0.00208888888888889
+    },
+    {
+      "id": "s15",
+      "desc": "'NÃO!' com X no corretivo; relógio mostrando que só dura algumas horas e a sombra volta",
+      "kind": "myth",
+      "start": 35.92,
+      "end": 38.32,
+      "atStart": 0.01231111111111111,
+      "atEnd": 0.009753846153846155,
+      "drop": 0.002557264957264955
+    },
+    {
+      "id": "s16",
+      "desc": "jeito errado: personagem esfregando o olho com força, pele ficando vermelha e irritada",
+      "kind": "wrong",
+      "start": 38.32,
+      "end": 42.04,
+      "atStart": 0.009753846153846155,
+      "atEnd": 0.006892307692307693,
+      "drop": 0.0028615384615384614
+    },
+    {
+      "id": "s17",
+      "desc": "dica: dedo anelar deslizando leve do canto interno para fora, setas suaves",
+      "kind": "tip",
+      "start": 42.04,
+      "end": 45.28,
+      "atStart": 0.006892307692307693,
+      "atEnd": 0.004399999999999999,
+      "drop": 0.002492307692307694
+    },
+    {
+      "id": "s18",
+      "desc": "rotina: creme + roll-on antes da maquiagem, pincel ao lado",
+      "kind": "tip",
+      "start": 45.28,
+      "end": 46.46,
+      "atStart": 0.004399999999999999,
+      "atEnd": 0.0034923076923076913,
+      "drop": 0.0009076923076923081
+    },
+    {
+      "id": "s19",
+      "desc": "PRODUTO REAL: recorte da foto do kit (roll-on Adeus Olheiras + tubo Olhos de Gueixa) entra no cenário 3D",
+      "kind": "product",
+      "start": 46.46,
+      "end": 48.84,
+      "atStart": 0.0034923076923076913,
+      "atEnd": 0.0016615384615384589,
+      "drop": 0.0018307692307692324
+    },
+    {
+      "id": "s20",
+      "desc": "produto real continua; destaque no tubo e no roll-on, personagem resolvida ao lado",
+      "kind": "product",
+      "start": 48.84,
+      "end": 51.54,
+      "atStart": 0.0016615384615384589,
+      "atEnd": 0.0,
+      "drop": 0.0016615384615384589
+    },
+    {
+      "id": "s21",
+      "desc": "personagem resolvida, olheira suave, sorrindo no espelho; pergunta para comentar",
+      "kind": "cta",
+      "start": 51.54,
+      "end": 53.56,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s22",
+      "desc": "seta animada para o carrinho no canto inferior esquerdo + pílula KIT OLHEIRAS AQUI + pergunta",
+      "kind": "cta",
+      "start": 53.56,
+      "end": 57.49,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

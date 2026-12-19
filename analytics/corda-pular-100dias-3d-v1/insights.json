@@ -1,0 +1,107 @@
+{
+  "slug": "corda-pular-100dias-3d-v1",
+  "caption": "O que acontece se você pular corda por 100 dias? 🔥 #tiktokshopbrasil #pularcorda",
+  "views": 184,
+  "avgWatch": 6.32,
+  "fullWatch": 0.02,
+  "publishedAt": "2026-12-18T11:44:00-03:00",
+  "postId": "7720654819974745396",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720654819974745396",
+  "matchConfidence": 0.9,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 22.1,
+  "firstScene": "s01 0–2,4 s: primeiro frame/primeiro segundo = close do atleta pulando corda na sala com anéis dourados de energia (objeto que a pessoa conhece), gancho falado da referência 'O que acontece se você pular corda por cem dias?' com 'você' nas primeiras palavras; sem 'como funciona'. A ferida emocional aparece logo em seguida no Dia 1 (cansaço, tropeço, desistência).",
+  "hasTimeline": false,
+  "duration": 57.0,
+  "at1": 0.62,
+  "at2": 0.39,
+  "at3": 0.28,
+  "dropAt1": 0.38,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.39,
+      "drop": 0.61,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.28,
+      "atEnd": 0.17,
+      "drop": 0.11000000000000001,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 45.714000000000006,
+      "end": 48.714000000000006,
+      "atStart": 0.041169090909090905,
+      "atEnd": 0.03142999999999997,
+      "drop": 0.009739090909090933,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.0,
+      "end": 57.0,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.38,
+      "perSecond": 0.38,
+      "fromPct": 1.0,
+      "toPct": 0.62,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.22999999999999998,
+      "perSecond": 0.22999999999999998,
+      "fromPct": 0.62,
+      "toPct": 0.39,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.10999999999999999,
+      "perSecond": 0.10999999999999999,
+      "fromPct": 0.39,
+      "toPct": 0.28,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

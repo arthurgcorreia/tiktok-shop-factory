@@ -1,9 +1,9 @@
 {
   "slug": "papa-bolinhas-3d-v2",
   "caption": "Agora eu sei por que a blusa faz bolinha 🤯",
-  "views": 276,
-  "avgWatch": 9.38,
-  "fullWatch": 0.015,
+  "views": 291,
+  "avgWatch": 9.1,
+  "fullWatch": 0.013999999999999999,
   "publishedAt": "2026-12-14T09:20:00-03:00",
   "postId": "7719133484073127188",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7719133484073127188",
@@ -11,13 +11,13 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 96.33,
+  "ageHours": 120.5,
   "firstScene": "s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
   "hasTimeline": true,
   "duration": 54.7,
   "at1": 0.72,
-  "at2": 0.55,
-  "at3": 0.46,
+  "at2": 0.54,
+  "at3": 0.45,
   "dropAt1": 0.28,
   "moments": [
     {
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.55,
-      "drop": 0.44999999999999996,
+      "atEnd": 0.54,
+      "drop": 0.45999999999999996,
       "sceneId": "s01",
       "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.46,
+      "atStart": 0.45,
       "atEnd": 0.28,
-      "drop": 0.18,
+      "drop": 0.16999999999999998,
       "sceneId": "s02",
       "sceneDesc": "blusa 3D cheia de bolinhas"
     },
@@ -48,8 +48,8 @@
       "start": 39.8763,
       "end": 42.8763,
       "atStart": 0.05415799999999999,
-      "atEnd": 0.031236999999999994,
-      "drop": 0.022920999999999997,
+      "atEnd": 0.02247399999999999,
+      "drop": 0.031684000000000004,
       "sceneId": "s15",
       "sceneDesc": "PRODUTO REAL (recorte) entra aos 73%"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 48.4,
       "end": 54.7,
-      "atStart": 0.01,
+      "atStart": 0.011000000000000001,
       "atEnd": 0.01,
-      "drop": 0.0,
+      "drop": 0.0010000000000000009,
       "sceneId": "s18",
       "sceneDesc": "CTA: produto real + seta + PAPA BOLINHAS AQUI + pergunta"
     }
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.16999999999999993,
-      "perSecond": 0.16999999999999993,
+      "drop": 0.17999999999999994,
+      "perSecond": 0.17999999999999994,
       "fromPct": 0.72,
-      "toPct": 0.55,
+      "toPct": 0.54,
       "sceneId": "s01",
       "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
       "moment": "hook",
@@ -95,8 +95,8 @@
       "toS": 3.0,
       "drop": 0.09000000000000002,
       "perSecond": 0.09000000000000002,
-      "fromPct": 0.55,
-      "toPct": 0.46,
+      "fromPct": 0.54,
+      "toPct": 0.45,
       "sceneId": "s01",
       "sceneDesc": "gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.15,
       "atStart": 1.0,
-      "atEnd": 0.5365000000000001,
-      "drop": 0.4634999999999999
+      "atEnd": 0.5265000000000001,
+      "drop": 0.4734999999999999
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": null,
       "start": 2.15,
       "end": 4.15,
-      "atStart": 0.5365000000000001,
-      "atEnd": 0.36649999999999994,
-      "drop": 0.17000000000000015
+      "atStart": 0.5265000000000001,
+      "atEnd": 0.3495,
+      "drop": 0.1770000000000001
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": null,
       "start": 4.15,
       "end": 6.55,
-      "atStart": 0.36649999999999994,
+      "atStart": 0.3495,
       "atEnd": 0.2635,
-      "drop": 0.10299999999999992
+      "drop": 0.08599999999999997
     },
     {
       "id": "s04",
@@ -141,8 +141,8 @@
       "start": 6.55,
       "end": 9.45,
       "atStart": 0.2635,
-      "atEnd": 0.2255,
-      "drop": 0.038000000000000006
+      "atEnd": 0.21550000000000002,
+      "drop": 0.04799999999999999
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": null,
       "start": 9.45,
       "end": 12.4,
-      "atStart": 0.2255,
-      "atEnd": 0.203,
-      "drop": 0.022499999999999992
+      "atStart": 0.21550000000000002,
+      "atEnd": 0.193,
+      "drop": 0.02250000000000002
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": null,
       "start": 12.4,
       "end": 15.5,
-      "atStart": 0.203,
-      "atEnd": 0.17750000000000002,
-      "drop": 0.025499999999999995
+      "atStart": 0.193,
+      "atEnd": 0.175,
+      "drop": 0.018000000000000016
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": null,
       "start": 15.5,
       "end": 20.65,
-      "atStart": 0.17750000000000002,
-      "atEnd": 0.15675,
-      "drop": 0.02075000000000002
+      "atStart": 0.175,
+      "atEnd": 0.15116666666666667,
+      "drop": 0.023833333333333317
     },
     {
       "id": "s09",
@@ -180,9 +180,9 @@
       "kind": null,
       "start": 20.65,
       "end": 23.6,
-      "atStart": 0.15675,
-      "atEnd": 0.134,
-      "drop": 0.022749999999999992
+      "atStart": 0.15116666666666667,
+      "atEnd": 0.127,
+      "drop": 0.02416666666666667
     },
     {
       "id": "s10",
@@ -190,9 +190,9 @@
       "kind": null,
       "start": 23.6,
       "end": 28.1,
-      "atStart": 0.134,
+      "atStart": 0.127,
       "atEnd": 0.0945,
-      "drop": 0.03950000000000001
+      "drop": 0.0325
     },
     {
       "id": "s11",
@@ -201,8 +201,8 @@
       "start": 28.1,
       "end": 31.05,
       "atStart": 0.0945,
-      "atEnd": 0.0785,
-      "drop": 0.016
+      "atEnd": 0.07825,
+      "drop": 0.01625
     },
     {
       "id": "s12",
@@ -210,9 +210,9 @@
       "kind": null,
       "start": 31.05,
       "end": 34.25,
-      "atStart": 0.0785,
-      "atEnd": 0.07392857142857143,
-      "drop": 0.0045714285714285735
+      "atStart": 0.07825,
+      "atEnd": 0.07291666666666667,
+      "drop": 0.005333333333333329
     },
     {
       "id": "s13",
@@ -220,9 +220,9 @@
       "kind": null,
       "start": 34.25,
       "end": 37.5,
-      "atStart": 0.07392857142857143,
-      "atEnd": 0.0675,
-      "drop": 0.006428571428571422
+      "atStart": 0.07291666666666667,
+      "atEnd": 0.065,
+      "drop": 0.007916666666666669
     },
     {
       "id": "s14",
@@ -230,9 +230,9 @@
       "kind": null,
       "start": 37.5,
       "end": 39.85,
-      "atStart": 0.0675,
+      "atStart": 0.065,
       "atEnd": 0.054333333333333324,
-      "drop": 0.01316666666666668
+      "drop": 0.010666666666666678
     },
     {
       "id": "s15",
@@ -241,8 +241,8 @@
       "start": 39.85,
       "end": 42.9,
       "atStart": 0.054333333333333324,
-      "atEnd": 0.031000000000000014,
-      "drop": 0.02333333333333331
+      "atEnd": 0.022000000000000026,
+      "drop": 0.0323333333333333
     },
     {
       "id": "s16",
@@ -250,9 +250,9 @@
       "kind": null,
       "start": 42.9,
       "end": 45.85,
-      "atStart": 0.031000000000000014,
-      "atEnd": 0.015374999999999996,
-      "drop": 0.015625000000000017
+      "atStart": 0.022000000000000026,
+      "atEnd": 0.015249999999999996,
+      "drop": 0.00675000000000003
     },
     {
       "id": "s17",
@@ -260,9 +260,9 @@
       "kind": null,
       "start": 45.85,
       "end": 48.4,
-      "atStart": 0.015374999999999996,
-      "atEnd": 0.01,
-      "drop": 0.005374999999999996
+      "atStart": 0.015249999999999996,
+      "atEnd": 0.011000000000000001,
+      "drop": 0.004249999999999995
     },
     {
       "id": "s18",
@@ -270,9 +270,9 @@
       "kind": null,
       "start": 48.4,
       "end": 54.7,
-      "atStart": 0.01,
+      "atStart": 0.011000000000000001,
       "atEnd": 0.01,
-      "drop": 0.0
+      "drop": 0.0010000000000000009
     }
   ]
 }

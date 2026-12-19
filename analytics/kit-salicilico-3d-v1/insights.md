@@ -5,7 +5,7 @@
 - Post: `7719437788504116501`
 - Legenda que foi ao ar: O que a máscara preta não tira do seu poro 👀
 - Publicado em: 2026-12-15T07:30:00-03:00
-- Views: 235 · tempo médio: 2,7 s · viram até o fim: 0,0%
+- Views: 251 · tempo médio: 2,6 s · viram até o fim: 0,0%
 - No segundo 1 ainda estão 51% (saíram 49%). No segundo 2: 30%. No segundo 3: 17%.
 - Snapshot: `48h`
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
