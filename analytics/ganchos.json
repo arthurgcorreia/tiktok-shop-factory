@@ -436,6 +436,28 @@
         "A vida inteira do seu cachorro cabe em 12 Réveillons"
       ],
       "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "kit-shakan-bodysplash-3d-v1",
+      "format": "3d",
+      "spokenHook": "Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!",
+      "captionHook": "Você esfrega com força achando que vai durar mais... e na hora H não aguenta 5 minutos 👀",
+      "doubleMeaningTerms": [
+        "esfrega com força",
+        "durar mais",
+        "na hora H",
+        "não aguenta nem cinco minutos",
+        "encosta no seu cangote",
+        "subir a temperatura",
+        "quando a noite esquenta"
+      ],
+      "source": "deliveries/kit-shakan-bodysplash-3d-v1/deliverable.json",
+      "notes": "Produção 3D original noturna com duplo sentido adulto leve sobre fixação de perfume nos pontos quentes.",
+      "usedHookPhrases": [
+        "Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!",
+        "Você esfrega com força achando que vai durar mais... e na hora H não aguenta 5 minutos 👀"
+      ],
+      "doubleMeaningIdentified": true
     }
   ]
 }

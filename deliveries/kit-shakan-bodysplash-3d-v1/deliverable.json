@@ -1,0 +1,126 @@
+{
+  "slug": "kit-shakan-bodysplash-3d-v1",
+  "createdAt": "2026-12-20",
+  "format": "3d-explainer",
+  "productName": "Kit Shakan 3 Body Splash Masculino 60ml (Kayrox, Madeira e Intenso)",
+  "caption": "Você esfrega com força achando que vai durar mais... e na hora H não aguenta 5 minutos 👀 #perfume #autocuidado #tiktokshopbrasil #bodysplash #perfumemasculino",
+  "cartCta": "KIT BODY SPLASH AQUI",
+  "spokenCta": "toca em kit body splash aqui embaixo",
+  "commentQuestion": "Você também esfregava o pulso ou já sabia dessa?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.739,
+  "coverNotes": "Capa dedicada 1080x1920 construída em composição própria fora do vídeo (qa/cover/cover_dedicated.jpg): título curto de curiosidade em Baloo 2 ExtraBold com contorno escuro 'NÃO DURA 5 MIN? / A CULPA É DO PULSO' posicionado no terço superior dentro das zonas seguras 3:4 e 9:16 sem cobrir rostos; personagem adulto Bruno (com barba curta e anel térmico laranja no pescoço) em destaque à esquerda sobre fundo estúdio azul-marinho limpo; recorte real em alta definição dos 3 frascos do Kit Shakan Body Splash 60ml (Intenso, Kayrox e Madeira) à direita sem pedestais brancos estourados nem elementos soltos.",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4 ([amused], [impressed]), silêncios aparados + atempo 1.239 + loudnorm -16 LUFS (vo.wav 54,51s, voOffset 0,15s)"
+  },
+  "prerenderChecks": {
+    "format3dBlender": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "hookRealPain2s": true,
+    "beforeAfterInUse": true,
+    "friendStoryVoice": true,
+    "format3dExplainer": true
+  },
+  "prerenderNotes": {
+    "format3dBlender": "16 shots 3D em Blender 4.5.17 Cycles (renderizados no RunPod GPU, 720x1280, 30 fps, 1.644 frames / 54,80 s) no estilo clay explainer.",
+    "hookHowItWorks2s": "Gancho imediato de duplo sentido adulto nos primeiros 2 s com Bruno adulto esfregando os pulsos e cronômetro de 5 minutos: 'Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!'",
+    "crossSectionMechanism": "Cortes transversais da pele em 3D (s07, s08, s11, s12) mostrando epiderme, derme, hipoderme com células adiposas, folículos, artéria vermelha, veia azul, glóbulos circulando, anéis de calor e moléculas aromáticas compostas quebrando por atrito vs. liberando em ondas contínuas nos pontos quentes.",
+    "satisfyingResult": "Aplicação nos pontos quentes (pescoço, atrás da orelha e punho) sem esfregar, com Clara adulto se aproximando e ficando no pescoço de Bruno.",
+    "mythBusting": "Derruba o mito de esfregar um pulso no outro após borrifar perfume e de jogar perfume na camiseta seca.",
+    "wrongWayCompared": "Compara o jeito errado (esfregar os pulsos quebrando moléculas pelo atrito + camiseta fria que não projeta) contra o jeito certo (duas borrifadas nos pontos quentes sem esfregar).",
+    "realProductCutoutLate": "Foto real recortada de alta qualidade dos 3 frascos do Kit Shakan Body Splash 60ml entra aos 40,5 s (73,9% do vídeo) sobre pedestal escuro acetinado de estúdio com friso dourado.",
+    "socialProof": "Sem prova social inventada; socialProofUnavailable=true.",
+    "commentQuestion": "Pergunta final falada: 'E comenta: você também esfregava o pulso?'",
+    "visualChangeEvery3s": "16 shots distintos em 54,8 s (média 3,4 s por shot, com eventos internos de câmera, partículas e legendas de 1-2 palavras).",
+    "noAiImageVideo": "100% 3D Blender Cycles em Python + recorte fotográfico real do produto; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "SFX denso (90 cues, 0 dropped, 0 errors); audio-qa.py 0 falhas no master (I=-14.4 LUFS, TP=-2.0 dBTP) e no web (I=-14.5 LUFS, TP=-1.4 dBTP).",
+    "cartCtaFormat": "Seta laranja curva animada apontando para o carrinho inferior esquerdo + fala 'Toca em Kit Body Splash Aqui embaixo'.",
+    "maxFiveHashtags": "5 hashtags verificadas com tools/check-hashtags.py: #perfume (17,4M), #autocuidado (4,08M), #tiktokshopbrasil (3,12M), #bodysplash (1,24M), #perfumemasculino (340k).",
+    "coverDeliverable": "Capa dedicada 1080x1920 construída em composição própria (qa/cover/cover_dedicated.jpg), validada em zonas seguras 3:4 e 9:16 e sem texto sobre rostos.",
+    "relatableCharacter": "Personagens claramente adultos (Bruno com barba curta e polo; Clara com vestido bordô, colar e brincos dourados) vivendo a situação do encontro.",
+    "hookRealPain2s": "Nos primeiros 2 segundos, o personagem adulto Bruno já entra em cena esfregando os pulsos com o cronômetro de 5 minutos marcando o problema real de o perfume evaporar rápido demais, corrigindo a entrada do personagem logo no primeiro quadro.",
+    "beforeAfterInUse": "Mostra claramente o antes (esfregando os pulsos e borrifando na camiseta fria, com o aroma morrendo) e o depois (duas borrifadas nos pontos quentes sem esfregar, com Clara adulto se aproximando do pescoço de Bruno).",
+    "friendStoryVoice": "Tom conversacional de amigo contando o erro comum com humor adulto leve ('Tô falando do seu perfume, calma!'), narrado pela voz Will (eleven_v4)."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma! Ela encosta no seu cangote esperando subir a temperatura... e o cheiro já evaporou faz tempo. O erro tá nesse vício de borrifar no pulso e esfregar um no outro. Olha o corte da pele: o atrito esquenta tudo na hora e quebra as moléculas mais leves da fragrância. O cheiro explode nos primeiros segundos e morre antes mesmo do clima esquentar. E jogar na camiseta seca? Pior ainda! Tecido frio não projeta aroma nenhum. O segredo tá nos pontos quentes: pescoço, atrás da orelha e punho. Ali os vasos sanguíneos passam pertinho da superfície. A cada batida do coração, o calor natural libera as moléculas em ondas contínuas, sem enjoar. E esse Kit Shakan já traz os três Body Splash de sessenta ml: Kayrox fresco pro dia, Madeira amadeirado pra tarde e o Intenso pra quando a noite esquenta. Duas borrifadas nos pontos quentes, sem esfregar... e ela não sai mais do seu pescoço! Quer testar? Toca em Kit Body Splash Aqui embaixo. E comenta: você também esfregava o pulso?",
+  "research": {
+    "whyProduct": "Produção 3D original noturna autônoma para produto inédito em 3D (só existia versão 2D), com recorte fotográfico real limpo dos 3 frascos (Kayrox, Madeira e Intenso) e alto potencial de gancho de duplo sentido adulto sobre fixação de perfume.",
+    "priceRange": null,
+    "soldCount": null,
+    "sources": "Produção original 3D @farodeprodutos"
+  },
+  "audio": {
+    "master": {
+      "passed": true,
+      "I": -14.4,
+      "TP": -2.0,
+      "report": "audio/qa_master/report.json"
+    },
+    "web": {
+      "passed": true,
+      "I": -14.5,
+      "TP": -1.4,
+      "report": "audio/qa_web/report.json"
+    }
+  },
+  "hashtags": [
+    {
+      "tag": "#perfume",
+      "posts": "17.4M"
+    },
+    {
+      "tag": "#autocuidado",
+      "posts": "4.08M"
+    },
+    {
+      "tag": "#tiktokshopbrasil",
+      "posts": "3.12M"
+    },
+    {
+      "tag": "#bodysplash",
+      "posts": "1.24M"
+    },
+    {
+      "tag": "#perfumemasculino",
+      "posts": "340k"
+    }
+  ],
+  "audioQaReport": "audio/qa_master/report.json",
+  "hashtagCounts": {
+    "#perfume": 17400000,
+    "#autocuidado": 4080000,
+    "#tiktokshopbrasil": 3120000,
+    "#bodysplash": 1240000,
+    "#perfumemasculino": 340000
+  }
+}
