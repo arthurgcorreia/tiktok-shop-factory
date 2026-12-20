@@ -64,7 +64,11 @@ def overlay(im, t):
         if t0 <= t < t1: O.draw_icon(im, e, t - t0, pos[0], pos[1], **kw)
     for (t0, t1, txt, st, em, pos) in PILLS:
         if t0 <= t < t1: O.draw_pill(im, txt, st, em, t - t0, pos[0], pos[1], t_out=t1 - t)
-    if t >= ARROW_T0: O.draw_arrow(im, t - ARROW_T0)
+    if t >= ARROW_T0:
+        _ak = {}
+        if OV.get("arrowStart"): _ak["start"] = tuple(OV["arrowStart"])
+        if OV.get("arrowEnd"): _ak["end"] = tuple(OV["arrowEnd"])
+        O.draw_arrow(im, t - ARROW_T0, **_ak)
     for (t0, t1, txt, _) in caps:
         if t0 <= t < t1: O.draw_caption(im, txt, t - t0); break
     return im

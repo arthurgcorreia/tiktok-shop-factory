@@ -61,7 +61,7 @@
     "commentQuestion": "Pergunta final falada: 'E comenta: você também esfregava o pulso?'",
     "visualChangeEvery3s": "16 shots distintos em 54,8 s (média 3,4 s por shot, com eventos internos de câmera, partículas e legendas de 1-2 palavras).",
     "noAiImageVideo": "100% 3D Blender Cycles em Python + recorte fotográfico real do produto; zero imagem ou vídeo gerado por IA.",
-    "sfxLayerStandard": "SFX denso (90 cues, 0 dropped, 0 errors); audio-qa.py 0 falhas no master (I=-14.4 LUFS, TP=-2.0 dBTP) e no web (I=-14.5 LUFS, TP=-1.4 dBTP).",
+    "sfxLayerStandard": "SFX denso (79 cues, 0 dropped, 0 errors); audio-qa.py 0 falhas no master (I=-14.8 LUFS, TP=-2.0 dBTP) e no web (I=-14.9 LUFS, TP=-2.0 dBTP).",
     "cartCtaFormat": "Seta laranja curva animada apontando para o carrinho inferior esquerdo + fala 'Toca em Kit Body Splash Aqui embaixo'.",
     "maxFiveHashtags": "5 hashtags verificadas com tools/check-hashtags.py: #perfume (17,4M), #autocuidado (4,08M), #tiktokshopbrasil (3,12M), #bodysplash (1,24M), #perfumemasculino (340k).",
     "coverDeliverable": "Capa dedicada 1080x1920 construída em composição própria (qa/cover/cover_dedicated.jpg), validada em zonas seguras 3:4 e 9:16 e sem texto sobre rostos.",
@@ -82,14 +82,14 @@
   "audio": {
     "master": {
       "passed": true,
-      "I": -14.4,
+      "I": -14.8,
       "TP": -2.0,
       "report": "audio/qa_master/report.json"
     },
     "web": {
       "passed": true,
-      "I": -14.5,
-      "TP": -1.4,
+      "I": -14.9,
+      "TP": -2.0,
       "report": "audio/qa_web/report.json"
     }
   },
