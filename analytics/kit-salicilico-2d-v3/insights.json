@@ -1,0 +1,107 @@
+{
+  "slug": "kit-salicilico-2d-v3",
+  "caption": "Seus poros não abrem nem fecham... olha o que realmente esvazia o cravo 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #limpezadepele",
+  "views": 189,
+  "avgWatch": 5.03,
+  "fullWatch": 0.006,
+  "publishedAt": "2026-12-19T15:30:00-03:00",
+  "postId": "7721068374255488277",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721068374255488277",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 18.2,
+  "firstScene": "Abre no close macro tátil do nariz com poros animados, cubo de gelo quicando e o gancho paradoxo fiel à referência ZSGbYrRyB ('Os poros do seu nariz não abrem nem fecham, eles não têm músculo'), sem frase fixa.",
+  "hasTimeline": false,
+  "duration": 58.0,
+  "at1": 0.61,
+  "at2": 0.33,
+  "at3": 0.26,
+  "dropAt1": 0.39,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.33,
+      "drop": 0.6699999999999999,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.26,
+      "atEnd": 0.16,
+      "drop": 0.1,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 38.512,
+      "end": 41.512,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 52.0,
+      "end": 58.0,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.39,
+      "perSecond": 0.39,
+      "fromPct": 1.0,
+      "toPct": 0.61,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.27999999999999997,
+      "perSecond": 0.27999999999999997,
+      "fromPct": 0.61,
+      "toPct": 0.33,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.07,
+      "perSecond": 0.07,
+      "fromPct": 0.33,
+      "toPct": 0.26,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

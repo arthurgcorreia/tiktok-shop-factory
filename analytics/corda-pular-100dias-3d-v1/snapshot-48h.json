@@ -2,13 +2,13 @@
   "slot": "48h",
   "available": true,
   "early": true,
-  "ageHours": 22.1,
-  "fetchedAt": "2026-12-19T12:50:00+00:00",
-  "source": "studio-curves-2026-12-19.json",
+  "ageHours": 45.97,
+  "fetchedAt": "2026-12-20T12:42:09+00:00",
+  "source": "studio-curves-2026-12-20.json",
   "publishedAt": "2026-12-18T11:44:00-03:00",
-  "videoViews": 184,
-  "averageTimeWatched": 6.32,
-  "fullVideoWatchedRate": 0.02,
+  "videoViews": 769,
+  "averageTimeWatched": 5.18,
+  "fullVideoWatchedRate": 0.012,
   "durationS": 57.0,
   "impressionSources": [],
   "engagementLikes": [],
@@ -19,83 +19,79 @@
     },
     {
       "second": 1.0,
-      "percentage": 0.62
+      "percentage": 0.58
     },
     {
       "second": 2.0,
-      "percentage": 0.39
+      "percentage": 0.34
     },
     {
       "second": 3.0,
-      "percentage": 0.28
-    },
-    {
-      "second": 4.0,
       "percentage": 0.24
     },
     {
+      "second": 4.0,
+      "percentage": 0.19
+    },
+    {
       "second": 5.0,
-      "percentage": 0.18
+      "percentage": 0.16
     },
     {
       "second": 6.0,
-      "percentage": 0.17
-    },
-    {
-      "second": 7.0,
-      "percentage": 0.15
-    },
-    {
-      "second": 8.0,
       "percentage": 0.14
     },
     {
-      "second": 9.0,
-      "percentage": 0.13
-    },
-    {
-      "second": 10.0,
+      "second": 7.0,
       "percentage": 0.12
     },
     {
-      "second": 12.0,
+      "second": 8.0,
       "percentage": 0.11
     },
     {
-      "second": 13.0,
+      "second": 9.0,
       "percentage": 0.1
     },
     {
-      "second": 18.0,
+      "second": 11.0,
       "percentage": 0.09
     },
     {
-      "second": 20.0,
+      "second": 12.0,
       "percentage": 0.08
     },
     {
-      "second": 27.0,
+      "second": 16.0,
       "percentage": 0.07
     },
     {
-      "second": 30.0,
+      "second": 20.0,
       "percentage": 0.06
     },
     {
-      "second": 36.0,
+      "second": 25.0,
       "percentage": 0.05
     },
     {
-      "second": 47.0,
+      "second": 33.0,
       "percentage": 0.04
     },
     {
-      "second": 51.0,
+      "second": 37.0,
+      "percentage": 0.03
+    },
+    {
+      "second": 47.0,
       "percentage": 0.02
     },
     {
+      "second": 54.0,
+      "percentage": 0.01
+    },
+    {
       "second": 57.0,
-      "percentage": 0.02
+      "percentage": 0.01
     }
   ],
   "reason": "curva lida antes de completar 48 h; vale como snapshot de 48 h porque o vídeo ainda não tem 7 dias. O job não apaga esta curva. O snapshot de 7 dias fica para a próxima leitura."

@@ -1,0 +1,107 @@
+{
+  "slug": "protetor-ouvido-caes-3d-v1",
+  "caption": "A vida inteira do seu cachorro cabe em 12 Réveillons 🥺🐾 #cachorro #pets #petlover #reveillon #tiktokshopbrasil",
+  "views": 303,
+  "avgWatch": 2.96,
+  "fullWatch": 0.009000000000000001,
+  "publishedAt": "2026-12-19T16:30:00-03:00",
+  "postId": "7721070927177469205",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721070927177469205",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 17.2,
+  "firstScene": "Gancho em 0-2s com close 3D curioso do cachorro e ondas sonoras dos fogos + título limpo no primeiro frame.",
+  "hasTimeline": false,
+  "duration": 47.0,
+  "at1": 0.44,
+  "at2": 0.25,
+  "at3": 0.15,
+  "dropAt1": 0.56,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.25,
+      "drop": 0.75,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.15,
+      "atEnd": 0.08,
+      "drop": 0.06999999999999999,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 37.13,
+      "end": 40.13,
+      "atStart": 0.010000000000000002,
+      "atEnd": 0.01,
+      "drop": 1.734723475976807e-18,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 41.0,
+      "end": 47.0,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.56,
+      "perSecond": 0.56,
+      "fromPct": 1.0,
+      "toPct": 0.44,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.19,
+      "perSecond": 0.19,
+      "fromPct": 0.44,
+      "toPct": 0.25,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.1,
+      "perSecond": 0.1,
+      "fromPct": 0.25,
+      "toPct": 0.15,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

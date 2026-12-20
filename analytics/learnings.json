@@ -1,27 +1,28 @@
 {
-  "generatedAt": "2026-12-19T12:50:00+00:00",
-  "videosWithCurve": 20,
+  "generatedAt": "2026-12-20T12:42:09+00:00",
+  "videosWithCurve": 25,
   "rules": [
-    "Cada vídeo já postado perde de 28% a 66% dos espectadores no primeiro segundo.",
-    "Aos 2 s, 16 de 20 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.",
-    "Melhor gancho até aqui: `papa-bolinhas-3d-v2` — 72% ainda assistem em 1 s, 54% em 2 s, média 9,1 s. Legenda que foi ao ar: \"Agora eu sei por que a blusa faz bolinha 🤯\".",
-    "Primeira cena desse vídeo: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'.",
-    "O segundo melhor é `kit-morango-natal-3d-v1` (71% em 1 s). Legenda: \"O presente de Natal que ela usa de verdade 🎁🍓\". ",
-    "Piores ganchos: `corda-pular-2d-v1` (34% em 1 s, média 2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".",
+    "Cada vídeo já postado perde de 23% a 65% dos espectadores no primeiro segundo.",
+    "Aos 2 s, 20 de 25 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.",
+    "Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 77% ainda assistem em 1 s, 55% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".",
+    "Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..",
+    "O segundo melhor é `papa-bolinhas-3d-v2` (72% em 1 s). Legenda: \"Agora eu sei por que a blusa faz bolinha 🤯\". Primeira cena: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'",
+    "Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".",
     "Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..",
     "Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.",
-    "Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"Agora eu sei por que a blusa faz bolinha 🤯\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.",
-    "Observação 3 — segundo 2: `papa-bolinhas-3d-v2` ainda tem 54% aos 2 s; `corda-pular-2d-v1` cai para 19%.",
+    "Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.",
+    "Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 55% aos 2 s; `corda-pular-2d-v1` cai para 20%.",
     "O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.",
     "Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.",
-    "Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+    "Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+    "Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito."
   ],
   "recurring": [
     {
       "id": "hook",
       "label": "gancho (0–2 s)",
-      "videos": 20,
-      "avgDrop": 0.42000000000000004,
+      "videos": 25,
+      "avgDrop": 0.41200000000000003,
       "needles": [
         "gancho",
         "primeiro frame",
@@ -31,8 +32,8 @@
     {
       "id": "character",
       "label": "entrada do personagem",
-      "videos": 4,
-      "avgDrop": 0.12,
+      "videos": 5,
+      "avgDrop": 0.13,
       "needles": [
         "personagem",
         "boneco"
@@ -47,6 +48,9 @@
     "desodorante-cristal-2d-v3",
     "ent_papa_bolinhas_v1",
     "fronha-cetim-3d-v1",
-    "projetor-hy320-3d-v2"
+    "kit-salicilico-cravos-2d-v1",
+    "kit-shakan-bodysplash-3d-v1",
+    "projetor-hy320-3d-v2",
+    "sabonete-intimo-2d-v1"
   ]
 }

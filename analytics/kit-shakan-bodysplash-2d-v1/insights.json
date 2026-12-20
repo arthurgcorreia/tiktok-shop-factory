@@ -1,0 +1,107 @@
+{
+  "slug": "kit-shakan-bodysplash-2d-v1",
+  "caption": "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso",
+  "views": 654,
+  "avgWatch": 8.11,
+  "fullWatch": 0.015,
+  "publishedAt": "2026-12-19T14:30:00-03:00",
+  "postId": "7721058182059035925",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721058182059035925",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 19.2,
+  "firstScene": "Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'.",
+  "hasTimeline": false,
+  "duration": 57.0,
+  "at1": 0.77,
+  "at2": 0.55,
+  "at3": 0.45,
+  "dropAt1": 0.22999999999999998,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.55,
+      "drop": 0.44999999999999996,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.45,
+      "atEnd": 0.29,
+      "drop": 0.16000000000000003,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 43.092,
+      "end": 46.092,
+      "atStart": 0.041734545454545455,
+      "atEnd": 0.03636,
+      "drop": 0.005374545454545451,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.0,
+      "end": 57.0,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.22999999999999998,
+      "perSecond": 0.22999999999999998,
+      "fromPct": 1.0,
+      "toPct": 0.77,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.21999999999999997,
+      "perSecond": 0.21999999999999997,
+      "fromPct": 0.77,
+      "toPct": 0.55,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.10000000000000003,
+      "perSecond": 0.10000000000000003,
+      "fromPct": 0.55,
+      "toPct": 0.45,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

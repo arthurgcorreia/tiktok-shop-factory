@@ -5,7 +5,7 @@
 - Post: `7719438885851303189`
 - Legenda que foi ao ar: Cinema em casa nesse Natal por menos do que você imagina 🎄🎬
 - Publicado em: 2026-12-15T10:00:00-03:00
-- Views: 192 · tempo médio: 2,5 s · viram até o fim: 1,0%
+- Views: 193 · tempo médio: 2,5 s · viram até o fim: 1,0%
 - No segundo 1 ainda estão 36% (saíram 64%). No segundo 2: 19%. No segundo 3: 12%.
 - Snapshot: `48h`
 - Primeira cena: s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding

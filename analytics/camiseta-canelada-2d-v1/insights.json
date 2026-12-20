@@ -1,0 +1,278 @@
+{
+  "slug": "camiseta-canelada-2d-v1",
+  "caption": "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta? 👀 #tiktokshopbrasil #modamasculina #estilomasculino #camiseta #estilo",
+  "views": 23,
+  "avgWatch": 6.5,
+  "fullWatch": 0.044000000000000004,
+  "publishedAt": "2026-12-20T06:14:00-03:00",
+  "postId": "7721312199565643029",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721312199565643029",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 3.47,
+  "firstScene": "s01: gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
+  "hasTimeline": true,
+  "duration": 54.97,
+  "at1": 0.7,
+  "at2": 0.39,
+  "at3": 0.305,
+  "dropAt1": 0.30000000000000004,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.39,
+      "drop": 0.61,
+      "sceneId": "s01",
+      "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 0.0,
+      "end": 4.38,
+      "atStart": 1.0,
+      "atEnd": 0.21050000000000002,
+      "drop": 0.7895,
+      "sceneId": "s01",
+      "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 40.567859999999996,
+      "end": 43.567859999999996,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0,
+      "sceneId": "s15",
+      "sceneDesc": "reveal do recorte real em alta resolução da Camiseta Americana Canelada com selo RIBANA FIRME"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 4.38,
+      "end": 7.14,
+      "atStart": 0.21050000000000002,
+      "atEnd": 0.1548,
+      "drop": 0.05570000000000003,
+      "sceneId": "s02",
+      "sceneDesc": "camiseta larga caindo no ombro feito lençol com setas de queda"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.30999999999999994,
+      "perSecond": 0.30999999999999994,
+      "fromPct": 0.7,
+      "toPct": 0.39,
+      "sceneId": "s01",
+      "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.30000000000000004,
+      "perSecond": 0.30000000000000004,
+      "fromPct": 1.0,
+      "toPct": 0.7,
+      "sceneId": "s01",
+      "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 4.0,
+      "drop": 0.17,
+      "perSecond": 0.085,
+      "fromPct": 0.39,
+      "toPct": 0.22,
+      "sceneId": "s01",
+      "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 4.38,
+      "atStart": 1.0,
+      "atEnd": 0.21050000000000002,
+      "drop": 0.7895
+    },
+    {
+      "id": "s02",
+      "desc": "camiseta larga caindo no ombro feito lençol com setas de queda",
+      "kind": "wrong",
+      "start": 4.38,
+      "end": 7.14,
+      "atStart": 0.21050000000000002,
+      "atEnd": 0.1548,
+      "drop": 0.05570000000000003
+    },
+    {
+      "id": "s03",
+      "desc": "continuação do corte largo destacando ombro caído e peito apagado",
+      "kind": "wrong",
+      "start": 7.14,
+      "end": 9.56,
+      "atStart": 0.1548,
+      "atEnd": 0.12860000000000002,
+      "drop": 0.026199999999999973
+    },
+    {
+      "id": "s04",
+      "desc": "personagem 2D de corpo inteiro com camisa larga cinza, expressão desanimada e barra de presença caindo",
+      "kind": "character",
+      "start": 9.56,
+      "end": 13.62,
+      "atStart": 0.12860000000000002,
+      "atEnd": 0.11845,
+      "drop": 0.01015000000000002
+    },
+    {
+      "id": "s05",
+      "desc": "comparativo geométrico MITO vs REALIDADE mostrando corte reto achatando a silhueta",
+      "kind": "myth",
+      "start": 13.62,
+      "end": 16.44,
+      "atStart": 0.11845,
+      "atEnd": 0.1114,
+      "drop": 0.007050000000000001
+    },
+    {
+      "id": "s06",
+      "desc": "personagem 2D de corpo inteiro confiante de camiseta preta com halter ao lado desmentindo mito de academia",
+      "kind": "myth",
+      "start": 16.44,
+      "end": 19.62,
+      "atStart": 0.1114,
+      "atEnd": 0.10345,
+      "drop": 0.007949999999999999
+    },
+    {
+      "id": "s07",
+      "desc": "tela dividida CORTE RETO (achata) vs RIBANA (alonga) mostrando geometria do tecido",
+      "kind": "wrong",
+      "start": 19.62,
+      "end": 23.04,
+      "atStart": 0.10345,
+      "atEnd": 0.0949,
+      "drop": 0.008550000000000002
+    },
+    {
+      "id": "s08",
+      "desc": "raio-X anatômico da camiseta americana canelada mostrando estrutura de ombro, peito e braço",
+      "kind": "mechanism",
+      "start": 23.04,
+      "end": 25.24,
+      "atStart": 0.0949,
+      "atEnd": 0.08400000000000003,
+      "drop": 0.010899999999999965
+    },
+    {
+      "id": "s09",
+      "desc": "continuação do raio-X destacando ombro firme e listras verticais",
+      "kind": "mechanism",
+      "start": 25.24,
+      "end": 28.18,
+      "atStart": 0.08400000000000003,
+      "atEnd": 0.04000000000000001,
+      "drop": 0.044000000000000025
+    },
+    {
+      "id": "s10",
+      "desc": "continuação do raio-X destacando régua dourada alongando a silhueta",
+      "kind": "mechanism",
+      "start": 28.18,
+      "end": 30.38,
+      "atStart": 0.04000000000000001,
+      "atEnd": 0.04,
+      "drop": 6.938893903907228e-18
+    },
+    {
+      "id": "s11",
+      "desc": "zoom macro na trama da malha ribana com fios de elastano",
+      "kind": "mechanism",
+      "start": 30.38,
+      "end": 32.64,
+      "atStart": 0.04,
+      "atEnd": 0.04000000000000001,
+      "drop": -6.938893903907228e-18
+    },
+    {
+      "id": "s12",
+      "desc": "continuação da trama ribana destacando ajuste firme sem apertar",
+      "kind": "mechanism",
+      "start": 32.64,
+      "end": 35.52,
+      "atStart": 0.04000000000000001,
+      "atEnd": 0.04000000000000001,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "comparação de situações do dia a dia: FACULDADE, ROLÊ e NA FOTO",
+      "kind": "satisfying",
+      "start": 35.52,
+      "end": 37.68,
+      "atStart": 0.04000000000000001,
+      "atEnd": 0.04,
+      "drop": 6.938893903907228e-18
+    },
+    {
+      "id": "s14",
+      "desc": "medidor de presença visual subindo de APAGADO para DESTAQUE",
+      "kind": "satisfying",
+      "start": 37.68,
+      "end": 40.48,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "reveal do recorte real em alta resolução da Camiseta Americana Canelada com selo RIBANA FIRME",
+      "kind": "product",
+      "start": 40.48,
+      "end": 45.96,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s16",
+      "desc": "continuação sem corte destacando as 4 cores clássicas",
+      "kind": "product",
+      "start": 45.96,
+      "end": 48.84,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s17",
+      "desc": "fechamento no pedestal com produto real, botão CANELADA AQUI, seta curva ao carrinho e pergunta PRETA OU BRANCA?",
+      "kind": "cta",
+      "start": 48.84,
+      "end": 54.97,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    }
+  ]
+}

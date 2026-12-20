@@ -1,8 +1,8 @@
 {
   "slug": "extratora-wap-3d-v1",
   "caption": "Eu não fazia ideia do que sai de dentro do sofá 😳",
-  "views": 81,
-  "avgWatch": 5.79,
+  "views": 83,
+  "avgWatch": 5.7,
   "fullWatch": 0.044000000000000004,
   "publishedAt": "2026-12-14T16:11:00-03:00",
   "postId": "7719239356145323284",
@@ -11,13 +11,13 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 113.65,
+  "ageHours": 137.52,
   "firstScene": "s01: gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'",
   "hasTimeline": true,
   "duration": 59.1,
   "at1": 0.68,
   "at2": 0.48,
-  "at3": 0.38,
+  "at3": 0.37,
   "dropAt1": 0.31999999999999995,
   "moments": [
     {
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.38,
+      "atStart": 0.37,
       "atEnd": 0.1,
-      "drop": 0.28,
+      "drop": 0.27,
       "sceneId": "s02",
       "sceneDesc": "sofá 3D manchado, zoom no assento"
     },
@@ -132,8 +132,8 @@
       "toS": 4.0,
       "drop": 0.18,
       "perSecond": 0.18,
-      "fromPct": 0.38,
-      "toPct": 0.2,
+      "fromPct": 0.37,
+      "toPct": 0.19,
       "sceneId": "s02",
       "sceneDesc": "sofá 3D manchado, zoom no assento",
       "moment": "character",
@@ -164,8 +164,8 @@
       "start": 0.0,
       "end": 2.8,
       "atStart": 1.0,
-      "atEnd": 0.4,
-      "drop": 0.6
+      "atEnd": 0.392,
+      "drop": 0.608
     },
     {
       "id": "s02",
@@ -173,8 +173,8 @@
       "kind": null,
       "start": 2.8,
       "end": 4.2,
-      "atStart": 0.4,
-      "atEnd": 0.188,
+      "atStart": 0.392,
+      "atEnd": 0.18,
       "drop": 0.21200000000000002
     },
     {
@@ -183,9 +183,9 @@
       "kind": null,
       "start": 4.2,
       "end": 7.95,
-      "atStart": 0.188,
+      "atStart": 0.18,
       "atEnd": 0.0935,
-      "drop": 0.0945
+      "drop": 0.0865
     },
     {
       "id": "s04",

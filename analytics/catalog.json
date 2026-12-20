@@ -1,6 +1,12 @@
 {
-  "generatedAt": "2026-12-19T12:50:00+00:00",
+  "generatedAt": "2026-12-20T12:42:09+00:00",
   "linked": [
+    {
+      "slug": "camiseta-canelada-2d-v1",
+      "tiktokPostId": "7721312199565643029",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
     {
       "slug": "corda-pular-100dias-3d-v1",
       "tiktokPostId": "7720654819974745396",
@@ -56,6 +62,12 @@
       "matchSource": "caption"
     },
     {
+      "slug": "kit-dermachem-acido-salicilico-3d-v1",
+      "tiktokPostId": "7721306410247572756",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "kit-morango-natal-3d-v1",
       "tiktokPostId": "7719293707870178581",
       "matchConfidence": 1.0,
@@ -68,6 +80,12 @@
       "matchSource": "caption"
     },
     {
+      "slug": "kit-salicilico-2d-v3",
+      "tiktokPostId": "7721068374255488277",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "kit-salicilico-3d-v1",
       "tiktokPostId": "7719437788504116501",
       "matchConfidence": 1.0,
@@ -76,6 +94,12 @@
     {
       "slug": "kit-salicilico-3d-v2",
       "tiktokPostId": "7719995552355618068",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "kit-shakan-bodysplash-2d-v1",
+      "tiktokPostId": "7721058182059035925",
       "matchConfidence": 1.0,
       "matchSource": "caption"
     },
@@ -94,6 +118,12 @@
     {
       "slug": "projetor-hy320-3d-v1",
       "tiktokPostId": "7719438885851303189",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "protetor-ouvido-caes-3d-v1",
+      "tiktokPostId": "7721070927177469205",
       "matchConfidence": 1.0,
       "matchSource": "caption"
     },
@@ -159,7 +189,22 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "kit-salicilico-cravos-2d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "kit-shakan-bodysplash-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "projetor-hy320-3d-v2",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "sabonete-intimo-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     }

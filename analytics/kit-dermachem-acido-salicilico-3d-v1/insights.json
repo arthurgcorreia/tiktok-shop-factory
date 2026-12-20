@@ -1,0 +1,107 @@
+{
+  "slug": "kit-dermachem-acido-salicilico-3d-v1",
+  "caption": "Lava o rosto todo dia e o cravo volta no mesmo lugar? 👀 O seu também volta? #skincare #acne #cuidadoscomapele #peleoleosa #tiktokshopbrasil",
+  "views": 11,
+  "avgWatch": 1.58,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-20T08:00:00-03:00",
+  "postId": "7721306410247572756",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721306410247572756",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 1.7,
+  "firstScene": "",
+  "hasTimeline": false,
+  "duration": 57.0,
+  "at1": 0.45,
+  "at2": 0.27,
+  "at3": 0.18,
+  "dropAt1": 0.55,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.27,
+      "drop": 0.73,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.18,
+      "atEnd": 0.0,
+      "drop": 0.18,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 40.583999999999996,
+      "end": 43.583999999999996,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.0,
+      "end": 57.0,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.55,
+      "perSecond": 0.55,
+      "fromPct": 1.0,
+      "toPct": 0.45,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.18,
+      "perSecond": 0.18,
+      "fromPct": 0.45,
+      "toPct": 0.27,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.09000000000000002,
+      "perSecond": 0.09000000000000002,
+      "fromPct": 0.27,
+      "toPct": 0.18,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}
