@@ -1,0 +1,117 @@
+{
+  "slug": "sabonete-intimo-2d-v1",
+  "createdAt": "2026-12-20",
+  "format": "2d-hyperframes",
+  "productName": "Sabonete Íntimo Masculino Don Alcides 120ml",
+  "caption": "A Isa foi pagar um gló gló gló e precisou abrir as duas janelas 👀 #tiktokshopbrasil #autocuidado #homem #higiene #casal",
+  "cartCta": "SABONETE ÍNTIMO AQUI",
+  "spokenCta": "toca em sabonete íntimo aqui embaixo",
+  "commentQuestion": "Você já passou por um sufoco desses?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.652,
+  "coverNotes": "Capa dedicada 1080x1920 construída em composição própria (hf_cover): título curto de curiosidade 'FOI PAGAR UM GLÓ GLÓ GLÓ...' no terço superior seguro (3:4/9:16) sem cobrir rostos, casal adulto expressivo (Isa tampando o nariz e Lucas com crachá corporativo) na sala de estar e recorte real do Sabonete Íntimo Masculino Don Alcides 120ml em destaque à direita, sem medidores ou selos soltos.",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4 ([chuckles], [gasps], [sarcastic], [whispers], [excited]), silêncios aparados + atempo 1.175 + loudnorm -16"
+  },
+  "prerenderChecks": {
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format2dLego": "19 cenas 2D animadas em SVG/HTML/GSAP via HyperFrames (1080x1920 30fps, 0 erros de lint), integradas em sala de estar e banheiro coerentes, sem etiquetas no topo nem cards de texto sobrepostos.",
+    "hookHowItWorks2s": "Abre no sofá da sala com o casal adulto Isa e Lucas e o gancho de duplo sentido fiel à referência ZSGg5YsVN ('A Isa foi pagar um gló, gló, gló pro namorado... e só de sentir o fedor saindo da calça dele, quase desmaiou!').",
+    "crossSectionMechanism": "Corte anatômico limpo da pele sensível mostrando a espuma de sabonete comum ressecando, rachando e irritando a epiderme.",
+    "satisfyingResult": "Ação suave do sabonete íntimo masculino levando o fedômetro do vermelho ao verde fresco, seguida pelo banho, cueca limpa e reconciliação do casal com as duas janelas fechando.",
+    "mythBusting": "Derruba o mito de lavar a região íntima só com sabonete comum (barra rosa 'COMUM' carimbada com X vermelho no banheiro).",
+    "wrongWayCompared": "Compara o erro de usar sabonete comum (resseca e irrita) com o cuidado suave do sabonete íntimo masculino na parte externa.",
+    "realProductCutoutLate": "Recorte real transparente de alta definição do frasco Don Alcides Sabonete Íntimo Masculino 120ml entra aos 37,30s (65,2% do vídeo) na prateleira do banheiro durante o chuveiro e retorna no pedestal final do CTA.",
+    "socialProof": "Sem prova social inventada; socialProofUnavailable=true.",
+    "commentQuestion": "Pergunta final falada e em cartão limpo no topo do fechamento: 'Você já passou por um sufoco desses?'",
+    "visualChangeEvery3s": "19 cenas distintas em 57,2s (média de 3,0s por cena) com animações GSAP contínuas e legendas de 1-2 palavras sem sobreposição.",
+    "noAiImageVideo": "100% ilustração vetorial SVG/HTML/GSAP em código + foto real oficial recortada do produto Don Alcides; zero mídia gerada por IA.",
+    "sfxLayerStandard": "SFX v3 denso (padrao-v3, 46 cues, cobertura 28/28 movimentos) com audio-qa.py 0 falhas no master (-14,3 LUFS, -2,3 dBTP) e no web (-14,3 LUFS, -2,2 dBTP).",
+    "cartCtaFormat": "Botão laranja 'SABONETE ÍNTIMO AQUI' + seta curva amarela animada apontando ao carrinho inferior esquerdo; fala 'toca em sabonete íntimo aqui embaixo'.",
+    "maxFiveHashtags": "5 hashtags reais de alto volume verificadas com tools/check-hashtags.py (todas >= 250 mil posts).",
+    "coverDeliverable": "Capa dedicada 1080x1920 construída em composição própria (hf_cover) com gancho 'FOI PAGAR UM GLÓ GLÓ GLÓ...', casal adulto expressivo sem texto sobre rostos e frasco real Don Alcides.",
+    "relatableCharacter": "Casal adulto identificável (Isa e Lucas com crachá corporativo/pasta e depois moletom limpo) conduzindo toda a história."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "A Isa foi pagar um gló, gló, gló pro namorado... e só de sentir o fedor saindo da calça dele, quase desmaiou! Ela levantou num pulo e abriu a janela. Ele perguntou: tá calor, amor? Talvez... tô precisando de ar. Ele tinha voltado do escritório fazia horas, e ainda estava com a mesma cueca abafada! Aí ele olhou pra ela: tá tão ruim assim? A Isa nem respondeu... só abriu a outra janela! E não adianta lavar só com sabonete comum! Aí embaixo a pele é sensível, e sabonete comum pode ressecar e irritar. Já o sabonete íntimo masculino é suave e ajuda a controlar o cheiro. Banho primeiro... depois, conversa! Ele correu pro chuveiro, usou na parte externa, enxaguou bem e vestiu uma cueca limpa. Quando voltou, perguntou: passei no teste? A Isa puxou ele pela mão: fecha as duas janelas... agora pode chegar perto! Vai encontrar seu amor depois do trabalho ou do treino? Deixa esse sabonete íntimo no box e toca em sabonete íntimo aqui embaixo! Você já passou por um sufoco desses?",
+  "research": {
+    "whyProduct": "Recriação 2D pedida pelo Arthur em 19/12/2026 da referência viral ZSGg5YsVN (@mindtiktokshopbr), preservando o duplo sentido indireto ('gló gló gló') com personagens adultos e sem alegações não sustentadas.",
+    "priceRange": null,
+    "soldCount": null,
+    "sources": "https://vt.tiktok.com/ZSGg5YsVN/"
+  },
+  "reference": {
+    "url": "https://vt.tiktok.com/ZSGg5YsVN/",
+    "videoId": "7719631830227438855",
+    "uploader": "mindtiktokshopbr"
+  },
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14.3
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "pieces": [
+      "captions",
+      "compare-items",
+      "cta-pedestal",
+      "day-timeline",
+      "gauge-meter",
+      "hero-scene",
+      "hook-closeup",
+      "myth-wrong",
+      "product-scale",
+      "split-vs",
+      "xray-mechanism"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3122877,
+    "#autocuidado": 4089212,
+    "#homem": 1162237,
+    "#higiene": 256669,
+    "#casal": 8355864
+  },
+  "retentionFixes": [
+    "Entrada do personagem já no primeiro frame (0,0 s): o casal adulto Isa e Lucas abre no sofá em movimento imediato com o gancho de duplo sentido ('gló, gló, gló'), evitando qualquer queda na entrada do personagem.",
+    "Troca visual a cada ~3,0 s (19 cenas em 57,2 s) sem etiquetas coloridas no topo, sem cards de texto e sem legendas sobrepostas.",
+    "Capa dedicada com o gancho de duplo sentido ('FOI PAGAR UM GLÓ GLÓ GLÓ...'), casal adulto expressivo sem texto sobre rostos e frasco real Don Alcides em destaque."
+  ]
+}
