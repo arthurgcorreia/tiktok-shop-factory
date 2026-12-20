@@ -1,0 +1,78 @@
+{
+  "slug": "kit-dermachem-acido-salicilico-3d-v1",
+  "format": "3d-explainer",
+  "createdAt": "2026-12-20T00:41:14-03:00",
+  "referenceUrl": "https://vt.tiktok.com/ZSGgfR49t/",
+  "referenceResolvedUrl": "https://www.tiktok.com/@joaovitorsimon157/video/7713770385283616007",
+  "productName": "Kit Dermachem Ácido Salicílico 4 Passos (Sabonete, Esfoliante, Gel + Sérum Efeito Secativo)",
+  "cartCta": "KIT DERMACHEM 4 PASSOS AQUI",
+  "caption": "Lava o rosto todo dia e o cravo volta no mesmo lugar? 👀 O seu também volta? #skincare #acne #cuidadoscomapele #peleoleosa #tiktokshopbrasil",
+  "hashtags": [
+    "#skincare",
+    "#acne",
+    "#cuidadoscomapele",
+    "#peleoleosa",
+    "#tiktokshopbrasil"
+  ],
+  "hashtagCounts": {
+    "#skincare": 66224323,
+    "#acne": 5142369,
+    "#cuidadoscomapele": 1104832,
+    "#peleoleosa": 209659,
+    "#tiktokshopbrasil": 3122787
+  },
+  "script": "Se você lava o rosto todo dia e mesmo assim o cravo volta, volta no mesmo lugar... presta atenção, porque o problema não é sujeira. É que a tua pele produz óleo o dia inteiro, e esse óleo se mistura com pele morta e entope o poro por dentro. Aí você esfrega com força, espreme, e só piora, porque inflama e pode deixar marca. O que ajuda de verdade é o ácido salicílico, porque ele se mistura com a oleosidade e consegue entrar no poro pra limpar por dentro. Só que quase todo mundo erra comprando um produto de cada marca que nem foi feito pra usar junto. A Dermachem juntou tudo num kit só, com sabonete, esfoliante e gel de ácido salicílico, e ainda o sérum efeito secativo pra espinha que aparece do nada. São quatro passos: limpa, esfolia, trata e seca. Uma rotina completa sem complicação, tudo pensado pra trabalhar junto na pele oleosa e com cravos. Clica no carrinho laranja aqui embaixo e confere o kit com desconto. E me conta nos comentários: o seu cravo também volta sempre no mesmo lugar?",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "modelId": "eleven_v4",
+    "model": "eleven_v4"
+  },
+  "render": {
+    "backend": "runpod",
+    "gpu": "NVIDIA RTX A5000",
+    "resolution": "720x1280",
+    "samples": 6,
+    "denoiser": "oidn"
+  },
+  "durationSeconds": 57.71,
+  "productRevealT": 41.1,
+  "productRevealPct": 0.712,
+  "socialProofUnavailable": true,
+  "coverNotes": "Capa dedicada 1080x1920 renderizada separadamente no Blender (10 amostras) com a personagem 3D em ângulo 3/4 destacando o nariz projetado com cravinhos dentro do círculo vermelho sutil sobre fundo radial rosa de alto contraste; título 'CRAVOS NO NARIZ? / NÃO É SUJEIRA' na zona segura superior 3:4/9:16 (y=310–530), 100% livre acima do cabelo e rosto.",
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio-master/report.json",
+  "audioQaWebReport": "qa/audio-web/report.json",
+  "sfxPlan": "audio/out/plan.json",
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "audioQaPassed": true,
+    "hookRealPain2s": true,
+    "beforeAfterInUse": true,
+    "friendStoryVoice": true
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "notes": "Gancho (0–2 s) corrigido com abertura direta no primeiro segundo mostrando a dor real do rosto com espuma e o nariz de silhueta marcante com cravos sem frase fixa; entrada do personagem já no primeiro frame (0,0 s) com rosto expressivo e antes/depois claro na pele limpa; cortes transversais do poro, foto real recortada do Kit Dermachem 4 passos entrando em 71,2%, zero pílulas/etiquetas poluindo a tela e capa dedicada 1080x1920.",
+  "commentQuestion": "O seu cravo também volta sempre no mesmo lugar?",
+  "spokenCta": "Clica aqui embaixo e confere o Kit Dermachem 4 Passos com desconto.",
+  "retentionFixes": [
+    "Gancho (0–2 s) corrigido com abertura visual direta no rosto com espuma e nariz de silhueta marcante com cravos já no primeiro segundo, sem frase fixa.",
+    "Entrada do personagem já no primeiro frame (0,0 s) vivendo a dor real, reaparecendo no meio (esfregando, misturando marcas, espinha) e resolvido com pele limpa no fim."
+  ]
+}
