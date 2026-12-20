@@ -130,8 +130,15 @@ def check_hook_policy(repo=None):
     agents = open(path, encoding="utf-8").read().replace("**", "") if os.path.isfile(path) else ""
     if "padrão do que já deu certo" not in agents or "corda-pular-3d-v1" not in agents:
         errors.append("AGENTS.md precisa da orientação do gancho: seguir o padrão do que já deu certo (corda-pular-3d-v1)")
+    if "duplo sentido" not in agents or "analytics/GANCHOS.md" not in agents:
+        errors.append("AGENTS.md precisa do gancho com duplo sentido indireto e do registro analytics/GANCHOS.md (19/12/2026)")
+    if "Eu sei que você" not in agents:
+        errors.append("AGENTS.md precisa manter a proibição da abertura fixa 'Eu sei que você...'")
     if "Gancho de ferida emocional (obrigatório" in agents:
         errors.append("AGENTS.md voltou a tornar obrigatório o gancho de ferida emocional (revogado em 18/12/2026)")
+    ganchos = os.path.join(repo, "analytics", "ganchos.json")
+    if not os.path.isfile(ganchos):
+        errors.append("falta analytics/ganchos.json (registro versionado de ganchos)")
     cpath = os.path.join(repo, "tsf", "contracts.py")
     contracts = open(cpath, encoding="utf-8").read() if os.path.isfile(cpath) else ""
     for gone in ("WOUND_HOOK_RULE_FROM =", "painPoint obrigatório", "_SECOND_PERSON =", "_AD_HOOK ="):

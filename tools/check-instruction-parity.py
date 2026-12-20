@@ -19,6 +19,8 @@ REQUIRED_FILES = [
     os.path.join("docs", "commands", "2d.md"),
     os.path.join("docs", "CAPA_PADRAO.md"),
     os.path.join("docs", "RUNPOD.md"),
+    os.path.join("analytics", "GANCHOS.md"),
+    os.path.join("analytics", "ganchos.json"),
     os.path.join(".githooks", "pre-commit"),
     os.path.join(".githooks", "pre-push"),
     os.path.join("scripts", "install-hooks.sh"),
@@ -61,6 +63,9 @@ REQUIRED_IN_AGENTS = [
     "core.hooksPath .githooks",
     "Sem poluição visual",
     "720x1280",
+    "duplo sentido",
+    "analytics/GANCHOS.md",
+    "--original",
 ]
 
 

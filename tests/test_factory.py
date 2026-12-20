@@ -188,6 +188,16 @@ class Pipeline(unittest.TestCase):
         meta = json.load(open(os.path.join(root, "analysis", "metadata.json"), encoding="utf-8"))
         self.assertIn("shop_anchor", meta)
 
+    def test_original_project_without_reference(self):
+        p = _factory("3d", "--original", "--slug", "produto-original-3d-v1", "--dry-run", env=self.env)
+        self.assertEqual(p.returncode, 0, p.stdout[-3000:] + p.stderr[-2000:])
+        root = os.path.join(self.env["TSF_WORK_DIR"], "produto-original-3d-v1")
+        meta = json.load(open(os.path.join(root, "analysis", "metadata.json"), encoding="utf-8"))
+        analysis = json.load(open(os.path.join(root, "analysis", "analysis.json"), encoding="utf-8"))
+        self.assertTrue(meta.get("original"))
+        self.assertTrue(analysis.get("original"))
+        self.assertTrue(os.path.isfile(os.path.join(root, "contracts", "research.json")))
+
     def test_timeline_reproduces_approved_video(self):
         """Contratos do vídeo aprovado + transcrição real -> timeline/overlay iguais ao feito à mão (regressão da generalização)."""
         os.environ["TSF_WORK_DIR"] = self.env["TSF_WORK_DIR"]

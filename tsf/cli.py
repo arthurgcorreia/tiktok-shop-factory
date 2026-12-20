@@ -41,11 +41,23 @@ def cmd_run(a):
         target, is_link, slug = qitem["link"], True, qitem.get("slug") or slug
     if not is_link and not a.from_analysis and target:
         slug = target
+    original = bool(getattr(a, "original", False))
+    if original:
+        if a.next:
+            raise StageError("--original não combina com --next (a fila traz link de referência)")
+        if is_link:
+            raise StageError("vídeo original não usa link; passe só --slug")
+        if not slug:
+            raise StageError("vídeo original pede --slug")
     P = Project(slug) if slug else None
     try:
         if P is None or not P.exists or P.stage_status("analyze") not in ("done", "dry_run") or a.force:
-            from tsf.analyze import analyze
-            slug, _ = analyze(link=target if is_link else None, from_dir=a.from_analysis, dry=dry, slug=slug)
+            if original:
+                from tsf.analyze import analyze_original
+                slug, _ = analyze_original(slug=slug, dry=dry)
+            else:
+                from tsf.analyze import analyze
+                slug, _ = analyze(link=target if is_link else None, from_dir=a.from_analysis, dry=dry, slug=slug)
             P = Project(slug); P.set_stage("analyze", "dry_run" if dry else "done")
             if qitem:
                 from tsf import queue as Q; Q.set_slug(qitem["id"], slug)
@@ -81,8 +93,12 @@ def cmd_run(a):
 
 
 def cmd_analyze(a):
-    from tsf.analyze import analyze
-    slug, s = analyze(link=a.link, from_dir=a.from_analysis, dry=a.dry_run, slug=a.slug)
+    if getattr(a, "original", False):
+        from tsf.analyze import analyze_original
+        slug, s = analyze_original(slug=a.slug, dry=a.dry_run)
+    else:
+        from tsf.analyze import analyze
+        slug, s = analyze(link=a.link, from_dir=a.from_analysis, dry=a.dry_run, slug=a.slug)
     Project(slug).set_stage("analyze", "dry_run" if a.dry_run else "done")
     print(json.dumps(dict(slug=slug, **{k: s[k] for k in ("durationS", "cutCount", "avgShotS", "wordCount", "productFirstMentionPct")}), ensure_ascii=False))
     return 0
@@ -166,21 +182,25 @@ def build_parser():
     r.add_argument("--format", choices=["3d", "2d"], help="3d = padrão (Blender). 2d = modo OPCIONAL secundário (peças de library/, HyperFrames)")
     r.add_argument("--next", action="store_true", help="pegar o próximo item da fila (claim) e rodar")
     r.add_argument("--force", action="store_true"); r.add_argument("--dry-run", action="store_true", help="não baixa, não gasta API, não renderiza")
+    r.add_argument("--original", action="store_true", help="vídeo original sem referência (pede --slug; padrão 3D)")
     r.set_defaults(fn=cmd_run)
     p3 = sub.add_parser("3d", help="atalho universal /3d: vídeo 3D (padrão)")
     p3.add_argument("target", nargs="?", help="link do TikTok ou slug")
     p3.add_argument("--slug"); p3.add_argument("--from-analysis"); p3.add_argument("--from", dest="from_stage", choices=ALL_STAGES[1:])
     p3.add_argument("--until", choices=ALL_STAGES); p3.add_argument("--next", action="store_true")
     p3.add_argument("--force", action="store_true"); p3.add_argument("--dry-run", action="store_true")
+    p3.add_argument("--original", action="store_true", help="vídeo original sem referência (pede --slug)")
     p3.set_defaults(fn=cmd_run, format="3d")
     p2 = sub.add_parser("2d", help="atalho universal /2d: vídeo 2D só quando pedido")
     p2.add_argument("target", nargs="?", help="link do TikTok ou slug")
     p2.add_argument("--slug"); p2.add_argument("--from-analysis"); p2.add_argument("--from", dest="from_stage", choices=ALL_STAGES[1:])
     p2.add_argument("--until", choices=ALL_STAGES); p2.add_argument("--next", action="store_true")
     p2.add_argument("--force", action="store_true"); p2.add_argument("--dry-run", action="store_true")
+    p2.add_argument("--original", action="store_true", help="vídeo original 2D sem referência (só quando o 2D foi pedido)")
     p2.set_defaults(fn=cmd_run, format="2d")
     an = sub.add_parser("analyze", help="baixar e analisar a referência")
     an.add_argument("link", nargs="?"); an.add_argument("--slug"); an.add_argument("--from-analysis"); an.add_argument("--dry-run", action="store_true")
+    an.add_argument("--original", action="store_true", help="abre projeto original sem baixar referência (pede --slug)")
     an.set_defaults(fn=cmd_analyze)
     for name, h in (("research", "contrato research.json (agente)"), ("script", "contrato script.json (agente)"), ("voice", "ElevenLabs Will V4"),
                     ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "RunPod A5000 (padrão desde 18/12/2026); Blender local-cpu = fallback"),

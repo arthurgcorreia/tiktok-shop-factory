@@ -209,6 +209,28 @@ def import_existing(src_dir, adir):
     return meta, tr, cuts
 
 
+def analyze_original(slug=None, dry=False):
+    """Abre um projeto 3D original, sem vídeo de referência. Cria work/<slug>/analysis/."""
+    from tsf.util import Project
+    if not slug:
+        raise StageError("vídeo original pede --slug")
+    P = Project(slug).ensure()
+    meta = dict(
+        original=True,
+        source_short=None,
+        caption=None,
+        shop_anchor=None,
+        note="vídeo original sem referência (pedido do Arthur em 19/12/2026)",
+    )
+    summary = summarize(meta, [], [], None, None, None, None)
+    summary.update(link=None, slug=slug, fromDir=None, dryRun=dry, original=True)
+    write_json(P.p("analysis", "metadata.json"), meta)
+    write_json(P.p("analysis", "cuts.json"), [])
+    write_json(P.p("analysis", "analysis.json"), summary)
+    log("projeto original sem referência: %s" % slug, kind="ok")
+    return slug, summary
+
+
 def analyze(link=None, from_dir=None, dry=False, slug=None):
     """Retorna (slug, analysis dict). Cria work/<slug>/analysis/."""
     from tsf.util import Project

@@ -71,6 +71,7 @@ Render 3D: 1º RunPod RTX A5000 (padrão desde 18/12/2026, 720x1280, 6 amostras,
 ## Comandos /3d e /2d
 
 - `/3d` (padrão): `python factory.py 3d <link>` ou `python factory.py run <link>`.
+- Vídeo original, sem referência (3D): `python factory.py 3d --original --slug <slug>`.
 - `/2d` (só quando pedido): `python factory.py 2d <link>` ou `python factory.py run <link> --format 2d`.
 
 `/2d` troca `blender`/`render`/`compose` por `scenes2d` (contrato `contracts/scenes2d.json`, só peças validadas de `library/pieces/`) e `render2d` (HyperFrames 1080x1920 30 fps). Depois segue `sfx`, `mix`, `qa`, `deliver`. Validar peças: `python tools/validate-pieces.py`. Padrão visual obrigatório do 2D (desde 17/12/2026): [docs/FORMATO_2D_PADRAO.md](../docs/FORMATO_2D_PADRAO.md), família de peças `2d-v2-infografico`. Textos dos comandos: `docs/commands/`.

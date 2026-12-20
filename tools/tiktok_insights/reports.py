@@ -230,6 +230,7 @@ def hook_rules(summaries):
         "Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `%s` está em %s aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto." % (
             worst["slug"], pct(worst.get("at3")),
         ),
+        "Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito.",
     ]
     return lines
 
@@ -367,7 +368,7 @@ def brief_markdown():
     lines = ["## O que a retenção mostrou", ""]
     rules = (data or {}).get("rules") or []
     if not rules:
-        lines.append("Ainda não há curva em `analytics/LEARNINGS.md`. Enquanto isso, o gancho segue o padrão do que já deu certo e a referência de cada vídeo, sem frase fixa.")
+        lines.append("Ainda não há curva em `analytics/LEARNINGS.md`. Enquanto isso, o gancho segue o padrão do que já deu certo e a referência de cada vídeo, sem frase fixa, com duplo sentido indireto e termos novos (`analytics/GANCHOS.md`).")
     else:
         lines.append("Leia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):")
         lines.append("")

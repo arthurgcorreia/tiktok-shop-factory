@@ -53,6 +53,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 ## Como rodar
 ```bash
 ./factory 3d <link>                  # comando universal /3d (padrão Blender)
+./factory 3d --original --slug <slug>  # vídeo original 3D, sem referência
 ./factory 2d <link>                  # comando universal /2d (só quando o 2D for pedido)
 ./factory run <link>                 # fluxo completo, retomável (para em contratos do agente com exit 3)
 ./factory run <slug>                 # retoma um projeto
@@ -73,7 +74,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 |---|---|---|---|
 | 1 | **analyze** | sim | `yt-dlp` baixa a referência (fica em `work/_refs/`), metadados (views, likes, autor, legenda), **âncora do produto** do TikTok Shop, folhas de contato (1 frame/s), cortes (ffmpeg scene), transcrição com tempo por palavra (faster-whisper), densidade de efeitos (librosa), movimentos (motion-scan), loudness → `analysis/analysis.json` |
 | 2 | **research** | **agente** | nome exato no TikTok Shop BR, vendas só com fonte real (ou nenhuma), preço, tendência, fotos reais e recortes |
-| 3 | **script** | **agente** | roteiro do explicador 3D (140–170 palavras, audio tags V4). Gancho no padrão do que já deu certo (informativo, de curiosidade), sem frase fixa. Shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
+| 3 | **script** | **agente** | roteiro do explicador 3D (140–170 palavras, audio tags V4). Gancho no padrão do que já deu certo (informativo, de curiosidade), muito forte e engraçado, com duplo sentido indireto que combine com o produto e varie (`analytics/GANCHOS.md`), sem frase fixa. Shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
 | 4 | **voice** | sim | ElevenLabs Will `CstacWqMhJQlnfLPxRG4` + `eleven_v4` com timestamps → `atempo` + loudnorm -16 → palavras alinhadas |
 | 5 | **blender** | sim + **agente** | gera `timeline.json` (cortes nas palavras), `overlay.json`, jobs de render e o esqueleto das cenas; o agente modela cada shot |
 | 6 | **render** | sim | RunPod A5000 (`runpod/`, padrão desde 18/12/2026); Blender local-cpu em blocos retomáveis só como fallback |

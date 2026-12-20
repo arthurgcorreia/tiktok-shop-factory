@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20",
+  "ruleFrom": "2026-12-19T23:16:00-03:00",
+  "purpose": "Registrar ganchos e termos de duplo sentido já usados, para o próximo vídeo variar e não repetir.",
+  "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
+  "principleExample": {
+    "citedByArthur": "gló, gló, gló",
+    "note": "Exemplo do princípio (alusão indireta, compreensível, casada com a cena). Não é frase fixa e não deve ser copiado como abertura padrão."
+  },
+  "usedDoubleMeaningTerms": [],
+  "entries": [
+    {
+      "slug": "ent_escova_v3",
+      "format": "legado",
+      "spokenHook": null,
+      "captionHook": "Parei de esfregar o box de joelho",
+      "doubleMeaningTerms": [],
+      "source": "analytics/ent_escova_v3/insights.md",
+      "notes": "Gancho falado não está no deliverable; só a legenda publicada.",
+      "usedHookPhrases": [
+        "Parei de esfregar o box de joelho"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "papa-bolinhas-3d-v2",
+      "format": "3d",
+      "spokenHook": "Como funciona o papa bolinhas?",
+      "captionHook": "Agora eu sei por que a blusa faz bolinha",
+      "doubleMeaningTerms": [],
+      "source": "examples/papa-bolinhas-3d-v2/deliverable.json",
+      "notes": "Melhor retenção em 1 s no catálogo lido em 16/12/2026.",
+      "usedHookPhrases": [
+        "Como funciona o papa bolinhas?",
+        "Agora eu sei por que a blusa faz bolinha"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "extratora-wap-3d-v1",
+      "format": "3d",
+      "spokenHook": "Como funciona uma extratora de sujeira?",
+      "captionHook": "Eu não fazia ideia do que sai de dentro do sofá",
+      "doubleMeaningTerms": [],
+      "source": "examples/extratora-wap-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Como funciona uma extratora de sujeira?",
+        "Eu não fazia ideia do que sai de dentro do sofá"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "kit-morango-natal-3d-v1",
+      "format": "3d",
+      "spokenHook": null,
+      "captionHook": "O presente de Natal que ela usa de verdade",
+      "doubleMeaningTerms": [],
+      "source": "analytics/kit-morango-natal-3d-v1/insights.md",
+      "notes": "Gancho falado não identificado no repositório; só a legenda publicada.",
+      "usedHookPhrases": [
+        "O presente de Natal que ela usa de verdade"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "corda-pular-3d-v1",
+      "format": "3d",
+      "spokenHook": "Como funciona uma corda de pular com rolamento?",
+      "captionHook": "No minuto 1 você já para? Olha o que tem dentro dessa corda",
+      "doubleMeaningTerms": [],
+      "source": "AGENTS.md + analytics/corda-pular-3d-v1/insights.md",
+      "notes": "Vídeo que viralizou; referência de tom informativo.",
+      "usedHookPhrases": [
+        "Como funciona uma corda de pular com rolamento?",
+        "No minuto 1 você já para? Olha o que tem dentro dessa corda"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "projetor-hy320-3d-v1",
+      "format": "3d",
+      "spokenHook": "Como funciona um mini projetor?",
+      "captionHook": "Cinema em casa nesse Natal por menos do que você imagina",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/projetor-hy320-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Como funciona um mini projetor?",
+        "Cinema em casa nesse Natal por menos do que você imagina"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "hand-grip-3d-v1",
+      "format": "3d",
+      "spokenHook": null,
+      "captionHook": "Teu braço é palito? Olha o que o hand grip faz por dentro",
+      "doubleMeaningTerms": [],
+      "source": "analytics/hand-grip-3d-v1/insights.md",
+      "notes": "Gancho falado não identificado; só a legenda publicada.",
+      "usedHookPhrases": [
+        "Teu braço é palito? Olha o que o hand grip faz por dentro"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "kit-salicilico-3d-v1",
+      "format": "3d",
+      "spokenHook": null,
+      "captionHook": "O que a máscara preta não tira do seu poro",
+      "doubleMeaningTerms": [],
+      "source": "analytics/kit-salicilico-3d-v1/insights.md",
+      "notes": "Gancho falado não identificado; só a legenda publicada.",
+      "usedHookPhrases": [
+        "O que a máscara preta não tira do seu poro"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "raspador-lingua-3d-v1",
+      "format": "3d",
+      "spokenHook": null,
+      "captionHook": "5 dias raspando a língua: olha o que sai",
+      "doubleMeaningTerms": [],
+      "source": "analytics/raspador-lingua-3d-v1/insights.md",
+      "notes": "Gancho falado não identificado; só a legenda publicada.",
+      "usedHookPhrases": [
+        "5 dias raspando a língua: olha o que sai"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "skincare-vitc-3d-v1",
+      "format": "3d",
+      "spokenHook": null,
+      "captionHook": "Pele oleosa e cheia de manchinha? Olha o que esse kit faz por dentro",
+      "doubleMeaningTerms": [],
+      "source": "analytics/skincare-vitc-3d-v1/insights.md",
+      "notes": "Gancho falado não identificado; só a legenda publicada.",
+      "usedHookPhrases": [
+        "Pele oleosa e cheia de manchinha? Olha o que esse kit faz por dentro"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "barbeador-3em1-3d-v1",
+      "format": "3d",
+      "spokenHook": "Passar lâmina pra cima enche sua pele de bolinha vermelha.",
+      "captionHook": "Chega de pele irritada e bolinha vermelha com lâmina comum",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/barbeador-3em1-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Passar lâmina pra cima enche sua pele de bolinha vermelha.",
+        "Chega de pele irritada e bolinha vermelha com lâmina comum"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "fronha-cetim-3d-v1",
+      "format": "3d",
+      "spokenHook": "Seu cabelo acordou arrepiado.",
+      "captionHook": "Acordou com cabelo arrepiado e rosto marcado? Olha o motivo",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/fronha-cetim-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Seu cabelo acordou arrepiado.",
+        "Acordou com cabelo arrepiado e rosto marcado? Olha o motivo"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "hand-grip-3d-v2",
+      "format": "3d",
+      "spokenHook": "Teu aperto de mão escorrega... e a culpa nem é da mão.",
+      "captionHook": "Teu aperto de mão escorrega? A culpa nem é da mão",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/hand-grip-3d-v2/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Teu aperto de mão escorrega... e a culpa nem é da mão.",
+        "Teu aperto de mão escorrega? A culpa nem é da mão"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "kit-salicilico-3d-v2",
+      "format": "3d",
+      "spokenHook": "Você espreme o cravo... e ele volta MAIOR.",
+      "captionHook": "Espremeu o cravo e ele voltou maior? Olha o que acontece dentro do poro",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/kit-salicilico-3d-v2/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Você espreme o cravo... e ele volta MAIOR.",
+        "Espremeu o cravo e ele voltou maior? Olha o que acontece dentro do poro"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "projetor-hy320-3d-v2",
+      "format": "3d",
+      "spokenHook": "Uma lente desse tamanho vira cinema.",
+      "captionHook": "Chega de apertar os olhos na telinha nesse Natal",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/projetor-hy320-3d-v2/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Uma lente desse tamanho vira cinema.",
+        "Chega de apertar os olhos na telinha nesse Natal"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "corda-pular-2d-v1",
+      "format": "2d",
+      "spokenHook": "Eu sei que, quando você se olha no espelho... você desvia o olhar.",
+      "captionHook": "Eu sei o que você sente na frente do espelho…",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/corda-pular-2d-v1/deliverable.json",
+      "notes": "Abertura fixa depois revogada; não repetir.",
+      "usedHookPhrases": [
+        "Eu sei que, quando você se olha no espelho... você desvia o olhar.",
+        "Eu sei o que você sente na frente do espelho…"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "escova-ions-3d-v1",
+      "format": "3d",
+      "spokenHook": "Quanto mais você escova... mais o cabelo arrepia.",
+      "captionHook": "Quanto mais você escova, mais o cabelo arrepia",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/escova-ions-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Quanto mais você escova... mais o cabelo arrepia.",
+        "Quanto mais você escova, mais o cabelo arrepia"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "pasta-roxa-3d-v1",
+      "format": "3d",
+      "spokenHook": "Escovar com mais força deixa o seu dente mais amarelo.",
+      "captionHook": "Escovar com mais força deixa o dente MAIS amarelo",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/pasta-roxa-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Escovar com mais força deixa o seu dente mais amarelo.",
+        "Escovar com mais força deixa o dente MAIS amarelo"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "hand-grip-2d-v1",
+      "format": "2d",
+      "spokenHook": "Eu sei que você tem vergonha de pedir pra alguém abrir o pote.",
+      "captionHook": "Eu sei que você tem vergonha de pedir ajuda pro pote…",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/hand-grip-2d-v1/deliverable.json",
+      "notes": "Abertura fixa depois revogada; não repetir.",
+      "usedHookPhrases": [
+        "Eu sei que você tem vergonha de pedir pra alguém abrir o pote.",
+        "Eu sei que você tem vergonha de pedir ajuda pro pote…"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "kit-salicilico-2d-v1",
+      "format": "2d",
+      "spokenHook": "Eu sei que você odeia chegar perto do espelho e ver o nariz cheio de pontinho preto.",
+      "captionHook": "Eu sei que você odeia ver o nariz cheio de cravo no espelho…",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/kit-salicilico-2d-v1/deliverable.json",
+      "notes": "Abertura fixa depois revogada; não repetir.",
+      "usedHookPhrases": [
+        "Eu sei que você odeia chegar perto do espelho e ver o nariz cheio de pontinho preto.",
+        "Eu sei que você odeia ver o nariz cheio de cravo no espelho…"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "calca-wideleg-2d-v1",
+      "format": "2d",
+      "spokenHook": "Eu sei que, quando você põe a calça larga, alguém solta: parece que tá pedindo pra apanhar.",
+      "captionHook": "Eu sei o que falaram da sua calça larga.",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/calca-wideleg-2d-v1/deliverable.json",
+      "notes": "Abertura no modelo revogado; não repetir.",
+      "usedHookPhrases": [
+        "Eu sei que, quando você põe a calça larga, alguém solta: parece que tá pedindo pra apanhar.",
+        "Eu sei o que falaram da sua calça larga."
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "regata-compressao-2d-v1",
+      "format": "2d",
+      "spokenHook": "Eu sei que você odeia chegar na festa e passar a noite prendendo a respiração.",
+      "captionHook": "Eu sei que você odeia chegar na festa prendendo a respiração…",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/regata-compressao-2d-v1/deliverable.json",
+      "notes": "Abertura fixa depois revogada; não repetir.",
+      "usedHookPhrases": [
+        "Eu sei que você odeia chegar na festa e passar a noite prendendo a respiração.",
+        "Eu sei que você odeia chegar na festa prendendo a respiração…"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "corda-pular-100dias-3d-v1",
+      "format": "3d",
+      "spokenHook": "O que acontece se você pular corda por cem dias?",
+      "captionHook": "O que acontece se você pular corda por 100 dias?",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/corda-pular-100dias-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "O que acontece se você pular corda por cem dias?",
+        "O que acontece se você pular corda por 100 dias?"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "desodorante-cristal-2d-v1",
+      "format": "2d",
+      "spokenHook": "Eu sei que você morre de vergonha de levantar o braço na academia.",
+      "captionHook": "Eu sei que você morre de vergonha de levantar o braço na academia…",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/desodorante-cristal-2d-v1/deliverable.json",
+      "notes": "Abertura fixa depois revogada; não repetir.",
+      "usedHookPhrases": [
+        "Eu sei que você morre de vergonha de levantar o braço na academia.",
+        "Eu sei que você morre de vergonha de levantar o braço na academia…"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "desodorante-cristal-2d-v2",
+      "format": "2d",
+      "spokenHook": "Eu sei que você morre de vergonha de levantar o braço na academia.",
+      "captionHook": "Eu sei que você morre de vergonha de levantar o braço na academia…",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/desodorante-cristal-2d-v2/deliverable.json",
+      "notes": "Repetiu o gancho do v1; não repetir de novo.",
+      "usedHookPhrases": [
+        "Eu sei que você morre de vergonha de levantar o braço na academia.",
+        "Eu sei que você morre de vergonha de levantar o braço na academia…"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "desodorante-cristal-2d-v3",
+      "format": "2d",
+      "spokenHook": "Por que quanto mais desodorante você passa, mais a axila fede?",
+      "captionHook": "Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/desodorante-cristal-2d-v3/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Por que quanto mais desodorante você passa, mais a axila fede?",
+        "Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "ref-7705289827498904852-3d-v1",
+      "format": "3d",
+      "spokenHook": "Eu sei que você já ouviu alguém perguntar se dormiu mal, por causa das suas olheiras.",
+      "captionHook": "Eu sei que você já ouviu 'dormiu mal?' por causa das olheiras",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/ref-7705289827498904852-3d-v1/deliverable.json",
+      "notes": "Abertura fixa depois revogada; não repetir.",
+      "usedHookPhrases": [
+        "Eu sei que você já ouviu alguém perguntar se dormiu mal, por causa das suas olheiras.",
+        "Eu sei que você já ouviu 'dormiu mal?' por causa das olheiras"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "camiseta-canelada-2d-v1",
+      "format": "2d",
+      "spokenHook": "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta?",
+      "captionHook": "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta?",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/camiseta-canelada-2d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta?"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "kit-salicilico-2d-v3",
+      "format": "2d",
+      "spokenHook": "Os poros do seu nariz não abrem nem fecham... eles não têm músculo!",
+      "captionHook": "Seus poros não abrem nem fecham... olha o que realmente esvazia o cravo",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/kit-salicilico-2d-v3/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "Os poros do seu nariz não abrem nem fecham... eles não têm músculo!",
+        "Seus poros não abrem nem fecham... olha o que realmente esvazia o cravo"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "kit-shakan-bodysplash-2d-v1",
+      "format": "2d",
+      "spokenHook": "Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'",
+      "captionHook": "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/kit-shakan-bodysplash-2d-v1/deliverable.json",
+      "notes": "Gancho visual/narrativo descrito nas notas; o deliverable não traz o script falado completo.",
+      "usedHookPhrases": [
+        "Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'",
+        "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar"
+      ],
+      "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "protetor-ouvido-caes-3d-v1",
+      "format": "3d",
+      "spokenHook": "A vida do seu cachorro cabe em doze Réveillons.",
+      "captionHook": "A vida inteira do seu cachorro cabe em 12 Réveillons",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/protetor-ouvido-caes-3d-v1/deliverable.json",
+      "notes": "",
+      "usedHookPhrases": [
+        "A vida do seu cachorro cabe em doze Réveillons.",
+        "A vida inteira do seu cachorro cabe em 12 Réveillons"
+      ],
+      "doubleMeaningIdentified": false
+    }
+  ]
+}

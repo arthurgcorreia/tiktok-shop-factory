@@ -20,8 +20,11 @@ class ParserAliases(unittest.TestCase):
         p = build_parser()
         a3 = p.parse_args(["3d", "https://vt.tiktok.com/XXXX/"])
         a2 = p.parse_args(["2d", "https://vt.tiktok.com/XXXX/"])
+        orig = p.parse_args(["3d", "--original", "--slug", "produto-original-3d-v1"])
         self.assertEqual(a3.format, "3d")
         self.assertEqual(a2.format, "2d")
+        self.assertTrue(orig.original)
+        self.assertEqual(orig.slug, "produto-original-3d-v1")
         self.assertEqual(p.parse_args(["run", "x"]).format, None)
 
 
@@ -90,3 +93,16 @@ class SyncCommands(unittest.TestCase):
             a = open(os.path.join(REPO, "docs", "commands", name), encoding="utf-8").read()
             b = open(os.path.join(REPO, ".claude", "commands", name), encoding="utf-8").read()
             self.assertEqual(a, b)
+
+
+class HookRegistry(unittest.TestCase):
+    def test_registry_has_existing_hooks(self):
+        path = os.path.join(REPO, "analytics", "ganchos.json")
+        data = json.load(open(path, encoding="utf-8"))
+        self.assertEqual(data["version"], 1)
+        slugs = {e["slug"] for e in data["entries"]}
+        self.assertIn("corda-pular-3d-v1", slugs)
+        self.assertIn("papa-bolinhas-3d-v2", slugs)
+        md = open(os.path.join(REPO, "analytics", "GANCHOS.md"), encoding="utf-8").read()
+        self.assertIn("gló, gló, gló", md)
+        self.assertIn("corda-pular-3d-v1", md)

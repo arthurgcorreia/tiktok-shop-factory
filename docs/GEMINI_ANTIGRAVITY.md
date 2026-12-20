@@ -19,6 +19,7 @@ O executor trabalha só nessa pasta, commita na branch e dá push dela. O orques
 ```bash
 factory queue claim --worker gemini-antigravity      # imprime o item (JSON) ou "null" (exit 4 = fila vazia)
 factory run <link-do-item> --slug <slug-opcional>      # roda até parar num contrato (exit 3) ou terminar (exit 0)
+factory 3d --original --slug <slug>                    # vídeo original 3D, sem referência
 factory status <slug>                                  # mostra qual estágio espera e a mensagem
 # ... executor preenche o contrato ...
 factory run <slug>                                     # retoma de onde parou
