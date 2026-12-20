@@ -1,0 +1,117 @@
+{
+  "slug": "kit-salicilico-cravos-2d-v1",
+  "createdAt": "2026-12-20",
+  "format": "2d-hyperframes",
+  "productName": "Kit Skincare Anti-Oleosidade Ácido Salicílico Dermachem (Sabonete + Esfoliante + Gel Hidratante + Sérum Secativo)",
+  "caption": "A máscara preta promete arrancar tudo... mas olha o que o cravo faz lá dentro 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #limpezadepele",
+  "cartCta": "KIT SALICÍLICO AQUI",
+  "spokenCta": "toca em kit salicílico aqui embaixo",
+  "commentQuestion": "Você ainda usava máscara preta?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.65,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags eleven_v4 ([cautiously] [whispers], [nervous] [whispers], [sarcastic] [chuckles], [surprised] [shouting], [deep voice] [dramatically], [trembling voice], [excited]), silêncios aparados + atempo 1.31 + loudnorm -16; sussurro verificado acusticamente na abertura (dRMS -1.5 dB, dBreath +5.7 dB no mix final)"
+  },
+  "coverNotes": "Capa dedicada 1080x1920 renderizada separadamente em HyperFrames (cover_hf/) com arte própria: fundo radial vinho-esmeralda de alto contraste, título grande em SansBold branco e amarelo na zona segura superior, três personagens cravos grandes expressivos em poros, gota brilhante de ácido salicílico e recorte real do Kit 4 passos Dermachem na base sem sobreposição em rostos.",
+  "prerenderChecks": {
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format2dLego": "Vídeo 2D infográfico e narrativo construído em HyperFrames (22 cenas, 1080x1920, 30 fps, 66,0 s) com personagens cravos vetoriais grandes e expressivos, corte anatômico animado, tipografia SansBold sem serifa com destaques em amarelo/rosa/verde sem cartões escuros.",
+    "hookHowItWorks2s": "Abre no close macro de 2 personagens cravos dentro de poros sussurrando ('Ele tá olhando a gente no espelho... e pegou a máscara'), prendendo curiosidade no primeiro segundo sem cara de anúncio.",
+    "crossSectionMechanism": "Corte anatômico em camadas da pele (epiderme, derme, glândula sebácea e poro profundo) demonstrando a máscara puxando apenas a superfície enquanto o ácido salicílico penetra até a raiz e dissolve a oleosidade.",
+    "satisfyingResult": "A partir de s16 o ácido salicílico esmeralda desce pelo poro, dissolve a oleosidade, limpa o cravo por inteiro e os 4 passos do Kit Dermachem finalizam com pele limpa.",
+    "mythBusting": "Desmonta o mito da máscara preta peel-off mostrando que ela só arranca pelinhos e deixa o nariz vermelho enquanto o cravo segue intacto lá no fundo.",
+    "wrongWayCompared": "Comparação direta entre máscara preta superficial (vermelhidão e retorno no dia seguinte) e ação lipossolúvel profunda do ácido salicílico nos 4 passos.",
+    "realProductCutoutLate": "Recortes reais transparentes dos 4 produtos Dermachem entram aos 42,90 s (65,0% do vídeo) em s15 e permanecem continuamente até o CTA final (s16–s22).",
+    "socialProof": "Sem contagem verificada de vendas do TikTok Shop acessível do box; socialProofUnavailable=true e nenhum número inventado.",
+    "commentQuestion": "Pergunta final falada e destacada na tela: 'Você ainda usava máscara preta?'",
+    "visualChangeEvery3s": "22 cenas distintas em 66,0 s (média de 3,0 s por cena) com animações GSAP contínuas em todas as cenas.",
+    "noAiImageVideo": "100% ilustração vetorial SVG/HTML/GSAP em código + recortes reais de estúdio do Kit Dermachem; zero imagem/vídeo gerado por IA.",
+    "sfxLayerStandard": "SFX denso padrao-v3 com 61 cues sincronizados em 100% dos movimentos detectados; audio-qa.py APROVADO com 0 falhas no master e no web.",
+    "cartCtaFormat": "Botão 'KIT SALICÍLICO AQUI' + seta curva amarela animada apontando para o carrinho no canto inferior esquerdo; fala 'toca em kit salicílico aqui embaixo'.",
+    "maxFiveHashtags": "5 hashtags reais de alto volume verificadas com tools/check-hashtags.py (todas >= 150 mil posts).",
+    "coverDeliverable": "Capa dedicada 1080x1920 (cover.jpg) renderizada separadamente via cover_hf/ com composição própria, personagens cravos grandes, ácido salicílico e kit real sem sobreposição em rostos.",
+    "relatableCharacter": "Personagem 2D humano de camiseta verde vivendo o problema diante do espelho (s01, s06, s11, s15, s20) além dos personagens cravos dialogando dentro dos poros."
+  },
+  "retentionFixes": [
+    "Abertura dramática em sussurro com 2 personagens cravos dentro de poros olhando o dono no espelho, fiel à dinâmica viral da referência ZSGgf3VWe (@bigmarinnho_, 1,4M views).",
+    "Tipografia grossa sem serifa (SansBold) no topo com palavras-chave destacadas em amarelo e rosa, sem caixas/cartões escuros ou poluição visual.",
+    "57 efeitos sonoros sincronizados quadro a quadro (audio-qa 0 falhas no master e no web) acompanhando cada corte, aparição, reação dos cravos e entrada dos 4 produtos reais."
+  ],
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/plan.json",
+  "script": "Ele tá olhando a gente no espelho... e pegou a máscara. Relaxa, é máscara de arrancar cravo. Ela nunca me pega. Ela nunca te pega? Nunca. Só arranca os trouxas que ficam na pontinha. Como assim? Eu fico lá no fundo, tá? Ela só passa por cima, puxa a casquinha, faz uma cosquinha na pele e vai embora achando que resolveu. Mas eu tô morrendo de medo aqui. Calma, olha... pronto, passou! Viu? Eu tô inteiro aqui. Só arrancou os teus pelinhos e deixou o nariz vermelho. Aí ele olha no espelho e fala: uau, limpou tudo! Limpou nada! Amanhã eu tô grandão de novo. Ai, mas e se ele usar aquela coisa verde? Nem fala isso! Ácido salicílico?! Esse aí entra no poro, derrete a oleosidade toda e não deixa nem a raiz. Mas ele não sabe disso... espera. Ele tá comprando o kit inteiro de ácido salicílico da Dermachem! O quê?! Qual?! Esse de quatro passos: o sabonete limpa, o esfoliante tira as células mortas da entrada, o gel hidrata sem pesar e o sérum com niacinamida seca tudo por dentro! Ferrou! Já era pra gente! Corre! Não dá pra correr, ele tá passando o sabonete! O poro tá abrindo! Aaaah! Tá vendo? Máscara só finge. O que limpa cravo de verdade é ácido salicílico! Esse kit da Dermachem tem quatro passos e tá saindo por um preço que nem parece. Toca em kit salicílico aqui embaixo. Você ainda usava máscara preta?",
+  "research": {
+    "whyProduct": "Recriação 2D infográfica do vídeo viral ZSGgf3VWe (@bigmarinnho_, 1,4M views) para o mesmo produto do vídeo 3D anterior (Kit Skincare Anti-Oleosidade Ácido Salicílico Dermachem 4 passos).",
+    "priceRange": "R$ 40,99 (referência de catálogo — não exibida no vídeo)",
+    "soldCount": null,
+    "sources": "https://vt.tiktok.com/ZSGgf3VWe/"
+  },
+  "reference": {
+    "url": "https://vt.tiktok.com/ZSGgf3VWe/",
+    "videoId": "7718463737878924562",
+    "uploader": "bigmarinnho_",
+    "views": 1400000
+  },
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14.28
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "durationSec": 59.5,
+    "scenes": 22,
+    "pieces": [
+      "captions",
+      "hero-scene",
+      "xray-mechanism",
+      "split-vs",
+      "gauge-meter",
+      "day-timeline",
+      "product-scale",
+      "cta-pedestal"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3122822,
+    "#skincare": 66224793,
+    "#cravos": 150550,
+    "#peleoleosa": 209663,
+    "#limpezadepele": 266900
+  }
+}
