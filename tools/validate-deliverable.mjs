@@ -206,20 +206,31 @@ if (d.sfxProfile === "padrao-v3") {
     chk(rep3.coverage?.missing === 0, "audio-qa: 0 movimentos/eventos visuais sem efeito (faltam " + (rep3.coverage?.missing ?? "?") + ")");
   }
 }
-const probe = (f, args) => execFileSync("ffprobe", ["-v", "error", ...args, f]).toString().trim();
+const probe = (f, args) => {
+  try { return execFileSync("ffprobe", ["-v", "error", ...args, f], { stdio: ["ignore", "pipe", "pipe"] }).toString().trim(); }
+  catch { return null; }
+};
 const webMax = (isNew ? 8 : 10) * 1024 * 1024;
 for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-web.mp4", webMax]]) {
   const p = path.join(dir, f); const ex = fs.existsSync(p); chk(ex, `${f} existe`); if (!ex) continue;
   const sz = fs.statSync(p).size; if (max) chk(sz <= max, `${f} ≤ ${max / 1048576} MB (${(sz / 1048576).toFixed(1)} MB)`);
   const v = probe(p, ["-select_streams", "v:0", "-show_entries", "stream=codec_name,profile,pix_fmt,width,height", "-of", "csv=p=0"]);
-  chk(/^h264,High,1080,1920,yuv420p/.test(v), `${f} H.264 High 1080x1920 yuv420p (${v})`);
-  const a = probe(p, ["-select_streams", "a:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0"]); chk(a === "aac", `${f} áudio AAC`);
-  const dur = parseFloat(probe(p, ["-show_entries", "format=duration", "-of", "csv=p=0"])); if (isNew) chk(dur >= 45 && dur <= 60.5, `${f} 45–60 s (${dur.toFixed(1)} s)`); else chk(dur >= 30 && dur <= 45.5, `${f} 30–45 s (${dur.toFixed(1)} s)`);
+  chk(v !== null && /^h264,High,1080,1920,yuv420p/.test(v), `${f} H.264 High 1080x1920 yuv420p (${v ?? "ffprobe ausente ou falhou"})`);
+  const a = probe(p, ["-select_streams", "a:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0"]);
+  chk(a === "aac", `${f} áudio AAC${a === null ? " (ffprobe ausente ou falhou)" : ""}`);
+  const durRaw = probe(p, ["-show_entries", "format=duration", "-of", "csv=p=0"]);
+  const dur = durRaw !== null ? parseFloat(durRaw) : NaN;
+  const durTxt = Number.isFinite(dur) ? `${dur.toFixed(1)} s` : "ffprobe ausente ou falhou";
+  if (isNew) chk(Number.isFinite(dur) && dur >= 45 && dur <= 60.5, `${f} 45–60 s (${durTxt})`); else chk(Number.isFinite(dur) && dur >= 30 && dur <= 45.5, `${f} 30–45 s (${durTxt})`);
   const head = fs.readFileSync(p).subarray(0, 4096).toString("latin1"); const mo = head.indexOf("moov"), md = head.indexOf("mdat");
   chk(mo >= 0 && (md < 0 || mo < md), `${f} faststart (moov antes de mdat)`);
 }
 const cv = path.join(dir, "cover.jpg"); const cex = fs.existsSync(cv); chk(cex, "cover.jpg existe");
-if (cex) { chk(fs.statSync(cv).size <= 300 * 1024, "cover.jpg ≤ 300 KB"); chk(probe(cv, ["-show_entries", "stream=width,height", "-of", "csv=p=0"]) === "1080,1920", "cover.jpg 1080x1920"); }
+if (cex) {
+  chk(fs.statSync(cv).size <= 300 * 1024, "cover.jpg ≤ 300 KB");
+  const cvDim = probe(cv, ["-show_entries", "stream=width,height", "-of", "csv=p=0"]);
+  chk(cvDim === "1080,1920", `cover.jpg 1080x1920${cvDim === null ? " (ffprobe ausente ou falhou)" : ""}`);
+}
 {
   const created = String(d.createdAt || "");
   const slug = d.slug || path.basename(path.resolve(dir));
