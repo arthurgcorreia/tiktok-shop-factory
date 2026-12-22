@@ -27,8 +27,8 @@ def _find_lib():
 
 
 sys.path.insert(0, _find_lib())
-import importlib, clay3d as C
-importlib.reload(C)
+import importlib, clay3d as C, character3d as P3, scene_kit3d as SK
+importlib.reload(C); importlib.reload(P3); importlib.reload(SK)
 
 TL = json.load(open(ROOT + '/timeline.json', encoding='utf-8'))
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
@@ -41,8 +41,8 @@ SAMPLES = _opt('--samples', 6, int)
 DEVICE = _opt('--device', 'CPU')
 SH = {s['id']: s for s in TL['shots']}
 FPS = TL.get('fps', 30)
-def NF(): return SH[SHOT]['frames']
-def T0(): return SH[SHOT]['start']
+def NF(): return SH[SHOT]['frames'] if SHOT in SH else 1
+def T0(): return SH[SHOT]['start'] if SHOT in SH else 0.0
 def lf(video_t):
     """tempo do vídeo (s) -> frame local do shot"""
     return max(1, round((video_t - T0()) * FPS) + 1)
@@ -179,19 +179,27 @@ def product_set(path, cam_moves, floor_rgb=(0.84, 0.80, 0.94), sky=((0.70, 0.60,
     return o, cam, t
 
 
+def hero_product_stage(path, cam_moves, accent=(0.18, 0.72, 0.94), dark=False, height=4.8, x=0.0, z_extra=0.92, extra_props_fn=None):
+    """Palco 3D v2 recomendado para reveal do produto real (~75%), preenchendo os 3 terços verticais."""
+    return SK.hero_product_stage(
+        C, path, cam_moves, nf=NF(), accent=accent, dark=dark, height=height, x=x, z_extra=z_extra,
+        res=RES, samples=SAMPLES, extra_props_fn=extra_props_fn, cutout_fn=cutout_plane, shadow_fn=soft_shadow,
+    )
 
-# ------------------------------------------------------------------ shots (um def sNN() por shot do timeline.json)
+
+# ------------------------------------------------------------------ shots (um def sNN() por shot do timeline.json; s_cover() opcional para capa dedicada)
 # @@SHOTS@@
 
 # ------------------------------------------------------------------ execução (não mexer)
-BUILD = {k: v for k, v in globals().items() if k[:1] == 's' and k[1:].isdigit() and callable(v)}
+BUILD = {k: v for k, v in globals().items() if (k == 's_cover' or (k[:1] == 's' and k[1:].isdigit())) and callable(v)}
 BUILD[SHOT]()
 sc = bpy.context.scene
 os.makedirs(ROOT + '/blender/events', exist_ok=True)
-json.dump(EVENTS, open(ROOT + '/blender/events/%s.json' % SHOT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+if SHOT != 's_cover':
+    json.dump(EVENTS, open(ROOT + '/blender/events/%s.json' % SHOT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 if '--events-only' in args: sys.exit(0)
 os.makedirs(ROOT + '/blender/scenes', exist_ok=True)
-if TEST is None and ('--range' not in args or int(args[args.index('--range') + 1]) == 1):
+if TEST is None and SHOT != 's_cover' and ('--range' not in args or int(args[args.index('--range') + 1]) == 1):
     bpy.ops.wm.save_as_mainfile(filepath=ROOT + '/blender/scenes/%s.blend' % SHOT)
 sc.render.engine = 'CYCLES'; c = sc.cycles; c.samples = SAMPLES; c.use_denoising = True; c.device = 'CPU'
 c.use_adaptive_sampling = True; c.adaptive_threshold = 0.03; c.max_bounces = 3; c.diffuse_bounces = 1; c.glossy_bounces = 1

@@ -73,3 +73,19 @@ Referência de som: @curiio.lab (5,5 M views; análise em `examples/ref-analyses
 - O script de cenas Blender/overlay **exporta `visualEvents`** (toda keyframe de escala/posição/rotação/visibilidade/câmera e toda entrada de legenda/ícone, com `t` = frame/fps) para `audio/timeline.json`.
 - Depois do render (sem áudio): `tools/motion-scan.py` → `tools/sfx-place.py --motion-events` → `tools/audio-qa.py critique --video`. Limites v3: ≥ 0,10 s entre efeitos de tipos diferentes, ≤ 24 distintos por 10 s, nenhum trecho > 3,5 s sem efeito, média ≥ 4 por 10 s. Validador exige `sfxProfile: "padrao-v3"` + `sfxPlan`.
 - A referência real é seletiva e longa (sons de 1–3 s com ticks dentro; a 2ª metade bem mais densa) e **sem música**; nosso v3 é mais estrito (todo evento tem som). Se ficar carregado, simplifique o que se mexe na cena, não tire o efeito.
+
+## Densidade Visual 3D v2 — Cena Rica (obrigatório desde 22/12/2026)
+
+Para acabar com vídeos simples ("dois bonecos num fundo vazio", plástico liso e metade superior vazia no reveal), todo vídeo 3D novo segue a **Regra das 3 Camadas** em cada shot (`def sNN()`):
+
+1. **Camada 1 — Herói / Ação principal:** personagem `character_v2` atuando, corte transversal multi-peça, mecanismo interno animado ou recorte real do produto.
+2. **Camada 2 — Cenário 3D completo em profundidade:** ambiente real de `lib/blender/scene_kit3d.py` (`env_bathroom`, `env_cafe_date`, `env_living_room`, `env_bedroom`, `env_studio_stage`) ou bloco anatômico/mecânico rico com **≥ 4–6 elementos 3D** em primeiro, médio e fundo planos.
+3. **Camada 3 — Elemento dinâmico / infográfico 3D:** pelo menos 1 componente vivo dentro da cena (`gauge_3d`, `timer_3d`, `progress_bar_3d`, `badge_check_3d`, `badge_x_3d`, `magnifier_ring_3d`, `split_divider_3d`, `water_jet_3d`, `particle_burst_3d`, `prop_sparkles`, `prop_stink_waves`, `prop_heart_3d`).
+
+Padrões técnicos:
+- **Personagem `character_v2` (`lib/blender/character3d.py`):** corpo adulto completo (pernas, tênis com sola branca, cinto/colar), juntas contínuas em ombros/cotovelos/punhos, mãos com polegar e dedos, pálpebras piscando (`animate_blink`), respiração (`animate_breathe`) e expressões (`set_expression`).
+- **Materiais táteis & iluminação (`lib/blender/clay3d.py`):** use `clay_textured`, `tile_mat`, `wood_mat`, `metal_mat`, `glass_mat`, `emissive_mat` e `lighting_preset(...)` (`studio_bright`, `bathroom_clean`, `cozy_indoor`, `dramatic_macro`, `hero_product`).
+- **Cortes transversais multi-peça:** mínimo de 4 subcomponentes + 1 infográfico 3D + ação contínua.
+- **Reveal do produto sem vazio:** use `hero_product_stage` (arco luminoso + pedestal chanfrado duplo + partículas + props temáticos orbitando); proibido > 35% de céu/fundo morto.
+- **Skills e auditoria obrigatória antes do render:** siga `.agents/skills/blender-3d-director/SKILL.md`, valide com `python tools/audit-3d-scene.py work/<slug>/blender/<slug_underscore>_3d.py` e inspecione frames `--test` (incluindo `s_cover:1` para capa dedicada 3D) antes de renderizar tudo.
+

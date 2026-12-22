@@ -87,6 +87,7 @@ Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md
 - Final: **seta animada para o carrinho** (canto inferior esquerdo) + **pergunta para comentar**.
 - Ritmo: **troca visual a cada 2–3 s**; legendas de **1–2 palavras** por vez.
 - Duração **45–60 s**, 30 fps de movimento real (cena parada com zoom é proibida). 1080x1920.
+- **Densidade Visual 3D v2 — Cena Rica (obrigatório desde 22/12/2026):** todo shot `sNN()` aplica a **Regra das 3 Camadas** (herói/ação + cenário 3D completo com ≥ 4–6 elementos em profundidade + infográfico/efeito dinâmico 3D). Proibido "dois bonecos num fundo vazio" e proibido > 35% de céu morto no reveal do produto. Use `lib/blender/scene_kit3d.py` (`env_*`, `gauge_3d`, `timer_3d`, `magnifier_ring_3d`, `water_jet_3d`, `hero_product_stage`, props), `character_v2` em `lib/blender/character3d.py` (corpo completo, juntas contínuas, mãos com dedos, pálpebras, expressões) e materiais táteis/luzes de `lib/blender/clay3d.py` (`clay_textured`, `tile_mat`, `wood_mat`, `metal_mat`, `glass_mat`, `lighting_preset`). Skills versionadas em `.agents/skills/blender-3d-director/` e `.agents/skills/tiktok-3d-producer/`. Valide com `python tools/audit-3d-scene.py` e audite frames `--test` (incluindo `s_cover:1`) antes do render completo.
 
 ## 3. Voz
 - Sempre ElevenLabs voz **Will** `CstacWqMhJQlnfLPxRG4`, modelo **eleven_v4** (o mais novo), seguindo as boas práticas do V4: audio tags (`[curious]`, `[excited]`, `[surprised]`, `[short pause]`), pontuação para ritmo, MAIÚSCULA rara para ênfase, **números por extenso em pt-BR**.
