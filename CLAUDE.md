@@ -23,7 +23,7 @@ Vídeo que não está no app não existe para o Arthur. Uma entrega de vídeo s�
 4. **Fechar na fila**: marque o item na fila com o slug: `factory queue done <id> --slug <slug>` (se o vídeo não veio da fila, crie e assuma o item primeiro com `factory queue add` + `claim`).
 5. **Comprovar ao Arthur**: no fim, mostre o **hash do commit** e o caminho **`deliveries/<slug>/`**.
 
-**Publicação automática no app PWA:** toda entrega em `deliveries/<slug>/` na `main` é publicada sozinha no app único e universal (`github.com/arthurgcorreia/tiktok-shop-app` → `https://tiktok-shop-app-eta.vercel.app`). Sem separar por IA, sem dono e sem prioridade. **Proibido mexer no código do app ou fazer deploy na Vercel**: o vigia de `deliveries/` publica no app.
+**Publicação automática no app PWA:** toda entrega em `deliveries/<slug>/` na `main` dispara automaticamente `.github/workflows/publish-app.yml`, que valida a pasta, atualiza `deliveries/index.json` e sincroniza imediatamente o app único e universal (`github.com/arthurgcorreia/tiktok-shop-app` → `https://tiktok-shop-app-eta.vercel.app`) — funcionando igualmente para Grok Bot, Antigravity (nuvem) e execuções locais, sem depender de vigia externo. Sem separar por IA, sem dono e sem prioridade. Em entregas de vídeo normais, **não mexa no código do app nem faça deploy manual na Vercel**.
 
 ## 0.1 Orquestrador, GitHub e worktree (obrigatório desde 15/12/2026)
 

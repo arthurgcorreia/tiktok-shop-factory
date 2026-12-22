@@ -511,3 +511,71 @@ class MultiVoiceTests(unittest.TestCase):
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
+    def test_build_deliveries_index_and_ignore_index_json(self):
+        from importlib.machinery import SourceFileLoader
+        idx_mod = SourceFileLoader(
+            "build_deliveries_index",
+            os.path.join(REPO, "scripts", "build_deliveries_index.py"),
+        ).load_module()
+        data = idx_mod.build_index(REPO)
+        self.assertEqual(data["version"], 1)
+        self.assertEqual(data["repo"], "arthurgcorreia/tiktok-shop-factory")
+        self.assertEqual(data["branch"], "main")
+        items = data["deliverables"]
+        ids = [item["id"] for item in items]
+        self.assertIn("pasta-roxa-2d-v1", ids)
+        self.assertNotIn("LEGACY_SLUGS.txt", ids)
+        self.assertNotIn("index.json", ids)
+        self.assertEqual(ids[0], "pasta-roxa-2d-v1")
+        self.assertEqual(items, sorted(sorted(items, key=lambda x: x["id"]), key=lambda x: x["createdAt"], reverse=True))
+        for slug in (
+            "barbeador-3em1-3d-v1",
+            "desodorante-cristal-2d-v1",
+            "desodorante-cristal-2d-v2",
+            "desodorante-cristal-2d-v3",
+            "fronha-cetim-3d-v1",
+            "pasta-roxa-2d-v1",
+            "projetor-hy320-3d-v2",
+        ):
+            self.assertIn(slug, ids)
+        required_checks = (
+            "hookRealPain2s",
+            "beforeAfterInUse",
+            "friendStoryVoice",
+            "sfxLayerStandard",
+            "maxFiveHashtags",
+            "cartCtaFormat",
+            "coverDeliverable",
+            "noAiImageVideo",
+        )
+        pasta = next(item for item in items if item["id"] == "pasta-roxa-2d-v1")
+        self.assertGreater(pasta["videoBytes"], 0)
+        self.assertGreater(pasta["coverBytes"], 0)
+        self.assertEqual(len(pasta["videoSha1"]), 40)
+        self.assertEqual(len(pasta["coverSha1"]), 40)
+        self.assertEqual(len(pasta["commitSha"]), 40)
+        for key in required_checks:
+            self.assertIsInstance(pasta["prerenderChecks"][key], bool)
+
+        # Determinismo: duas execuções seguidas geram exatamente o mesmo JSON.
+        self.assertEqual(idx_mod.serialize_index(data), idx_mod.serialize_index(idx_mod.build_index(REPO)))
+
+        # validate-delivery.py --changed deve ignorar deliveries/index.json e LEGACY_SLUGS.txt.
+        val_mod = SourceFileLoader(
+            "validate_delivery",
+            os.path.join(REPO, "tools", "validate-delivery.py"),
+        ).load_module()
+        orig_run = val_mod.subprocess.run
+
+        class _FakeProc:
+            returncode = 0
+            stdout = "deliveries/index.json\ndeliveries/LEGACY_SLUGS.txt\ndeliveries/pasta-roxa-2d-v1/card.json\n"
+
+        val_mod.subprocess.run = lambda *a, **kw: _FakeProc()
+        try:
+            changed = val_mod._changed_delivery_dirs()
+        finally:
+            val_mod.subprocess.run = orig_run
+        self.assertEqual(changed, [os.path.join(val_mod.REPO, "deliveries", "pasta-roxa-2d-v1")])
+
+

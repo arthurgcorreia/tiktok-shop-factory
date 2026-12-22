@@ -1,0 +1,65 @@
+name: Publicar entregas no app
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "deliveries/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-app
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar Pillow
+        run: python -m pip install --upgrade pip pillow
+      - name: Validar entregas
+        run: python tools/validate-delivery.py
+      - name: Atualizar deliveries/index.json
+        run: python scripts/build_deliveries_index.py --write
+      - name: Publicar deliveries/index.json na main
+        run: |
+          if ! git diff --quiet -- deliveries/index.json || [ -n "$(git status --porcelain -- deliveries/index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add deliveries/index.json
+            git commit -m "chore(deliveries): atualiza deliveries/index.json"
+            git pull --rebase origin main
+            python scripts/build_deliveries_index.py --write
+            if ! git diff --quiet -- deliveries/index.json; then
+              git add deliveries/index.json
+              git commit --amend --no-edit
+            fi
+            git push origin HEAD:main
+          else
+            echo "deliveries/index.json já está atualizado"
+          fi
+      - name: Sincronizar app PWA imediatamente
+        env:
+          FACTORY_QUEUE_TOKEN: ${{ secrets.FACTORY_QUEUE_TOKEN }}
+        run: |
+          HEAD_SHA="$(git rev-parse HEAD)"
+          AUTH_ARGS=()
+          if [ -n "${FACTORY_QUEUE_TOKEN}" ]; then
+            AUTH_ARGS=(-H "Authorization: Bearer ${FACTORY_QUEUE_TOKEN}")
+          fi
+          RESP="$(curl -fsSL --retry 4 --retry-delay 5 \
+            -X POST "https://tiktok-shop-app-eta.vercel.app/api/deliverables/sync" \
+            -H "Content-Type: application/json" \
+            "${AUTH_ARGS[@]}" \
+            -d "{\"ref\":\"${HEAD_SHA}\"}")"
+          echo "${RESP}"
+          echo "${RESP}" | grep -q '"ok"[[:space:]]*:[[:space:]]*true'

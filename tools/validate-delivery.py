@@ -58,7 +58,7 @@ def _changed_delivery_dirs():
     dirs = set()
     for name in names:
         parts = name.replace("\\", "/").split("/")
-        if len(parts) >= 2 and parts[0] == "deliveries" and parts[1] not in ("LEGACY_SLUGS.txt",):
+        if len(parts) >= 3 and parts[0] == "deliveries" and parts[1] not in ("LEGACY_SLUGS.txt", "index.json"):
             dirs.add(os.path.join(REPO, "deliveries", parts[1]))
     return sorted(dirs)
 

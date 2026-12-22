@@ -48,5 +48,5 @@ Disparo manual no GitHub: Actions → "Insights de retenção" → Run workflow.
 
 Não existe radar da fila a cada 15 minutos neste repo. Não documente nem crie esse cron aqui.
 
-- O Grok vigia `deliveries/` e publica no app por conta própria (fora deste git).
+- A publicação no app deixou de depender do vigia externo do Grok Bot: agora é orientada a evento via `.github/workflows/publish-app.yml` (push em `deliveries/**` na `main`), que atualiza `deliveries/index.json` e chama `POST https://tiktok-shop-app-eta.vercel.app/api/deliverables/sync` (não é cron de 15 minutos).
 - Durante um item, a batida é `python factory.py queue heartbeat <id>`, a cada poucos segundos, até ~30 s. Isso não é agenda.
