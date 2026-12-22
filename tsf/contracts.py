@@ -74,6 +74,7 @@ def script_template(research, analysis):
         "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4). "
                        "Gancho: siga o padrão do que já deu certo (o vídeo que viralizou, corda-pular-3d-v1, é informativo e de curiosidade e abre com 'Como funciona uma corda de pular com rolamento?') e a referência deste vídeo. Quanto menos parecer anúncio, melhor. Sem frase fixa nem abertura obrigatória. "
                        "Desde 19/12/2026: gancho inicial muito forte e engraçado, com duplo sentido indireto e leve safadeza que combine com o produto; varie o termo (analytics/GANCHOS.md); sem nudez nem conteúdo explícito; personagem de alusão só se adulto. Se a referência tiver duplo sentido, preserve-o. "
+                       "Multi-voz (22/12/2026): se houver mais de 1 personagem falando, preencha voiceSegments com o narrador Will + vozes secundárias curadas de 'factory voices' (ver tsf/voices.py). "
                        "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
@@ -85,6 +86,7 @@ def script_template(research, analysis):
         "socialProofText": sold,
         "socialProofUnavailable": sold is None,
         "voiceText": "<PREENCHER [curious] abertura no padrão do que já deu certo e da referência. ... (audio tags do V4, números por extenso)>",
+        "voiceSegments": None,
         "title": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
         "shots": [
             {"id": "s01", "kind": "hook", "startWord": None, "desc": "<PREENCHER abertura no padrão do que já deu certo + título da cena>"},
@@ -226,6 +228,37 @@ def validate_script(s, research=None):
         v = ch.get(k)
         if not (isinstance(v, dict) and v.get("ok") is True and str(v.get("note", "")).strip()):
             errs.append("checks.%s precisa de ok=true + nota" % k)
+    vsegs = s.get("voiceSegments")
+    if vsegs is not None:
+        from tsf import voices as V
+        if not isinstance(vsegs, list) or not vsegs:
+            errs.append("voiceSegments deve ser uma lista não vazia (ou null para voz única)")
+        else:
+            has_narrator = False
+            joined_parts = []
+            for idx, seg in enumerate(vsegs, 1):
+                try:
+                    res = V.resolve_segment_voice(seg)
+                except ValueError as exc:
+                    errs.append("voiceSegments[%d]: %s" % (idx, exc))
+                    continue
+                if res["isNarrator"] and res["voiceId"] == V.NARRATOR["voiceId"]:
+                    has_narrator = True
+                if seg.get("pauseAfterMs") is not None:
+                    pm = seg.get("pauseAfterMs")
+                    if isinstance(pm, bool) or not isinstance(pm, (int, float)) or not (0 <= pm <= 1500):
+                        errs.append("voiceSegments[%d]: pauseAfterMs deve estar entre 0 e 1500 ms" % idx)
+                joined_parts.append(res["text"])
+            if not has_narrator:
+                errs.append("voiceSegments precisa ter pelo menos 1 trecho do narrador Will (%s)" % V.NARRATOR["voiceId"])
+            if len(joined_parts) == len(vsegs):
+                seg_words = _norm(speech_text(" ".join(joined_parts))).split()
+                vt_words = _norm(vt).split()
+                if seg_words != vt_words:
+                    errs.append(
+                        "texto falado de voiceSegments (%d palavras) diverge de voiceText (%d palavras)"
+                        % (len(seg_words), len(vt_words))
+                    )
     from tools.tiktok_insights.gate import script_errors
     errs.extend(script_errors(s))
     return errs, warns

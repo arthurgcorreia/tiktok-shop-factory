@@ -161,6 +161,9 @@ def build_deliverable(P, qa_passed=None, dry=False):
         sfxTimelinePlaced=checks["sfxTimelinePlaced"], audioQaPassed=checks["audioQaPassed"], audioQaReport="qa/audio/report.json",
         coverNotes=((s.get("cover") or {}).get("notes") or old.get("coverNotes") or ""),
     )
+    if vo.get("cast"):
+        d["voice"]["cast"] = vo["cast"]
+        d["audio"]["cast"] = vo["cast"]
     hc = s.get("hashtagCounts") if s.get("hashtagCounts") is not None else old.get("hashtagCounts")
     if hc is not None:
         d["hashtagCounts"] = hc

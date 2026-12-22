@@ -25,7 +25,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
     - Roteiro/deliverable com `createdAt` ≥ 2026-12-17: as notas (`checks`, `retentionFixes` ou `prerenderNotes`) precisam citar como este vídeo corrige cada momento recorrente (gancho: as palavras "gancho", "primeiro frame" ou "primeiro segundo"). Sem `analytics/learnings.json`, ou em entrega mais antiga, o validador não reprova.
 
 ## Som
-Voz Will `CstacWqMhJQlnfLPxRG4` no eleven_v4 (padrão permanente desde 14/12/2026; `voice` no deliverable.json), música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.
+Voz Will `CstacWqMhJQlnfLPxRG4` no eleven_v4 (padrão permanente desde 14/12/2026; `voice` no deliverable.json); quando houver mais de 1 personagem falando, elenco secundário curado via `voiceSegments` (`factory voices`, sem vozes rejeitadas, registrado em `voice.cast`; guia manual via `factory voice <slug> --guide`), música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.
 
 ## Arquivos
 video.mp4 (H.264 High yuv420p 1080x1920, AAC, faststart, 45–60 s) · video-web.mp4 ≤ 8 MB (CRF ~22) · cover.jpg 1080x1920 ≤ 300 KB (capa dedicada, `docs/CAPA_PADRAO.md`) · deliverable.json (productName exato, caption ≤ 5 hashtags com exatamente 1 `#tiktokshopbrasil` e tags ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, `hashtagCounts` com o `stats.videoCount` de cada tag, cartCta "<PRODUTO> AQUI", `coverNotes` em entrega nova). Sem `searchTerm` obrigatório e sem Creator Search Insights.

@@ -66,6 +66,9 @@ REQUIRED_IN_AGENTS = [
     "duplo sentido",
     "analytics/GANCHOS.md",
     "--original",
+    "Elenco multi-voz",
+    "voiceSegments",
+    "tS45q0QcrDHqHoaWdCDR",
 ]
 
 

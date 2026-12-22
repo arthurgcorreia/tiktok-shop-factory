@@ -107,6 +107,10 @@ def cmd_analyze(a):
 def cmd_stage(a):
     P = Project(a.slug)
     if not P.exists: raise StageError("projeto não existe: %s (rode 'factory analyze <link>' ou 'factory run <link>')" % P.root)
+    if a.cmd == "voice" and getattr(a, "guide", False):
+        from tsf import produce
+        produce.voice(P, guide=True)
+        return 0
     kw = {}
     if a.cmd == "render":
         kw = dict(test=a.test, backend=a.backend, only=a.shots)
@@ -115,6 +119,15 @@ def cmd_stage(a):
         run_stage(P, a.cmd, dry=a.dry_run, **kw)
     except StageWaiting:
         return WAITING
+    return 0
+
+
+def cmd_voices(a):
+    from tsf import voices as V
+    if a.json:
+        print(json.dumps(dict(narrator=V.NARRATOR, cast=list(V.SECONDARY_CAST.values()), rejectedIds=sorted(V.REJECTED_VOICE_IDS), rejectedNames=V.REJECTED_VOICE_LABELS), ensure_ascii=False, indent=2))
+    else:
+        print(V.format_catalog_table())
     return 0
 
 
@@ -212,8 +225,13 @@ def build_parser():
             s.add_argument("--test", help="SHOT:FRAME, ex.: s01:20 (renderiza 1 frame em qa/test/)")
             s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"], help="padrão runpod (A5000) desde 18/12/2026, com fallback local-cpu; auto = runpod se houver RUNPOD_API_KEY; local-cpu = Blender local (Antigravity)")
             s.add_argument("--shots", help="só estes shots: s03,s05")
+        if name == "voice":
+            s.add_argument("--guide", action="store_true", help="imprime o guia separado por personagem/voz para gerar no ElevenLabs Web sem chamar a API")
         if name == "deliver": s.add_argument("--to", help="pasta de assets do app (sobrescreve paths.app_export_dir)")
         s.set_defaults(fn=cmd_stage)
+    vs = sub.add_parser("voices", help="catálogo curado de vozes pt-BR (narrador Will + elenco secundário + rejeitadas)")
+    vs.add_argument("--json", action="store_true", help="saída em JSON")
+    vs.set_defaults(fn=cmd_voices)
     st = sub.add_parser("status", help="estado dos projetos"); st.add_argument("slug", nargs="?"); st.set_defaults(fn=cmd_status)
     q = sub.add_parser("queue", help="fila compartilhada"); qs = q.add_subparsers(dest="qcmd", required=True)
     x = qs.add_parser("add"); x.add_argument("link"); x.add_argument("--slug"); x.add_argument("--priority", type=int, default=0); x.add_argument("--note")

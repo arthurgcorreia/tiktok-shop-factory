@@ -292,3 +292,222 @@ class RenderBackendPadrao(unittest.TestCase):
     def test_local_cpu_explicito_nunca_vai_ao_runpod(self):
         self.assertEqual(self._run(backend="local-cpu"), ["local-cpu"])
         self.assertEqual(self._run(test="s01:1"), ["local-cpu"])
+
+
+class MultiVoiceTests(unittest.TestCase):
+    def setUp(self):
+        self.s = json.load(open(os.path.join(FIX, "script.json"), encoding="utf-8"))
+        self.r = json.load(open(os.path.join(FIX, "research.json"), encoding="utf-8"))
+
+    def _make_split_segments(self, script):
+        from tsf import contracts as K
+        words = K.speech_text(script["voiceText"]).split()
+        # Divide em 3 trechos mantendo exatamente as mesmas palavras faladas
+        p1 = " ".join(words[:10])
+        p2 = " ".join(words[10:16])
+        p3 = " ".join(words[16:])
+        return [
+            {"speaker": "Narrador", "role": "narrator", "text": "[curious] " + p1, "pauseAfterMs": 120},
+            {"speaker": "Colega zoeiro", "role": "colega_zoeiro", "text": "[chuckles] " + p2, "pauseAfterMs": 140},
+            {"speaker": "Narrador", "role": "narrator", "text": "[excited] " + p3, "pauseAfterMs": 0},
+        ]
+
+    def test_catalog_clean_and_rejected_regex_no_false_positive(self):
+        from tsf import voices as V
+        self.assertEqual(V.NARRATOR["voiceId"], "CstacWqMhJQlnfLPxRG4")
+        for role, entry in V.SECONDARY_CAST.items():
+            rej, reason = V.is_rejected_voice(entry["voiceId"], entry["voiceName"])
+            self.assertFalse(rej, (role, entry, reason))
+        # Luciano e Lucinda não podem ser confundidos com Lucas
+        self.assertFalse(V.is_rejected_voice(voice_name="Luciano - Energetic & Dynamic (Gudi)")[0])
+        self.assertFalse(V.is_rejected_voice(voice_name="Lucinda - Earthy and Wise")[0])
+        # Vozes rejeitadas devem ser bloqueadas
+        self.assertTrue(V.is_rejected_voice(voice_id="33B4UnXyTNbgLmdEDh5P")[0])
+        self.assertTrue(V.is_rejected_voice(voice_name="Keren - Young Brazilian Female")[0])
+        self.assertTrue(V.is_rejected_voice(voice_name="Matheus - Friendly")[0])
+        self.assertTrue(V.is_rejected_voice(voice_name="Lendário")[0])
+        self.assertTrue(V.is_rejected_voice(voice_name="Lucas")[0])
+        # resolve_segment_voice
+        r_narr = V.resolve_segment_voice({"speaker": "Narrador", "role": "narrator", "text": "Oi"})
+        self.assertEqual(r_narr["voiceId"], V.NARRATOR["voiceId"])
+        r_lax = V.resolve_segment_voice({"speaker": "Colega", "role": "colega_zoeiro", "text": "Eita!"})
+        self.assertEqual(r_lax["voiceId"], "tS45q0QcrDHqHoaWdCDR")
+        with self.assertRaises(ValueError):
+            V.resolve_segment_voice({"speaker": "Colega", "role": "colega_zoeiro", "voiceId": "33B4UnXyTNbgLmdEDh5P", "voiceName": "Keren", "text": "Eita!"})
+        # guia manual agrupado por voz
+        g = V.format_manual_tts_guide({"voiceText": "Oi", "voiceSegments": [
+            {"speaker": "Narrador", "role": "narrator", "text": "Parte um."},
+            {"speaker": "Colega", "role": "colega_zoeiro", "text": "Parte dois!"},
+            {"speaker": "Narrador", "role": "narrator", "text": "Parte três."},
+        ]})
+        self.assertIn("Eleven v4", g)
+        self.assertIn("Portuguese", g)
+        self.assertIn("tS45q0QcrDHqHoaWdCDR", g)
+        self.assertIn("Parte 01, Parte 03", g)
+
+    def test_validate_script_voice_segments(self):
+        from tsf import contracts as K
+        segs = self._make_split_segments(self.s)
+        ok_s = dict(self.s, voiceSegments=segs)
+        errs, _ = K.validate_script(ok_s, self.r)
+        self.assertEqual(errs, [])
+
+        # Voz rejeitada deve falhar
+        bad_rej = json.loads(json.dumps(ok_s))
+        bad_rej["voiceSegments"][1] = {"speaker": "Colega", "voiceId": "33B4UnXyTNbgLmdEDh5P", "voiceName": "Keren", "text": segs[1]["text"]}
+        errs, _ = K.validate_script(bad_rej, self.r)
+        self.assertTrue(any("voz proibida" in e for e in errs), errs)
+
+        # Narrador trocado deve falhar
+        bad_narr = json.loads(json.dumps(ok_s))
+        bad_narr["voiceSegments"][0]["voiceId"] = "tS45q0QcrDHqHoaWdCDR"
+        errs, _ = K.validate_script(bad_narr, self.r)
+        self.assertTrue(any("Will" in e for e in errs), errs)
+
+        # Texto divergente de voiceText deve falhar
+        bad_txt = json.loads(json.dumps(ok_s))
+        bad_txt["voiceSegments"][1]["text"] = "texto completamente diferente"
+        errs, _ = K.validate_script(bad_txt, self.r)
+        self.assertTrue(any("diverge" in e for e in errs), errs)
+
+    def test_cli_voices_and_guide(self):
+        p = _factory("voices", "--json")
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+        data = json.loads(p.stdout)
+        self.assertEqual(data["narrator"]["voiceId"], "CstacWqMhJQlnfLPxRG4")
+        self.assertTrue(any(c["role"] == "colega_zoeiro" and c["voiceId"] == "tS45q0QcrDHqHoaWdCDR" for c in data["cast"]))
+
+        tmp = tempfile.mkdtemp()
+        try:
+            env = {"TSF_WORK_DIR": os.path.join(tmp, "work")}
+            s_multi = dict(self.s, voiceSegments=self._make_split_segments(self.s))
+            sdir = os.path.join(env["TSF_WORK_DIR"], "teste-guia-v1")
+            os.makedirs(os.path.join(sdir, "contracts"), exist_ok=True)
+            json.dump(s_multi, open(os.path.join(sdir, "contracts", "script.json"), "w", encoding="utf-8"), ensure_ascii=False)
+            g = _factory("voice", "teste-guia-v1", "--guide", env=env)
+            self.assertEqual(g.returncode, 0, g.stdout + g.stderr)
+            self.assertIn("Lax", g.stdout)
+            self.assertIn("tS45q0QcrDHqHoaWdCDR", g.stdout)
+            self.assertTrue(os.path.isfile(os.path.join(sdir, "audio", "vo_manual_guide.md")))
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+    def test_produce_voice_multivoice_dry_and_stitch(self):
+        import array, base64, io, math, wave
+        from unittest import mock
+        from tsf.config import detect_tool
+        if not detect_tool("ffmpeg"):
+            self.skipTest("ffmpeg ausente")
+        tmp = tempfile.mkdtemp()
+        old_wd = os.environ.get("TSF_WORK_DIR")
+        os.environ["TSF_WORK_DIR"] = os.path.join(tmp, "work")
+        try:
+            from tsf import config as C; C.load(reload=True)
+            from tsf.util import Project, write_json
+            from tsf import produce
+            P = Project("multi-voz-teste-v1").ensure()
+            segs = [
+                {"speaker": "Narrador", "role": "narrator", "text": "Olha isso.", "pauseAfterMs": 120},
+                {"speaker": "Colega zoeiro", "role": "colega_zoeiro", "text": "Eita Beto!", "pauseAfterMs": 140},
+                {"speaker": "Narrador", "role": "narrator", "text": "Bora lá.", "pauseAfterMs": 0},
+            ]
+            write_json(P.contract("script.json"), dict(self.s, voiceText="Olha isso. Eita Beto! Bora lá.", voiceSegments=segs))
+
+            # dry-run
+            meta_dry = produce.voice(P, dry=True)
+            self.assertTrue(meta_dry["multiVoice"])
+            self.assertEqual(len(meta_dry["cast"]), 1)
+            self.assertEqual(meta_dry["cast"][0]["voiceId"], "tS45q0QcrDHqHoaWdCDR")
+
+            # modo real com mock de tts_request devolvendo WAVs curtos codificados em MP3/PCM via ffmpeg
+            def fake_mp3_b64(amp, dur_s=0.4, sr=48000):
+                n = int(sr * dur_s)
+                pcm = array.array("h", [int(amp * math.sin(2 * math.pi * 440.0 * i / sr)) for i in range(n)])
+                wav_p = os.path.join(tmp, "t_%d.wav" % amp)
+                mp3_p = os.path.join(tmp, "t_%d.mp3" % amp)
+                with wave.open(wav_p, "wb") as wf:
+                    wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr); wf.writeframes(pcm.tobytes())
+                subprocess.run([detect_tool("ffmpeg"), "-v", "error", "-y", "-i", wav_p, "-c:a", "libmp3lame", "-b:a", "128k", mp3_p], check=True)
+                return base64.b64encode(open(mp3_p, "rb").read()).decode()
+
+            def fake_align(txt):
+                chars = list(txt)
+                t = 0.0
+                st, en = [], []
+                for _ in chars:
+                    st.append(round(t, 3)); en.append(round(t + 0.02, 3)); t += 0.025
+                return {"characters": chars, "character_start_times_seconds": st, "character_end_times_seconds": en}
+
+            calls = []
+            def fake_tts(text, vid, model_id, fmt, lang):
+                calls.append((vid, text))
+                amp = 10000 if vid == "CstacWqMhJQlnfLPxRG4" else 3500
+                return {"audio_base64": fake_mp3_b64(amp), "alignment": fake_align(text)}
+
+            with mock.patch.object(produce, "tts_request", side_effect=fake_tts):
+                meta = produce.voice(P)
+            self.assertEqual([c[0] for c in calls], ["CstacWqMhJQlnfLPxRG4", "tS45q0QcrDHqHoaWdCDR", "CstacWqMhJQlnfLPxRG4"])
+            self.assertTrue(meta["multiVoice"])
+            self.assertEqual(len(meta["segments"]), 3)
+            self.assertTrue(os.path.isfile(P.p("audio", "vo.wav")))
+            tx = json.load(open(P.p("audio", "tx", "transcript.json"), encoding="utf-8"))
+            speakers = [w["speaker"] for w in tx]
+            self.assertIn("Colega zoeiro", speakers)
+            starts = [w["start"] for w in tx]
+            self.assertEqual(starts, sorted(starts))
+            # Checa que o segmento 2 (colega) começa depois do segmento 1 + pausa (~0.4 + 0.12) / 1.05
+            first_colega = next(w for w in tx if w["speaker"] == "Colega zoeiro")
+            self.assertGreater(first_colega["start"], 0.45)
+        finally:
+            if old_wd is None: os.environ.pop("TSF_WORK_DIR", None)
+            else: os.environ["TSF_WORK_DIR"] = old_wd
+            shutil.rmtree(tmp, ignore_errors=True)
+
+    def test_validate_deliverable_mjs_voice_cast(self):
+        from tsf.config import detect_tool
+        node = detect_tool("node")
+        if not node:
+            self.skipTest("node ausente")
+        tmp = tempfile.mkdtemp()
+        try:
+            src = os.path.join(REPO, "deliveries", "corda-pular-100dias-3d-v1")
+            shutil.copy2(os.path.join(src, "cover.jpg"), os.path.join(tmp, "cover.jpg"))
+            shutil.copy2(os.path.join(src, "video-web.mp4"), os.path.join(tmp, "video-web.mp4"))
+            shutil.copy2(os.path.join(src, "video-web.mp4"), os.path.join(tmp, "video.mp4"))
+            base_deliv = {
+                "slug": "teste-cast-3d-v1",
+                "createdAt": "2026-12-22",
+                "format": "3d-explainer",
+                "productName": "Produto Teste",
+                "caption": "Teste #tiktokshopbrasil #dicasdecasa",
+                "hashtagCounts": {"#tiktokshopbrasil": 3000000, "#dicasdecasa": 4000000},
+                "cartCta": "PRODUTO AQUI",
+                "spokenCta": "toca em produto aqui embaixo",
+                "commentQuestion": "Curtiu?",
+                "socialProofUnavailable": True,
+                "productRevealPct": 0.75,
+                "coverNotes": "Capa dedicada 1080x1920 com alto contraste e produto em destaque sem cobrir o rosto.",
+                "voice": {
+                    "name": "Will",
+                    "voiceId": "CstacWqMhJQlnfLPxRG4",
+                    "model": "eleven_v4",
+                    "cast": [{"speaker": "Colega zoeiro", "role": "colega_zoeiro", "voiceName": "Lax", "voiceId": "tS45q0QcrDHqHoaWdCDR", "model": "eleven_v4"}],
+                },
+                "prerenderChecks": {},
+            }
+            json.dump(base_deliv, open(os.path.join(tmp, "deliverable.json"), "w", encoding="utf-8"))
+            p_ok = subprocess.run([node, os.path.join(REPO, "tools", "validate-deliverable.mjs"), tmp], capture_output=True, text=True, encoding="utf-8")
+            self.assertIn("ok    voice.cast[0] tem speaker, voiceId e voiceName", p_ok.stdout)
+            self.assertIn("ok    voice.cast[0] (Lax) não usa voz rejeitada", p_ok.stdout)
+            self.assertIn("ok    voice.cast[0] usa modelo eleven_v4", p_ok.stdout)
+
+            bad = json.loads(json.dumps(base_deliv))
+            bad["voice"]["cast"] = [{"speaker": "Colega", "role": "colega_zoeiro", "voiceName": "Keren", "voiceId": "33B4UnXyTNbgLmdEDh5P", "model": "eleven_v3"}]
+            json.dump(bad, open(os.path.join(tmp, "deliverable.json"), "w", encoding="utf-8"))
+            p_bad = subprocess.run([node, os.path.join(REPO, "tools", "validate-deliverable.mjs"), tmp], capture_output=True, text=True, encoding="utf-8")
+            self.assertEqual(p_bad.returncode, 1)
+            self.assertIn("não usa voz rejeitada", p_bad.stdout)
+            self.assertIn("usa modelo eleven_v4", p_bad.stdout)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+

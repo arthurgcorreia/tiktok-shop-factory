@@ -89,6 +89,28 @@ if (isNew) {
   const vo = d.voice || {};
   chk(vo.voiceId === "CstacWqMhJQlnfLPxRG4", `voz Will (voiceId CstacWqMhJQlnfLPxRG4; tem ${vo.voiceId})`);
   chk(vo.model === "eleven_v4" || (vo.model === "eleven_v3" && vo.v4Unavailable === true), `modelo de voz eleven_v4 (tem ${vo.model})`);
+  // Elenco multi-voz (desde 22/12/2026): se houver vo.cast, bloquear vozes rejeitadas e exigir campos + eleven_v4
+  if (vo.cast !== undefined) {
+    const rejectedIds = new Set([
+      "33B4UnXyTNbgLmdEDh5P", "36rVQA1AOIPwpA3Hg1tC", "rpNe0HOx7heUulPiOEaG",
+      "Qrdut83w0Cr152Yb4Xn3", "o1OFbwdvCgUIEgO4HfqF", "7lu3ze7orhWaNeSPowWx",
+      "SVgp5d1fyFQRW1eQbwkq", "TKhYICZ7DQCllNhOa4DT", "GIuLCSVfgJaUuh7hYOY8",
+      "4za2kOXGgUd57HRSQ1fn",
+    ]);
+    const rejectedNameRe = /\b(keren|matheus|diego|paulo\s+radames|lucas|lend[aá]rio)\b/i;
+    chk(Array.isArray(vo.cast), "voice.cast é uma lista");
+    if (Array.isArray(vo.cast)) {
+      vo.cast.forEach((c, i) => {
+        const tag = `voice.cast[${i}]`;
+        chk(!!c && typeof c === "object" && s(c.speaker) && s(c.voiceId) && s(c.voiceName), `${tag} tem speaker, voiceId e voiceName`);
+        if (c && typeof c === "object") {
+          const normName = String(c.voiceName || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+          chk(!rejectedIds.has(c.voiceId) && !rejectedNameRe.test(normName), `${tag} (${c.voiceName || c.voiceId}) não usa voz rejeitada`);
+          chk(c.model === "eleven_v4" || (c.model === "eleven_v3" && vo.v4Unavailable === true), `${tag} usa modelo eleven_v4 (tem ${c.model})`);
+        }
+      });
+    }
+  }
 }
 if (is2d) {
   // Modo 2D: só peças validadas pelo tools/validate-pieces.py (library/index.json)

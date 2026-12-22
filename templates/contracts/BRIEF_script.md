@@ -7,6 +7,7 @@ Gancho no padrão do que já deu certo e da referência do vídeo (o vídeo que 
 O personagem volta resolvido perto do CTA (shot `character`).
 
 Boas práticas do V4 na `voiceText`: `[curious]` no gancho, `[excited]` na virada, `[surprised]` no satisfatório, `[short pause]` para respiro; pontuação dita o ritmo; números por extenso ("mil quatrocentos e cinquenta watts").
+Elenco multi-voz (desde 22/12/2026): se houver mais de 1 personagem falando no roteiro, preencha também `voiceSegments` (com o texto falado idêntico ao `voiceText`), mantendo Will (`CstacWqMhJQlnfLPxRG4`) como narrador e escolhendo vozes secundárias curadas em `factory voices` (`tsf/voices.py`; nunca vozes rejeitadas). Para gerar manualmente na web, use `factory voice <slug> --guide`.
 
 Shots: um a cada 2–3 s (~18–24). `startWord` = palavras exatas da fala onde o corte acontece. O shot `product` (foto real) tem que cair perto de 75% do vídeo.
 Pílulas de 1–3 palavras em cada ideia; a pílula do `cartCta` entra no CTA e fica até o fim.

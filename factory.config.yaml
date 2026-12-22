@@ -26,6 +26,20 @@ voice:
   atempo: 1.05                    # acelera levemente a fala (1.05–1.08 nos vídeos aprovados)
   loudnorm_lufs: -16              # nível da voz antes da mixagem
   allow_v3_fallback: false        # só true se o V4 estiver fora do ar; fica registrado no deliverable
+  cast_pause_ms: 120              # pausa padrão (ms) na troca de personagem em roteiros multi-voz
+  cast:                           # vozes secundárias curadas pt-BR (ver 'factory voices' e tsf/voices.py)
+    colega_zoeiro: tS45q0QcrDHqHoaWdCDR
+    jovem_masculino: 2CECaLAGTS5NRGxgbcxr
+    jovem_descontraido: E9a8LlXPNWtyvvSoZzrb
+    animacao_energetico: FOhTvAmqIK234DPck9zT
+    jovem_feminina: GDzHdQOi6jjf8zaXhCYD
+    feminina_vendas: ohZOfA9iwlZ5nOsoY7LB
+    feminina_suave: RGymW84CSmfVugnA5tvA
+    feminina_vibrante: r2fkFV8WAqXq2AqBpgJT
+    especialista_masc: czvzJwIVS2asEKnthV40
+    senior_masc: rnJZLKxtlBZt77uIED10
+    humor_idoso: RGbeQtiShYRDVCrd9b9w
+    senior_fem: fs3nd19KF2GO2hLTzkBm
 
 video:
   fps: 30

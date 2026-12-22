@@ -50,10 +50,14 @@ def script(P, dry=False):
     if errs:
         raise StageWaiting("preencha %s (brief: contracts/BRIEF_script.md): %s" % (os.path.relpath(path, C.REPO), "; ".join(errs[:8])))
     with open(P.p("audio", "vo_prompt.txt"), "w", encoding="utf-8") as f: f.write(s["voiceText"])
+    if s.get("voiceSegments"):
+        from tsf import voices as V
+        guide_txt = V.format_manual_tts_guide(s, model=C.get("voice.model_id") or "eleven_v4", language=C.get("voice.language_code") or "pt")
+        with open(P.p("audio", "vo_manual_guide.md"), "w", encoding="utf-8", newline="\n") as f: f.write(guide_txt + "\n")
     return s
 
 
-# ------------------------------------------------------------------ voice (ElevenLabs Will V4)
+# ------------------------------------------------------------------ voice (ElevenLabs Will V4 + elenco multi-voz)
 def _words_from_alignment(al, tempo):
     chars, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
     words, cur, t0, t1, depth = [], "", None, None, 0
@@ -70,6 +74,62 @@ def _words_from_alignment(al, tempo):
     return [dict(text=w["text"], start=round(w["start"] / tempo, 3), end=round(w["end"] / tempo, 3)) for w in words]
 
 
+def _safe_speaker_slug(name):
+    s = unicodedata.normalize("NFD", str(name or "").lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]+", "_", s).strip("_") or "voz"
+
+
+def _read_pcm16_mono(path):
+    import array, wave
+    with wave.open(path, "rb") as w:
+        sr = w.getframerate()
+        ch = w.getnchannels()
+        sw = w.getsampwidth()
+        if ch != 1 or sw != 2:
+            raise StageError("WAV de segmento inesperado (%s: %dch, %d bytes/amostra)" % (path, ch, sw))
+        samples = array.array("h")
+        samples.frombytes(w.readframes(w.getnframes()))
+    return sr, samples
+
+
+def _write_pcm16_mono(path, sr, samples):
+    import wave
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(samples.tobytes())
+
+
+def _active_rms(samples, sr, gate_db=-40.0):
+    if not samples:
+        return 0.0
+    win = max(1, int(sr * 0.02))
+    thr = 32767.0 * (10.0 ** (gate_db / 20.0))
+    thr_sq = thr * thr
+    active_sq = 0.0
+    active_n = 0
+    total = len(samples)
+    for i in range(0, total, win):
+        chunk = samples[i:i + win]
+        if not chunk:
+            continue
+        ms = sum(x * x for x in chunk) / len(chunk)
+        if ms >= thr_sq:
+            active_sq += ms * len(chunk)
+            active_n += len(chunk)
+    return math.sqrt(active_sq / active_n) if active_n else 0.0
+
+
+def _apply_gain_pcm16(samples, gain):
+    import array
+    if abs(gain - 1.0) < 1e-4:
+        return samples
+    out = array.array("h", [max(-32768, min(32767, int(round(x * gain)))) for x in samples])
+    return out
+
+
 def tts_request(text, voice_id, model_id, fmt, lang):
     key = os.environ.get("ELEVENLABS_API_KEY")
     if not key: raise StageError("ELEVENLABS_API_KEY não definida (.env ou ambiente)")
@@ -84,14 +144,146 @@ def tts_request(text, voice_id, model_id, fmt, lang):
         raise StageError("ElevenLabs %s: %s" % (e.code, e.read().decode("utf-8", "replace")[:500]))
 
 
-def voice(P, dry=False):
+def _tts_with_fallback(text, vid, model, fmt, lang):
+    try:
+        return tts_request(text, vid, model, fmt, lang), model, False
+    except StageError as e:
+        if C.get("voice.allow_v3_fallback") and "model" in str(e).lower():
+            log("V4 indisponível; usando eleven_v3 (registrado como v4Unavailable)", kind="warn")
+            return tts_request(text, vid, "eleven_v3", fmt, lang), "eleven_v3", True
+        raise
+
+
+def voice(P, dry=False, guide=False):
+    import array
     s = read_json(P.contract("script.json"))
     if not s: raise StageError("script.json ausente: rode 'factory script %s'" % P.slug)
     vid, model = C.get("voice.voice_id"), C.get("voice.model_id")
+    lang, fmt = C.get("voice.language_code"), C.get("voice.output_format")
     if vid != "CstacWqMhJQlnfLPxRG4": log("ATENÇÃO: voice_id diferente do Will (padrão permanente)", kind="warn")
     tempo = float(C.get("voice.atempo") or 1.0)
+    lufs = C.get("voice.loudnorm_lufs") or -16
     raw, wav, tx = P.p("audio", "vo_raw.mp3"), P.p("audio", "vo.wav"), P.p("audio", "tx", "transcript.json")
-    meta = dict(name=C.get("voice.voice_name"), voiceId=vid, model=model, atempo=tempo, loudnorm=C.get("voice.loudnorm_lufs"))
+    meta = dict(name=C.get("voice.voice_name"), voiceId=vid, model=model, atempo=tempo, loudnorm=lufs)
+
+    if guide:
+        from tsf import voices as V
+        guide_txt = V.format_manual_tts_guide(s, model=model or "eleven_v4", language=lang or "pt")
+        guide_path = P.p("audio", "vo_manual_guide.md")
+        os.makedirs(os.path.dirname(guide_path), exist_ok=True)
+        with open(guide_path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(guide_txt + "\n")
+        print(guide_txt)
+        log("guia manual salvo em %s" % os.path.relpath(guide_path, C.REPO), kind="ok")
+        return {"guide": guide_path}
+
+    raw_segs = s.get("voiceSegments")
+    if isinstance(raw_segs, list) and raw_segs:
+        from tsf import voices as V
+        try:
+            resolved = [V.resolve_segment_voice(seg) for seg in raw_segs]
+        except ValueError as exc:
+            raise StageError("voiceSegments inválido: %s" % exc)
+        cast, seen_cast = [], set()
+        for seg in resolved:
+            if not seg["isNarrator"]:
+                ck = (seg["speaker"], seg["voiceId"])
+                if ck not in seen_cast:
+                    seen_cast.add(ck)
+                    cast.append(dict(speaker=seg["speaker"], role=seg["role"], voiceName=seg["voiceName"], voiceId=seg["voiceId"], model=model))
+        meta.update(multiVoice=True, cast=cast)
+        if dry:
+            words, t = [], 0.3
+            for seg in resolved:
+                for w in K.speech_text(seg["text"]).split():
+                    words.append(dict(text=w, start=round(t, 3), end=round(t + 0.28, 3), speaker=seg["speaker"], voiceId=seg["voiceId"]))
+                    t += 0.345
+                t += 0.12
+            log("dry-run: multi-voz com %d segmentos (%d vozes secundárias)" % (len(resolved), len(cast)), kind="warn")
+            write_json(tx, words); meta["dryRun"] = True
+            write_json(P.p("audio", "voice.json"), meta); return meta
+
+        seg_dir = P.p("audio", "segments")
+        os.makedirs(seg_dir, exist_ok=True)
+        default_switch_pause = int(C.get("voice.cast_pause_ms") if C.get("voice.cast_pause_ms") is not None else 120)
+        seg_data = []
+        used_model = model
+        any_v4_unavail = False
+        for idx, seg in enumerate(resolved, 1):
+            safe_spk = _safe_speaker_slug(seg["speaker"])
+            res, m_used, unavail = _tts_with_fallback(seg["text"], seg["voiceId"], model, fmt, lang)
+            if unavail:
+                any_v4_unavail = True
+                used_model = m_used
+            seg_mp3 = os.path.join(seg_dir, "seg_%02d_%s.mp3" % (idx, safe_spk))
+            seg_wav = os.path.join(seg_dir, "seg_%02d_%s.wav" % (idx, safe_spk))
+            with open(seg_mp3, "wb") as f:
+                f.write(base64.b64decode(res["audio_base64"]))
+            run([ffmpeg(), "-v", "error", "-y", "-i", seg_mp3, "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", seg_wav])
+            sr, samples = _read_pcm16_mono(seg_wav)
+            al = res.get("alignment") or res.get("normalized_alignment")
+            nxt = resolved[idx] if idx < len(resolved) else None
+            if seg.get("pauseAfterMs") is not None:
+                pause_ms = int(seg["pauseAfterMs"])
+            elif nxt is None:
+                pause_ms = 0
+            elif nxt["voiceId"] != seg["voiceId"]:
+                pause_ms = default_switch_pause
+            else:
+                pause_ms = 40
+            seg_data.append(dict(index=idx, seg=seg, sr=sr, samples=samples, rms=_active_rms(samples, sr),
+                                 al=al, pauseMs=pause_ms, mp3=os.path.relpath(seg_mp3, P.root), wav=os.path.relpath(seg_wav, P.root)))
+
+        narr_rms_vals = [x["rms"] for x in seg_data if x["seg"]["isNarrator"] and x["rms"] > 0]
+        target_rms = sum(narr_rms_vals) / len(narr_rms_vals) if narr_rms_vals else 0.0
+        min_gain, max_gain = 10.0 ** (-8.0 / 20.0), 10.0 ** (8.0 / 20.0)
+        peak_ceil = 32767.0 * (10.0 ** (-1.0 / 20.0))
+
+        stitched = array.array("h")
+        sr_out = seg_data[0]["sr"]
+        all_words = []
+        offset_s = 0.0
+        seg_meta = []
+        for item in seg_data:
+            samples = item["samples"]
+            if not item["seg"]["isNarrator"] and target_rms > 0 and item["rms"] > 0:
+                gain = max(min_gain, min(max_gain, target_rms / item["rms"]))
+                peak = max((abs(x) for x in samples), default=0)
+                if peak > 0 and peak * gain > peak_ceil:
+                    gain = peak_ceil / peak
+                samples = _apply_gain_pcm16(samples, gain)
+            dur_s = len(samples) / float(sr_out)
+            words = _words_from_alignment(item["al"], 1.0)
+            for w in words:
+                all_words.append(dict(
+                    text=w["text"],
+                    start=round((offset_s + w["start"]) / tempo, 3),
+                    end=round((offset_s + w["end"]) / tempo, 3),
+                    speaker=item["seg"]["speaker"],
+                    voiceId=item["seg"]["voiceId"],
+                ))
+            stitched.extend(samples)
+            pause_frames = int(round(sr_out * (item["pauseMs"] / 1000.0)))
+            if pause_frames > 0:
+                stitched.extend(array.array("h", [0] * pause_frames))
+            seg_meta.append(dict(
+                index=item["index"], speaker=item["seg"]["speaker"], role=item["seg"]["role"],
+                voiceId=item["seg"]["voiceId"], voiceName=item["seg"]["voiceName"],
+                durationS=round(dur_s, 3), pauseAfterMs=item["pauseMs"], file=item["mp3"],
+            ))
+            offset_s += dur_s + (pause_frames / float(sr_out))
+
+        stitched_wav = P.p("audio", "vo_stitched.wav")
+        _write_pcm16_mono(stitched_wav, sr_out, stitched)
+        run([ffmpeg(), "-v", "error", "-y", "-i", stitched_wav, "-af", "atempo=%g,loudnorm=I=%s:TP=-1.5:LRA=11" % (tempo, lufs), "-ar", "48000", wav])
+        for c_item in cast:
+            c_item["model"] = used_model
+        meta.update(model=used_model, v4Unavailable=any_v4_unavail, cast=cast, segments=seg_meta)
+        write_json(tx, all_words)
+        write_json(P.p("audio", "voice.json"), meta)
+        log("voz multi-voz pronta: %s (%d segmentos, %d vozes secundárias, %d palavras alinhadas)" % (os.path.relpath(wav, C.REPO), len(seg_meta), len(cast), len(all_words)), kind="ok")
+        return meta
+
     if dry:
         n = len(K.speech_text(s["voiceText"]).split()); dur = n / 2.9
         log("dry-run: chamaria ElevenLabs %s/%s (%d palavras ≈ %.1f s); gerando voz-placeholder silenciosa" % (vid, model, n, dur), kind="warn")
@@ -100,18 +292,11 @@ def voice(P, dry=False):
             words.append(dict(text=w, start=round(t, 3), end=round(t + 0.28, 3))); t += 0.345
         write_json(tx, words); meta["dryRun"] = True
         write_json(P.p("audio", "voice.json"), meta); return meta
-    try:
-        res = tts_request(s["voiceText"], vid, model, C.get("voice.output_format"), C.get("voice.language_code"))
-    except StageError as e:
-        if C.get("voice.allow_v3_fallback") and "model" in str(e).lower():
-            log("V4 indisponível; usando eleven_v3 (registrado como v4Unavailable)", kind="warn")
-            res = tts_request(s["voiceText"], vid, "eleven_v3", C.get("voice.output_format"), C.get("voice.language_code"))
-            meta.update(model="eleven_v3", v4Unavailable=True)
-        else:
-            raise
+    res, used_model, unavail = _tts_with_fallback(s["voiceText"], vid, model, fmt, lang)
+    if unavail:
+        meta.update(model=used_model, v4Unavailable=True)
     with open(raw, "wb") as f: f.write(base64.b64decode(res["audio_base64"]))
     al = res.get("alignment") or res.get("normalized_alignment")
-    lufs = C.get("voice.loudnorm_lufs") or -16
     run([ffmpeg(), "-v", "error", "-y", "-i", raw, "-af", "atempo=%g,loudnorm=I=%s:TP=-1.5:LRA=11" % (tempo, lufs), "-ar", "48000", wav])
     write_json(tx, _words_from_alignment(al, tempo))
     write_json(P.p("audio", "voice.json"), meta)
