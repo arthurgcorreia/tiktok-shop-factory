@@ -1,0 +1,128 @@
+{
+  "slug": "pasta-roxa-2d-v1",
+  "createdAt": "2026-12-22",
+  "format": "2d-hyperframes",
+  "productName": "TOYADENT Pasta de Dente Ultravioleta Hidroxiapatita Prevenir cáries 90g",
+  "caption": "Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 #tiktokshopbrasil #dentesbrancos #higienebucal #clareamentodental #sorriso",
+  "cartCta": "PASTA ROXA AQUI",
+  "spokenCta": "Toca em pasta roxa aqui embaixo e garante a sua.",
+  "commentQuestion": "Já testou pasta roxa?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.693,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.18, loudnorm -16",
+    "cast": [
+      {
+        "speaker": "Colega zoeiro",
+        "role": "colega_zoeiro",
+        "voiceName": "Lax",
+        "voiceId": "tS45q0QcrDHqHoaWdCDR",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format2dLego": "Recriação 2D completa em HyperFrames 1080x1920 30 fps com 20 cenas vetoriais SVG/HTML/GSAP fiéis à referência viral @n3rooo1 (ZSGWRCbvn), traço espesso, personagens articulados e animações contínuas.",
+    "hookHowItWorks2s": "Gancho imediato nos 2 primeiros segundos com o personagem Beto escovando os dentes no banheiro sob a roda das cores e legenda ativa desde 0,05 s, idêntico ao viral de 1,5M views sem cara de anúncio.",
+    "crossSectionMechanism": "Roda das cores girando em s08 travando eixo oposto Amarelo x Roxo e neutralização óptica com bolhas roxas + proteção de esmalte com flúor e nano-hidroxiapatita em s10–s11.",
+    "satisfyingResult": "Dente amarelo fica branco reluzente sob bolhas roxas (s10–s11) e Beto volta à escola com sorriso branco deixando os colegas de queixo caído em s17–s18.",
+    "mythBusting": "s12 derruba o mito de precisar de clareador abrasivo com 3 selos animados: sem agente clareador, sem sulfato e registrada na Anvisa.",
+    "wrongWayCompared": "s01–s02 mostram Beto escovando todo dia com pasta comum e mantendo dentes amarelados, contrastando com a correção óptica roxa em s10–s15.",
+    "realProductCutoutLate": "Recorte real oficial Toyadent Ultravioleta (toyadent_real_cut.png de raw_1.png) entra apenas em s13 (~69% do vídeo) no celular, reaparece na bancada em s15 e domina o pedestal CTA em s19–s20.",
+    "socialProof": "Sem número de vendas exibido na tela (socialProofUnavailable=true); apenas atributos reais do produto (flúor, nano-hidroxiapatita, sem agente clareador, sem sulfato, Anvisa).",
+    "commentQuestion": "Pergunta final falada e na tela em s20: 'Já testou pasta roxa?'.",
+    "visualChangeEvery3s": "20 cenas distintas em ~52–54 s (média ~2,6–2,7 s por cena), legendas de 1–2 palavras e animações GSAP contínuas em todas as cenas.",
+    "noAiImageVideo": "100% vetores SVG/HTML/GSAP feitos por código + foto real oficial recortada da Toyadent Ultravioleta; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "SFX v3 denso (padrao-v3) com eventos visuais precisos exportados de s01–s20 + motion-scan e audio-qa passando no master e no web.",
+    "cartCtaFormat": "cartCta 'PASTA ROXA AQUI' (15 chars, sem cor/carrinho/botão) + spokenCta 'Toca em pasta roxa aqui embaixo e garante a sua.' + seta amarela apontando ao carrinho inferior esquerdo.",
+    "maxFiveHashtags": "5 hashtags: exatamente uma #tiktokshopbrasil + #dentesbrancos, #higienebucal, #clareamentodental e #sorriso (todas >= 83 mil posts).",
+    "coverDeliverable": "Capa dedicada 1080x1920 construída em hf_cover/ com alto contraste, título seguro acima dos rostos, Beto sorrindo e recorte real oficial Toyadent.",
+    "relatableCharacter": "Beto (personagem 2D de moletom azul) abre o vídeo no primeiro frame sofrendo com o dente amarelo mesmo escovando, é zoado na escola, testa a pasta roxa e aparece resolvido e confiante no fim."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Esse é o Beto. Ele escova os dentes todo santo dia, mas mesmo assim, o sorriso dele continua amarelado. Na escola, foi só ele dar risada que a turma toda reparou: Eita, Beto, comeu banana com casca? E todo mundo caiu na risada. O Beto voltou pra casa cabisbaixo, tampando a boca com a mão. Aí, ele descobriu um truque da roda das cores: o roxo é o oposto do amarelo! É por isso que a pasta Toyadent Ultravioleta é roxinha. Ela neutraliza o tom amarelado, e o sorriso fica visivelmente mais branco. E ainda tem flúor e nano hidroxiapatita pra proteger o esmalte, sem agente clareador, sem sulfato e registrada na Anvisa. O Beto pediu pelo celular, chegou rapidinho, e ele já testou em casa. No dia seguinte, ele chegou na escola sorrindo de orelha a orelha... e dessa vez, quem ficou de boca aberta foi a turma! A Toyadent tá em oferta relâmpago! Toca em pasta roxa aqui embaixo e garante a sua. Já testou pasta roxa?",
+  "research": {
+    "whyProduct": "Recriação 2D fiel ao vídeo viral @n3rooo1 (ZSGWRCbvn, 1,5M views, 29k likes, 5.1k saves), mesmo produto campeão TOYADENT Pasta de Dente Ultravioleta 90g, mantendo narrativa e estética de desenho 2D que converte.",
+    "priceRange": "R$ 19,90–27,17 (Mercado Livre / TikTok Shop BR)",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://vt.tiktok.com/ZSGWRCbvn/",
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14,
+    "cast": [
+      {
+        "speaker": "Colega zoeiro",
+        "role": "colega_zoeiro",
+        "voiceName": "Lax",
+        "voiceId": "tS45q0QcrDHqHoaWdCDR",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "pieces": [
+      "captions",
+      "hero-scene",
+      "xray-mechanism",
+      "myth-wrong",
+      "split-vs",
+      "product-scale",
+      "cta-pedestal"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada 1080x1920 renderizada separadamente em HyperFrames (hf_cover): fundo roxo-índigo radial de alto contraste com título 'ZOADO PELO / DENTE AMARELO?' no terço superior seguro sem cobrir rostos, personagem Beto 2D sorridente segurando escova com espuma roxa à esquerda, mini roda das cores ao fundo e recorte real da caixa+bisnaga Toyadent Ultravioleta em destaque à direita.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3122877,
+    "#dentesbrancos": 107041,
+    "#higienebucal": 199915,
+    "#clareamentodental": 83861,
+    "#sorriso": 987997
+  },
+  "audioQaReportWeb": "qa/audio-web/report.json",
+  "retentionFixes": [
+    "Gancho e primeiro frame imediatos (0,0 s): o personagem Beto já entra em movimento escovando os dentes no primeiro segundo sob a roda das cores, prendendo atenção sem cara de anúncio e eliminando qualquer queda na entrada do personagem.",
+    "Ritmo acelerado fiel à referência viral de 1,5M views (20 cenas em ~52–55 s, média ~2,7 s por cena), com legendas limpas de 1–2 palavras em Baloo 2 ExtraBold com destaques em amarelo fora dos rostos.",
+    "Capa dedicada em alto contraste (hf_cover) com Beto expressivo, rosto 100% livre e recorte real oficial Toyadent Ultravioleta."
+  ]
+}

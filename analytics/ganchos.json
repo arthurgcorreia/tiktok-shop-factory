@@ -458,6 +458,20 @@
         "Você esfrega com força achando que vai durar mais... e na hora H não aguenta 5 minutos 👀"
       ],
       "doubleMeaningIdentified": true
+    },
+    {
+      "slug": "pasta-roxa-2d-v1",
+      "format": "2d",
+      "spokenHook": "Esse é o Beto. Ele escova os dentes todo santo dia, mas mesmo assim, o sorriso dele continua amarelado.",
+      "captionHook": "Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜",
+      "doubleMeaningTerms": [],
+      "source": "deliveries/pasta-roxa-2d-v1/deliverable.json",
+      "notes": "Recriação 2D fiel ao viral @n3rooo1 (ZSGWRCbvn, 1,5M views) com elenco multi-voz (Will narrador + Lax colega zoeiro). Sem duplo sentido sexual por se passar em ambiente escolar (regra AGENTS.md §2).",
+      "usedHookPhrases": [
+        "Esse é o Beto. Ele escova os dentes todo santo dia, mas mesmo assim, o sorriso dele continua amarelado.",
+        "Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜"
+      ],
+      "doubleMeaningIdentified": false
     }
   ]
 }
