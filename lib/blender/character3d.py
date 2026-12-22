@@ -227,9 +227,9 @@ def character_v2(C, loc=(0, 0, 0), rotz=0.0, s=1.0, style='male_adult', hair='sh
         legs[side] = lg
 
     if is_fem:
-        # Saia/vestido midi estruturado
-        _par(C.cylinder((0, 0, 0.98), r=0.42, r2=0.33, depth=0.46, mat=M['shirt'], bevel=0.06, sub=1, verts=28), root)
-        _par(C.cylinder((0, 0, 1.24), r=0.32, depth=0.07, mat=M['accent'], bevel=0.02, sub=0, verts=28), root)
+        # Saia/vestido midi estruturado (sem fresta com o tronco)
+        _par(C.cylinder((0, 0, 1.08), r=0.42, r2=0.33, depth=0.58, mat=M['shirt'], bevel=0.06, sub=1, verts=28), root)
+        _par(C.cylinder((0, 0, 1.34), r=0.325, depth=0.075, mat=M['accent'], bevel=0.02, sub=0, verts=28), root)
     else:
         _par(C.cylinder((0, 0, 1.18), r=0.37, depth=0.38, mat=M['pants'], bevel=0.09, sub=1, verts=28), root)
         # Cinto com fivela metálica
@@ -273,8 +273,8 @@ def character_v2(C, loc=(0, 0, 0), rotz=0.0, s=1.0, style='male_adult', hair='sh
 
     # Barba adulta opcional
     if beard:
-        bmain = _par(C.sphere((0, -0.10, -0.14), 0.37, M['hair'], seg=20), head)
-        bmain.scale = (1.03, 0.96, 0.82)
+        bmain = _par(C.sphere((0, -0.06, -0.17), 0.35, M['hair'], seg=20), head)
+        bmain.scale = (1.02, 0.94, 0.78)
         _par(C.cube((0, -0.39, -0.12), (0.14, 0.045, 0.03), M['hair'], bevel=0.02, sub=0), head)
 
     # Cabelo + boné opcional
@@ -296,7 +296,7 @@ def character_v2(C, loc=(0, 0, 0), rotz=0.0, s=1.0, style='male_adult', hair='sh
         _par(C.sphere((sx * 0.162, -0.468, 0.082), 0.015, M['eye'], seg=8), head)
         eyes.append(pup)
         # Pálpebra superior (escala Z pequena quando aberto; 1.0 quando piscando)
-        lid = _par(C.cube((sx * 0.145, -0.39, 0.145), (0.105, 0.072, 0.095), M['skin'], bevel=0.04, sub=1), head)
+        lid = _par(C.cube((sx * 0.145, -0.385, 0.145), (0.095, 0.056, 0.088), M['skin'], bevel=0.035, sub=1), head)
         lid.scale = (1.0, 1.0, 0.12)
         eyelids[side] = lid
         # Sobrancelha articulada
@@ -311,8 +311,8 @@ def character_v2(C, loc=(0, 0, 0), rotz=0.0, s=1.0, style='male_adult', hair='sh
         _par(C.cube((0, -0.455, 0.075), (0.045, 0.012, 0.012), M['metal'], bevel=0.005, sub=0), head)
 
     # Boca + dentes visíveis
-    mouth = _par(C.cube((0, -0.41, -0.175), (0.11, 0.032, 0.028), M['mouth'], bevel=0.022, sub=1), head)
-    teeth = _par(C.cube((0, -0.425, -0.162), (0.082, 0.018, 0.018), M['teeth'], bevel=0.01, sub=0), head)
+    mouth = _par(C.cube((0, -0.425, -0.175), (0.11, 0.032, 0.028), M['mouth'], bevel=0.022, sub=1), head)
+    teeth = _par(C.cube((0, -0.440, -0.162), (0.082, 0.018, 0.018), M['teeth'], bevel=0.01, sub=0), head)
     teeth.scale = (0.001, 0.001, 0.001)
 
     # Braços contínuos com esferas de junta (ombro, cotovelo, punho) + mãos esculpidas com polegar e dedos

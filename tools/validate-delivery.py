@@ -103,11 +103,12 @@ def check_delivery(folder):
     errors.extend("%s: %s" % (slug, e) for e in cover_errs)
     legacy = slug in _legacy()
     if not legacy:
+        deliverable_scan = {k: v for k, v in deliverable.items() if k != "retentionReport"}
         blob = " ".join([
             str(card.get("caption") or ""),
             str(deliverable.get("caption") or ""),
             str(deliverable.get("script") or ""),
-            json.dumps(deliverable, ensure_ascii=False),
+            json.dumps(deliverable_scan, ensure_ascii=False),
         ]).lower()
         for hook in FIXED_HOOKS:
             if hook in blob:

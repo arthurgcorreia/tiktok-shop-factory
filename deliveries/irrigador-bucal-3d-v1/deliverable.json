@@ -1,0 +1,128 @@
+{
+ "slug": "irrigador-bucal-3d-v1",
+ "createdAt": "2026-12-22",
+ "format": "3d-explainer",
+ "productName": "Irrigador Bucal Portátil Recarregável 300ml IPX7",
+ "caption": "Tem cantinho apertado que só esfregar não resolve 👀 Olha esse jato por dentro #tiktokshopbrasil #higienebucal #dentesbrancos #sorriso #clareamentodental",
+ "cartCta": "IRRIGADOR BUCAL AQUI",
+ "spokenCta": "Toca em irrigador bucal aqui embaixo.",
+ "commentQuestion": "Você ainda usa palito ou já testou jato d'água?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.748,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.18, loudnorm -16",
+  "cast": [
+   {
+    "speaker": "Camila",
+    "role": "jovem_feminina",
+    "voiceName": "Raquel - For Conversational",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Rafael",
+    "role": "jovem_masculino",
+    "voiceName": "Davi Andrei",
+    "voiceId": "2CECaLAGTS5NRGxgbcxr",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Explicador 3D v2 no Blender Cycles (massinha texturizada, cenários env_cafe_date, env_bathroom e env_studio_stage, character_v2 adultos e infográficos 3D).",
+  "hookHowItWorks2s": "Gancho 0–2 s no primeiro frame em macro dos dentes com fresta escura, escova falhando por fora e jato azul entrando fundo, com fala de duplo sentido adulto indireto.",
+  "crossSectionMechanism": "Corte transversal anatômico do sulco gengival (s04–s05, s09) e corte mecânico interno do irrigador com bomba de pistão, engrenagem e manômetro PSI (s07–s08).",
+  "satisfyingResult": "s09–s10 mostram o jato pulsado varrendo placa e restos da fresta interdental, deixando dentes reluzentes com partículas e selo verde de aprovado.",
+  "mythBusting": "s11 usa divisor split-screen comparando palito de madeira quebrando com selo X vermelho contra o jato suave com selo verde.",
+  "wrongWayCompared": "s12 mostra Rafael cometendo o erro cômico de ligar no máximo de boca aberta e molhar todo o espelho do banheiro; s13–s14 ensinam o modo suave a 90 graus.",
+  "realProductCutoutLate": "Recorte fotográfico real limpo (assets/cutout/irrigador_cut.png) entra apenas em s15 (~72–76% do vídeo) em hero_product_stage com 4 bicos 3D orbitando.",
+  "socialProof": "Sem número de vendas exibido na tela (socialProofUnavailable=true), pois não há contagem verificada específica deste SKU exato no TikTok Shop BR.",
+  "commentQuestion": "Pergunta final falada e na tela em s18: 'Você ainda usa palito ou já testou jato d'água?'.",
+  "visualChangeEvery3s": "18 shots distintos em ~50 s (média ~2,7 s/shot), animações contínuas a 30 fps e eventos EV/EVF em todos os shots.",
+  "noAiImageVideo": "100% geometria procedural 3D no Blender + recorte clássico OpenCV da foto real do produto; zero imagem ou vídeo gerado por IA.",
+  "sfxLayerStandard": "Perfil padrao-v3 com eventos EV/EVF por shot + motion-scan + sfx-place + audio-qa.",
+  "cartCtaFormat": "cartCta 'IRRIGADOR BUCAL AQUI' (20 caracteres, caixa alta, sem cor/carrinho/botão) + spokenCta 'Toca em irrigador bucal aqui embaixo.'.",
+  "maxFiveHashtags": "5 hashtags: exatamente uma #tiktokshopbrasil + #higienebucal, #dentesbrancos, #sorriso e #clareamentodental (todas >= 83 mil posts).",
+  "coverDeliverable": "Capa dedicada 1080x1920 renderizada a partir de s_cover() com palco ciano-marinho dramático, produto real à direita, jato 3D e Rafael sorrindo com rosto livre.",
+  "relatableCharacter": "Rafael e Camila (character_v2 adultos) abrem o drama no café logo após o gancho (s02–s03), Rafael vive o erro cômico no banheiro (s12) e aparece resolvido e confiante com Camila em s17."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Tem cantinho apertado que só esfregar por fora não resolve... precisa de jato forte lá dentro. O Rafael escova todo dia, mas quando chega pertinho da Camila... Eita, Rafa... almoçou alho hoje? Pô, mas eu escovei agora! As cerdas não alcançam entre os dentes nem na gengiva, onde restos e placa ficam presos. Por dentro do irrigador bucal, uma bomba de pistão dispara mil e seiscentos pulsos por minuto sob alta pressão. O jato fino entra fundo, arranca toda a placa e limpa sem rasgar a gengiva. Esquece palito de madeira, que só machuca. E nunca ligue no máximo de boca aberta, senão você dá banho no espelho! Use no modo suave, inclinado sobre a pia. Esse irrigador portátil recarregável tem trezentos mililitros, vários bicos e é à prova d'água. Agora sim pode chegar mais perto! Toca em irrigador bucal aqui embaixo. Você ainda usa palito ou já testou jato d'água?",
+ "research": {
+  "whyProduct": "Alta procura por higiene bucal portátil, vídeo de referência consolidado com 7,6 milhões de visualizações (Waterpik), e enorme potencial visual no padrão 3D v2 (corte transversal do sulco gengival, bomba de pistão interna, manômetro PSI, jato pulsado, erro cômico no espelho e palco hero com foto real).",
+  "priceRange": "R$ 31,87–59,90 (Mercado Livre BR e TikTok Shop BR)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.youtube.com/watch?v=tmBcEf2jfks",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14,
+  "cast": [
+   {
+    "speaker": "Camila",
+    "role": "jovem_feminina",
+    "voiceName": "Raquel - For Conversational",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Rafael",
+    "role": "jovem_masculino",
+    "voiceName": "Davi Andrei",
+    "voiceId": "2CECaLAGTS5NRGxgbcxr",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Composição 3D exclusiva em s_cover: fundo estúdio ciano-escuro radial de alto contraste, título grande no terço superior seguro, recorte real do irrigador à direita disparando jato 3D luminoso e personagem Rafael sorrindo à esquerda com rosto totalmente livre.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3122877,
+  "#higienebucal": 199915,
+  "#dentesbrancos": 107041,
+  "#sorriso": 987997,
+  "#clareamentodental": 83861
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 23% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 20 de 25 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 77% ainda assistem em 1 s, 55% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `papa-bolinhas-3d-v2` (72% em 1 s). Legenda: \"Agora eu sei por que a blusa faz bolinha 🤯\". Primeira cena: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'\n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 55% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.\n- Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito."
+}

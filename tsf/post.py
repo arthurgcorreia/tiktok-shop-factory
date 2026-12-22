@@ -77,13 +77,15 @@ def make_sfx_timeline(P):
     caps = [w for w in words if w["start"] >= ov.get("captionStart", 2.75)]
     for w in caps:
         if all(abs(w["start"] - v["t"]) > 1.0 for v in vis): vis.append(dict(type="text_pop", t=w["start"], label="legenda: " + w["text"]))
+    SEMANTIC = {"hook", "cta", "reveal", "price", "proof"}
     adj = read_json(P.contract("sfx_adjust.json"), []) or []
     for a in adj:  # [{"t":6.17,"type":"transition","levelDb":-1,"shift":0,"file":null,"add":false,"label":"..."}]
         if a.get("afterMotion"): continue  # aplicado em sfx-place, depois do motion-scan
-        m = [v for v in vis if v["type"] == a["type"] and abs(v["t"] - a["t"]) < 0.15]
+        pool = ev if a.get("type") in SEMANTIC else vis
+        m = [v for v in pool if v["type"] == a["type"] and v.get("t") is not None and abs(v["t"] - a["t"]) < 0.15]
         m.sort(key=lambda v: abs(v["t"] - a["t"]))
         if a.get("drop"):
-            for x in m[:1]: vis.remove(x)
+            for x in m[:1]: pool.remove(x)
             continue
         if m and not a.get("add"):
             m = m[:1]
@@ -91,8 +93,8 @@ def make_sfx_timeline(P):
             m[0]["t"] = round(m[0]["t"] + a.get("shift", 0), 3)
             if a.get("file"): m[0]["file"] = a["file"]
         else:
-            vis.append({k: v for k, v in dict(type=a["type"], t=a["t"] + a.get("shift", 0), label=a.get("label", "ajuste audio-qa"),
-                                               levelDb=a.get("levelDb"), file=a.get("file")).items() if v is not None})
+            pool.append({k: v for k, v in dict(type=a["type"], t=a["t"] + a.get("shift", 0), label=a.get("label", "ajuste audio-qa"),
+                                                levelDb=a.get("levelDb"), file=a.get("file")).items() if v is not None})
     vis.sort(key=lambda v: v["t"])
     out = dict(fps=tl["fps"], duration=dur, sfxProfile="padrao-v3", voice=os.path.join(A, "vo_offset.wav"), words=words, cuts=tl["cuts"],
                events=sorted(ev, key=lambda e: e.get("t", dur - 6)), visualEvents=vis)

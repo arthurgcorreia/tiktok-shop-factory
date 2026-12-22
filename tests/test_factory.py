@@ -526,7 +526,7 @@ class MultiVoiceTests(unittest.TestCase):
         self.assertIn("pasta-roxa-2d-v1", ids)
         self.assertNotIn("LEGACY_SLUGS.txt", ids)
         self.assertNotIn("index.json", ids)
-        self.assertEqual(ids[0], "pasta-roxa-2d-v1")
+        self.assertEqual(items[0]["createdAt"], max(x["createdAt"] for x in items))
         self.assertEqual(items, sorted(sorted(items, key=lambda x: x["id"]), key=lambda x: x["createdAt"], reverse=True))
         for slug in (
             "barbeador-3em1-3d-v1",

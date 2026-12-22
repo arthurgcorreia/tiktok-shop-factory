@@ -141,7 +141,7 @@ def smooth(o, sub=2, bevel=None):
 
 def cube(loc=(0, 0, 0), scale=(1, 1, 1), mat=None, bevel=0.1, sub=2, name='cube'):
     bpy.ops.mesh.primitive_cube_add(size=2, location=loc); o = bpy.context.object; o.name = name
-    o.scale = scale; bpy.ops.object.transform_apply(scale=True)
+    o.scale = scale; bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     smooth(o, sub=sub, bevel=bevel)
     if mat: assign(o, mat)
     return o
