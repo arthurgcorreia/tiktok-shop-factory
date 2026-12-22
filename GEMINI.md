@@ -93,6 +93,27 @@ Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md
 - Chave em `ELEVENLABS_API_KEY` (`.env`). Proibido trocar a voz sem ordem explícita do Arthur. Rejeitadas: Keren, Matheus, Diego, Paulo Radames, Lucas, Lendário.
 - `eleven_v3` só se o V4 estiver fora do ar (`voice.allow_v3_fallback: true`), e fica registrado (`v4Unavailable`).
 
+### Elenco multi-voz (obrigatório desde 22/12/2026, pedido do Arthur)
+Sempre que o roteiro tiver **mais de um personagem atuando e falando** (ex.: o narrador apresenta a cena e um colega zoa o protagonista), **não** faça tudo numa voz só nem use voz genérica/nada a ver para a voz secundária. Use sempre vozes pt-BR curadas de alta retenção/conversão, mantendo **Will** (`CstacWqMhJQlnfLPxRG4`, `eleven_v4`) como narrador principal obrigatório e respeitando as vozes rejeitadas acima (proibidas também em papel secundário). Catálogo em código: `tsf/voices.py` e `factory voices [--json]`.
+
+| `role` | Nome na ElevenLabs Web | `voiceId` | Quando usar |
+|---|---|---|---|
+| `colega_zoeiro` | `Lax` | `tS45q0QcrDHqHoaWdCDR` | Amigo/colega tirando sarro, provocação, piada de duplo sentido (ex.: menino que zoa o Beto) |
+| `jovem_masculino` | `Davi Andrei` | `2CECaLAGTS5NRGxgbcxr` | Protagonista masculino em 1ª pessoa, dúvida real do dia a dia |
+| `jovem_descontraido` | `Talis - Natural, Descontraído, Real` | `E9a8LlXPNWtyvvSoZzrb` | Segundo jovem masculino em conversa rápida e informal |
+| `animacao_energetico` | `Luciano - Energetic & Dynamic (Gudi)` | `FOhTvAmqIK234DPck9zT` | Personagem 2D/3D empolgado, surpresa ou reação exagerada |
+| `jovem_feminina` | `Raquel - For Conversational` | `GDzHdQOi6jjf8zaXhCYD` | Protagonista feminina, amiga, namorada, esposa ou colega reagindo |
+| `feminina_vendas` | `Roberta (Gudi)` | `ohZOfA9iwlZ5nOsoY7LB` | Segunda voz feminina, amiga recomendando produto ou alívio/descoberta |
+| `feminina_suave` | `Roberta Smooth` | `RGymW84CSmfVugnA5tvA` | Personagem feminina calma, conversa íntima ou comentário acolhedor |
+| `feminina_vibrante` | `Amandoca` | `r2fkFV8WAqXq2AqBpgJT` | Mãe, tia ou amiga muito expressiva/engraçada |
+| `especialista_masc` | `Daniel` | `czvzJwIVS2asEKnthV40` | Médico, dentista, treinador, pai ou especialista dando explicação curta |
+| `senior_masc` | `Sergio - Deep, Resonant and Clear (Gudi)` | `rnJZLKxtlBZt77uIED10` | Personagem sênior sério, avô firme ou autoridade clássica |
+| `humor_idoso` | `Sergio - Friendly and Encouraging (Gudi)` | `RGbeQtiShYRDVCrd9b9w` | Avô ou senhor em cena cômica/animada |
+| `senior_fem` | `Lucinda - Earthy and Wise` | `fs3nd19KF2GO2hLTzkBm` | Avó ou senhora sábia dando conselho/reação |
+
+- **Pipeline automatizada:** preencha `voiceSegments` em `contracts/script.json` (junto com `voiceText` idêntico ao texto falado concatenado). `factory voice <slug>` gera cada personagem na sua voz, iguala o volume ativo dos secundários ao RMS do Will, costura com pausa natural (`voice.cast_pause_ms: 120` ms na troca de personagem), alinha os timestamps por palavra com `speaker` + `voiceId` e registra `voice.cast` no `deliverable.json` (validado em `tools/validate-deliverable.mjs`).
+- **Handoff manual (ElevenLabs Text-to-Speech Web):** ao passar texto para o Arthur gerar na web, **sempre** entregue separado por personagem/trecho com nome exato da voz na ElevenLabs Web, `voiceId`, modelo `Eleven v4`, idioma `Portuguese`, sliders padrão (`Speed 1.0`), `MP3 44.1 kHz (128kbps)` e ordem agrupada por voz para trocar de voz o mínimo possível. Gere pronto com `factory voice <slug> --guide`.
+
 ## 4. Efeitos sonoros (SFX v3, densidade)
 Regras completas: `docs/SFX_STANDARD.md`.
 - **Um som em CADA evento visual**: zoom in/out, crescer/encolher, surgir/sumir, pop-up, texto que aparece, transição/corte, impacto, rotação, slide, contador, golpes repetidos, partículas.
