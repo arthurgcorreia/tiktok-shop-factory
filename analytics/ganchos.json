@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-22",
   "ruleFrom": "2026-12-19T23:16:00-03:00",
   "purpose": "Registrar ganchos e termos de duplo sentido já usados, para o próximo vídeo variar e não repetir.",
   "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
@@ -472,6 +472,26 @@
         "Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜"
       ],
       "doubleMeaningIdentified": false
+    },
+    {
+      "slug": "irrigador-bucal-3d-v1",
+      "format": "3d",
+      "spokenHook": "Tem cantinho apertado que só esfregar por fora não resolve... precisa de jato forte lá dentro.",
+      "captionHook": "Tem cantinho apertado que só esfregar não resolve 👀 Olha esse jato por dentro",
+      "doubleMeaningTerms": [
+        "cantinho apertado",
+        "esfregar por fora",
+        "jato forte lá dentro",
+        "entra fundo",
+        "chegar mais perto"
+      ],
+      "source": "deliveries/irrigador-bucal-3d-v1/deliverable.json",
+      "notes": "Adaptação 3D v2 da demo viral Waterpik (YouTube tmBcEf2jfks, 7,6M views) com elenco multi-voz adulto (Will narrador + Raquel Camila + Davi Andrei Rafael) e duplo sentido indireto inédito.",
+      "usedHookPhrases": [
+        "Tem cantinho apertado que só esfregar por fora não resolve... precisa de jato forte lá dentro.",
+        "Tem cantinho apertado que só esfregar não resolve 👀 Olha esse jato por dentro"
+      ],
+      "doubleMeaningIdentified": true
     }
   ]
 }

@@ -1,0 +1,177 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 56.19,
+ "cuts": [
+  5.68,
+  10.25,
+  15.79,
+  18.81,
+  20.93,
+  22.37,
+  23.9,
+  26.94,
+  30.27,
+  32.24,
+  35.05,
+  38.88,
+  40.1,
+  42.05,
+  45.25,
+  47.46,
+  49.85
+ ],
+ "innerCuts": [
+  3.76,
+  7.9,
+  14.17,
+  37.25,
+  51.83
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 5.68,
+   "frames": 170,
+   "kind": "hook",
+   "desc": "Macro 3D dentes e fresta escura + escova tentando por fora + jato azul entrando fundo"
+  },
+  {
+   "id": "s02",
+   "start": 5.68,
+   "end": 10.25,
+   "frames": 138,
+   "kind": "character",
+   "desc": "env_cafe_date + Rafael e Camila adultos com xícaras, Rafael inclinando e ondas de mau hálito"
+  },
+  {
+   "id": "s03",
+   "start": 10.25,
+   "end": 15.79,
+   "frames": 166,
+   "kind": "problem",
+   "desc": "Close reação Camila recuando + ondas verdes + gota de suor no Rafael envergonhado"
+  },
+  {
+   "id": "s04",
+   "start": 15.79,
+   "end": 18.81,
+   "frames": 90,
+   "kind": "problem",
+   "desc": "cutaway_slab_3d gengiva e dentes com escova parando na superfície e placa presa na fresta"
+  },
+  {
+   "id": "s05",
+   "start": 18.81,
+   "end": 20.93,
+   "frames": 64,
+   "kind": "problem",
+   "desc": "Zoom macro sulco gengival com magnifier_ring_3d destacando placa e restos pulsando"
+  },
+  {
+   "id": "s06",
+   "start": 20.93,
+   "end": 22.37,
+   "frames": 43,
+   "kind": "mechanism",
+   "desc": "env_bathroom + modelo 3D do irrigador na bancada abrindo casca lateral em corte"
+  },
+  {
+   "id": "s07",
+   "start": 22.37,
+   "end": 23.9,
+   "frames": 46,
+   "kind": "mechanism",
+   "desc": "Corte interno mecânico: prop_piston_pump, prop_gear e tanque translúcido com bolhas"
+  },
+  {
+   "id": "s08",
+   "start": 23.9,
+   "end": 26.94,
+   "frames": 91,
+   "kind": "mechanism",
+   "desc": "gauge_3d subindo a alta pressão + progress_bar_3d + pulsos hidráulicos rítmicos"
+  },
+  {
+   "id": "s09",
+   "start": 26.94,
+   "end": 30.27,
+   "frames": 100,
+   "kind": "satisfying",
+   "desc": "cutaway_slab_3d + magnifier_ring_3d + water_jet_3d varrendo toda a placa da fresta"
+  },
+  {
+   "id": "s10",
+   "start": 30.27,
+   "end": 32.24,
+   "frames": 59,
+   "kind": "satisfying",
+   "desc": "Dentes reluzentes + gengiva saudável + particle_burst_3d sparkle + badge_check_3d"
+  },
+  {
+   "id": "s11",
+   "start": 32.24,
+   "end": 35.05,
+   "frames": 85,
+   "kind": "myth",
+   "desc": "split_divider_3d comparando prop_toothpick quebrando + badge_x_3d vs jato suave + badge_check_3d"
+  },
+  {
+   "id": "s12",
+   "start": 35.05,
+   "end": 38.88,
+   "frames": 114,
+   "kind": "wrong",
+   "desc": "env_bathroom cômico: Rafael boca aberta jato forte respingando no espelho + badge_x_3d"
+  },
+  {
+   "id": "s13",
+   "start": 38.88,
+   "end": 40.1,
+   "frames": 37,
+   "kind": "tip",
+   "desc": "env_bathroom jeito certo: Rafael inclinado sobre pia, modo suave, timer_3d e badge_check_3d"
+  },
+  {
+   "id": "s14",
+   "start": 40.1,
+   "end": 42.05,
+   "frames": 59,
+   "kind": "tip",
+   "desc": "Close técnico bico a 90 graus na linha da gengiva com jato controlado e gotas na pia"
+  },
+  {
+   "id": "s15",
+   "start": 42.05,
+   "end": 45.25,
+   "frames": 96,
+   "kind": "product",
+   "desc": "hero_product_stage com recorte real irrigador_cut.png, arco ciano, pedestal duplo e 4 bicos orbitando"
+  },
+  {
+   "id": "s16",
+   "start": 45.25,
+   "end": 47.46,
+   "frames": 66,
+   "kind": "howto",
+   "desc": "hero_product_stage em arco fechando no tanque e bicos intercambiáveis + respingos IPX7"
+  },
+  {
+   "id": "s17",
+   "start": 47.46,
+   "end": 49.85,
+   "frames": 72,
+   "kind": "character",
+   "desc": "Retorno resolvido env_cafe_date: Rafael confiante sorrindo, Camila perto + coração 3D e brilhos"
+  },
+  {
+   "id": "s18",
+   "start": 49.85,
+   "end": 56.19,
+   "frames": 190,
+   "kind": "cta",
+   "desc": "env_studio_stage produto grande à direita + Rafael apontando pra baixo à esquerda, canto inf. esq. livre"
+  }
+ ]
+}
