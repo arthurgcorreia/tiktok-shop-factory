@@ -32,7 +32,7 @@
   "notJobs": [
     {
       "id": "grok-vigia-deliveries",
-      "note": "Não é cron deste repositório. O Grok vigia deliveries/ e publica no app fora daqui. Não crie um workflow de 15 minutos para isso."
+      "note": "Substituído pelo workflow orientado a push .github/workflows/publish-app.yml + deliveries/index.json (dispara em push em deliveries/** na main e sincroniza o PWA imediatamente). Não é cron deste repositório; não crie um workflow de 15 minutos para isso."
     },
     {
       "id": "queue-heartbeat",
