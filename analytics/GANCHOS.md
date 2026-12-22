@@ -57,5 +57,6 @@ Nenhuma entrega anterior a esta regra tinha duplo sentido sexual identificável 
 | `protetor-ouvido-caes-3d-v1` | 3d | A vida do seu cachorro cabe em doze Réveillons. | A vida inteira do seu cachorro cabe em 12 Réveillons | — |
 
 | `kit-shakan-bodysplash-3d-v1` | 3d | Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma! | Você esfrega com força achando que vai durar mais... e na hora H não aguenta 5 minutos 👀 | esfrega com força; durar mais; na hora H; não aguenta nem cinco minutos; encosta no seu cangote; subir a temperatura; quando a noite esquenta |
+| `pasta-roxa-2d-v1` | 2d | Esse é o Beto. Ele escova os dentes todo santo dia, mas mesmo assim, o sorriso dele continua amarelado. | Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 | — |
 
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.

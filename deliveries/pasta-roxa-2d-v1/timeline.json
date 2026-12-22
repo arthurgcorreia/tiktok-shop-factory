@@ -1,0 +1,189 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 55.05,
+ "cuts": [
+  3.42,
+  6.47,
+  11.23,
+  13.54,
+  16.08,
+  19.61,
+  20.96,
+  24.18,
+  27.13,
+  31.32,
+  34.72,
+  38.14,
+  39.5,
+  40.49,
+  41.84,
+  42.69,
+  45.12,
+  47.9,
+  52.18
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.42,
+   "frames": 103,
+   "kind": "hook",
+   "desc": "Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores"
+  },
+  {
+   "id": "s02",
+   "start": 3.42,
+   "end": 6.47,
+   "frames": 91,
+   "kind": "wrong",
+   "desc": "Zoom em Beto mostrando o sorriso amarelo mesmo escovando todo dia + ?!"
+  },
+  {
+   "id": "s03",
+   "start": 6.47,
+   "end": 11.23,
+   "frames": 143,
+   "kind": "problem",
+   "desc": "Sala de aula (2 + 2 = 4, ABC): Beto ri e colegas olham espantados pros dentes amarelos"
+  },
+  {
+   "id": "s04",
+   "start": 11.23,
+   "end": 13.54,
+   "frames": 69,
+   "kind": "problem",
+   "desc": "Colega de moletom vermelho aponta rindo com banana com casca na lousa"
+  },
+  {
+   "id": "s05",
+   "start": 13.54,
+   "end": 16.08,
+   "frames": 76,
+   "kind": "problem",
+   "desc": "Turma inteira rindo (HAHA no quadro) enquanto Beto abaixa a cabeça triste"
+  },
+  {
+   "id": "s06",
+   "start": 16.08,
+   "end": 19.61,
+   "frames": 106,
+   "kind": "problem",
+   "desc": "Volta pra casa sob chuva à noite, cabisbaixo tampando a boca com a mão"
+  },
+  {
+   "id": "s07",
+   "start": 19.61,
+   "end": 20.96,
+   "frames": 41,
+   "kind": "tip",
+   "desc": "Banheiro: momento eureka com lâmpada amarela brilhando ao lado de Beto sob a roda das cores"
+  },
+  {
+   "id": "s08",
+   "start": 20.96,
+   "end": 24.18,
+   "frames": 96,
+   "kind": "mechanism",
+   "desc": "Zoom na roda das cores girando e travando eixo oposto Amarelo x Roxo"
+  },
+  {
+   "id": "s09",
+   "start": 24.18,
+   "end": 27.13,
+   "frames": 89,
+   "kind": "mechanism",
+   "desc": "Fundo roxo com raios e estrelas: bisnaga 2D ilustrada Toyadent Ultravioleta roxa"
+  },
+  {
+   "id": "s10",
+   "start": 27.13,
+   "end": 31.32,
+   "frames": 126,
+   "kind": "satisfying",
+   "desc": "Dente cartoon amarelo nas gengivas rosa sendo envolvido por bolhas roxas e ficando branco sorridente"
+  },
+  {
+   "id": "s11",
+   "start": 31.32,
+   "end": 34.72,
+   "frames": 102,
+   "kind": "mechanism",
+   "desc": "Aura protetora do esmalte com selo F (flúor), moléculas de nano-hidroxiapatita e escudo verde com check"
+  },
+  {
+   "id": "s12",
+   "start": 34.72,
+   "end": 38.14,
+   "frames": 102,
+   "kind": "myth",
+   "desc": "Prateleira do banheiro com bisnaga roxa e 3 checks animados: Sem agente clareador, Sem sulfato, Registrada na Anvisa"
+  },
+  {
+   "id": "s13",
+   "start": 38.14,
+   "end": 39.5,
+   "frames": 41,
+   "kind": "product",
+   "desc": "Revelação do produto real: celular sobre fundo coral mostrando recorte real Toyadent, botão Comprar e dedo clicando"
+  },
+  {
+   "id": "s14",
+   "start": 39.5,
+   "end": 40.49,
+   "frames": 30,
+   "kind": "product",
+   "desc": "Porta de casa com caixa de entrega lacrada com fita roxa + selo CHEGOU! e brilho do produto real"
+  },
+  {
+   "id": "s15",
+   "start": 40.49,
+   "end": 41.84,
+   "frames": 40,
+   "kind": "howto",
+   "desc": "Banheiro: Beto escovando com espuma roxa vibrante e recorte real da bisnaga na bancada"
+  },
+  {
+   "id": "s16",
+   "start": 41.84,
+   "end": 42.69,
+   "frames": 26,
+   "kind": "other",
+   "desc": "Cartela azul-marinho com faixa amarela inclinada NO DIA SEGUINTE..."
+  },
+  {
+   "id": "s17",
+   "start": 42.69,
+   "end": 45.12,
+   "frames": 73,
+   "kind": "satisfying",
+   "desc": "Sala de aula: Beto sorrindo de orelha a orelha com dentes brancos brilhando com estrelinhas"
+  },
+  {
+   "id": "s18",
+   "start": 45.12,
+   "end": 47.9,
+   "frames": 83,
+   "kind": "satisfying",
+   "desc": "Colegas de moletom laranja e roxo de queixo caído + UAU! dourado"
+  },
+  {
+   "id": "s19",
+   "start": 47.9,
+   "end": 52.18,
+   "frames": 128,
+   "kind": "cta",
+   "desc": "Fachada da escola ensolarada: Beto radiante ao lado do pedestal roxo com recorte real gigante Toyadent, oferta relâmpago, botão PASTA ROXA AQUI e seta pro carrinho"
+  },
+  {
+   "id": "s20",
+   "start": 52.18,
+   "end": 55.05,
+   "frames": 87,
+   "kind": "cta",
+   "desc": "Continuação contínua do pedestal CTA com pergunta final Já testou pasta roxa?"
+  }
+ ]
+}
