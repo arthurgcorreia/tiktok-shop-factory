@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "irrigador-bucal-3d-v1",
+      "productName": "Irrigador Bucal Portátil Recarregável 300ml IPX7",
+      "caption": "Tem cantinho apertado que só esfregar não resolve 👀 Olha esse jato por dentro #tiktokshopbrasil #higienebucal #dentesbrancos #sorriso #clareamentodental",
+      "cartCta": "IRRIGADOR BUCAL AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-22T18:35:47Z",
+      "commitSha": "05275c8dc6528b481d8941f546b13663345a750d",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7550380,
+      "videoSha1": "06228f64b5192826c62ce59d64bd8e2cfd50938c",
+      "coverBytes": 252206,
+      "coverSha1": "6fcd8c4870fa2de0e8aa37a825ceb1f2b9e8dbb7",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "pasta-roxa-2d-v1",
       "productName": "TOYADENT Pasta de Dente Ultravioleta Hidroxiapatita Prevenir cáries 90g",
       "caption": "Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 #tiktokshopbrasil #dentesbrancos #higienebucal #clareamentodental #sorriso",
