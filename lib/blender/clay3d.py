@@ -266,3 +266,272 @@ def render(outdir):
     os.makedirs(outdir, exist_ok=True)
     sc = bpy.context.scene; sc.render.filepath = os.path.join(outdir, 'f_')
     bpy.ops.render.render(animation=True)
+
+
+# ====================================================================
+# 3D v2 — Cena Rica (22/12/2026): materiais táteis, iluminação e ritmo
+# ====================================================================
+def _mix_rgba(nodes, links, fac, col_a, col_b, blend='MIX'):
+    """Compatível com Blender 4.x (ShaderNodeMix RGBA)."""
+    m = nodes.new('ShaderNodeMix')
+    m.data_type = 'RGBA'
+    m.blend_type = blend
+    if isinstance(fac, (int, float)):
+        m.inputs[0].default_value = float(fac)
+    else:
+        links.new(fac, m.inputs[0])
+    if isinstance(col_a, (tuple, list)):
+        m.inputs[6].default_value = col_a
+    else:
+        links.new(col_a, m.inputs[6])
+    if isinstance(col_b, (tuple, list)):
+        m.inputs[7].default_value = col_b
+    else:
+        links.new(col_b, m.inputs[7])
+    return m.outputs[2]
+
+
+def clay_textured(name, color, rough=0.72, bump_scale=26.0, bump_strength=0.05, sss=0.0, coat=0.0):
+    """Massinha com micro-relevo tátil procedural (mata o visual plástico liso)."""
+    m = clay(name, color, rough=rough, sss=sss, coat=coat)
+    nt = m.node_tree; n = nt.nodes; l = nt.links
+    b = n['Principled BSDF']
+    tc = n.new('ShaderNodeTexCoord')
+    ns = n.new('ShaderNodeTexNoise')
+    ns.inputs['Scale'].default_value = bump_scale
+    ns.inputs['Detail'].default_value = 3.0
+    ns.inputs['Roughness'].default_value = 0.55
+    l.new(tc.outputs['Object'], ns.inputs['Vector'])
+    bump = n.new('ShaderNodeBump')
+    bump.inputs['Strength'].default_value = bump_strength
+    bump.inputs['Distance'].default_value = 0.012
+    l.new(ns.outputs['Fac'], bump.inputs['Height'])
+    l.new(bump.outputs['Normal'], b.inputs['Normal'])
+    # Leve variação tonal para profundidade natural sem parecer textura ruidosa
+    darker = tuple(max(0.0, c * 0.90) for c in color)
+    mixed = _mix_rgba(n, l, 0.18, srgb(color), _mix_rgba(n, l, ns.outputs['Fac'], srgb(darker), srgb(color)))
+    l.new(mixed, b.inputs['Base Color'])
+    return m
+
+
+def tile_mat(name, color=(0.90, 0.96, 0.99), grout_color=(0.74, 0.82, 0.88), scale=7.0, rough=0.22):
+    """Azulejo cerâmico com rejunte procedural (ShaderNodeTexBrick + Bump)."""
+    m = clay(name, color, rough=rough, coat=0.45)
+    nt = m.node_tree; n = nt.nodes; l = nt.links
+    b = n['Principled BSDF']
+    tc = n.new('ShaderNodeTexCoord')
+    mp = n.new('ShaderNodeMapping')
+    mp.inputs['Scale'].default_value = (scale, scale, scale)
+    l.new(tc.outputs['Object'], mp.inputs['Vector'])
+    brk = n.new('ShaderNodeTexBrick')
+    brk.offset = 0.0
+    brk.inputs['Color1'].default_value = srgb(color)
+    c2 = tuple(min(1.0, c * 0.96 + 0.02) for c in color)
+    brk.inputs['Color2'].default_value = srgb(c2)
+    brk.inputs['Mortar'].default_value = srgb(grout_color)
+    brk.inputs['Scale'].default_value = 1.0
+    brk.inputs['Mortar Size'].default_value = 0.028
+    brk.inputs['Mortar Smooth'].default_value = 0.12
+    brk.inputs['Brick Width'].default_value = 0.95
+    brk.inputs['Row Height'].default_value = 0.48
+    l.new(mp.outputs['Vector'], brk.inputs['Vector'])
+    l.new(brk.outputs['Color'], b.inputs['Base Color'])
+    inv = n.new('ShaderNodeMath'); inv.operation = 'SUBTRACT'; inv.inputs[0].default_value = 1.0
+    l.new(brk.outputs['Fac'], inv.inputs[1])
+    bump = n.new('ShaderNodeBump'); bump.inputs['Strength'].default_value = 0.25; bump.inputs['Distance'].default_value = 0.02
+    l.new(inv.outputs[0], bump.inputs['Height'])
+    l.new(bump.outputs['Normal'], b.inputs['Normal'])
+    return m
+
+
+def wood_mat(name, color1=(0.64, 0.44, 0.27), color2=(0.46, 0.28, 0.16), scale=6.0, rough=0.62):
+    """Madeira estilizada procedural (Wave + Noise + Mix)."""
+    m = clay(name, color1, rough=rough, coat=0.12)
+    nt = m.node_tree; n = nt.nodes; l = nt.links
+    b = n['Principled BSDF']
+    tc = n.new('ShaderNodeTexCoord')
+    wv = n.new('ShaderNodeTexWave')
+    wv.wave_type = 'BANDS'; wv.bands_direction = 'X'
+    wv.inputs['Scale'].default_value = scale
+    wv.inputs['Distortion'].default_value = 4.2
+    wv.inputs['Detail'].default_value = 2.0
+    l.new(tc.outputs['Object'], wv.inputs['Vector'])
+    col = _mix_rgba(n, l, wv.outputs['Fac'], srgb(color2), srgb(color1))
+    l.new(col, b.inputs['Base Color'])
+    bump = n.new('ShaderNodeBump'); bump.inputs['Strength'].default_value = 0.09; bump.inputs['Distance'].default_value = 0.015
+    l.new(wv.outputs['Fac'], bump.inputs['Height'])
+    l.new(bump.outputs['Normal'], b.inputs['Normal'])
+    return m
+
+
+def metal_mat(name, color=(0.82, 0.85, 0.90), rough=0.20, metallic=0.88):
+    """Metal cromado/aço escovado/cobre para torneiras, pistões, aros e engrenagens."""
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    b = m.node_tree.nodes['Principled BSDF']
+    b.inputs['Base Color'].default_value = srgb(color)
+    b.inputs['Metallic'].default_value = metallic
+    b.inputs['Roughness'].default_value = rough
+    b.inputs['Specular IOR Level'].default_value = 0.55
+    m.diffuse_color = srgb(color)
+    return m
+
+
+def glass_mat(name, color=(0.86, 0.95, 1.0), rough=0.06, alpha=0.22):
+    """Vidro translúcido limpo e rápido em 6 amostras Cycles (sem caustics ruidosos)."""
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    nt = m.node_tree; n = nt.nodes; l = nt.links; n.clear()
+    out = n.new('ShaderNodeOutputMaterial')
+    tr = n.new('ShaderNodeBsdfTransparent')
+    gl = n.new('ShaderNodeBsdfPrincipled')
+    gl.inputs['Base Color'].default_value = srgb(color)
+    gl.inputs['Roughness'].default_value = rough
+    gl.inputs['Coat Weight'].default_value = 0.9
+    gl.inputs['Specular IOR Level'].default_value = 0.8
+    lw = n.new('ShaderNodeLayerWeight'); lw.inputs['Blend'].default_value = 0.25
+    add = n.new('ShaderNodeMath'); add.operation = 'ADD'; add.use_clamp = True
+    add.inputs[0].default_value = alpha
+    mul = n.new('ShaderNodeMath'); mul.operation = 'MULTIPLY'; mul.inputs[1].default_value = 0.45
+    l.new(lw.outputs['Facing'], mul.inputs[0])
+    l.new(mul.outputs[0], add.inputs[1])
+    mix = n.new('ShaderNodeMixShader')
+    l.new(add.outputs[0], mix.inputs[0])
+    l.new(tr.outputs[0], mix.inputs[1])
+    l.new(gl.outputs[0], mix.inputs[2])
+    l.new(mix.outputs[0], out.inputs[0])
+    try: m.surface_render_method = 'BLENDED'
+    except Exception: m.blend_method = 'BLEND'
+    m.diffuse_color = (srgb(color)[0], srgb(color)[1], srgb(color)[2], alpha)
+    return m
+
+
+def emissive_mat(name, color, strength=3.2):
+    """Material emissivo limpo para LEDs, aros de luz e destaques de fluxo."""
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    nt = m.node_tree; n = nt.nodes; l = nt.links; n.clear()
+    out = n.new('ShaderNodeOutputMaterial')
+    em = n.new('ShaderNodeEmission')
+    em.inputs['Color'].default_value = srgb(color)
+    em.inputs['Strength'].default_value = strength
+    l.new(em.outputs[0], out.inputs[0])
+    m.diffuse_color = srgb(color)
+    return m
+
+
+_LIGHT_PRESETS = {
+    'studio_bright': (
+        ('key', (4.2, -5.2, 6.8), 980, 5.5, (1.0, 0.96, 0.90)),
+        ('fill', (-6.0, -3.5, 3.2), 300, 8.0, (0.86, 0.93, 1.0)),
+        ('rim', (-1.5, 5.8, 5.5), 620, 4.5, (0.80, 0.92, 1.0)),
+        1.1,
+    ),
+    'bathroom_clean': (
+        ('key', (3.6, -5.0, 6.5), 920, 5.2, (0.98, 0.99, 1.0)),
+        ('fill', (-5.5, -3.2, 3.6), 340, 7.5, (0.82, 0.94, 1.0)),
+        ('rim', (0.8, 5.2, 5.2), 540, 4.8, (0.76, 0.95, 1.0)),
+        0.95,
+    ),
+    'cozy_indoor': (
+        ('key', (4.5, -4.6, 5.6), 860, 5.0, (1.0, 0.87, 0.72)),
+        ('fill', (-5.5, -3.0, 3.0), 220, 8.0, (0.68, 0.78, 1.0)),
+        ('rim', (-2.0, 5.4, 5.0), 580, 4.2, (1.0, 0.82, 0.62)),
+        0.65,
+    ),
+    'dramatic_macro': (
+        ('key', (3.2, -4.0, 5.2), 1150, 3.8, (1.0, 0.96, 0.92)),
+        ('fill', (-5.2, -3.5, 2.2), 180, 7.0, (0.62, 0.80, 1.0)),
+        ('rim', (0.2, 4.8, 4.4), 780, 3.2, (0.45, 0.88, 1.0)),
+        0.85,
+    ),
+    'hero_product': (
+        ('key', (3.8, -5.0, 6.4), 1080, 4.8, (1.0, 0.98, 0.95)),
+        ('fill', (-5.8, -3.2, 3.4), 280, 7.8, (0.78, 0.90, 1.0)),
+        ('rim', (0.0, 5.8, 5.8), 860, 4.2, (0.55, 0.90, 1.0)),
+        1.05,
+    ),
+}
+
+
+def lighting_preset(preset='studio_bright', target=(0, 0, 1.0), scale=1.0):
+    """Configura iluminação cinematográfica de 3 pontos com contraste quente/frio e rim light forte."""
+    cfg = _LIGHT_PRESETS.get(preset, _LIGHT_PRESETS['studio_bright'])
+    lamps, sun_e = cfg[:-1], cfg[-1]
+    t = Vector(target); objs = []
+    for name, loc, energy, size, col in lamps:
+        bpy.ops.object.light_add(type='AREA', location=t + Vector(loc) * scale)
+        L = bpy.context.object; L.name = f'{preset}_{name}'
+        L.data.energy = energy * scale * scale
+        L.data.size = size * scale
+        L.data.color = col
+        d = t - L.location
+        L.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+        objs.append(L)
+    bpy.ops.object.light_add(type='SUN', rotation=(math.radians(36), math.radians(12), math.radians(28)))
+    sun = bpy.context.object; sun.data.energy = sun_e; sun.data.angle = math.radians(22)
+    objs.append(sun)
+    return objs
+
+
+def cam_dolly_arc(cam, tgt, l0, l1, t0, t1, f0, f1, arc=0.35, steps=10):
+    """Trajetória curva suave de câmera com desvio lateral em arco (mais cinematográfica que reta pura)."""
+    v0, v1 = Vector(l0), Vector(l1)
+    p0, p1 = Vector(t0), Vector(t1)
+    chord = v1 - v0
+    side = Vector((-chord.y, chord.x, 0.0))
+    if side.length < 1e-4:
+        side = Vector((1.0, 0.0, 0.0))
+    side.normalize()
+    for i in range(steps + 1):
+        u = i / float(steps)
+        f = round(f0 + (f1 - f0) * u)
+        bulge = math.sin(math.pi * u) * arc
+        loc = v0.lerp(v1, u) + side * bulge + Vector((0.0, 0.0, math.sin(math.pi * u) * abs(arc) * 0.25))
+        trg = p0.lerp(p1, u)
+        key(cam, 'location', f, tuple(loc))
+        key(tgt, 'location', f, tuple(trg))
+
+
+def cam_micro_shake(cam, f0, f1, amp=0.03, every=2):
+    """Trepidação curta de câmera para impactos, sustos e jatos potentes."""
+    base = Vector(cam.location); k = 0
+    for f in range(f0, f1, every):
+        dx = amp if k % 2 == 0 else -amp
+        dz = amp * 0.6 if (k % 3 == 0) else -amp * 0.4
+        key(cam, 'location', f, (base.x + dx, base.y, base.z + dz))
+        k += 1
+    key(cam, 'location', f1, tuple(base))
+
+
+def bounce_in(obj, frame, dur=8, overshoot=1.18, final=None):
+    """Entrada elástica com overshoot controlado."""
+    s = Vector(final or obj.scale)
+    f0 = max(1, frame)
+    key(obj, 'scale', max(1, f0 - 1), (0.001, 0.001, 0.001))
+    key(obj, 'scale', f0, (0.001, 0.001, 0.001))
+    key(obj, 'scale', f0 + max(1, int(dur * 0.55)), tuple(s * overshoot), ease=True)
+    key(obj, 'scale', f0 + max(2, int(dur * 0.80)), tuple(s * 0.94), ease=True)
+    key(obj, 'scale', f0 + dur, tuple(s), ease=True)
+
+
+def pulse_scale(obj, f0, f1, amp=0.10, period=12):
+    """Pulsação rítmica contínua de escala para manter dinamismo visual."""
+    s = Vector(obj.scale)
+    step = max(2, period // 2)
+    k = 0
+    for f in range(f0, f1 + 1, step):
+        mult = 1.0 + amp if (k % 2 == 1) else 1.0
+        key(obj, 'scale', f, tuple(s * mult), ease=True)
+        k += 1
+
+
+def float_bob(obj, f0, f1, dz=0.12, rot_deg=4.0, cycles=1.0):
+    """Flutuação suave vertical + leve inclinação para produtos, ícones e props heróis."""
+    base = Vector(obj.location)
+    rbase = list(obj.rotation_euler)
+    steps = max(4, int(round(cycles * 8)))
+    for i in range(steps + 1):
+        u = i / float(steps)
+        f = round(f0 + (f1 - f0) * u)
+        ang = u * cycles * 2.0 * math.pi
+        key(obj, 'location', f, (base.x, base.y, base.z + math.sin(ang) * dz), ease=True)
+        key(obj, 'rotation_euler', f, (rbase[0], rbase[1], rbase[2] + math.radians(rot_deg) * math.cos(ang)), ease=True)
+

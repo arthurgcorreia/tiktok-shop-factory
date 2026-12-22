@@ -1,14 +1,19 @@
-# Brief: cenas 3D no Blender
+# Brief: cenas 3D no Blender (padrão 3D v2 — Cena Rica)
 
-Leia a seção "O que a retenção mostrou" (o CLI cola abaixo, a partir de `analytics/LEARNINGS.md`). O `s01` é o close do objeto da pessoa, não a peça abstrata do aparelho, e o segundo 2 continua nesse close. O `factory blender` já gerou `timeline.json` (tempos de cada shot, a partir da voz), `overlay.json`, `scene-plan.json` e o esqueleto `blender/<slug>_3d.py` com um `def sNN()` por shot marcado com `TODO_AGENT`.
+Leia a seção "O que a retenção mostrou" (o CLI cola abaixo, a partir de `analytics/LEARNINGS.md`) e siga a skill `.agents/skills/blender-3d-director/SKILL.md`. O `s01` é o close do objeto da pessoa, não a peça abstrata do aparelho, e o segundo 2 continua nesse close. O `factory blender` já gerou `timeline.json`, `overlay.json`, `scene-plan.json` e o esqueleto `blender/<slug>_3d.py` com um `def sNN()` por shot marcado com `TODO_AGENT`.
 
-Para cada shot:
+## Regra das 3 Camadas em TODO shot
+1. **Herói / Ação:** `P3.character_v2(...)` atuando (nunca peão sem pernas!), corte transversal multi-peça, mecanismo interno animado ou recorte fotográfico real do produto.
+2. **Cenário 3D completo em profundidade:** `SK.env_bathroom`, `SK.env_cafe_date`, `SK.env_living_room`, `SK.env_bedroom`, `SK.env_studio_stage` ou bloco anatômico/mecânico rico com **≥ 4–6 elementos 3D**. **Proibido** dois bonecos soltos no fundo vazio.
+3. **Elemento dinâmico / infográfico 3D:** `SK.gauge_3d`, `SK.timer_3d`, `SK.progress_bar_3d`, `SK.badge_check_3d`, `SK.badge_x_3d`, `SK.magnifier_ring_3d`, `SK.split_divider_3d`, `SK.water_jet_3d`, `SK.particle_burst_3d`, `SK.prop_sparkles`, `SK.prop_stink_waves` ou `SK.prop_heart_3d`.
+
+## Checklist prático por shot
 1. Leia `desc`/`kind` no `timeline.json` e o que a voz diz naquele trecho.
-2. Modele em massinha fosca com `clay3d` e os helpers do template (`scene`, `camera`, `pop`, `vanish`, `flash`, `glow_disc`, `cutout_plane`, `product_set`). Câmera sempre se movendo.
-3. Personagem identificável (`lib/blender/character3d.py`): dor logo depois do gancho, resolvido no fim.
-4. Corte transversal para mostrar o mecanismo invisível; momento satisfatório; jeito errado com flash vermelho.
-4. Shot do produto: `product_set(ROOT + '/assets/cutout/<arquivo>.png', ...)` — foto REAL recortada.
-5. Registre todo movimento/aparição com `EV`/`EVF` (vira efeito sonoro).
-6. Teste um frame: `factory render <slug> --test sNN:FRAME` e olhe `qa/test/`. Compare com a referência (`analysis/contact_*.jpg`).
-7. Remova todos os `TODO_AGENT` e rode `factory blender <slug>` (valida) e `factory render <slug>`.
-Exemplo completo aprovado: `examples/extratora-wap-3d-v1/blender/extratora_3d.py`.
+2. Use materiais táteis de `clay3d` v2 (`clay_textured`, `tile_mat`, `wood_mat`, `metal_mat`, `glass_mat`, `emissive_mat`) e `C.lighting_preset(...)` adequado.
+3. Câmera sempre se movendo a 30 fps (`camera`, `C.cam_dolly_arc`, `C.cam_micro_shake`). Registre todo movimento/aparição com `EV`/`EVF` (vira SFX v3).
+4. Personagem identificável (`P3.character_v2`): juntas contínuas, mãos com dedos, pálpebras piscando (`P3.animate_blink`), respiração (`P3.animate_breathe`), expressões (`P3.set_expression`) e poses (`P3.set_pose`).
+5. Corte transversal multi-peça (≥ 4 subcomponentes + 1 infográfico 3D); momento satisfatório com partículas/brilho; jeito errado com flash vermelho e `SK.badge_x_3d`.
+6. Shot do produto real (~75%): `hero_product_stage(ROOT + '/assets/cutout/<arquivo>.png', ...)` — arco luminoso + pedestal chanfrado duplo + props 3D temáticos orbitando (zero metade superior vazia!).
+7. Defina `def s_cover():` com composição própria para a capa dedicada (`docs/CAPA_PADRAO.md`).
+8. Remova todos os `TODO_AGENT`, valide com `factory blender <slug>` e rode `python tools/audit-3d-scene.py work/<slug>/blender/<slug_underscore>_3d.py`.
+9. Renderize frames de teste (`factory render <slug> --test sNN:FRAME` e `--test s_cover:1`), abra os PNGs em `qa/test/` e corrija qualquer vazio/enquadramento antes do render completo (`720x1280`, `6` amostras, `OIDN`, `--existing skip`).
