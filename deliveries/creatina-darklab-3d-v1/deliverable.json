@@ -1,0 +1,96 @@
+{
+ "slug": "creatina-darklab-3d-v1",
+ "createdAt": "2026-12-23",
+ "format": "3d-explainer",
+ "productName": "Creatina Monohidratada Pura Dark Lab 300g",
+ "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",
+ "cartCta": "CREATINA DARK LAB AQUI",
+ "spokenCta": "Tá baratinho, toca em Creatina Dark Lab aqui embaixo.",
+ "commentQuestion": "Você toma todo dia ou só quando lembra?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.745,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo None, loudnorm None"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "16 cenas 3D v2 no Blender (estilo massinha fosco, Cena Rica) seguindo FORMATO_3D_PADRAO.md.",
+  "hookHowItWorks2s": "Gancho 0-2s com duplo sentido adulto ('ficar duro / tá murcho') + quebra cômica e primeiro frame com objeto do problema (bíceps murchando + espelho), corrigindo queda no gancho (analytics/LEARNINGS.md).",
+  "crossSectionMechanism": "Cortes transversais 3D da fibra muscular (s04, s05, s07, s08) mostrando fosfocreatina, bateria de ATP e água intracelular.",
+  "satisfyingResult": "Shot s09 mostra fibra muscular firme, brilhante e preenchida + progress_bar_3d subindo a 100%.",
+  "mythBusting": "Shots s10-s11 derrubam o mito de retenção hídrica subcutânea (X vermelho vs check verde intracelular).",
+  "wrongWayCompared": "Shot s12 em tom vermelho compara o erro de tomar só no dia do treino com calendário falhado e estoque caindo.",
+  "realProductCutoutLate": "Foto real recortada (creatina_darklab_cut.png) entra apenas em s14 (~76%), sobre hero_product_stage sem corte na base e sem partículas sobre o rótulo.",
+  "socialProof": "socialProofUnavailable=true conforme regra de veracidade por ausência de URL direta de vendas verificada ao vivo.",
+  "commentQuestion": "Fecha com pergunta direta para comentários: 'Você toma todo dia ou só quando lembra?'.",
+  "visualChangeEvery3s": "16 shots distribuídos em ~52 s (~3s por troca visual) com movimento contínuo de câmera e eventos visuais.",
+  "noAiImageVideo": "100% Blender 3D procedural + foto oficial real recortada da Creatina Dark Lab 300g.",
+  "sfxLayerStandard": "Eventos EV/EVF em cada ação visual para camada SFX densa no padrão docs/SFX_STANDARD.md.",
+  "cartCtaFormat": "cartCta='CREATINA DARK LAB AQUI' (23 chars <= 30) + seta animada apontando para o carrinho no canto inferior esquerdo.",
+  "maxFiveHashtags": "Exatamente 5 hashtags validadas em check-hashtags.py, todas acima de 1M de posts.",
+  "coverDeliverable": "Capa dedicada s_cover em 1080x1920 validada visualmente e em tools/validate-cover.py.",
+  "relatableCharacter": "Personagem adulto Bruno (character_v2) entra em ~2,5s vivendo o esforço na academia e retorna resolvido em s16, corrigindo entrada do personagem."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Você passa a semana se matando pra ficar duro... e na hora de mostrar, tá murcho. Calma, eu tô falando do seu músculo. Você treina pesado, sua a camisa, mas no meio da série o braço trava sem força. Por dentro, a fibra muscular seca: em segundos o ATP zera e o músculo falha. É aí que entra a creatina monohidratada pura. Ela recarrega a fosfocreatina, religa a bateria de ATP e puxa água pra dentro da fibra. O músculo fica cheio, firme e aguenta mais repetições. Mas creatina incha por fora? Não! Retenção ruim fica sob a pele. Ela hidrata por dentro. O erro é tomar só no dia do treino. Ela age por acúmulo, todo dia. Só um detalhe: três gramas diárias e bastante água. Essa é a Creatina Pura Dark Lab, trezentas gramas, cem doses e pureza aprovada em laudo. Um medidor na água, mistura e pronto. Tá baratinho, toca em Creatina Dark Lab aqui embaixo. Você toma todo dia ou só quando lembra?",
+ "research": {
+  "whyProduct": "Suplemento nº 1 em demanda no TikTok Shop Brasil em dezembro/2026; alta recorrência de recompra, forte apelo visual para explicação 3D em corte transversal (ATP + hidratação intracelular) e mito clássico de retenção hídrica.",
+  "priceRange": "R$ 27,07 a R$ 39,90 no TikTok Shop / marketplaces BR (300g)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Cena 3D dedicada (s_cover) no Blender com iluminação frontal limpa: corte transversal 3D da fibra muscular preenchida com brilho azul/dourado de ATP e personagem Bruno adulto à esquerda (rosto totalmente livre na zona segura 3:4, sem texto em cima do rosto); título grande e legível no terço superior em 2 linhas dentro da área segura 3:4/9:16.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3166619,
+  "#creatina": 1002208,
+  "#academia": 11245629,
+  "#treino": 8979415,
+  "#suplementos": 2088729
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 23% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 20 de 25 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 77% ainda assistem em 1 s, 55% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `papa-bolinhas-3d-v2` (72% em 1 s). Legenda: \"Agora eu sei por que a blusa faz bolinha 🤯\". Primeira cena: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'\n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 55% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.\n- Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito."
+}

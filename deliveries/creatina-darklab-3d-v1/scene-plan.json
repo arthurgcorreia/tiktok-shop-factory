@@ -1,0 +1,137 @@
+{
+  "fps": 30,
+  "duration": 55.35,
+  "productRevealT": 41.22,
+  "productRevealPct": 0.745,
+  "cuts": [
+    5.08,
+    7.4,
+    12.26,
+    14.4,
+    17.46,
+    19.88,
+    23.06,
+    25.46,
+    29.16,
+    30.2,
+    34.24,
+    38.22,
+    41.22,
+    46.52,
+    48.72
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 5.08,
+      "kind": "hook",
+      "desc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)"
+    },
+    {
+      "id": "s02",
+      "start": 5.08,
+      "end": 7.4,
+      "kind": "character",
+      "desc": "Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho"
+    },
+    {
+      "id": "s03",
+      "start": 7.4,
+      "end": 12.26,
+      "kind": "character",
+      "desc": "Close Bruno tremendo na metade da série, gota de suor e haltere caindo com esforço"
+    },
+    {
+      "id": "s04",
+      "start": 12.26,
+      "end": 14.4,
+      "kind": "problem",
+      "desc": "Corte transversal 3D da fibra muscular seca com bateria de ATP apagando em vermelho"
+    },
+    {
+      "id": "s05",
+      "start": 14.4,
+      "end": 17.46,
+      "kind": "problem",
+      "desc": "Zoom macro na célula muscular com medidor gauge_3d caindo a zero e fibras murchando"
+    },
+    {
+      "id": "s06",
+      "start": 17.46,
+      "end": 19.88,
+      "kind": "mechanism",
+      "desc": "Bancada 3D moderna: cristais brancos puros de creatina caindo em câmera lenta e entrando no corte"
+    },
+    {
+      "id": "s07",
+      "start": 19.88,
+      "end": 23.06,
+      "kind": "mechanism",
+      "desc": "Corte transversal 3D: fosfocreatina acendendo esferas douradas de ATP em sequência"
+    },
+    {
+      "id": "s08",
+      "start": 23.06,
+      "end": 25.46,
+      "kind": "mechanism",
+      "desc": "Corte celular 3D com lupa magnifier_ring_3d: gotas de água entrando dentro da fibra que expande"
+    },
+    {
+      "id": "s09",
+      "start": 25.46,
+      "end": 29.16,
+      "kind": "satisfying",
+      "desc": "Fibra muscular 3D firme, brilhante e preenchida + progress_bar_3d subindo a 100%"
+    },
+    {
+      "id": "s10",
+      "start": 29.16,
+      "end": 30.2,
+      "kind": "myth",
+      "desc": "Split screen 3D: mito água sob a pele (badge_x_3d) vs hidratação intracelular (badge_check_3d)"
+    },
+    {
+      "id": "s11",
+      "start": 30.2,
+      "end": 34.24,
+      "kind": "myth",
+      "desc": "Close no corte correto com brilho azul intracelular e selo verde de check girando"
+    },
+    {
+      "id": "s12",
+      "start": 34.24,
+      "end": 38.22,
+      "kind": "wrong",
+      "desc": "Tom vermelho: calendário 3D com dias vazios e medidor de estoque caindo ao tomar só no dia do treino"
+    },
+    {
+      "id": "s13",
+      "start": 38.22,
+      "end": 41.22,
+      "kind": "tip",
+      "desc": "Colher medidora 3D de 3g + copo d'água translúcido com timer_3d diário e brilho azul"
+    },
+    {
+      "id": "s14",
+      "start": 41.22,
+      "end": 46.52,
+      "kind": "product",
+      "desc": "Palco hero 3D (env_studio_stage + arco luminoso no topo) com foto real recortada da Creatina Pura Dark Lab 300g inteira no pedestal"
+    },
+    {
+      "id": "s15",
+      "start": 46.52,
+      "end": 48.72,
+      "kind": "howto",
+      "desc": "Vista 3/4 de cima: 1 scoop de creatina caindo na água, redemoinho misturando limpo + pote real ao lado"
+    },
+    {
+      "id": "s16",
+      "start": 48.72,
+      "end": 55.35,
+      "kind": "cta",
+      "desc": "Bruno adulto resolvido 30 dias depois, braço firme e sorriso + Creatina Dark Lab no palco + seta pro carrinho"
+    }
+  ]
+}

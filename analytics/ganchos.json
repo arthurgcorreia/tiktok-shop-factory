@@ -527,6 +527,23 @@
       ],
       "source": "deliveries/travesseiro-cervical-borboleta-3d-v1/deliverable.json",
       "notes": "Vídeo 3D original Travesseiro Cervical Borboleta: gancho sussurrado (Will V4) com duplo sentido indireto adulto (posição errada a noite inteira, sem nem virar pro lado), revelado como o pescoço no travesseiro; personagem adulto Bruno."
+    },
+    {
+      "slug": "creatina-darklab-3d-v1",
+      "format": "3d",
+      "spokenHook": "Você passa a semana se matando pra ficar duro... e na hora de mostrar, tá murcho. Calma, eu tô falando do seu músculo.",
+      "captionHook": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀",
+      "doubleMeaningIdentified": true,
+      "doubleMeaningTerms": [
+        "ficar duro",
+        "na hora de mostrar tá murcho"
+      ],
+      "usedHookPhrases": [
+        "Você passa a semana se matando pra ficar duro... e na hora de mostrar, tá murcho. Calma, eu tô falando do seu músculo.",
+        "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀"
+      ],
+      "source": "deliveries/creatina-darklab-3d-v1/deliverable.json",
+      "notes": "Vídeo 3D original Creatina Pura Dark Lab 300g: gancho sussurrado com duplo sentido indireto adulto (treina pra ficar duro e na hora de mostrar tá murcho), revelado como o músculo."
     }
   ]
 }
