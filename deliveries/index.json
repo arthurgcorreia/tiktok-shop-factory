@@ -4,6 +4,58 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "creatina-darklab-3d-v1",
+      "productName": "Creatina Monohidratada Pura Dark Lab 300g",
+      "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",
+      "cartCta": "CREATINA DARK LAB AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-23T10:21:58Z",
+      "commitSha": "d491d190f4fa607e58092fadda154470ff063614",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7184665,
+      "videoSha1": "b9b28f5ded006dbae1947ac71aa260d137bbe65d",
+      "coverBytes": 217061,
+      "coverSha1": "4102d59a784529313b16b7fd69b5f16f8fe71d1c",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
+      "id": "travesseiro-cervical-borboleta-3d-v1",
+      "productName": "Travesseiro Cervical Ortopédico Borboleta Espuma Viscoelástica NASA",
+      "caption": "Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 #tiktokshopbrasil #sono #dormir #postura #travesseiro",
+      "cartCta": "TRAVESSEIRO CERVICAL AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-23T10:21:22Z",
+      "commitSha": "5e22007e7c789ccd9efd876301670a5cd264ce60",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7398323,
+      "videoSha1": "da030cc9f126d227418a610ba6ab3f3ba94c482e",
+      "coverBytes": 197104,
+      "coverSha1": "510803e44072f3910894ba1e1989d2e21ee7719f",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "protetor-hidrabene-fps70-3d-v1",
       "productName": "Hidrabene Protetor Solar Facial FPS 70 Uniformizador",
       "caption": "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor #tiktokshopbrasil #protetorsolar #skincare #cuidadoscomapele #autocuidado",
