@@ -1,0 +1,177 @@
+{
+  "fps": 30,
+  "duration": 56.95,
+  "productRevealT": 45.08,
+  "productRevealPct": 0.792,
+  "cuts": [
+    3.48,
+    5.16,
+    7.4,
+    10.7,
+    14.06,
+    16.02,
+    18.02,
+    21.42,
+    24.24,
+    26.38,
+    28.76,
+    32.04,
+    35.1,
+    37.78,
+    40.16,
+    42.74,
+    45.08,
+    48.04,
+    50.72,
+    53.38
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 3.48,
+      "kind": "hook",
+      "desc": "Macro 3D bochecha com creme branco espesso escorrendo no calor"
+    },
+    {
+      "id": "s02",
+      "start": 3.48,
+      "end": 5.16,
+      "kind": "hook",
+      "desc": "Close sol intenso + gotas derretendo e escorrendo com humor"
+    },
+    {
+      "id": "s03",
+      "start": 5.16,
+      "end": 7.4,
+      "kind": "character",
+      "desc": "Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica"
+    },
+    {
+      "id": "s04",
+      "start": 7.4,
+      "end": 10.7,
+      "kind": "character",
+      "desc": "env_bathroom: Mariana frustrada no espelho com rosto oleoso brilhando e gotinhas de suor"
+    },
+    {
+      "id": "s05",
+      "start": 10.7,
+      "end": 14.06,
+      "kind": "problem",
+      "desc": "Mariana perto da janela em dia nublado com raios UVA roxos/laranjas atravessando nuvem até o rosto"
+    },
+    {
+      "id": "s06",
+      "start": 14.06,
+      "end": 16.02,
+      "kind": "problem",
+      "desc": "cutaway_slab_3d camadas da pele (epiderme, derme, hipoderme) + magnifier_ring_3d abrindo visão interna"
+    },
+    {
+      "id": "s07",
+      "start": 16.02,
+      "end": 18.02,
+      "kind": "problem",
+      "desc": "Raios UVA descendo na derme e quebrando fibras douradas de colágeno"
+    },
+    {
+      "id": "s08",
+      "start": 18.02,
+      "end": 21.42,
+      "kind": "problem",
+      "desc": "Células disparando grânulos escuros de melanina formando mancha na superfície + gauge_3d no vermelho"
+    },
+    {
+      "id": "s09",
+      "start": 21.42,
+      "end": 24.24,
+      "kind": "mechanism",
+      "desc": "Camada rosa-pérola FPS 70 cobrindo a pele em corte transversal formando escudo luminoso"
+    },
+    {
+      "id": "s10",
+      "start": 24.24,
+      "end": 26.38,
+      "kind": "mechanism",
+      "desc": "Barreira invisível bloqueando feixes UVA sem deixar camada branca na pele"
+    },
+    {
+      "id": "s11",
+      "start": 26.38,
+      "end": 28.76,
+      "kind": "mechanism",
+      "desc": "Raios UVB e luz azul ricocheteando no escudo com faíscas limpas e toque seco"
+    },
+    {
+      "id": "s12",
+      "start": 28.76,
+      "end": 32.04,
+      "kind": "mechanism",
+      "desc": "Microesferas de niacinamida dissolvendo manchas + argila absorvendo óleo + progress_bar_3d"
+    },
+    {
+      "id": "s13",
+      "start": 32.04,
+      "end": 35.1,
+      "kind": "satisfying",
+      "desc": "Superfície da pele lisinha, seca e uniforme + particle_burst_3d sparkle + badge_check_3d"
+    },
+    {
+      "id": "s14",
+      "start": 35.1,
+      "end": 37.78,
+      "kind": "myth",
+      "desc": "split_divider_3d comparando mito de dia nublado sem protetor (badge_x_3d) vs escudo ativo"
+    },
+    {
+      "id": "s15",
+      "start": 37.78,
+      "end": 40.16,
+      "kind": "myth",
+      "desc": "Raios UVA atravessando nuvens cinzas vs barreira FPS 70 protegendo todo dia (badge_check_3d)"
+    },
+    {
+      "id": "s16",
+      "start": 40.16,
+      "end": 42.74,
+      "kind": "wrong",
+      "desc": "Tom vermelho alerta: Mariana passando gotinha minúscula só no nariz com rosto desprotegido + badge_x_3d"
+    },
+    {
+      "id": "s17",
+      "start": 42.74,
+      "end": 45.08,
+      "kind": "tip",
+      "desc": "Regra dos dois dedos em 3D com duas linhas certinhas de creme + timer_3d manhã + badge_check_3d"
+    },
+    {
+      "id": "s18",
+      "start": 45.08,
+      "end": 48.04,
+      "kind": "product",
+      "desc": "hero_product_stage com recorte real hidrabene_cut.png (3 terços preenchidos, base inteira, rótulo limpo)"
+    },
+    {
+      "id": "s19",
+      "start": 48.04,
+      "end": 50.72,
+      "kind": "howto",
+      "desc": "Vista 3/4 bancada 3D com gota leve sendo espalhada em espiral e sumindo com toque seco matte"
+    },
+    {
+      "id": "s20",
+      "start": 50.72,
+      "end": 53.38,
+      "kind": "cta",
+      "desc": "Mariana feliz e confiante ao lado do produto real no pódio + espaço limpo para seta e pílula do carrinho"
+    },
+    {
+      "id": "s21",
+      "start": 53.38,
+      "end": 56.95,
+      "kind": "cta",
+      "desc": "Close amigável da Mariana sorrindo ao lado do produto real puxando a pergunta dos comentários"
+    }
+  ]
+}

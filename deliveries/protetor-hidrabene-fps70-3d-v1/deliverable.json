@@ -1,0 +1,96 @@
+{
+ "slug": "protetor-hidrabene-fps70-3d-v1",
+ "createdAt": "2026-12-23",
+ "format": "3d-explainer",
+ "productName": "Hidrabene Protetor Solar Facial FPS 70 Uniformizador",
+ "caption": "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor #tiktokshopbrasil #protetorsolar #skincare #cuidadoscomapele #autocuidado",
+ "cartCta": "PROTETOR HIDRABENE AQUI",
+ "spokenCta": "Toca em protetor Hidrabene aqui embaixo.",
+ "commentQuestion": "Você passa protetor todo dia ou só na praia?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.792,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.24, loudnorm None"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Explicador 3D v2 no Blender Cycles com massinha texturizada, cenários env_bathroom, cutaway_slab_3d e hero_product_stage.",
+  "hookHowItWorks2s": "s01 abre em 0–2s com gancho de duplo sentido adulto sussurrado e macro 3D de creme branco escorrendo no calor.",
+  "crossSectionMechanism": "s04–s08 mostram corte transversal das 3 camadas da pele, quebra de colágeno, melanina, barreira UVA/UVB/luz azul e ação de niacinamida + argila.",
+  "satisfyingResult": "s09 mostra pele lisinha, seca e uniforme com partículas sparkle e selo verde.",
+  "mythBusting": "s10 derruba o mito de dia nublado com split_divider_3d comparando nuvens com raios passando vs proteção diária.",
+  "wrongWayCompared": "s11 compara em tom vermelho o erro de passar só uma gotinha no nariz.",
+  "realProductCutoutLate": "s18 revela o recorte fotográfico real hidrabene_cut.png em ~79% do vídeo.",
+  "socialProof": "Sem número de vendas exibido na tela (socialProofUnavailable=true).",
+  "commentQuestion": "s15 fecha com a pergunta 'Você passa protetor todo dia ou só na praia?'.",
+  "visualChangeEvery3s": "21 shots distintos em ~57 s (média ~2,71 s/shot) com animações contínuas a 30 fps.",
+  "noAiImageVideo": "100% Blender 3D + recorte de foto real oficial da Época Cosméticos.",
+  "sfxLayerStandard": "Eventos SFX densos em cada transição, pop, impacto e brilho (padrão SFX v3).",
+  "cartCtaFormat": "CTA 'PROTETOR HIDRABENE AQUI' com seta animada para o canto inferior esquerdo.",
+  "maxFiveHashtags": "Exatamente 5 hashtags grandes verificadas via check-hashtags.py (>600 mil posts cada).",
+  "coverDeliverable": "Cena dedicada de capa 1080x1920 com título curto de curiosidade na zona segura 3:4/9:16.",
+  "relatableCharacter": "Personagem adulta Mariana (character_v2) entra em s02 (~5s) vivendo a dor no espelho, reaparece no erro (s11) e resolvida no fim (s15)."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Você passa na cara, fica branco, melado... e escorre quando esquenta? Calma, tô falando de protetor solar! Muita gente desiste de usar todo dia por essa sensação grudenta. Sem proteção, até a luz do dia faz estrago em silêncio. Olha sua pele por dentro: raios UVA atravessam e quebram o colágeno. As células disparam melanina, criando manchas que só escurecem. Aí entra o protetor fator setenta uniformizador. Ele cria barreira invisível contra UVA, UVB e luz azul, sem deixar branco. A niacinamida clareia manchas e a argila segura a oleosidade. Resultado: pele sequinha, protegida e uniforme. Mito derrubado: precisa passar em dia nublado? Sim, os raios atravessam nuvens! Jeito errado: passar só uma gotinha no nariz. Use a regra dos dois dedos no rosto seco. Esse é o Hidrabene FPS setenta Uniformizador, toque seco. Espalha em segundos e some na pele. Tá baratinho! Toca em protetor Hidrabene aqui embaixo. Você passa todo dia ou só na praia?",
+ "research": {
+  "whyProduct": "Top 4 geral e nº 3 em alta no TikTok Shop Brasil em 22/12/2026 (protetor solar facial FPS 70 com niacinamida, argila, toque seco e ação clareadora/uniformizadora).",
+  "priceRange": "R$ 14,76 a R$ 39,90 (TikTok Shop BR / Mercado Livre / Época Cosméticos)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Cena 3D dedicada de capa: tubo real Hidrabene FPS 70 em destaque hero central-inferior ao lado do corte 3D do escudo solar bloqueando raios UVA, fundo azul-rosa alto contraste, título grande no terço superior seguro (18%–34% Y), sem rosto obstruído e seguro no recorte central 3:4.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3166619,
+  "#protetorsolar": 601145,
+  "#skincare": 66438174,
+  "#cuidadoscomapele": 1114206,
+  "#autocuidado": 4107078
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 23% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 20 de 25 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 77% ainda assistem em 1 s, 55% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `papa-bolinhas-3d-v2` (72% em 1 s). Legenda: \"Agora eu sei por que a blusa faz bolinha 🤯\". Primeira cena: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'\n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 55% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.\n- Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito."
+}

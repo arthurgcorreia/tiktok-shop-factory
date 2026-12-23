@@ -492,6 +492,24 @@
         "Tem cantinho apertado que só esfregar não resolve 👀 Olha esse jato por dentro"
       ],
       "doubleMeaningIdentified": true
+    },
+    {
+      "slug": "protetor-hidrabene-fps70-3d-v1",
+      "format": "3d",
+      "spokenHook": "Você passa na cara, fica branco, melado... e escorre quando esquenta? Calma, tô falando de protetor solar!",
+      "captionHook": "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor",
+      "doubleMeaningIdentified": true,
+      "doubleMeaningTerms": [
+        "fica branco",
+        "melado",
+        "escorre quando esquenta"
+      ],
+      "usedHookPhrases": [
+        "Você passa na cara, fica branco, melado... e escorre quando esquenta? Calma, tô falando de protetor solar!",
+        "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor"
+      ],
+      "source": "deliveries/protetor-hidrabene-fps70-3d-v1/deliverable.json",
+      "notes": "Vídeo 3D original Hidrabene FPS 70 Uniformizador: gancho sussurrado com duplo sentido indireto (protetor que fica branco, melado e escorre no calor), personagem adulta."
     }
   ]
 }
