@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "ruleFrom": "2026-12-19T23:16:00-03:00",
   "purpose": "Registrar ganchos e termos de duplo sentido já usados, para o próximo vídeo variar e não repetir.",
   "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
@@ -510,6 +510,23 @@
       ],
       "source": "deliveries/protetor-hidrabene-fps70-3d-v1/deliverable.json",
       "notes": "Vídeo 3D original Hidrabene FPS 70 Uniformizador: gancho sussurrado com duplo sentido indireto (protetor que fica branco, melado e escorre no calor), personagem adulta."
+    },
+    {
+      "slug": "travesseiro-cervical-borboleta-3d-v1",
+      "format": "3d",
+      "spokenHook": "Você passa a noite inteira na posição errada... e acorda todo travado sem nem virar pro lado? Calma... tô falando do seu pescoço no travesseiro!",
+      "captionHook": "Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀",
+      "doubleMeaningIdentified": true,
+      "doubleMeaningTerms": [
+        "a noite inteira na posição errada",
+        "sem nem virar pro lado"
+      ],
+      "usedHookPhrases": [
+        "Você passa a noite inteira na posição errada... e acorda todo travado sem nem virar pro lado? Calma... tô falando do seu pescoço no travesseiro!",
+        "Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀"
+      ],
+      "source": "deliveries/travesseiro-cervical-borboleta-3d-v1/deliverable.json",
+      "notes": "Vídeo 3D original Travesseiro Cervical Borboleta: gancho sussurrado (Will V4) com duplo sentido indireto adulto (posição errada a noite inteira, sem nem virar pro lado), revelado como o pescoço no travesseiro; personagem adulto Bruno."
     }
   ]
 }

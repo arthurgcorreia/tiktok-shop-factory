@@ -1,0 +1,96 @@
+{
+ "slug": "travesseiro-cervical-borboleta-3d-v1",
+ "createdAt": "2026-12-23",
+ "format": "3d-explainer",
+ "productName": "Travesseiro Cervical Ortopédico Borboleta Espuma Viscoelástica NASA",
+ "caption": "Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 #tiktokshopbrasil #sono #dormir #postura #travesseiro",
+ "cartCta": "TRAVESSEIRO CERVICAL AQUI",
+ "spokenCta": "Tá baratinho, toca em travesseiro cervical aqui embaixo.",
+ "commentQuestion": "Você ainda dobra o travesseiro?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.789,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.18, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Explicador 3D v2 no Blender Cycles com massinha texturizada, cenários env_bedroom e env_studio_stage, character_v2 adulto e infográficos 3D.",
+  "hookHowItWorks2s": "s01-s02 abrem nos 2 primeiros segundos em macro do travesseiro comum afundando e entortando a cervical com gancho curioso de duplo sentido leve adulto.",
+  "crossSectionMechanism": "s04-s05 mostram corte transversal anatômico das 7 vértebras e nervo comprimido; s07-s08 mostram corte da espuma viscoelástica e das 4 zonas do travesseiro borboleta.",
+  "satisfyingResult": "s08 alinha as 7 vértebras em linha reta verde-turquesa com barra de alinhamento chegando a 100% e partículas suaves.",
+  "mythBusting": "s09 derruba o mito de que travesseiro bem fofinho e alto é melhor, mostrando perda de suporte e piora do ronco.",
+  "wrongWayCompared": "s10 compara o jeito errado de empilhar dois travesseiros com flash vermelho e badge_x_3d.",
+  "realProductCutoutLate": "Foto real recortada travesseiro_borboleta_cut.png entra apenas em s16 (~78.9% do vídeo) sobre hero_product_stage sem topo vazio.",
+  "socialProof": "Sem número de vendas verificado com URL direta no TikTok Shop BR; socialProofUnavailable=true para não inventar dados.",
+  "commentQuestion": "s19 encerra com a pergunta 'Você ainda dobra o travesseiro?' para gerar comentários.",
+  "visualChangeEvery3s": "19 shots para ~55 s (~2.9 s/shot em média) com movimento de câmera contínuo e elementos animados.",
+  "noAiImageVideo": "100% Blender 3D procedural + foto real recortada de produto; zero imagem ou vídeo gerado por IA.",
+  "sfxLayerStandard": "Eventos visuais registrados via EV/EVF em todos os shots para SFX v3 densos (-14 LUFS).",
+  "cartCtaFormat": "cartCta='TRAVESSEIRO CERVICAL AQUI' e spokenCta='Tá baratinho, toca em travesseiro cervical aqui embaixo.' sem mencionar cor ou carrinho.",
+  "maxFiveHashtags": "Exatamente 5 hashtags verificadas via tools/check-hashtags.py, todas >= 73 mil posts, incluindo exatamente 1 #tiktokshopbrasil.",
+  "coverDeliverable": "Capa dedicada construída em def s_cover() com composição própria, alto contraste, rosto livre e zonas seguras 3:4/9:16.",
+  "relatableCharacter": "Bruno (character_v2 adulto com barba) entra em s04 vivendo a dor no quarto e retorna resolvido e disposto em s17."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Você passa a noite inteira na posição errada... e acorda todo travado sem nem virar pro lado? Calma... tô falando do seu pescoço no travesseiro! Olha o Bruno: dorme oito horas, mas acorda moído. Por dentro, o travesseiro comum afunda no meio, entorta as sete vértebras cervicais e esmaga o nervo a noite toda. Agora olha o segredo desse travesseiro borboleta: a cavidade central encaixa a cabeça, a curva segura a nuca e as asas apoiam o braço de lado. A espuma viscoelástica cede devagar e alinha toda a coluna em linha reta! Mas travesseiro fofinho não é melhor? Não! Fofo demais perde apoio e piora o ronco. E empilhar dois travesseiros dobra ainda mais o pescoço. Só um detalhe: ele tem duas alturas, pra dormir de costas ou de lado. Esse aqui é o travesseiro cervical borboleta, com capa lavável. Olha o Bruno agora, acordando leve! Tá baratinho, toca em travesseiro cervical aqui embaixo. Você ainda dobra o travesseiro?",
+ "research": {
+  "whyProduct": "Produto altamente viral no TikTok Shop Brasil em dezembro de 2026 com dezenas de criadores e vídeos de 46K a 197K+ views no Discover (ex.: Pague Menos Shop 197.4K, peryuio2 70.8K, Deni Emma Medeiros 46.5K, @gupaterlini, @pricavichi, @paulolenz.fisio.personal). Resolve dor universal (acordar com torcicolo/dor cervical) com mecanismo anatômico perfeito para corte transversal 3D.",
+  "priceRange": "R$ 89 a R$ 159 no Brasil (Mercado Livre / TikTok Shop BR; referência Promobit R$ 149,09)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Cena 3D dedicada (s_cover): close limpo do Bruno adulto ao lado do Travesseiro Cervical Borboleta real + raio-X estilizado da coluna alinhada em brilho ciano, com espaço negativo escuro no topo reservado para o título em 2 linhas, rosto 100% livre, tudo dentro da zona segura 3:4 e 9:16.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3166620,
+  "#sono": 741305,
+  "#dormir": 1537911,
+  "#postura": 251537,
+  "#travesseiro": 73095
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 23% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 20 de 25 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 77% ainda assistem em 1 s, 55% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `papa-bolinhas-3d-v2` (72% em 1 s). Legenda: \"Agora eu sei por que a blusa faz bolinha 🤯\". Primeira cena: s01: gancho: close estranho do tecido + 'Como funciona o papa bolinhas'\n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #emagrecimento #pularcorda\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 55% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.\n- Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito."
+}

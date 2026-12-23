@@ -60,5 +60,6 @@ Nenhuma entrega anterior a esta regra tinha duplo sentido sexual identificável 
 | `pasta-roxa-2d-v1` | 2d | Esse é o Beto. Ele escova os dentes todo santo dia, mas mesmo assim, o sorriso dele continua amarelado. | Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 | — |
 | `irrigador-bucal-3d-v1` | 3d | Tem cantinho apertado que só esfregar por fora não resolve... precisa de jato forte lá dentro. | Tem cantinho apertado que só esfregar não resolve 👀 Olha esse jato por dentro | cantinho apertado; esfregar por fora; jato forte lá dentro; entra fundo; chegar mais perto |
 | `protetor-hidrabene-fps70-3d-v1` | 3d | Você passa na cara, fica branco, melado... e escorre quando esquenta? Calma, tô falando de protetor solar! | Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor | fica branco; melado; escorre quando esquenta |
+| `travesseiro-cervical-borboleta-3d-v1` | 3d | Você passa a noite inteira na posição errada... e acorda todo travado sem nem virar pro lado? Calma... tô falando do seu pescoço no travesseiro! | Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 | a noite inteira na posição errada; sem nem virar pro lado |
 
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.
