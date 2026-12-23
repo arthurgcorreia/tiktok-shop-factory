@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "protetor-hidrabene-fps70-3d-v1",
+      "productName": "Hidrabene Protetor Solar Facial FPS 70 Uniformizador",
+      "caption": "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor #tiktokshopbrasil #protetorsolar #skincare #cuidadoscomapele #autocuidado",
+      "cartCta": "PROTETOR HIDRABENE AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-23T10:09:20Z",
+      "commitSha": "9f2c4377bef802f7d43c0c321ecda457049115ce",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7459497,
+      "videoSha1": "ba5c71b92caf63f7f8a9e4e96acd6742e6d83427",
+      "coverBytes": 184248,
+      "coverSha1": "20a8a64b33ce27a362a4eabab2567a548e5b8795",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "irrigador-bucal-3d-v1",
       "productName": "Irrigador Bucal Portátil Recarregável 300ml IPX7",
       "caption": "Tem cantinho apertado que só esfregar não resolve 👀 Olha esse jato por dentro #tiktokshopbrasil #higienebucal #dentesbrancos #sorriso #clareamentodental",
