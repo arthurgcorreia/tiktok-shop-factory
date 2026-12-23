@@ -3,11 +3,11 @@
 ## O que a retenção mostrou
 
 - Post: `7718910407133449493`
-- Legenda que foi ao ar: Parei de esfregar o box de joelho 🙌
+- Legenda que foi ao ar: Parei de esfregar o box de joelho 🙌 Toca no carrinho laranja e vê se ainda tem! #tiktokshopbrasil #limpezadecasa #achadinhos #creatorsearchinsights #escovaeletrica
 - Publicado em: 2026-12-13T18:54:00-03:00
-- Views: 70 · tempo médio: 3,1 s · viram até o fim: 0,0%
+- Views: 76 · tempo médio: 2,5 s · viram até o fim: 0,0%
 - No segundo 1 ainda estão 67% (saíram 33%). No segundo 2: 29%. No segundo 3: 14%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
 
 ### Momentos-chave

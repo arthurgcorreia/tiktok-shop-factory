@@ -1,24 +1,24 @@
 {
   "slug": "regata-compressao-2d-v1",
-  "caption": "Eu sei que você odeia chegar na festa prendendo a respiração… 👔 #tiktokshopbrasil #modamasculina",
-  "views": 2483,
-  "avgWatch": 4.86,
-  "fullWatch": 0.008,
+  "caption": "Eu sei que você odeia chegar na festa prendendo a respiração… 👔 #tiktokshopbrasil #modamasculina #estilomasculino #lookmasculino #postura",
+  "views": 2801,
+  "avgWatch": 4.87,
+  "fullWatch": 0.006999999999999999,
   "publishedAt": "2026-12-18T13:00:00-03:00",
   "postId": "7720655564363140372",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720655564363140372",
-  "matchConfidence": 0.92,
+  "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 44.7,
+  "early": false,
+  "ageHours": 116.75,
   "firstScene": "s01: gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
   "hasTimeline": true,
   "duration": 54.15,
-  "at1": 0.59,
+  "at1": 0.6,
   "at2": 0.4,
-  "at3": 0.32,
-  "dropAt1": 0.41000000000000003,
+  "at3": 0.33,
+  "dropAt1": 0.4,
   "moments": [
     {
       "id": "hook",
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 2.34,
       "end": 4.42,
-      "atStart": 0.3728,
+      "atStart": 0.37620000000000003,
       "atEnd": 0.2306,
-      "drop": 0.14220000000000002,
+      "drop": 0.14560000000000003,
       "sceneId": "s02",
       "sceneDesc": "personagem na festa prendendo a respiração, barra de fôlego caindo em vermelho, selo FÔLEGO CAINDO"
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.41000000000000003,
-      "perSecond": 0.41000000000000003,
+      "drop": 0.4,
+      "perSecond": 0.4,
       "fromPct": 1.0,
-      "toPct": 0.59,
+      "toPct": 0.6,
       "sceneId": "s01",
       "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
       "moment": "hook",
@@ -81,9 +81,9 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.18999999999999995,
-      "perSecond": 0.18999999999999995,
-      "fromPct": 0.59,
+      "drop": 0.19999999999999996,
+      "perSecond": 0.19999999999999996,
+      "fromPct": 0.6,
       "toPct": 0.4,
       "sceneId": "s01",
       "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.08000000000000002,
-      "perSecond": 0.08000000000000002,
+      "drop": 0.07,
+      "perSecond": 0.07,
       "fromPct": 0.4,
-      "toPct": 0.32,
+      "toPct": 0.33,
       "sceneId": "s01",
       "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.34,
       "atStart": 1.0,
-      "atEnd": 0.3728,
-      "drop": 0.6272
+      "atEnd": 0.37620000000000003,
+      "drop": 0.6237999999999999
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 2.34,
       "end": 4.42,
-      "atStart": 0.3728,
+      "atStart": 0.37620000000000003,
       "atEnd": 0.2306,
-      "drop": 0.14220000000000002
+      "drop": 0.14560000000000003
     },
     {
       "id": "s03",
@@ -151,8 +151,8 @@
       "start": 8.58,
       "end": 11.22,
       "atStart": 0.07420000000000002,
-      "atEnd": 0.05963333333333333,
-      "drop": 0.014566666666666686
+      "atEnd": 0.06259999999999999,
+      "drop": 0.011600000000000027
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "problem",
       "start": 11.22,
       "end": 13.78,
-      "atStart": 0.05963333333333333,
-      "atEnd": 0.05536666666666667,
-      "drop": 0.004266666666666662
+      "atStart": 0.06259999999999999,
+      "atEnd": 0.056440000000000004,
+      "drop": 0.006159999999999985
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "character",
       "start": 13.78,
       "end": 15.62,
-      "atStart": 0.05536666666666667,
-      "atEnd": 0.052300000000000006,
-      "drop": 0.003066666666666662
+      "atStart": 0.056440000000000004,
+      "atEnd": 0.05276,
+      "drop": 0.0036800000000000027
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "character",
       "start": 15.62,
       "end": 18.42,
-      "atStart": 0.052300000000000006,
+      "atStart": 0.05276,
       "atEnd": 0.04763333333333333,
-      "drop": 0.004666666666666673
+      "drop": 0.005126666666666668
     },
     {
       "id": "s09",

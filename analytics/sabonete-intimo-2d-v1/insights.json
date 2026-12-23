@@ -1,0 +1,107 @@
+{
+  "slug": "sabonete-intimo-2d-v1",
+  "caption": "A Isa foi pagar um gló gló gló e precisou abrir as duas janelas 👀 #tiktokshopbrasil #autocuidado #homem #higiene #casal",
+  "views": 3855,
+  "avgWatch": 6.67,
+  "fullWatch": 0.011000000000000001,
+  "publishedAt": "2026-12-20T12:00:00-03:00",
+  "postId": "7721312003276508436",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721312003276508436",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": false,
+  "ageHours": 69.75,
+  "firstScene": "Abre no sofá da sala com o casal adulto Isa e Lucas e o gancho de duplo sentido fiel à referência ZSGg5YsVN ('A Isa foi pagar um gló, gló, gló pro namorado... e só de sentir o fedor saindo da calça dele, quase desmaiou!').",
+  "hasTimeline": false,
+  "duration": 56.0,
+  "at1": 0.64,
+  "at2": 0.44,
+  "at3": 0.34,
+  "dropAt1": 0.36,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.44,
+      "drop": 0.56,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.34,
+      "atEnd": 0.2,
+      "drop": 0.14,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 36.512,
+      "end": 39.512,
+      "atStart": 0.02926857142857143,
+      "atEnd": 0.02498285714285714,
+      "drop": 0.0042857142857142885,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 50.0,
+      "end": 56.0,
+      "atStart": 0.011250000000000001,
+      "atEnd": 0.01,
+      "drop": 0.0012500000000000011,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.36,
+      "perSecond": 0.36,
+      "fromPct": 1.0,
+      "toPct": 0.64,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.2,
+      "perSecond": 0.2,
+      "fromPct": 0.64,
+      "toPct": 0.44,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.09999999999999998,
+      "perSecond": 0.09999999999999998,
+      "fromPct": 0.44,
+      "toPct": 0.34,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

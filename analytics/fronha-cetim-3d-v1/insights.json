@@ -1,0 +1,107 @@
+{
+  "slug": "fronha-cetim-3d-v1",
+  "caption": "Acordou com cabelo arrepiado e rosto marcado? Olha o motivo ✨ #tiktokshopbrasil #antifrizz #cabelo #skincare #achadinhos",
+  "views": 98,
+  "avgWatch": 4.9,
+  "fullWatch": 0.017,
+  "publishedAt": "2026-12-22T11:41:00-03:00",
+  "postId": "7722138426581126420",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722138426581126420",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 22.07,
+  "firstScene": "s01: close 3D com lupa na trama brilhante de cetim + título 'acordou arrepiado' (sem 'como funciona')",
+  "hasTimeline": false,
+  "duration": 54.0,
+  "at1": 0.56,
+  "at2": 0.35,
+  "at3": 0.22,
+  "dropAt1": 0.43999999999999995,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.35,
+      "drop": 0.65,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.22,
+      "atEnd": 0.14,
+      "drop": 0.07999999999999999,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 37.422,
+      "end": 40.422,
+      "atStart": 0.020000000000000004,
+      "atEnd": 0.019999999999999997,
+      "drop": 6.938893903907228e-18,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 48.0,
+      "end": 54.0,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.43999999999999995,
+      "perSecond": 0.43999999999999995,
+      "fromPct": 1.0,
+      "toPct": 0.56,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.21000000000000008,
+      "perSecond": 0.21000000000000008,
+      "fromPct": 0.56,
+      "toPct": 0.35,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.12999999999999998,
+      "perSecond": 0.12999999999999998,
+      "fromPct": 0.35,
+      "toPct": 0.22,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

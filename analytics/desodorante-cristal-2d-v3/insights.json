@@ -1,0 +1,338 @@
+{
+  "slug": "desodorante-cristal-2d-v3",
+  "caption": "Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele 👀 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino",
+  "views": 148,
+  "avgWatch": 4.78,
+  "fullWatch": 0.006,
+  "publishedAt": "2026-12-22T09:38:00-03:00",
+  "postId": "7722106864103591189",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722106864103591189",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 24.12,
+  "firstScene": "s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
+  "hasTimeline": true,
+  "duration": 57.51,
+  "at1": 0.59,
+  "at2": 0.29,
+  "at3": 0.2,
+  "dropAt1": 0.41000000000000003,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.29,
+      "drop": 0.71,
+      "sceneId": "s01",
+      "sceneDesc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 7.28,
+      "end": 9.98,
+      "atStart": 0.11439999999999999,
+      "atEnd": 0.0704,
+      "drop": 0.043999999999999984,
+      "sceneId": "s03",
+      "sceneDesc": "Personagem passando spray de manhã com relógio meio-dia e medidor de odor"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 44.39772,
+      "end": 47.39772,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": "s20",
+      "sceneDesc": "Produto real recortado (par completo) + régua vertical 60 G"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 9.98,
+      "end": 12.64,
+      "atStart": 0.0704,
+      "atEnd": 0.052399999999999995,
+      "drop": 0.01800000000000001,
+      "sceneId": "s04",
+      "sceneDesc": "Personagem repetindo o erro diário com camiseta manchada e spray"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.41000000000000003,
+      "perSecond": 0.41000000000000003,
+      "fromPct": 1.0,
+      "toPct": 0.59,
+      "sceneId": "s01",
+      "sceneDesc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.3,
+      "perSecond": 0.3,
+      "fromPct": 0.59,
+      "toPct": 0.29,
+      "sceneId": "s01",
+      "sceneDesc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.08999999999999997,
+      "perSecond": 0.08999999999999997,
+      "fromPct": 0.29,
+      "toPct": 0.2,
+      "sceneId": "s01",
+      "sceneDesc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 4.12,
+      "atStart": 1.0,
+      "atEnd": 0.16519999999999999,
+      "drop": 0.8348
+    },
+    {
+      "id": "s02",
+      "desc": "Split comparativo informativo: não é falta de banho — spray comum vs pedra mineral",
+      "kind": "hook",
+      "start": 4.12,
+      "end": 7.28,
+      "atStart": 0.16519999999999999,
+      "atEnd": 0.11439999999999999,
+      "drop": 0.0508
+    },
+    {
+      "id": "s03",
+      "desc": "Personagem passando spray de manhã com relógio meio-dia e medidor de odor",
+      "kind": "hook",
+      "start": 7.28,
+      "end": 9.98,
+      "atStart": 0.11439999999999999,
+      "atEnd": 0.0704,
+      "drop": 0.043999999999999984
+    },
+    {
+      "id": "s04",
+      "desc": "Personagem repetindo o erro diário com camiseta manchada e spray",
+      "kind": "problem",
+      "start": 9.98,
+      "end": 12.64,
+      "atStart": 0.0704,
+      "atEnd": 0.052399999999999995,
+      "drop": 0.01800000000000001
+    },
+    {
+      "id": "s05",
+      "desc": "Mito derrubado: corte full-bleed da pele mostrando suor limpo saindo das glândulas",
+      "kind": "myth",
+      "start": 12.64,
+      "end": 15.0,
+      "atStart": 0.052399999999999995,
+      "atEnd": 0.04800000000000001,
+      "drop": 0.004399999999999987
+    },
+    {
+      "id": "s06",
+      "desc": "Corte full-bleed da pele: 99% água + sais, suor praticamente inodoro",
+      "kind": "mechanism",
+      "start": 15.0,
+      "end": 17.02,
+      "atStart": 0.04800000000000001,
+      "atEnd": 0.04598000000000001,
+      "drop": 0.002020000000000001
+    },
+    {
+      "id": "s07",
+      "desc": "Corte full-bleed da pele: bactérias quebrando o suor e gerando gases de odor",
+      "kind": "mechanism",
+      "start": 17.02,
+      "end": 19.8,
+      "atStart": 0.04598000000000001,
+      "atEnd": 0.0432,
+      "drop": 0.0027800000000000047
+    },
+    {
+      "id": "s08",
+      "desc": "Jeito errado: spray perfumado jogado por cima das bactérias vivas",
+      "kind": "wrong",
+      "start": 19.8,
+      "end": 21.52,
+      "atStart": 0.0432,
+      "atEnd": 0.04148,
+      "drop": 0.0017199999999999993
+    },
+    {
+      "id": "s09",
+      "desc": "Jeito errado: mistura de perfume, suor e resíduo amarelo que mancha a camiseta",
+      "kind": "wrong",
+      "start": 21.52,
+      "end": 23.64,
+      "atStart": 0.04148,
+      "atEnd": 0.038933333333333334,
+      "drop": 0.0025466666666666693
+    },
+    {
+      "id": "s10",
+      "desc": "Personagem apresentando a pedra de cristal mineral com props minerais",
+      "kind": "mechanism",
+      "start": 23.64,
+      "end": 26.28,
+      "atStart": 0.038933333333333334,
+      "atEnd": 0.03453333333333333,
+      "drop": 0.004400000000000001
+    },
+    {
+      "id": "s11",
+      "desc": "Detalhe do alúmen de potássio mineral sem fragrância",
+      "kind": "mechanism",
+      "start": 26.28,
+      "end": 28.32,
+      "atStart": 0.03453333333333333,
+      "atEnd": 0.031133333333333332,
+      "drop": 0.0034000000000000002
+    },
+    {
+      "id": "s12",
+      "desc": "Corte full-bleed da pele: camada mineral invisível freando bactérias",
+      "kind": "mechanism",
+      "start": 28.32,
+      "end": 30.98,
+      "atStart": 0.031133333333333332,
+      "atEnd": 0.01891111111111111,
+      "drop": 0.012222222222222221
+    },
+    {
+      "id": "s13",
+      "desc": "Corte full-bleed da pele: poros livres respirando normalmente",
+      "kind": "mechanism",
+      "start": 30.98,
+      "end": 32.48,
+      "atStart": 0.01891111111111111,
+      "atEnd": 0.017244444444444448,
+      "drop": 0.0016666666666666635
+    },
+    {
+      "id": "s14",
+      "desc": "Modo de uso em 3 passos: molha, passa, protege",
+      "kind": "satisfying",
+      "start": 32.48,
+      "end": 34.76,
+      "atStart": 0.017244444444444448,
+      "atEnd": 0.014711111111111114,
+      "drop": 0.0025333333333333336
+    },
+    {
+      "id": "s15",
+      "desc": "Modo de uso na axila limpa logo após o banho",
+      "kind": "satisfying",
+      "start": 34.76,
+      "end": 36.9,
+      "atStart": 0.014711111111111114,
+      "atEnd": 0.012333333333333335,
+      "drop": 0.002377777777777779
+    },
+    {
+      "id": "s16",
+      "desc": "Personagem demonstrando aplicação sem manchas na camiseta branca",
+      "kind": "satisfying",
+      "start": 36.9,
+      "end": 38.42,
+      "atStart": 0.012333333333333335,
+      "atEnd": 0.010644444444444444,
+      "drop": 0.0016888888888888908
+    },
+    {
+      "id": "s17",
+      "desc": "Linha do tempo de 2 semanas com calendário de 14 dias e 4 cartões de marcos",
+      "kind": "satisfying",
+      "start": 38.42,
+      "end": 40.68,
+      "atStart": 0.010644444444444444,
+      "atEnd": 0.01,
+      "drop": 0.000644444444444444
+    },
+    {
+      "id": "s18",
+      "desc": "Medidor de treino sem cheiro + 4 cartões HUD de indicadores",
+      "kind": "satisfying",
+      "start": 40.68,
+      "end": 42.38,
+      "atStart": 0.01,
+      "atEnd": 0.010000000000000002,
+      "drop": -1.734723475976807e-18
+    },
+    {
+      "id": "s19",
+      "desc": "Personagem com props de treino mostrando que a pedra rende meses na mochila",
+      "kind": "satisfying",
+      "start": 42.38,
+      "end": 44.4,
+      "atStart": 0.010000000000000002,
+      "atEnd": 0.01,
+      "drop": 1.734723475976807e-18
+    },
+    {
+      "id": "s20",
+      "desc": "Produto real recortado (par completo) + régua vertical 60 G",
+      "kind": "product",
+      "start": 44.4,
+      "end": 46.48,
+      "atStart": 0.01,
+      "atEnd": 0.009999999999999998,
+      "drop": 1.734723475976807e-18
+    },
+    {
+      "id": "s21",
+      "desc": "Close do frasco à esquerda + 3 cartões de benefícios à direita",
+      "kind": "product",
+      "start": 46.48,
+      "end": 49.16,
+      "atStart": 0.009999999999999998,
+      "atEnd": 0.01,
+      "drop": -1.734723475976807e-18
+    },
+    {
+      "id": "s22",
+      "desc": "Macro do bastão mineral à direita + 3 cartões comparativos à esquerda",
+      "kind": "product",
+      "start": 49.16,
+      "end": 52.02,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s23",
+      "desc": "Pedestal CTA laranja-dourado com seta para o carrinho e pergunta de comentário",
+      "kind": "cta",
+      "start": 52.02,
+      "end": 57.51,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    }
+  ]
+}

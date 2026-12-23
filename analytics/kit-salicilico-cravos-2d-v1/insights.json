@@ -1,0 +1,107 @@
+{
+  "slug": "kit-salicilico-cravos-2d-v1",
+  "caption": "A máscara preta promete arrancar tudo... mas olha o que o cravo faz lá dentro 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #limpezadepele",
+  "views": 231,
+  "avgWatch": 6.01,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-20T10:00:00-03:00",
+  "postId": "7721310068104318229",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721310068104318229",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": false,
+  "ageHours": 71.75,
+  "firstScene": "Abre no close macro de 2 personagens cravos dentro de poros sussurrando ('Ele tá olhando a gente no espelho... e pegou a máscara'), prendendo curiosidade no primeiro segundo sem cara de anúncio.",
+  "hasTimeline": false,
+  "duration": 59.0,
+  "at1": 0.67,
+  "at2": 0.46,
+  "at3": 0.36,
+  "dropAt1": 0.32999999999999996,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.46,
+      "drop": 0.54,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.36,
+      "atEnd": 0.21,
+      "drop": 0.15,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 38.35,
+      "end": 41.35,
+      "atStart": 0.019562499999999997,
+      "atEnd": 0.0158125,
+      "drop": 0.0037499999999999964,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 53.0,
+      "end": 59.0,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.32999999999999996,
+      "perSecond": 0.32999999999999996,
+      "fromPct": 1.0,
+      "toPct": 0.67,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.21000000000000002,
+      "perSecond": 0.21000000000000002,
+      "fromPct": 0.67,
+      "toPct": 0.46,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.10000000000000003,
+      "perSecond": 0.10000000000000003,
+      "fromPct": 0.46,
+      "toPct": 0.36,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

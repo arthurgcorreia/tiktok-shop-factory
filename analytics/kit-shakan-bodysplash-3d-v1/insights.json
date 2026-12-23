@@ -1,0 +1,107 @@
+{
+  "slug": "kit-shakan-bodysplash-3d-v1",
+  "caption": "Você esfrega com força achando que vai durar mais... e na hora H não aguenta 5 minutos 👀 #perfume #autocuidado #tiktokshopbrasil #bodysplash #perfumemasculino",
+  "views": 480,
+  "avgWatch": 7.55,
+  "fullWatch": 0.004,
+  "publishedAt": "2026-12-22T07:00:00-03:00",
+  "postId": "7721980243543739668",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721980243543739668",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 26.75,
+  "firstScene": "Gancho imediato de duplo sentido adulto nos primeiros 2 s com Bruno adulto esfregando os pulsos e cronômetro de 5 minutos: 'Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!'",
+  "hasTimeline": false,
+  "duration": 54.0,
+  "at1": 0.68,
+  "at2": 0.52,
+  "at3": 0.43,
+  "dropAt1": 0.31999999999999995,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.52,
+      "drop": 0.48,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.43,
+      "atEnd": 0.3,
+      "drop": 0.13,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 39.906,
+      "end": 42.906,
+      "atStart": 0.040188,
+      "atEnd": 0.02094000000000001,
+      "drop": 0.01924799999999999,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 48.0,
+      "end": 54.0,
+      "atStart": 0.008333333333333333,
+      "atEnd": 0.0,
+      "drop": 0.008333333333333333,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.31999999999999995,
+      "perSecond": 0.31999999999999995,
+      "fromPct": 1.0,
+      "toPct": 0.68,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.16000000000000003,
+      "perSecond": 0.16000000000000003,
+      "fromPct": 0.68,
+      "toPct": 0.52,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.09000000000000002,
+      "perSecond": 0.09000000000000002,
+      "fromPct": 0.52,
+      "toPct": 0.43,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}
