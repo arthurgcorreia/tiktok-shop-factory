@@ -5,7 +5,7 @@
   python3 render_on_runpod.py work/<slug>            # render completo 1080x1920
   python3 render_on_runpod.py work/<slug> --dry-run  # mostra o plano e as chamadas de API, sem gastar nada
 
-Fluxo: empacota -> checa saldo/precos -> cria pod 4090 (nuvem comunitaria; lista de GPUs reserva) -> espera ficar pronto -> envia o
+Fluxo: empacota -> checa saldo/precos -> cria pod numa GPU economica (RTX 3070 e outras OptiX baratas; comunitaria primeiro) -> espera ficar pronto -> envia o
 pacote por SSH -> o pod baixa o Blender 4.5.17, liga OptiX e renderiza (retomavel) -> baixa os frames conforme ficam prontos ->
 SEMPRE termina o pod (erro, Ctrl-C, estouro de custo) -> registra o custo.
 Redes de seguranca contra pod esquecido: (1) este script termina o pod no finally/sinais; (2) o pod sai sozinho depois do render
@@ -19,14 +19,16 @@ import pack_project
 from runpod_api import RunpodClient, ApiError, BASE_URL
 from transport import SshTransport, LocalTransport, TransportError
 
-# 16/12/2026: A5000 é a preferida (community ~US$ 0,16/h, depois secure ~US$ 0,27/h); sem vaga, A4000 e as outras OptiX mais baratas
-DEFAULT_GPUS = ['NVIDIA RTX A5000', 'NVIDIA RTX A4000']
-# GPUs de fallback (>= ~16 GB, com RT cores/OptiX). Depois da preferida, a ordem e por preco (mais barata primeiro), sempre abaixo de --max-rate.
-FALLBACK_GPUS = ['NVIDIA RTX A4000', 'NVIDIA GeForce RTX 3090', 'NVIDIA GeForce RTX 3090 Ti', 'NVIDIA RTX A5000', 'NVIDIA GeForce RTX 4090',
-                 'NVIDIA RTX A4500', 'NVIDIA RTX 4000 Ada Generation', 'NVIDIA GeForce RTX 4080 SUPER', 'NVIDIA GeForce RTX 4080',
-                 'NVIDIA RTX A6000', 'NVIDIA GeForce RTX 5080', 'NVIDIA L4', 'NVIDIA RTX 5000 Ada Generation', 'NVIDIA A40',
-                 'NVIDIA GeForce RTX 5090', 'NVIDIA L40', 'NVIDIA RTX 6000 Ada Generation', 'NVIDIA L40S']
-EXCLUDE_GPU_WORDS = ('MIG', 'H100', 'H200', 'B200', 'B300', 'A100', 'PRO 6000')
+# 23/12/2026 (pedido do Arthur, 05:25 BRT): padrao permanente = GPUs ECONOMICAS que ja sao bem mais rapidas que o local-cpu
+# (RTX 3070 ~US$ 0,13/h, RTX A5000 ~US$ 0,16/h, RTX A4000 ~US$ 0,17/h community / US$ 0,25/h secure, 3080 / 3080 Ti / A4500 / 4070 Ti / 4000 Ada).
+# A ordem das candidatas: Community Cloud primeiro (mais barata por hora), do menor preco real para o maior (empate: ordem desta fila);
+# so depois a Secure Cloud, tambem do menor preco para o maior.
+DEFAULT_GPUS = ['NVIDIA GeForce RTX 3070', 'NVIDIA RTX A5000', 'NVIDIA RTX A4000', 'NVIDIA GeForce RTX 3080', 'NVIDIA GeForce RTX 3080 Ti', 'NVIDIA RTX A4500', 'NVIDIA GeForce RTX 4070 Ti', 'NVIDIA RTX 4000 Ada Generation']
+# Fallback economico/intermediario quando nenhuma GPU da fila economica tem vaga: so 3090 / 3090 Ti.
+# GPUs caras (RTX 4090, 4080, 5080, 5090, A6000, A40, L40/L40S, 5000/6000 Ada...) NAO entram no fallback automatico, para nunca estourar o saldo.
+# Para usar uma delas e preciso pedir explicitamente com --gpus.
+FALLBACK_GPUS = ['NVIDIA GeForce RTX 3090', 'NVIDIA GeForce RTX 3090 Ti']
+# (EXCLUDE_GPU_WORDS saiu em 23/12/2026: o catalogo nao adiciona mais GPUs fora da fila economica)
 DEFAULT_IMAGE = 'runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04'
 EXIT_OK, EXIT_ERR, EXIT_ARGS, EXIT_COST, EXIT_INCOMPLETE, EXIT_INT = 0, 1, 2, 3, 4, 130
 
@@ -240,26 +242,24 @@ class Orchestrator:
         self.prices = {}
         for (gid, c), v in cat.items(): self.prices.setdefault(gid, {})[c.lower()] = v['price']
         self.avail = {gid: v['avail'] for (gid, c), v in cat.items() if c == 'COMMUNITY'}
-        pref = listed[0] if listed else DEFAULT_GPUS[0]
-        pool = list(dict.fromkeys(listed + ([] if a.no_fallback_gpus else FALLBACK_GPUS)))
-        if not a.no_fallback_gpus:
-            for (gid, c), v in cat.items():
-                if gid not in pool and v['mem'] >= 16 and not any(w in gid for w in EXCLUDE_GPU_WORDS): pool.append(gid)
+        pool = list(dict.fromkeys(listed + ([] if a.no_fallback_gpus else DEFAULT_GPUS + FALLBACK_GPUS)))
+        # O catalogo NAO adiciona outras GPUs: o fallback automatico fica restrito a DEFAULT_GPUS + FALLBACK_GPUS (economicas/intermediarias).
+        rank = {g: i for i, g in enumerate(dict.fromkeys(listed + DEFAULT_GPUS + FALLBACK_GPUS))}
         cands = []
         for c in clouds:
             for g in pool:
                 v = cat.get((g, c))
                 if v is None and cat: continue
                 cands.append(dict(gpu=g, cloud=c, price=(v or {}).get('price'), availability=(v or {}).get('avail'), mem=(v or {}).get('mem')))
-        first = [x for c in clouds for x in cands if x['gpu'] == pref and x['cloud'] == c]  # preferida: community, depois secure
-        rest = sorted([x for x in cands if x not in first], key=lambda x: (x['price'] if x['price'] is not None else 9, x['cloud'] != 'COMMUNITY'))
-        cands = first + rest
+        cloud_rank = {c: i for i, c in enumerate(clouds)}
+        # Community Cloud primeiro; dentro de cada nuvem, menor preco real primeiro (empate: ordem da fila economica)
+        cands.sort(key=lambda x: (cloud_rank[x['cloud']], x['price'] if x['price'] is not None else 9, rank.get(x['gpu'], 99)))
         ok = [x for x in cands if x['price'] is None or x['price'] <= a.max_rate]
         if any(x['availability'] != 'NONE' for x in ok):
             skipped = [x for x in ok if x['availability'] == 'NONE']
             if skipped: self.log('  sem estoque segundo o catalogo (puladas nesta rodada): ' + ', '.join('%s %s' % (x['gpu'].replace('NVIDIA ', ''), x['cloud'][:4]) for x in skipped))
             ok = [x for x in ok if x['availability'] != 'NONE']
-        self.log('GPUs candidatas (%d; preferida primeiro, depois por preco; teto US$ %.2f/h):' % (len(ok), a.max_rate))
+        self.log('GPUs candidatas (%d; comunitaria primeiro, depois secure; em cada nuvem do menor preco para o maior; teto US$ %.2f/h):' % (len(ok), a.max_rate))
         for x in ok[:14]:
             self.log('  %-38s %-9s %s  disponibilidade=%s' % (x['gpu'], x['cloud'], ('US$ %.2f/h' % x['price']) if x['price'] is not None else 'preco n/d', x['availability'] or 'n/d'))
         if len(ok) > 14: self.log('  ... +%d' % (len(ok) - 14))
@@ -576,7 +576,10 @@ class DryClient(RunpodClient):
         self.n += 1
         if method == 'GET' and path == '/billing/balance': return 200, {'balanceAmount': 10.0, 'billingMode': 'PREPAID'}, {}
         if method == 'GET' and path == '/catalog/gpus':
-            return 200, {'gpus': [{'id': 'NVIDIA GeForce RTX 4090', 'name': 'RTX 4090', 'memory': 24, 'price': {'community': 0.34, 'secure': 0.59}, 'availability': 'HIGH'}]}, {}
+            return 200, {'gpus': [{'id': 'NVIDIA GeForce RTX 3070', 'name': 'RTX 3070', 'memory': 8, 'price': {'community': 0.13, 'secure': 0.20}, 'availability': 'HIGH'},
+                                  {'id': 'NVIDIA RTX A5000', 'name': 'RTX A5000', 'memory': 24, 'price': {'community': 0.16, 'secure': 0.27}, 'availability': 'HIGH'},
+                                  {'id': 'NVIDIA RTX A4000', 'name': 'RTX A4000', 'memory': 16, 'price': {'community': 0.17, 'secure': 0.25}, 'availability': 'MEDIUM'},
+                                  {'id': 'NVIDIA GeForce RTX 4090', 'name': 'RTX 4090', 'memory': 24, 'price': {'community': 0.34, 'secure': 0.59}, 'availability': 'HIGH'}]}, {}
         if method == 'POST' and path == '/pods':
             return 201, {'id': 'dryrun0pod001', 'name': body['name'], 'status': 'PROVISIONING', 'cost': 0.34}, {}
         if method == 'GET' and path.startswith('/pods/'):

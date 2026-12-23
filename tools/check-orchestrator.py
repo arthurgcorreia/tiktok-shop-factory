@@ -77,7 +77,7 @@ def check(repo=None):
 
 
 def check_render_policy(repo=None):
-    """Ordem do render 3D (18/12/2026): RunPod A5000 padrão; local-cpu só fallback; 3D é o formato padrão; 2D só por flag."""
+    """Ordem do render 3D (18/12/2026): RunPod padrão (GPUs econômicas, RTX 3070 primeiro, desde 23/12/2026); local-cpu só fallback; 3D é o formato padrão; 2D só por flag."""
     repo = repo or REPO
     errors = []
     try:
@@ -95,8 +95,26 @@ def check_render_policy(repo=None):
         errors.append("render 3D padrão tem que ser runpod (renderPolicy=%s, factory.config.yaml=%s)" % (pol.get("default3d"), backend))
     g = re.search(r'(?m)^\s+gpus:\s*"([^"]*)"', cfg)
     gpus = [x.strip() for x in (g.group(1) if g else "").split(",") if x.strip()]
-    if not gpus or gpus[0] != "NVIDIA RTX A5000" or (pol.get("runpodGpus") or [None])[0] != "NVIDIA RTX A5000":
-        errors.append("RunPod (padrão) tem que preferir a NVIDIA RTX A5000 (config: %s; renderPolicy: %s)" % (gpus, pol.get("runpodGpus")))
+    # 23/12/2026 (Arthur, 05:25 BRT): fila econômica permanente, RTX 3070 primeiro; sem GPUs caras no fallback automático
+    if not gpus or gpus[0] != "NVIDIA GeForce RTX 3070" or (pol.get("runpodGpus") or [None])[0] != "NVIDIA GeForce RTX 3070":
+        errors.append("RunPod (padrão) tem que começar pela GPU econômica NVIDIA GeForce RTX 3070 (config: %s; renderPolicy: %s)" % (gpus, pol.get("runpodGpus")))
+    if gpus != list(pol.get("runpodGpus") or []):
+        errors.append("factory.config.yaml render.runpod.gpus difere de renderPolicy.runpodGpus (config: %s; renderPolicy: %s)" % (gpus, pol.get("runpodGpus")))
+    expensive = ("4090", "4080", "5080", "5090", "A6000", "A40", "L40")
+    auto = gpus + list(pol.get("runpodFallbackGpus") or [])
+    try:
+        sys.path.insert(0, repo)
+        import importlib.util as _iu
+        spec = _iu.spec_from_file_location("render_on_runpod_check", os.path.join(repo, "runpod", "render_on_runpod.py"))
+        mod = _iu.module_from_spec(spec); spec.loader.exec_module(mod)
+        if list(mod.DEFAULT_GPUS) != gpus:
+            errors.append("runpod/render_on_runpod.py DEFAULT_GPUS difere da fila econômica da config (%s vs %s)" % (mod.DEFAULT_GPUS, gpus))
+        auto += list(mod.FALLBACK_GPUS)
+    except Exception as exc:  # noqa: BLE001
+        errors.append("não consegui ler DEFAULT_GPUS/FALLBACK_GPUS do render_on_runpod.py: %s" % exc)
+    bad = [g for g in auto if any(re.search(r"(?<![0-9A-Za-z])" + re.escape(w) + r"(?![0-9A-Za-z])", g) for w in expensive)]
+    if bad:
+        errors.append("GPU cara no padrão/fallback automático do RunPod: %s" % bad)
     fx = pol.get("fixed") or {}
     if fx.get("resolution") != "720x1280" or fx.get("samples") != 6 or fx.get("denoiser") != "oidn" or fx.get("existing") != "skip":
         errors.append("renderPolicy.fixed tem que ser 720x1280, 6 amostras, oidn, --existing skip")
@@ -154,7 +172,7 @@ def main():
     if errors:
         print("%d falha(s) no orquestrador" % len(errors))
         return 1
-    print("ok: schedules.json bate com os workflows, a ordem do render (RunPod A5000 > local-cpu fallback; 3D padrão) e o gancho sem frase fixa (padrão do que já deu certo) conferem")
+    print("ok: schedules.json bate com os workflows, a ordem do render (RunPod GPU econômica, RTX 3070 primeiro > local-cpu fallback; 3D padrão) e o gancho sem frase fixa (padrão do que já deu certo) conferem")
     return 0
 
 

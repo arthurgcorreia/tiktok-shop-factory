@@ -17,7 +17,7 @@ needs_posix = unittest.skipIf(os.name != 'posix', 'testes do pipeline RunPod req
 def base_args(st, tmp, extra=(), transport='local'):
     return ['--transport', transport, '--remote-job-dir', os.path.join(tmp, 'job'), '--api-base', st.url, '--runs-dir', os.path.join(tmp, 'runs'),
             '--res', '96x160', '--samples', '2', '--poll', '0.5', '--poll-ready', '0.2', '--device', 'cpu', '--procs', '2', '--threads', '1',
-            '--nice', '19', '--chunk', '2', '--no-verify', '--gpus', 'NVIDIA GeForce RTX 4090,NVIDIA GeForce RTX 3090'] + list(extra)
+            '--nice', '19', '--chunk', '2', '--no-verify'] + list(extra)   # sem --gpus: usa o padrao economico (desde 23/12/2026)
 
 
 @needs_posix
@@ -96,8 +96,9 @@ class Planning(unittest.TestCase):
             rc = R.main([root, '--dry-run', '--runs-dir', os.path.join(tmp, 'runs'), '--res', '96x160', '--out-dir', os.path.join(tmp, 'frames')])
             self.assertEqual(rc, 0)
             log = open([os.path.join(dp, f) for dp, _, fs in os.walk(os.path.join(tmp, 'runs')) for f in fs if f == 'run.log'][0]).read()
-            for needle in ("curl -sS -X POST 'https://api.runpod.io/v2/pods'", "curl -sS -X DELETE", "terminateOnExit", '"cloud": "COMMUNITY"', 'RTX 4090', 'pod terminado: sim'):
+            for needle in ("curl -sS -X POST 'https://api.runpod.io/v2/pods'", "curl -sS -X DELETE", "terminateOnExit", '"cloud": "COMMUNITY"', 'RTX 3070', 'pod terminado: sim'):
                 self.assertIn(needle, log)
+            self.assertNotIn('"id": "NVIDIA GeForce RTX 4090"', log, 'a 4090 (cara) nao pode ser escolhida pelo padrao')
         finally: shutil.rmtree(tmp, ignore_errors=True)
 
 
@@ -151,7 +152,7 @@ class EndToEnd(unittest.TestCase):
     def args(self, *extra): return [self.root, '--out-dir', self.out] + base_args(self.st, self.tmp, extra)
 
     def test_full_flow_with_gpu_fallback_and_cleanup(self):
-        self.st.fail_gpus = {'NVIDIA GeForce RTX 4090'}      # 1a opcao sem capacidade -> cai para a 3090
+        self.st.fail_gpus = {'NVIDIA GeForce RTX 3070'}      # 1a opcao economica sem capacidade -> cai para a proxima mais barata (A5000)
         rc = R.main(self.args())
         self.assertEqual(rc, 0)
         frames = sorted(os.path.relpath(os.path.join(dp, f), self.out) for dp, _, fs in os.walk(self.out) for f in fs if f.endswith('.png'))
@@ -159,13 +160,15 @@ class EndToEnd(unittest.TestCase):
         from render_on_runpod import png_dims
         self.assertTrue(all(png_dims(os.path.join(self.out, f)) == (96, 160) for f in frames))
         creates = [b for m, p, b in self.st.requests if m == 'POST' and p == '/pods']
-        self.assertEqual([c['gpu']['id'] for c in creates], ['NVIDIA GeForce RTX 4090', 'NVIDIA GeForce RTX 3090'])
+        self.assertEqual([c['gpu']['id'] for c in creates], ['NVIDIA GeForce RTX 3070', 'NVIDIA RTX A5000'])
+        self.assertTrue(all(c['cloud'] == 'COMMUNITY' for c in creates))
+        self.assertFalse(any(c['gpu']['id'] == 'NVIDIA GeForce RTX 4090' for c in creates), 'a 4090 (cara) nao entra no fallback automatico')
         pods = list(self.st.pods.values()); self.assertEqual(len(pods), 1)
         time.sleep(0.5)
         self.assertEqual(self.st.pods[pods[0]['id']]['status'], 'TERMINATED')
         run = [d for d in os.listdir(os.path.join(self.tmp, 'runs'))][0]
         summ = json.load(open(os.path.join(self.tmp, 'runs', run, 'summary.json')))
-        self.assertEqual(summ['gpu'], 'NVIDIA GeForce RTX 3090'); self.assertEqual(summ['frames_installed'], 7); self.assertIn('cost_estimated_usd', summ)
+        self.assertEqual(summ['gpu'], 'NVIDIA RTX A5000'); self.assertEqual(summ['frames_installed'], 7); self.assertIn('cost_estimated_usd', summ)
         # retomada: segunda rodada nao tem nada a fazer e nao cria pod
         n = len(creates)
         self.assertEqual(R.main(self.args()), 0)
@@ -255,6 +258,49 @@ class RealSshTransport(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(sum(len(f) for _, _, f in os.walk(out)), 7)
         self.assertEqual(pods[0]['status'], 'TERMINATED')
+
+
+@needs_posix
+class GpuSelection(unittest.TestCase):
+    """Padrao desde 23/12/2026 (Arthur, 05:25 BRT): GPUs economicas, Community Cloud primeiro pelo menor preco, sem GPUs caras no fallback automatico."""
+    ECON = ['NVIDIA GeForce RTX 3070', 'NVIDIA RTX A5000', 'NVIDIA RTX A4000', 'NVIDIA GeForce RTX 3080', 'NVIDIA GeForce RTX 3080 Ti',
+            'NVIDIA RTX A4500', 'NVIDIA GeForce RTX 4070 Ti', 'NVIDIA RTX 4000 Ada Generation']
+
+    def setUp(self):
+        self.st = mock_runpod.start()
+        self.st.rate = {'NVIDIA GeForce RTX 3070': 0.13, 'NVIDIA RTX A5000': 0.16, 'NVIDIA RTX A4000': 0.17, 'NVIDIA GeForce RTX 3080': 0.17,
+                        'NVIDIA GeForce RTX 3090': 0.22, 'NVIDIA GeForce RTX 4090': 0.34, 'NVIDIA RTX A6000': 0.33, 'NVIDIA A40': 0.35,
+                        'NVIDIA L40': 0.69}
+        self.st.avail = {g: 'HIGH' for g in self.st.rate}
+        self.c = RunpodClient('test-key', base_url=self.st.url, sleep=lambda s: None)
+    def tearDown(self): mock_runpod.stop(self.st)
+
+    def candidates(self, *extra):
+        a = R.parser().parse_args(['/tmp/projeto-x'] + list(extra))
+        o = R.Orchestrator(a, R.Log(), self.c, None, sleep=lambda s: None)
+        return [(x['gpu'], x['cloud']) for x in o.preflight()]
+
+    def test_defaults_are_economic(self):
+        self.assertEqual(R.DEFAULT_GPUS, self.ECON)
+        self.assertEqual(R.FALLBACK_GPUS, ['NVIDIA GeForce RTX 3090', 'NVIDIA GeForce RTX 3090 Ti'])
+        for g in R.DEFAULT_GPUS + R.FALLBACK_GPUS:
+            for w in ('4090', '4080', '5080', '5090', 'A6000', 'A40 ', 'L40'):
+                self.assertNotIn(w, g + ' ')
+
+    def test_community_first_then_cheapest_and_no_expensive_fallback(self):
+        c = self.candidates()
+        self.assertEqual(c[0], ('NVIDIA GeForce RTX 3070', 'COMMUNITY'))
+        clouds = [cl for _, cl in c]
+        self.assertEqual(clouds, sorted(clouds, key=lambda cl: cl != 'COMMUNITY'), 'Community Cloud vem antes da Secure Cloud')
+        community = [g for g, cl in c if cl == 'COMMUNITY']
+        self.assertEqual(community, ['NVIDIA GeForce RTX 3070', 'NVIDIA RTX A5000', 'NVIDIA RTX A4000', 'NVIDIA GeForce RTX 3080', 'NVIDIA GeForce RTX 3090'])
+        for g, _ in c:
+            self.assertFalse(any(w in g for w in ('4090', 'A6000', 'A40 ', 'L40')), g + ' ')
+
+    def test_orders_by_real_price_inside_community(self):
+        self.st.rate['NVIDIA GeForce RTX 3070'] = 0.19   # se a 3070 ficar mais cara, a mais barata da comunidade passa na frente
+        c = self.candidates()
+        self.assertEqual(c[0], ('NVIDIA RTX A5000', 'COMMUNITY'))
 
 
 if __name__ == '__main__':

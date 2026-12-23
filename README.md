@@ -20,7 +20,7 @@ Regras do projeto (para pessoas e agentes de IA): **[AGENTS.md](AGENTS.md)**. To
 | Pacotes Python | ver `requirements.txt` | numpy, scipy, pillow, opencv-python-headless, librosa, soundfile, pyloudnorm, matplotlib, jiwer, pyyaml, **yt-dlp**, **faster-whisper** | `python scripts/setup.py` (cria `.venv`) |
 | Fonte Noto Color Emoji | 2.x | emojis das pílulas | `python scripts/setup.py --fonts` (Baloo 2 já vem no repo) |
 | Chave ElevenLabs | — | voz Will `CstacWqMhJQlnfLPxRG4`, modelo `eleven_v4` | `.env` → `ELEVENLABS_API_KEY` |
-| Chave RunPod (opcional) | — | render 3D padrão (GPU RTX A5000) desde 18/12/2026; sem a chave, fallback local-cpu | `.env` → `RUNPOD_API_KEY` — ver `runpod/README.md` |
+| Chave RunPod (opcional) | — | render 3D padrão (GPU econômica RTX 3070 e outras baratas) desde 18/12/2026; sem a chave, fallback local-cpu | `.env` → `RUNPOD_API_KEY` — ver `runpod/README.md` |
 | Git | 2.30+ | versionamento (obrigatório para entregar) | git-scm.com |
 
 Opcionais: GPU NVIDIA/AMD/Apple Silicon para `render.backend: local-gpu`; `demucs` para separar voz/efeitos na análise (`pip install demucs`); vendors de áudio (`python scripts/fetch_vendor.py`, ver `vendor/MANIFEST.md`).
@@ -62,7 +62,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 ./factory status [slug]              # onde parou e o próximo comando
 ./factory <estágio> <slug>           # analyze | research | script | voice | blender | render | compose | sfx | mix | qa | deliver
 ./factory render <slug> --test s05:40          # 1 frame de teste
-./factory render <slug>                        # RunPod A5000 (padrão desde 18/12/2026); local-cpu só como fallback (ou --backend local-cpu)
+./factory render <slug>                        # RunPod GPU econômica (padrão desde 18/12/2026; RTX 3070 e outras baratas desde 23/12/2026); local-cpu só como fallback (ou --backend local-cpu)
 ./factory queue add <link> [--priority 5]      # fila compartilhada
 ./factory queue list | claim | done <id> | fail <id> | release <id>
 ./factory run --next                           # pega o próximo da fila e roda
@@ -77,7 +77,7 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 | 3 | **script** | **agente** | roteiro do explicador 3D (140–170 palavras, audio tags V4). Gancho no padrão do que já deu certo (informativo, de curiosidade), muito forte e engraçado, com duplo sentido indireto que combine com o produto e varie (`analytics/GANCHOS.md`), sem frase fixa. Shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
 | 4 | **voice** | sim | ElevenLabs Will `CstacWqMhJQlnfLPxRG4` + `eleven_v4` (com `voiceSegments`: elenco secundário curado de `factory voices`, costura com igualação de volume e pausa natural; guia manual com `--guide`) → `atempo` + loudnorm -16 → palavras alinhadas |
 | 5 | **blender** | sim + **agente** | gera `timeline.json` (cortes nas palavras), `overlay.json`, jobs de render e o esqueleto das cenas; o agente modela cada shot |
-| 6 | **render** | sim | RunPod A5000 (`runpod/`, padrão desde 18/12/2026); Blender local-cpu em blocos retomáveis só como fallback |
+| 6 | **render** | sim | RunPod GPU econômica (`runpod/`, padrão desde 18/12/2026); Blender local-cpu em blocos retomáveis só como fallback |
 | 7 | **compose** | sim | frames + legendas 1 palavra + pílulas + ícones + seta → vídeo sem áudio 1080x1920 |
 | 8 | **sfx** | sim | eventos visuais (cenas + overlay + motion-scan) → `sfx-place.py` (SFX v3, um efeito por evento) → mix -14 LUFS |
 | 9 | **mix** | sim | junta áudio, gera `video-web.mp4` (≤ 8 MB) e `cover.jpg` |
@@ -141,7 +141,7 @@ tsf/                               código do CLI: config, analyze, produce (res
 lib/blender/                       clay3d.py (geometria massinha) e overlay_lib.py (legendas/pílulas/seta)
 lib/compose/compose.py             composição genérica frames + overlay
 tools/                             validate-deliverable.mjs, validate-delivery.py, validate-cover.py, check-instruction-parity.py, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs, tiktok_insights/
-runpod/                            render 3D padrão em GPU (A5000) (+ testes com API falsa)
+runpod/                            render 3D padrão em GPU econômica (RTX 3070 e outras baratas) (+ testes com API falsa)
 library/                           modo 2D opcional: peças HyperFrames validadas (tools/validate-pieces.py)
 templates/                         blender-3d-explainer/scenes_template.py, contracts/BRIEF_*.md, hyperframes-starter (legado)
 assets/                            sound-library/ (efeitos + licenças), music/, fonts/

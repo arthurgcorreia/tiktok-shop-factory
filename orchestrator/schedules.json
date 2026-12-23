@@ -41,11 +41,21 @@
   ],
   "renderPolicy": {
     "default3d": "runpod",
-    "defaultHost": "RunPod GPU (RTX A5000)",
+    "defaultHost": "RunPod GPU econômica (RTX 3070 e outras baratas)",
     "fallback": "local-cpu",
     "runpodGpus": [
+      "NVIDIA GeForce RTX 3070",
       "NVIDIA RTX A5000",
-      "NVIDIA RTX A4000"
+      "NVIDIA RTX A4000",
+      "NVIDIA GeForce RTX 3080",
+      "NVIDIA GeForce RTX 3080 Ti",
+      "NVIDIA RTX A4500",
+      "NVIDIA GeForce RTX 4070 Ti",
+      "NVIDIA RTX 4000 Ada Generation"
+    ],
+    "runpodFallbackGpus": [
+      "NVIDIA GeForce RTX 3090",
+      "NVIDIA GeForce RTX 3090 Ti"
     ],
     "runpodClouds": [
       "COMMUNITY",

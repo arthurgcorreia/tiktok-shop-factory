@@ -484,8 +484,8 @@ def _job_done(P, shot, a, b):
 
 
 def render(P, dry=False, test=None, backend=None, only=None):
-    """Ordem do render 3D (18/12/2026): 1º RunPod GPU (RTX A5000 community, depois secure; sem vaga: A4000 e outras
-    OptiX mais baratas) como padrão do Grok Bot; 2º Blender local-cpu (nuvem do Grok Bot) só como fallback: quando a
+    """Ordem do render 3D (18/12/2026): 1º RunPod GPU econômica (desde 23/12/2026: RTX 3070, A5000, A4000 e outras baratas;
+    Community Cloud primeiro pelo menor preço, depois Secure Cloud; fallback só 3090/3090 Ti) como padrão do Grok Bot; 2º Blender local-cpu (nuvem do Grok Bot) só como fallback: quando a
     RUNPOD_API_KEY está ausente ou quando o RunPod falha (render.runpod.fallback_local). Frames de teste (--test) são
     sempre locais. O Antigravity pede --backend local-cpu e nunca vai ao RunPod."""
     requested = backend or C.get("render.backend") or "runpod"
@@ -511,7 +511,7 @@ def _render(P, dry=False, test=None, backend=None, only=None):
     if backend == "auto":
         # padrão desde 18/12/2026: RunPod GPU quando há RUNPOD_API_KEY; sem a chave, Blender local-cpu.
         backend = "runpod" if os.environ.get("RUNPOD_API_KEY") else "local-cpu"
-    if not test: log("backend de render: %s" % (backend if backend != "runpod" else "runpod (padrão; A5000 primeiro)"))
+    if not test: log("backend de render: %s" % (backend if backend != "runpod" else "runpod (padrão; GPU econômica mais barata primeiro)"))
     if test and backend == "runpod": backend = "local-cpu"   # 1 frame de teste é sempre local (vai para qa/test/)
     script = P.script_py()
     if not os.path.isfile(script): raise StageError("script de cenas ausente: " + script)

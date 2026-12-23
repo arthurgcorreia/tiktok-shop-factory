@@ -38,7 +38,7 @@ Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./r
 5. Teste frames (`--test`) nos shots-chave e em `s_cover:1`, inspecione visualmente e corrija antes do render completo.
 
 ## 5. Render, áudio v3, capa e QA
-- **Onde renderizar:** Antigravity usa `--backend local-cpu` exclusivamente na própria nuvem (nunca RunPod). Grok Bot usa RunPod A5000 (`--backend runpod`), `local-cpu` só como fallback. Configuração fixa: **`720x1280`, `6` amostras, `OIDN`, `--existing skip`**.
+- **Onde renderizar:** Antigravity usa `--backend local-cpu` exclusivamente na própria nuvem (nunca RunPod). Grok Bot usa RunPod com GPU econômica (`--backend runpod`; desde 23/12/2026 RTX 3070 e outras baratas, Community Cloud primeiro pelo menor preço, fallback só 3090/3090 Ti), `local-cpu` só como fallback. Configuração fixa: **`720x1280`, `6` amostras, `OIDN`, `--existing skip`**.
 - Rode `factory compose <slug>`, `factory sfx <slug>`, `factory mix <slug>`.
 - Monte a **capa dedicada `cover.jpg`** (`1080x1920`, ≤ 300 KB) a partir de `s_cover` (nunca frame cru), título na área segura sem cobrir rosto, validada com `tools/validate-cover.py`.
 - Rode `factory qa <slug>` até **exit 0** (ajustes de som em `contracts/sfx_adjust.json` se preciso). Valide `audio-qa.py critique` também no `video-web.mp4`.

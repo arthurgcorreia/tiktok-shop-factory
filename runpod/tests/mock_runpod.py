@@ -42,8 +42,10 @@ class State:
         self.fail_gpus = set()          # GPUs que respondem 400 (sem capacidade)
         self.fail_create_500_once = False
         self.env_extra = {}             # env extra para o 'container' (ex.: BLENDER_BIN, SKIP_SSHD)
-        self.rate = {'NVIDIA GeForce RTX 4090': 0.34, 'NVIDIA GeForce RTX 3090': 0.22}
-        self.avail = {'NVIDIA GeForce RTX 4090': 'HIGH', 'NVIDIA GeForce RTX 3090': 'MEDIUM'}
+        self.rate = {'NVIDIA GeForce RTX 4090': 0.34, 'NVIDIA GeForce RTX 3090': 0.22,
+                    'NVIDIA GeForce RTX 3070': 0.13, 'NVIDIA RTX A5000': 0.16, 'NVIDIA RTX A4000': 0.17}
+        self.avail = {'NVIDIA GeForce RTX 4090': 'HIGH', 'NVIDIA GeForce RTX 3090': 'MEDIUM',
+                     'NVIDIA GeForce RTX 3070': 'HIGH', 'NVIDIA RTX A5000': 'HIGH', 'NVIDIA RTX A4000': 'MEDIUM'}
         self.ready_after_gets = 1
         self.ssh_port = 2222
 

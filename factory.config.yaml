@@ -52,7 +52,7 @@ video:
   final_lufs: -14
 
 render:
-  backend: runpod                 # 1ª opção (18/12/2026): RunPod GPU (A5000). auto = runpod se houver RUNPOD_API_KEY, senão local-cpu. Fallback: local-cpu
+  backend: runpod                 # 1ª opção (18/12/2026): RunPod GPU econômica (RTX 3070 e outras baratas). auto = runpod se houver RUNPOD_API_KEY, senão local-cpu. Fallback: local-cpu
   samples: 6                      # Cycles; 6 + OpenImageDenoise = padrão dos vídeos aprovados em CPU
   resolution: 720x1280            # render 3D; o compose sobe para 1080x1920 (lanczos + unsharp). O RunPod usa o mesmo padrão.
   processes: 2                    # processos Blender em paralelo (2 x 4 threads = 8 vCPU do box)
@@ -70,7 +70,7 @@ render:
     cloud: any                    # comunidade primeiro; se faltar GPU, Secure Cloud
     gpu_wait_min: 15              # tenta conseguir GPU (com fallback) por até 15 min
     fallback_local: true          # RunPod (padrão) falhou: cai automaticamente para o Blender local-cpu (frames prontos são pulados)
-    gpus: "NVIDIA RTX A5000,NVIDIA RTX A4000"   # A5000 preferida (community US$ 0,16/h, depois secure US$ 0,27/h); sem vaga: A4000 e outras OptiX mais baratas
+    gpus: "NVIDIA GeForce RTX 3070,NVIDIA RTX A5000,NVIDIA RTX A4000,NVIDIA GeForce RTX 3080,NVIDIA GeForce RTX 3080 Ti,NVIDIA RTX A4500,NVIDIA GeForce RTX 4070 Ti,NVIDIA RTX 4000 Ada Generation"   # padrão econômico desde 23/12/2026 (Arthur 05:25 BRT): RTX 3070 US$ 0,13/h, A5000 0,16, A4000 0,17...; comunitária primeiro, menor preço primeiro; fallback só 3090/3090 Ti; nunca 4090/A6000/A40/5090/L40 automático
 
 analysis:
   frames_every_s: 1.0             # 1 frame por segundo para as folhas de contato

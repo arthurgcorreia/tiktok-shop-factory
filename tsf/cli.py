@@ -216,14 +216,14 @@ def build_parser():
     an.add_argument("--original", action="store_true", help="abre projeto original sem baixar referência (pede --slug)")
     an.set_defaults(fn=cmd_analyze)
     for name, h in (("research", "contrato research.json (agente)"), ("script", "contrato script.json (agente)"), ("voice", "ElevenLabs Will V4"),
-                    ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "RunPod A5000 (padrão desde 18/12/2026); Blender local-cpu = fallback"),
+                    ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "RunPod GPU econômica, RTX 3070 e outras baratas (padrão desde 18/12/2026); Blender local-cpu = fallback"),
                     ("scenes2d", "[2D opcional] contrato scenes2d.json -> projeto HyperFrames com peças validadas"), ("render2d", "[2D opcional] render HyperFrames 1080x1920 30 fps local"),
                     ("compose", "frames + overlay -> vídeo sem áudio"), ("sfx", "SFX v3 + mix -14 LUFS"), ("mix", "mux + web + capa"),
                     ("qa", "deliverable + audio-qa + validador"), ("deliver", "pacote do app")):
         s = sub.add_parser(name, help=h); s.add_argument("slug"); s.add_argument("--dry-run", action="store_true")
         if name == "render":
             s.add_argument("--test", help="SHOT:FRAME, ex.: s01:20 (renderiza 1 frame em qa/test/)")
-            s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"], help="padrão runpod (A5000) desde 18/12/2026, com fallback local-cpu; auto = runpod se houver RUNPOD_API_KEY; local-cpu = Blender local (Antigravity)")
+            s.add_argument("--backend", choices=["auto", "local-cpu", "local-gpu", "runpod"], help="padrão runpod (GPU econômica, RTX 3070 e outras baratas) desde 18/12/2026, com fallback local-cpu; auto = runpod se houver RUNPOD_API_KEY; local-cpu = Blender local (Antigravity)")
             s.add_argument("--shots", help="só estes shots: s03,s05")
         if name == "voice":
             s.add_argument("--guide", action="store_true", help="imprime o guia separado por personagem/voz para gerar no ElevenLabs Web sem chamar a API")

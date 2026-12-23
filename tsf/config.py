@@ -30,7 +30,7 @@ DEFAULTS = {
                "low_priority": True, "gpu_device": "auto",
                "runpod": {"fallback_on_local_failure": False, "samples": 6, "resolution": "720x1280", "denoiser": "oidn", "max_usd": 2, "max_hours": 3,
                           "cloud": "any", "gpu_wait_min": 15, "fallback_local": True,
-                          "gpus": "NVIDIA RTX A5000,NVIDIA RTX A4000"}},
+                          "gpus": "NVIDIA GeForce RTX 3070,NVIDIA RTX A5000,NVIDIA RTX A4000,NVIDIA GeForce RTX 3080,NVIDIA GeForce RTX 3080 Ti,NVIDIA RTX A4500,NVIDIA GeForce RTX 4070 Ti,NVIDIA RTX 4000 Ada Generation"}},
     "analysis": {"frames_every_s": 1.0, "scene_threshold": 0.3, "whisper_model": "small", "whisper_device": "cpu", "demucs": False},
     "queue": {"lock_stale_minutes": 15, "git_sync": False, "worker_name": ""},
 }

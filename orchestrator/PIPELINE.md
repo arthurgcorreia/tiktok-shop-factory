@@ -57,7 +57,7 @@ Exit 3 = contrato para preencher (`work/<slug>/contracts/`). Exit 0 = estágios 
 | roteiro | `python factory.py script <slug>` |
 | voz Will V4 | `python factory.py voice <slug>` |
 | cenas | `python factory.py blender <slug>` |
-| render | `python factory.py render <slug>` (RunPod A5000 padrão desde 18/12/2026; fallback local-cpu na nuvem do Grok Bot; Antigravity: `--backend local-cpu` na nuvem dele) |
+| render | `python factory.py render <slug>` (RunPod padrão desde 18/12/2026, GPUs econômicas RTX 3070 e outras baratas desde 23/12/2026; fallback local-cpu na nuvem do Grok Bot; Antigravity: `--backend local-cpu` na nuvem dele) |
 | compor | `python factory.py compose <slug>` |
 | SFX | `python factory.py sfx <slug>` |
 | mix | `python factory.py mix <slug>` |
@@ -66,7 +66,7 @@ Exit 3 = contrato para preencher (`work/<slug>/contracts/`). Exit 0 = estágios 
 
 Frame de teste antes do render completo: `python factory.py render <slug> --test s01:20`. Um só escritor em `frames/`.
 
-Render 3D: 1º RunPod RTX A5000 (padrão desde 18/12/2026, 720x1280, 6 amostras, OIDN, `--existing skip`); 2º local-cpu só como fallback quando falta a RUNPOD_API_KEY ou o RunPod falha. O Antigravity nunca usa o RunPod nem o PC do Arthur.
+Render 3D: 1º RunPod GPU econômica, RTX 3070 e outras baratas (RunPod padrão desde 18/12/2026, fila econômica desde 23/12/2026; 720x1280, 6 amostras, OIDN, `--existing skip`); 2º local-cpu só como fallback quando falta a RUNPOD_API_KEY ou o RunPod falha. O Antigravity nunca usa o RunPod nem o PC do Arthur.
 
 ## Comandos /3d e /2d
 

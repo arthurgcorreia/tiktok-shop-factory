@@ -41,7 +41,7 @@ factory render <slug> --backend runpod      # explícito
 factory render <slug> --backend local-cpu   # fallback (sem chave, falha do RunPod, ou Antigravity)
 ```
 
-GPU preferida: **NVIDIA RTX A5000** (community, depois Secure Cloud). Sem vaga: A4000 e outras OptiX mais baratas, por até 15 min. O pod se desliga sozinho. Teto: `max_usd 2`, `max_hours 3`. Custo em `runpod/runs/<slug>-<data>/summary.json`.
+GPU padrão: desde 23/12/2026 05:25 BRT, a pedido do Arthur ("use uma máquina bem barata mas que já seja melhor que rodar localmente"), a GPU padrão é a fila **econômica** do RunPod: RTX 3070 (~US$ 0,13/h) → RTX A5000 (~US$ 0,16/h) → RTX A4000 (~US$ 0,17/h community / US$ 0,25/h secure) → RTX 3080 / 3080 Ti / A4500 / 4070 Ti / 4000 Ada. Todas são bem mais rápidas que o local-cpu e custam centavos por vídeo. A escolha tenta primeiro a **Community Cloud** (mais barata por hora), da GPU econômica de menor preço real para a maior, e só depois a Secure Cloud, também pelo menor preço. Se nenhuma da fila econômica tiver vaga, o fallback automático usa só **RTX 3090 / 3090 Ti**; GPUs caras (RTX 4090, 4080, 5080, 5090, A6000, A40, L40...) nunca entram automaticamente, para não estourar o saldo. Espera por vaga por até 15 min. O pod se desliga sozinho. Teto: `max_usd 2`, `max_hours 3`. Custo em `runpod/runs/<slug>-<data>/summary.json`.
 
 Sem `RUNPOD_API_KEY`, ou se o RunPod falhar, o `factory render` cai para `local-cpu` (`render.runpod.fallback_local: true`).
 
