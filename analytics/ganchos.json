@@ -544,6 +544,23 @@
       ],
       "source": "deliveries/creatina-darklab-3d-v1/deliverable.json",
       "notes": "Vídeo 3D original Creatina Pura Dark Lab 300g: gancho sussurrado com duplo sentido indireto adulto (treina pra ficar duro e na hora de mostrar tá murcho), revelado como o músculo."
+    },
+    {
+      "slug": "escova-eletrica-6modos-3d-v1",
+      "format": "3d",
+      "spokenHook": "Minha escova de dente tem seis modos... e vibra em todas as velocidades. Meu ventilador só tem três!",
+      "captionHook": "Minha escova tem 6 modos e meu ventilador só 3 😂🦷",
+      "doubleMeaningIdentified": true,
+      "doubleMeaningTerms": [
+        "seis modos",
+        "vibra em todas as velocidades"
+      ],
+      "usedHookPhrases": [
+        "Minha escova de dente tem seis modos... e vibra em todas as velocidades. Meu ventilador só tem três!",
+        "Minha escova tem 6 modos e meu ventilador só 3 😂🦷"
+      ],
+      "source": "deliveries/escova-eletrica-6modos-3d-v1/deliverable.json",
+      "notes": "Recriação 3D da referência viral da escova elétrica sônica de 6 modos (vt.tiktok.com/ZSGoJFhjw): gancho sussurrado comparando os 6 modos da escova com os 3 do ventilador, com duplo sentido leve em 'vibra em todas as velocidades'. Produto sempre em fotos originais reais recortadas."
     }
   ]
 }

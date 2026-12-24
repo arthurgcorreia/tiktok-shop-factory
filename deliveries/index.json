@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "escova-eletrica-6modos-3d-v1",
+      "productName": "Escova de Dente Elétrica Sônica X-3 (6 Modos, 4 Refis, IPX7)",
+      "caption": "Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos",
+      "cartCta": "ESCOVA ELÉTRICA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7854861,
+      "videoSha1": "0760694a70e56db89f930d0ee5c2d10f46eeb742",
+      "coverBytes": 233547,
+      "coverSha1": "950e1407a8f8e16b2b2b6e5efcb8436b8cd48942",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "creatina-darklab-3d-v1",
       "productName": "Creatina Monohidratada Pura Dark Lab 300g",
       "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",

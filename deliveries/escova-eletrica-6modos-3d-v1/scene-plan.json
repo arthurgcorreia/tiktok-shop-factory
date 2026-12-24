@@ -1,0 +1,137 @@
+{
+  "fps": 30,
+  "duration": 55.31,
+  "productRevealT": 42.98,
+  "productRevealPct": 0.777,
+  "cuts": [
+    5.14,
+    6.86,
+    10.64,
+    14.52,
+    18.06,
+    21.16,
+    25.86,
+    28.22,
+    30.7,
+    33.38,
+    37.52,
+    39.76,
+    42.98,
+    49.12,
+    50.52
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 5.14,
+      "kind": "hook",
+      "desc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)."
+    },
+    {
+      "id": "s02",
+      "start": 5.14,
+      "end": 6.86,
+      "kind": "character",
+      "desc": "Ventilador de mesa 3D massinha com cara brava (3 botões) ao lado do personagem adulto Bruno rindo."
+    },
+    {
+      "id": "s03",
+      "start": 6.86,
+      "end": 10.64,
+      "kind": "character",
+      "desc": "Bruno adulto com calendário 3D de 6 dias acendendo em sequência + foto real recortada da escova."
+    },
+    {
+      "id": "s04",
+      "start": 10.64,
+      "end": 14.52,
+      "kind": "other",
+      "desc": "Dia 1 Iniciante: Bruno adulto rindo com pena 3D flutuando + foto real recortada da escova vibrando leve."
+    },
+    {
+      "id": "s05",
+      "start": 14.52,
+      "end": 18.06,
+      "kind": "other",
+      "desc": "Dia 2 Suave: Bruno adulto flutuando relaxado em nuvem 3D massinha + foto real da escova."
+    },
+    {
+      "id": "s06",
+      "start": 18.06,
+      "end": 21.16,
+      "kind": "other",
+      "desc": "Dia 3 Limpeza: arcada de dentes 3D massinha recebendo ondas azuis com a foto real da escova ao lado."
+    },
+    {
+      "id": "s07",
+      "start": 21.16,
+      "end": 25.86,
+      "kind": "satisfying",
+      "desc": "Dia 4 Polimento: dente 3D gigante ficando branco espelhado com estrelinhas 3D e barra de brilho a 100%."
+    },
+    {
+      "id": "s08",
+      "start": 25.86,
+      "end": 28.22,
+      "kind": "other",
+      "desc": "Modo Massagem: Bruno adulto de toalha na cabeça num spa 3D com velas, bambus e corações subindo."
+    },
+    {
+      "id": "s09",
+      "start": 28.22,
+      "end": 30.7,
+      "kind": "myth",
+      "desc": "Mito derrubado em tom vermelho com X vermelho 3D girando e gengiva 3D irritada sob pressão excessiva."
+    },
+    {
+      "id": "s10",
+      "start": 30.7,
+      "end": 33.38,
+      "kind": "wrong",
+      "desc": "Jeito errado: corte transversal 3D dos dentes e gengiva irritada com placa amarela acumulada nos cantos."
+    },
+    {
+      "id": "s11",
+      "start": 33.38,
+      "end": 37.52,
+      "kind": "mechanism",
+      "desc": "Corte transversal 3D dos dentes e gengiva saudável: ondas sônicas azuis varrem a placa entre os dentes com a foto real da escova guiando (sem modelar a escova nem abrir interior inventado)."
+    },
+    {
+      "id": "s12",
+      "start": 37.52,
+      "end": 39.76,
+      "kind": "tip",
+      "desc": "Torneira 3D massinha soltando jato d'água e gotinhas 3D sobre a foto real recortada da escova (IPX7)."
+    },
+    {
+      "id": "s13",
+      "start": 39.76,
+      "end": 42.98,
+      "kind": "howto",
+      "desc": "Foto real recortada da escova + foto real recortada do refil animando o encaixe da cabeça trocável."
+    },
+    {
+      "id": "s14",
+      "start": 42.98,
+      "end": 49.12,
+      "kind": "product",
+      "desc": "Reveal hero do kit oficial real recortado em português (escova + caixa 3 cores + 4 refis + USB) sobre hero_product_stage (~77%)."
+    },
+    {
+      "id": "s15",
+      "start": 49.12,
+      "end": 50.52,
+      "kind": "other",
+      "desc": "Ventilador 3D bravo derrotado ao lado da foto real recortada da escova em destaque."
+    },
+    {
+      "id": "s16",
+      "start": 50.52,
+      "end": 55.31,
+      "kind": "cta",
+      "desc": "Bruno adulto sorrindo feliz ao lado do kit oficial real recortado com espaço livre no canto inferior esquerdo para a seta do carrinho."
+    }
+  ]
+}
