@@ -1,23 +1,23 @@
 {
   "slug": "hand-grip-2d-v1",
   "caption": "Eu sei que você tem vergonha de pedir ajuda pro pote… 💪 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #academia",
-  "views": 1807,
-  "avgWatch": 6.82,
+  "views": 2211,
+  "avgWatch": 6.54,
   "fullWatch": 0.006999999999999999,
   "publishedAt": "2026-12-17T08:45:00-03:00",
   "postId": "7720237637054893333",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720237637054893333",
   "matchConfidence": 1.0,
   "matchSource": "caption",
-  "slot": "48h",
+  "slot": "7d",
   "early": false,
-  "ageHours": 145.0,
+  "ageHours": 168.92,
   "firstScene": "s01: tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS",
   "hasTimeline": true,
   "duration": 57.11,
   "at1": 0.72,
   "at2": 0.5,
-  "at3": 0.44,
+  "at3": 0.43,
   "dropAt1": 0.28,
   "moments": [
     {
@@ -37,8 +37,8 @@
       "start": 0.0,
       "end": 3.38,
       "atStart": 1.0,
-      "atEnd": 0.4134,
-      "drop": 0.5866,
+      "atEnd": 0.4034,
+      "drop": 0.5966,
       "sceneId": "s01",
       "sceneDesc": "tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS"
     },
@@ -125,9 +125,9 @@
     {
       "fromS": 4.0,
       "toS": 5.0,
-      "drop": 0.08999999999999997,
-      "perSecond": 0.08999999999999997,
-      "fromPct": 0.37,
+      "drop": 0.07999999999999996,
+      "perSecond": 0.07999999999999996,
+      "fromPct": 0.36,
       "toPct": 0.28,
       "sceneId": "s02",
       "sceneDesc": "tela dividida DIA 01 (5 KG) x DIA 100 (40 KG) com hand grip nas mãos, contador de dias e apertos",
@@ -164,8 +164,8 @@
       "start": 0.0,
       "end": 3.38,
       "atStart": 1.0,
-      "atEnd": 0.4134,
-      "drop": 0.5866
+      "atEnd": 0.4034,
+      "drop": 0.5966
     },
     {
       "id": "s02",
@@ -173,9 +173,9 @@
       "kind": "hook",
       "start": 3.38,
       "end": 5.54,
-      "atStart": 0.4134,
+      "atStart": 0.4034,
       "atEnd": 0.2476,
-      "drop": 0.1658
+      "drop": 0.1558
     },
     {
       "id": "s03",
@@ -184,8 +184,8 @@
       "start": 5.54,
       "end": 7.94,
       "atStart": 0.2476,
-      "atEnd": 0.1324,
-      "drop": 0.1152
+      "atEnd": 0.1318,
+      "drop": 0.11579999999999999
     },
     {
       "id": "s04",
@@ -193,9 +193,9 @@
       "kind": "myth",
       "start": 7.94,
       "end": 9.94,
-      "atStart": 0.1324,
-      "atEnd": 0.1106,
-      "drop": 0.021799999999999986
+      "atStart": 0.1318,
+      "atEnd": 0.1053,
+      "drop": 0.026499999999999996
     },
     {
       "id": "s05",
@@ -203,9 +203,9 @@
       "kind": "character",
       "start": 9.94,
       "end": 11.94,
-      "atStart": 0.1106,
-      "atEnd": 0.09686666666666667,
-      "drop": 0.013733333333333334
+      "atStart": 0.1053,
+      "atEnd": 0.0953,
+      "drop": 0.010000000000000009
     },
     {
       "id": "s06",
@@ -213,9 +213,9 @@
       "kind": "wrong",
       "start": 11.94,
       "end": 14.5,
-      "atStart": 0.09686666666666667,
-      "atEnd": 0.08750000000000001,
-      "drop": 0.009366666666666662
+      "atStart": 0.0953,
+      "atEnd": 0.08249999999999999,
+      "drop": 0.012800000000000006
     },
     {
       "id": "s07",
@@ -223,9 +223,9 @@
       "kind": "problem",
       "start": 14.5,
       "end": 16.18,
-      "atStart": 0.08750000000000001,
-      "atEnd": 0.0794,
-      "drop": 0.00810000000000001
+      "atStart": 0.08249999999999999,
+      "atEnd": 0.0741,
+      "drop": 0.00839999999999999
     },
     {
       "id": "s08",
@@ -233,9 +233,9 @@
       "kind": "mechanism",
       "start": 16.18,
       "end": 18.34,
-      "atStart": 0.0794,
-      "atEnd": 0.07220000000000001,
-      "drop": 0.007199999999999984
+      "atStart": 0.0741,
+      "atEnd": 0.06665,
+      "drop": 0.007449999999999998
     },
     {
       "id": "s09",
@@ -243,9 +243,9 @@
       "kind": "mechanism",
       "start": 18.34,
       "end": 19.94,
-      "atStart": 0.07220000000000001,
-      "atEnd": 0.06686666666666667,
-      "drop": 0.005333333333333343
+      "atStart": 0.06665,
+      "atEnd": 0.06265,
+      "drop": 0.0040000000000000036
     },
     {
       "id": "s10",
@@ -253,9 +253,9 @@
       "kind": "character",
       "start": 19.94,
       "end": 22.34,
-      "atStart": 0.06686666666666667,
-      "atEnd": 0.059149999999999994,
-      "drop": 0.007716666666666677
+      "atStart": 0.06265,
+      "atEnd": 0.05553333333333334,
+      "drop": 0.00711666666666666
     },
     {
       "id": "s11",
@@ -263,9 +263,9 @@
       "kind": "proof",
       "start": 22.34,
       "end": 24.66,
-      "atStart": 0.059149999999999994,
-      "atEnd": 0.053349999999999995,
-      "drop": 0.0058
+      "atStart": 0.05553333333333334,
+      "atEnd": 0.04868,
+      "drop": 0.006853333333333336
     },
     {
       "id": "s12",
@@ -273,9 +273,9 @@
       "kind": "proof",
       "start": 24.66,
       "end": 26.34,
-      "atStart": 0.053349999999999995,
-      "atEnd": 0.049150000000000006,
-      "drop": 0.0041999999999999885
+      "atStart": 0.04868,
+      "atEnd": 0.04532,
+      "drop": 0.003360000000000002
     },
     {
       "id": "s13",
@@ -283,9 +283,9 @@
       "kind": "satisfying",
       "start": 26.34,
       "end": 28.58,
-      "atStart": 0.049150000000000006,
-      "atEnd": 0.043550000000000005,
-      "drop": 0.005600000000000001
+      "atStart": 0.04532,
+      "atEnd": 0.04084000000000001,
+      "drop": 0.004479999999999991
     },
     {
       "id": "s14",
@@ -293,9 +293,9 @@
       "kind": "character",
       "start": 28.58,
       "end": 30.18,
-      "atStart": 0.043550000000000005,
-      "atEnd": 0.03964,
-      "drop": 0.003910000000000004
+      "atStart": 0.04084000000000001,
+      "atEnd": 0.03764,
+      "drop": 0.0032000000000000084
     },
     {
       "id": "s15",
@@ -303,8 +303,8 @@
       "kind": "mechanism",
       "start": 30.18,
       "end": 32.5,
-      "atStart": 0.03964,
-      "atEnd": 0.035,
+      "atStart": 0.03764,
+      "atEnd": 0.033,
       "drop": 0.004639999999999998
     },
     {
@@ -313,9 +313,9 @@
       "kind": "mechanism",
       "start": 32.5,
       "end": 34.66,
-      "atStart": 0.035,
-      "atEnd": 0.030680000000000006,
-      "drop": 0.0043199999999999975
+      "atStart": 0.033,
+      "atEnd": 0.028350000000000007,
+      "drop": 0.004649999999999994
     },
     {
       "id": "s17",
@@ -323,9 +323,9 @@
       "kind": "character",
       "start": 34.66,
       "end": 37.06,
-      "atStart": 0.030680000000000006,
-      "atEnd": 0.023133333333333325,
-      "drop": 0.007546666666666681
+      "atStart": 0.028350000000000007,
+      "atEnd": 0.022349999999999995,
+      "drop": 0.006000000000000012
     },
     {
       "id": "s18",
@@ -333,9 +333,9 @@
       "kind": "mechanism",
       "start": 37.06,
       "end": 39.22,
-      "atStart": 0.023133333333333325,
+      "atStart": 0.022349999999999995,
       "atEnd": 0.018475000000000002,
-      "drop": 0.004658333333333323
+      "drop": 0.003874999999999993
     },
     {
       "id": "s19",

@@ -1,14 +1,14 @@
 {
   "slot": "48h",
   "available": true,
-  "early": true,
-  "ageHours": 24.12,
-  "fetchedAt": "2026-12-23T12:45:00+00:00",
-  "source": "studio-curves-2026-12-23-import.json",
+  "early": false,
+  "ageHours": 48.04,
+  "fetchedAt": "2026-12-24T12:40:21+00:00",
+  "source": "studio-curves-2026-12-24-import.json",
   "publishedAt": "2026-12-22T09:38:00-03:00",
-  "videoViews": 148,
-  "averageTimeWatched": 4.78,
-  "fullVideoWatchedRate": 0.006,
+  "videoViews": 227,
+  "averageTimeWatched": 5.42,
+  "fullVideoWatchedRate": 0.013000000000000001,
   "durationS": 57.0,
   "impressionSources": [],
   "engagementLikes": [],
@@ -19,42 +19,50 @@
     },
     {
       "second": 1.0,
-      "percentage": 0.59
+      "percentage": 0.61
     },
     {
       "second": 2.0,
-      "percentage": 0.29
+      "percentage": 0.34
     },
     {
       "second": 3.0,
-      "percentage": 0.2
+      "percentage": 0.24
     },
     {
       "second": 4.0,
-      "percentage": 0.17
+      "percentage": 0.21
     },
     {
       "second": 5.0,
-      "percentage": 0.13
+      "percentage": 0.16
+    },
+    {
+      "second": 6.0,
+      "percentage": 0.15
     },
     {
       "second": 7.0,
-      "percentage": 0.12
+      "percentage": 0.13
     },
     {
       "second": 8.0,
-      "percentage": 0.1
+      "percentage": 0.11
     },
     {
       "second": 9.0,
-      "percentage": 0.09
+      "percentage": 0.1
     },
     {
       "second": 10.0,
-      "percentage": 0.07
+      "percentage": 0.08
     },
     {
       "second": 13.0,
+      "percentage": 0.06
+    },
+    {
+      "second": 19.0,
       "percentage": 0.05
     },
     {
@@ -70,7 +78,7 @@
       "percentage": 0.02
     },
     {
-      "second": 39.0,
+      "second": 55.0,
       "percentage": 0.01
     },
     {
@@ -78,5 +86,5 @@
       "percentage": 0.01
     }
   ],
-  "reason": "curva lida antes de completar 48 h; vale como snapshot de 48 h porque o vídeo ainda não tem 7 dias. O job não apaga esta curva. O snapshot de 7 dias fica para a próxima leitura."
+  "reason": null
 }

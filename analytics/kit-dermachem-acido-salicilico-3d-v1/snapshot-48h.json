@@ -2,13 +2,13 @@
   "slot": "48h",
   "available": true,
   "early": false,
-  "ageHours": 73.75,
-  "fetchedAt": "2026-12-23T12:45:00+00:00",
-  "source": "studio-curves-2026-12-23-import.json",
+  "ageHours": 97.67,
+  "fetchedAt": "2026-12-24T12:40:21+00:00",
+  "source": "studio-curves-2026-12-24-import.json",
   "publishedAt": "2026-12-20T08:00:00-03:00",
-  "videoViews": 1268,
-  "averageTimeWatched": 2.83,
-  "fullVideoWatchedRate": 0.003,
+  "videoViews": 3934,
+  "averageTimeWatched": 3.99,
+  "fullVideoWatchedRate": 0.006,
   "durationS": 57.0,
   "impressionSources": [],
   "engagementLikes": [],
@@ -19,63 +19,71 @@
     },
     {
       "second": 1.0,
-      "percentage": 0.48
+      "percentage": 0.59
     },
     {
       "second": 2.0,
-      "percentage": 0.27
+      "percentage": 0.34
     },
     {
       "second": 3.0,
-      "percentage": 0.2
+      "percentage": 0.27
     },
     {
       "second": 4.0,
-      "percentage": 0.14
+      "percentage": 0.21
     },
     {
       "second": 5.0,
-      "percentage": 0.12
+      "percentage": 0.17
     },
     {
       "second": 6.0,
-      "percentage": 0.09
+      "percentage": 0.14
     },
     {
       "second": 7.0,
-      "percentage": 0.08
+      "percentage": 0.12
     },
     {
       "second": 8.0,
-      "percentage": 0.06
+      "percentage": 0.09
     },
     {
-      "second": 10.0,
-      "percentage": 0.05
+      "second": 9.0,
+      "percentage": 0.08
     },
     {
       "second": 11.0,
-      "percentage": 0.04
+      "percentage": 0.07
     },
     {
-      "second": 16.0,
-      "percentage": 0.03
+      "second": 12.0,
+      "percentage": 0.06
+    },
+    {
+      "second": 15.0,
+      "percentage": 0.05
     },
     {
       "second": 18.0,
+      "percentage": 0.04
+    },
+    {
+      "second": 23.0,
+      "percentage": 0.03
+    },
+    {
+      "second": 29.0,
       "percentage": 0.02
     },
     {
-      "second": 25.0,
+      "second": 36.0,
       "percentage": 0.01
     },
     {
-      "second": 43.0,
-      "percentage": 0.0
-    },
-    {
       "second": 57.0,
-      "percentage": 0.0
+      "percentage": 0.01
     }
   ],
   "reason": null

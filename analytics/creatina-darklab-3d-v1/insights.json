@@ -1,0 +1,268 @@
+{
+  "slug": "creatina-darklab-3d-v1",
+  "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",
+  "views": 38,
+  "avgWatch": 3.66,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-24T07:00:00-03:00",
+  "postId": "7722694831478443284",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722694831478443284",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 2.67,
+  "firstScene": "s01: Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
+  "hasTimeline": true,
+  "duration": 55.35,
+  "at1": 0.69,
+  "at2": 0.47,
+  "at3": 0.31,
+  "dropAt1": 0.31000000000000005,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.47,
+      "drop": 0.53,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 5.08,
+      "end": 7.4,
+      "atStart": 0.15760000000000002,
+      "atEnd": 0.07799999999999999,
+      "drop": 0.07960000000000003,
+      "sceneId": "s02",
+      "sceneDesc": "Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 41.23575,
+      "end": 44.23575,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s14",
+      "sceneDesc": "Palco hero 3D (env_studio_stage + arco luminoso no topo) com foto real recortada da Creatina Pura Dark Lab 300g inteira no pedestal"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 48.72,
+      "end": 55.35,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s16",
+      "sceneDesc": "Bruno adulto resolvido 30 dias depois, braço firme e sorriso + Creatina Dark Lab no palco + seta pro carrinho"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.31000000000000005,
+      "perSecond": 0.31000000000000005,
+      "fromPct": 1.0,
+      "toPct": 0.69,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.21999999999999997,
+      "perSecond": 0.21999999999999997,
+      "fromPct": 0.69,
+      "toPct": 0.47,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.15999999999999998,
+      "perSecond": 0.15999999999999998,
+      "fromPct": 0.47,
+      "toPct": 0.31,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 5.08,
+      "atStart": 1.0,
+      "atEnd": 0.15760000000000002,
+      "drop": 0.8424
+    },
+    {
+      "id": "s02",
+      "desc": "Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho",
+      "kind": "character",
+      "start": 5.08,
+      "end": 7.4,
+      "atStart": 0.15760000000000002,
+      "atEnd": 0.07799999999999999,
+      "drop": 0.07960000000000003
+    },
+    {
+      "id": "s03",
+      "desc": "Close Bruno tremendo na metade da série, gota de suor e haltere caindo com esforço",
+      "kind": "character",
+      "start": 7.4,
+      "end": 12.26,
+      "atStart": 0.07799999999999999,
+      "atEnd": 0.05016923076923077,
+      "drop": 0.027830769230769214
+    },
+    {
+      "id": "s04",
+      "desc": "Corte transversal 3D da fibra muscular seca com bateria de ATP apagando em vermelho",
+      "kind": "problem",
+      "start": 12.26,
+      "end": 14.4,
+      "atStart": 0.05016923076923077,
+      "atEnd": 0.04523076923076923,
+      "drop": 0.004938461538461544
+    },
+    {
+      "id": "s05",
+      "desc": "Zoom macro na célula muscular com medidor gauge_3d caindo a zero e fibras murchando",
+      "kind": "problem",
+      "start": 14.4,
+      "end": 17.46,
+      "atStart": 0.04523076923076923,
+      "atEnd": 0.03816923076923076,
+      "drop": 0.007061538461538466
+    },
+    {
+      "id": "s06",
+      "desc": "Bancada 3D moderna: cristais brancos puros de creatina caindo em câmera lenta e entrando no corte",
+      "kind": "mechanism",
+      "start": 17.46,
+      "end": 19.88,
+      "atStart": 0.03816923076923076,
+      "atEnd": 0.032584615384615385,
+      "drop": 0.005584615384615375
+    },
+    {
+      "id": "s07",
+      "desc": "Corte transversal 3D: fosfocreatina acendendo esferas douradas de ATP em sequência",
+      "kind": "mechanism",
+      "start": 19.88,
+      "end": 23.06,
+      "atStart": 0.032584615384615385,
+      "atEnd": 0.022275000000000003,
+      "drop": 0.010309615384615382
+    },
+    {
+      "id": "s08",
+      "desc": "Corte celular 3D com lupa magnifier_ring_3d: gotas de água entrando dentro da fibra que expande",
+      "kind": "mechanism",
+      "start": 23.06,
+      "end": 25.46,
+      "atStart": 0.022275000000000003,
+      "atEnd": 0.013274999999999997,
+      "drop": 0.009000000000000006
+    },
+    {
+      "id": "s09",
+      "desc": "Fibra muscular 3D firme, brilhante e preenchida + progress_bar_3d subindo a 100%",
+      "kind": "satisfying",
+      "start": 25.46,
+      "end": 29.16,
+      "atStart": 0.013274999999999997,
+      "atEnd": 0.0,
+      "drop": 0.013274999999999997
+    },
+    {
+      "id": "s10",
+      "desc": "Split screen 3D: mito água sob a pele (badge_x_3d) vs hidratação intracelular (badge_check_3d)",
+      "kind": "myth",
+      "start": 29.16,
+      "end": 30.2,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s11",
+      "desc": "Close no corte correto com brilho azul intracelular e selo verde de check girando",
+      "kind": "myth",
+      "start": 30.2,
+      "end": 34.24,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "Tom vermelho: calendário 3D com dias vazios e medidor de estoque caindo ao tomar só no dia do treino",
+      "kind": "wrong",
+      "start": 34.24,
+      "end": 38.22,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Colher medidora 3D de 3g + copo d'água translúcido com timer_3d diário e brilho azul",
+      "kind": "tip",
+      "start": 38.22,
+      "end": 41.22,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "Palco hero 3D (env_studio_stage + arco luminoso no topo) com foto real recortada da Creatina Pura Dark Lab 300g inteira no pedestal",
+      "kind": "product",
+      "start": 41.22,
+      "end": 46.52,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "Vista 3/4 de cima: 1 scoop de creatina caindo na água, redemoinho misturando limpo + pote real ao lado",
+      "kind": "howto",
+      "start": 46.52,
+      "end": 48.72,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s16",
+      "desc": "Bruno adulto resolvido 30 dias depois, braço firme e sorriso + Creatina Dark Lab no palco + seta pro carrinho",
+      "kind": "cta",
+      "start": 48.72,
+      "end": 55.35,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

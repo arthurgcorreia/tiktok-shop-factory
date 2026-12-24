@@ -5,8 +5,8 @@
 - Post: `7720655564363140372`
 - Legenda que foi ao ar: Eu sei que você odeia chegar na festa prendendo a respiração… 👔 #tiktokshopbrasil #modamasculina #estilomasculino #lookmasculino #postura
 - Publicado em: 2026-12-18T13:00:00-03:00
-- Views: 2801 · tempo médio: 4,9 s · viram até o fim: 0,7%
-- No segundo 1 ainda estão 60% (saíram 40%). No segundo 2: 40%. No segundo 3: 33%.
+- Views: 2901 · tempo médio: 4,9 s · viram até o fim: 0,7%
+- No segundo 1 ainda estão 61% (saíram 39%). No segundo 2: 40%. No segundo 3: 33%.
 - Snapshot: `48h`
 - Primeira cena: s01: gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)
 
@@ -19,8 +19,8 @@
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−40%): 100% → 60%. Cena `s01` — gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta).
-- **1 s → 2 s** (−20%): 60% → 40%. Cena `s01` — gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta).
+- **0 s → 1 s** (−39%): 100% → 61%. Cena `s01` — gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta).
+- **1 s → 2 s** (−21%): 61% → 40%. Cena `s01` — gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta).
 - **2 s → 3 s** (−7%): 40% → 33%. Cena `s01` — gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta).
 
 ### Queda por cena
@@ -29,10 +29,10 @@
 |---|---|---|
 | `s01` gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta) | 0 s–2,3 s | 62,4% |
 | `s02` personagem na festa prendendo a respiração, barra de fôlego caindo em vermelho, selo FÔLEGO CAINDO | 2,3 s–4,4 s | 14,6% |
-| `s03` tela dividida ESQUERDA (MARCANDO) vs DIREITA (RETA), os dois com a mesma camisa azul | 4,4 s–6,5 s | 10,6% |
+| `s03` tela dividida ESQUERDA (MARCANDO) vs DIREITA (RETA), os dois com a mesma camisa azul | 4,4 s–6,5 s | 9,6% |
 | `s04` continuação tela dividida SEM REGATA (PRESO) vs SEGREDO (POR BAIXO), personagem da direita ergue os braços com brilho | 6,5 s–8,6 s | 5,1% |
-| `s05` o da esquerda trava o fôlego desde que entrou: barra de fôlego despencando para o mínimo, selo SEM AR | 8,6 s–11,2 s | 1,2% |
-| `s06` raio-X da camisa social esticada: linhas vermelhas de tensão, etiquetas BARRIGA MARCANDO e PEITO APARECENDO | 11,2 s–13,8 s | 0,6% |
+| `s05` o da esquerda trava o fôlego desde que entrou: barra de fôlego despencando para o mínimo, selo SEM AR | 8,6 s–11,2 s | 2% |
+| `s06` raio-X da camisa social esticada: linhas vermelhas de tensão, etiquetas BARRIGA MARCANDO e PEITO APARECENDO | 11,2 s–13,8 s | 0,7% |
 | `s07` personagem inseguro puxando o tecido toda hora com camisa marcando e espelho ao lado | 13,8 s–15,6 s | 0,4% |
 | `s08` o da direita tranquilo curtindo a noite, fundo verde com raios, pose confiante, barra cheia, selo TRANQUILO | 15,6 s–18,4 s | 0,5% |
 | `s09` desmentindo o mito: CAMISA MAIOR (GG) x COM REGATA (caimento reto), rodapé O SEGREDO É POR BAIXO | 18,4 s–20,7 s | 0,4% |

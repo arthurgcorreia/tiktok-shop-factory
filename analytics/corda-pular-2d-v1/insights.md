@@ -7,7 +7,7 @@
 - Publicado em: 2026-12-17T07:00:00-03:00
 - Views: 419 · tempo médio: 2,2 s · viram até o fim: 0,2%
 - No segundo 1 ainda estão 35% (saíram 65%). No segundo 2: 20%. No segundo 3: 14%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'.
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
 

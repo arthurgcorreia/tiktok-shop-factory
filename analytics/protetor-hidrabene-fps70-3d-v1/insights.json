@@ -1,0 +1,318 @@
+{
+  "slug": "protetor-hidrabene-fps70-3d-v1",
+  "caption": "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor #tiktokshopbrasil #protetorsolar #skincare #cuidadoscomapele #autocuidado",
+  "views": 49,
+  "avgWatch": 4.0,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-23T08:43:00-03:00",
+  "postId": "7722463656579075349",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722463656579075349",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 24.96,
+  "firstScene": "s01: Macro 3D bochecha com creme branco espesso escorrendo no calor",
+  "hasTimeline": true,
+  "duration": 56.95,
+  "at1": 0.64,
+  "at2": 0.5,
+  "at3": 0.41,
+  "dropAt1": 0.36,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.5,
+      "drop": 0.5,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 5.16,
+      "end": 7.4,
+      "atStart": 0.23519999999999996,
+      "atEnd": 0.142,
+      "drop": 0.09319999999999998,
+      "sceneId": "s03",
+      "sceneDesc": "Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 45.104400000000005,
+      "end": 48.104400000000005,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s18",
+      "sceneDesc": "hero_product_stage com recorte real hidrabene_cut.png (3 terços preenchidos, base inteira, rótulo limpo)"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 50.72,
+      "end": 53.38,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s20",
+      "sceneDesc": "Mariana feliz e confiante ao lado do produto real no pódio + espaço limpo para seta e pílula do carrinho"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.36,
+      "perSecond": 0.36,
+      "fromPct": 1.0,
+      "toPct": 0.64,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.14,
+      "perSecond": 0.14,
+      "fromPct": 0.64,
+      "toPct": 0.5,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.09999999999999998,
+      "perSecond": 0.09999999999999998,
+      "fromPct": 0.41,
+      "toPct": 0.31,
+      "sceneId": "s01",
+      "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.48,
+      "atStart": 1.0,
+      "atEnd": 0.362,
+      "drop": 0.638
+    },
+    {
+      "id": "s02",
+      "desc": "Close sol intenso + gotas derretendo e escorrendo com humor",
+      "kind": "hook",
+      "start": 3.48,
+      "end": 5.16,
+      "atStart": 0.362,
+      "atEnd": 0.23519999999999996,
+      "drop": 0.12680000000000002
+    },
+    {
+      "id": "s03",
+      "desc": "Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica",
+      "kind": "character",
+      "start": 5.16,
+      "end": 7.4,
+      "atStart": 0.23519999999999996,
+      "atEnd": 0.142,
+      "drop": 0.09319999999999998
+    },
+    {
+      "id": "s04",
+      "desc": "env_bathroom: Mariana frustrada no espelho com rosto oleoso brilhando e gotinhas de suor",
+      "kind": "character",
+      "start": 7.4,
+      "end": 10.7,
+      "atStart": 0.142,
+      "atEnd": 0.07600000000000001,
+      "drop": 0.06599999999999998
+    },
+    {
+      "id": "s05",
+      "desc": "Mariana perto da janela em dia nublado com raios UVA roxos/laranjas atravessando nuvem até o rosto",
+      "kind": "problem",
+      "start": 10.7,
+      "end": 14.06,
+      "atStart": 0.07600000000000001,
+      "atEnd": 0.029036363636363634,
+      "drop": 0.046963636363636374
+    },
+    {
+      "id": "s06",
+      "desc": "cutaway_slab_3d camadas da pele (epiderme, derme, hipoderme) + magnifier_ring_3d abrindo visão interna",
+      "kind": "problem",
+      "start": 14.06,
+      "end": 16.02,
+      "atStart": 0.029036363636363634,
+      "atEnd": 0.027254545454545455,
+      "drop": 0.0017818181818181796
+    },
+    {
+      "id": "s07",
+      "desc": "Raios UVA descendo na derme e quebrando fibras douradas de colágeno",
+      "kind": "problem",
+      "start": 16.02,
+      "end": 18.02,
+      "atStart": 0.027254545454545455,
+      "atEnd": 0.02543636363636364,
+      "drop": 0.001818181818181816
+    },
+    {
+      "id": "s08",
+      "desc": "Células disparando grânulos escuros de melanina formando mancha na superfície + gauge_3d no vermelho",
+      "kind": "problem",
+      "start": 18.02,
+      "end": 21.42,
+      "atStart": 0.02543636363636364,
+      "atEnd": 0.022345454545454543,
+      "drop": 0.0030909090909090955
+    },
+    {
+      "id": "s09",
+      "desc": "Camada rosa-pérola FPS 70 cobrindo a pele em corte transversal formando escudo luminoso",
+      "kind": "mechanism",
+      "start": 21.42,
+      "end": 24.24,
+      "atStart": 0.022345454545454543,
+      "atEnd": 0.018800000000000008,
+      "drop": 0.0035454545454545357
+    },
+    {
+      "id": "s10",
+      "desc": "Barreira invisível bloqueando feixes UVA sem deixar camada branca na pele",
+      "kind": "mechanism",
+      "start": 24.24,
+      "end": 26.38,
+      "atStart": 0.018800000000000008,
+      "atEnd": 0.008100000000000005,
+      "drop": 0.010700000000000003
+    },
+    {
+      "id": "s11",
+      "desc": "Raios UVB e luz azul ricocheteando no escudo com faíscas limpas e toque seco",
+      "kind": "mechanism",
+      "start": 26.38,
+      "end": 28.76,
+      "atStart": 0.008100000000000005,
+      "atEnd": 0.0,
+      "drop": 0.008100000000000005
+    },
+    {
+      "id": "s12",
+      "desc": "Microesferas de niacinamida dissolvendo manchas + argila absorvendo óleo + progress_bar_3d",
+      "kind": "mechanism",
+      "start": 28.76,
+      "end": 32.04,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Superfície da pele lisinha, seca e uniforme + particle_burst_3d sparkle + badge_check_3d",
+      "kind": "satisfying",
+      "start": 32.04,
+      "end": 35.1,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "split_divider_3d comparando mito de dia nublado sem protetor (badge_x_3d) vs escudo ativo",
+      "kind": "myth",
+      "start": 35.1,
+      "end": 37.78,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "Raios UVA atravessando nuvens cinzas vs barreira FPS 70 protegendo todo dia (badge_check_3d)",
+      "kind": "myth",
+      "start": 37.78,
+      "end": 40.16,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s16",
+      "desc": "Tom vermelho alerta: Mariana passando gotinha minúscula só no nariz com rosto desprotegido + badge_x_3d",
+      "kind": "wrong",
+      "start": 40.16,
+      "end": 42.74,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s17",
+      "desc": "Regra dos dois dedos em 3D com duas linhas certinhas de creme + timer_3d manhã + badge_check_3d",
+      "kind": "tip",
+      "start": 42.74,
+      "end": 45.08,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s18",
+      "desc": "hero_product_stage com recorte real hidrabene_cut.png (3 terços preenchidos, base inteira, rótulo limpo)",
+      "kind": "product",
+      "start": 45.08,
+      "end": 48.04,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s19",
+      "desc": "Vista 3/4 bancada 3D com gota leve sendo espalhada em espiral e sumindo com toque seco matte",
+      "kind": "howto",
+      "start": 48.04,
+      "end": 50.72,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s20",
+      "desc": "Mariana feliz e confiante ao lado do produto real no pódio + espaço limpo para seta e pílula do carrinho",
+      "kind": "cta",
+      "start": 50.72,
+      "end": 53.38,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s21",
+      "desc": "Close amigável da Mariana sorrindo ao lado do produto real puxando a pergunta dos comentários",
+      "kind": "cta",
+      "start": 53.38,
+      "end": 56.95,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

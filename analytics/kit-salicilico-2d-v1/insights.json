@@ -1,7 +1,7 @@
 {
   "slug": "kit-salicilico-2d-v1",
   "caption": "Eu sei que você odeia ver o nariz cheio de cravo no espelho… 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #limpezadepele",
-  "views": 1014,
+  "views": 1161,
   "avgWatch": 3.64,
   "fullWatch": 0.004,
   "publishedAt": "2026-12-17T21:56:00-03:00",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 131.82,
+  "ageHours": 155.74,
   "firstScene": "s01: gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos",
   "hasTimeline": true,
   "duration": 57.59,
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 42.962140000000005,
       "end": 45.962140000000005,
-      "atStart": 0.011567584615384612,
-      "atEnd": 0.00893095555555555,
-      "drop": 0.0026366290598290616,
+      "atStart": 0.011698216666666662,
+      "atEnd": 0.00862551428571428,
+      "drop": 0.0030727023809523826,
       "sceneId": "s17",
       "sceneDesc": "reveal do kit real Dermachem (kit4.png) com régua 1->4 passos (~75%)"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 51.94,
       "end": 57.59,
-      "atStart": 0.0022888888888888915,
+      "atStart": 8.571428571428897e-05,
       "atEnd": 0.0,
-      "drop": 0.0022888888888888915,
+      "drop": 8.571428571428897e-05,
       "sceneId": "s20",
       "sceneDesc": "cta-pedestal: kit4.png no pedestal, botão KIT SALICÍLICO AQUI, seta ao carrinho laranja e pergunta"
     }
@@ -199,8 +199,8 @@
       "start": 6.02,
       "end": 8.1,
       "atStart": 0.09980000000000001,
-      "atEnd": 0.0795,
-      "drop": 0.020300000000000012
+      "atEnd": 0.07900000000000001,
+      "drop": 0.0208
     },
     {
       "id": "s05",
@@ -208,9 +208,9 @@
       "kind": "mechanism",
       "start": 8.1,
       "end": 11.14,
-      "atStart": 0.0795,
-      "atEnd": 0.05859999999999999,
-      "drop": 0.02090000000000001
+      "atStart": 0.07900000000000001,
+      "atEnd": 0.0543,
+      "drop": 0.024700000000000014
     },
     {
       "id": "s06",
@@ -218,9 +218,9 @@
       "kind": "mechanism",
       "start": 11.14,
       "end": 13.38,
-      "atStart": 0.05859999999999999,
+      "atStart": 0.0543,
       "atEnd": 0.047700000000000006,
-      "drop": 0.010899999999999986
+      "drop": 0.006599999999999995
     },
     {
       "id": "s07",
@@ -259,8 +259,8 @@
       "start": 22.1,
       "end": 24.42,
       "atStart": 0.033166666666666664,
-      "atEnd": 0.029474999999999998,
-      "drop": 0.003691666666666666
+      "atEnd": 0.02953333333333333,
+      "drop": 0.003633333333333332
     },
     {
       "id": "s11",
@@ -268,9 +268,9 @@
       "kind": "mechanism",
       "start": 24.42,
       "end": 29.14,
-      "atStart": 0.029474999999999998,
-      "atEnd": 0.023575,
-      "drop": 0.005899999999999999
+      "atStart": 0.02953333333333333,
+      "atEnd": 0.024288888888888888,
+      "drop": 0.005244444444444444
     },
     {
       "id": "s12",
@@ -278,9 +278,9 @@
       "kind": "satisfying",
       "start": 29.14,
       "end": 31.94,
-      "atStart": 0.023575,
-      "atEnd": 0.020075,
-      "drop": 0.0034999999999999996
+      "atStart": 0.024288888888888888,
+      "atEnd": 0.021177777777777778,
+      "drop": 0.0031111111111111096
     },
     {
       "id": "s13",
@@ -288,9 +288,9 @@
       "kind": "mechanism",
       "start": 31.94,
       "end": 35.22,
-      "atStart": 0.020075,
-      "atEnd": 0.017523076923076926,
-      "drop": 0.002551923076923073
+      "atStart": 0.021177777777777778,
+      "atEnd": 0.01815,
+      "drop": 0.0030277777777777785
     },
     {
       "id": "s14",
@@ -298,9 +298,9 @@
       "kind": "satisfying",
       "start": 35.22,
       "end": 37.22,
-      "atStart": 0.017523076923076926,
-      "atEnd": 0.015984615384615385,
-      "drop": 0.0015384615384615406
+      "atStart": 0.01815,
+      "atEnd": 0.016483333333333332,
+      "drop": 0.001666666666666667
     },
     {
       "id": "s15",
@@ -308,9 +308,9 @@
       "kind": "tip",
       "start": 37.22,
       "end": 40.58,
-      "atStart": 0.015984615384615385,
-      "atEnd": 0.0134,
-      "drop": 0.002584615384615385
+      "atStart": 0.016483333333333332,
+      "atEnd": 0.013683333333333336,
+      "drop": 0.002799999999999997
     },
     {
       "id": "s16",
@@ -318,9 +318,9 @@
       "kind": "wrong",
       "start": 40.58,
       "end": 42.9,
-      "atStart": 0.0134,
-      "atEnd": 0.011615384615384618,
-      "drop": 0.0017846153846153828
+      "atStart": 0.013683333333333336,
+      "atEnd": 0.011750000000000002,
+      "drop": 0.0019333333333333338
     },
     {
       "id": "s17",
@@ -328,9 +328,9 @@
       "kind": "product",
       "start": 42.9,
       "end": 45.22,
-      "atStart": 0.011615384615384618,
-      "atEnd": 0.009755555555555557,
-      "drop": 0.0018598290598290605
+      "atStart": 0.011750000000000002,
+      "atEnd": 0.009685714285714287,
+      "drop": 0.0020642857142857147
     },
     {
       "id": "s18",
@@ -338,9 +338,9 @@
       "kind": "howto",
       "start": 45.22,
       "end": 48.1,
-      "atStart": 0.009755555555555557,
-      "atEnd": 0.006555555555555555,
-      "drop": 0.0032000000000000023
+      "atStart": 0.009685714285714287,
+      "atEnd": 0.005571428571428569,
+      "drop": 0.004114285714285718
     },
     {
       "id": "s19",
@@ -348,9 +348,9 @@
       "kind": "howto",
       "start": 48.1,
       "end": 51.94,
-      "atStart": 0.006555555555555555,
-      "atEnd": 0.0022888888888888915,
-      "drop": 0.004266666666666663
+      "atStart": 0.005571428571428569,
+      "atEnd": 8.571428571428897e-05,
+      "drop": 0.00548571428571428
     },
     {
       "id": "s20",
@@ -358,9 +358,9 @@
       "kind": "cta",
       "start": 51.94,
       "end": 57.59,
-      "atStart": 0.0022888888888888915,
+      "atStart": 8.571428571428897e-05,
       "atEnd": 0.0,
-      "drop": 0.0022888888888888915
+      "drop": 8.571428571428897e-05
     }
   ]
 }

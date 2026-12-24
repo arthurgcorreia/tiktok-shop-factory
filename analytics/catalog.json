@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:45:00+00:00",
+  "generatedAt": "2026-12-24T12:40:21+00:00",
   "linked": [
     {
       "slug": "camiseta-canelada-2d-v1",
@@ -24,6 +24,12 @@
       "tiktokPostId": "7719439834787564820",
       "matchConfidence": 0.2316,
       "matchSource": "slugGuess"
+    },
+    {
+      "slug": "creatina-darklab-3d-v1",
+      "tiktokPostId": "7722694831478443284",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
     },
     {
       "slug": "desodorante-cristal-2d-v3",
@@ -64,7 +70,7 @@
     {
       "slug": "hand-grip-3d-v1",
       "tiktokPostId": "7719445271502998805",
-      "matchConfidence": 0.3276,
+      "matchConfidence": 0.266,
       "matchSource": "slugGuess"
     },
     {
@@ -100,7 +106,7 @@
     {
       "slug": "kit-salicilico-3d-v1",
       "tiktokPostId": "7719437788504116501",
-      "matchConfidence": 0.3645,
+      "matchConfidence": 0.3035,
       "matchSource": "slugGuess"
     },
     {
@@ -152,6 +158,12 @@
       "matchSource": "caption"
     },
     {
+      "slug": "protetor-hidrabene-fps70-3d-v1",
+      "tiktokPostId": "7722463656579075349",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "protetor-ouvido-caes-3d-v1",
       "tiktokPostId": "7721070927177469205",
       "matchConfidence": 1.0,
@@ -200,11 +212,6 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "creatina-darklab-3d-v1",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
-    },
-    {
       "slug": "desodorante-cristal-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
@@ -223,11 +230,6 @@
       "slug": "projetor-hy320-3d-v2",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
-    },
-    {
-      "slug": "protetor-hidrabene-fps70-3d-v1",
-      "status": "sem_curva",
-      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
       "slug": "travesseiro-cervical-borboleta-3d-v1",
