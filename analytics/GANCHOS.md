@@ -63,5 +63,6 @@ Nenhuma entrega anterior a esta regra tinha duplo sentido sexual identificável 
 | `travesseiro-cervical-borboleta-3d-v1` | 3d | Você passa a noite inteira na posição errada... e acorda todo travado sem nem virar pro lado? Calma... tô falando do seu pescoço no travesseiro! | Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 | a noite inteira na posição errada; sem nem virar pro lado |
 | `creatina-darklab-3d-v1` | 3d | Você passa a semana se matando pra ficar duro... e na hora de mostrar, tá murcho. Calma, eu tô falando do seu músculo. | Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 | ficar duro; na hora de mostrar tá murcho |
 | `escova-eletrica-6modos-3d-v1` | 3d | Minha escova de dente tem seis modos... e vibra em todas as velocidades. Meu ventilador só tem três! | Minha escova tem 6 modos e meu ventilador só 3 😂🦷 | seis modos; vibra em todas as velocidades |
+| `pasta-roxa-toyadent-3d-v1` | 3d | Para de botar tanta força nesse vai e vem! Tu só tá cansando o braço... calma, tô falando de escovar o dente. | Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 | tanta força nesse vai e vem; cansando o braço |
 
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.

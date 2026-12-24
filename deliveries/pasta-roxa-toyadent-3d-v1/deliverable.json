@@ -1,0 +1,96 @@
+{
+  "slug": "pasta-roxa-toyadent-3d-v1",
+  "createdAt": "2026-12-24",
+  "format": "3d-explainer",
+  "productName": "Pasta de Dente Clareadora Toyadent Ultravioleta 90g",
+  "caption": "Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 #tiktokshopbrasil #sorriso #higienebucal #dentes #dentesbrancos",
+  "cartCta": "PASTA ROXA TOYADENT AQUI",
+  "spokenCta": "Tá baratinho, toca em Pasta Roxa Toyadent aqui embaixo.",
+  "commentQuestion": "Me conta: quantos cafezinhos você toma por dia?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.758,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.08, loudnorm -16"
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "16 cenas 3D massinha no Blender Cycles seguindo FORMATO_3D_PADRAO.md, sem modelar o produto em 3D.",
+    "hookHowItWorks2s": "Gancho 0-2s com duplo sentido adulto inédito ('botar tanta força nesse vai e vem') + quebra cômica + primeiro frame com placa PARA e dente 3D.",
+    "crossSectionMechanism": "Cortes transversais 3D do esmalte em s05, s07, s09 e s10 mostrando pigmento, desgaste, neutralização roxa e nano-hidroxiapatita + flúor.",
+    "satisfyingResult": "Shot s09 mostra onda roxa neutralizando o tom amarelo e revelando brilho branco no dente 3D.",
+    "mythBusting": "Shot s04 derruba o mito da força com haltere 3D + X vermelho gigante.",
+    "wrongWayCompared": "Shots s06-s07 comparam pasta comum e escovação agressiva (tom vermelho) desgastando o esmalte.",
+    "realProductCutoutLate": "Foto real recortada oficial (toyadent_cut.png) entra apenas em s13 (~75%), sem nenhuma modelagem 3D do produto.",
+    "socialProof": "Sem número de vendas verificado ao vivo nesta sessão; socialProofUnavailable: true e socialProofText: null.",
+    "commentQuestion": "Pergunta final para comentários em s16: 'Me conta: quantos cafezinhos você toma por dia?'.",
+    "visualChangeEvery3s": "16 cenas distintas (~2.5-3.5s cada) com animação contínua e legendas de 1-2 palavras.",
+    "noAiImageVideo": "Zero mídia gerada por IA: apenas Blender 3D procedural + foto real recortada oficial da Toyadent.",
+    "sfxLayerStandard": "Camada densa de SFX v3 (-14 LUFS, pico <= -1.0 dBTP) sincronizada com cada evento visual.",
+    "cartCtaFormat": "cartCta 'PASTA ROXA TOYADENT AQUI' (24 chars <= 30), spokenCta sem mencionar cor nem carrinho.",
+    "maxFiveHashtags": "5 hashtags verificadas com check-hashtags.py, todas >= 110k posts, incluindo 1 #tiktokshopbrasil.",
+    "coverDeliverable": "Capa dedicada construída por s_cover() seguindo a skill capa-de-v-deo-tiktok-shop e inspecionada com Read.",
+    "relatableCharacter": "Personagem adulto identificável Leo (character_v2) em s03 vivendo a frustração no espelho e em s14 resolvido sorrindo."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Para de botar tanta força nesse vai e vem! Tu só tá cansando o braço... calma, tô falando de escovar o dente. Tu aperta, esfrega, troca de escova e no espelho o sorriso segue amarelo. Não é falta de força. É o cafezinho e o refrigerante todo dia grudando pigmento no esmalte. A pasta comum só limpa, não muda a cor. E forçar demais desgasta o esmalte. Na teoria das cores, o roxo é o oposto do amarelo. Quando encosta no dente, esse pigmento roxo neutraliza o amarelado na hora. Ainda tem nano-hidroxiapatita e flúor pra blindar o esmalte e prevenir cárie. Usa na escovação normal, leve feito pena, sem força nenhuma. E um tubo dura o mês inteiro. Por isso tanta gente já trocou pela Pasta Roxa Toyadent. Sem cansar o braço e com o sorriso aceso de novo no espelho. Tá baratinho, toca em Pasta Roxa Toyadent aqui embaixo. Me conta: quantos cafezinhos você toma por dia?",
+  "research": {
+    "whyProduct": "Recriação 3D massinha no Blender de vídeo viral de referência (@vmsfm_, 2,8 milhões de views e 26,8 mil likes em 42 s) sobre a Pasta Roxa Toyadent Ultravioleta 90g com teoria das cores (roxo neutraliza amarelo), nano-hidroxiapatita e flúor.",
+    "priceRange": "R$ 25 a R$ 49 (MercadoLivre / site oficial toyadent.com.br, verificado em 2026-12-24)",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": null,
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14
+  },
+  "render": {
+    "backend": "runpod",
+    "samples": 6,
+    "resolution": "720x1280"
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Cena dedicada s_cover() em 3D massinha com personagem adulto (Leo) surpreso + dente 3D metade amarelo / metade branco brilhando + foto real oficial da Pasta Roxa Toyadent ao lado, título curto em 2 linhas no terço superior com alto contraste, rosto 100% livre e tudo dentro da zona segura 3:4 / 9:16.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3186917,
+    "#sorriso": 989799,
+    "#higienebucal": 206703,
+    "#dentes": 131519,
+    "#dentesbrancos": 110396
+  },
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 25 de 33 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 57% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 57% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.\n- Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito."
+}

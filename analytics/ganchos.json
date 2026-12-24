@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "ruleFrom": "2026-12-19T23:16:00-03:00",
   "purpose": "Registrar ganchos e termos de duplo sentido já usados, para o próximo vídeo variar e não repetir.",
   "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
@@ -561,6 +561,23 @@
       ],
       "source": "deliveries/escova-eletrica-6modos-3d-v1/deliverable.json",
       "notes": "Recriação 3D da referência viral da escova elétrica sônica de 6 modos (vt.tiktok.com/ZSGoJFhjw): gancho sussurrado comparando os 6 modos da escova com os 3 do ventilador, com duplo sentido leve em 'vibra em todas as velocidades'. Produto sempre em fotos originais reais recortadas."
+    },
+    {
+      "slug": "pasta-roxa-toyadent-3d-v1",
+      "format": "3d",
+      "spokenHook": "Para de botar tanta força nesse vai e vem! Tu só tá cansando o braço... calma, tô falando de escovar o dente.",
+      "captionHook": "Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀",
+      "doubleMeaningIdentified": true,
+      "doubleMeaningTerms": [
+        "tanta força nesse vai e vem",
+        "cansando o braço"
+      ],
+      "usedHookPhrases": [
+        "Para de botar tanta força nesse vai e vem! Tu só tá cansando o braço... calma, tô falando de escovar o dente.",
+        "Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀"
+      ],
+      "source": "deliveries/pasta-roxa-toyadent-3d-v1/deliverable.json",
+      "notes": "Recriação 3D da Pasta Roxa Toyadent: gancho com duplo sentido leve em 'vai e vem'/'cansando o braço', revelado como escovação com força demais; mito de que força clareia, roxo oposto ao amarelo na roda de cores. Produto só em foto original real recortada, a partir de ~75,8%."
     }
   ]
 }
