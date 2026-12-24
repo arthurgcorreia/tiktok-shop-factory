@@ -6,5 +6,6 @@ alwaysApply: false
 - Siga @templates/blender-3d-explainer/README.md e @docs/FORMATO_3D_PADRAO.md. Exemplo de referência: @examples/extratora-wap-3d-v1/blender/extratora_3d.py
 - NÃO mude o harness (argumentos, `EV`/`EVF`, rodapé de render). Caminhos sempre `ROOT + '/assets/...'` (multiplataforma e RunPod).
 - Estilo massinha fosco (`lib/blender/clay3d.py`), luz de estúdio suave, câmera sempre em movimento (30 fps reais). Proibido IA para imagem/vídeo.
+- Desde 24/12/2026: PROIBIDO recriar/modelar o produto em código e proibido inventar peças internas que não existem no produto original; o produto aparece só pela foto original real (`assets/cutout/`), inclusive na capa. Corte transversal só na anatomia, efeito ou fenômeno. Ver @AGENTS.md › 2.1.
 - Registre TODO movimento/aparição com `EV`/`EVF` (zoom_in, grow, appear, rotate, stroke, impact, particles...): vira efeito sonoro (SFX v3).
 - Teste 1 frame antes do render inteiro: `factory render <slug> --test s05:40`. Remova todos os `TODO_AGENT` quando terminar.

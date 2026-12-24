@@ -5,11 +5,12 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 ## Conteúdo (prerenderChecks no deliverable.json, todos true com honestidade)
 1. `format3dExplainer`: 3D feito à mão no Blender, estilo massinha, estrutura do FORMATO_3D_PADRAO, 45–60 s.
 2. `hookHowItWorks2s`: nos 2 primeiros segundos, abertura que prende a atenção. Desde 18/12/2026 (pedido do Arthur): siga o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade) e a referência do vídeo; quanto menos parecer anúncio, melhor; sem frase fixa. Não há frase fixa nem abertura obrigatória, e "Como funciona...?" é permitido (foi a abertura do vídeo que viralizou), sem ser obrigatório. A exigência de ferida emocional em 2ª pessoa e de `painPoint` foi revogada. Desde 19/12/2026 (23:16 BRT): o gancho inicial tem que ser muito forte e engraçado, com duplo sentido indireto e leve safadeza compreensível, casado com o produto; varie o termo e confira `analytics/GANCHOS.md` para não repetir. Sem nudez, sem conteúdo sexualmente explícito, personagem de alusão só se claramente adulto. Se a referência tiver duplo sentido, a recriação preserva.
-3. `crossSectionMechanism`: mecanismo mostrado em corte transversal.
+3. `crossSectionMechanism`: mecanismo mostrado em corte transversal na anatomia, no efeito ou no fenômeno — nunca cortando/abrindo o produto nem inventando peças internas dele.
 4. `satisfyingResult`: momento satisfatório (corte, sucção, enchendo…).
 5. `mythBusting`: mito derrubado.
 6. `wrongWayCompared`: jeito errado comparado.
 7. `realProductCutoutLate`: produto real (foto recortada, sem texto de marketplace) só a partir de ~70–75% do vídeo.
+7a. **PROIBIDO recriar ou modelar o produto em código (desde 24/12/2026, 08:42 BRT, pedido do Arthur; 2D e 3D):** nenhuma aparição do produto (vídeo ou `cover.jpg`) é desenho/modelo feito em código (SVG/HTML/Canvas/HyperFrames ou Blender); sempre a foto original real. Nenhuma peça/mecanismo interno do produto que não existe no original. Corte transversal só na anatomia, efeito ou fenômeno. Motivo: restrição no TikTok por representação enganosa após um vídeo recriar um irrigador bucal em 3D com partes internas inexistentes. Ver `AGENTS.md` › 2.1.
 8. `socialProof`: selo "+X mil vendidos".
 9. `commentQuestion`: pergunta pra comentar no fim.
 10. `visualChangeEvery3s`: troca de visual a cada 2–3 s; legendas de 1–2 palavras.

@@ -33,7 +33,7 @@ Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./r
 ## 4. Voz V4 e direção 3D v2
 1. Gere o áudio: `factory voice <slug>` (usando `eleven_v4`; confira `voice.json`).
 2. Gere timeline e esqueleto: `factory blender <slug>` (duração 45–60 s e `productRevealPct` 0.65–0.85).
-3. Ative a skill `blender-3d-director` para modelar todos os shots `sNN()` + `s_cover()` usando `clay3d`, `character_v2` e `scene_kit3d`.
+3. Ative a skill `blender-3d-director` para modelar todos os shots `sNN()` + `s_cover()` usando `clay3d`, `character_v2` e `scene_kit3d`. Desde 24/12/2026: nunca modele o produto em código nem mostre partes internas inexistentes dele; o produto aparece só pela foto original real (`AGENTS.md` › 2.1).
 4. Valide com `factory blender <slug>` e `python tools/audit-3d-scene.py work/<slug>/blender/<slug_underscore>_3d.py`.
 5. Teste frames (`--test`) nos shots-chave e em `s_cover:1`, inspecione visualmente e corrija antes do render completo.
 

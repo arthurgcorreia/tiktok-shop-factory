@@ -5,7 +5,7 @@ Referência viral: @dicasdaloli, adesivo de espinha (60 s, 3,9 mi views), em `ex
 Primeiro vídeo no padrão: `examples/papa-bolinhas-3d-v2/` (aprovado) e `examples/extratora-wap-3d-v1/` (mais recente).
 
 ## Por que funciona
-Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual, abre prendendo a atenção nos 2 primeiros segundos (no padrão do que já deu certo e da referência), derruba um mito, compara com o jeito errado, troca de visual a cada 2–3 s e só mostra o produto real no fim, com prova social. A abertura não pode parecer aula de anúncio.
+Mostra o INVISÍVEL (o mecanismo por dentro, em corte, na anatomia, no efeito ou no fenômeno — nunca dentro do produto, ver "Produto real" abaixo), dá satisfação visual, abre prendendo a atenção nos 2 primeiros segundos (no padrão do que já deu certo e da referência), derruba um mito, compara com o jeito errado, troca de visual a cada 2–3 s e só mostra o produto real no fim, com prova social. A abertura não pode parecer aula de anúncio.
 
 ## Estrutura (45–60 s; % do tempo)
 | % | Beat | O que aparece |
@@ -13,12 +13,12 @@ Mostra o INVISÍVEL (o mecanismo por dentro, em corte), dá satisfação visual,
 | 0–4% (0–2 s) | Gancho | abertura que prende nos 2 primeiros segundos. Desde 18/12/2026: siga o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade) e a referência do vídeo; quanto menos parecer anúncio, melhor; sem frase fixa. A regra de 16/12/2026 (ferida emocional, "Eu sei que, quando você se olha no espelho, …", 2ª pessoa) e a proibição de "Como funciona...?" foram revogadas: o vídeo que viralizou abre com "Como funciona uma corda de pular com rolamento?". Desde 19/12/2026 (23:16 BRT): o gancho inicial é a parte mais pensada — muito forte, engraçado, com duplo sentido indireto e leve safadeza que qualquer pessoa entenda e que combine com o produto; varie os termos (`analytics/GANCHOS.md`); o exemplo "gló, gló, gló" ilustra o princípio e não é frase para copiar; sem nudez nem conteúdo explícito; personagem de alusão só se adulto. Se a referência tiver duplo sentido, preserve-o. Ding de lâmpada no impacto da cena. Retenção real (16/12/2026, observação, não fórmula): o primeiro frame com o objeto da pessoa segurou melhor (bolinha no tecido, 70% em 1 s), não a lente do aparelho nem um "kit" (36%). Ver `analytics/LEARNINGS.md`. |
 | 4–11% | Personagem | o boneco identificável vivendo a dor exata do espectador ("é eu!") |
 | 4–17% | Problema por dentro | de onde vem o problema (ex.: fibras virando bolinha) em corte transversal |
-| 17–38% | Mecanismo | o produto em 3D, a peça escondida, o mecanismo agindo em CORTE TRANSVERSAL, resultado satisfatório |
+| 17–38% | Mecanismo | o mecanismo agindo em CORTE TRANSVERSAL na anatomia, no efeito ou no fenômeno (ex.: dente/gengiva, coluna, fibra do tecido), **nunca** o produto modelado em 3D nem peças internas inventadas do produto; se o produto aparecer aqui, só pela foto original real; resultado satisfatório |
 | 38–52% | Mito | "X estraga/dói/…?" → "Não!" + explicação visual (ícone riscado / check) |
 | 52–62% | Jeito errado | comparar com o que as pessoas fazem (dedo, gilete, espremer…) e por que piora (tom vermelho) |
 | 62–73% | Dica de uso | "Só um detalhe:" melhor jeito/momento de usar |
-| 73–80% | PRODUTO REAL | recorte de FOTO REAL do anúncio (sem textos/selos) composto no cenário 3D, entra só aqui |
-| 80–88% | Como usar | passo a passo rápido em 3D (vista de cima) |
+| 73–80% | PRODUTO REAL | recorte de FOTO REAL do anúncio (sem textos/selos) composto no cenário 3D, entra só aqui; se o produto precisar aparecer antes, também só pela foto original real |
+| 80–88% | Como usar | passo a passo rápido (vista de cima) com o produto sempre pela foto original real; personagem, mãos e cenário podem ser 3D |
 | 88–92% | Prova social | selo "+X mil vendidos" |
 | 92–100% | CTA | "tá baratinho, toca em <PRODUTO> aqui embaixo" + seta animada pro canto inferior esquerdo + pílula "<PRODUTO> AQUI" + pergunta pra comentar |
 
@@ -33,7 +33,14 @@ Referência: @ashleyzinhaxz "o que acontece se você usar hand grip por 30 dias"
 
 ## Regras visuais
 - 3D feito à mão no Blender (`blender/clay3d.py`): massinha fosca, cores sólidas suaves, céu em gradiente + chão, luz de estúdio macia (área grande), sombras suaves, câmera com zoom/pan LINEAR suave. Nada de textura realista.
-- Pelo menos 1 corte transversal mostrando o mecanismo (miolo em cor contrastante).
+- Pelo menos 1 corte transversal mostrando o mecanismo (miolo em cor contrastante) na anatomia, no efeito ou no fenômeno — nunca cortando ou abrindo o produto.
+
+## Produto real: PROIBIDO recriar ou modelar o produto em código (obrigatório desde 24/12/2026, 08:42 BRT, pedido do Arthur)
+- **PROIBIDO recriar ou modelar o produto em código** no Blender (malhas procedurais, props 3D) ou em qualquer outra ferramenta.
+- **PROIBIDO inventar ou mostrar peças/mecanismos internos do produto que não existem no produto original.** Motivo real: o Arthur tomou uma restrição no TikTok por representação enganosa depois que um vídeo recriou um irrigador bucal no Blender em 3D e mostrou partes internas inexistentes no produto original.
+- **Sempre que falar do produto ou mostrá-lo em tela**, inclusive dentro de cenas 3D e na capa (`cover.jpg`), **use APENAS as imagens/fotos originais reais do produto** (recorte de `assets/cutout/`), que pode flutuar, ganhar sombra, pedestal e props de cenário ao redor.
+- Pode modelar em 3D o que **não** é o produto: personagem, anatomia humana (dente, coluna, pele, fibra muscular), metáforas visuais, cenários, gráficos e efeitos.
+- Regra completa: `AGENTS.md` › 2.1.
 - Troca de visual (corte ou mudança forte) a cada 2–3 s.
 - Legenda: 1–2 palavras por vez, minúsculas, branco ExtraBold (Baloo 2) com contorno azul-marinho grosso, centro da tela (y≈1130), palavra a palavra pelos timestamps da voz.
 - Pílulas/balões no topo (y≈330 e 448): azul numerada ("1 · atrito 🔥"), branca de detalhe, vermelha p/ erro/mito, verde p/ ok, amarela p/ dica e vendidos; ícones em círculo com check/X. Todo pop com SFX.
@@ -78,14 +85,14 @@ Referência de som: @curiio.lab (5,5 M views; análise em `examples/ref-analyses
 
 Para acabar com vídeos simples ("dois bonecos num fundo vazio", plástico liso e metade superior vazia no reveal), todo vídeo 3D novo segue a **Regra das 3 Camadas** em cada shot (`def sNN()`):
 
-1. **Camada 1 — Herói / Ação principal:** personagem `character_v2` atuando, corte transversal multi-peça, mecanismo interno animado ou recorte real do produto.
+1. **Camada 1 — Herói / Ação principal:** personagem `character_v2` atuando, corte transversal multi-peça da anatomia/efeito/fenômeno, mecanismo animado (que não seja o produto nem o interior inventado dele) ou recorte real do produto.
 2. **Camada 2 — Cenário 3D completo em profundidade:** ambiente real de `lib/blender/scene_kit3d.py` (`env_bathroom`, `env_cafe_date`, `env_living_room`, `env_bedroom`, `env_studio_stage`) ou bloco anatômico/mecânico rico com **≥ 4–6 elementos 3D** em primeiro, médio e fundo planos.
 3. **Camada 3 — Elemento dinâmico / infográfico 3D:** pelo menos 1 componente vivo dentro da cena (`gauge_3d`, `timer_3d`, `progress_bar_3d`, `badge_check_3d`, `badge_x_3d`, `magnifier_ring_3d`, `split_divider_3d`, `water_jet_3d`, `particle_burst_3d`, `prop_sparkles`, `prop_stink_waves`, `prop_heart_3d`).
 
 Padrões técnicos:
 - **Personagem `character_v2` (`lib/blender/character3d.py`):** corpo adulto completo (pernas, tênis com sola branca, cinto/colar), juntas contínuas em ombros/cotovelos/punhos, mãos com polegar e dedos, pálpebras piscando (`animate_blink`), respiração (`animate_breathe`) e expressões (`set_expression`).
 - **Materiais táteis & iluminação (`lib/blender/clay3d.py`):** use `clay_textured`, `tile_mat`, `wood_mat`, `metal_mat`, `glass_mat`, `emissive_mat` e `lighting_preset(...)` (`studio_bright`, `bathroom_clean`, `cozy_indoor`, `dramatic_macro`, `hero_product`).
-- **Cortes transversais multi-peça:** mínimo de 4 subcomponentes + 1 infográfico 3D + ação contínua.
+- **Cortes transversais multi-peça:** mínimo de 4 subcomponentes + 1 infográfico 3D + ação contínua — sempre da anatomia, do efeito ou do fenômeno, **nunca** do produto nem de peças internas inventadas dele (desde 24/12/2026).
 - **Reveal do produto sem vazio:** use `hero_product_stage` (arco luminoso + pedestal chanfrado duplo + partículas + props temáticos orbitando); proibido > 35% de céu/fundo morto.
 - **Skills e auditoria obrigatória antes do render:** siga `.agents/skills/blender-3d-director/SKILL.md`, valide com `python tools/audit-3d-scene.py work/<slug>/blender/<slug_underscore>_3d.py` e inspecione frames `--test` (incluindo `s_cover:1` para capa dedicada 3D) antes de renderizar tudo.
 

@@ -46,6 +46,19 @@ FORBIDDEN_IN_INSTRUCTIONS = [
     ("de preferência conferido no Creator Search Insights", "CSI não pode ser sugerido"),
     ("verified true só se conferido no Creator Search Insights", "CSI não pode ser exigido"),
     ("Termo de busca = o termo REAL", "searchTerm deixou de ser obrigatório"),
+    ("o produto em 3D, a peça escondida", "produto recriado em 3D é proibido desde 24/12/2026 (use a foto original real)"),
+]
+
+# Desde 24/12/2026 (08:42 BRT, pedido do Arthur): proibido recriar/modelar o produto em código (2D e 3D)
+# e proibido mostrar partes internas inexistentes do produto; o produto aparece só pela foto original real.
+REAL_PRODUCT_RULE = "PROIBIDO recriar ou modelar o produto em código"
+REAL_PRODUCT_FILES = [
+    "AGENTS.md",
+    os.path.join("docs", "FORMATO_3D_PADRAO.md"),
+    os.path.join("docs", "FORMATO_2D_PADRAO.md"),
+    os.path.join("docs", "PRE_RENDER_CHECKLIST.md"),
+    os.path.join("docs", "commands", "3d.md"),
+    os.path.join("docs", "commands", "2d.md"),
 ]
 
 REQUIRED_IN_AGENTS = [
@@ -104,6 +117,9 @@ def check():
     for needle in REQUIRED_IN_AGENTS:
         if needle not in agents:
             errors.append("AGENTS.md sem trecho obrigatório: %s" % needle)
+    for rel in REAL_PRODUCT_FILES:
+        if REAL_PRODUCT_RULE not in (_read(rel) or ""):
+            errors.append("%s sem a regra de 24/12/2026: %s" % (rel, REAL_PRODUCT_RULE))
     if "Eu sei que você..." not in agents and "Eu sei que você" not in agents:
         errors.append("AGENTS.md precisa registrar a proibição da abertura fixa")
     copies = {
