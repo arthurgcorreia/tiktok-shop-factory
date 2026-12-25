@@ -14,7 +14,7 @@
    git config core.hooksPath .githooks    # ou bash scripts/install-hooks.sh
    ```
 5. Nunca commitar: `.env`, chaves (ElevenLabs, RunPod, Vercel, TikTok), `work/`, `.venv/`, `.tools/`, frames, vídeos baixados ou renders. O `.gitignore` já cobre; não force (`git add -f`) nada disso.
-6. Regras de produto/estilo mudaram? Edite **só** o `AGENTS.md` e rode `python scripts/sync_agent_docs.py` (atualiza `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/`).
+6. Regras de produto/estilo mudaram? Edite **só** o `AGENTS.md`, o único arquivo padrão de regras (desde 25/12/2026 não existem mais `CLAUDE.md`, `GEMINI.md` nem cópia em `.cursor/rules/`; o guard bloqueia a volta deles). `python scripts/sync_agent_docs.py` só espelha os comandos em `.claude/commands/`.
 7. Vídeo novo aprovado que vira referência: copie para `examples/<slug>/` só os arquivos pequenos (script de cenas, `timeline.json`, `deliverable.json`, `audio/sfx_timeline.json`, transcrição, `research/sources.txt`). Nunca frames ou mp4.
 
 ## Fluxo de branch e worktree

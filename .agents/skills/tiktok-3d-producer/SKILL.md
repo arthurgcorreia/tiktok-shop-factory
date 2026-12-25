@@ -8,6 +8,8 @@ description: >-
   queue completion.
 ---
 
+> **Desde 25/12/2026:** o foco padrão atual de produção é o **2D HyperFrames** (`AGENTS.md` › 2.0); use esta skill 3D só quando o Arthur pedir 3D. **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`) nem do boneco procedural Python antigo (`lib/blender/character3d.py`) (`AGENTS.md` › 2.2). Referências: garimpo `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20` (`AGENTS.md` › 2.3).
+
 # Produtor Ponta a Ponta — Vídeo 3D TikTok Shop BR
 
 Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./references/viral_hooks_playbook.md) ao escrever o gancho e o roteiro.

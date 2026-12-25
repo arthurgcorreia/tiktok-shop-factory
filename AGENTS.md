@@ -2,7 +2,7 @@
 
 Operação para qualquer IA (Claude, Grok, Gemini/Antigravity, Codex): [orchestrator/README.md](orchestrator/README.md). Comece por essa pasta; a `main` é a fonte da verdade.
 
-Vale para Grok Bot, Claude Code, Gemini (Antigravity/Hydrogen), Cursor e qualquer outro agente. `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/` são cópias/ponteiros deste arquivo: **edite só este** e rode `python scripts/sync_agent_docs.py`. Os comandos `/3d` e `/2d` ficam em `.claude/commands/` (Claude Code) e `docs/commands/` (qualquer outra IA).
+Vale para Grok Bot, Claude Code, Gemini (Antigravity/Hydrogen), Cursor e qualquer outro agente. **Desde 25/12/2026 (15:44 BRT, pedido do Arthur) o `AGENTS.md` é o ÚNICO arquivo padrão de regras do projeto**: `CLAUDE.md`, `GEMINI.md` e `.cursor/rules/00-agents.mdc` (cópias integrais deste arquivo) foram removidos, e o guard bloqueia a volta deles ou de qualquer outro arquivo paralelo de regras (`GEMINI.md`, `.cursorrules`, `.windsurfrules`...). **Edite só este arquivo.** `python scripts/sync_agent_docs.py` agora só espelha os comandos `docs/commands/{2d,3d}.md` em `.claude/commands/`. Os comandos `/3d` e `/2d` ficam em `.claude/commands/` (Claude Code) e `docs/commands/` (qualquer outra IA).
 
 Dono: Arthur Gonçalves (perfil TikTok "Faro de Produtos"). Tudo em **português do Brasil**: docs, commits, mensagens e respostas. Fuso: America/Sao_Paulo.
 
@@ -67,11 +67,17 @@ O orquestrador despacha um destes. O agente não troca de papel no meio da taref
 O despacho diz, por escrito: papel, caminho do worktree, branch, slug ou pedido, e "só trabalhe aí; push da branch; não toque no checkout principal". Operação da fila: `docs/GEMINI_ANTIGRAVITY.md`.
 
 ## 1. O que é
-Um CLI (`factory`) que recebe um link de vídeo do TikTok **ou** um pedido de vídeo original (sem referência) e produz um vídeo novo no formato explicador 3D "como funciona", pronto para o app (PWA) do Arthur: vídeo, capa dedicada, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`. Comandos universais: `/3d` e `/2d` (`docs/commands/`).
+Um CLI (`factory`) que recebe um link de vídeo do TikTok **ou** um pedido de vídeo original (sem referência) e produz um vídeo novo (desde 25/12/2026 no 2D HyperFrames em qualidade máxima, seção 2.0; 3D só se pedido), pronto para o app (PWA) do Arthur: vídeo, capa dedicada, legenda + hashtags, nome exato do produto e texto do botão. Fluxo e comandos: `README.md`. Contratos agente↔CLI: `docs/CONTRATOS.md`. Comandos universais: `/3d` e `/2d` (`docs/commands/`).
 
-## 2. Formato do vídeo (sem desvio) — 3D é o PADRÃO
+## 2.0 Foco padrão atual: vídeo 2D (HyperFrames) em qualidade máxima (desde 25/12/2026, 15:42 BRT, pedido do Arthur)
 
-**Link de referência 3D vira vídeo 3D.** O `factory run <link>` e o comando `/3d` produzem no 3D do Blender por padrão. Vídeo original, sem referência, também sai em 3D: `python factory.py 3d --original --slug <slug>`. O modo 2D da `library/` (seção 10) é uma **opção secundária** e só roda quando pedido explicitamente (`/2d` ou `--format 2d`).
+- **O foco padrão atual de produção é o vídeo 2D (HyperFrames) em qualidade máxima.** Depois de reprovar o visual artificial dos personagens 3D do Blender, o Arthur decidiu focar em aperfeiçoar os vídeos 2D do TikTok Shop até a qualidade máxima. Pedido novo sem formato explícito, item da fila sem formato e vídeo original sem referência saem em **2D**: `python factory.py 2d <link>` ou `python factory.py 2d --original --slug <slug>` (comando `/2d`). O 3D (`/3d`) só quando o Arthur pedir 3D explicitamente, e mesmo assim respeitando o banimento da seção 2.2.
+- **Qualidade máxima no 2D:** cenas ricas e animadas, com densidade de elementos e retenção no nível da referência `https://vt.tiktok.com/ZSGHyBnoP/` (@achadinhostikkot, hand grip); ativos de contexto criados e animados dentro de cenas organizadas; **zero poluição visual** (nada de etiqueta, selo, card ou legenda sobrepostos, nada de imagem pronta jogada na tela); produto **exclusivamente em foto original real** (seção 2.1); voz Will `eleven_v4`; SFX v3 denso em cada evento visual; capa dedicada (`docs/CAPA_PADRAO.md`); **zero duplo sentido**, leve safadeza ou insinuação sexual em roteiro, gancho ou legenda. Regras completas: seção 10 e `docs/FORMATO_2D_PADRAO.md`.
+- **Descoberta de referências:** use o garimpo gratuito da seção 2.3.
+
+## 2. Formato do vídeo 3D (Blender) — desde 25/12/2026 não é mais o padrão; ver 2.0
+
+Desde 25/12/2026 o padrão é o **2D** (seção 2.0). Esta seção vale quando o Arthur pedir 3D explicitamente (`/3d` ou `--format 3d`). Antes, o `factory run <link>` e o comando `/3d` produziam no 3D do Blender por padrão e o 2D era opção secundária; isso foi substituído pela seção 2.0.
 Formato obrigatório desde 14/12/2026 — detalhes em `docs/FORMATO_3D_PADRAO.md` e `docs/PRE_RENDER_CHECKLIST.md`:
 - **3D feito à mão no Blender** (4.5.x LTS, Cycles), estilo massinha fosco, luz de estúdio suave, câmera suave. Referência viral: @dicasdaloli. Visual do gancho: close-up estranho do objeto; no meio, corte transversal do mecanismo (na anatomia, no efeito ou no fenômeno — nunca abrindo o produto; ver 2.1). Render: `720x1280`, `6` amostras, `OIDN`, `--existing skip`.
 - **Sem poluição visual:** proibidos overlays, cards ou etiquetas sobrepostos e imagens prontas jogadas na tela. Cenas organizadas com ativos criados e animados (geometria 3D ou peças 2D da `library/`); a foto original real do produto composta na cena é a exceção obrigatória, ver 2.1).
@@ -94,6 +100,24 @@ Vale para **2D e 3D**, para a capa e para qualquer IA (Grok Bot, Antigravity/Gem
 - **O que continua podendo ser modelado/ilustrado em 3D ou 2D:** os elementos de contexto e explicação que **não** são o produto em si — personagem, anatomia humana (dente, gengiva, coluna, pescoço, pele, fibra muscular, tecido), o problema (sujeira, bolinha no tecido, bactéria), metáforas visuais, cenários, gráficos, medidores e efeitos (água, fluxo, partículas).
 - **Corte transversal / mecanismo:** aplica-se à **anatomia, ao efeito ou ao fenômeno** que o vídeo explica (ex.: dente e gengiva em corte, coluna e pescoço em corte, fibra do tecido virando bolinha), **nunca** ao produto. Nunca abra, corte ou "raio-x" o produto para mostrar o interior dele, e nunca invente peças internas.
 - Na revisão de cada shot e da capa, confira: nenhum produto desenhado/modelado em código e nenhuma parte interna inventada do produto.
+
+### 2.2 Personagens 3D proibidos (banimento permanente desde 25/12/2026, pedido do Arthur)
+- **PROIBIDO pegar bonecos/personagens 3D prontos, de banco (stock) ou rigados e tentar animá-los no Blender**, como os modelos Grab3D `man-rigged.glb` e `human-muscles-rigged.glb` usados em `handgrip-100-dias-3d-v1`. O Arthur reprovou o resultado como artificial ("ficou muito artificial... nunca mais faça essa merda").
+- **PROIBIDO usar o boneco procedural antigo construído em Python no Blender** (`lib/blender/character3d.py`, `person`/`character_v2`), que o Arthur já tinha reprovado como feio e mal construído.
+- Vale para vídeos novos, cenas e capas, para qualquer IA. As entregas antigas que citam esses assets ficam como histórico. O guard (`tools/check-instruction-parity.py`, rodado pelos hooks e pelo CI) bloqueia arquivos novos ou alterados de produção que usem esses assets ou referências.
+
+### 2.3 Garimpo gratuito de vídeos IA de referência (sem navegador, desde 25/12/2026, aprovado pelo Arthur)
+Fluxo oficial para achar vídeos de IA/animados do TikTok Shop Brasil para replicar, sem abrir o app nem o navegador e sem gastar tokens de IA na coleta:
+
+```bash
+python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20
+```
+
+1. Coleta por HTTP os vídeos em alta com produto no Brasil em `https://soldtrack.io/top/videos` (URL do vídeo, @criador, produto, preço, data, visualizações) e salva o ranking de produtos de `https://soldtrack.io/top` e `https://soldtrack.io/top/em-alta` em `soldtrack_rankings.json`.
+2. Lê o radar editável `config/radar_perfis_ia.json` (perfis de criadores IA/explicadores que já serviram de referência) e puxa os últimos vídeos de cada perfil com `yt-dlp --flat-playlist` (timeout curto por perfil; perfil com erro é ignorado sem travar).
+3. Deduplica contra `deliveries/*/deliverable.json` e contra o histórico `--seen-file /workspace/garimpo-ia/seen.json`. O histórico só é gravado com `--mark-seen` ou depois, com `--mark-seen-only`, para permitir re-teste limpo.
+4. Busca capa e metadados de cada candidato pelo oEmbed público do TikTok (em paralelo). Quando o oEmbed não traz `thumbnail_url`, a capa vem do JSON público da página do vídeo ou da miniatura do yt-dlp. Candidato sem capa é trocado pelo próximo.
+5. Gera **uma única grade** `/workspace/garimpo-ia/grade.jpg` (5 colunas, selo `#NN` grande, barra com @criador, views e produto) e `/workspace/garimpo-ia/candidates.json`. O agente olha **só a `grade.jpg`**, marca quais `#NN` são vídeos de IA / 3D / 2D animados e usa o link do vídeo + produto desses candidatos.
 
 ## 3. Voz
 - Sempre ElevenLabs voz **Will** `CstacWqMhJQlnfLPxRG4`, modelo **eleven_v4** (o mais novo), seguindo as boas práticas do V4: audio tags (`[curious]`, `[excited]`, `[surprised]`, `[short pause]`), pontuação para ritmo, MAIÚSCULA rara para ênfase, **números por extenso em pt-BR**.
@@ -141,7 +165,7 @@ Vídeo (+ Salvar vídeo), capa (+ Salvar capa), legenda + hashtags, nome exato d
 
 ## 7. Estratégia
 - **Copiar o que converte**: pesquisar e adotar o que já funciona (vozes, ganchos, roteiros, formatos, efeitos). Quando houver referência, analise-a (`factory analyze`) e copie o que converteu.
-- **Vídeos originais, sem referência (desde 19/12/2026, pedido do Arthur):** o agente pode e deve criar vídeo por iniciativa própria, mesmo sem vídeo de referência, sempre com a maior qualidade possível. O padrão continua **3D**. Render 3D padrão: **RunPod**. Valem todos os padrões: voz Will `eleven_v4`, SFX v3, capa dedicada, QA (`factory qa` exit 0) e publicação automática no app. Comando: `python factory.py 3d --original --slug <slug>` (2D só se o Arthur pedir 2D). Sem referência, o research parte do produto real no TikTok Shop BR (nome exato, fotos reais, vendas só com fonte).
+- **Vídeos originais, sem referência (desde 19/12/2026, pedido do Arthur):** o agente pode e deve criar vídeo por iniciativa própria, mesmo sem vídeo de referência, sempre com a maior qualidade possível. Desde 25/12/2026 o padrão é **2D** (seção 2.0). Render 3D padrão: **RunPod**. Valem todos os padrões: voz Will `eleven_v4`, SFX v3, capa dedicada, QA (`factory qa` exit 0) e publicação automática no app. Comando padrão: `python factory.py 2d --original --slug <slug>` (3D só se o Arthur pedir 3D). Sem referência, o research parte do produto real no TikTok Shop BR (nome exato, fotos reais, vendas só com fonte).
 - **Vários vídeos do mesmo produto são permitidos e desejáveis**, sempre melhorando (slug `-v2`, `-v3`...). Priorizar tendências com muita gente produzindo e testar variações do produto em alta.
 - Perfil "Faro de Produtos": nada com cachorro, nada genérico.
 - Quando o Arthur dá exemplos, ele quer o princípio geral, não só aqueles casos.
@@ -232,9 +256,9 @@ Os comandos são os mesmos: `factory queue add|list|claim|done|fail`, mais `fact
 - `factory run --next` também usa a fila remota quando o token está definido.
 - O token vai só no cabeçalho `Authorization: Bearer ...`. Nunca imprima, registre ou versione o token.
 
-## 10. Modo 2D opcional (secundário, só com flag) — padrão "2D v2 infográfico" desde 17/12/2026
+## 10. Modo 2D (foco padrão atual desde 25/12/2026) — padrão "2D v2 infográfico" desde 17/12/2026
 
-O padrão continua sendo o 3D (seção 2). O 2D existe como opção secundária, para quando o Arthur pedir explicitamente. **Regras completas do 2D: `docs/FORMATO_2D_PADRAO.md`** (referência @achadinhostikkot, hand grip, 3,6 mi views; primeiro vídeo: `deliveries/hand-grip-2d-v1/`).
+Desde 25/12/2026 (seção 2.0) o **2D é o foco padrão atual de produção**, em qualidade máxima. Antes era opção secundária. **Regras completas do 2D: `docs/FORMATO_2D_PADRAO.md`** (referência @achadinhostikkot, hand grip, 3,6 mi views; primeiro vídeo: `deliveries/hand-grip-2d-v1/`).
 
 - **Como rodar:** comando universal `/2d` (`python factory.py 2d <link>` ou `python factory.py run <link> --format 2d`; ou `factory scenes2d <slug>` e `factory render2d <slug>` num projeto 2D). Sem esse pedido, nada muda: `factory run` e `/3d` são 3D. Textos dos comandos: `docs/commands/2d.md` e `docs/commands/3d.md` (espelhados em `.claude/commands/`).
 - **Visual 2D:** ativos criados e animados, sem poluição visual (nada de card, etiqueta ou imagem pronta jogada por cima da cena). Os ativos criados são de contexto (personagem, anatomia, cenário, gráficos); **o produto nunca é desenhado em código**: aparece só pela foto original real (ver 2.1).
@@ -259,7 +283,8 @@ cp .env.example .env    # ELEVENLABS_API_KEY e RUNPOD_API_KEY; nunca commitar
 ./factory doctor
 ```
 
-- Regras: `AGENTS.md` (Claude lê `CLAUDE.md`, Gemini lê `GEMINI.md`, Cursor lê `.cursor/rules/`).
-- `/3d` = `python factory.py 3d <link>` (Blender, padrão). Vídeo original sem referência: `python factory.py 3d --original --slug <slug>`. `/2d` = `python factory.py 2d <link>` (HyperFrames, só se pedido).
+- Regras: `AGENTS.md`, o único arquivo padrão de regras (qualquer IA lê este arquivo).
+- `/2d` = `python factory.py 2d <link>` (HyperFrames, **padrão atual desde 25/12/2026**). Vídeo original sem referência: `python factory.py 2d --original --slug <slug>`. `/3d` = `python factory.py 3d <link>` (Blender, só se o Arthur pedir 3D, sem os bonecos proibidos da seção 2.2).
+- Garimpo de referências: `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20` (seção 2.3).
 - Render 3D: RunPod com `RUNPOD_API_KEY`; `local-cpu` só fallback. Antigravity continua só na nuvem dele, nunca no RunPod.
 - Guards: `python scripts/run-guards.py`. CI: `.github/workflows/factory-guards.yml`.

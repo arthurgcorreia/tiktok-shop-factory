@@ -10,9 +10,6 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 REQUIRED_FILES = [
     "AGENTS.md",
-    "CLAUDE.md",
-    "GEMINI.md",
-    os.path.join(".cursor", "rules", "00-agents.mdc"),
     os.path.join(".claude", "commands", "3d.md"),
     os.path.join(".claude", "commands", "2d.md"),
     os.path.join("docs", "commands", "3d.md"),
@@ -29,8 +26,6 @@ REQUIRED_FILES = [
 
 INSTRUCTION_GLOBS_ROOTS = [
     "AGENTS.md",
-    "CLAUDE.md",
-    "GEMINI.md",
     "README.md",
     "CONTRIBUTING.md",
     os.path.join(".cursor", "rules"),
@@ -107,6 +102,109 @@ def _iter_instruction_files():
                     yield os.path.relpath(full, REPO)
 
 
+# Desde 25/12/2026: garimpo gratuito de referências obrigatório no repo e banimento permanente de
+# bonecos 3D prontos/stock rigados (Grab3D) e do boneco procedural Python antigo em produções novas.
+BANNED_ASSET_RE = None
+HISTORICAL_ALLOWED = {
+    # entregas/registros anteriores ao banimento, mantidos como histórico
+    "deliveries/handgrip-100-dias-3d-v1/deliverable.json",
+    "deliveries/handgrip-100-dias-3d-v1/timeline.json",
+    "analytics/ganchos.json",
+}
+SCAN_PREFIXES = ("work/", "templates/", "lib/", "library/", "assets/", "deliveries/", "examples/")
+SCAN_EXT = (".py", ".json", ".md", ".html", ".js", ".mjs", ".ts", ".txt", ".glb", ".gltf", ".fbx", ".blend")
+
+
+def _git_changed_files():
+    import subprocess
+    names = set()
+    cmds = [
+        ["git", "diff", "--name-only", "--diff-filter=ACMR", "HEAD"],
+        ["git", "diff", "--name-only", "--diff-filter=ACMR", "--cached"],
+        ["git", "ls-files", "--others", "--exclude-standard"],
+    ]
+    base = os.environ.get("GUARD_BASE_REF")
+    if base:
+        cmds.append(["git", "diff", "--name-only", "--diff-filter=ACMR", base + "...HEAD"])
+    for cmd in cmds:
+        try:
+            out = subprocess.run(cmd, cwd=REPO, capture_output=True, text=True, timeout=30).stdout
+        except Exception:  # noqa: BLE001
+            continue
+        names.update(x.strip() for x in out.splitlines() if x.strip())
+    return names
+
+
+def check_garimpo_and_banned_assets():
+    import json
+    import re
+    errors = []
+    script = os.path.join(REPO, "scripts", "garimpo_videos_ia.py")
+    radar = os.path.join(REPO, "config", "radar_perfis_ia.json")
+    if not os.path.isfile(script):
+        errors.append("scripts/garimpo_videos_ia.py ausente (garimpo gratuito de referências, AGENTS.md 2.3)")
+    else:
+        try:
+            compile(open(script, encoding="utf-8").read(), script, "exec")
+        except SyntaxError as exc:
+            errors.append("scripts/garimpo_videos_ia.py com erro de sintaxe: %s" % exc)
+    if not os.path.isfile(radar):
+        errors.append("config/radar_perfis_ia.json ausente (radar de perfis IA, AGENTS.md 2.3)")
+    else:
+        try:
+            data = json.load(open(radar, encoding="utf-8"))
+            profiles = data.get("profiles") if isinstance(data, dict) else None
+            handles = [(p.get("handle") if isinstance(p, dict) else p) for p in (profiles or [])]
+            handles = [str(h).strip().lstrip("@") for h in handles if h]
+            if not handles:
+                errors.append("config/radar_perfis_ia.json sem perfis")
+            bad = [h for h in handles if not re.fullmatch(r"[A-Za-z0-9._]+", h)]
+            if bad:
+                errors.append("config/radar_perfis_ia.json com handles inválidos: %s" % ", ".join(bad))
+        except ValueError as exc:
+            errors.append("config/radar_perfis_ia.json inválido: %s" % exc)
+
+    banned = re.compile(r"man-rigged|human-muscles-rigged|grab3d", re.IGNORECASE)
+    procedural = re.compile(r"character3d|character_v2\b")
+    candidates = set(_git_changed_files())
+    # work/ é ignorado pelo git, mas é onde as produções novas acontecem.
+    # Só olha arquivos mexidos depois que o banimento entrou em vigor (25/12/2026 15:30 BRT),
+    # para não reprovar projetos antigos que ficaram no disco.
+    import datetime as _dt
+    cutoff = _dt.datetime(2026, 12, 25, 15, 30, tzinfo=_dt.timezone(_dt.timedelta(hours=-3))).timestamp()
+    work = os.path.join(REPO, "work")
+    if os.path.isdir(work):
+        for root, _, files in os.walk(work):
+            for name in files:
+                full = os.path.join(root, name)
+                try:
+                    if os.path.getmtime(full) >= cutoff:
+                        candidates.add(os.path.relpath(full, REPO))
+                except OSError:
+                    pass
+    for rel in sorted(candidates):
+        rel_n = rel.replace(chr(92), "/")
+        if rel_n in HISTORICAL_ALLOWED or not rel_n.startswith(SCAN_PREFIXES):
+            continue
+        if not rel_n.endswith(SCAN_EXT):
+            continue
+        if banned.search(rel_n):
+            errors.append("%s: asset/nome proibido de boneco 3D stock (AGENTS.md 2.2)" % rel_n)
+            continue
+        path = os.path.join(REPO, rel_n)
+        if not os.path.isfile(path) or os.path.getsize(path) > 5_000_000:
+            continue
+        try:
+            body = open(path, encoding="utf-8", errors="ignore").read()
+        except OSError:
+            continue
+        if banned.search(body):
+            errors.append("%s: usa boneco 3D pronto/stock rigado proibido (Grab3D / man-rigged / human-muscles-rigged; AGENTS.md 2.2)" % rel_n)
+        if rel_n.endswith(".py") and "/blender/" in "/" + rel_n and not rel_n.startswith("lib/") and procedural.search(body):
+            errors.append("%s: usa o boneco procedural Python antigo (character3d/character_v2), proibido desde 25/12/2026 (AGENTS.md 2.2)" % rel_n)
+    return errors
+
+
 def check():
     errors = []
     for rel in REQUIRED_FILES:
@@ -121,14 +219,15 @@ def check():
             errors.append("%s sem a regra de 24/12/2026: %s" % (rel, REAL_PRODUCT_RULE))
     if "Eu sei que você..." not in agents and "Eu sei que você" not in agents:
         errors.append("AGENTS.md precisa registrar a proibição da abertura fixa")
-    copies = {
-        "CLAUDE.md": _read("CLAUDE.md") or "",
-        "GEMINI.md": _read("GEMINI.md") or "",
-        os.path.join(".cursor", "rules", "00-agents.mdc"): _read(os.path.join(".cursor", "rules", "00-agents.mdc")) or "",
-    }
-    for rel, body in copies.items():
-        if agents and agents not in body:
-            errors.append("%s não espelha AGENTS.md (rode python scripts/sync_agent_docs.py)" % rel)
+    # Desde 25/12/2026 (15:44 BRT, pedido do Arthur): AGENTS.md é o ÚNICO arquivo padrão de regras.
+    sys.path.insert(0, os.path.join(REPO, "scripts"))
+    from sync_agent_docs import parallel_rule_files  # noqa: E402
+    for rel in parallel_rule_files():
+        errors.append("%s existe: arquivo paralelo de regras proibido; AGENTS.md é o único padrão (apague-o)" % rel)
+    for needle in ("garimpo_videos_ia.py", "radar_perfis_ia.json", "man-rigged.glb", "foco padrão atual de produção é o vídeo 2D"):
+        if needle not in agents:
+            errors.append("AGENTS.md sem trecho obrigatório de 25/12/2026: %s" % needle)
+    errors.extend(check_garimpo_and_banned_assets())
     cmd3_docs = _read(os.path.join("docs", "commands", "3d.md"))
     cmd2_docs = _read(os.path.join("docs", "commands", "2d.md"))
     cmd3_claude = _read(os.path.join(".claude", "commands", "3d.md"))

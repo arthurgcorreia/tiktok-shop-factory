@@ -1,6 +1,8 @@
 # FORMATO 2D PADRÃO — "2D v2 infográfico" (obrigatório no modo 2D desde 17/12/2026)
 
-O 3D (`docs/FORMATO_3D_PADRAO.md`) continua sendo o PADRÃO. Este documento vale só quando o vídeo é feito com `/2d` ou `--format 2d`.
+Desde 25/12/2026 (15:42 BRT, pedido do Arthur) o **2D HyperFrames é o foco padrão atual de produção**, em qualidade máxima. Este documento vale para todo vídeo 2D.
+> **Desde 25/12/2026 (15:42 BRT, pedido do Arthur): o 2D HyperFrames é o foco padrão atual de produção, em qualidade máxima** (cenas ricas e animadas no nível de retenção de `ZSGHyBnoP`, zero poluição visual, produto exclusivamente em foto original real, voz Will `eleven_v4`, SFX v3 denso, capa dedicada, zero duplo sentido). Ver `AGENTS.md` › 2.0. Referências novas vêm do garimpo gratuito `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20` (`AGENTS.md` › 2.3).
+
 
 ## Por que mudou
 Pedido do Arthur em 17/12/2026: os vídeos 2D estavam "muito simples, com imagens nada a ver, nada que retenha a atenção". O 2D tem que ter a mesma **densidade de ELEMENTOS NA TELA** que o 3D.
@@ -62,6 +64,6 @@ Gancho (desde 18/12/2026): siga o padrão do que já deu certo (o vídeo que vir
 
 ## Comandos /2d e /3d
 Desde 19/12/2026 os comandos universais existem:
-- `/3d` → `python factory.py 3d <link>` (padrão Blender)
-- `/2d` → `python factory.py 2d <link>` (só quando o 2D for pedido; equivale a `--format 2d`)
+- `/3d` → `python factory.py 3d <link>` (Blender, só se o Arthur pedir 3D)
+- `/2d` → `python factory.py 2d <link>` (padrão atual desde 25/12/2026; equivale a `--format 2d`)
 Textos: `docs/commands/3d.md`, `docs/commands/2d.md` e `.claude/commands/`. Sem poluição visual: ativos criados e animados.

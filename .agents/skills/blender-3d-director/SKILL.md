@@ -8,6 +8,8 @@ description: >-
   mandatory pre-render frame audits.
 ---
 
+> **Desde 25/12/2026:** o foco padrão atual de produção é o **2D HyperFrames** (`AGENTS.md` › 2.0); use esta skill 3D só quando o Arthur pedir 3D. **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`) nem do boneco procedural Python antigo (`lib/blender/character3d.py`) (`AGENTS.md` › 2.2). Referências: garimpo `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20` (`AGENTS.md` › 2.3).
+
 # Diretor de Cenas 3D v2 ("Cena Rica")
 
 Esta skill garante que todo vídeo 3D do **Faro de Produtos** tenha densidade visual de estúdio — **nunca** "dois bonecos parados num fundo vazio", **nunca** plástico liso sem textura e **nunca** céu morto acima do produto.

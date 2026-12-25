@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25",
+  "description": "Radar de perfis de criadores de vídeos IA / explicadores (3D massinha, 2D animado/infográfico) do TikTok Shop Brasil. Editável: acrescente ou remova perfis em `profiles`. O script scripts/garimpo_videos_ia.py lê os últimos `videosPerProfile` vídeos de cada perfil com yt-dlp (sem navegador) e monta a grade de capas.",
+  "videosPerProfile": 5,
+  "profileTimeoutSeconds": 12,
+  "profiles": [
+    {
+      "handle": "mundoinusitado10",
+      "note": "Referência do handgrip 100 dias (ZStekSAhf), recriada em 3D"
+    },
+    {
+      "handle": "dicasdaloli",
+      "note": "Referência viral do formato 3D massinha (adesivo de espinha) e do barbeador 3em1"
+    },
+    {
+      "handle": "coroarecomenda",
+      "note": "Citado pelo Arthur; #1 dos vídeos em alta no SoldTrack BR em 25/12/2026 (corda de pular)"
+    },
+    {
+      "handle": "achadinhostikkot",
+      "note": "Referência do padrão 2D infográfico (ZSGHyBnoP, hand grip, 3,6 mi views)"
+    },
+    {
+      "handle": "ashleyzinhaxz",
+      "note": "Referência do personagem identificável (hand grip 30 dias) e da calça wide leg 2D"
+    },
+    {
+      "handle": "curiio.lab",
+      "note": "Referência de SFX densos (tutorial 3D raspador de língua, 5,5 mi views)"
+    },
+    {
+      "handle": "felpera_s",
+      "note": "Referência da corda de pular 2D"
+    },
+    {
+      "handle": "gabi.angelless",
+      "note": "Referência da fronha de cetim 3D"
+    },
+    {
+      "handle": "n3rooo1",
+      "note": "Referência da pasta roxa 2D"
+    },
+    {
+      "handle": "leo_parreira",
+      "note": "Referência do desodorante cristal 2D"
+    },
+    {
+      "handle": "joaovitorsimon157",
+      "note": "Referência do kit Dermachem ácido salicílico 3D"
+    },
+    {
+      "handle": "larissa.evelynoficial",
+      "note": "Referência do vídeo de olheiras 3D (ref-7705289827498904852)"
+    },
+    {
+      "handle": "milly._indica",
+      "note": "Referência enviada pelo Arthur (ZSGPDBP4q)"
+    },
+    {
+      "handle": "mindtiktokshopbr",
+      "note": "Referência do sabonete íntimo 2D"
+    },
+    {
+      "handle": "laraahermann",
+      "note": "Referência enviada pelo Arthur (ZSGoJFhjw)"
+    },
+    {
+      "handle": "favxyzb",
+      "note": "Referência do kit Shakan body splash 2D"
+    },
+    {
+      "handle": "bigmarinnho_",
+      "note": "Referência do kit salicílico cravos 2D (ZSGgf3VWe, 1,4 mi views)"
+    },
+    {
+      "handle": "vmsfm_",
+      "note": "Referência da pasta roxa Toyadent 3D (2,8 mi views)"
+    },
+    {
+      "handle": "jncreator0",
+      "note": "Referência da regata de compressão 2D"
+    },
+    {
+      "handle": "vendasfemininas0",
+      "note": "Referência analisada (examples/ref-analyses/ref3, kit salicílico, 2,7 mi views)"
+    },
+    {
+      "handle": "deborasant84",
+      "note": "Referência analisada (examples/ref-analyses/ref4, raspador de língua)"
+    },
+    {
+      "handle": "lizasshp",
+      "note": "Referência analisada (examples/ref-analyses/ref5, animação 2D cartoon)"
+    },
+    {
+      "handle": "05gate",
+      "note": "Referência ZSt1K3nvP (como fazer a barba), pedida para recriação"
+    }
+  ]
+}

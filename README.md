@@ -52,7 +52,8 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 
 ## Como rodar
 ```bash
-./factory 3d <link>                  # comando universal /3d (padrão Blender)
+./factory 2d <link>                  # comando universal /2d (padrão atual desde 25/12/2026)
+./factory 3d <link>                  # comando universal /3d (Blender, só se o Arthur pedir 3D)
 ./factory 3d --original --slug <slug>  # vídeo original 3D, sem referência
 ./factory 2d <link>                  # comando universal /2d (só quando o 2D for pedido)
 ./factory run <link>                 # fluxo completo, retomável (para em contratos do agente com exit 3)

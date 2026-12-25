@@ -1,5 +1,7 @@
 # FORMATO 3D PADRÃO (obrigatório desde 14/12/2026)
 
+> **Desde 25/12/2026 o foco padrão atual é o 2D** (`AGENTS.md` › 2.0); este documento vale quando o Arthur pedir 3D. **Banimento permanente:** proibido usar bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`) e proibido o boneco procedural Python antigo (`lib/blender/character3d.py`, `person`/`character_v2`). Ver `AGENTS.md` › 2.2.
+
 Todo vídeo de TikTok Shop do Arthur segue este formato, sem desvio. Ele substitui o antigo "gancho de dor / antes-depois com fotos do anúncio / amiga contando" como estrutura principal.
 Referência viral: @dicasdaloli, adesivo de espinha (60 s, 3,9 mi views), em `examples/ref-analyses/ref1-ANALISE.md` (o vídeo não vai pro git; baixe com `factory analyze <link>`).
 Primeiro vídeo no padrão: `examples/papa-bolinhas-3d-v2/` (aprovado) e `examples/extratora-wap-3d-v1/` (mais recente).
