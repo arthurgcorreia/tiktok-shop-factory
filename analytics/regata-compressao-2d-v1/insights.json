@@ -1,8 +1,8 @@
 {
   "slug": "regata-compressao-2d-v1",
   "caption": "Eu sei que você odeia chegar na festa prendendo a respiração… 👔 #tiktokshopbrasil #modamasculina #estilomasculino #lookmasculino #postura",
-  "views": 2901,
-  "avgWatch": 4.91,
+  "views": 2996,
+  "avgWatch": 4.93,
   "fullWatch": 0.006999999999999999,
   "publishedAt": "2026-12-18T13:00:00-03:00",
   "postId": "7720655564363140372",
@@ -11,12 +11,12 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 140.67,
+  "ageHours": 164.67,
   "firstScene": "s01: gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
   "hasTimeline": true,
   "duration": 54.15,
   "at1": 0.61,
-  "at2": 0.4,
+  "at2": 0.41,
   "at3": 0.33,
   "dropAt1": 0.39,
   "moments": [
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.4,
-      "drop": 0.6,
+      "atEnd": 0.41,
+      "drop": 0.5900000000000001,
       "sceneId": "s01",
       "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 2.34,
       "end": 4.42,
-      "atStart": 0.37620000000000003,
-      "atEnd": 0.2306,
-      "drop": 0.14560000000000003,
+      "atStart": 0.38280000000000003,
+      "atEnd": 0.2406,
+      "drop": 0.14220000000000002,
       "sceneId": "s02",
       "sceneDesc": "personagem na festa prendendo a respiração, barra de fôlego caindo em vermelho, selo FÔLEGO CAINDO"
     },
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.20999999999999996,
-      "perSecond": 0.20999999999999996,
+      "drop": 0.2,
+      "perSecond": 0.2,
       "fromPct": 0.61,
-      "toPct": 0.4,
+      "toPct": 0.41,
       "sceneId": "s01",
       "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.07,
-      "perSecond": 0.07,
-      "fromPct": 0.4,
+      "drop": 0.07999999999999996,
+      "perSecond": 0.07999999999999996,
+      "fromPct": 0.41,
       "toPct": 0.33,
       "sceneId": "s01",
       "sceneDesc": "gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.34,
       "atStart": 1.0,
-      "atEnd": 0.37620000000000003,
-      "drop": 0.6237999999999999
+      "atEnd": 0.38280000000000003,
+      "drop": 0.6172
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 2.34,
       "end": 4.42,
-      "atStart": 0.37620000000000003,
-      "atEnd": 0.2306,
-      "drop": 0.14560000000000003
+      "atStart": 0.38280000000000003,
+      "atEnd": 0.2406,
+      "drop": 0.14220000000000002
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "hook",
       "start": 4.42,
       "end": 6.5,
-      "atStart": 0.2306,
+      "atStart": 0.2406,
       "atEnd": 0.135,
-      "drop": 0.09559999999999999
+      "drop": 0.1056
     },
     {
       "id": "s04",

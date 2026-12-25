@@ -1,0 +1,298 @@
+{
+  "slug": "travesseiro-cervical-borboleta-3d-v1",
+  "caption": "Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 #tiktokshopbrasil #sono #dormir #postura #travesseiro",
+  "views": 390,
+  "avgWatch": 2.56,
+  "fullWatch": 0.009000000000000001,
+  "publishedAt": "2026-12-24T19:02:00-03:00",
+  "postId": "7722994437206347028",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722994437206347028",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 14.63,
+  "firstScene": "s01: Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
+  "hasTimeline": true,
+  "duration": 55.13,
+  "at1": 0.4,
+  "at2": 0.21,
+  "at3": 0.15,
+  "dropAt1": 0.6,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.21,
+      "drop": 0.79,
+      "sceneId": "s01",
+      "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 8.66,
+      "end": 12.12,
+      "atStart": 0.0417,
+      "atEnd": 0.02776,
+      "drop": 0.013940000000000001,
+      "sceneId": "s04",
+      "sceneDesc": "Bruno (character_v2 adulto barbudo) acordando no quarto (env_bedroom) segurando o pescoço com cara de dor, despertador 07h00 e gauge de dor em 92%"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 43.49757,
+      "end": 46.49757,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": "s16",
+      "sceneDesc": "Reveal do produto REAL recortado (travesseiro_borboleta_cut.png) no hero_product_stage com arco luminoso ciano, pedestal chanfrado duplo, props ergonômicos orbitando e ZERO topo vazio"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 49.14,
+      "end": 52.06,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": "s18",
+      "sceneDesc": "Hero product stage final com foto real recortada do Travesseiro Cervical Borboleta bem centralizada acima da área do carrinho e seta animada no canto inferior esquerdo"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.6,
+      "perSecond": 0.6,
+      "fromPct": 1.0,
+      "toPct": 0.4,
+      "sceneId": "s01",
+      "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.19000000000000003,
+      "perSecond": 0.19000000000000003,
+      "fromPct": 0.4,
+      "toPct": 0.21,
+      "sceneId": "s01",
+      "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.06,
+      "perSecond": 0.06,
+      "fromPct": 0.21,
+      "toPct": 0.15,
+      "sceneId": "s01",
+      "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.76,
+      "atStart": 1.0,
+      "atEnd": 0.1644,
+      "drop": 0.8356
+    },
+    {
+      "id": "s02",
+      "desc": "Close expressivo na cabeça virando travada no travesseiro comum com faíscas de dor vermelha e badge de alerta",
+      "kind": "hook",
+      "start": 2.76,
+      "end": 5.54,
+      "atStart": 0.1644,
+      "atEnd": 0.07919999999999999,
+      "drop": 0.0852
+    },
+    {
+      "id": "s03",
+      "desc": "Câmera afasta revelando o travesseiro comum amassado na cama no quarto (env_bedroom) com alívio cômico do duplo sentido",
+      "kind": "hook",
+      "start": 5.54,
+      "end": 8.66,
+      "atStart": 0.07919999999999999,
+      "atEnd": 0.0417,
+      "drop": 0.03749999999999999
+    },
+    {
+      "id": "s04",
+      "desc": "Bruno (character_v2 adulto barbudo) acordando no quarto (env_bedroom) segurando o pescoço com cara de dor, despertador 07h00 e gauge de dor em 92%",
+      "kind": "character",
+      "start": 8.66,
+      "end": 12.12,
+      "atStart": 0.0417,
+      "atEnd": 0.02776,
+      "drop": 0.013940000000000001
+    },
+    {
+      "id": "s05",
+      "desc": "Corte transversal anatômico 3D da cabeça/pescoço no travesseiro comum afundando no meio com vértebras curvando",
+      "kind": "problem",
+      "start": 12.12,
+      "end": 14.64,
+      "atStart": 0.02776,
+      "atEnd": 0.022719999999999997,
+      "drop": 0.005040000000000003
+    },
+    {
+      "id": "s06",
+      "desc": "Zoom macro nas 7 vértebras cervicais em corte transversal com nervo vermelho pulsando comprimido e lupa 3D destacando a pinçagem",
+      "kind": "problem",
+      "start": 14.64,
+      "end": 18.72,
+      "atStart": 0.022719999999999997,
+      "atEnd": 0.01790769230769231,
+      "drop": 0.004812307692307689
+    },
+    {
+      "id": "s07",
+      "desc": "Entrada 3D do Travesseiro Cervical Borboleta no estúdio ergonômico com brilho ciano destacando o formato anatômico em 4 zonas",
+      "kind": "mechanism",
+      "start": 18.72,
+      "end": 21.24,
+      "atStart": 0.01790769230769231,
+      "atEnd": 0.01596923076923077,
+      "drop": 0.0019384615384615382
+    },
+    {
+      "id": "s08",
+      "desc": "Close na cavidade central abraçando a cabeça e na curva elevada segurando a nuca em corte 3D",
+      "kind": "mechanism",
+      "start": 21.24,
+      "end": 24.64,
+      "atStart": 0.01596923076923077,
+      "atEnd": 0.013353846153846154,
+      "drop": 0.0026153846153846166
+    },
+    {
+      "id": "s09",
+      "desc": "Vista 3D das asas laterais ergonômicas apoiando o braço e o ombro de quem dorme de lado com guias ciano",
+      "kind": "mechanism",
+      "start": 24.64,
+      "end": 26.5,
+      "atStart": 0.013353846153846154,
+      "atEnd": 0.011923076923076923,
+      "drop": 0.0014307692307692303
+    },
+    {
+      "id": "s10",
+      "desc": "Corte transversal da espuma viscoelástica de retorno lento cedendo suavemente enquanto as 7 vértebras se alinham em linha reta verde-turquesa com partículas e barra de alinhamento a 100%",
+      "kind": "satisfying",
+      "start": 26.5,
+      "end": 31.2,
+      "atStart": 0.011923076923076923,
+      "atEnd": 0.01,
+      "drop": 0.0019230769230769232
+    },
+    {
+      "id": "s11",
+      "desc": "Mito do travesseiro fofinho gigante afundando rápido com gauge de suporte caindo",
+      "kind": "myth",
+      "start": 31.2,
+      "end": 32.52,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "Badge X vermelho derrubando o mito do fofinho com ondas de ronco e obstrução das vias aéreas no pescoço dobrado",
+      "kind": "myth",
+      "start": 32.52,
+      "end": 36.6,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Jeito errado: dois travesseiros empilhados dobrando o pescoço em ângulo agudo sob flash vermelho, badge_x_3d e gauge de tensão no máximo",
+      "kind": "wrong",
+      "start": 36.6,
+      "end": 39.64,
+      "atStart": 0.01,
+      "atEnd": 0.009999999999999998,
+      "drop": 1.734723475976807e-18
+    },
+    {
+      "id": "s14",
+      "desc": "Dica de uso em vista lateral/split 3D mostrando as duas alturas do travesseiro borboleta (lado baixo e lado alto) com badge_check_3d",
+      "kind": "tip",
+      "start": 39.64,
+      "end": 41.68,
+      "atStart": 0.009999999999999998,
+      "atEnd": 0.010000000000000002,
+      "drop": -3.469446951953614e-18
+    },
+    {
+      "id": "s15",
+      "desc": "Vista superior/3D ergonômica comparando dormir de costas (cavidade central) e dormir de lado (asa lateral + altura maior) com barra de conforto",
+      "kind": "howto",
+      "start": 41.68,
+      "end": 43.5,
+      "atStart": 0.010000000000000002,
+      "atEnd": 0.01,
+      "drop": 1.734723475976807e-18
+    },
+    {
+      "id": "s16",
+      "desc": "Reveal do produto REAL recortado (travesseiro_borboleta_cut.png) no hero_product_stage com arco luminoso ciano, pedestal chanfrado duplo, props ergonômicos orbitando e ZERO topo vazio",
+      "kind": "product",
+      "start": 43.5,
+      "end": 47.02,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s17",
+      "desc": "Bruno adulto resolvido no quarto iluminado pela manhã (env_bedroom), sorrindo, alongando leve com energia no topo e partículas douradas",
+      "kind": "character",
+      "start": 47.02,
+      "end": 49.14,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s18",
+      "desc": "Hero product stage final com foto real recortada do Travesseiro Cervical Borboleta bem centralizada acima da área do carrinho e seta animada no canto inferior esquerdo",
+      "kind": "cta",
+      "start": 49.14,
+      "end": 52.06,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s19",
+      "desc": "Fechamento interativo com pergunta nos comentários, travesseiro borboleta em destaque + badge de comentário e pílula TRAVESSEIRO CERVICAL AQUI",
+      "kind": "cta",
+      "start": 52.06,
+      "end": 55.13,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    }
+  ]
+}

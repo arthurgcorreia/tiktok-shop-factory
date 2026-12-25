@@ -1,8 +1,8 @@
 {
   "slug": "pasta-roxa-2d-v1",
   "caption": "Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 #tiktokshopbrasil #dentesbrancos #higienebucal #clareamentodental #sorriso",
-  "views": 325,
-  "avgWatch": 5.38,
+  "views": 327,
+  "avgWatch": 5.35,
   "fullWatch": 0.011000000000000001,
   "publishedAt": "2026-12-22T10:30:00-03:00",
   "postId": "7722013566265560341",
@@ -10,8 +10,8 @@
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 47.17,
+  "early": false,
+  "ageHours": 71.17,
   "firstScene": "s01: Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores",
   "hasTimeline": true,
   "duration": 55.05,
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.42,
       "atStart": 1.0,
-      "atEnd": 0.2832,
-      "drop": 0.7168
+      "atEnd": 0.279,
+      "drop": 0.721
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "wrong",
       "start": 3.42,
       "end": 6.47,
-      "atStart": 0.2832,
+      "atStart": 0.279,
       "atEnd": 0.15590000000000004,
-      "drop": 0.12729999999999997
+      "drop": 0.12309999999999999
     },
     {
       "id": "s03",

@@ -5,9 +5,9 @@
 - Post: `7722013566265560341`
 - Legenda que foi ao ar: Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 #tiktokshopbrasil #dentesbrancos #higienebucal #clareamentodental #sorriso
 - Publicado em: 2026-12-22T10:30:00-03:00
-- Views: 325 · tempo médio: 5,4 s · viram até o fim: 1,1%
+- Views: 327 · tempo médio: 5,3 s · viram até o fim: 1,1%
 - No segundo 1 ainda estão 56% (saíram 44%). No segundo 2: 39%. No segundo 3: 30%.
-- Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
+- Snapshot: `48h`
 - Primeira cena: s01: Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores
 
 ### Momentos-chave
@@ -27,8 +27,8 @@
 
 | Cena | Intervalo | Queda |
 |---|---|---|
-| `s01` Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores | 0 s–3,4 s | 71,7% |
-| `s02` Zoom em Beto mostrando o sorriso amarelo mesmo escovando todo dia + ?! | 3,4 s–6,5 s | 12,7% |
+| `s01` Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores | 0 s–3,4 s | 72,1% |
+| `s02` Zoom em Beto mostrando o sorriso amarelo mesmo escovando todo dia + ?! | 3,4 s–6,5 s | 12,3% |
 | `s03` Sala de aula (2 + 2 = 4, ABC): Beto ri e colegas olham espantados pros dentes amarelos | 6,5 s–11,2 s | 6% |
 | `s04` Colega de moletom vermelho aponta rindo com banana com casca na lousa | 11,2 s–13,5 s | 0,8% |
 | `s05` Turma inteira rindo (HAHA no quadro) enquanto Beto abaixa a cabeça triste | 13,5 s–16,1 s | 0,9% |

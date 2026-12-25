@@ -5,40 +5,40 @@
 - Post: `7722106864103591189`
 - Legenda que foi ao ar: Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele 👀 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino
 - Publicado em: 2026-12-22T09:38:00-03:00
-- Views: 227 · tempo médio: 5,4 s · viram até o fim: 1,3%
-- No segundo 1 ainda estão 61% (saíram 39%). No segundo 2: 34%. No segundo 3: 24%.
+- Views: 236 · tempo médio: 5,4 s · viram até o fim: 1,6%
+- No segundo 1 ainda estão 60% (saíram 40%). No segundo 2: 35%. No segundo 3: 25%.
 - Snapshot: `48h`
 - Primeira cena: s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
 
 ### Momentos-chave
 
-- **gancho (0–2 s)** (0 s–2 s): 100% → 34%, queda 66% — `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
+- **gancho (0–2 s)** (0 s–2 s): 100% → 35%, queda 65% — `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
 - **entrada do personagem** (7,3 s–10 s): 12,4% → 8%, queda 4,4% — `s03` Personagem passando spray de manhã com relógio meio-dia e medidor de odor
 - **revelação do produto** (44,4 s–47,4 s): 1,4% → 1,3%, queda 0,1% — `s20` Produto real recortado (par completo) + régua vertical 60 G
-- **CTA / final** (10 s–12,6 s): 8% → 6,2%, queda 1,8% — `s04` Personagem repetindo o erro diário com camiseta manchada e spray
+- **CTA / final** (10 s–12,6 s): 8% → 6,4%, queda 1,7% — `s04` Personagem repetindo o erro diário com camiseta manchada e spray
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−39%): 100% → 61%. Cena `s01` — Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor.
-- **1 s → 2 s** (−27%): 61% → 34%. Cena `s01` — Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor.
-- **2 s → 3 s** (−10%): 34% → 24%. Cena `s01` — Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor.
+- **0 s → 1 s** (−40%): 100% → 60%. Cena `s01` — Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor.
+- **1 s → 2 s** (−25%): 60% → 35%. Cena `s01` — Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor.
+- **2 s → 3 s** (−10%): 35% → 25%. Cena `s01` — Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor.
 
 ### Queda por cena
 
 | Cena | Intervalo | Queda |
 |---|---|---|
-| `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor | 0 s–4,1 s | 79,6% |
-| `s02` Split comparativo informativo: não é falta de banho — spray comum vs pedra mineral | 4,1 s–7,3 s | 8% |
+| `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor | 0 s–4,1 s | 78,7% |
+| `s02` Split comparativo informativo: não é falta de banho — spray comum vs pedra mineral | 4,1 s–7,3 s | 8,8% |
 | `s03` Personagem passando spray de manhã com relógio meio-dia e medidor de odor | 7,3 s–10 s | 4,4% |
-| `s04` Personagem repetindo o erro diário com camiseta manchada e spray | 10 s–12,6 s | 1,8% |
-| `s05` Mito derrubado: corte full-bleed da pele mostrando suor limpo saindo das glândulas | 12,6 s–15 s | 0,6% |
+| `s04` Personagem repetindo o erro diário com camiseta manchada e spray | 10 s–12,6 s | 1,7% |
+| `s05` Mito derrubado: corte full-bleed da pele mostrando suor limpo saindo das glândulas | 12,6 s–15 s | 1,4% |
 | `s06` Corte full-bleed da pele: 99% água + sais, suor praticamente inodoro | 15 s–17 s | 0,3% |
-| `s07` Corte full-bleed da pele: bactérias quebrando o suor e gerando gases de odor | 17 s–19,8 s | 0,5% |
-| `s08` Jeito errado: spray perfumado jogado por cima das bactérias vivas | 19,8 s–21,5 s | 0,4% |
-| `s09` Jeito errado: mistura de perfume, suor e resíduo amarelo que mancha a camiseta | 21,5 s–23,6 s | 0,5% |
-| `s10` Personagem apresentando a pedra de cristal mineral com props minerais | 23,6 s–26,3 s | 0,4% |
-| `s11` Detalhe do alúmen de potássio mineral sem fragrância | 26,3 s–28,3 s | 0,3% |
-| `s12` Corte full-bleed da pele: camada mineral invisível freando bactérias | 28,3 s–31 s | 1,2% |
+| `s07` Corte full-bleed da pele: bactérias quebrando o suor e gerando gases de odor | 17 s–19,8 s | 0,3% |
+| `s08` Jeito errado: spray perfumado jogado por cima das bactérias vivas | 19,8 s–21,5 s | 0,2% |
+| `s09` Jeito errado: mistura de perfume, suor e resíduo amarelo que mancha a camiseta | 21,5 s–23,6 s | 0,3% |
+| `s10` Personagem apresentando a pedra de cristal mineral com props minerais | 23,6 s–26,3 s | 0,7% |
+| `s11` Detalhe do alúmen de potássio mineral sem fragrância | 26,3 s–28,3 s | 0,6% |
+| `s12` Corte full-bleed da pele: camada mineral invisível freando bactérias | 28,3 s–31 s | 0,6% |
 | `s13` Corte full-bleed da pele: poros livres respirando normalmente | 31 s–32,5 s | 0,1% |
 | `s14` Modo de uso em 3 passos: molha, passa, protege | 32,5 s–34,8 s | 0,1% |
 | `s15` Modo de uso na axila limpa logo após o banho | 34,8 s–36,9 s | 0,1% |

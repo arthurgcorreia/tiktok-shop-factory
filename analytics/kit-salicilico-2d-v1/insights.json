@@ -1,24 +1,24 @@
 {
   "slug": "kit-salicilico-2d-v1",
   "caption": "Eu sei que você odeia ver o nariz cheio de cravo no espelho… 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #limpezadepele",
-  "views": 1161,
-  "avgWatch": 3.64,
-  "fullWatch": 0.004,
+  "views": 1322,
+  "avgWatch": 3.59,
+  "fullWatch": 0.005,
   "publishedAt": "2026-12-17T21:56:00-03:00",
   "postId": "7720441533526232341",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7720441533526232341",
   "matchConfidence": 1.0,
   "matchSource": "caption",
-  "slot": "48h",
+  "slot": "7d",
   "early": false,
-  "ageHours": 155.74,
+  "ageHours": 179.73,
   "firstScene": "s01: gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos",
   "hasTimeline": true,
   "duration": 57.59,
-  "at1": 0.59,
-  "at2": 0.28,
-  "at3": 0.2,
-  "dropAt1": 0.41000000000000003,
+  "at1": 0.6,
+  "at2": 0.29,
+  "at3": 0.21,
+  "dropAt1": 0.4,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.28,
-      "drop": 0.72,
+      "atEnd": 0.29,
+      "drop": 0.71,
       "sceneId": "s01",
       "sceneDesc": "gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos"
     },
@@ -37,8 +37,8 @@
       "start": 0.0,
       "end": 2.42,
       "atStart": 1.0,
-      "atEnd": 0.24640000000000004,
-      "drop": 0.7535999999999999,
+      "atEnd": 0.2564,
+      "drop": 0.7436,
       "sceneId": "s01",
       "sceneDesc": "gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 42.962140000000005,
       "end": 45.962140000000005,
-      "atStart": 0.011698216666666662,
-      "atEnd": 0.00862551428571428,
-      "drop": 0.0030727023809523826,
+      "atStart": 0.010741328571428569,
+      "atEnd": 0.007547324999999994,
+      "drop": 0.0031940035714285754,
       "sceneId": "s17",
       "sceneDesc": "reveal do kit real Dermachem (kit4.png) com régua 1->4 passos (~75%)"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 51.94,
       "end": 57.59,
-      "atStart": 8.571428571428897e-05,
+      "atStart": 7.500000000000284e-05,
       "atEnd": 0.0,
-      "drop": 8.571428571428897e-05,
+      "drop": 7.500000000000284e-05,
       "sceneId": "s20",
       "sceneDesc": "cta-pedestal: kit4.png no pedestal, botão KIT SALICÍLICO AQUI, seta ao carrinho laranja e pergunta"
     }
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.41000000000000003,
-      "perSecond": 0.41000000000000003,
+      "drop": 0.4,
+      "perSecond": 0.4,
       "fromPct": 1.0,
-      "toPct": 0.59,
+      "toPct": 0.6,
       "sceneId": "s01",
       "sceneDesc": "gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos",
       "moment": "hook",
@@ -97,10 +97,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.30999999999999994,
-      "perSecond": 0.30999999999999994,
-      "fromPct": 0.59,
-      "toPct": 0.28,
+      "drop": 0.31,
+      "perSecond": 0.31,
+      "fromPct": 0.6,
+      "toPct": 0.29,
       "sceneId": "s01",
       "sceneDesc": "gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos",
       "moment": "hook",
@@ -130,10 +130,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.08000000000000002,
-      "perSecond": 0.08000000000000002,
-      "fromPct": 0.28,
-      "toPct": 0.2,
+      "drop": 0.07999999999999999,
+      "perSecond": 0.07999999999999999,
+      "fromPct": 0.29,
+      "toPct": 0.21,
       "sceneId": "s01",
       "sceneDesc": "gancho emocional no primeiro frame: personagem 2D de corpo inteiro preocupado ao lado do close no espelho do nariz cheio de pontinhos pretos",
       "moment": "character",
@@ -169,8 +169,8 @@
       "start": 0.0,
       "end": 2.42,
       "atStart": 1.0,
-      "atEnd": 0.24640000000000004,
-      "drop": 0.7535999999999999
+      "atEnd": 0.2564,
+      "drop": 0.7436
     },
     {
       "id": "s02",
@@ -178,9 +178,9 @@
       "kind": "hook",
       "start": 2.42,
       "end": 4.5,
-      "atStart": 0.24640000000000004,
+      "atStart": 0.2564,
       "atEnd": 0.135,
-      "drop": 0.11140000000000003
+      "drop": 0.12140000000000001
     },
     {
       "id": "s03",
@@ -219,8 +219,8 @@
       "start": 11.14,
       "end": 13.38,
       "atStart": 0.0543,
-      "atEnd": 0.047700000000000006,
-      "drop": 0.006599999999999995
+      "atEnd": 0.047240000000000004,
+      "drop": 0.007059999999999997
     },
     {
       "id": "s07",
@@ -228,9 +228,9 @@
       "kind": "mechanism",
       "start": 13.38,
       "end": 16.18,
-      "atStart": 0.047700000000000006,
-      "atEnd": 0.04303333333333334,
-      "drop": 0.004666666666666666
+      "atStart": 0.047240000000000004,
+      "atEnd": 0.041639999999999996,
+      "drop": 0.005600000000000008
     },
     {
       "id": "s08",
@@ -238,9 +238,9 @@
       "kind": "myth",
       "start": 16.18,
       "end": 18.82,
-      "atStart": 0.04303333333333334,
-      "atEnd": 0.03863333333333333,
-      "drop": 0.004400000000000008
+      "atStart": 0.041639999999999996,
+      "atEnd": 0.03696666666666666,
+      "drop": 0.004673333333333335
     },
     {
       "id": "s09",
@@ -248,9 +248,9 @@
       "kind": "myth",
       "start": 18.82,
       "end": 22.1,
-      "atStart": 0.03863333333333333,
-      "atEnd": 0.033166666666666664,
-      "drop": 0.005466666666666668
+      "atStart": 0.03696666666666666,
+      "atEnd": 0.0315,
+      "drop": 0.005466666666666661
     },
     {
       "id": "s10",
@@ -258,9 +258,9 @@
       "kind": "wrong",
       "start": 22.1,
       "end": 24.42,
-      "atStart": 0.033166666666666664,
-      "atEnd": 0.02953333333333333,
-      "drop": 0.003633333333333332
+      "atStart": 0.0315,
+      "atEnd": 0.02797142857142857,
+      "drop": 0.0035285714285714295
     },
     {
       "id": "s11",
@@ -268,9 +268,9 @@
       "kind": "mechanism",
       "start": 24.42,
       "end": 29.14,
-      "atStart": 0.02953333333333333,
-      "atEnd": 0.024288888888888888,
-      "drop": 0.005244444444444444
+      "atStart": 0.02797142857142857,
+      "atEnd": 0.021228571428571427,
+      "drop": 0.006742857142857144
     },
     {
       "id": "s12",
@@ -278,9 +278,9 @@
       "kind": "satisfying",
       "start": 29.14,
       "end": 31.94,
-      "atStart": 0.024288888888888888,
-      "atEnd": 0.021177777777777778,
-      "drop": 0.0031111111111111096
+      "atStart": 0.021228571428571427,
+      "atEnd": 0.01861428571428571,
+      "drop": 0.002614285714285715
     },
     {
       "id": "s13",
@@ -288,9 +288,9 @@
       "kind": "mechanism",
       "start": 31.94,
       "end": 35.22,
-      "atStart": 0.021177777777777778,
-      "atEnd": 0.01815,
-      "drop": 0.0030277777777777785
+      "atStart": 0.01861428571428571,
+      "atEnd": 0.016271428571428572,
+      "drop": 0.0023428571428571396
     },
     {
       "id": "s14",
@@ -298,9 +298,9 @@
       "kind": "satisfying",
       "start": 35.22,
       "end": 37.22,
-      "atStart": 0.01815,
-      "atEnd": 0.016483333333333332,
-      "drop": 0.001666666666666667
+      "atStart": 0.016271428571428572,
+      "atEnd": 0.014842857142857144,
+      "drop": 0.0014285714285714284
     },
     {
       "id": "s15",
@@ -308,9 +308,9 @@
       "kind": "tip",
       "start": 37.22,
       "end": 40.58,
-      "atStart": 0.016483333333333332,
-      "atEnd": 0.013683333333333336,
-      "drop": 0.002799999999999997
+      "atStart": 0.014842857142857144,
+      "atEnd": 0.012442857142857144,
+      "drop": 0.0023999999999999994
     },
     {
       "id": "s16",
@@ -318,9 +318,9 @@
       "kind": "wrong",
       "start": 40.58,
       "end": 42.9,
-      "atStart": 0.013683333333333336,
-      "atEnd": 0.011750000000000002,
-      "drop": 0.0019333333333333338
+      "atStart": 0.012442857142857144,
+      "atEnd": 0.010785714285714287,
+      "drop": 0.001657142857142857
     },
     {
       "id": "s17",
@@ -328,9 +328,9 @@
       "kind": "product",
       "start": 42.9,
       "end": 45.22,
-      "atStart": 0.011750000000000002,
-      "atEnd": 0.009685714285714287,
-      "drop": 0.0020642857142857147
+      "atStart": 0.010785714285714287,
+      "atEnd": 0.008475000000000002,
+      "drop": 0.0023107142857142857
     },
     {
       "id": "s18",
@@ -338,9 +338,9 @@
       "kind": "howto",
       "start": 45.22,
       "end": 48.1,
-      "atStart": 0.009685714285714287,
-      "atEnd": 0.005571428571428569,
-      "drop": 0.004114285714285718
+      "atStart": 0.008475000000000002,
+      "atEnd": 0.004874999999999998,
+      "drop": 0.0036000000000000034
     },
     {
       "id": "s19",
@@ -348,9 +348,9 @@
       "kind": "howto",
       "start": 48.1,
       "end": 51.94,
-      "atStart": 0.005571428571428569,
-      "atEnd": 8.571428571428897e-05,
-      "drop": 0.00548571428571428
+      "atStart": 0.004874999999999998,
+      "atEnd": 7.500000000000284e-05,
+      "drop": 0.004799999999999995
     },
     {
       "id": "s20",
@@ -358,9 +358,9 @@
       "kind": "cta",
       "start": 51.94,
       "end": 57.59,
-      "atStart": 8.571428571428897e-05,
+      "atStart": 7.500000000000284e-05,
       "atEnd": 0.0,
-      "drop": 8.571428571428897e-05
+      "drop": 7.500000000000284e-05
     }
   ]
 }

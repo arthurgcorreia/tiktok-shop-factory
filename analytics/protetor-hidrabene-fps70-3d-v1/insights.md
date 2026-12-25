@@ -5,33 +5,33 @@
 - Post: `7722463656579075349`
 - Legenda que foi ao ar: Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor #tiktokshopbrasil #protetorsolar #skincare #cuidadoscomapele #autocuidado
 - Publicado em: 2026-12-23T08:43:00-03:00
-- Views: 49 · tempo médio: 4 s · viram até o fim: 0,0%
-- No segundo 1 ainda estão 64% (saíram 36%). No segundo 2: 50%. No segundo 3: 41%.
-- Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
+- Views: 53 · tempo médio: 4 s · viram até o fim: 0,0%
+- No segundo 1 ainda estão 63% (saíram 37%). No segundo 2: 48%. No segundo 3: 40%.
+- Snapshot: `48h`
 - Primeira cena: s01: Macro 3D bochecha com creme branco espesso escorrendo no calor
 
 ### Momentos-chave
 
-- **gancho (0–2 s)** (0 s–2 s): 100% → 50%, queda 50% — `s01` Macro 3D bochecha com creme branco espesso escorrendo no calor
-- **entrada do personagem** (5,2 s–7,4 s): 23,5% → 14,2%, queda 9,3% — `s03` Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica
+- **gancho (0–2 s)** (0 s–2 s): 100% → 48%, queda 52% — `s01` Macro 3D bochecha com creme branco espesso escorrendo no calor
+- **entrada do personagem** (5,2 s–7,4 s): 23,5% → 15,2%, queda 8,3% — `s03` Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica
 - **revelação do produto** (45,1 s–48,1 s): 0% → 0%, queda 0% — `s18` hero_product_stage com recorte real hidrabene_cut.png (3 terços preenchidos, base inteira, rótulo limpo)
 - **CTA / final** (50,7 s–53,4 s): 0% → 0%, queda 0% — `s20` Mariana feliz e confiante ao lado do produto real no pódio + espaço limpo para seta e pílula do carrinho
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−36%): 100% → 64%. Cena `s01` — Macro 3D bochecha com creme branco espesso escorrendo no calor.
-- **1 s → 2 s** (−14%): 64% → 50%. Cena `s01` — Macro 3D bochecha com creme branco espesso escorrendo no calor.
-- **3 s → 4 s** (−10%): 41% → 31%. Cena `s01` — Macro 3D bochecha com creme branco espesso escorrendo no calor.
+- **0 s → 1 s** (−37%): 100% → 63%. Cena `s01` — Macro 3D bochecha com creme branco espesso escorrendo no calor.
+- **1 s → 2 s** (−15%): 63% → 48%. Cena `s01` — Macro 3D bochecha com creme branco espesso escorrendo no calor.
+- **3 s → 4 s** (−9%): 40% → 31%. Cena `s01` — Macro 3D bochecha com creme branco espesso escorrendo no calor.
 
 ### Queda por cena
 
 | Cena | Intervalo | Queda |
 |---|---|---|
-| `s01` Macro 3D bochecha com creme branco espesso escorrendo no calor | 0 s–3,5 s | 63,8% |
-| `s02` Close sol intenso + gotas derretendo e escorrendo com humor | 3,5 s–5,2 s | 12,7% |
-| `s03` Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica | 5,2 s–7,4 s | 9,3% |
-| `s04` env_bathroom: Mariana frustrada no espelho com rosto oleoso brilhando e gotinhas de suor | 7,4 s–10,7 s | 6,6% |
-| `s05` Mariana perto da janela em dia nublado com raios UVA roxos/laranjas atravessando nuvem até o rosto | 10,7 s–14,1 s | 4,7% |
+| `s01` Macro 3D bochecha com creme branco espesso escorrendo no calor | 0 s–3,5 s | 64,3% |
+| `s02` Close sol intenso + gotas derretendo e escorrendo com humor | 3,5 s–5,2 s | 12,2% |
+| `s03` Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica | 5,2 s–7,4 s | 8,3% |
+| `s04` env_bathroom: Mariana frustrada no espelho com rosto oleoso brilhando e gotinhas de suor | 7,4 s–10,7 s | 6,9% |
+| `s05` Mariana perto da janela em dia nublado com raios UVA roxos/laranjas atravessando nuvem até o rosto | 10,7 s–14,1 s | 5,3% |
 | `s06` cutaway_slab_3d camadas da pele (epiderme, derme, hipoderme) + magnifier_ring_3d abrindo visão interna | 14,1 s–16 s | 0,2% |
 | `s07` Raios UVA descendo na derme e quebrando fibras douradas de colágeno | 16 s–18 s | 0,2% |
 | `s08` Células disparando grânulos escuros de melanina formando mancha na superfície + gauge_3d no vermelho | 18 s–21,4 s | 0,3% |

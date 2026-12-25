@@ -1,8 +1,8 @@
 {
   "slug": "protetor-hidrabene-fps70-3d-v1",
   "caption": "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor #tiktokshopbrasil #protetorsolar #skincare #cuidadoscomapele #autocuidado",
-  "views": 49,
-  "avgWatch": 4.0,
+  "views": 53,
+  "avgWatch": 3.98,
   "fullWatch": 0.0,
   "publishedAt": "2026-12-23T08:43:00-03:00",
   "postId": "7722463656579075349",
@@ -10,15 +10,15 @@
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 24.96,
+  "early": false,
+  "ageHours": 48.95,
   "firstScene": "s01: Macro 3D bochecha com creme branco espesso escorrendo no calor",
   "hasTimeline": true,
   "duration": 56.95,
-  "at1": 0.64,
-  "at2": 0.5,
-  "at3": 0.41,
-  "dropAt1": 0.36,
+  "at1": 0.63,
+  "at2": 0.48,
+  "at3": 0.4,
+  "dropAt1": 0.37,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.5,
-      "drop": 0.5,
+      "atEnd": 0.48,
+      "drop": 0.52,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor"
     },
@@ -37,8 +37,8 @@
       "start": 5.16,
       "end": 7.4,
       "atStart": 0.23519999999999996,
-      "atEnd": 0.142,
-      "drop": 0.09319999999999998,
+      "atEnd": 0.15199999999999997,
+      "drop": 0.0832,
       "sceneId": "s03",
       "sceneDesc": "Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica"
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.36,
-      "perSecond": 0.36,
+      "drop": 0.37,
+      "perSecond": 0.37,
       "fromPct": 1.0,
-      "toPct": 0.64,
+      "toPct": 0.63,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.14,
-      "perSecond": 0.14,
-      "fromPct": 0.64,
-      "toPct": 0.5,
+      "drop": 0.15000000000000002,
+      "perSecond": 0.15000000000000002,
+      "fromPct": 0.63,
+      "toPct": 0.48,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 3.0,
       "toS": 4.0,
-      "drop": 0.09999999999999998,
-      "perSecond": 0.09999999999999998,
-      "fromPct": 0.41,
+      "drop": 0.09000000000000002,
+      "perSecond": 0.09000000000000002,
+      "fromPct": 0.4,
       "toPct": 0.31,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.48,
       "atStart": 1.0,
-      "atEnd": 0.362,
-      "drop": 0.638
+      "atEnd": 0.3568,
+      "drop": 0.6432
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 3.48,
       "end": 5.16,
-      "atStart": 0.362,
+      "atStart": 0.3568,
       "atEnd": 0.23519999999999996,
-      "drop": 0.12680000000000002
+      "drop": 0.12160000000000004
     },
     {
       "id": "s03",
@@ -131,8 +131,8 @@
       "start": 5.16,
       "end": 7.4,
       "atStart": 0.23519999999999996,
-      "atEnd": 0.142,
-      "drop": 0.09319999999999998
+      "atEnd": 0.15199999999999997,
+      "drop": 0.0832
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "character",
       "start": 7.4,
       "end": 10.7,
-      "atStart": 0.142,
-      "atEnd": 0.07600000000000001,
-      "drop": 0.06599999999999998
+      "atStart": 0.15199999999999997,
+      "atEnd": 0.08250000000000003,
+      "drop": 0.06949999999999994
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem",
       "start": 10.7,
       "end": 14.06,
-      "atStart": 0.07600000000000001,
+      "atStart": 0.08250000000000003,
       "atEnd": 0.029036363636363634,
-      "drop": 0.046963636363636374
+      "drop": 0.053463636363636394
     },
     {
       "id": "s06",

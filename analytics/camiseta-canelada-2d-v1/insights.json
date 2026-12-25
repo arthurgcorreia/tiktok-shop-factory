@@ -1,9 +1,9 @@
 {
   "slug": "camiseta-canelada-2d-v1",
   "caption": "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta? 👀 #tiktokshopbrasil #modamasculina #estilomasculino #camiseta #estilo",
-  "views": 683,
-  "avgWatch": 6.31,
-  "fullWatch": 0.009000000000000001,
+  "views": 739,
+  "avgWatch": 6.32,
+  "fullWatch": 0.008,
   "publishedAt": "2026-12-20T06:14:00-03:00",
   "postId": "7721312199565643029",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721312199565643029",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 99.44,
+  "ageHours": 123.43,
   "firstScene": "s01: gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
   "hasTimeline": true,
   "duration": 54.97,
@@ -141,8 +141,8 @@
       "start": 9.56,
       "end": 13.62,
       "atStart": 0.1288,
-      "atEnd": 0.09190000000000001,
-      "drop": 0.03689999999999999
+      "atEnd": 0.09380000000000001,
+      "drop": 0.03499999999999999
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "myth",
       "start": 13.62,
       "end": 16.44,
-      "atStart": 0.09190000000000001,
-      "atEnd": 0.0778,
-      "drop": 0.014100000000000015
+      "atStart": 0.09380000000000001,
+      "atEnd": 0.08186666666666666,
+      "drop": 0.011933333333333351
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "myth",
       "start": 16.44,
       "end": 19.62,
-      "atStart": 0.0778,
+      "atStart": 0.08186666666666666,
       "atEnd": 0.06189999999999999,
-      "drop": 0.015900000000000004
+      "drop": 0.019966666666666667
     },
     {
       "id": "s07",
@@ -181,8 +181,8 @@
       "start": 23.04,
       "end": 25.24,
       "atStart": 0.049800000000000004,
-      "atEnd": 0.03952,
-      "drop": 0.010280000000000004
+      "atEnd": 0.039400000000000004,
+      "drop": 0.0104
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "mechanism",
       "start": 25.24,
       "end": 28.18,
-      "atStart": 0.03952,
-      "atEnd": 0.03364,
-      "drop": 0.005879999999999996
+      "atStart": 0.039400000000000004,
+      "atEnd": 0.032049999999999995,
+      "drop": 0.007350000000000009
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 28.18,
       "end": 30.38,
-      "atStart": 0.03364,
-      "atEnd": 0.029050000000000003,
-      "drop": 0.00459
+      "atStart": 0.032049999999999995,
+      "atEnd": 0.027240000000000004,
+      "drop": 0.004809999999999991
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "mechanism",
       "start": 30.38,
       "end": 32.64,
-      "atStart": 0.029050000000000003,
-      "atEnd": 0.023399999999999997,
-      "drop": 0.005650000000000006
+      "atStart": 0.027240000000000004,
+      "atEnd": 0.022719999999999997,
+      "drop": 0.004520000000000007
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "mechanism",
       "start": 32.64,
       "end": 35.52,
-      "atStart": 0.023399999999999997,
+      "atStart": 0.022719999999999997,
       "atEnd": 0.01746666666666666,
-      "drop": 0.005933333333333336
+      "drop": 0.0052533333333333355
     },
     {
       "id": "s13",

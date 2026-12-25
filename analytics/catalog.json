@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:40:21+00:00",
+  "generatedAt": "2026-12-25T12:40:00+00:00",
   "linked": [
     {
       "slug": "camiseta-canelada-2d-v1",
@@ -22,8 +22,8 @@
     {
       "slug": "corda-pular-3d-v1",
       "tiktokPostId": "7719439834787564820",
-      "matchConfidence": 0.2316,
-      "matchSource": "slugGuess"
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
     },
     {
       "slug": "creatina-darklab-3d-v1",
@@ -40,8 +40,8 @@
     {
       "slug": "ent_escova_v3",
       "tiktokPostId": "7718910407133449493",
-      "matchConfidence": 0.2782,
-      "matchSource": "slugGuess"
+      "matchConfidence": 0.8282,
+      "matchSource": "caption"
     },
     {
       "slug": "escova-ions-3d-v1",
@@ -70,8 +70,8 @@
     {
       "slug": "hand-grip-3d-v1",
       "tiktokPostId": "7719445271502998805",
-      "matchConfidence": 0.266,
-      "matchSource": "slugGuess"
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
     },
     {
       "slug": "hand-grip-3d-v2",
@@ -88,8 +88,8 @@
     {
       "slug": "kit-morango-natal-3d-v1",
       "tiktokPostId": "7719293707870178581",
-      "matchConfidence": 0.2156,
-      "matchSource": "slugGuess"
+      "matchConfidence": 0.87,
+      "matchSource": "caption"
     },
     {
       "slug": "kit-salicilico-2d-v1",
@@ -106,8 +106,8 @@
     {
       "slug": "kit-salicilico-3d-v1",
       "tiktokPostId": "7719437788504116501",
-      "matchConfidence": 0.3035,
-      "matchSource": "slugGuess"
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
     },
     {
       "slug": "kit-salicilico-3d-v2",
@@ -172,8 +172,8 @@
     {
       "slug": "raspador-lingua-3d-v1",
       "tiktokPostId": "7719440599883009300",
-      "matchConfidence": 0.3227,
-      "matchSource": "slugGuess"
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
     },
     {
       "slug": "ref-7705289827498904852-3d-v1",
@@ -196,8 +196,14 @@
     {
       "slug": "skincare-vitc-3d-v1",
       "tiktokPostId": "7719637993958542612",
-      "matchConfidence": 0.3119,
-      "matchSource": "slugGuess"
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "travesseiro-cervical-borboleta-3d-v1",
+      "tiktokPostId": "7722994437206347028",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
     }
   ],
   "pending": [
@@ -222,17 +228,32 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "ent_papa_bolinhas_v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "escova-eletrica-6modos-3d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
       "slug": "irrigador-bucal-3d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "projetor-hy320-3d-v2",
+      "slug": "kit-barba-navalhete-classico-3d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "travesseiro-cervical-borboleta-3d-v1",
+      "slug": "pasta-roxa-toyadent-3d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "projetor-hy320-3d-v2",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     }

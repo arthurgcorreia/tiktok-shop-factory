@@ -1,0 +1,90 @@
+{
+  "slot": "7d",
+  "available": true,
+  "early": false,
+  "ageHours": 179.73,
+  "fetchedAt": "2026-12-25T12:40:00+00:00",
+  "source": "studio-curves-2026-12-25-import.json",
+  "publishedAt": "2026-12-17T21:56:00-03:00",
+  "videoViews": 1322,
+  "averageTimeWatched": 3.59,
+  "fullVideoWatchedRate": 0.005,
+  "durationS": 57.0,
+  "impressionSources": [],
+  "engagementLikes": [],
+  "retention": [
+    {
+      "second": 0.0,
+      "percentage": 1.0
+    },
+    {
+      "second": 1.0,
+      "percentage": 0.6
+    },
+    {
+      "second": 2.0,
+      "percentage": 0.29
+    },
+    {
+      "second": 3.0,
+      "percentage": 0.21
+    },
+    {
+      "second": 4.0,
+      "percentage": 0.15
+    },
+    {
+      "second": 5.0,
+      "percentage": 0.12
+    },
+    {
+      "second": 6.0,
+      "percentage": 0.1
+    },
+    {
+      "second": 7.0,
+      "percentage": 0.09
+    },
+    {
+      "second": 8.0,
+      "percentage": 0.08
+    },
+    {
+      "second": 9.0,
+      "percentage": 0.07
+    },
+    {
+      "second": 10.0,
+      "percentage": 0.06
+    },
+    {
+      "second": 12.0,
+      "percentage": 0.05
+    },
+    {
+      "second": 17.0,
+      "percentage": 0.04
+    },
+    {
+      "second": 23.0,
+      "percentage": 0.03
+    },
+    {
+      "second": 30.0,
+      "percentage": 0.02
+    },
+    {
+      "second": 44.0,
+      "percentage": 0.01
+    },
+    {
+      "second": 52.0,
+      "percentage": 0.0
+    },
+    {
+      "second": 57.0,
+      "percentage": 0.0
+    }
+  ],
+  "reason": "vídeo com 7 dias ou mais: a curva atual foi gravada como snapshot de 7 dias."
+}

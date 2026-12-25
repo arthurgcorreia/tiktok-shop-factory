@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-24T12:40:21+00:00",
-  "videosWithCurve": 33,
+  "generatedAt": "2026-12-25T12:40:00+00:00",
+  "videosWithCurve": 34,
   "rules": [
     "Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.",
-    "Aos 2 s, 25 de 33 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.",
-    "Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 57% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".",
+    "Aos 2 s, 27 de 34 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.",
+    "Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".",
     "Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..",
     "O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". ",
     "Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".",
     "Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..",
     "Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.",
     "Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.",
-    "Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 57% aos 2 s; `corda-pular-2d-v1` cai para 20%.",
+    "Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.",
     "O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.",
     "Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.",
     "Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
@@ -20,8 +20,8 @@
     {
       "id": "hook",
       "label": "gancho (0–2 s)",
-      "videos": 33,
-      "avgDrop": 0.3918181818181818,
+      "videos": 34,
+      "avgDrop": 0.3976470588235294,
       "needles": [
         "gancho",
         "primeiro frame",
@@ -32,7 +32,7 @@
       "id": "character",
       "label": "entrada do personagem",
       "videos": 5,
-      "avgDrop": 0.11600000000000002,
+      "avgDrop": 0.11599999999999999,
       "needles": [
         "personagem",
         "boneco"
@@ -44,8 +44,11 @@
     "calca-wideleg-2d-v1",
     "desodorante-cristal-2d-v1",
     "desodorante-cristal-2d-v2",
+    "ent_papa_bolinhas_v1",
+    "escova-eletrica-6modos-3d-v1",
     "irrigador-bucal-3d-v1",
-    "projetor-hy320-3d-v2",
-    "travesseiro-cervical-borboleta-3d-v1"
+    "kit-barba-navalhete-classico-3d-v1",
+    "pasta-roxa-toyadent-3d-v1",
+    "projetor-hy320-3d-v2"
   ]
 }
