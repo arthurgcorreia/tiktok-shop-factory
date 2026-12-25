@@ -12,7 +12,7 @@ Antes de disparar o render completo, confira CADA frame de teste com esta lista:
 | Iluminação | Tudo plano e lavado | `lighting_preset` com contraste quente/frio e rim light recortando a silhueta |
 | Reveal do produto | Foto pequena perdida no espaço | `hero_product_stage` com foto real nítida, ≥ 45% da altura, arco luminoso + props temáticos |
 | Capa (`s_cover`) | Frame cru com texto em cima | Composição própria, alto contraste, rosto livre e título na área segura superior |
-| Cuidado legal/regras | Zero imagem IA; duplo sentido em menor; produto recriado/modelado em código ou com parte interna inexistente | 100% procedural no contexto + produto só pela foto original real recortada; personagens de alusão claramente adultos |
+| Cuidado legal/regras | Zero imagem IA; produto recriado/modelado em código ou com parte interna inexistente | 100% procedural no contexto + produto só pela foto original real recortada |
 
 ## Armadilhas comuns no Blender 4.5 Cycles CPU (6 amostras)
 - Vidro com IOR/Transmission real gera ruído em 6 amostras → use `glass_mat` (Transparent + Principled via `LayerWeight`).

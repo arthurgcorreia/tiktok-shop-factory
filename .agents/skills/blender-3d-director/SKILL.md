@@ -32,7 +32,7 @@ Cada shot precisa ter simultaneamente:
 
 - **Proibido "2 bonecos num fundo vazio":** personagens sempre atuam dentro de um ambiente `env_*` coerente com a cena.
 - **Proibido > 35% de céu/fundo morto no reveal do produto:** use `hero_product_stage(...)` (arco luminoso + pedestal chanfrado duplo + partículas + props 3D do produto orbitando).
-- **Personagem `character_v2` obrigatório:** pernas completas, tênis com sola branca, juntas contínuas em ombros/cotovelos/punhos, mãos com polegar e dedos, pálpebras piscando (`animate_blink`), respiração (`animate_breathe`) e expressões (`set_expression`). Alusão de duplo sentido **somente** em personagem claramente adulto (`beard=True`, roupas/acessórios adultos).
+- **Personagem `character_v2` obrigatório:** pernas completas, tênis com sola branca, juntas contínuas em ombros/cotovelos/punhos, mãos com polegar e dedos, pálpebras piscando (`animate_blink`), respiração (`animate_breathe`) e expressões (`set_expression`).
 - **Cortes transversais multi-peça:** mínimo de 4 subcomponentes + 1 infográfico 3D (`gauge_3d`, `progress_bar_3d` ou `magnifier_ring_3d`) + ação contínua (fluxo, pistão, partículas) — da anatomia, do efeito ou do fenômeno, nunca do produto nem de peças internas inventadas dele.
 - **Materiais procedurais táteis (`clay3d` v2):** use `clay_textured`, `tile_mat`, `wood_mat`, `metal_mat`, `glass_mat` e `emissive_mat`. Combine com `lighting_preset(...)` adequado ao clima (`bathroom_clean`, `cozy_indoor`, `dramatic_macro`, `hero_product`, `studio_bright`).
 - **Ritmo e câmera:** movimento real a 30 fps (`camera`, `cam_dolly_arc`, `cam_micro_shake`, `float_bob`, `bounce_in`). Zero shot parado! Registre todo movimento/aparição com `EV`/`EVF`.

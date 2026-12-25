@@ -73,7 +73,7 @@ def script_template(research, analysis):
         "createdAt": __import__("datetime").date.today().isoformat(),
         "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4). "
                        "Gancho: siga o padrão do que já deu certo (o vídeo que viralizou, corda-pular-3d-v1, é informativo e de curiosidade e abre com 'Como funciona uma corda de pular com rolamento?') e a referência deste vídeo. Quanto menos parecer anúncio, melhor. Sem frase fixa nem abertura obrigatória. "
-                       "Desde 19/12/2026: gancho inicial muito forte e engraçado, com duplo sentido indireto e leve safadeza que combine com o produto; varie o termo (analytics/GANCHOS.md); sem nudez nem conteúdo explícito; personagem de alusão só se adulto. Se a referência tiver duplo sentido, preserve-o. "
+                       "Consulte analytics/GANCHOS.md para não repetir ganchos já usados. "
                        "Multi-voz (22/12/2026): se houver mais de 1 personagem falando, preencha voiceSegments com o narrador Will + vozes secundárias curadas de 'factory voices' (ver tsf/voices.py). "
                        "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",

@@ -104,5 +104,4 @@ class HookRegistry(unittest.TestCase):
         self.assertIn("corda-pular-3d-v1", slugs)
         self.assertIn("papa-bolinhas-3d-v2", slugs)
         md = open(os.path.join(REPO, "analytics", "GANCHOS.md"), encoding="utf-8").read()
-        self.assertIn("gló, gló, gló", md)
         self.assertIn("corda-pular-3d-v1", md)

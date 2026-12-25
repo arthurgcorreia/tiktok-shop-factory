@@ -76,7 +76,6 @@ REQUIRED_IN_AGENTS = [
     "core.hooksPath .githooks",
     "Sem poluição visual",
     "720x1280",
-    "duplo sentido",
     "analytics/GANCHOS.md",
     "--original",
     "Elenco multi-voz",

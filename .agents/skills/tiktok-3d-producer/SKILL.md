@@ -24,7 +24,7 @@ Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./r
 
 ## 3. Roteiro viral multi-voz e hashtags
 1. Alvo: 45–60 s (~135–160 palavras), ~18–22 shots (troca visual a cada 2–3 s), produto real em 65–85% (alvo ~74%).
-2. Gancho 0–2 s inédito, engraçado, duplo sentido indireto adulto casado com o produto (sem frase fixa, sem repetir `analytics/GANCHOS.md`, sem `"Eu sei que você..."`, sem nudez/explícito).
+2. Gancho 0–2 s inédito, engraçado, no padrão do que já deu certo e casado com o produto (sem frase fixa, sem repetir `analytics/GANCHOS.md`, sem `"Eu sei que você..."`).
 3. Elenco multi-voz: se houver > 1 personagem falando, preencha `voiceSegments` (narrador Will `CstacWqMhJQlnfLPxRG4` + vozes curadas de `factory voices`; nunca vozes rejeitadas). Texto falado concatenado = `voiceText`.
 4. Confira volume real de cada hashtag (1 `#tiktokshopbrasil` + até 4 tags ≥ 50k posts, nunca < 15k, sem `#fyp/#viral/#foryou`):
    `python tools/check-hashtags.py --from work/<slug>/contracts/script.json --write`
@@ -46,6 +46,6 @@ Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./r
 ## 6. Entrega (5 passos obrigatórios)
 1. `factory deliver <slug>`.
 2. Copie `work/<slug>/app/{video-web.mp4,cover.jpg,card.json}` + `deliverable.json` (e `timeline.json`/`scene-plan.json`) para `deliveries/<slug>/` (`video-web.mp4` ≤ 8 MB, `cover.jpg` ≤ 300 KB; nunca copie `video.mp4`).
-3. Registre o gancho e termos de duplo sentido em `analytics/GANCHOS.md` e `analytics/ganchos.json`.
+3. Registre o gancho em `analytics/GANCHOS.md` e `analytics/ganchos.json`.
 4. Rode `tools/validate-delivery.py`, `scripts/run-guards.py` e os testes (`unittest`).
 5. Commit + push na branch, merge na `main` + push (`.github/workflows/publish-app.yml` publica no app automaticamente), `factory queue done <id> --slug <slug>` e reporte hash do commit + caminho `deliveries/<slug>/`.

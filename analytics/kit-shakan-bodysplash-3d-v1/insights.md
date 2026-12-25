@@ -8,7 +8,7 @@
 - Views: 3003 · tempo médio: 8 s · viram até o fim: 1,1%
 - No segundo 1 ainda estão 66% (saíram 34%). No segundo 2: 48%. No segundo 3: 41%.
 - Snapshot: `48h`
-- Primeira cena: Gancho imediato de duplo sentido adulto nos primeiros 2 s com Bruno adulto esfregando os pulsos e cronômetro de 5 minutos: 'Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!'
+- Primeira cena: Gancho imediato nos primeiros 2 s com Bruno adulto esfregando os pulsos e cronômetro de 5 minutos: 'Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!'
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
 
 ### Momentos-chave

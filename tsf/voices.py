@@ -23,7 +23,7 @@ SECONDARY_CAST = {
         "gender": "male",
         "age": "young",
         "style": "engraçado, sarcástico, casual (356M chars/ano, 283k adições)",
-        "whenToUse": "Amigo ou colega tirando sarro, provocação, piada de duplo sentido ou comentário ácido (ex.: menino que zoa o Beto na escola).",
+        "whenToUse": "Amigo ou colega tirando sarro, provocação, piada ou comentário ácido (ex.: menino que zoa o Beto na escola).",
     },
     "jovem_masculino": {
         "role": "jovem_masculino",

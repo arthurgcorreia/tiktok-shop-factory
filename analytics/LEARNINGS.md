@@ -17,7 +17,6 @@ Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 57% aos 2 
 O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.
 Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando "Como funciona uma corda de pular com rolamento?". Quanto menos parecer anúncio, melhor.
 Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.
-Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito.
 
 ## Momentos fracos que se repetem
 

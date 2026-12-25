@@ -1,4 +1,4 @@
-# Playbook de Ganchos Virais & Duplo Sentido Indireto
+# Playbook de Ganchos Virais
 
 Princípios extraídos de `analytics/BASELINE.md`, `analytics/LEARNINGS.md` e `analytics/GANCHOS.md`.
 
@@ -10,8 +10,8 @@ Princípios extraídos de `analytics/BASELINE.md`, `analytics/LEARNINGS.md` e `a
   - `papa-bolinhas-3d-v2` (72% em 1 s): close estranho tátil de um objeto comum.
 
 ## Regras para o gancho novo
-1. **Sempre consulte `analytics/GANCHOS.md` antes de escrever** para nunca repetir abertura, piada ou termo de duplo sentido.
-2. **Duplo sentido indireto e engraçado:** combine a alusão leve com o funcionamento real do produto (ex.: pressão, fresta apertada, jato forte, encaixe, absorção). Qualquer adulto entende a graça na hora, mas **sem nudez**, **sem conteúdo explícito** e **nunca** envolvendo personagem infantil.
+1. **Sempre consulte `analytics/GANCHOS.md` antes de escrever** para nunca repetir abertura ou piada já usada.
+2. **Curiosidade concreta e humor:** ligue o gancho ao problema real que o produto resolve, com uma cena visual já em movimento no primeiro frame.
 3. **Zero frase fixa:** proibido repetir `"Eu sei que você..."` ou reciclar `"Tô falando do X, calma!"` como muleta.
 4. **Regra do segundo 2:** não corte cedo demais nem jogue título genérico; mantenha a tensão visual entre o frame 1 e o segundo 2 (ex.: tentativa falhando → ação impactante!).
 5. **Diálogo multi-voz curto e natural:** inserir 1 fala curta de um segundo personagem (ex.: namorada/colega `jovem_feminina` ou `colega_zoeiro`) aumenta muito o realismo e o humor, sem inflar o tempo do vídeo.

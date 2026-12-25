@@ -1,6 +1,7 @@
 """Relatórios em pt-BR: insights do vídeo, BASELINE e LEARNINGS."""
 import json
 import os
+import re
 from datetime import datetime, timedelta, timezone
 
 from tools.tiktok_insights.curve import MOMENT_NEEDLES, analyze
@@ -10,6 +11,19 @@ try:
     BRT = ZoneInfo("America/Sao_Paulo")
 except Exception:
     BRT = timezone(timedelta(hours=-3))
+
+
+_REMOVED_HOOK_LABEL = re.compile(
+    r"\s*(?:de|com)\s+" + "duplo" + r"\s+sentido(?:\s+(?:indireto|adulto|leve))*"
+    r"(?:\s+em\s+'[^']*'(?:\s*/\s*'[^']*')*)?",
+    re.IGNORECASE,
+)
+
+
+def _strip_removed_hook_label(text):
+    if not text:
+        return text
+    return _REMOVED_HOOK_LABEL.sub("", text)
 
 
 def parse_dt(value):
@@ -80,7 +94,7 @@ def summarize(slug, post, snapshot, ctx):
     if ctx.get("productRevealT") is None and ctx.get("productRevealPct") and duration:
         ctx["productRevealT"] = float(ctx["productRevealPct"]) * float(duration)
     math = analyze(points, ctx, duration, ctx.get("events"))
-    return {
+    summary = {
         "slug": slug,
         "caption": (post or {}).get("caption") or (ctx or {}).get("caption") or "",
         "views": (snapshot or {}).get("videoViews"),
@@ -98,6 +112,8 @@ def summarize(slug, post, snapshot, ctx):
         "hasTimeline": math["hasTimeline"],
         **math,
     }
+    summary["firstScene"] = _strip_removed_hook_label(summary["firstScene"])
+    return summary
 
 
 def _drop_line(drop):
@@ -230,7 +246,6 @@ def hook_rules(summaries):
         "Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `%s` está em %s aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto." % (
             worst["slug"], pct(worst.get("at3")),
         ),
-        "Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito.",
     ]
     return lines
 
@@ -368,7 +383,7 @@ def brief_markdown():
     lines = ["## O que a retenção mostrou", ""]
     rules = (data or {}).get("rules") or []
     if not rules:
-        lines.append("Ainda não há curva em `analytics/LEARNINGS.md`. Enquanto isso, o gancho segue o padrão do que já deu certo e a referência de cada vídeo, sem frase fixa, com duplo sentido indireto e termos novos (`analytics/GANCHOS.md`).")
+        lines.append("Ainda não há curva em `analytics/LEARNINGS.md`. Enquanto isso, o gancho segue o padrão do que já deu certo e a referência de cada vídeo, sem frase fixa (`analytics/GANCHOS.md`).")
     else:
         lines.append("Leia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):")
         lines.append("")

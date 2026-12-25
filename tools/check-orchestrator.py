@@ -148,8 +148,8 @@ def check_hook_policy(repo=None):
     agents = open(path, encoding="utf-8").read().replace("**", "") if os.path.isfile(path) else ""
     if "padrão do que já deu certo" not in agents or "corda-pular-3d-v1" not in agents:
         errors.append("AGENTS.md precisa da orientação do gancho: seguir o padrão do que já deu certo (corda-pular-3d-v1)")
-    if "duplo sentido" not in agents or "analytics/GANCHOS.md" not in agents:
-        errors.append("AGENTS.md precisa do gancho com duplo sentido indireto e do registro analytics/GANCHOS.md (19/12/2026)")
+    if "analytics/GANCHOS.md" not in agents:
+        errors.append("AGENTS.md precisa citar o registro de ganchos analytics/GANCHOS.md")
     if "Eu sei que você" not in agents:
         errors.append("AGENTS.md precisa manter a proibição da abertura fixa 'Eu sei que você...'")
     if "Gancho de ferida emocional (obrigatório" in agents:

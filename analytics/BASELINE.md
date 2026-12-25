@@ -19,7 +19,6 @@ Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 57% aos 2 
 O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.
 Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando "Como funciona uma corda de pular com rolamento?". Quanto menos parecer anúncio, melhor.
 Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.
-Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inicial é a parte mais pensada: muito forte, engraçado, com duplo sentido indireto e leve safadeza que combine com o produto. Varie os termos e consulte `analytics/GANCHOS.md`. Sem frase fixa, sem nudez e sem conteúdo explícito.
 
 ## Por vídeo (ordenado por quem ainda assiste em 1 s)
 
@@ -73,10 +72,10 @@ Observação 6 — desde 19/12/2026 (23:16 BRT, pedido do Arthur) o gancho inici
 - `ent_escova_v3`: −38% entre 1 s e 2 s. sem timeline
 - `extratora-wap-3d-v1`: −33% entre 0 s e 1 s. `s01` gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'
 - `kit-salicilico-3d-v2`: −34% entre 0 s e 1 s. Gancho sem 'como funciona' (regra da main cbea4ac): macro estranho do nariz com dedos gigantes espremendo, só sai a pontinha e o cravo volta MAIOR; fala 'Você espreme o cravo... e ele volta MAIOR' e título 'e ele volta MAIOR' entram no meio da cena (1,44 s). Corte transversal do poro (sebo + células mortas, oxidação, espremer empurra o resto pro fundo, inflama, bactérias, espinha; ácido salicílico dissolve de dentro pra fora). Produto real em 41,03 s (75,2%).
-- `kit-shakan-bodysplash-3d-v1`: −34% entre 0 s e 1 s. Gancho imediato de duplo sentido adulto nos primeiros 2 s com Bruno adulto esfregando os pulsos e cronômetro de 5 minutos: 'Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!'
+- `kit-shakan-bodysplash-3d-v1`: −34% entre 0 s e 1 s. Gancho imediato nos primeiros 2 s com Bruno adulto esfregando os pulsos e cronômetro de 5 minutos: 'Você esfrega com força achando que vai durar mais... e na hora H não aguenta nem cinco minutos! Tô falando do seu perfume, calma!'
 - `protetor-hidrabene-fps70-3d-v1`: −36% entre 0 s e 1 s. `s01` Macro 3D bochecha com creme branco espesso escorrendo no calor
 - `ref-7705289827498904852-3d-v1`: −36% entre 0 s e 1 s. `s01` gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida
-- `sabonete-intimo-2d-v1`: −36% entre 0 s e 1 s. Abre no sofá da sala com o casal adulto Isa e Lucas e o gancho de duplo sentido fiel à referência ZSGg5YsVN ('A Isa foi pagar um gló, gló, gló pro namorado... e só de sentir o fedor saindo da calça dele, quase desmaiou!').
+- `sabonete-intimo-2d-v1`: −36% entre 0 s e 1 s. Abre no sofá da sala com o casal adulto Isa e Lucas e o gancho fiel à referência ZSGg5YsVN ('A Isa foi pagar um gló, gló, gló pro namorado... e só de sentir o fedor saindo da calça dele, quase desmaiou!').
 - `desodorante-cristal-2d-v3`: −39% entre 0 s e 1 s. `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
 - `regata-compressao-2d-v1`: −39% entre 0 s e 1 s. `s01` gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)
 - `kit-dermachem-acido-salicilico-3d-v1`: −41% entre 0 s e 1 s. sem timeline
