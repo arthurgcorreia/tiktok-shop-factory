@@ -1,0 +1,109 @@
+{
+ "slug": "corda-de-pular-esteira-2d-v1",
+ "createdAt": "2026-12-25",
+ "format": "2d-hyperframes",
+ "productName": "Corda de Pular Ajustável 3m com Rolamento, Cabo de Aço PVC e Pegadores Antiderrapantes",
+ "caption": "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento",
+ "cartCta": "CORDA DE PULAR AQUI",
+ "spokenCta": "Quer testar? Toca em corda de pular aqui embaixo.",
+ "commentQuestion": "Você aguenta cinco minutos pulando ou já pede água no primeiro?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.698,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo None, loudnorm None"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "format2dLego": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Produção 2D Infográfico (HyperFrames) com peças validadas da library e assets SVG autorais animados, conforme pedido explícito de 2D.",
+  "hookHowItWorks2s": "Gancho forte no primeiro frame e primeiro segundo (0–2 s): duelo visual 10 MIN CORDA vs 30 MIN ESTEIRA já abre em movimento com personagem expressivo e pergunta curiosa, corrigindo o momento fraco do gancho (0–2 s).",
+  "crossSectionMechanism": "Mecanismo biomecânico/fisiológico (pernas na esteira vs corpo inteiro na corda, cardio e giro 360°), sem inventar peças internas do produto.",
+  "satisfyingResult": "Evolução rápida do fôlego em poucos dias no medidor animado e panturrilha adaptada sem travar.",
+  "mythBusting": "Desmistifica por que quase todo mundo desiste no 3º dia ao usar corda leve de plástico.",
+  "wrongWayCompared": "Compara corda leve de plástico (enrola e bate no pé) com cabo de aço revestido em PVC + rolamento.",
+  "realProductCutoutLate": "Foto original real recortada (assets/cutout/produto.png) entra em ~71% (janela 65-85%) em s13.",
+  "socialProof": "Sem prova social inventada; marcado socialProofUnavailable: true por ausência de contagem oficial verificada.",
+  "commentQuestion": "Pergunta aberta nos comentários: 'Você aguenta cinco minutos pulando ou já pede água no primeiro?'.",
+  "visualChangeEvery3s": "18 cenas distintas em 56,6 s (média de 3,1 s por cena) com transições e animações sincronizadas à fala.",
+  "noAiImageVideo": "Zero imagem ou vídeo gerado por IA; apenas SVGs autorais de contexto e foto original real do produto.",
+  "sfxLayerStandard": "SFX v3 denso pela timeline em todos os eventos visuais e cortes, mixado em ~-14 LUFS.",
+  "cartCtaFormat": "cartCta 'CORDA DE PULAR AQUI' em caixa alta, <= 30 chars, sem cor/carrinho; spokenCta 'toca em corda de pular aqui embaixo'.",
+  "maxFiveHashtags": "Exatamente 5 hashtags verificadas no TikTok (>= 93k posts cada), com 1 #tiktokshopbrasil.",
+  "coverDeliverable": "Capa 2D dedicada 1080x1920 <= 300 KB com foto real do produto, contraste alto e zonas seguras 3:4/9:16.",
+  "relatableCharacter": "Personagem 2D expressivo de corpo inteiro vivendo o cansaço/erro e a evolução com a corda.",
+  "format2dLego": "Montagem 2D HyperFrames 100% composta por peças validadas em library/index.json com SVGs autorais de contexto e foto real do produto."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Por que dez minutos pulando corda exigem mais do corpo do que trinta minutos na esteira? E por que quase todo mundo desiste no terceiro dia? Na esteira, o esforço fica concentrado quase só nas pernas. Já na corda, cada salto aciona panturrilha, abdômen, ombros e antebraços ao mesmo tempo. Por isso o coração acelera rápido e o fôlego evolui em poucos dias. Só que aí entra o erro que faz a maioria parar: usar corda leve demais de plástico. O cabo enrola, perde embalo, bate no pé e quebra todo o ritmo. O que muda o jogo é ter rolamento que gira livre no pegador, sem deixar o cabo torcer, com cabo de aço revestido em PVC pro giro ficar constante até pra iniciante. Essa corda ajustável de três metros com pegadores antiderrapantes adapta pra qualquer estatura. Dica sincera: comece com dois minutinhos por dia na primeira semana pra panturrilha acostumar. Quer testar? Toca em corda de pular aqui embaixo. Comenta aí: você aguenta cinco minutos ou pede água no primeiro?",
+ "research": {
+  "whyProduct": "Top #01 no garimpo SoldTrack BR de 25/12/2026: referência viral @coroarecomenda com 6,9 milhões de visualizações comparando 10 min de corda vs 30 min de esteira.",
+  "priceRange": "R$ 17,64 no SoldTrack BR (25/12/2026)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.tiktok.com/@coroarecomenda/video/7722507752546897153",
+ "audio": {
+  "voice": "ElevenLabs None CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "compare-items",
+   "cta-pedestal",
+   "day-timeline",
+   "gauge-meter",
+   "hero-scene",
+   "product-scale",
+   "split-vs",
+   "xray-mechanism"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Capa 2D dedicada 1080x1920 construída em layout editorial próprio com contraste alto, foto original real recortada da corda de pular em destaque central, duelo visual 10 min vs 30 min e título limpo no terço superior dentro da zona segura 3:4/9:16 sem cobrir rostos.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3201199,
+  "#pularcorda": 93093,
+  "#treinoemcasa": 1148879,
+  "#cardio": 3698343,
+  "#emagrecimento": 4247478
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 27 de 34 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

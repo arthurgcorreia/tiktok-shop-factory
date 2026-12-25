@@ -476,6 +476,18 @@
       ],
       "source": "deliveries/handgrip-100-dias-3d-v1/deliverable.json",
       "notes": "Recriação 3D da referência ZStekSAhf com personagem rigado novo Grab3D (CC0) e anatomia muscular Grab3D. Gancho de curiosidade sobre 100 dias de handgrip; estudo The Lancet liga força de pegada à saúde. Produto só em foto original real recortada, a partir de ~72,7%."
+    },
+    {
+      "slug": "corda-de-pular-esteira-2d-v1",
+      "format": "2d",
+      "spokenHook": "Por que dez minutos pulando corda exigem mais do corpo do que trinta minutos na esteira? E por que quase todo mundo desiste no terceiro dia?",
+      "captionHook": "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia?",
+      "source": "deliveries/corda-de-pular-esteira-2d-v1/deliverable.json",
+      "notes": "Recriação 2D HyperFrames do #01 do garimpo SoldTrack BR (25/12/2026), referência @coroarecomenda (6,9M views).",
+      "usedHookPhrases": [
+        "Por que dez minutos pulando corda exigem mais do corpo do que trinta minutos na esteira?",
+        "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia?"
+      ]
     }
   ]
 }

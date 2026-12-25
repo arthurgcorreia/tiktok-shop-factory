@@ -50,4 +50,6 @@ Este arquivo é a memória do que já foi falado na abertura. Antes de escrever 
 | `pasta-roxa-toyadent-3d-v1` | 3d | Para de botar tanta força nesse vai e vem! Tu só tá cansando o braço... calma, tô falando de escovar o dente. | Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 |
 | `handgrip-100-dias-3d-v1` | 3d | O que acontece se você fizer handgrip todos os dias por cem dias? | 100 dias de handgrip mudam muito mais que o antebraço 💪 |
 
+| `corda-de-pular-esteira-2d-v1` | 2d | Por que dez minutos pulando corda exigem mais do corpo do que trinta minutos na esteira? | 10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? |
+
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.

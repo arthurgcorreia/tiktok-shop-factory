@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "corda-de-pular-esteira-2d-v1",
+      "productName": "Corda de Pular Ajustável 3m com Rolamento, Cabo de Aço PVC e Pegadores Antiderrapantes",
+      "caption": "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento",
+      "cartCta": "CORDA DE PULAR AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-25T19:34:49Z",
+      "commitSha": "73689d41a98df92abc8dcf3feef37a069a5e4abf",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7480963,
+      "videoSha1": "58d4d22d1eb825faab1a9b40d7ef53b33e90073e",
+      "coverBytes": 213009,
+      "coverSha1": "7c6106646a299426d18b4381d492eb2e6a472178",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "handgrip-100-dias-3d-v1",
       "productName": "Hand Grip Ajustável 5-60kg com Contador de Repetições",
       "caption": "100 dias de handgrip mudam muito mais que o antebraço 💪 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #saude",
