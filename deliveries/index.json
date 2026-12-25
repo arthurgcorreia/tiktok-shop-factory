@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "handgrip-100-dias-3d-v1",
+      "productName": "Hand Grip Ajustável 5-60kg com Contador de Repetições",
+      "caption": "100 dias de handgrip mudam muito mais que o antebraço 💪 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #saude",
+      "cartCta": "HANDGRIP AJUSTÁVEL AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-25T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 8325169,
+      "videoSha1": "3f8354a2290f92e5ba08a904aab7a4fbc3f17d02",
+      "coverBytes": 219387,
+      "coverSha1": "2fbb3330a7e0c85cc4371fb6a6a3db9e40bc0023",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "kit-barba-navalhete-classico-3d-v1",
       "productName": "Kit Barbeador Clássico Metal Cromado + Navalhete Preto + Lâminas",
       "caption": "A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro",

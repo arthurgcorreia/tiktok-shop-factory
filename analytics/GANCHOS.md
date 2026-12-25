@@ -48,5 +48,6 @@ Este arquivo é a memória do que já foi falado na abertura. Antes de escrever 
 | `creatina-darklab-3d-v1` | 3d | Você passa a semana se matando pra ficar duro... e na hora de mostrar, tá murcho. Calma, eu tô falando do seu músculo. | Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 |
 | `escova-eletrica-6modos-3d-v1` | 3d | Minha escova de dente tem seis modos... e vibra em todas as velocidades. Meu ventilador só tem três! | Minha escova tem 6 modos e meu ventilador só 3 😂🦷 |
 | `pasta-roxa-toyadent-3d-v1` | 3d | Para de botar tanta força nesse vai e vem! Tu só tá cansando o braço... calma, tô falando de escovar o dente. | Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 |
+| `handgrip-100-dias-3d-v1` | 3d | O que acontece se você fizer handgrip todos os dias por cem dias? | 100 dias de handgrip mudam muito mais que o antebraço 💪 |
 
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.

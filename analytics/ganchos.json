@@ -464,6 +464,18 @@
       ],
       "source": "deliveries/pasta-roxa-toyadent-3d-v1/deliverable.json",
       "notes": "Recriação 3D da Pasta Roxa Toyadent: gancho sobre escovar com força demais, revelado como escovação; mito de que força clareia, roxo oposto ao amarelo na roda de cores. Produto só em foto original real recortada, a partir de ~75,8%."
+    },
+    {
+      "slug": "handgrip-100-dias-3d-v1",
+      "format": "3d",
+      "spokenHook": "O que acontece se você fizer handgrip todos os dias por cem dias?",
+      "captionHook": "100 dias de handgrip mudam muito mais que o antebraço 💪",
+      "usedHookPhrases": [
+        "O que acontece se você fizer handgrip todos os dias por cem dias?",
+        "100 dias de handgrip mudam muito mais que o antebraço 💪"
+      ],
+      "source": "deliveries/handgrip-100-dias-3d-v1/deliverable.json",
+      "notes": "Recriação 3D da referência ZStekSAhf com personagem rigado novo Grab3D (CC0) e anatomia muscular Grab3D. Gancho de curiosidade sobre 100 dias de handgrip; estudo The Lancet liga força de pegada à saúde. Produto só em foto original real recortada, a partir de ~72,7%."
     }
   ]
 }

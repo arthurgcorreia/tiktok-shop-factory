@@ -1,0 +1,96 @@
+{
+ "slug": "handgrip-100-dias-3d-v1",
+ "createdAt": "2026-12-25",
+ "format": "3d-explainer",
+ "productName": "Hand Grip Ajustável 5-60kg com Contador de Repetições",
+ "caption": "100 dias de handgrip mudam muito mais que o antebraço 💪 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #saude",
+ "cartCta": "HANDGRIP AJUSTÁVEL AQUI",
+ "spokenCta": "Toca em Handgrip Ajustável aqui embaixo e garanta o seu.",
+ "commentQuestion": "Você aguentaria fazer cem dias seguidos?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.727,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.0, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Explicador 3D em Blender com personagem rigado novo Grab3D Casual Man (CC0) e anatomia muscular Grab3D Human Muscles (CC0), poses naturais, sem boneco procedural",
+  "hookHowItWorks2s": "Abertura de curiosidade 'O que acontece se você fizer handgrip todos os dias por cem dias?' com o personagem 3D e o título 100 DIAS DE HANDGRIP no peito, fora do rosto",
+  "crossSectionMechanism": "Anatomia muscular 3D do antebraço mostrando força de pegada, veias e definição ao longo dos 100 dias",
+  "satisfyingResult": "Close 3/4 confiante do personagem 3D com iluminação ciano e âmbar no momento satisfatório",
+  "mythBusting": "Derruba a ideia de que handgrip é só estética: estudo The Lancet com quase 140 mil adultos em 17 países liga força de pegada à saúde e longevidade",
+  "wrongWayCompared": "Compara associação vs promessa (ASSOCIAÇÃO ≠ PROMESSA) e mostra a evolução dia 1 até dia 100",
+  "realProductCutoutLate": "Produto somente em fotos originais reais recortadas do Hand Grip 5-60 kg (nunca modelado em código), revelação em ~73%",
+  "socialProof": "socialProofUnavailable: true (sem número real verificado de vendas)",
+  "commentQuestion": "Pergunta final 'Você aguentaria fazer cem dias seguidos?' com seta para o carrinho",
+  "visualChangeEvery3s": "15 cenas com cortes internos, troca visual a cada 2-3 s",
+  "noAiImageVideo": "Zero mídia gerada por IA: Blender 3D + fotos originais reais do produto",
+  "sfxLayerStandard": "SFX v3 denso em todos os eventos visuais, música lofi ~24 dB sob a voz, mix -14 LUFS, audio-qa 0 falhas",
+  "cartCtaFormat": "HANDGRIP AJUSTÁVEL AQUI",
+  "maxFiveHashtags": "5 hashtags verificadas de alto volume no nicho",
+  "coverDeliverable": "Capa dedicada 1080x1920 com anatomia 3D, foto real do handgrip e título no topo fora do rosto",
+  "relatableCharacter": "Personagem 3D Grab3D vivendo o desafio dos 100 dias de handgrip"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "O que acontece se você fizer handgrip todos os dias por cem dias? Treinando três séries de vinte repetições por dia, seu antebraço começa a mudar. Mais força de pegada, mais definição, e mais veias aparecendo. Aquele braço que chama atenção... e muita gente diz que faz sucesso com a mulherada. Mas não é só estética. Um grande estudo publicado na revista Lancet, com quase cento e quarenta mil adultos de dezessete países, mostrou que a força de pegada está ligada à saúde e à longevidade. A cada cinco quilos a menos de força nas mãos, o risco de morrer por qualquer causa era dezesseis por cento maior. Claro, isso mostra uma associação, não é uma promessa. Mas ter mais força de pegada é um ótimo sinal de saúde. E treinar a pegada é simples, barato, e dá pra fazer em qualquer lugar. Esse handgrip ajustável vai de cinco a sessenta quilos. Serve pra iniciante, e pra quem já treina pesado. E ainda tem contador de repetições. E o melhor: custa menos de quinze reais. Menos que um lanche. Toca em Handgrip Ajustável aqui embaixo e garanta o seu. Você aguentaria fazer cem dias seguidos? Comenta aí!",
+ "research": {
+  "whyProduct": null,
+  "priceRange": "menos de R$ 15",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Capa dedicada 1080x1920 construída em composição própria: fundo azul-marinho com grade, título grande '100 DIAS DE HANDGRIP' e selo 'ANTEBRAÇO + SAÚDE' no terço superior dentro da zona segura 3:4, modelo anatômico 3D Grab3D à direita e foto original real recortada do handgrip ajustável 5-60 kg à esquerda, sem nenhum texto sobre o rosto.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3198714,
+  "#handgrip": 375068,
+  "#treinoemcasa": 1148717,
+  "#musculacao": 1090425,
+  "#saude": 4886237
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 27 de 34 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}
