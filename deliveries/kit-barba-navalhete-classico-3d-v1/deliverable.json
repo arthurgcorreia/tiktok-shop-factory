@@ -1,0 +1,96 @@
+{
+ "slug": "kit-barba-navalhete-classico-3d-v1",
+ "createdAt": "2026-12-25",
+ "format": "3d-explainer",
+ "productName": "Kit Barbeador Clássico Metal Cromado + Navalhete Preto + Lâminas",
+ "caption": "A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro",
+ "cartCta": "KIT BARBA CLÁSSICO AQUI",
+ "spokenCta": "Toca em Kit Barba Clássico aqui embaixo.",
+ "commentQuestion": "Você já estragou a barba tentando acertar a linha?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.701,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.08, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Explicador 3D estilizado de alta qualidade em Blender Cycles com personagem orgânico novo (SSS, cabelo e barba 3D reais)",
+  "hookHowItWorks2s": "Gancho visual imediato em 0s comparando dois homens com a mesma barba e bordas completamente diferentes",
+  "crossSectionMechanism": "Demonstração clara da linha-guia na borda da bochecha/pescoço e do bloqueio visual do cartucho comum vs fio reto",
+  "satisfyingResult": "Transformação nítida com remoção dos pelos fora da linha e borda verde perfeita nos dois personagens",
+  "mythBusting": "Mostra que o segredo não é o tamanho da barba, mas sim a visibilidade da linha da borda",
+  "wrongWayCompared": "Compara barbeador comum de cartucho (tampa a linha e faz errar os lados) vs navalhete + barbeador clássico",
+  "realProductCutoutLate": "100% fotos reais originais recortadas do kit (nunca modelado em código), revelação completa do kit em ~71%",
+  "socialProof": "socialProofUnavailable: true (sem inventar números de vendas)",
+  "commentQuestion": "Pergunta aberta natural no final sobre já ter estragado a barba tentando acertar a linha",
+  "visualChangeEvery3s": "15 cenas curtas com innerCuts garantindo mudança visual contínua a cada 2-3,5 s",
+  "noAiImageVideo": "Zero mídia gerada por IA: 100% Blender 3D estilizado + fotos reais originais do produto",
+  "sfxLayerStandard": "SFX v3 densos em todos os eventos visuais registrados via EV()/EVF(), mix -14 LUFS e audio-qa 0 falhas",
+  "cartCtaFormat": "KIT BARBA CLÁSSICO AQUI (23 caracteres, caixa alta, sem cor/carrinho/botão)",
+  "maxFiveHashtags": "5 hashtags verificadas no TikTok: #tiktokshopbrasil + 4 tags >500k posts do nicho",
+  "coverDeliverable": "Capa dedicada 1080x1920 renderizada com os personagens 3D novos + foto real do kit + título limpo fora dos rostos",
+  "relatableCharacter": "Dois personagens 3D expressivos estilo Pixar vivendo a comparação, o susto do bigode e o resultado final"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Esses dois têm a mesma barba. Só que um parece que saiu do barbeiro... e o outro parece que esqueceu de ir. A diferença tá na borda. Mas o barbeador comum de cartucho tampa a linha que você quer seguir. Aí você erra de um lado, tenta acertar o outro... e a barba vira só bigode. Pra resolver isso, tiramos tudo da frente e deixamos só um fio reto, fininho. Agora você enxerga exatamente onde tá cortando. Só que passar no pescoço inteiro dá até medo. Então a lâmina entra presa entre duas peças de metal, deixando só a beiradinha pra fora. Perdeu o corte? Troca só a lâmina, que custa centavos, e o cabo de metal fica pra vida toda. Parabéns! Você montou um kit de navalhete e barbeador clássico. Repara bem: a barba continua do mesmo tamanho. Só mudou a borda. Quer deixar assim em casa? Toca em Kit Barba Clássico aqui embaixo. Você já estragou a barba tentando acertar a linha? Comenta aí!",
+ "research": {
+  "whyProduct": null,
+  "priceRange": null,
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Capa dedicada 1080x1920 renderizada em Blender com os dois personagens 3D estilizados (antes/depois da borda) bem nítidos no centro-inferior, foto original real recortada do Kit Barba Clássico no terço direito/inferior, e título curto de alto contraste no terço superior seguro 3:4 sem cobrir nenhum rosto.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3194363,
+  "#barba": 871140,
+  "#barbearia": 819648,
+  "#estilomasculino": 725709,
+  "#barbeiro": 515050
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 25 de 33 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 57% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 57% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

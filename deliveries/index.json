@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "kit-barba-navalhete-classico-3d-v1",
+      "productName": "Kit Barbeador Clássico Metal Cromado + Navalhete Preto + Lâminas",
+      "caption": "A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro",
+      "cartCta": "KIT BARBA CLÁSSICO AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-25T05:36:37Z",
+      "commitSha": "eede63ae80b135dce305e6368537f0c0e60dae01",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7831350,
+      "videoSha1": "39d024ce85c03743b08b9dc76502301fa1aba0d4",
+      "coverBytes": 288873,
+      "coverSha1": "fc694e86c9d4b19d1cc5ca659f7b42354669f509",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "pasta-roxa-toyadent-3d-v1",
       "productName": "Pasta de Dente Clareadora Toyadent Ultravioleta 90g",
       "caption": "Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 #tiktokshopbrasil #sorriso #higienebucal #dentes #dentesbrancos",

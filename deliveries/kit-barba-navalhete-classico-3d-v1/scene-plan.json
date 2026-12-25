@@ -1,0 +1,129 @@
+{
+  "fps": 30,
+  "duration": 58.79,
+  "productRevealT": 41.2,
+  "productRevealPct": 0.701,
+  "cuts": [
+    2.9,
+    7.38,
+    9.86,
+    14.52,
+    18.36,
+    19.24,
+    24.82,
+    28.22,
+    30.62,
+    35.32,
+    41.2,
+    45.74,
+    49.82,
+    54.34
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 2.9,
+      "kind": "hook",
+      "desc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço"
+    },
+    {
+      "id": "s02",
+      "start": 2.9,
+      "end": 7.38,
+      "kind": "character",
+      "desc": "Close alternado expressivo nos dois rostos 3D comparando acabamento da borda"
+    },
+    {
+      "id": "s03",
+      "start": 7.38,
+      "end": 9.86,
+      "kind": "problem",
+      "desc": "Close 3/4 do rosto 3D com linha-guia amarela luminosa na bochecha mostrando os pelos fora da borda"
+    },
+    {
+      "id": "s04",
+      "start": 9.86,
+      "end": 14.52,
+      "kind": "wrong",
+      "desc": "Prop genérico de cartucho descartável tampando a linha amarela na bochecha"
+    },
+    {
+      "id": "s05",
+      "start": 14.52,
+      "end": 18.36,
+      "kind": "problem",
+      "desc": "Personagem 3D tentando igualar os dois lados e baixando a linha demais com expressão tensa"
+    },
+    {
+      "id": "s06",
+      "start": 18.36,
+      "end": 19.24,
+      "kind": "myth",
+      "desc": "Barba some e sobra só bigode com expressão de susto/desespero no personagem 3D"
+    },
+    {
+      "id": "s07",
+      "start": 19.24,
+      "end": 24.82,
+      "kind": "mechanism",
+      "desc": "Foto original real recortada do navalhete preto em estúdio 3D azul destacando o fio reto fininho"
+    },
+    {
+      "id": "s08",
+      "start": 24.82,
+      "end": 28.22,
+      "kind": "satisfying",
+      "desc": "Close 3/4 do rosto 3D com a foto real do navalhete alinhada à linha verde removendo pelos excedentes"
+    },
+    {
+      "id": "s09",
+      "start": 28.22,
+      "end": 30.62,
+      "kind": "problem",
+      "desc": "Ângulo dramático do pescoço com pelos e expressão de medo com o navalhete se aproximando"
+    },
+    {
+      "id": "s10",
+      "start": 30.62,
+      "end": 35.32,
+      "kind": "mechanism",
+      "desc": "Foto original real do barbeador clássico cromado + caixa de lâminas em estúdio 3D com destaque na beiradinha segura"
+    },
+    {
+      "id": "s11",
+      "start": 35.32,
+      "end": 41.2,
+      "kind": "tip",
+      "desc": "Foto original real das lâminas trocando ao lado do cabo cromado eterno em estúdio verde"
+    },
+    {
+      "id": "s12",
+      "start": 41.2,
+      "end": 45.74,
+      "kind": "product",
+      "desc": "Revelação triunfal do kit completo em foto original real recortada em estúdio dourado quente"
+    },
+    {
+      "id": "s13",
+      "start": 45.74,
+      "end": 49.82,
+      "kind": "satisfying",
+      "desc": "Os dois personagens 3D lado a lado com a borda perfeitamente alinhada e linha verde de aprovação"
+    },
+    {
+      "id": "s14",
+      "start": 49.82,
+      "end": 54.34,
+      "kind": "cta",
+      "desc": "Personagem 3D confiante + foto original real do kit completo + seta animada apontando para o canto inferior esquerdo"
+    },
+    {
+      "id": "s15",
+      "start": 54.34,
+      "end": 58.79,
+      "kind": "cta",
+      "desc": "Close simpático do personagem 3D sorrindo com pergunta para comentários"
+    }
+  ]
+}
