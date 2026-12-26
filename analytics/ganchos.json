@@ -500,6 +500,18 @@
       ],
       "source": "deliveries/roda-abdominal-100-dias-2d-v1/deliverable.json",
       "notes": "Produção noturna 2D HyperFrames slot #2 (26/12/2026), referência @achadinhostikkot (7723457775338114312). Produto real Roda Abdominal Vollo VP1010 apenas em foto original recortada; voz Will eleven_v4."
+    },
+    {
+      "slug": "barra-fixa-100-dias-2d-v1",
+      "format": "2d",
+      "spokenHook": "O que acontece fazendo barra fixa em casa por cem dias?",
+      "captionHook": "O que acontece se fizer barra fixa em casa por 100 dias?",
+      "usedHookPhrases": [
+        "O que acontece fazendo barra fixa em casa por cem dias?",
+        "O que acontece se fizer barra fixa em casa por 100 dias?"
+      ],
+      "source": "deliveries/barra-fixa-100-dias-2d-v1/deliverable.json",
+      "notes": "Produção noturna 2D HyperFrames slot #3 (26/12/2026), referência @felpera_s (7723500218582371590). Produto real Barra Fixa de Porta Ajustável com Pegada Anatômica Vollo VP1039 apenas em foto original recortada; voz Will eleven_v4."
     }
   ]
 }

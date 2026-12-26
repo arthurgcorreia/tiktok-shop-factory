@@ -55,3 +55,4 @@ Este arquivo é a memória do que já foi falado na abertura. Antes de escrever 
 | `roda-abdominal-100-dias-2d-v1` | 2d | O que acontece usando a roda abdominal por cem dias? | O que acontece se usar a roda abdominal por 100 dias? |
 
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.
+| `barra-fixa-100-dias-2d-v1` | 2d | O que acontece fazendo barra fixa em casa por cem dias? | O que acontece se fizer barra fixa em casa por 100 dias? |

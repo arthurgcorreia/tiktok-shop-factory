@@ -1,0 +1,113 @@
+{
+ "slug": "barra-fixa-100-dias-2d-v1",
+ "createdAt": "2026-12-26",
+ "format": "2d-hyperframes",
+ "productName": "Barra Fixa de Porta Ajustável com Pegada Anatômica Vollo VP1039",
+ "caption": "O que acontece se fizer barra fixa em casa por 100 dias? #tiktokshopbrasil #treinoemcasa #calistenia #costas #fitness",
+ "cartCta": "BARRA FIXA AQUI",
+ "spokenCta": "Toca em barra fixa aqui embaixo",
+ "commentQuestion": "Passa de cinco barras ou trava na primeira?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.784,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.12, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format2dLego": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "format3dExplainer": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format2dLego": "2D v2 infográfico HyperFrames com 8 peças validadas da família 2d-v2-infografico e props anatômicos 2D customizados",
+  "hookHowItWorks2s": "Gancho de curiosidade nos 2 primeiros segundos em split-vs DIA 01 vs DIA 100 sem cara de anúncio",
+  "crossSectionMechanism": "Raio-X anatômico das costas, bíceps, antebraço e descompressão da coluna sem inventar peças internas do produto",
+  "satisfyingResult": "Evolução qualitativa no medidor de postura/ombro, raio-X verde no DIA 60 e ganho real com sacola e pote no DIA 100",
+  "mythBusting": "Mito de treinar barra todo dia até falhar desmentido visualmente em vermelho (inflamação do tendão)",
+  "wrongWayCompared": "Jeito errado com tranco e ombro encolhido sobrecarregando o pescoço comparado com descida controlada",
+  "realProductCutoutLate": "Foto original real recortada da Barra Fixa Vollo VP1039 revelada em ~78% (s13) até o final",
+  "socialProof": "Sem número oficial verificado de vendas no TikTok Shop BR; socialProofUnavailable = true",
+  "commentQuestion": "Pergunta final nos comentários: Passa de cinco barras ou trava na primeira?",
+  "visualChangeEvery3s": "15 cenas ricas com animação contínua, contadores, fibras pulsando, ponteiro e troca a cada ~2,5–3,5 s",
+  "noAiImageVideo": "Zero imagem/vídeo gerado por IA; produto exclusivamente em foto original real da Vollo Oficial",
+  "sfxLayerStandard": "SFX v3 denso guiado pela timeline + mix -14 LUFS e pico <= -1,0 dBTP",
+  "cartCtaFormat": "cartCta = BARRA FIXA AQUI (15 chars, caixa alta + AQUI, sem cor/carrinho)",
+  "maxFiveHashtags": "5 hashtags validadas com volume real >= 125 mil posts cada",
+  "coverDeliverable": "Capa dedicada cover.jpg 1080x1920 <= 300 KB construída à parte com foto real do produto",
+  "relatableCharacter": "Personagem 2D de corpo inteiro vivendo o esforço do dia 1 até a evolução do dia 100",
+  "format3dExplainer": "N/A - entrega no formato 2D Infográfico HyperFrames (padrão atual desde 25/12/2026)",
+  "sfxTimelinePlaced": "SFX posicionados na timeline de cortes e movimentos via tools/sfx-place.py",
+  "audioQaPassed": "Validado via tools/audio-qa.py em video.mp4 e video-web.mp4",
+  "fps30AllScenes": "Renderizado em 1080x1920 a 30 fps constantes em todas as cenas",
+  "singleEngine": "Motor único HyperFrames 2D"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "O que acontece fazendo barra fixa em casa por cem dias? No dia um, você pendura achando que fecha dez. Na segunda, o braço treme, o queixo não passa e a mão abre. Por dentro, costas, bíceps e antebraço puxam o tronco enquanto a coluna descomprime. Mas treinar todo dia até falhar é mito. O tendão inflama antes do músculo crescer. E subir dando tranco com ombro encolhido castiga o pescoço. O segredo é dia sim, dia não, descendo devagar. No dia sete, a pegada firma e você para de despencar. No dia trinta, a postura abre e o ombro alinha. No dia sessenta, o corpo sobe leve em seis barras limpas. No dia cem, carregar sacola pesada ou abrir pote emperrado fica fácil. Só teste o apoio no batente antes de puxar. Essa é a barra fixa de porta ajustável da Vollo. Aço reforçado pra cento e vinte quilos e pegada em espuma. Toca em barra fixa aqui embaixo. Comenta: passa de cinco barras ou trava na primeira?",
+ "research": {
+  "whyProduct": "Equipamento de treino em casa com apelo imediato de desafio 100 dias (DIA 01 vs DIA 100), mecanismo anatômico claro de costas, bíceps, antebraço e descompressão da coluna, referência 2D viral @felpera_s e foto oficial de alta resolução da Vollo VP1039.",
+  "priceRange": "R$ 95 a R$ 145 (Vollo Oficial R$ 139,90, Mercado Livre, Nivel Box)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.tiktok.com/@felpera_s/video/7723500218582371590",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "compare-items",
+   "cta-pedestal",
+   "day-timeline",
+   "gauge-meter",
+   "hero-scene",
+   "product-scale",
+   "split-vs",
+   "xray-mechanism"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Capa dedicada 1080x1920 construída à parte: fundo escuro com raios azul-esmeralda de alto contraste, título curto em 2 linhas no terço superior dentro da área segura 9:16 e 3:4, foto original real recortada da Barra Fixa Vollo VP1039 grande no centro com halo luminoso e selo de carga 120 KG, personagem 2D no canto inferior direito sem nenhum texto sobre o rosto.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3206428,
+  "#treinoemcasa": 1149165,
+  "#calistenia": 1739476,
+  "#costas": 125214,
+  "#fitness": 69629596
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 27 de 34 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

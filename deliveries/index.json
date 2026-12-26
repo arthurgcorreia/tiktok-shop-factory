@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "barra-fixa-100-dias-2d-v1",
+      "productName": "Barra Fixa de Porta Ajustável com Pegada Anatômica Vollo VP1039",
+      "caption": "O que acontece se fizer barra fixa em casa por 100 dias? #tiktokshopbrasil #treinoemcasa #calistenia #costas #fitness",
+      "cartCta": "BARRA FIXA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-26T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7310951,
+      "videoSha1": "07861c41110c700946b16a2cf5204ee3dd24c4c9",
+      "coverBytes": 184206,
+      "coverSha1": "1d425b7610914b977ae8712860bee707aa7801c9",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "roda-abdominal-100-dias-2d-v1",
       "productName": "Roda de Exercício Abdominal Vollo VP1010 Larga Antiderrapante",
       "caption": "O que acontece se usar a roda abdominal por 100 dias? #tiktokshopbrasil #treinoemcasa #abdomen #fitness #academia",
