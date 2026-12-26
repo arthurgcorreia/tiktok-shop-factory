@@ -15,7 +15,7 @@ Dono: Arthur Gonçalves (perfil TikTok "Faro de Produtos"). Tudo em **português
 
 ### Entrega de vídeo (5 passos obrigatórios — sem pular nenhum)
 Vídeo que não está no app não existe para o Arthur. Uma entrega de vídeo só está **PRONTA** quando TODOS estes 5 passos foram concluídos:
-1. **QA passou de verdade**: `tools/validate-deliverable.mjs` e `tools/audio-qa.py` sem falhas (`factory qa <slug>` exit 0).
+1. **QA passou de verdade**: `tools/validate-deliverable.mjs` e `tools/audio-qa.py` sem falhas (`factory qa <slug>` exit 0) **e** `tools/video-qa.py` com 0 falhas no master, no `video-web.mp4` e na `cover.jpg`, mais a revisão visual shot a shot da seção 12.
 2. **Copiar para `deliveries/<slug>/` e registrar o gancho**: copie `work/<slug>/app/` (`video-web.mp4` até 8 MB, `cover.jpg`, `card.json`) mais `work/<slug>/deliverable.json` para `deliveries/<slug>/` no repo `tiktok-shop-factory` (nunca copie o master `video.mp4` grande nem nada de `work/`). Se o `.gitignore` bloquear `.mp4` ou `.jpg`, use `git add -f deliveries/<slug>/` **só** nessa pasta. No mesmo passo, acrescente o gancho falado e a legenda desta entrega em `analytics/GANCHOS.md` e `analytics/ganchos.json` (não reescreva entradas antigas).
 3. **Commit e push na `main`**: rode `git pull --rebase origin main` antes, faça o commit em pt-BR e `git push origin main`. Sem push, não conta.
 4. **Fechar na fila**: marque o item na fila com o slug: `factory queue done <id> --slug <slug>` (se o vídeo não veio da fila, crie e assuma o item primeiro com `factory queue add` + `claim`).
@@ -276,6 +276,40 @@ Desde 25/12/2026 (seção 2.0) o **2D é o foco padrão atual de produção**, e
 - **Validar peças:** `python tools/validate-pieces.py [peça ...]` renderiza cada peça (1080x1920, 30 fps) e confere duração, quadro não vazio, cor viva (nada pálido), movimento real e se todo movimento detectado pelo `motion-scan` tem SFX declarado. Grava `library/index.json` (hash da versão aprovada, que inclui `library/shared/`: mudou um compartilhado, revalide todas).
 - **Render 2D:** HyperFrames (Chromium headless + ffmpeg) na nuvem de quem produz (Grok Bot na dele; Antigravity na dele). CLI: `TSF_HF_CLI` (caminho do `plugin-cli.mjs`) ou `npx hyperframes@0.10.46`. Saída `build-tmp/video_noaudio.mp4`, que segue o fluxo atual de `sfx`, `mix`, `qa` e `deliver`. O audio-qa tem que passar no master e no `app/video-web.mp4`.
 - **Todas as outras regras valem igual:** gancho no padrão do que já deu certo (informativo e de curiosidade, quanto menos parecer anúncio melhor, sem frase fixa), personagem identificável (2D, corpo inteiro), mecanismo, mito, jeito errado, produto REAL recortado em 65–85%, "+X vendidos" só com número real, seta para o carrinho + pergunta, troca a cada 2–3 s, legendas de 1–2 palavras (destaques em amarelo via `captionHighlights`), 45–60 s a 30 fps, nada de imagem ou vídeo gerado por IA, voz Will `eleven_v4`, SFX v3 (-14 LUFS, pico ≤ -1 dBTP), hashtags, cartCta, capa dedicada e os passos de entrega (incluindo o registro em `analytics/GANCHOS.md`). O `deliverable.json` sai com `format: "2d-hyperframes"` e `checks.format2dLego` no lugar de `format3dExplainer`.
+
+## 12. Critérios Obrigatórios de QA Visual e Técnico (Zero Bugs) (desde 26/12/2026, pedido do Arthur)
+
+Em 26/12/2026 o Arthur reclamou: "esse nosso QA está sem critérios de qualidade! os videos vem com bugs de mais!". Desde então, **nenhum vídeo pode ir para commit, push ou app sem passar nos dois portões abaixo**. Vale para 2D e 3D.
+
+### 12.1 Portão automático bloqueante: `tools/video-qa.py`
+Rode antes de qualquer push e só siga com **0 falhas** (exit 0) nos três arquivos:
+
+```bash
+python3 tools/video-qa.py work/<slug>/video.mp4 --cover work/<slug>/app/cover.jpg --out qa/video/<slug>-master.json
+python3 tools/video-qa.py work/<slug>/app/video-web.mp4 --max-mb 8 --cover work/<slug>/app/cover.jpg --out qa/video/<slug>-web.json
+# ou, direto na pasta: python3 tools/video-qa.py deliveries/<slug>
+```
+
+O portão reprova (exit 1) e mostra o timestamp exato de cada falha, gravando `report.json`:
+- **Stream/container:** resolução exatamente `1080x1920`; FPS constante `30` (reprova VFR ou FPS diferente de 30); duração entre `25` e `90 s`; dessincronia áudio/vídeo até `0,35 s` (e áudio presente); `video-web.mp4` até `8 MB`; zero erros de decodificação do ffmpeg (vídeo e áudio).
+- **Frames pretos/vazios/chapados:** análise a 2 fps em `180x320`; reprova frame preto/quase preto (média < 12 e desvio < 10) ou tela chapada/vazia (desvio < 8) por mais de `0,5 s` seguidos.
+- **Congelado/sem animação:** diferença média absoluta entre frames consecutivos < 0,8 por mais de `2,5 s` seguidos (animação quebrada, render travado ou cena estática).
+- **Capa dedicada (`--cover`):** `1080x1920`, até `300 KB`, não corrompida, não escura/vazia (média >= 18 e desvio >= 15).
+
+Qualquer falha = corrigir e rodar de novo. **Proibido** entregar, fazer push ou publicar com falha no `video-qa.py`.
+
+### 12.2 Revisão visual shot a shot (reprovação imediata)
+O portão automático não enxerga erro de composição. Antes do push, gere e **olhe** `sheet_01.jpg` (1 quadro por shot), `cuts_sheet.jpg` (quadros logo antes/depois de cada corte), `cover.jpg` e quadros intermediários de cada shot. **Reprova na hora** se aparecer em qualquer quadro:
+- clipping ou geometria atravessando objetos, chão, corpo ou produto;
+- partes flutuando, soltas ou desconectadas (membros, props, sombras, setas);
+- anatomia ou personagem torto, deformado ou com aparência artificial;
+- texto cortado, ilegível, sobreposto a outro elemento ou invadindo o HUD do TikTok (topo, base e lateral direita);
+- cena congelada ou sem animação;
+- fundo vazio ou chapado;
+- iluminação escura demais ou estourada;
+- produto modelado/recriado em código ou partes internas inventadas (seção 2.1): o produto só aparece em foto original real.
+
+Registre o resultado da revisão (o que foi olhado e corrigido) junto do relatório do `video-qa.py`. Os testes do portão ficam em `tests/test_video_qa.py`.
 
 ## 11. Clone autossuficiente (qualquer IA)
 
