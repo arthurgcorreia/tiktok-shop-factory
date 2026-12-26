@@ -5,30 +5,30 @@
 - Post: `7722994437206347028`
 - Legenda que foi ao ar: Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 #tiktokshopbrasil #sono #dormir #postura #travesseiro
 - Publicado em: 2026-12-24T19:02:00-03:00
-- Views: 390 · tempo médio: 2,6 s · viram até o fim: 0,9%
-- No segundo 1 ainda estão 40% (saíram 60%). No segundo 2: 21%. No segundo 3: 15%.
+- Views: 512 · tempo médio: 2,6 s · viram até o fim: 0,9%
+- No segundo 1 ainda estão 41% (saíram 59%). No segundo 2: 22%. No segundo 3: 15%.
 - Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
 - Primeira cena: s01: Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo
 
 ### Momentos-chave
 
-- **gancho (0–2 s)** (0 s–2 s): 100% → 21%, queda 79% — `s01` Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo
+- **gancho (0–2 s)** (0 s–2 s): 100% → 22%, queda 78% — `s01` Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo
 - **entrada do personagem** (8,7 s–12,1 s): 4,2% → 2,8%, queda 1,4% — `s04` Bruno (character_v2 adulto barbudo) acordando no quarto (env_bedroom) segurando o pescoço com cara de dor, despertador 07h00 e gauge de dor em 92%
 - **revelação do produto** (43,5 s–46,5 s): 1% → 1%, queda 0% — `s16` Reveal do produto REAL recortado (travesseiro_borboleta_cut.png) no hero_product_stage com arco luminoso ciano, pedestal chanfrado duplo, props ergonômicos orbitando e ZERO topo vazio
 - **CTA / final** (49,1 s–52,1 s): 1% → 1%, queda 0% — `s18` Hero product stage final com foto real recortada do Travesseiro Cervical Borboleta bem centralizada acima da área do carrinho e seta animada no canto inferior esquerdo
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−60%): 100% → 40%. Cena `s01` — Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo.
-- **1 s → 2 s** (−19%): 40% → 21%. Cena `s01` — Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo.
-- **2 s → 3 s** (−6%): 21% → 15%. Cena `s01` — Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo.
+- **0 s → 1 s** (−59%): 100% → 41%. Cena `s01` — Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo.
+- **1 s → 2 s** (−19%): 41% → 22%. Cena `s01` — Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo.
+- **2 s → 3 s** (−7%): 22% → 15%. Cena `s01` — Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo.
 
 ### Queda por cena
 
 | Cena | Intervalo | Queda |
 |---|---|---|
-| `s01` Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo | 0 s–2,8 s | 83,6% |
-| `s02` Close expressivo na cabeça virando travada no travesseiro comum com faíscas de dor vermelha e badge de alerta | 2,8 s–5,5 s | 8,5% |
+| `s01` Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo | 0 s–2,8 s | 83,3% |
+| `s02` Close expressivo na cabeça virando travada no travesseiro comum com faíscas de dor vermelha e badge de alerta | 2,8 s–5,5 s | 8,8% |
 | `s03` Câmera afasta revelando o travesseiro comum amassado na cama no quarto (env_bedroom) com alívio cômico do duplo sentido | 5,5 s–8,7 s | 3,7% |
 | `s04` Bruno (character_v2 adulto barbudo) acordando no quarto (env_bedroom) segurando o pescoço com cara de dor, despertador 07h00 e gauge de dor em 92% | 8,7 s–12,1 s | 1,4% |
 | `s05` Corte transversal anatômico 3D da cabeça/pescoço no travesseiro comum afundando no meio com vértebras curvando | 12,1 s–14,6 s | 0,5% |

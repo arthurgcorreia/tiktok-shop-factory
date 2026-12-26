@@ -5,9 +5,9 @@
 - Post: `7720655979976740117`
 - Legenda que foi ao ar: Eu sei que você já ouviu 'dormiu mal?' por causa das olheiras 😳 #tiktokshopbrasil #olheiras #skincare #cuidadoscomapele #autocuidado
 - Publicado em: 2026-12-18T14:00:00-03:00
-- Views: 88000 · tempo médio: 5,8 s · viram até o fim: 0,9%
+- Views: 91000 · tempo médio: 5,8 s · viram até o fim: 0,9%
 - No segundo 1 ainda estão 64% (saíram 36%). No segundo 2: 46%. No segundo 3: 38%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida
 
 ### Momentos-chave

@@ -1,8 +1,8 @@
 {
   "slug": "desodorante-cristal-2d-v3",
   "caption": "Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele 👀 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino",
-  "views": 236,
-  "avgWatch": 5.39,
+  "views": 254,
+  "avgWatch": 5.47,
   "fullWatch": 0.016,
   "publishedAt": "2026-12-22T09:38:00-03:00",
   "postId": "7722106864103591189",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 72.03,
+  "ageHours": 96.12,
   "firstScene": "s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
   "hasTimeline": true,
   "duration": 57.51,
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 7.28,
       "end": 9.98,
-      "atStart": 0.12440000000000001,
-      "atEnd": 0.0804,
-      "drop": 0.04400000000000001,
+      "atStart": 0.1272,
+      "atEnd": 0.09019999999999999,
+      "drop": 0.03700000000000002,
       "sceneId": "s03",
       "sceneDesc": "Personagem passando spray de manhã com relógio meio-dia e medidor de odor"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 44.39772,
       "end": 47.39772,
-      "atStart": 0.014240912000000001,
-      "atEnd": 0.013040912000000002,
-      "drop": 0.0011999999999999997,
+      "atStart": 0.01153075294117647,
+      "atEnd": 0.01,
+      "drop": 0.00153075294117647,
       "sceneId": "s20",
       "sceneDesc": "Produto real recortado (par completo) + régua vertical 60 G"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 9.98,
       "end": 12.64,
-      "atStart": 0.0804,
-      "atEnd": 0.06359999999999999,
-      "drop": 0.01680000000000001,
+      "atStart": 0.09019999999999999,
+      "atEnd": 0.0718,
+      "drop": 0.018399999999999986,
       "sceneId": "s04",
       "sceneDesc": "Personagem repetindo o erro diário com camiseta manchada e spray"
     }
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 4.12,
       "atStart": 1.0,
-      "atEnd": 0.2128,
-      "drop": 0.7872
+      "atEnd": 0.22280000000000003,
+      "drop": 0.7772
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 4.12,
       "end": 7.28,
-      "atStart": 0.2128,
-      "atEnd": 0.12440000000000001,
-      "drop": 0.08839999999999998
+      "atStart": 0.22280000000000003,
+      "atEnd": 0.1272,
+      "drop": 0.09560000000000002
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "hook",
       "start": 7.28,
       "end": 9.98,
-      "atStart": 0.12440000000000001,
-      "atEnd": 0.0804,
-      "drop": 0.04400000000000001
+      "atStart": 0.1272,
+      "atEnd": 0.09019999999999999,
+      "drop": 0.03700000000000002
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 9.98,
       "end": 12.64,
-      "atStart": 0.0804,
-      "atEnd": 0.06359999999999999,
-      "drop": 0.01680000000000001
+      "atStart": 0.09019999999999999,
+      "atEnd": 0.0718,
+      "drop": 0.018399999999999986
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "myth",
       "start": 12.64,
       "end": 15.0,
-      "atStart": 0.06359999999999999,
-      "atEnd": 0.05,
-      "drop": 0.013599999999999987
+      "atStart": 0.0718,
+      "atEnd": 0.06,
+      "drop": 0.011800000000000005
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 15.0,
       "end": 17.02,
-      "atStart": 0.05,
-      "atEnd": 0.047475,
-      "drop": 0.0025249999999999995
+      "atStart": 0.06,
+      "atEnd": 0.05495,
+      "drop": 0.005049999999999999
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 17.02,
       "end": 19.8,
-      "atStart": 0.047475,
-      "atEnd": 0.044,
-      "drop": 0.003475000000000006
+      "atStart": 0.05495,
+      "atEnd": 0.048,
+      "drop": 0.006949999999999998
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "wrong",
       "start": 19.8,
       "end": 21.52,
-      "atStart": 0.044,
-      "atEnd": 0.04185,
-      "drop": 0.002149999999999999
+      "atStart": 0.048,
+      "atEnd": 0.0437,
+      "drop": 0.004299999999999998
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "wrong",
       "start": 21.52,
       "end": 23.64,
-      "atStart": 0.04185,
+      "atStart": 0.0437,
       "atEnd": 0.038400000000000004,
-      "drop": 0.0034499999999999947
+      "drop": 0.005299999999999999
     },
     {
       "id": "s10",
@@ -221,8 +221,8 @@
       "start": 28.32,
       "end": 30.98,
       "atStart": 0.025599999999999998,
-      "atEnd": 0.019608,
-      "drop": 0.005991999999999997
+      "atEnd": 0.019423529411764704,
+      "drop": 0.006176470588235294
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "mechanism",
       "start": 30.98,
       "end": 32.48,
-      "atStart": 0.019608,
-      "atEnd": 0.019008000000000004,
-      "drop": 0.0005999999999999964
+      "atStart": 0.019423529411764704,
+      "atEnd": 0.018541176470588235,
+      "drop": 0.0008823529411764695
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "satisfying",
       "start": 32.48,
       "end": 34.76,
-      "atStart": 0.019008000000000004,
-      "atEnd": 0.018096,
-      "drop": 0.0009120000000000031
+      "atStart": 0.018541176470588235,
+      "atEnd": 0.017200000000000003,
+      "drop": 0.001341176470588231
     },
     {
       "id": "s15",
@@ -250,9 +250,9 @@
       "kind": "satisfying",
       "start": 34.76,
       "end": 36.9,
-      "atStart": 0.018096,
-      "atEnd": 0.01724,
-      "drop": 0.0008560000000000026
+      "atStart": 0.017200000000000003,
+      "atEnd": 0.015941176470588236,
+      "drop": 0.001258823529411767
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "satisfying",
       "start": 36.9,
       "end": 38.42,
-      "atStart": 0.01724,
-      "atEnd": 0.016632,
-      "drop": 0.0006079999999999974
+      "atStart": 0.015941176470588236,
+      "atEnd": 0.015047058823529413,
+      "drop": 0.000894117647058823
     },
     {
       "id": "s17",
@@ -270,9 +270,9 @@
       "kind": "satisfying",
       "start": 38.42,
       "end": 40.68,
-      "atStart": 0.016632,
-      "atEnd": 0.015728,
-      "drop": 0.000904000000000002
+      "atStart": 0.015047058823529413,
+      "atEnd": 0.013717647058823529,
+      "drop": 0.0013294117647058845
     },
     {
       "id": "s18",
@@ -280,9 +280,9 @@
       "kind": "satisfying",
       "start": 40.68,
       "end": 42.38,
-      "atStart": 0.015728,
-      "atEnd": 0.015047999999999999,
-      "drop": 0.00068
+      "atStart": 0.013717647058823529,
+      "atEnd": 0.012717647058823528,
+      "drop": 0.0010000000000000009
     },
     {
       "id": "s19",
@@ -290,9 +290,9 @@
       "kind": "satisfying",
       "start": 42.38,
       "end": 44.4,
-      "atStart": 0.015047999999999999,
-      "atEnd": 0.014240000000000001,
-      "drop": 0.000807999999999998
+      "atStart": 0.012717647058823528,
+      "atEnd": 0.011529411764705884,
+      "drop": 0.0011882352941176445
     },
     {
       "id": "s20",
@@ -300,9 +300,9 @@
       "kind": "product",
       "start": 44.4,
       "end": 46.48,
-      "atStart": 0.014240000000000001,
-      "atEnd": 0.013408000000000002,
-      "drop": 0.0008319999999999994
+      "atStart": 0.011529411764705884,
+      "atEnd": 0.010305882352941179,
+      "drop": 0.001223529411764705
     },
     {
       "id": "s21",
@@ -310,9 +310,9 @@
       "kind": "product",
       "start": 46.48,
       "end": 49.16,
-      "atStart": 0.013408000000000002,
-      "atEnd": 0.012336000000000001,
-      "drop": 0.001072
+      "atStart": 0.010305882352941179,
+      "atEnd": 0.01,
+      "drop": 0.0003058823529411784
     },
     {
       "id": "s22",
@@ -320,9 +320,9 @@
       "kind": "product",
       "start": 49.16,
       "end": 52.02,
-      "atStart": 0.012336000000000001,
-      "atEnd": 0.011191999999999999,
-      "drop": 0.0011440000000000027
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": "s23",
@@ -330,9 +330,9 @@
       "kind": "cta",
       "start": 52.02,
       "end": 57.51,
-      "atStart": 0.011191999999999999,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": 0.0011919999999999986
+      "drop": 0.0
     }
   ]
 }

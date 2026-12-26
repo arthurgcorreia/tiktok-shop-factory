@@ -1,0 +1,258 @@
+{
+  "slug": "handgrip-100-dias-3d-v1",
+  "caption": "100 dias de handgrip mudam muito mais que o antebraço 💪 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #saude",
+  "views": 94,
+  "avgWatch": 2.18,
+  "fullWatch": 0.02,
+  "publishedAt": "2026-12-25T15:28:00-03:00",
+  "postId": "7723310245186931989",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723310245186931989",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 18.28,
+  "firstScene": "s01: Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias",
+  "hasTimeline": true,
+  "duration": 60.0,
+  "at1": 0.69,
+  "at2": 0.34,
+  "at3": 0.24,
+  "dropAt1": 0.31000000000000005,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.34,
+      "drop": 0.6599999999999999,
+      "sceneId": "s01",
+      "sceneDesc": "Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 0.0,
+      "end": 3.624,
+      "atStart": 1.0,
+      "atEnd": 0.17135999999999998,
+      "drop": 0.82864,
+      "sceneId": "s01",
+      "sceneDesc": "Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 43.62,
+      "end": 46.62,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0,
+      "sceneId": "s12",
+      "sceneDesc": "Revelação da foto original real recortada do handgrip 5-60kg sobre pedestal 3D de titânio"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.31,
+      "end": 60.0,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0,
+      "sceneId": "s15",
+      "sceneDesc": "Personagem 3D ao lado da foto real do handgrip no pedestal apontando para o carrinho + pergunta final"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.3499999999999999,
+      "perSecond": 0.3499999999999999,
+      "fromPct": 0.69,
+      "toPct": 0.34,
+      "sceneId": "s01",
+      "sceneDesc": "Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.31000000000000005,
+      "perSecond": 0.31000000000000005,
+      "fromPct": 1.0,
+      "toPct": 0.69,
+      "sceneId": "s01",
+      "sceneDesc": "Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.10999999999999999,
+      "perSecond": 0.10999999999999999,
+      "fromPct": 0.24,
+      "toPct": 0.13,
+      "sceneId": "s01",
+      "sceneDesc": "Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.624,
+      "atStart": 1.0,
+      "atEnd": 0.17135999999999998,
+      "drop": 0.82864
+    },
+    {
+      "id": "s02",
+      "desc": "Personagem 3D gesticulando 3x20 repetições por dia com anel de progresso 3D",
+      "kind": "character",
+      "start": 3.624,
+      "end": 8.166,
+      "atStart": 0.17135999999999998,
+      "atEnd": 0.04,
+      "drop": 0.13135999999999998
+    },
+    {
+      "id": "s03",
+      "desc": "Anatomia muscular 3D real do antebraço (human-muscles-rigged.glb) evoluindo com pulsos de veias e força",
+      "kind": "mechanism",
+      "start": 8.166,
+      "end": 12.271,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s04",
+      "desc": "Close 3/4 confiante do personagem 3D com iluminação dramática ciano e âmbar",
+      "kind": "satisfying",
+      "start": 12.271,
+      "end": 16.9,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s05",
+      "desc": "Transição para anatomia e anel de vitalidade — não é só estética",
+      "kind": "myth",
+      "start": 16.9,
+      "end": 18.734,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s06",
+      "desc": "Globo 3D de vidro escuro com 17 pontos luminosos dourados do estudo The Lancet (140 mil adultos)",
+      "kind": "mechanism",
+      "start": 18.734,
+      "end": 24.061,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s07",
+      "desc": "Modelo anatômico 3D com anéis de vitalidade ligando força de pegada à longevidade",
+      "kind": "character",
+      "start": 24.061,
+      "end": 27.293,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s08",
+      "desc": "Gráfico de barras 3D em vidro/metal com barra vermelha de 116% (+16% risco) subindo",
+      "kind": "wrong",
+      "start": 27.293,
+      "end": 33.319,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s09",
+      "desc": "Personagem 3D gesticulando com anéis de equilíbrio: associação, não promessa",
+      "kind": "myth",
+      "start": 33.319,
+      "end": 37.162,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s10",
+      "desc": "Close heroico do antebraço anatômico 3D com brilho verde/ciano de saúde",
+      "kind": "satisfying",
+      "start": 37.162,
+      "end": 39.956,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s11",
+      "desc": "Personagem 3D dinâmico com 3 discos escuros flutuando: simples, barato, em qualquer lugar",
+      "kind": "character",
+      "start": 39.956,
+      "end": 43.624,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "Revelação da foto original real recortada do handgrip 5-60kg sobre pedestal 3D de titânio",
+      "kind": "product",
+      "start": 43.624,
+      "end": 46.07,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Close real do botão de ajuste 5 a 60kg em painel escuro 3D",
+      "kind": "product",
+      "start": 46.07,
+      "end": 48.865,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "Close real do contador mecânico de repetições (314) em painel escuro 3D",
+      "kind": "product",
+      "start": 48.865,
+      "end": 51.31,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "Personagem 3D ao lado da foto real do handgrip no pedestal apontando para o carrinho + pergunta final",
+      "kind": "cta",
+      "start": 51.31,
+      "end": 60.0,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "slug": "pasta-roxa-toyadent-3d-v1",
+  "caption": "Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 #tiktokshopbrasil #sorriso #higienebucal #dentes #dentesbrancos",
+  "views": 268,
+  "avgWatch": 1.75,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-25T12:59:00-03:00",
+  "postId": "7723271839404805396",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723271839404805396",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.77,
+  "firstScene": "s01: Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.",
+  "hasTimeline": true,
+  "duration": 55.87,
+  "at1": 0.41,
+  "at2": 0.21,
+  "at3": 0.13,
+  "dropAt1": 0.5900000000000001,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.21,
+      "drop": 0.79,
+      "sceneId": "s01",
+      "sceneDesc": "Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando."
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 7.52,
+      "end": 12.62,
+      "atStart": 0.01896,
+      "atEnd": 0.008966666666666668,
+      "drop": 0.009993333333333333,
+      "sceneId": "s03",
+      "sceneDesc": "Personagem adulto 3D (Leo, character_v2) no banheiro diante do espelho com braço cansado e dente amarelado."
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 42.34946,
+      "end": 45.34946,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s13",
+      "sceneDesc": "Entrada em ~75% da FOTO REAL RECORTADA oficial da Pasta Roxa Toyadent (caixa + tubo) sobre palco luminoso 3D."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 48.44,
+      "end": 51.8,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s15",
+      "sceneDesc": "Foto real oficial da Pasta Roxa Toyadent em destaque com seta animada para o canto inferior esquerdo."
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.5900000000000001,
+      "perSecond": 0.5900000000000001,
+      "fromPct": 1.0,
+      "toPct": 0.41,
+      "sceneId": "s01",
+      "sceneDesc": "Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.19999999999999998,
+      "perSecond": 0.19999999999999998,
+      "fromPct": 0.41,
+      "toPct": 0.21,
+      "sceneId": "s01",
+      "sceneDesc": "Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.07999999999999999,
+      "perSecond": 0.07999999999999999,
+      "fromPct": 0.21,
+      "toPct": 0.13,
+      "sceneId": "s01",
+      "sceneDesc": "Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.38,
+      "atStart": 1.0,
+      "atEnd": 0.11100000000000002,
+      "drop": 0.889
+    },
+    {
+      "id": "s02",
+      "desc": "Bateria 3D descarregando + escova de dente azul entortando de tanta pressão.",
+      "kind": "hook",
+      "start": 3.38,
+      "end": 7.52,
+      "atStart": 0.11100000000000002,
+      "atEnd": 0.01896,
+      "drop": 0.09204000000000001
+    },
+    {
+      "id": "s03",
+      "desc": "Personagem adulto 3D (Leo, character_v2) no banheiro diante do espelho com braço cansado e dente amarelado.",
+      "kind": "character",
+      "start": 7.52,
+      "end": 12.62,
+      "atStart": 0.01896,
+      "atEnd": 0.008966666666666668,
+      "drop": 0.009993333333333333
+    },
+    {
+      "id": "s04",
+      "desc": "Haltere 3D pesado com X vermelho gigante derrubando o mito de que força clareia o dente.",
+      "kind": "myth",
+      "start": 12.62,
+      "end": 13.9,
+      "atStart": 0.008966666666666668,
+      "atEnd": 0.006833333333333334,
+      "drop": 0.0021333333333333343
+    },
+    {
+      "id": "s05",
+      "desc": "Xícara de café quente e copo de refrigerante 3D soltando gotas de pigmento sobre corte transversal do esmalte.",
+      "kind": "problem",
+      "start": 13.9,
+      "end": 18.04,
+      "atStart": 0.006833333333333334,
+      "atEnd": 0.0,
+      "drop": 0.006833333333333334
+    },
+    {
+      "id": "s06",
+      "desc": "Escova com pasta comum limpando sujeira superficial enquanto camada amarela no esmalte segue intacta.",
+      "kind": "wrong",
+      "start": 18.04,
+      "end": 20.4,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s07",
+      "desc": "Tom vermelho de alerta: corte transversal do esmalte mostrando desgaste mecânico por força excessiva.",
+      "kind": "wrong",
+      "start": 20.4,
+      "end": 22.88,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s08",
+      "desc": "Roda de cores 3D girando no estúdio destacando o roxo exatamente oposto ao amarelo com arco luminoso.",
+      "kind": "mechanism",
+      "start": 22.88,
+      "end": 26.14,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s09",
+      "desc": "Corte transversal do dente recebendo onda roxa translúcida que neutraliza o amarelo e revela brilho branco.",
+      "kind": "satisfying",
+      "start": 26.14,
+      "end": 30.82,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s10",
+      "desc": "Zoom 3D no esmalte com esferas de nano-hidroxiapatita selando micro-poros e gota azul de flúor formando escudo.",
+      "kind": "mechanism",
+      "start": 30.82,
+      "end": 35.3,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s11",
+      "desc": "Pena 3D leve flutuando ao lado de escovação suave e ritmada sobre dente limpo e brilhante.",
+      "kind": "tip",
+      "start": 35.3,
+      "end": 39.44,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "Calendário 3D com 30 dias acendendo em onda roxa mostrando rendimento do mês inteiro.",
+      "kind": "tip",
+      "start": 39.44,
+      "end": 42.36,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Entrada em ~75% da FOTO REAL RECORTADA oficial da Pasta Roxa Toyadent (caixa + tubo) sobre palco luminoso 3D.",
+      "kind": "product",
+      "start": 42.36,
+      "end": 45.34,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "Personagem adulto 3D (Leo, character_v2) sorrindo confiante no banheiro com sorriso claro no espelho.",
+      "kind": "character",
+      "start": 45.34,
+      "end": 48.44,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "Foto real oficial da Pasta Roxa Toyadent em destaque com seta animada para o canto inferior esquerdo.",
+      "kind": "cta",
+      "start": 48.44,
+      "end": 51.8,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s16",
+      "desc": "Xícara de café 3D + dente brilhante + balão de pergunta para comentários e seta apontando para baixo.",
+      "kind": "cta",
+      "start": 51.8,
+      "end": 55.87,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

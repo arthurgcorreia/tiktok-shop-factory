@@ -5,9 +5,9 @@
 - Post: `7720655564363140372`
 - Legenda que foi ao ar: Eu sei que você odeia chegar na festa prendendo a respiração… 👔 #tiktokshopbrasil #modamasculina #estilomasculino #lookmasculino #postura
 - Publicado em: 2026-12-18T13:00:00-03:00
-- Views: 2996 · tempo médio: 4,9 s · viram até o fim: 0,7%
+- Views: 3028 · tempo médio: 4,9 s · viram até o fim: 0,7%
 - No segundo 1 ainda estão 61% (saíram 39%). No segundo 2: 41%. No segundo 3: 33%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)
 
 ### Momentos-chave

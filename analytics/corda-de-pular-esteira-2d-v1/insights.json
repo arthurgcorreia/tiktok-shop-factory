@@ -1,0 +1,107 @@
+{
+  "slug": "corda-de-pular-esteira-2d-v1",
+  "caption": "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento",
+  "views": 43,
+  "avgWatch": 5.97,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-26T07:00:00-03:00",
+  "postId": "7723451707694337286",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723451707694337286",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 2.75,
+  "firstScene": "Gancho forte no primeiro frame e primeiro segundo (0–2 s): duelo visual 10 MIN CORDA vs 30 MIN ESTEIRA já abre em movimento com personagem expressivo e pergunta curiosa, corrigindo o momento fraco do gancho (0–2 s).",
+  "hasTimeline": false,
+  "duration": 57.0,
+  "at1": 0.8,
+  "at2": 0.61,
+  "at3": 0.59,
+  "dropAt1": 0.19999999999999996,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.61,
+      "drop": 0.39,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.59,
+      "atEnd": 0.33,
+      "drop": 0.25999999999999995,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 39.785999999999994,
+      "end": 42.785999999999994,
+      "atStart": 0.00729571428571429,
+      "atEnd": 0.005152857142857148,
+      "drop": 0.0021428571428571417,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.0,
+      "end": 57.0,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.19999999999999996,
+      "perSecond": 0.19999999999999996,
+      "fromPct": 1.0,
+      "toPct": 0.8,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.19000000000000006,
+      "perSecond": 0.19000000000000006,
+      "fromPct": 0.8,
+      "toPct": 0.61,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.18,
+      "perSecond": 0.18,
+      "fromPct": 0.59,
+      "toPct": 0.41,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

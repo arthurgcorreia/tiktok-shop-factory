@@ -2,12 +2,12 @@
   "slot": "48h",
   "available": true,
   "early": false,
-  "ageHours": 72.03,
-  "fetchedAt": "2026-12-25T12:40:00+00:00",
-  "source": "studio-curves-2026-12-25-import.json",
+  "ageHours": 96.12,
+  "fetchedAt": "2026-12-26T12:45:00+00:00",
+  "source": "studio-curves-2026-12-26-import.json",
   "publishedAt": "2026-12-22T09:38:00-03:00",
-  "videoViews": 236,
-  "averageTimeWatched": 5.39,
+  "videoViews": 254,
+  "averageTimeWatched": 5.47,
   "fullVideoWatchedRate": 0.016,
   "durationS": 57.0,
   "impressionSources": [],
@@ -31,15 +31,15 @@
     },
     {
       "second": 4.0,
-      "percentage": 0.22
+      "percentage": 0.23
     },
     {
       "second": 5.0,
-      "percentage": 0.16
+      "percentage": 0.17
     },
     {
       "second": 6.0,
-      "percentage": 0.15
+      "percentage": 0.16
     },
     {
       "second": 7.0,
@@ -47,7 +47,7 @@
     },
     {
       "second": 8.0,
-      "percentage": 0.11
+      "percentage": 0.12
     },
     {
       "second": 9.0,
@@ -55,18 +55,22 @@
     },
     {
       "second": 10.0,
+      "percentage": 0.09
+    },
+    {
+      "second": 11.0,
       "percentage": 0.08
     },
     {
-      "second": 12.0,
+      "second": 13.0,
       "percentage": 0.07
     },
     {
-      "second": 13.0,
+      "second": 15.0,
       "percentage": 0.06
     },
     {
-      "second": 15.0,
+      "second": 19.0,
       "percentage": 0.05
     },
     {
@@ -82,7 +86,7 @@
       "percentage": 0.02
     },
     {
-      "second": 55.0,
+      "second": 47.0,
       "percentage": 0.01
     },
     {

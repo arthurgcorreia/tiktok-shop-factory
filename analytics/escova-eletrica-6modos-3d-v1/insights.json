@@ -1,0 +1,268 @@
+{
+  "slug": "escova-eletrica-6modos-3d-v1",
+  "caption": "Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos",
+  "views": 92,
+  "avgWatch": 1.85,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-25T13:32:00-03:00",
+  "postId": "7723272622741409025",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723272622741409025",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.22,
+  "firstScene": "s01: Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
+  "hasTimeline": true,
+  "duration": 55.31,
+  "at1": 0.47,
+  "at2": 0.11,
+  "at3": 0.08,
+  "dropAt1": 0.53,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.11,
+      "drop": 0.89,
+      "sceneId": "s01",
+      "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)."
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 5.14,
+      "end": 6.86,
+      "atStart": 0.03965,
+      "atEnd": 0.03535,
+      "drop": 0.004299999999999998,
+      "sceneId": "s02",
+      "sceneDesc": "Ventilador de mesa 3D massinha com cara brava (3 botões) ao lado do personagem adulto Bruno rindo."
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 42.97587,
+      "end": 45.97587,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s14",
+      "sceneDesc": "Reveal hero do kit oficial real recortado em português (escova + caixa 3 cores + 4 refis + USB) sobre hero_product_stage (~77%)."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 50.52,
+      "end": 55.31,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s16",
+      "sceneDesc": "Bruno adulto sorrindo feliz ao lado do kit oficial real recortado com espaço livre no canto inferior esquerdo para a seta do carrinho."
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.53,
+      "perSecond": 0.53,
+      "fromPct": 1.0,
+      "toPct": 0.47,
+      "sceneId": "s01",
+      "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.36,
+      "perSecond": 0.36,
+      "fromPct": 0.47,
+      "toPct": 0.11,
+      "sceneId": "s01",
+      "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.03,
+      "perSecond": 0.03,
+      "fromPct": 0.11,
+      "toPct": 0.08,
+      "sceneId": "s01",
+      "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 5.14,
+      "atStart": 1.0,
+      "atEnd": 0.03965,
+      "drop": 0.96035
+    },
+    {
+      "id": "s02",
+      "desc": "Ventilador de mesa 3D massinha com cara brava (3 botões) ao lado do personagem adulto Bruno rindo.",
+      "kind": "character",
+      "start": 5.14,
+      "end": 6.86,
+      "atStart": 0.03965,
+      "atEnd": 0.03535,
+      "drop": 0.004299999999999998
+    },
+    {
+      "id": "s03",
+      "desc": "Bruno adulto com calendário 3D de 6 dias acendendo em sequência + foto real recortada da escova.",
+      "kind": "character",
+      "start": 6.86,
+      "end": 10.64,
+      "atStart": 0.03535,
+      "atEnd": 0.027657142857142852,
+      "drop": 0.007692857142857147
+    },
+    {
+      "id": "s04",
+      "desc": "Dia 1 Iniciante: Bruno adulto rindo com pena 3D flutuando + foto real recortada da escova vibrando leve.",
+      "kind": "other",
+      "start": 10.64,
+      "end": 14.52,
+      "atStart": 0.027657142857142852,
+      "atEnd": 0.022114285714285715,
+      "drop": 0.005542857142857138
+    },
+    {
+      "id": "s05",
+      "desc": "Dia 2 Suave: Bruno adulto flutuando relaxado em nuvem 3D massinha + foto real da escova.",
+      "kind": "other",
+      "start": 14.52,
+      "end": 18.06,
+      "atStart": 0.022114285714285715,
+      "atEnd": 0.01705714285714286,
+      "drop": 0.005057142857142854
+    },
+    {
+      "id": "s06",
+      "desc": "Dia 3 Limpeza: arcada de dentes 3D massinha recebendo ondas azuis com a foto real da escova ao lado.",
+      "kind": "other",
+      "start": 18.06,
+      "end": 21.16,
+      "atStart": 0.01705714285714286,
+      "atEnd": 0.012628571428571428,
+      "drop": 0.004428571428571433
+    },
+    {
+      "id": "s07",
+      "desc": "Dia 4 Polimento: dente 3D gigante ficando branco espelhado com estrelinhas 3D e barra de brilho a 100%.",
+      "kind": "satisfying",
+      "start": 21.16,
+      "end": 25.86,
+      "atStart": 0.012628571428571428,
+      "atEnd": 0.0071400000000000005,
+      "drop": 0.005488571428571428
+    },
+    {
+      "id": "s08",
+      "desc": "Modo Massagem: Bruno adulto de toalha na cabeça num spa 3D com velas, bambus e corações subindo.",
+      "kind": "other",
+      "start": 25.86,
+      "end": 28.22,
+      "atStart": 0.0071400000000000005,
+      "atEnd": 0.004780000000000001,
+      "drop": 0.0023599999999999993
+    },
+    {
+      "id": "s09",
+      "desc": "Mito derrubado em tom vermelho com X vermelho 3D girando e gengiva 3D irritada sob pressão excessiva.",
+      "kind": "myth",
+      "start": 28.22,
+      "end": 30.7,
+      "atStart": 0.004780000000000001,
+      "atEnd": 0.002300000000000001,
+      "drop": 0.0024800000000000004
+    },
+    {
+      "id": "s10",
+      "desc": "Jeito errado: corte transversal 3D dos dentes e gengiva irritada com placa amarela acumulada nos cantos.",
+      "kind": "wrong",
+      "start": 30.7,
+      "end": 33.38,
+      "atStart": 0.002300000000000001,
+      "atEnd": 0.0,
+      "drop": 0.002300000000000001
+    },
+    {
+      "id": "s11",
+      "desc": "Corte transversal 3D dos dentes e gengiva saudável: ondas sônicas azuis varrem a placa entre os dentes com a foto real da escova guiando (sem modelar a escova nem abrir interior inventado).",
+      "kind": "mechanism",
+      "start": 33.38,
+      "end": 37.52,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "Torneira 3D massinha soltando jato d'água e gotinhas 3D sobre a foto real recortada da escova (IPX7).",
+      "kind": "tip",
+      "start": 37.52,
+      "end": 39.76,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Foto real recortada da escova + foto real recortada do refil animando o encaixe da cabeça trocável.",
+      "kind": "howto",
+      "start": 39.76,
+      "end": 42.98,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "Reveal hero do kit oficial real recortado em português (escova + caixa 3 cores + 4 refis + USB) sobre hero_product_stage (~77%).",
+      "kind": "product",
+      "start": 42.98,
+      "end": 49.12,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "Ventilador 3D bravo derrotado ao lado da foto real recortada da escova em destaque.",
+      "kind": "other",
+      "start": 49.12,
+      "end": 50.52,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s16",
+      "desc": "Bruno adulto sorrindo feliz ao lado do kit oficial real recortado com espaço livre no canto inferior esquerdo para a seta do carrinho.",
+      "kind": "cta",
+      "start": 50.52,
+      "end": 55.31,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

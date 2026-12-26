@@ -1,8 +1,8 @@
 {
   "slug": "travesseiro-cervical-borboleta-3d-v1",
   "caption": "Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 #tiktokshopbrasil #sono #dormir #postura #travesseiro",
-  "views": 390,
-  "avgWatch": 2.56,
+  "views": 512,
+  "avgWatch": 2.61,
   "fullWatch": 0.009000000000000001,
   "publishedAt": "2026-12-24T19:02:00-03:00",
   "postId": "7722994437206347028",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": true,
-  "ageHours": 14.63,
+  "ageHours": 38.72,
   "firstScene": "s01: Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
   "hasTimeline": true,
   "duration": 55.13,
-  "at1": 0.4,
-  "at2": 0.21,
+  "at1": 0.41,
+  "at2": 0.22,
   "at3": 0.15,
-  "dropAt1": 0.6,
+  "dropAt1": 0.5900000000000001,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.21,
-      "drop": 0.79,
+      "atEnd": 0.22,
+      "drop": 0.78,
       "sceneId": "s01",
       "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo"
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.6,
-      "perSecond": 0.6,
+      "drop": 0.5900000000000001,
+      "perSecond": 0.5900000000000001,
       "fromPct": 1.0,
-      "toPct": 0.4,
+      "toPct": 0.41,
       "sceneId": "s01",
       "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.19000000000000003,
-      "perSecond": 0.19000000000000003,
-      "fromPct": 0.4,
-      "toPct": 0.21,
+      "drop": 0.18999999999999997,
+      "perSecond": 0.18999999999999997,
+      "fromPct": 0.41,
+      "toPct": 0.22,
       "sceneId": "s01",
       "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.06,
-      "perSecond": 0.06,
-      "fromPct": 0.21,
+      "drop": 0.07,
+      "perSecond": 0.07,
+      "fromPct": 0.22,
       "toPct": 0.15,
       "sceneId": "s01",
       "sceneDesc": "Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.76,
       "atStart": 1.0,
-      "atEnd": 0.1644,
-      "drop": 0.8356
+      "atEnd": 0.1668,
+      "drop": 0.8331999999999999
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 2.76,
       "end": 5.54,
-      "atStart": 0.1644,
+      "atStart": 0.1668,
       "atEnd": 0.07919999999999999,
-      "drop": 0.0852
+      "drop": 0.08760000000000001
     },
     {
       "id": "s03",

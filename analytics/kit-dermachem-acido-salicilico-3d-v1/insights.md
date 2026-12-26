@@ -5,8 +5,8 @@
 - Post: `7721306410247572756`
 - Legenda que foi ao ar: Lava o rosto todo dia e o cravo volta no mesmo lugar? 👀 O seu também volta? #skincare #acne #cuidadoscomapele #peleoleosa #tiktokshopbrasil
 - Publicado em: 2026-12-20T08:00:00-03:00
-- Views: 4314 · tempo médio: 4 s · viram até o fim: 0,6%
-- No segundo 1 ainda estão 59% (saíram 41%). No segundo 2: 34%. No segundo 3: 27%.
+- Views: 4386 · tempo médio: 4 s · viram até o fim: 0,5%
+- No segundo 1 ainda estão 58% (saíram 42%). No segundo 2: 34%. No segundo 3: 27%.
 - Snapshot: `48h`
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
 
@@ -19,6 +19,6 @@
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−41%): 100% → 59%.
-- **1 s → 2 s** (−25%): 59% → 34%.
+- **0 s → 1 s** (−42%): 100% → 58%.
+- **1 s → 2 s** (−24%): 58% → 34%.
 - **2 s → 3 s** (−7%): 34% → 27%.

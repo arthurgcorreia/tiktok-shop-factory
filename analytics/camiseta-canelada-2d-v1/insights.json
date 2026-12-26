@@ -1,9 +1,9 @@
 {
   "slug": "camiseta-canelada-2d-v1",
   "caption": "Por que a mesma pessoa parece ter outro corpo só trocando a camiseta? 👀 #tiktokshopbrasil #modamasculina #estilomasculino #camiseta #estilo",
-  "views": 739,
+  "views": 769,
   "avgWatch": 6.32,
-  "fullWatch": 0.008,
+  "fullWatch": 0.009000000000000001,
   "publishedAt": "2026-12-20T06:14:00-03:00",
   "postId": "7721312199565643029",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7721312199565643029",
@@ -11,12 +11,12 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 123.43,
+  "ageHours": 147.52,
   "firstScene": "s01: gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
   "hasTimeline": true,
   "duration": 54.97,
   "at1": 0.72,
-  "at2": 0.57,
+  "at2": 0.56,
   "at3": 0.47,
   "dropAt1": 0.28,
   "moments": [
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.57,
-      "drop": 0.43000000000000005,
+      "atEnd": 0.56,
+      "drop": 0.43999999999999995,
       "sceneId": "s01",
       "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 40.567859999999996,
       "end": 43.567859999999996,
-      "atStart": 0.01,
+      "atStart": 0.01072023333333334,
       "atEnd": 0.01,
-      "drop": 0.0,
+      "drop": 0.000720233333333339,
       "sceneId": "s15",
       "sceneDesc": "reveal do recorte real em alta resolução da Camiseta Americana Canelada com selo RIBANA FIRME"
     },
@@ -81,22 +81,22 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.15000000000000002,
-      "perSecond": 0.15000000000000002,
+      "drop": 0.15999999999999992,
+      "perSecond": 0.15999999999999992,
       "fromPct": 0.72,
-      "toPct": 0.57,
+      "toPct": 0.56,
       "sceneId": "s01",
       "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
       "moment": "hook",
       "events": []
     },
     {
-      "fromS": 2.0,
-      "toS": 3.0,
+      "fromS": 3.0,
+      "toS": 4.0,
       "drop": 0.09999999999999998,
       "perSecond": 0.09999999999999998,
-      "fromPct": 0.57,
-      "toPct": 0.47,
+      "fromPct": 0.47,
+      "toPct": 0.37,
       "sceneId": "s01",
       "sceneDesc": "gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame",
       "moment": "character",
@@ -141,8 +141,8 @@
       "start": 9.56,
       "end": 13.62,
       "atStart": 0.1288,
-      "atEnd": 0.09380000000000001,
-      "drop": 0.03499999999999999
+      "atEnd": 0.09190000000000001,
+      "drop": 0.03689999999999999
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "myth",
       "start": 13.62,
       "end": 16.44,
-      "atStart": 0.09380000000000001,
+      "atStart": 0.09190000000000001,
       "atEnd": 0.08186666666666666,
-      "drop": 0.011933333333333351
+      "drop": 0.010033333333333352
     },
     {
       "id": "s06",
@@ -161,8 +161,8 @@
       "start": 16.44,
       "end": 19.62,
       "atStart": 0.08186666666666666,
-      "atEnd": 0.06189999999999999,
-      "drop": 0.019966666666666667
+      "atEnd": 0.0638,
+      "drop": 0.01806666666666666
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "wrong",
       "start": 19.62,
       "end": 23.04,
-      "atStart": 0.06189999999999999,
+      "atStart": 0.0638,
       "atEnd": 0.049800000000000004,
-      "drop": 0.012099999999999986
+      "drop": 0.013999999999999992
     },
     {
       "id": "s08",
@@ -201,8 +201,8 @@
       "start": 28.18,
       "end": 30.38,
       "atStart": 0.032049999999999995,
-      "atEnd": 0.027240000000000004,
-      "drop": 0.004809999999999991
+      "atEnd": 0.0277,
+      "drop": 0.004349999999999996
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "mechanism",
       "start": 30.38,
       "end": 32.64,
-      "atStart": 0.027240000000000004,
-      "atEnd": 0.022719999999999997,
-      "drop": 0.004520000000000007
+      "atStart": 0.0277,
+      "atEnd": 0.023933333333333334,
+      "drop": 0.0037666666666666647
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "mechanism",
       "start": 32.64,
       "end": 35.52,
-      "atStart": 0.022719999999999997,
-      "atEnd": 0.01746666666666666,
-      "drop": 0.0052533333333333355
+      "atStart": 0.023933333333333334,
+      "atEnd": 0.01913333333333333,
+      "drop": 0.004800000000000006
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "satisfying",
       "start": 35.52,
       "end": 37.68,
-      "atStart": 0.01746666666666666,
-      "atEnd": 0.013866666666666666,
-      "drop": 0.0035999999999999956
+      "atStart": 0.01913333333333333,
+      "atEnd": 0.015533333333333336,
+      "drop": 0.003599999999999992
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "satisfying",
       "start": 37.68,
       "end": 40.48,
-      "atStart": 0.013866666666666666,
-      "atEnd": 0.010000000000000002,
-      "drop": 0.003866666666666664
+      "atStart": 0.015533333333333336,
+      "atEnd": 0.010866666666666674,
+      "drop": 0.004666666666666663
     },
     {
       "id": "s15",
@@ -250,9 +250,9 @@
       "kind": "product",
       "start": 40.48,
       "end": 45.96,
-      "atStart": 0.010000000000000002,
-      "atEnd": 0.010000000000000002,
-      "drop": 0.0
+      "atStart": 0.010866666666666674,
+      "atEnd": 0.01,
+      "drop": 0.0008666666666666736
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "product",
       "start": 45.96,
       "end": 48.84,
-      "atStart": 0.010000000000000002,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": 1.734723475976807e-18
+      "drop": 0.0
     },
     {
       "id": "s17",

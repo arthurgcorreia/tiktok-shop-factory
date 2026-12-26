@@ -1,0 +1,258 @@
+{
+  "slug": "kit-barba-navalhete-classico-3d-v1",
+  "caption": "A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro",
+  "views": 3850,
+  "avgWatch": 4.88,
+  "fullWatch": 0.003,
+  "publishedAt": "2026-12-25T11:57:00-03:00",
+  "postId": "7723255784498269461",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723255784498269461",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 21.8,
+  "firstScene": "s01: Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
+  "hasTimeline": true,
+  "duration": 58.79,
+  "at1": 0.6,
+  "at2": 0.37,
+  "at3": 0.28,
+  "dropAt1": 0.4,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.37,
+      "drop": 0.63,
+      "sceneId": "s01",
+      "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 2.9,
+      "end": 7.38,
+      "atStart": 0.28900000000000003,
+      "atEnd": 0.1548,
+      "drop": 0.13420000000000004,
+      "sceneId": "s02",
+      "sceneDesc": "Close alternado expressivo nos dois rostos 3D comparando acabamento da borda"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 41.21178999999999,
+      "end": 44.21178999999999,
+      "atStart": 0.01541172857142858,
+      "atEnd": 0.011126014285714294,
+      "drop": 0.004285714285714285,
+      "sceneId": "s12",
+      "sceneDesc": "Revelação triunfal do kit completo em foto original real recortada em estúdio dourado quente"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 49.82,
+      "end": 54.34,
+      "atStart": 0.003114285714285714,
+      "atEnd": 0.0,
+      "drop": 0.003114285714285714,
+      "sceneId": "s14",
+      "sceneDesc": "Personagem 3D confiante + foto original real do kit completo + seta animada apontando para o canto inferior esquerdo"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.4,
+      "perSecond": 0.4,
+      "fromPct": 1.0,
+      "toPct": 0.6,
+      "sceneId": "s01",
+      "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.22999999999999998,
+      "perSecond": 0.22999999999999998,
+      "fromPct": 0.6,
+      "toPct": 0.37,
+      "sceneId": "s01",
+      "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.08999999999999997,
+      "perSecond": 0.08999999999999997,
+      "fromPct": 0.37,
+      "toPct": 0.28,
+      "sceneId": "s01",
+      "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.9,
+      "atStart": 1.0,
+      "atEnd": 0.28900000000000003,
+      "drop": 0.711
+    },
+    {
+      "id": "s02",
+      "desc": "Close alternado expressivo nos dois rostos 3D comparando acabamento da borda",
+      "kind": "character",
+      "start": 2.9,
+      "end": 7.38,
+      "atStart": 0.28900000000000003,
+      "atEnd": 0.1548,
+      "drop": 0.13420000000000004
+    },
+    {
+      "id": "s03",
+      "desc": "Close 3/4 do rosto 3D com linha-guia amarela luminosa na bochecha mostrando os pelos fora da borda",
+      "kind": "problem",
+      "start": 7.38,
+      "end": 9.86,
+      "atStart": 0.1548,
+      "atEnd": 0.1114,
+      "drop": 0.043399999999999994
+    },
+    {
+      "id": "s04",
+      "desc": "Prop genérico de cartucho descartável tampando a linha amarela na bochecha",
+      "kind": "wrong",
+      "start": 9.86,
+      "end": 14.52,
+      "atStart": 0.1114,
+      "atEnd": 0.07493333333333335,
+      "drop": 0.03646666666666665
+    },
+    {
+      "id": "s05",
+      "desc": "Personagem 3D tentando igualar os dois lados e baixando a linha demais com expressão tensa",
+      "kind": "problem",
+      "start": 14.52,
+      "end": 18.36,
+      "atStart": 0.07493333333333335,
+      "atEnd": 0.0641,
+      "drop": 0.010833333333333348
+    },
+    {
+      "id": "s06",
+      "desc": "Barba some e sobra só bigode com expressão de susto/desespero no personagem 3D",
+      "kind": "myth",
+      "start": 18.36,
+      "end": 19.24,
+      "atStart": 0.0641,
+      "atEnd": 0.061900000000000004,
+      "drop": 0.0022000000000000006
+    },
+    {
+      "id": "s07",
+      "desc": "Foto original real recortada do navalhete preto em estúdio 3D azul destacando o fio reto fininho",
+      "kind": "mechanism",
+      "start": 19.24,
+      "end": 24.82,
+      "atStart": 0.061900000000000004,
+      "atEnd": 0.035449999999999995,
+      "drop": 0.026450000000000008
+    },
+    {
+      "id": "s08",
+      "desc": "Close 3/4 do rosto 3D com a foto real do navalhete alinhada à linha verde removendo pelos excedentes",
+      "kind": "satisfying",
+      "start": 24.82,
+      "end": 28.22,
+      "atStart": 0.035449999999999995,
+      "atEnd": 0.028890909090909092,
+      "drop": 0.006559090909090903
+    },
+    {
+      "id": "s09",
+      "desc": "Ângulo dramático do pescoço com pelos e expressão de medo com o navalhete se aproximando",
+      "kind": "problem",
+      "start": 28.22,
+      "end": 30.62,
+      "atStart": 0.028890909090909092,
+      "atEnd": 0.02670909090909091,
+      "drop": 0.0021818181818181806
+    },
+    {
+      "id": "s10",
+      "desc": "Foto original real do barbeador clássico cromado + caixa de lâminas em estúdio 3D com destaque na beiradinha segura",
+      "kind": "mechanism",
+      "start": 30.62,
+      "end": 35.32,
+      "atStart": 0.02670909090909091,
+      "atEnd": 0.022436363636363636,
+      "drop": 0.004272727272727275
+    },
+    {
+      "id": "s11",
+      "desc": "Foto original real das lâminas trocando ao lado do cabo cromado eterno em estúdio verde",
+      "kind": "tip",
+      "start": 35.32,
+      "end": 41.2,
+      "atStart": 0.022436363636363636,
+      "atEnd": 0.015428571428571427,
+      "drop": 0.007007792207792209
+    },
+    {
+      "id": "s12",
+      "desc": "Revelação triunfal do kit completo em foto original real recortada em estúdio dourado quente",
+      "kind": "product",
+      "start": 41.2,
+      "end": 45.74,
+      "atStart": 0.015428571428571427,
+      "atEnd": 0.00894285714285714,
+      "drop": 0.006485714285714287
+    },
+    {
+      "id": "s13",
+      "desc": "Os dois personagens 3D lado a lado com a borda perfeitamente alinhada e linha verde de aprovação",
+      "kind": "satisfying",
+      "start": 45.74,
+      "end": 49.82,
+      "atStart": 0.00894285714285714,
+      "atEnd": 0.003114285714285714,
+      "drop": 0.005828571428571426
+    },
+    {
+      "id": "s14",
+      "desc": "Personagem 3D confiante + foto original real do kit completo + seta animada apontando para o canto inferior esquerdo",
+      "kind": "cta",
+      "start": 49.82,
+      "end": 54.34,
+      "atStart": 0.003114285714285714,
+      "atEnd": 0.0,
+      "drop": 0.003114285714285714
+    },
+    {
+      "id": "s15",
+      "desc": "Close simpático do personagem 3D sorrindo com pergunta para comentários",
+      "kind": "cta",
+      "start": 54.34,
+      "end": 58.79,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

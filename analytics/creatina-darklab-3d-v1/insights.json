@@ -1,24 +1,24 @@
 {
   "slug": "creatina-darklab-3d-v1",
   "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",
-  "views": 213,
-  "avgWatch": 5.15,
-  "fullWatch": 0.013000000000000001,
+  "views": 420,
+  "avgWatch": 5.2,
+  "fullWatch": 0.008,
   "publishedAt": "2026-12-24T07:00:00-03:00",
   "postId": "7722694831478443284",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722694831478443284",
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 26.67,
+  "early": false,
+  "ageHours": 50.75,
   "firstScene": "s01: Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
   "hasTimeline": true,
   "duration": 55.35,
-  "at1": 0.66,
-  "at2": 0.46,
-  "at3": 0.34,
-  "dropAt1": 0.33999999999999997,
+  "at1": 0.69,
+  "at2": 0.47,
+  "at3": 0.36,
+  "dropAt1": 0.31000000000000005,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.46,
-      "drop": 0.54,
+      "atEnd": 0.47,
+      "drop": 0.53,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 5.08,
       "end": 7.4,
-      "atStart": 0.2084,
-      "atEnd": 0.148,
-      "drop": 0.06040000000000001,
+      "atStart": 0.2284,
+      "atEnd": 0.154,
+      "drop": 0.0744,
       "sceneId": "s02",
       "sceneDesc": "Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 41.23575,
       "end": 44.23575,
-      "atStart": 0.02145486842105263,
-      "atEnd": 0.019663214285714284,
-      "drop": 0.0017916541353383449,
+      "atStart": 0.013455312499999997,
+      "atEnd": 0.01,
+      "drop": 0.0034553124999999966,
       "sceneId": "s14",
       "sceneDesc": "Palco hero 3D (env_studio_stage + arco luminoso no topo) com foto real recortada da Creatina Pura Dark Lab 300g inteira no pedestal"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 48.72,
       "end": 55.35,
-      "atStart": 0.01325714285714286,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": 0.0032571428571428595,
+      "drop": 0.0,
       "sceneId": "s16",
       "sceneDesc": "Bruno adulto resolvido 30 dias depois, braço firme e sorriso + Creatina Dark Lab no palco + seta pro carrinho"
     }
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.33999999999999997,
-      "perSecond": 0.33999999999999997,
+      "drop": 0.31000000000000005,
+      "perSecond": 0.31000000000000005,
       "fromPct": 1.0,
-      "toPct": 0.66,
+      "toPct": 0.69,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.2,
-      "perSecond": 0.2,
-      "fromPct": 0.66,
-      "toPct": 0.46,
+      "drop": 0.21999999999999997,
+      "perSecond": 0.21999999999999997,
+      "fromPct": 0.69,
+      "toPct": 0.47,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.12,
-      "perSecond": 0.12,
-      "fromPct": 0.46,
-      "toPct": 0.34,
+      "drop": 0.10999999999999999,
+      "perSecond": 0.10999999999999999,
+      "fromPct": 0.47,
+      "toPct": 0.36,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 5.08,
       "atStart": 1.0,
-      "atEnd": 0.2084,
-      "drop": 0.7916
+      "atEnd": 0.2284,
+      "drop": 0.7716000000000001
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "character",
       "start": 5.08,
       "end": 7.4,
-      "atStart": 0.2084,
-      "atEnd": 0.148,
-      "drop": 0.06040000000000001
+      "atStart": 0.2284,
+      "atEnd": 0.154,
+      "drop": 0.0744
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "character",
       "start": 7.4,
       "end": 12.26,
-      "atStart": 0.148,
-      "atEnd": 0.0874,
-      "drop": 0.06059999999999999
+      "atStart": 0.154,
+      "atEnd": 0.07913333333333335,
+      "drop": 0.07486666666666665
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 12.26,
       "end": 14.4,
-      "atStart": 0.0874,
-      "atEnd": 0.07300000000000001,
-      "drop": 0.014399999999999996
+      "atStart": 0.07913333333333335,
+      "atEnd": 0.07200000000000001,
+      "drop": 0.007133333333333339
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem",
       "start": 14.4,
       "end": 17.46,
-      "atStart": 0.07300000000000001,
+      "atStart": 0.07200000000000001,
       "atEnd": 0.057699999999999994,
-      "drop": 0.015300000000000015
+      "drop": 0.014300000000000014
     },
     {
       "id": "s06",
@@ -181,8 +181,8 @@
       "start": 23.06,
       "end": 25.46,
       "atStart": 0.034850000000000006,
-      "atEnd": 0.029757894736842105,
-      "drop": 0.005092105263157901
+      "atEnd": 0.02958181818181818,
+      "drop": 0.005268181818181825
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "satisfying",
       "start": 25.46,
       "end": 29.16,
-      "atStart": 0.029757894736842105,
-      "atEnd": 0.02781052631578947,
-      "drop": 0.0019473684210526351
+      "atStart": 0.02958181818181818,
+      "atEnd": 0.026218181818181818,
+      "drop": 0.003363636363636364
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "myth",
       "start": 29.16,
       "end": 30.2,
-      "atStart": 0.02781052631578947,
-      "atEnd": 0.02726315789473684,
-      "drop": 0.0005473684210526297
+      "atStart": 0.026218181818181818,
+      "atEnd": 0.025272727272727273,
+      "drop": 0.0009454545454545445
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "myth",
       "start": 30.2,
       "end": 34.24,
-      "atStart": 0.02726315789473684,
-      "atEnd": 0.02513684210526316,
-      "drop": 0.002126315789473681
+      "atStart": 0.025272727272727273,
+      "atEnd": 0.0216,
+      "drop": 0.003672727272727272
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "wrong",
       "start": 34.24,
       "end": 38.22,
-      "atStart": 0.02513684210526316,
-      "atEnd": 0.023042105263157895,
-      "drop": 0.002094736842105264
+      "atStart": 0.0216,
+      "atEnd": 0.017225,
+      "drop": 0.004375
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "tip",
       "start": 38.22,
       "end": 41.22,
-      "atStart": 0.023042105263157895,
-      "atEnd": 0.021463157894736844,
-      "drop": 0.0015789473684210513
+      "atStart": 0.017225,
+      "atEnd": 0.013475,
+      "drop": 0.00375
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "product",
       "start": 41.22,
       "end": 46.52,
-      "atStart": 0.021463157894736844,
-      "atEnd": 0.016399999999999998,
-      "drop": 0.005063157894736846
+      "atStart": 0.013475,
+      "atEnd": 0.01,
+      "drop": 0.0034750000000000007
     },
     {
       "id": "s15",
@@ -250,9 +250,9 @@
       "kind": "howto",
       "start": 46.52,
       "end": 48.72,
-      "atStart": 0.016399999999999998,
-      "atEnd": 0.01325714285714286,
-      "drop": 0.003142857142857138
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "cta",
       "start": 48.72,
       "end": 55.35,
-      "atStart": 0.01325714285714286,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": 0.0032571428571428595
+      "drop": 0.0
     }
   ]
 }
