@@ -114,10 +114,17 @@ python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-video
 ```
 
 1. Coleta por HTTP os vídeos em alta com produto no Brasil em `https://soldtrack.io/top/videos` (URL do vídeo, @criador, produto, preço, data, visualizações) e salva o ranking de produtos de `https://soldtrack.io/top` e `https://soldtrack.io/top/em-alta` em `soldtrack_rankings.json`.
-2. Lê o radar editável `config/radar_perfis_ia.json` (perfis de criadores IA/explicadores que já serviram de referência) e puxa os últimos vídeos de cada perfil com `yt-dlp --flat-playlist` (timeout curto por perfil; perfil com erro é ignorado sem travar).
+2. Lê o radar editável `config/radar_perfis_ia.json` (perfis de criadores IA/explicadores que já serviram de referência) e puxa os últimos 30 vídeos de cada perfil (`--radar-limit 30`) com `yt-dlp --flat-playlist` (timeout por perfil; perfil com erro é ignorado sem travar).
 3. Deduplica contra `deliveries/*/deliverable.json` e contra o histórico `--seen-file /workspace/garimpo-ia/seen.json`. O histórico só é gravado com `--mark-seen` ou depois, com `--mark-seen-only`, para permitir re-teste limpo.
 4. Busca capa e metadados de cada candidato pelo oEmbed público do TikTok (em paralelo). Quando o oEmbed não traz `thumbnail_url`, a capa vem do JSON público da página do vídeo ou da miniatura do yt-dlp. Candidato sem capa é trocado pelo próximo.
 5. Gera **uma única grade** `/workspace/garimpo-ia/grade.jpg` (5 colunas, selo `#NN` grande, barra com @criador, views e produto) e `/workspace/garimpo-ia/candidates.json`. O agente olha **só a `grade.jpg`**, marca quais `#NN` são vídeos de IA / 3D / 2D animados e usa o link do vídeo + produto desses candidatos.
+
+**Piso viral obrigatório (regra permanente desde 26/12/2026, 10:06 BRT, pedido do Arthur):** é **proibido usar vídeo de referência flopado ou com poucas views**. Toda referência do TikTok Shop usada pela descoberta ou pela produção (2D ou 3D, rotina agendada ou pedido manual) tem que ser um vídeo viral comprovado, com **no mínimo 50.000 views reais verificadas** (`--min-views 50000`, padrão do script). Motivo: os 3 vídeos 2D da madrugada de 26/12/2026 saíram de referências flopadas (`roda-abdominal-100-dias-2d-v1` com 58 views, `barra-fixa-100-dias-2d-v1` com 32 views, `tapete-gelado-pet-2d-v1` com 212 views), porque o radar pegava só os uploads mais recentes de cada perfil.
+
+- O script descarta, **antes** de montar `grade.jpg`, `candidates.json` ou gravar `seen.json`, todo candidato com views desconhecidas (`None`) ou abaixo de `--min-views`. Se o `yt-dlp --flat-playlist` não trouxer `view_count`, ele busca o `playCount` no JSON público da página do vídeo; se continuar desconhecido ou abaixo do piso, o candidato sai.
+- O radar coleta por padrão os últimos 30 vídeos de cada perfil (`--radar-limit 30`), e não só os 3–5 recém-postados. SoldTrack viral e radar viral entram juntos, ordenados por views decrescente. `candidates.json` grava `"minViews"` e o cabeçalho da `grade.jpg` mostra o piso (`>= 50 mil views`).
+- Antes de escolher a referência, confira no `candidates.json` que `views >= minViews` (padrão 50000) e registre `trend.referenceViews` no `research.json`.
+- Se **nenhum** candidato passar do piso, o script sai com código 2: **pare e avise**, em vez de produzir a partir de vídeo flopado. Nunca baixe o piso para preencher a grade.
 
 ## 3. Voz
 - Sempre ElevenLabs voz **Will** `CstacWqMhJQlnfLPxRG4`, modelo **eleven_v4** (o mais novo), seguindo as boas práticas do V4: audio tags (`[curious]`, `[excited]`, `[surprised]`, `[short pause]`), pontuação para ritmo, MAIÚSCULA rara para ênfase, **números por extenso em pt-BR**.

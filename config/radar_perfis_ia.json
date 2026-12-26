@@ -2,8 +2,8 @@
   "version": 1,
   "updatedAt": "2026-12-25",
   "description": "Radar de perfis de criadores de vídeos IA / explicadores (3D massinha, 2D animado/infográfico) do TikTok Shop Brasil. Editável: acrescente ou remova perfis em `profiles`. O script scripts/garimpo_videos_ia.py lê os últimos `videosPerProfile` vídeos de cada perfil com yt-dlp (sem navegador) e monta a grade de capas.",
-  "videosPerProfile": 5,
-  "profileTimeoutSeconds": 12,
+  "videosPerProfile": 30,
+  "profileTimeoutSeconds": 45,
   "profiles": [
     {
       "handle": "mundoinusitado10",

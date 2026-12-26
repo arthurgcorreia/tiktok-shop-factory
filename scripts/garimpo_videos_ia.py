@@ -10,11 +10,15 @@ Fluxo (modo 100% grátis aprovado pelo Arthur em 25/12/2026):
   4. Capa + metadados de cada candidato via https://www.tiktok.com/oembed?url=... (paralelo).
      Quando o oEmbed não traz thumbnail_url, a capa vem do JSON público da própria página
      do vídeo ou da miniatura já devolvida pelo yt-dlp (continua 100% HTTP).
-  5. Monta UMA grade numerada (grade.jpg) + candidates.json. Na rotina, o agente olha só
+  5. Piso viral (desde 26/12/2026, pedido do Arthur): descarta todo candidato com views
+     desconhecidas ou abaixo de --min-views (padrão 50.000) ANTES de montar a grade,
+     o candidates.json ou gravar o seen.json. Views nulas do yt-dlp são buscadas no JSON
+     público da página do vídeo antes do descarte. Os aprovados saem ordenados por views.
+  6. Monta UMA grade numerada (grade.jpg) + candidates.json. Na rotina, o agente olha só
      a grade.jpg para dizer quais #NN são vídeos de IA / 3D / 2D animados.
 
 Uso:
-  python3 scripts/garimpo_videos_ia.py --out-dir <pasta-de-saida, ex.: garimpo-ia> --max-videos 20
+  python3 scripts/garimpo_videos_ia.py --out-dir <pasta-de-saida, ex.: garimpo-ia> --max-videos 20   # piso padrão: --min-views 50000
   python3 scripts/garimpo_videos_ia.py --out-dir <pasta-de-saida, ex.: garimpo-ia> --mark-seen   # grava os candidatos da grade no histórico
 """
 import argparse
@@ -41,6 +45,9 @@ SOLDTRACK = {
     "emAlta": "https://soldtrack.io/top/em-alta",
 }
 VIDEO_RE = re.compile(r"tiktok\.com/@([A-Za-z0-9._]+)/video/(\d{15,})")
+MIN_VIEWS_DEFAULT = 50000  # piso viral obrigatório (Arthur, 26/12/2026): referência flopada é proibida
+RADAR_LIMIT_DEFAULT = 30   # janela por perfil: os 3-5 uploads mais recentes ainda têm poucas views
+RADAR_TIMEOUT_DEFAULT = 45
 ID_RE = re.compile(r"(?:/video/|/v/|embed_product_id\"?\s*[:=]\s*\"?)(\d{15,})")
 
 
@@ -66,7 +73,8 @@ def parse_views(text):
     """'5,2 mi' -> 5200000, '859,2 mil' -> 859200."""
     if not text:
         return None
-    m = re.search(r"([\d.,]+)\s*(mi|mil|bi)?", text.replace("\xa0", " "))
+    # 'mil' antes de 'mi': senão "595,7 mil" casava só "mi" e virava 595,7 milhões.
+    m = re.search(r"([\d.,]+)\s*(mil|mi|bi)?\b", text.replace("\xa0", " "))
     if not m:
         return None
     num = m.group(1)
@@ -203,6 +211,90 @@ def fmt_views(n):
     if n >= 1_000:
         return ("%.1f mil" % (n / 1e3)).replace(".", ",")
     return str(n)
+
+
+# ---------------------------------------------------------------- Piso viral
+def normalize_views(value):
+    """Converte views (int, float, '1234', '45,3 mil') em int; None/inválido -> None."""
+    if value is None or isinstance(value, bool):
+        return None
+    if isinstance(value, (int, float)):
+        return int(value) if value >= 0 else None
+    text = str(value).strip()
+    if not text:
+        return None
+    if text.isdigit():
+        return int(text)
+    return parse_views(text)
+
+
+def passes_min_views(cand, min_views):
+    """True só com views reais verificadas >= min_views. None nunca passa."""
+    v = normalize_views(cand.get("views"))
+    return v is not None and v >= int(min_views)
+
+
+def views_from_page(url, timeout=12, tries=2):
+    """playCount do JSON público da página do vídeo (stats/statsV2). None se não achar."""
+    import time
+    for attempt in range(tries):
+        try:
+            page = http_get(url, timeout=timeout).decode("utf-8", "ignore")
+        except Exception:  # noqa: BLE001
+            page = ""
+        for pat in (r'"statsV2"\s*:\s*\{[^}]*?"playCount"\s*:\s*"?(\d+)"?',
+                    r'"stats"\s*:\s*\{[^}]*?"playCount"\s*:\s*"?(\d+)"?',
+                    r'"playCount"\s*:\s*"?(\d+)"?'):
+            m = re.search(pat, page)
+            if m:
+                return int(m.group(1))
+        time.sleep(0.8 + attempt)
+    return None
+
+
+def fill_missing_views(cands, workers=8):
+    """Para candidatos com views None, tenta o JSON público da página do vídeo."""
+    missing = [c for c in cands if normalize_views(c.get("views")) is None]
+    if not missing:
+        return 0
+    with cf.ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+        vals = list(ex.map(lambda c: views_from_page(c["videoUrl"]), missing))
+    filled = 0
+    for c, v in zip(missing, vals):
+        if v is not None:
+            c["views"] = v
+            c["viewsText"] = fmt_views(v)
+            c["viewsSource"] = "pagina-publica"
+            filled += 1
+    return filled
+
+
+def apply_viral_floor(cands, min_views):
+    """Mantém só views verificadas >= min_views e ordena por views decrescente.
+
+    Retorna (aprovados, {'viewsDesconhecidas': n, 'abaixoDoPiso': n})."""
+    kept, dropped = [], {"viewsDesconhecidas": 0, "abaixoDoPiso": 0}
+    for c in cands:
+        v = normalize_views(c.get("views"))
+        if v is None:
+            dropped["viewsDesconhecidas"] += 1
+            continue
+        c["views"] = v
+        if not c.get("viewsText"):
+            c["viewsText"] = fmt_views(v)
+        if v < int(min_views):
+            dropped["abaixoDoPiso"] += 1
+            continue
+        kept.append(c)
+    kept.sort(key=lambda c: c["views"], reverse=True)
+    return kept, dropped
+
+
+def fmt_floor(min_views):
+    min_views = int(min_views)
+    if min_views >= 1000 and min_views % 1000 == 0:
+        return ">= %d mil views" % (min_views // 1000)
+    return ">= %d views" % min_views
 
 
 # ---------------------------------------------------------------- Dedup
@@ -436,7 +528,7 @@ def wrap_lines(draw, text, f, max_w, max_lines):
     return fixed
 
 
-def build_grid(cands, covers_dir, out_path, cols=5, cw=270, ch=480):
+def build_grid(cands, covers_dir, out_path, cols=5, cw=270, ch=480, min_views=MIN_VIEWS_DEFAULT):
     from PIL import Image, ImageDraw
     n = len(cands)
     cols = max(1, min(cols, n)) if n else 1
@@ -446,8 +538,8 @@ def build_grid(cands, covers_dir, out_path, cols=5, cw=270, ch=480):
     H = head + pad + rows * ch + (rows - 1) * gap + pad
     canvas = Image.new("RGB", (W, H), (18, 20, 26))
     draw = ImageDraw.Draw(canvas)
-    title = "Garimpo TikTok Shop BR · %s · %d candidatos · marque os #NN que são IA / 3D / 2D animado" % (
-        dt.datetime.now().strftime("%d/%m/%Y %H:%M"), n)
+    title = "Garimpo TikTok Shop BR · %s · %d candidatos · piso viral %s · marque os #NN que são IA / 3D / 2D animado" % (
+        dt.datetime.now().strftime("%d/%m/%Y %H:%M"), n, fmt_floor(min_views))
     t, f = fit_text(draw, title, W - 2 * pad, 26)
     draw.text((pad, 18), t, font=f, fill=(255, 255, 255))
     bar_h = 124
@@ -506,6 +598,10 @@ def main():
     ap = argparse.ArgumentParser(description="Garimpo gratuito de vídeos IA do TikTok Shop Brasil")
     ap.add_argument("--out-dir", default=os.environ.get("GARIMPO_OUT_DIR", "garimpo-ia"))
     ap.add_argument("--max-videos", type=int, default=20)
+    ap.add_argument("--min-views", type=int, default=MIN_VIEWS_DEFAULT,
+                    help="piso viral obrigatório: descarta views desconhecidas ou abaixo disso (padrão 50000)")
+    ap.add_argument("--radar-limit", type=int, default=None,
+                    help="vídeos coletados por perfil do radar (padrão %d; ignora videosPerProfile menor do config)" % RADAR_LIMIT_DEFAULT)
     ap.add_argument("--radar", default=os.path.join(REPO, "config", "radar_perfis_ia.json"))
     ap.add_argument("--deliveries", default=os.path.join(REPO, "deliveries"))
     ap.add_argument("--seen-file", default=None, help="padrão: <out-dir>/seen.json")
@@ -523,9 +619,15 @@ def main():
     out = os.path.abspath(args.out_dir)
     if not args.seen_file:
         args.seen_file = os.path.join(out, "seen.json")
+    if args.min_views < 0:
+        ap.error("--min-views não pode ser negativo")
     if args.mark_seen_only:
         prev = json.load(open(os.path.join(out, "candidates.json"), encoding="utf-8"))
-        save_seen(args.seen_file, load_seen(args.seen_file), prev.get("candidates", []))
+        prev_c = prev.get("candidates", [])
+        ok_c = [c for c in prev_c if passes_min_views(c, args.min_views)]
+        if len(ok_c) != len(prev_c):
+            log("piso viral %s: %d candidato(s) abaixo do piso/sem views NÃO gravados no histórico" % (fmt_floor(args.min_views), len(prev_c) - len(ok_c)))
+        save_seen(args.seen_file, load_seen(args.seen_file), ok_c)
         log("histórico atualizado: %s" % args.seen_file)
         return 0
     covers = os.path.join(out, "covers")
@@ -559,8 +661,10 @@ def main():
         except Exception as exc:  # noqa: BLE001
             cfg = {}
             log("radar indisponível: %s" % exc)
-        limit = args.profile_limit or int(cfg.get("videosPerProfile") or 5)
-        timeout = args.profile_timeout or int(cfg.get("profileTimeoutSeconds") or 12)
+        # Janela larga por perfil (padrão 30): os uploads mais recentes ainda têm poucas views e o piso
+        # viral precisa enxergar os vídeos que já viralizaram no perfil.
+        limit = args.radar_limit or args.profile_limit or max(RADAR_LIMIT_DEFAULT, int(cfg.get("videosPerProfile") or 0))
+        timeout = args.profile_timeout or max(RADAR_TIMEOUT_DEFAULT, int(cfg.get("profileTimeoutSeconds") or 0))
         with cf.ThreadPoolExecutor(max_workers=max(1, args.radar_workers)) as ex:
             futs = [ex.submit(radar_profile, h, limit, timeout) for h in profiles]
             for fu in futs:
@@ -575,7 +679,7 @@ def main():
     seen = load_seen(args.seen_file)
     pool, seen_ids = [], set()
     skipped = {"duplicado": 0, "entregue": 0, "visto": 0}
-    radar_sorted = sorted(radar_items, key=lambda c: c.get("timestamp") or 0, reverse=True)
+    radar_sorted = sorted(radar_items, key=lambda c: normalize_views(c.get("views")) or -1, reverse=True)
     for c in list(st_videos) + radar_sorted:
         if c["videoId"] in seen_ids:
             skipped["duplicado"] += 1
@@ -589,19 +693,20 @@ def main():
             continue
         pool.append(c)
 
-    # mistura: SoldTrack primeiro (já ordenado por views), depois radar intercalando perfis
-    st_pool = [c for c in pool if c["source"] == "soldtrack-videos"]
-    rd_pool = [c for c in pool if c["source"] == "radar"]
-    by_profile = {}
-    for c in rd_pool:
-        by_profile.setdefault(c["creator"], []).append(c)
-    inter = []
-    while any(by_profile.values()):
-        for k in list(by_profile):
-            if by_profile[k]:
-                inter.append(by_profile[k].pop(0))
-    n_st = min(len(st_pool), max(1, args.max_videos // 2)) if inter else min(len(st_pool), args.max_videos)
-    order = st_pool[:n_st] + inter + st_pool[n_st:]
+    # 3b. Piso viral: views nulas -> JSON público da página; depois descarta None ou < --min-views.
+    # Acontece ANTES de capas, grade.jpg, candidates.json e seen.json.
+    for c in pool:
+        c["views"] = normalize_views(c.get("views"))
+    filled = fill_missing_views(pool)
+    pool, dropped = apply_viral_floor(pool, args.min_views)
+    skipped.update(dropped)
+    log("Piso viral %s: %d aprovados (views recuperadas da página: %d; abaixo do piso: %d; views desconhecidas: %d)" % (
+        fmt_floor(args.min_views), len(pool), filled, dropped["abaixoDoPiso"], dropped["viewsDesconhecidas"]))
+    if not pool:
+        log("NENHUM candidato viral passou do piso %s. Pare e avise: é proibido produzir a partir de referência flopada." % fmt_floor(args.min_views))
+
+    # ordem única: SoldTrack viral + radar viral juntos, por views decrescente
+    order = pool
 
     # 4. oEmbed + capas (paralelo), em lotes, até completar --max-videos (quem não tem capa é trocado pelo próximo)
     final, no_cover = [], []
@@ -665,15 +770,27 @@ def main():
     # 5. grade
     grid = os.path.join(out, "grade.jpg")
     if final:
-        build_grid(final, covers, grid, cols=args.cols)
+        build_grid(final, covers, grid, cols=args.cols, min_views=args.min_views)
+    # trava final: nada abaixo do piso chega ao candidates.json nem ao seen.json
+    leaked = [c["videoUrl"] for c in final if not passes_min_views(c, args.min_views)]
+    if leaked:
+        log("ERRO: candidato abaixo do piso viral escapou do filtro: %s" % ", ".join(leaked))
+        final = [c for c in final if passes_min_views(c, args.min_views)]
+        for i, c in enumerate(final):
+            c["n"] = "#%02d" % (i + 1)
+        if final:
+            build_grid(final, covers, grid, cols=args.cols, min_views=args.min_views)
     result = {
         "generatedAt": started.isoformat(timespec="seconds"),
+        "minViews": args.min_views,
+        "viralFloor": fmt_floor(args.min_views),
         "grid": grid if final else None,
         "counts": {
             "soldtrackVideos": len(st_videos),
             "radarProfiles": len(profiles),
             "radarProfilesOk": sum(1 for v in radar_status.values() if v["videos"]),
             "radarVideos": len(radar_items),
+            "viralApproved": len(pool),
             "candidatesInGrid": len(final),
             "fromSoldtrackInGrid": sum(1 for c in final if c["source"] == "soldtrack-videos"),
             "fromRadarInGrid": sum(1 for c in final if c["source"] == "radar"),
@@ -690,7 +807,7 @@ def main():
     if args.mark_seen:
         save_seen(args.seen_file, seen, final)
         log("histórico atualizado: %s" % args.seen_file)
-    print(json.dumps({"grid": result["grid"], "candidates": cand_path, "counts": result["counts"]}, ensure_ascii=False, indent=2))
+    print(json.dumps({"grid": result["grid"], "candidates": cand_path, "minViews": args.min_views, "counts": result["counts"]}, ensure_ascii=False, indent=2))
     return 0 if final else 2
 
 
