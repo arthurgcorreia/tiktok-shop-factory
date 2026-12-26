@@ -52,4 +52,6 @@ Este arquivo é a memória do que já foi falado na abertura. Antes de escrever 
 
 | `corda-de-pular-esteira-2d-v1` | 2d | Por que dez minutos pulando corda exigem mais do corpo do que trinta minutos na esteira? | 10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? |
 
+| `roda-abdominal-100-dias-2d-v1` | 2d | O que acontece usando a roda abdominal por cem dias? | O que acontece se usar a roda abdominal por 100 dias? |
+
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.

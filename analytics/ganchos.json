@@ -488,6 +488,18 @@
         "Por que dez minutos pulando corda exigem mais do corpo do que trinta minutos na esteira?",
         "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia?"
       ]
+    },
+    {
+      "slug": "roda-abdominal-100-dias-2d-v1",
+      "format": "2d",
+      "spokenHook": "O que acontece usando a roda abdominal por cem dias?",
+      "captionHook": "O que acontece se usar a roda abdominal por 100 dias?",
+      "usedHookPhrases": [
+        "O que acontece usando a roda abdominal por cem dias?",
+        "O que acontece se usar a roda abdominal por 100 dias?"
+      ],
+      "source": "deliveries/roda-abdominal-100-dias-2d-v1/deliverable.json",
+      "notes": "Produção noturna 2D HyperFrames slot #2 (26/12/2026), referência @achadinhostikkot (7723457775338114312). Produto real Roda Abdominal Vollo VP1010 apenas em foto original recortada; voz Will eleven_v4."
     }
   ]
 }

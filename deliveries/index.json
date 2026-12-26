@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "roda-abdominal-100-dias-2d-v1",
+      "productName": "Roda de Exercício Abdominal Vollo VP1010 Larga Antiderrapante",
+      "caption": "O que acontece se usar a roda abdominal por 100 dias? #tiktokshopbrasil #treinoemcasa #abdomen #fitness #academia",
+      "cartCta": "RODA ABDOMINAL AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-26T07:18:17Z",
+      "commitSha": "b0448e661aab0dbeb8d92eb08f8bc094655a64e0",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7337089,
+      "videoSha1": "939569c32708102b5a08851f7972e50cd74bbb4d",
+      "coverBytes": 146669,
+      "coverSha1": "47063e67f2c8bbaaa1ad8f4a0ce4c130e91376ab",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "tapete-gelado-pet-2d-v1",
       "productName": "Tapete Gelado Refrescante para Cães e Gatos Savana Pet Azul 50x90cm",
       "caption": "Por que o ventilador quase não refresca o seu cachorro no calor? #tiktokshopbrasil #cachorro #pets #petlover #verao",

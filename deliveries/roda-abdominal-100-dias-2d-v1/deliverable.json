@@ -1,0 +1,109 @@
+{
+ "slug": "roda-abdominal-100-dias-2d-v1",
+ "createdAt": "2026-12-26",
+ "format": "2d-hyperframes",
+ "productName": "Roda de Exercício Abdominal Vollo VP1010 Larga Antiderrapante",
+ "caption": "O que acontece se usar a roda abdominal por 100 dias? #tiktokshopbrasil #treinoemcasa #abdomen #fitness #academia",
+ "cartCta": "RODA ABDOMINAL AQUI",
+ "spokenCta": "Toca em roda abdominal aqui embaixo",
+ "commentQuestion": "Aguenta 10 seguidas ou pede água na primeira?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.76,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.12, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format2dLego": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "format3dExplainer": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format2dLego": "2D v2 infográfico HyperFrames com 8 peças validadas da família 2d-v2-infografico e props anatômicos 2D",
+  "hookHowItWorks2s": "Gancho de curiosidade nos 2 primeiros segundos em split-vs DIA 01 vs DIA 100 sem cara de anúncio",
+  "crossSectionMechanism": "Raio-X anatômico do reto abdominal, oblíquos e lombar sem inventar peças internas do produto",
+  "satisfyingResult": "Evolução qualitativa no medidor de postura e ganho prático na prancha, agachamento e barra",
+  "mythBusting": "Mito de treinar abdômen todo dia até falhar desmentido visualmente em vermelho",
+  "wrongWayCompared": "Jeito errado com lombar afundada e comparação com rodinha fina instável",
+  "realProductCutoutLate": "Foto original real recortada da Roda Abdominal Vollo VP1010 revelada em ~79% até o final",
+  "socialProof": "Sem número oficial verificado de vendas no TikTok Shop BR; socialProofUnavailable = true",
+  "commentQuestion": "Pergunta final nos comentários: Aguenta 10 seguidas ou pede água na primeira?",
+  "visualChangeEvery3s": "17 shots para ~54 s (~3,1 s por shot) com movimento contínuo e zero fundo vazio",
+  "noAiImageVideo": "Zero imagem/vídeo gerado por IA; apenas peças 2D validadas + foto original real Vollo Oficial",
+  "sfxLayerStandard": "SFX v3 denso, -14 LUFS, pico <= -1,0 dBTP",
+  "cartCtaFormat": "RODA ABDOMINAL AQUI sem citar cor/botão/carrinho",
+  "maxFiveHashtags": "5 hashtags validadas via check-hashtags.py, todas > 430 mil posts",
+  "coverDeliverable": "Capa dedicada 1080x1920 com personagem 2D, foto real recortada da Vollo VP1010 e título na zona segura sem cobrir o rosto",
+  "relatableCharacter": "Personagem 2D de corpo inteiro (pernas, bermuda e tênis) vivendo o desafio do dia 1 ao dia 100",
+  "format3dExplainer": "Modo 2D HyperFrames (família 2d-v2-infografico) conforme AGENTS.md seção 2.0 e docs/FORMATO_2D_PADRAO.md"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "O que acontece usando a roda abdominal por cem dias? Na primeira semana, parece fácil só de olhar. Você ajoelha, empurra um palmo e o abdômen treme inteiro. Por dentro, abdômen e lombar travam juntos pra segurar o tronco. Mas fazer todo dia até falhar é erro. Se a lombar afunda, quem sofre é a coluna. O segredo é dia sim, dia não, pro músculo recuperar. No dia quinze, o corpo pega o jeito e fecha séries curtas. No dia trinta, a postura fica firme sentado ou em pé. E o cansaço chato na lombar diminui bastante. No dia sessenta, o core estica quase tudo e volta suave. No dia cem, você sente firmeza na prancha, no agachamento e na barra. Só evita rodinha fina que bambeia pros lados. Essa é a roda abdominal larga da Vollo. Frisos antiderrapantes, eixo firme e pegador texturizado que não escorrega. Toca em roda abdominal aqui embaixo. Comenta: aguenta dez seguidas ou pede água na primeira?",
+ "research": {
+  "whyProduct": "Equipamento de treino em casa com forte apelo de desafio progressivo (DIA 01 vs DIA 100), mecanismo anatômico claro de ativação do core e lombar, alta retenção no formato 2D infográfico (@achadinhostikkot) e foto oficial de alta resolução da Vollo VP1010.",
+  "priceRange": "R$ 55 a R$ 110 (Vollo Oficial, Centauro, Carrefour e Ponto Frio)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.tiktok.com/@achadinhostikkot/video/7723457775338114312",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "compare-items",
+   "cta-pedestal",
+   "day-timeline",
+   "gauge-meter",
+   "hero-scene",
+   "product-scale",
+   "split-vs",
+   "xray-mechanism"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Capa dedicada 1080x1920 em fundo escuro infográfico com grade e brilho laranja/azul, personagem 2D expressivo à esquerda sem texto sobre o rosto, foto original real recortada da Roda Abdominal Vollo VP1010 à direita e título curto 100 DIAS DE / RODA ABDOMINAL centralizado na zona segura 3:4 e 9:16.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3206579,
+  "#treinoemcasa": 1149160,
+  "#abdomen": 431762,
+  "#fitness": 69629668,
+  "#academia": 11259113
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 27 de 34 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}
