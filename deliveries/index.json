@@ -4,6 +4,32 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "tapete-gelado-cachorro-3d-v1",
+      "productName": "Tapete Gelado Refrescante para Cães e Gatos Savana Pet Azul 50x90cm",
+      "caption": "Esse verão vai ser pior pro seu cachorro? #tiktokshopbrasil #cachorro #pets #petlover #verao",
+      "cartCta": "TAPETE GELADO AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-26T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 8105669,
+      "videoSha1": "b9fbbc2ccd0692e003db7474b7ef7f05621274a5",
+      "coverBytes": 209569,
+      "coverSha1": "2a072d232ad0f5d780649a20361e9e81b251e69b",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
+    },
+    {
       "id": "barra-fixa-100-dias-2d-v1",
       "productName": "Barra Fixa de Porta Ajustável com Pegada Anatômica Vollo VP1039",
       "caption": "O que acontece se fizer barra fixa em casa por 100 dias? #tiktokshopbrasil #treinoemcasa #calistenia #costas #fitness",

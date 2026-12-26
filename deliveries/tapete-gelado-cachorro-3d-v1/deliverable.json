@@ -1,0 +1,101 @@
+{
+ "slug": "tapete-gelado-cachorro-3d-v1",
+ "createdAt": "2026-12-26",
+ "format": "3d-explainer",
+ "productName": "Tapete Gelado Refrescante para Cães e Gatos Savana Pet Azul 50x90cm",
+ "caption": "Esse verão vai ser pior pro seu cachorro? #tiktokshopbrasil #cachorro #pets #petlover #verao",
+ "cartCta": "TAPETE GELADO AQUI",
+ "spokenCta": "toca em tapete gelado aqui embaixo",
+ "commentQuestion": "O seu cachorro também sofre no calor?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.702,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Amanda Kelly (cachorrinha Mel, voz doce feminina em primeira pessoa) + Will (CTA)",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "Mel narrada em primeira pessoa com voz doce feminina ElevenLabs eleven_v4 copiando a referência; CTA final com Will eleven_v4"
+ },
+ "prerenderChecks": {
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true,
+  "format3dExplainer": true
+ },
+ "prerenderNotes": {
+  "hookHowItWorks2s": "Gancho da referência copiado: a cachorrinha salsicha Mel ofegante no calor já no primeiro frame, falando 'Ah, socorro! Eu tô derretendo, e esse verão vai ser bem pior.'",
+  "crossSectionMechanism": "Explicação de que o cachorro quase não sua (suor só nas patas) e de que o gel puxa o calor do corpo por contato, sem inventar peças internas do produto",
+  "satisfyingResult": "Mel dormindo fresquinha no tapete enquanto o humano derrete no fundo",
+  "mythBusting": "Comparação: humano sua pelo corpo todo e o vento refresca; cachorro quase não sua",
+  "wrongWayCompared": "Chão fervendo e calor acima da média mostrados antes da chegada do tapete",
+  "realProductCutoutLate": "Tapete no chão é a foto original real Savana Pet mapeada em plano; hero com foto original real da embalagem + tapete dobrado entre 65% e 85% (revelação ~70%)",
+  "socialProof": "Sem número oficial verificado de vendas; socialProofUnavailable = true",
+  "commentQuestion": "Pergunta final: comenta se o seu cachorro também sofre no calor",
+  "visualChangeEvery3s": "13 shots em 57 s (~4,4 s por shot) com câmera, personagem, ondas de calor e partículas em movimento contínuo",
+  "noAiImageVideo": "Zero imagem/vídeo gerado por IA; cenas 3D Blender + fotos originais reais do produto Savana Pet",
+  "sfxLayerStandard": "SFX v3 sincronizados, -14,1 LUFS, pico -1,9 dBTP",
+  "cartCtaFormat": "TAPETE GELADO AQUI com seta animada para o canto inferior esquerdo",
+  "maxFiveHashtags": "5 hashtags validadas com check-hashtags.py",
+  "coverDeliverable": "Capa dedicada 1080x1920 renderizada no Blender com Mel e foto real do produto",
+  "relatableCharacter": "Cachorrinha salsicha Mel 3D clay vivendo o calor e falando em primeira pessoa, como na referência"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Ah, socorro! Eu tô derretendo, e esse verão vai ser bem pior. E sabe quem mais sofre? Eu! O El Niño tá muito forte. Lá longe, o mar do Pacífico esquentou, e a previsão é de calor acima da média em boa parte do Brasil. Você sua pelo corpo inteiro, e o ventinho te refresca. Eu quase não suo. O pouquinho que sai, sai só pelas patas, então eu tenho que ofegar, muito. Tá tão quente que até o chão ferve. Aí o meu humano chegou com esse tapete azul, sem tomada, sem geladeira. Então como é que ele gela? Quando eu deito, o calor do meu corpo passa pro gel. É tipo você enfiar a mão na água. Ela puxa o calor umas 20 vezes mais rápido que o ar. Aí o gel espalha esse calor pelo tapete todo e vai soltando no ar. E quando eu levanto, ele gela de novo, sozinho. Agora eu durmo fresquinha, e o único derretendo nessa casa é você. Toca em tapete gelado aqui embaixo. E comenta se o seu cachorro também sofre no calor.",
+ "research": {
+  "whyProduct": "Produto sazonal de verão com mecanismo físico curioso (gel que puxa calor por contato, sem tomada e sem geladeira) narrado pela própria cachorrinha, como na referência viral de 1,9 milhão de views.",
+  "priceRange": "R$ 65 a R$ 110 (Cobasi, Mercado Livre e Amazon BR)",
+  "soldCount": null,
+  "sources": "fotos originais Cobasi/Mercado Livre do Tapete Gelado Savana Pet"
+ },
+ "reference": "https://vt.tiktok.com/ZStR3cPGv/",
+ "referenceViews": 1900000,
+ "audio": {
+  "voice": "ElevenLabs Amanda Kelly (Mel) + Will CstacWqMhJQlnfLPxRG4 (CTA), eleven_v4",
+  "finalLufs": -14.1
+ },
+ "render": {
+  "backend": "runpod",
+  "gpu": "RTX 3070",
+  "costUsd": 0.065,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "frames": 1710,
+  "engine": "blender-4.5-cycles"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "videoQaPassed": true,
+ "coverNotes": "Capa dedicada 1080x1920 construída a partir de render 3D próprio do Blender (não é print do vídeo): Mel, a cachorrinha salsicha clay, sentada sobre a foto original real do tapete gelado, com a foto original real da embalagem Savana Pet e do tapete dobrado à direita, ondas de calor rosas ao fundo e título grande 'SEU CACHORRO SOFRE NO CALOR?' no topo dentro da zona segura, sem cobrir o rosto da Mel.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3210304,
+  "#cachorro": 5164675,
+  "#pets": 17479987,
+  "#petlover": 12804468,
+  "#verao": 1877614
+ },
+ "visualQaReview": "Revisão shot a shot do vídeo final (sheet_01.jpg com 1 quadro por shot, cuts_sheet.jpg antes/depois de cada corte, folha densa a 1 fps, quadros em resolução cheia e cover.jpg), critérios AGENTS.md seção 12.2. Corrigido nesta rodada: (1) s02 (~6,9-8,6 s) a câmera subia para o mapa do El Niño e cortava a Mel na borda inferior — câmera recuada/reenquadrada e shot re-renderizado no RunPod, Mel inteira com o mapa; (2) s09 (36,8-40 s) a Mel era cortada na borda direita — Mel reposicionada, corpo e cauda inteiros; (3) s11 (43,8-47,2 s) a Mel saía pela borda direita — reposicionada, corpo inteiro; (4) pop de aparição adicionado em 00:39.3 para cobrir movimento detectado. Legenda antiga 'ELNINHO' já corrigida para 'EL NIÑO'. Produto sempre em foto original real (tapete no chão, embalagem e tapete dobrado no hero e no CTA). Sem clipping, sem peças flutuando, textos legíveis fora do HUD, cenas animadas, iluminação consistente."
+}
