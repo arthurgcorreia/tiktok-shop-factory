@@ -1,21 +1,21 @@
 # Baseline de retenção
 
-Gerado em 2026-12-26T12:45:00+00:00. Fonte: studio-curves-2026-12-26-import.json.
+Gerado em 2026-12-27T12:40:00+00:00. Fonte: studio-curves-2026-12-27-import-full.json.
 
 Conta @farodeprodutos. Nove vídeos lidos no TikTok Studio em 16/12/2026 estão na faixa de 1–3 dias: a curva atual foi gravada como `snapshot-48h`. O `snapshot-7d` fica para o job diário, quando o post completar 7 dias (ou quando a API devolver a curva final).
 
 ## O que a retenção mostrou
 
-Cada vídeo já postado perde de 20% a 65% dos espectadores no primeiro segundo.
-Aos 2 s, 31 de 39 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.
-Melhor gancho até aqui: `corda-de-pular-esteira-2d-v1` — 80% ainda assistem em 1 s, 61% em 2 s, média 6 s. Legenda que foi ao ar: "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento".
-Primeira cena desse vídeo: Gancho forte no primeiro frame e primeiro segundo (0–2 s): duelo visual 10 MIN CORDA vs 30 MIN ESTEIRA já abre em movimento com personagem expressivo e pergunta curiosa, corrigindo o momento fraco do gancho (0–2 s)..
-O segundo melhor é `kit-shakan-bodysplash-2d-v1` (79% em 1 s). Legenda: "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso". Primeira cena: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'.
+Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.
+Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.
+Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso".
+Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..
+O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: "No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa". 
 Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: "Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa".
 Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..
 Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em "por menos do que você imagina", em Natal-oferta ou na palavra "kit" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.
-Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi "10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento" e a do segundo melhor está acima. A legenda do pior gancho foi "Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa". Não há frase fixa de abertura.
-Observação 3 — segundo 2: `corda-de-pular-esteira-2d-v1` ainda tem 61% aos 2 s; `corda-pular-2d-v1` cai para 20%.
+Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso" e a do segundo melhor está acima. A legenda do pior gancho foi "Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa". Não há frase fixa de abertura.
+Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.
 O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.
 Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando "Como funciona uma corda de pular com rolamento?". Quanto menos parecer anúncio, melhor.
 Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.
@@ -24,58 +24,60 @@ Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do g
 
 | Slug | Views | Média | Em 1 s | Em 2 s | Saída no 1º s | Post |
 |---|---:|---:|---:|---:|---:|---|
-| `corda-de-pular-esteira-2d-v1` | 43 | 6 s | 80% | 61% | 20% | `7723451707694337286` |
-| `kit-shakan-bodysplash-2d-v1` | 2512 | 8,1 s | 79% | 58% | 21% | `7721058182059035925` |
+| `kit-shakan-bodysplash-2d-v1` | 2566 | 8,2 s | 79% | 58% | 21% | `7721058182059035925` |
 | `corda-pular-3d-v1` | 349853 | 9,2 s | 73% | 58% | 27% | `7719439834787564820` |
-| `camiseta-canelada-2d-v1` | 769 | 6,3 s | 72% | 56% | 28% | `7721312199565643029` |
+| `camiseta-canelada-2d-v1` | 787 | 6,3 s | 72% | 56% | 28% | `7721312199565643029` |
 | `hand-grip-2d-v1` | 2211 | 6,5 s | 72% | 50% | 28% | `7720237637054893333` |
 | `kit-morango-natal-3d-v1` | 420 | 8,7 s | 72% | 56% | 28% | `7719293707870178581` |
 | `papa-bolinhas-3d-v2` | 489 | 7 s | 72% | 54% | 28% | `7719133484073127188` |
-| `creatina-darklab-3d-v1` | 420 | 5,2 s | 69% | 47% | 31% | `7722694831478443284` |
-| `handgrip-100-dias-3d-v1` | 94 | 2,2 s | 69% | 34% | 31% | `7723310245186931989` |
+| `corda-de-pular-esteira-2d-v1` | 2134 | 4,8 s | 71% | 50% | 29% | `7723451707694337286` |
+| `creatina-darklab-3d-v1` | 510 | 5,2 s | 69% | 46% | 31% | `7722694831478443284` |
 | `hand-grip-3d-v2` | 2074 | 12,3 s | 68% | 51% | 32% | `7719993587945065749` |
-| `kit-salicilico-cravos-2d-v1` | 283 | 6,3 s | 68% | 47% | 32% | `7721310068104318229` |
+| `handgrip-100-dias-3d-v1` | 143 | 2,3 s | 68% | 35% | 32% | `7723310245186931989` |
+| `kit-salicilico-cravos-2d-v1` | 343 | 6 s | 68% | 46% | 32% | `7721310068104318229` |
 | `ent_escova_v3` | 76 | 2,5 s | 67% | 29% | 33% | `7718910407133449493` |
 | `extratora-wap-3d-v1` | 84 | 5,7 s | 67% | 47% | 33% | `7719239356145323284` |
-| `kit-shakan-bodysplash-3d-v1` | 4037 | 8,1 s | 67% | 48% | 33% | `7721980243543739668` |
+| `kit-shakan-bodysplash-3d-v1` | 4207 | 8,2 s | 67% | 49% | 33% | `7721980243543739668` |
 | `kit-salicilico-3d-v2` | 1605 | 7,4 s | 66% | 48% | 34% | `7719995552355618068` |
 | `ref-7705289827498904852-3d-v1` | 91000 | 5,8 s | 64% | 46% | 36% | `7720655979976740117` |
-| `sabonete-intimo-2d-v1` | 5418 | 6,2 s | 64% | 44% | 36% | `7721312003276508436` |
-| `protetor-hidrabene-fps70-3d-v1` | 53 | 4 s | 63% | 48% | 37% | `7722463656579075349` |
-| `fronha-cetim-3d-v1` | 171 | 4,4 s | 61% | 40% | 39% | `7722138426581126420` |
+| `sabonete-intimo-2d-v1` | 5425 | 6,2 s | 64% | 44% | 36% | `7721312003276508436` |
+| `protetor-hidrabene-fps70-3d-v1` | 54 | 4,1 s | 63% | 49% | 37% | `7722463656579075349` |
+| `tapete-gelado-cachorro-3d-v1` | 25 | 4,2 s | 62% | 42% | 38% | `7723837261984435457` |
+| `fronha-cetim-3d-v1` | 206 | 4 s | 61% | 41% | 39% | `7722138426581126420` |
 | `regata-compressao-2d-v1` | 3028 | 4,9 s | 61% | 41% | 39% | `7720655564363140372` |
-| `desodorante-cristal-2d-v3` | 254 | 5,5 s | 60% | 35% | 40% | `7722106864103591189` |
-| `kit-barba-navalhete-classico-3d-v1` | 3850 | 4,9 s | 60% | 37% | 40% | `7723255784498269461` |
+| `desodorante-cristal-2d-v3` | 286 | 5,3 s | 60% | 36% | 40% | `7722106864103591189` |
+| `kit-barba-navalhete-classico-3d-v1` | 3865 | 4,9 s | 60% | 36% | 40% | `7723255784498269461` |
 | `kit-salicilico-2d-v1` | 1322 | 3,6 s | 60% | 29% | 40% | `7720441533526232341` |
 | `pasta-roxa-3d-v1` | 842 | 7,7 s | 59% | 38% | 41% | `7719992610190036244` |
-| `kit-dermachem-acido-salicilico-3d-v1` | 4386 | 4 s | 58% | 34% | 42% | `7721306410247572756` |
-| `kit-salicilico-2d-v3` | 2295 | 3,9 s | 57% | 29% | 43% | `7721068374255488277` |
-| `pasta-roxa-2d-v1` | 332 | 5,3 s | 57% | 39% | 43% | `7722013566265560341` |
+| `kit-dermachem-acido-salicilico-3d-v1` | 4540 | 3,9 s | 58% | 34% | 42% | `7721306410247572756` |
+| `kit-salicilico-2d-v3` | 2331 | 3,9 s | 57% | 29% | 43% | `7721068374255488277` |
+| `pasta-roxa-2d-v1` | 333 | 5,3 s | 57% | 39% | 43% | `7722013566265560341` |
 | `corda-pular-100dias-3d-v1` | 3501 | 4,6 s | 55% | 32% | 45% | `7720654819974745396` |
-| `protetor-ouvido-caes-3d-v1` | 1001 | 4,2 s | 55% | 33% | 45% | `7721070927177469205` |
+| `protetor-ouvido-caes-3d-v1` | 1138 | 4,1 s | 55% | 33% | 45% | `7721070927177469205` |
 | `escova-ions-3d-v1` | 336 | 6,2 s | 54% | 40% | 46% | `7720091801629035797` |
 | `hand-grip-3d-v1` | 650 | 4 s | 54% | 30% | 46% | `7719445271502998805` |
 | `raspador-lingua-3d-v1` | 461 | 4,1 s | 54% | 28% | 46% | `7719440599883009300` |
+| `tapete-gelado-pet-2d-v1` | 119 | 4,3 s | 54% | 46% | 46% | `7723595428188425493` |
 | `kit-salicilico-3d-v1` | 285 | 2,8 s | 53% | 32% | 47% | `7719437788504116501` |
 | `skincare-vitc-3d-v1` | 609 | 3,3 s | 52% | 33% | 48% | `7719637993958542612` |
-| `escova-eletrica-6modos-3d-v1` | 92 | 1,9 s | 47% | 11% | 53% | `7723272622741409025` |
-| `pasta-roxa-toyadent-3d-v1` | 268 | 1,8 s | 41% | 21% | 59% | `7723271839404805396` |
-| `travesseiro-cervical-borboleta-3d-v1` | 512 | 2,6 s | 41% | 22% | 59% | `7722994437206347028` |
+| `escova-eletrica-6modos-3d-v1` | 99 | 1,9 s | 48% | 14% | 52% | `7723272622741409025` |
+| `pasta-roxa-toyadent-3d-v1` | 270 | 1,7 s | 41% | 20% | 59% | `7723271839404805396` |
+| `travesseiro-cervical-borboleta-3d-v1` | 662 | 2,4 s | 40% | 21% | 60% | `7722994437206347028` |
 | `projetor-hy320-3d-v1` | 195 | 2,5 s | 36% | 19% | 64% | `7719438885851303189` |
 | `corda-pular-2d-v1` | 419 | 2,2 s | 35% | 20% | 65% | `7720091019358014740` |
 
 ## Maiores quedas mapeadas na cena
 
-- `corda-de-pular-esteira-2d-v1`: −20% entre 0 s e 1 s. Gancho forte no primeiro frame e primeiro segundo (0–2 s): duelo visual 10 MIN CORDA vs 30 MIN ESTEIRA já abre em movimento com personagem expressivo e pergunta curiosa, corrigindo o momento fraco do gancho (0–2 s).
 - `kit-shakan-bodysplash-2d-v1`: −21% entre 1 s e 2 s. Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'.
 - `corda-pular-3d-v1`: −27% entre 0 s e 1 s. sem timeline
 - `camiseta-canelada-2d-v1`: −28% entre 0 s e 1 s. `s01` gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame
 - `hand-grip-2d-v1`: −28% entre 0 s e 1 s. `s01` tela dividida HOJE x DIA 100 com o pote: mesmo personagem preocupado com o pote travado x confiante com o pote aberto; selo VS
 - `kit-morango-natal-3d-v1`: −28% entre 0 s e 1 s. sem timeline
 - `papa-bolinhas-3d-v2`: −28% entre 0 s e 1 s. `s01` gancho: close estranho do tecido + 'Como funciona o papa bolinhas'
+- `corda-de-pular-esteira-2d-v1`: −29% entre 0 s e 1 s. Gancho forte no primeiro frame e primeiro segundo (0–2 s): duelo visual 10 MIN CORDA vs 30 MIN ESTEIRA já abre em movimento com personagem expressivo e pergunta curiosa, corrigindo o momento fraco do gancho (0–2 s).
 - `creatina-darklab-3d-v1`: −31% entre 0 s e 1 s. `s01` Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)
-- `handgrip-100-dias-3d-v1`: −35% entre 1 s e 2 s. `s01` Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias
 - `hand-grip-3d-v2`: −32% entre 0 s e 1 s. Gancho paradoxo sem 'como funciona': macro estranho de duas mãos de massinha num aperto, a mão do genro escorrega igual sabonete com bolhas; fala 'Teu aperto de mão escorrega... e a culpa nem é da mão' e título 'a culpa nem é da mão' no meio da cena (1,72 s). Personagem aos 3,3 s (almoço com o sogro), no meio (30,7 s jeito errado) e resolvido no fim (ceia, aperto firme, sogro arregala o olho). Corte transversal do antebraço com músculos e tendões (cordinhas) que dobram os dedos; mito da bolinha de borracha; sobrecarga progressiva 5→10→20 kg com fibras grandes (≥8% da largura); jeito errado x certo; produto real (recorte da foto) aos 38,77 s (66,8%), +300 vendidos com fonte, produto ≥45% da altura no CTA, seta no canto inferior esquerdo livre.
+- `handgrip-100-dias-3d-v1`: −33% entre 1 s e 2 s. `s01` Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias
 - `kit-salicilico-cravos-2d-v1`: −32% entre 0 s e 1 s. Abre no close macro de 2 personagens cravos dentro de poros sussurrando ('Ele tá olhando a gente no espelho... e pegou a máscara'), prendendo curiosidade no primeiro segundo sem cara de anúncio.
 - `ent_escova_v3`: −38% entre 1 s e 2 s. sem timeline
 - `extratora-wap-3d-v1`: −33% entre 0 s e 1 s. `s01` gancho: macro estranho das fibras do sofá com sujeira presa + 'Como funciona a extratora?'
@@ -84,6 +86,7 @@ Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do g
 - `ref-7705289827498904852-3d-v1`: −36% entre 0 s e 1 s. `s01` gancho: close estranho de um olho de massinha com olheira roxa/azulada bem marcada, reflexo de espelho; título 'TODO MUNDO REPARA' no meio da cena (~1 s); fala em 2ª pessoa na ferida
 - `sabonete-intimo-2d-v1`: −36% entre 0 s e 1 s. Abre no sofá da sala com o casal adulto Isa e Lucas e o gancho fiel à referência ZSGg5YsVN ('A Isa foi pagar um gló, gló, gló pro namorado... e só de sentir o fedor saindo da calça dele, quase desmaiou!').
 - `protetor-hidrabene-fps70-3d-v1`: −37% entre 0 s e 1 s. `s01` Macro 3D bochecha com creme branco espesso escorrendo no calor
+- `tapete-gelado-cachorro-3d-v1`: −38% entre 0 s e 1 s. Gancho da referência copiado: a cachorrinha salsicha Mel ofegante no calor já no primeiro frame, falando 'Ah, socorro! Eu tô derretendo, e esse verão vai ser bem pior.'
 - `fronha-cetim-3d-v1`: −39% entre 0 s e 1 s. s01: close 3D com lupa na trama brilhante de cetim + título 'acordou arrepiado' (sem 'como funciona')
 - `regata-compressao-2d-v1`: −39% entre 0 s e 1 s. `s01` gancho ferida emocional em 2ª pessoa: tela dividida SEM A REGATA (preocupado, barriga) vs COM A REGATA (confiante, camisa reta)
 - `desodorante-cristal-2d-v3`: −40% entre 0 s e 1 s. `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
@@ -98,11 +101,12 @@ Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do g
 - `escova-ions-3d-v1`: −46% entre 0 s e 1 s. Gancho paradoxo sem 'como funciona': macro estranho de um fio de cabelo gigante com as escamas levantando como pinha enquanto uma escova gigante raspa e solta faíscas; fala 'Quanto mais você escova, mais o cabelo arrepia' e título 'mais escova = mais frizz?' entram no meio da cena (0,25 s). Personagem Bia mostra a dor até 6,4 s (juba de leão), volta no meio (31,6 s, gira o dial no mito) e resolvida no fim (49,7 s e CTA). Corte transversal da escova térmica (metade da frente abre: resistência, cerâmica e emissor de íons); mecanismo no fio (escamas abrem, cargas +, fios se empurram, íons anulam, escamas fecham e refletem luz); mito 'mais quente = mais liso' derrubado (água do fio ferve e quebra); jeito errado (molhado + máximo + puxando); dica; produto real (recorte da foto oficial) aos 44,3 s (76,4%), +25 mil vendidas com fonte, seta no canto inferior esquerdo livre. Correções da retenção (analytics/LEARNINGS.md): o gancho é o close de um objeto que a pessoa já tem (o próprio fio de cabelo) e não lente abstrata nem pergunta genérica.
 - `hand-grip-3d-v1`: −46% entre 0 s e 1 s. sem timeline
 - `raspador-lingua-3d-v1`: −46% entre 0 s e 1 s. sem timeline
+- `tapete-gelado-pet-2d-v1`: −46% entre 0 s e 1 s. Gancho curioso em 2 s sobre por que o ventilador quase não refresca o cachorro
 - `kit-salicilico-3d-v1`: −47% entre 0 s e 1 s. sem timeline
 - `skincare-vitc-3d-v1`: −48% entre 0 s e 1 s. sem timeline
-- `escova-eletrica-6modos-3d-v1`: −53% entre 0 s e 1 s. `s01` Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).
+- `escova-eletrica-6modos-3d-v1`: −52% entre 0 s e 1 s. `s01` Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).
 - `pasta-roxa-toyadent-3d-v1`: −59% entre 0 s e 1 s. `s01` Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.
-- `travesseiro-cervical-borboleta-3d-v1`: −59% entre 0 s e 1 s. `s01` Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo
+- `travesseiro-cervical-borboleta-3d-v1`: −60% entre 0 s e 1 s. `s01` Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo
 - `projetor-hy320-3d-v1`: −64% entre 0 s e 1 s. s01 (0–2,5 s): close 3D dentro da lente azulada brilhante com feixe saindo + título 'como funciona um mini projetor?' + ding
 - `corda-pular-2d-v1`: −65% entre 0 s e 1 s. s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'.
 
@@ -111,10 +115,12 @@ Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do g
 - `barbeador-3em1-3d-v1`: entrega ainda não postada; a rotina diária tenta de novo
 - `barra-fixa-100-dias-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo
 - `calca-wideleg-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo
+- `cera-cabelo-fixacao-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo
 - `desodorante-cristal-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo
 - `desodorante-cristal-2d-v2`: entrega ainda não postada; a rotina diária tenta de novo
-- `ent_papa_bolinhas_v1`: sem post casado nesta leitura; a rotina diária tenta de novo
+- `ent_papa_bolinhas_v1`: entrega ainda não postada; a rotina diária tenta de novo
+- `fone-qkz-enzo-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo
+- `garrafa-termica-calor-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo
 - `irrigador-bucal-3d-v1`: entrega ainda não postada; a rotina diária tenta de novo
 - `projetor-hy320-3d-v2`: entrega ainda não postada; a rotina diária tenta de novo
 - `roda-abdominal-100-dias-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo
-- `tapete-gelado-pet-2d-v1`: entrega ainda não postada; a rotina diária tenta de novo

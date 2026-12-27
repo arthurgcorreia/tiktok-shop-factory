@@ -2,13 +2,13 @@
   "slot": "48h",
   "available": true,
   "early": false,
-  "ageHours": 96.12,
-  "fetchedAt": "2026-12-26T12:45:00+00:00",
-  "source": "studio-curves-2026-12-26-import.json",
+  "ageHours": 120.03,
+  "fetchedAt": "2026-12-27T12:40:00+00:00",
+  "source": "studio-curves-2026-12-27-import-full.json",
   "publishedAt": "2026-12-22T09:38:00-03:00",
-  "videoViews": 254,
-  "averageTimeWatched": 5.47,
-  "fullVideoWatchedRate": 0.016,
+  "videoViews": 286,
+  "averageTimeWatched": 5.34,
+  "fullVideoWatchedRate": 0.015,
   "durationS": 57.0,
   "impressionSources": [],
   "engagementLikes": [],
@@ -23,11 +23,11 @@
     },
     {
       "second": 2.0,
-      "percentage": 0.35
+      "percentage": 0.36
     },
     {
       "second": 3.0,
-      "percentage": 0.25
+      "percentage": 0.26
     },
     {
       "second": 4.0,
@@ -35,7 +35,7 @@
     },
     {
       "second": 5.0,
-      "percentage": 0.17
+      "percentage": 0.18
     },
     {
       "second": 6.0,
@@ -70,11 +70,11 @@
       "percentage": 0.06
     },
     {
-      "second": 19.0,
+      "second": 18.0,
       "percentage": 0.05
     },
     {
-      "second": 23.0,
+      "second": 20.0,
       "percentage": 0.04
     },
     {

@@ -5,14 +5,14 @@
 - Post: `7723271839404805396`
 - Legenda que foi ao ar: Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 #tiktokshopbrasil #sorriso #higienebucal #dentes #dentesbrancos
 - Publicado em: 2026-12-25T12:59:00-03:00
-- Views: 268 · tempo médio: 1,8 s · viram até o fim: 0,0%
-- No segundo 1 ainda estão 41% (saíram 59%). No segundo 2: 21%. No segundo 3: 13%.
+- Views: 270 · tempo médio: 1,7 s · viram até o fim: 0,0%
+- No segundo 1 ainda estão 41% (saíram 59%). No segundo 2: 20%. No segundo 3: 13%.
 - Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
 - Primeira cena: s01: Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.
 
 ### Momentos-chave
 
-- **gancho (0–2 s)** (0 s–2 s): 100% → 21%, queda 79% — `s01` Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.
+- **gancho (0–2 s)** (0 s–2 s): 100% → 20%, queda 80% — `s01` Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.
 - **entrada do personagem** (7,5 s–12,6 s): 1,9% → 0,9%, queda 1% — `s03` Personagem adulto 3D (Leo, character_v2) no banheiro diante do espelho com braço cansado e dente amarelado.
 - **revelação do produto** (42,3 s–45,3 s): 0% → 0%, queda 0% — `s13` Entrada em ~75% da FOTO REAL RECORTADA oficial da Pasta Roxa Toyadent (caixa + tubo) sobre palco luminoso 3D.
 - **CTA / final** (48,4 s–51,8 s): 0% → 0%, queda 0% — `s15` Foto real oficial da Pasta Roxa Toyadent em destaque com seta animada para o canto inferior esquerdo.
@@ -20,8 +20,8 @@
 ### Maiores quedas
 
 - **0 s → 1 s** (−59%): 100% → 41%. Cena `s01` — Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando..
-- **1 s → 2 s** (−20%): 41% → 21%. Cena `s01` — Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando..
-- **2 s → 3 s** (−8%): 21% → 13%. Cena `s01` — Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando..
+- **1 s → 2 s** (−21%): 41% → 20%. Cena `s01` — Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando..
+- **2 s → 3 s** (−7%): 20% → 13%. Cena `s01` — Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando..
 
 ### Queda por cena
 

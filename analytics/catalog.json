@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:45:00+00:00",
+  "generatedAt": "2026-12-27T12:40:00+00:00",
   "linked": [
     {
       "slug": "camiseta-canelada-2d-v1",
@@ -230,6 +230,18 @@
       "matchSource": "caption"
     },
     {
+      "slug": "tapete-gelado-cachorro-3d-v1",
+      "tiktokPostId": "7723837261984435457",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "tapete-gelado-pet-2d-v1",
+      "tiktokPostId": "7723595428188425493",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "travesseiro-cervical-borboleta-3d-v1",
       "tiktokPostId": "7722994437206347028",
       "matchConfidence": 1.0,
@@ -253,6 +265,11 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "cera-cabelo-fixacao-2d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
       "slug": "desodorante-cristal-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
@@ -264,8 +281,18 @@
     },
     {
       "slug": "ent_papa_bolinhas_v1",
-      "status": "sem_curva",
-      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "fone-qkz-enzo-2d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "garrafa-termica-calor-2d-v1",
+      "status": "sem_post",
+      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
       "slug": "irrigador-bucal-3d-v1",
@@ -279,11 +306,6 @@
     },
     {
       "slug": "roda-abdominal-100-dias-2d-v1",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
-    },
-    {
-      "slug": "tapete-gelado-pet-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     }

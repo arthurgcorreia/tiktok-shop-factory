@@ -1,7 +1,7 @@
 {
   "slug": "kit-barba-navalhete-classico-3d-v1",
   "caption": "A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro",
-  "views": 3850,
+  "views": 3865,
   "avgWatch": 4.88,
   "fullWatch": 0.003,
   "publishedAt": "2026-12-25T11:57:00-03:00",
@@ -11,12 +11,12 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": true,
-  "ageHours": 21.8,
+  "ageHours": 45.72,
   "firstScene": "s01: Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
   "hasTimeline": true,
   "duration": 58.79,
   "at1": 0.6,
-  "at2": 0.37,
+  "at2": 0.36,
   "at3": 0.28,
   "dropAt1": 0.4,
   "moments": [
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.37,
-      "drop": 0.63,
+      "atEnd": 0.36,
+      "drop": 0.64,
       "sceneId": "s01",
       "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 2.9,
       "end": 7.38,
-      "atStart": 0.28900000000000003,
+      "atStart": 0.28800000000000003,
       "atEnd": 0.1548,
-      "drop": 0.13420000000000004,
+      "drop": 0.13320000000000004,
       "sceneId": "s02",
       "sceneDesc": "Close alternado expressivo nos dois rostos 3D comparando acabamento da borda"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 41.21178999999999,
       "end": 44.21178999999999,
-      "atStart": 0.01541172857142858,
-      "atEnd": 0.011126014285714294,
-      "drop": 0.004285714285714285,
+      "atStart": 0.016313683333333343,
+      "atEnd": 0.011313683333333343,
+      "drop": 0.004999999999999999,
       "sceneId": "s12",
       "sceneDesc": "Revelação triunfal do kit completo em foto original real recortada em estúdio dourado quente"
     },
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.22999999999999998,
-      "perSecond": 0.22999999999999998,
+      "drop": 0.24,
+      "perSecond": 0.24,
       "fromPct": 0.6,
-      "toPct": 0.37,
+      "toPct": 0.36,
       "sceneId": "s01",
       "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.08999999999999997,
-      "perSecond": 0.08999999999999997,
-      "fromPct": 0.37,
+      "drop": 0.07999999999999996,
+      "perSecond": 0.07999999999999996,
+      "fromPct": 0.36,
       "toPct": 0.28,
       "sceneId": "s01",
       "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.9,
       "atStart": 1.0,
-      "atEnd": 0.28900000000000003,
-      "drop": 0.711
+      "atEnd": 0.28800000000000003,
+      "drop": 0.712
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "character",
       "start": 2.9,
       "end": 7.38,
-      "atStart": 0.28900000000000003,
+      "atStart": 0.28800000000000003,
       "atEnd": 0.1548,
-      "drop": 0.13420000000000004
+      "drop": 0.13320000000000004
     },
     {
       "id": "s03",
@@ -181,8 +181,8 @@
       "start": 24.82,
       "end": 28.22,
       "atStart": 0.035449999999999995,
-      "atEnd": 0.028890909090909092,
-      "drop": 0.006559090909090903
+      "atEnd": 0.028983333333333333,
+      "drop": 0.006466666666666662
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "problem",
       "start": 28.22,
       "end": 30.62,
-      "atStart": 0.028890909090909092,
-      "atEnd": 0.02670909090909091,
-      "drop": 0.0021818181818181806
+      "atStart": 0.028983333333333333,
+      "atEnd": 0.02698333333333333,
+      "drop": 0.0020000000000000018
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 30.62,
       "end": 35.32,
-      "atStart": 0.02670909090909091,
-      "atEnd": 0.022436363636363636,
-      "drop": 0.004272727272727275
+      "atStart": 0.02698333333333333,
+      "atEnd": 0.023066666666666666,
+      "drop": 0.0039166666666666655
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "tip",
       "start": 35.32,
       "end": 41.2,
-      "atStart": 0.022436363636363636,
-      "atEnd": 0.015428571428571427,
-      "drop": 0.007007792207792209
+      "atStart": 0.023066666666666666,
+      "atEnd": 0.016333333333333328,
+      "drop": 0.006733333333333338
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "product",
       "start": 41.2,
       "end": 45.74,
-      "atStart": 0.015428571428571427,
+      "atStart": 0.016333333333333328,
       "atEnd": 0.00894285714285714,
-      "drop": 0.006485714285714287
+      "drop": 0.007390476190476189
     },
     {
       "id": "s13",

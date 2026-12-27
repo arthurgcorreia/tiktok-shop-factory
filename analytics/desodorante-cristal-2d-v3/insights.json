@@ -1,9 +1,9 @@
 {
   "slug": "desodorante-cristal-2d-v3",
   "caption": "Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele 👀 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino",
-  "views": 254,
-  "avgWatch": 5.47,
-  "fullWatch": 0.016,
+  "views": 286,
+  "avgWatch": 5.34,
+  "fullWatch": 0.015,
   "publishedAt": "2026-12-22T09:38:00-03:00",
   "postId": "7722106864103591189",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722106864103591189",
@@ -11,13 +11,13 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 96.12,
+  "ageHours": 120.03,
   "firstScene": "s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
   "hasTimeline": true,
   "duration": 57.51,
   "at1": 0.6,
-  "at2": 0.35,
-  "at3": 0.25,
+  "at2": 0.36,
+  "at3": 0.26,
   "dropAt1": 0.4,
   "moments": [
     {
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.35,
-      "drop": 0.65,
+      "atEnd": 0.36,
+      "drop": 0.64,
       "sceneId": "s01",
       "sceneDesc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor"
     },
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.25,
-      "perSecond": 0.25,
+      "drop": 0.24,
+      "perSecond": 0.24,
       "fromPct": 0.6,
-      "toPct": 0.35,
+      "toPct": 0.36,
       "sceneId": "s01",
       "sceneDesc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
       "moment": "hook",
@@ -95,8 +95,8 @@
       "toS": 3.0,
       "drop": 0.09999999999999998,
       "perSecond": 0.09999999999999998,
-      "fromPct": 0.35,
-      "toPct": 0.25,
+      "fromPct": 0.36,
+      "toPct": 0.26,
       "sceneId": "s01",
       "sceneDesc": "Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 4.12,
       "atStart": 1.0,
-      "atEnd": 0.22280000000000003,
-      "drop": 0.7772
+      "atEnd": 0.224,
+      "drop": 0.776
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 4.12,
       "end": 7.28,
-      "atStart": 0.22280000000000003,
+      "atStart": 0.224,
       "atEnd": 0.1272,
-      "drop": 0.09560000000000002
+      "drop": 0.0968
     },
     {
       "id": "s03",
@@ -161,8 +161,8 @@
       "start": 15.0,
       "end": 17.02,
       "atStart": 0.06,
-      "atEnd": 0.05495,
-      "drop": 0.005049999999999999
+      "atEnd": 0.05326666666666667,
+      "drop": 0.006733333333333327
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 17.02,
       "end": 19.8,
-      "atStart": 0.05495,
-      "atEnd": 0.048,
-      "drop": 0.006949999999999998
+      "atStart": 0.05326666666666667,
+      "atEnd": 0.041,
+      "drop": 0.012266666666666669
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "wrong",
       "start": 19.8,
       "end": 21.52,
-      "atStart": 0.048,
-      "atEnd": 0.0437,
-      "drop": 0.004299999999999998
+      "atStart": 0.041,
+      "atEnd": 0.037828571428571434,
+      "drop": 0.003171428571428568
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "wrong",
       "start": 21.52,
       "end": 23.64,
-      "atStart": 0.0437,
-      "atEnd": 0.038400000000000004,
-      "drop": 0.005299999999999999
+      "atStart": 0.037828571428571434,
+      "atEnd": 0.0348,
+      "drop": 0.003028571428571436
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 23.64,
       "end": 26.28,
-      "atStart": 0.038400000000000004,
-      "atEnd": 0.031799999999999995,
-      "drop": 0.006600000000000009
+      "atStart": 0.0348,
+      "atEnd": 0.031028571428571426,
+      "drop": 0.0037714285714285714
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "mechanism",
       "start": 26.28,
       "end": 28.32,
-      "atStart": 0.031799999999999995,
+      "atStart": 0.031028571428571426,
       "atEnd": 0.025599999999999998,
-      "drop": 0.006199999999999997
+      "drop": 0.0054285714285714284
     },
     {
       "id": "s12",

@@ -1,8 +1,8 @@
 {
   "slug": "protetor-hidrabene-fps70-3d-v1",
   "caption": "Você passa na cara, fica branco e ainda escorre? 👀 Calma, tô falando de protetor #tiktokshopbrasil #protetorsolar #skincare #cuidadoscomapele #autocuidado",
-  "views": 53,
-  "avgWatch": 3.98,
+  "views": 54,
+  "avgWatch": 4.06,
   "fullWatch": 0.0,
   "publishedAt": "2026-12-23T08:43:00-03:00",
   "postId": "7722463656579075349",
@@ -11,13 +11,13 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 73.03,
+  "ageHours": 96.95,
   "firstScene": "s01: Macro 3D bochecha com creme branco espesso escorrendo no calor",
   "hasTimeline": true,
   "duration": 56.95,
   "at1": 0.63,
-  "at2": 0.48,
-  "at3": 0.4,
+  "at2": 0.49,
+  "at3": 0.41,
   "dropAt1": 0.37,
   "moments": [
     {
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.48,
-      "drop": 0.52,
+      "atEnd": 0.49,
+      "drop": 0.51,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 5.16,
       "end": 7.4,
-      "atStart": 0.23519999999999996,
-      "atEnd": 0.15199999999999997,
-      "drop": 0.0832,
+      "atStart": 0.2452,
+      "atEnd": 0.16599999999999998,
+      "drop": 0.07920000000000002,
       "sceneId": "s03",
       "sceneDesc": "Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica"
     },
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.15000000000000002,
-      "perSecond": 0.15000000000000002,
+      "drop": 0.14,
+      "perSecond": 0.14,
       "fromPct": 0.63,
-      "toPct": 0.48,
+      "toPct": 0.49,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 3.0,
       "toS": 4.0,
-      "drop": 0.09000000000000002,
-      "perSecond": 0.09000000000000002,
-      "fromPct": 0.4,
-      "toPct": 0.31,
+      "drop": 0.08999999999999997,
+      "perSecond": 0.08999999999999997,
+      "fromPct": 0.41,
+      "toPct": 0.32,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bochecha com creme branco espesso escorrendo no calor",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.48,
       "atStart": 1.0,
-      "atEnd": 0.3568,
-      "drop": 0.6432
+      "atEnd": 0.3668,
+      "drop": 0.6332
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 3.48,
       "end": 5.16,
-      "atStart": 0.3568,
-      "atEnd": 0.23519999999999996,
-      "drop": 0.12160000000000004
+      "atStart": 0.3668,
+      "atEnd": 0.2452,
+      "drop": 0.12160000000000001
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "character",
       "start": 5.16,
       "end": 7.4,
-      "atStart": 0.23519999999999996,
-      "atEnd": 0.15199999999999997,
-      "drop": 0.0832
+      "atStart": 0.2452,
+      "atEnd": 0.16599999999999998,
+      "drop": 0.07920000000000002
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "character",
       "start": 7.4,
       "end": 10.7,
-      "atStart": 0.15199999999999997,
+      "atStart": 0.16599999999999998,
       "atEnd": 0.08250000000000003,
-      "drop": 0.06949999999999994
+      "drop": 0.08349999999999995
     },
     {
       "id": "s05",

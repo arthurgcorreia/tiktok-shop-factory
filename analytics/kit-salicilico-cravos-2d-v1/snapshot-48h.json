@@ -2,12 +2,12 @@
   "slot": "48h",
   "available": true,
   "early": false,
-  "ageHours": 143.75,
-  "fetchedAt": "2026-12-26T12:45:00+00:00",
-  "source": "studio-curves-2026-12-26-import.json",
+  "ageHours": 167.67,
+  "fetchedAt": "2026-12-27T12:40:00+00:00",
+  "source": "studio-curves-2026-12-27-import-full.json",
   "publishedAt": "2026-12-20T10:00:00-03:00",
-  "videoViews": 283,
-  "averageTimeWatched": 6.27,
+  "videoViews": 343,
+  "averageTimeWatched": 6.03,
   "fullVideoWatchedRate": 0.0,
   "durationS": 59.0,
   "impressionSources": [],
@@ -23,34 +23,34 @@
     },
     {
       "second": 2.0,
-      "percentage": 0.47
+      "percentage": 0.46
     },
     {
       "second": 3.0,
-      "percentage": 0.37
+      "percentage": 0.36
     },
     {
       "second": 4.0,
-      "percentage": 0.29
+      "percentage": 0.3
     },
     {
       "second": 5.0,
-      "percentage": 0.26
+      "percentage": 0.27
     },
     {
       "second": 6.0,
-      "percentage": 0.23
+      "percentage": 0.24
     },
     {
       "second": 7.0,
-      "percentage": 0.21
+      "percentage": 0.22
     },
     {
       "second": 9.0,
       "percentage": 0.2
     },
     {
-      "second": 10.0,
+      "second": 11.0,
       "percentage": 0.19
     },
     {
@@ -58,59 +58,59 @@
       "percentage": 0.18
     },
     {
+      "second": 13.0,
+      "percentage": 0.17
+    },
+    {
       "second": 14.0,
-      "percentage": 0.16
+      "percentage": 0.15
     },
     {
       "second": 15.0,
-      "percentage": 0.14
-    },
-    {
-      "second": 16.0,
       "percentage": 0.12
     },
     {
-      "second": 18.0,
-      "percentage": 0.1
+      "second": 16.0,
+      "percentage": 0.11
     },
     {
-      "second": 19.0,
+      "second": 18.0,
       "percentage": 0.09
     },
     {
-      "second": 22.0,
+      "second": 19.0,
       "percentage": 0.08
     },
     {
-      "second": 23.0,
+      "second": 22.0,
       "percentage": 0.07
     },
     {
-      "second": 25.0,
+      "second": 23.0,
       "percentage": 0.06
     },
     {
-      "second": 30.0,
+      "second": 25.0,
       "percentage": 0.05
     },
     {
-      "second": 32.0,
+      "second": 31.0,
       "percentage": 0.04
     },
     {
-      "second": 35.0,
+      "second": 33.0,
       "percentage": 0.03
     },
     {
-      "second": 37.0,
+      "second": 35.0,
       "percentage": 0.02
     },
     {
-      "second": 45.0,
+      "second": 41.0,
       "percentage": 0.01
     },
     {
-      "second": 51.0,
+      "second": 46.0,
       "percentage": 0.0
     },
     {

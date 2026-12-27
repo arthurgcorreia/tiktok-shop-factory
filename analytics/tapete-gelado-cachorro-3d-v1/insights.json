@@ -1,0 +1,107 @@
+{
+  "slug": "tapete-gelado-cachorro-3d-v1",
+  "caption": "Esse verão vai ser pior pro seu cachorro? #tiktokshopbrasil #cachorro #pets #petlover #verao",
+  "views": 25,
+  "avgWatch": 4.16,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-27T07:00:00-03:00",
+  "postId": "7723837261984435457",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723837261984435457",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 2.67,
+  "firstScene": "Gancho da referência copiado: a cachorrinha salsicha Mel ofegante no calor já no primeiro frame, falando 'Ah, socorro! Eu tô derretendo, e esse verão vai ser bem pior.'",
+  "hasTimeline": false,
+  "duration": 57.0,
+  "at1": 0.62,
+  "at2": 0.42,
+  "at3": 0.23,
+  "dropAt1": 0.38,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.42,
+      "drop": 0.5800000000000001,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.23,
+      "atEnd": 0.12,
+      "drop": 0.11000000000000001,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 40.013999999999996,
+      "end": 43.013999999999996,
+      "atStart": 0.013605106382978729,
+      "atEnd": 0.011051914893617024,
+      "drop": 0.0025531914893617055,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.0,
+      "end": 57.0,
+      "atStart": 0.004255319148936172,
+      "atEnd": 0.0,
+      "drop": 0.004255319148936172,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.38,
+      "perSecond": 0.38,
+      "fromPct": 1.0,
+      "toPct": 0.62,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.2,
+      "perSecond": 0.2,
+      "fromPct": 0.62,
+      "toPct": 0.42,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.18999999999999997,
+      "perSecond": 0.18999999999999997,
+      "fromPct": 0.42,
+      "toPct": 0.23,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

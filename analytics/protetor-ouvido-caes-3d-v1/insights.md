@@ -5,9 +5,9 @@
 - Post: `7721070927177469205`
 - Legenda que foi ao ar: A vida inteira do seu cachorro cabe em 12 Réveillons 🥺🐾 #cachorro #pets #petlover #reveillon #tiktokshopbrasil
 - Publicado em: 2026-12-19T16:30:00-03:00
-- Views: 1001 · tempo médio: 4,2 s · viram até o fim: 1,0%
+- Views: 1138 · tempo médio: 4,1 s · viram até o fim: 1,1%
 - No segundo 1 ainda estão 55% (saíram 45%). No segundo 2: 33%. No segundo 3: 23%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: Gancho em 0-2s com close 3D curioso do cachorro e ondas sonoras dos fogos + título limpo no primeiro frame.
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
 
