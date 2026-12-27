@@ -165,7 +165,7 @@ def check_garimpo_and_banned_assets():
             errors.append("config/radar_perfis_ia.json inválido: %s" % exc)
 
     banned = re.compile(r"man-rigged|human-muscles-rigged|grab3d", re.IGNORECASE)
-    procedural = re.compile(r"character3d|character_v2\b")
+    procedural = re.compile(r"character3d|character_v2\b|add_stylized_diorama_human|DioramaHuman")
     candidates = set(_git_changed_files())
     # work/ é ignorado pelo git, mas é onde as produções novas acontecem.
     # Só olha arquivos mexidos depois que o banimento entrou em vigor (25/12/2026 15:30 BRT),
@@ -201,7 +201,7 @@ def check_garimpo_and_banned_assets():
         if banned.search(body):
             errors.append("%s: usa boneco 3D pronto/stock rigado proibido (Grab3D / man-rigged / human-muscles-rigged; AGENTS.md 2.2)" % rel_n)
         if rel_n.endswith(".py") and "/blender/" in "/" + rel_n and not rel_n.startswith("lib/") and procedural.search(body):
-            errors.append("%s: usa o boneco procedural Python antigo (character3d/character_v2), proibido desde 25/12/2026 (AGENTS.md 2.2)" % rel_n)
+            errors.append("%s: usa personagem 3D proibido (character3d/character_v2 ou humano de blocos; AGENTS.md 2.2)" % rel_n)
     return errors
 
 
@@ -224,7 +224,7 @@ def check():
     from sync_agent_docs import parallel_rule_files  # noqa: E402
     for rel in parallel_rule_files():
         errors.append("%s existe: arquivo paralelo de regras proibido; AGENTS.md é o único padrão (apague-o)" % rel)
-    for needle in ("garimpo_videos_ia.py", "radar_perfis_ia.json", "man-rigged.glb", "foco padrão atual de produção é o vídeo 2D"):
+    for needle in ("garimpo_videos_ia.py", "radar_perfis_ia.json", "man-rigged.glb", "foco padrão atual de produção é o vídeo 2D", "clay_studio3d", "padrão 3D v3"):
         if needle not in agents:
             errors.append("AGENTS.md sem trecho obrigatório de 25/12/2026: %s" % needle)
     errors.extend(check_garimpo_and_banned_assets())

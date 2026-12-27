@@ -139,7 +139,7 @@ Setup único: app em https://business-api.tiktok.com/ , formulário Accounts API
 factory, factory.cmd, factory.py   entrada do CLI (POSIX, Windows, qualquer)
 factory.config.yaml                configuração única (caminhos, voz, render, análise, fila)
 tsf/                               código do CLI: config, analyze, produce (research/script/voice/blender/render), post (compose/sfx/mix/qa/deliver), queue, doctor, contracts
-lib/blender/                       clay3d.py (geometria massinha) e overlay_lib.py (legendas/pílulas/seta)
+lib/blender/                       clay3d.py, clay_studio3d.py, diorama3d.py, clay_actor3d.py (padrão 3D v3) e overlay_lib.py
 lib/compose/compose.py             composição genérica frames + overlay
 tools/                             validate-deliverable.mjs, validate-delivery.py, validate-cover.py, check-instruction-parity.py, audio-qa.py, sfx-place.py, motion-scan.py, sfx-search.mjs, tiktok_insights/
 runpod/                            render 3D padrão em GPU econômica (RTX 3070 e outras baratas) (+ testes com API falsa)

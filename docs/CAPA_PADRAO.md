@@ -18,7 +18,7 @@ A capa é a primeira coisa que a pessoa vê no app e no perfil. Ela é **constru
 
 ## Como fazer
 1. Escolha o momento mais claro do produto ou do mecanismo, **sem** legendas do vídeo.
-2. Monte a capa à parte: assunto no centro, título na área segura, contraste alto.
+2. Monte a capa à parte: no 3D, renderize `s_cover()` (o compose prefere `frames/s_cover/f_0001.png`); assunto grande, título na faixa superior da área segura, contraste alto, rosto livre.
 3. No `script.json`, preencha `cover` (`atShot` ou `t`, `titleLines`, `pill`) pensando nessa composição, não no frame com overlay do vídeo.
 4. No `deliverable.json` de entrega nova, grave `coverNotes` dizendo a composição (assunto, onde está o título, por que o rosto ficou livre).
 5. Rode `python tools/validate-cover.py <pasta>` e `node tools/validate-deliverable.mjs <pasta>`.

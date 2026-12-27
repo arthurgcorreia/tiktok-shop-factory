@@ -1,6 +1,6 @@
-# Catálogo de Componentes 3D v2
+# Catálogo de Componentes 3D v3
 
-Referência rápida para montar cenas densas em `lib/blender/{clay3d,character3d,scene_kit3d}.py`.
+Referência rápida para montar cenas densas em `lib/blender/{clay_studio3d,diorama3d,clay_actor3d,clay3d,scene_kit3d}.py`.
 
 ## 1. Materiais e Luz (`clay3d.py`)
 - `clay_textured(name, color, rough=0.72, bump_scale=26.0, bump_strength=0.05, sss=0.0, coat=0.0)`
@@ -18,13 +18,15 @@ Referência rápida para montar cenas densas em `lib/blender/{clay3d,character3d
 - `pulse_scale(obj, f0, f1, amp=0.10, period=12)`
 - `float_bob(obj, f0, f1, dz=0.12, rot_deg=4.0, cycles=1.0)`
 
-## 3. Personagem Adulto Articulado (`character3d.py`)
-- `character_v2(C, loc=(0,0,0), rotz=0, s=1.0, style='male_adult'|'female_adult', hair='short_wavy'|'side_part'|'curly_fade'|'bob'|'long_waves'|'ponytail'|'bun', shirt_color=..., pants_color=..., skin_color=..., hair_color=..., beard=False, glasses=False, watch=False, earrings=False, cap=False, arm=0.35, grey=False, seed=7)`
-- `set_expression(C, ch, expr, frame=None)`: `neutral`, `happy`, `big_smile`, `shocked`, `embarrassed`, `disgusted`, `effort`, `smug`, `relieved`, `confused`
-- `set_pose(C, ch, pose, frame=None)`: `idle`, `hold_front`, `hold_right`, `hold_device_to_mouth`, `facepalm`, `shrug`, `recoil`, `lean_in`, `point_down`, `celebrate`, `thumbs_up`, `arms_crossed`
-- `animate_blink(C, ch, frames, dur=4)`
-- `animate_breathe(C, ch, f0, f1, amp=0.025, period=36)`
-- `animate_talk(C, ch, f0, f1, every=4)`
+## 3. Personagem clay com vida (`clay_actor3d.py`)
+- `build_quadruped(loc, pose='sit'|'lie_flat'|'stand'|'sleep'|'curious', mood, panting, wag, colors, frames)`
+- `add_catchlight_eyes`, `animate_breathe`, `animate_idle_head`, `animate_wag`
+- Proibido: `character3d.py`, `character_v2`, stock/rigado, humano de blocos.
+
+## 3b. Estúdio e diorama (`clay_studio3d.py`, `diorama3d.py`)
+- `clear_scene`, `apply_color_management`, `set_world_and_lights`, `setup_camera`, `move_camera`
+- `mat_pbr`, `real_product_plane`, `hero_photo_stage`, `add_heat_waves`, `add_sparkles`, `add_thermal_arrow`
+- `build_interior`, `build_furnished_diorama`, props (`prop_armchair`, `prop_standing_fan`, `prop_thermometer`…)
 
 ## 4. Ambientes Completos (`scene_kit3d.py`)
 - `env_bathroom(C, accent=(0.18, 0.72, 0.90), floor_z=0.0)`

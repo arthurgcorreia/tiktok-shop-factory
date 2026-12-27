@@ -2,15 +2,15 @@
 
 Antes de disparar o render completo, confira CADA frame de teste com esta lista:
 
-| Critério | Reprovado (refazer shot) | Aprovado (padrão 3D v2) |
+| Critério | Reprovado (refazer shot) | Aprovado (padrão 3D v3) |
 |---|---|---|
-| Composição 9:16 | > 35% de céu/fundo liso vazio | Os 3 terços verticais preenchidos com cenário, arco luminoso ou partículas |
-| Cenário | 2 bonecos soltos no chão chapado | Ambiente completo (`env_*`) com profundidade, móveis, luz e props |
-| Personagem | Sem pernas, braço descolado, olho chapado | `character_v2` inteiro, juntas suaves, mãos com dedos, pálpebras e expressão clara |
-| Mecanismo | Caixa simples colorida | Corte transversal com ≥ 4 subcomponentes + fluxo/pistão + `gauge_3d` ou `magnifier_ring_3d` |
-| Materiais | Plástico liso uniforme | `clay_textured`, `tile_mat`, `wood_mat`, `metal_mat`, `glass_mat` |
-| Iluminação | Tudo plano e lavado | `lighting_preset` com contraste quente/frio e rim light recortando a silhueta |
-| Reveal do produto | Foto pequena perdida no espaço | `hero_product_stage` com foto real nítida, ≥ 45% da altura, arco luminoso + props temáticos |
+| Composição 9:16 | > 35% de céu/fundo liso vazio | Os 3 terços verticais preenchidos com diorama, personagem e efeito |
+| Cenário | Personagem solto no chão chapado | Diorama completo (`diorama3d`) com profundidade, móveis, luz e props |
+| Personagem | Olho chapado, pose morta, peça solta | Clay com catchlight, respiração/idle, patas ou pés no chão |
+| Mecanismo | Caixa simples colorida | Corte da anatomia/efeito/fenômeno, nunca do produto |
+| Materiais | Plástico liso uniforme | PBR clay com subsurface/coat (`mat_pbr`) |
+| Iluminação | Tudo plano e lavado | `set_world_and_lights` hot/cool/studio, AgX Punchy |
+| Reveal do produto | Foto pequena perdida no espaço | `hero_photo` / foto original nítida no diorama preenchido |
 | Capa (`s_cover`) | Frame cru com texto em cima | Composição própria, alto contraste, rosto livre e título na área segura superior |
 | Cuidado legal/regras | Zero imagem IA; produto recriado/modelado em código ou com parte interna inexistente | 100% procedural no contexto + produto só pela foto original real recortada |
 

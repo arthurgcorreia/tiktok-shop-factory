@@ -383,7 +383,7 @@ def build_overlay(P, s, words, tl):
     return dict(
         title=dict(t0=0.0, t1=title_end, lines=s["title"]), pills=out, icons=icons,
         arrowT0=at(s.get("arrowAt") or "toca", tl["duration"] - 4.0), captionFixes=s.get("captionFixes") or {},
-        captionSkip=s.get("captionSkip") or [], captionStart=title_end,
+        captionSkip=s.get("captionSkip") or [], captionStart=0.0, captionStyle="karaoke", captionY=1365,
         productRevealT=prod["start"], productRevealPct=round(prod["start"] / tl["duration"], 3),
         cover=dict(t=round(cov.get("t") or ((cshot["start"] + cshot["end"]) / 2 if cshot else tl["duration"] * 0.4), 2),
                    titleLines=cov.get("titleLines") or s["title"], pill=cov.get("pill")),
@@ -400,9 +400,10 @@ def scaffold_scenes(P, tl):
     src = open(os.path.join(TEMPLATES, "blender-3d-explainer", "scenes_template.py"), encoding="utf-8").read()
     stubs = []
     for sh in tl["shots"]:
-        stubs.append('def %s():  # %s | %.2f–%.2f s | %s\n    # %s: modele a cena (clay3d + helpers acima) e registre TODO evento visual com EV/EVF\n'
-                     '    M = scene()\n    o = C.sphere((0, 0, 1.0), 0.8, M["accent"]); pop(o, 1, "placeholder")\n'
-                     '    camera((0, -6, 1.6), (0, 0, 1), (0, -5.2, 1.5), (0, 0, 1), label="câmera avança")\n'
+        stubs.append('def %s():  # %s | %.2f–%.2f s | %s\n    # %s: diorama clay + personagem + foto real do produto; registre TODO evento com EV/EVF\n'
+                     '    studio_shot("studio")\n    diorama("studio")\n    actor(loc=(-0.1, 0.0, 0.0), pose="sit")\n'
+                     '    cam, tgt = cam_look((0.0, -2.4, 0.8), (0.0, 0.0, 0.35), lens=38.0, dof=2.3, label="câmera avança")\n'
+                     '    CS.move_camera(cam, tgt, [(1, (0.0, -2.45, 0.82), (0.0, 0.0, 0.35)), (NF(), (0.08, -2.15, 0.70), (0.02, 0.0, 0.32))])\n'
                      % (sh["id"], sh.get("kind"), sh["start"], sh["end"], sh.get("desc", "").replace("\n", " ")[:120], SCAFFOLD_MARK))
     src = src.replace("# @@SHOTS@@", "\n".join(stubs))
     with open(dst, "w", encoding="utf-8") as f: f.write(src)
@@ -453,6 +454,13 @@ def blender(P, dry=False):
             return tl
         raise StageWaiting("modele as cenas em %s (remova todos os %s; brief: contracts/BRIEF_blender.md). "
                            "Teste um frame: factory render %s --test s01:20" % (os.path.relpath(path, C.REPO), SCAFFOLD_MARK, P.slug))
+    audit = os.path.join(C.REPO, "tools", "audit-3d-scene.py")
+    rc = run([sys.executable, audit, path], dry=dry, check=False).returncode
+    if rc != 0:
+        if dry:
+            log("dry-run: audit-3d-scene.py reprovou o script de cenas", kind="warn")
+        else:
+            raise StageWaiting("corrija o script de cenas: python tools/audit-3d-scene.py %s" % os.path.relpath(path, C.REPO))
     return tl
 
 
