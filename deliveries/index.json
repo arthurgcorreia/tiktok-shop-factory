@@ -4,14 +4,30 @@
   "branch": "main",
   "deliverables": [
     {
-      "slug": "fone-qkz-enzo-2d-v1",
-      "createdAt": "2026-12-26",
-      "format": "2d-hyperframes",
+      "id": "fone-qkz-enzo-2d-v1",
       "productName": "Fone de Ouvido Intra-Auricular Gamer QKZ Enzo com Microfone e Case",
       "caption": "O microfone ficou bom até demais 😭 Qual amigo fala de dentro do liquidificador? #tiktokshopbrasil #setupgamer #fonedeouvido #gamer #games",
       "cartCta": "FONE QKZ ENZO AQUI",
-      "video": "deliveries/fone-qkz-enzo-2d-v1/video-web.mp4",
-      "cover": "deliveries/fone-qkz-enzo-2d-v1/cover.jpg"
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-27T01:41:46Z",
+      "commitSha": "a8a117f644d46020d0d957363c7cfcde9ff23cbf",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 4762116,
+      "videoSha1": "b965489af68741a467b51c72926416155c334ab0",
+      "coverBytes": 167699,
+      "coverSha1": "58d40fe9fd5912598e0e60f746157618f67634eb",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      }
     },
     {
       "id": "tapete-gelado-cachorro-3d-v1",
