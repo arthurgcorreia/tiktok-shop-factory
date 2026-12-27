@@ -1,8 +1,8 @@
-"""Modo 2D OPCIONAL (secundário): peças validadas de library/ -> projeto HyperFrames -> render local 1080x1920 30 fps.
+"""Modo 2D: só quando pedido ou quando a referência é 2D. Replica a construção da referência.
 
-O padrão de produção continua sendo o 3D do Blender (AGENTS.md seção 2). Este módulo só roda com flag explícita:
-  python factory.py run <link> --format 2d      ou      python factory.py scenes2d <slug> / render2d <slug>
-Contrato: work/<slug>/contracts/scenes2d.json (o agente escolhe a peça e os parâmetros de cada shot do timeline.json).
+Peças validadas de library/ continuam disponíveis, mas não há família visual obrigatória.
+Cena `custom` usa HTML próprio em work/<slug>/scenes/<shot>.html para copiar o original.
+O padrão de produção é o 3D. Este módulo roda com --format 2d, /2d, ou blueprint 2D.
 """
 import hashlib, html, json, os, re, shutil, subprocess, time
 
@@ -175,6 +175,13 @@ def assemble(spec, proj, base_dir, check_validated=True):
     items = [dict(s, duration=round(s["end"] - s["start"], 3), track=1) for s in spec["scenes"]] + [dict(o, track=2) for o in spec.get("overlays", [])]
     resolved = []
     for it in items:
+        if it["piece"] == "custom":
+            html_rel = (it.get("params") or {}).get("html") or os.path.join("scenes", it["id"] + ".html")
+            html_path = html_rel if os.path.isabs(html_rel) else os.path.join(base_dir, html_rel)
+            if not os.path.isfile(html_path):
+                errs.append("%s: cena custom sem HTML em %s (replique a referência; não use família visual fixa)" % (it["id"], html_rel))
+            resolved.append((it, {"custom": True, "html": html_path, "semantic": {}, "events": (it.get("params") or {}).get("events") or []}, dict(it.get("params") or {})))
+            continue
         m = manifest(it["piece"])
         if check_validated:
             ok, why = is_validated(it["piece"])
@@ -191,6 +198,15 @@ def assemble(spec, proj, base_dir, check_validated=True):
     W, H, fps = spec.get("width", 1080), spec.get("height", 1920), spec.get("fps", 30)
     hosts = []
     for z, (it, m, p) in enumerate(resolved):
+        if m.get("custom"):
+            os.makedirs(os.path.join(proj, "compositions"), exist_ok=True)
+            shutil.copy2(m["html"], os.path.join(proj, "compositions", it["id"] + ".html"))
+            for e in m.get("events") or []:
+                ev = dict(e); ev.setdefault("t", it["start"]); events.append(ev)
+            hosts.append('<div id="h-%s" data-composition-id="%s" data-composition-src="compositions/%s.html" data-start="%.3f" data-duration="%.3f" '
+                         'data-track-index="%d" data-track-kind="graphics" data-width="%d" data-height="%d" style="z-index:%d"></div>'
+                         % (it["id"], it["id"], it["id"], it["start"], it["duration"], it["track"], W, H, (100 if it["track"] == 2 else 1) + z))
+            continue
         render_piece(it["piece"], it["id"], it["duration"], p, proj, base_dir)
         events += piece_events(it["piece"], p, it["start"], it["duration"])
         for k, v in (m.get("semantic") or {}).items():
@@ -266,10 +282,12 @@ def caption_groups(words, start, skip=(), fixes=None, max_words=2, max_chars=14,
 def _draft(P, tl, s):
     scenes = []
     for sh in tl["shots"]:
-        pid = KIND_TO_PIECE.get(sh.get("kind") or "other", "character")
-        scenes.append(dict(id=sh["id"], piece=pid, desc=sh.get("desc"), params={"<PREENCHER>": "ver library/pieces/%s/manifest.json" % pid}))
-    return {"status": "draft", "format": "2d", "_instrucoes": "Modo 2D opcional. Para cada shot do timeline.json escolha uma peça VALIDADA de library/pieces e preencha params "
-            "(ver manifest.json de cada peça). Fotos reais em work/<slug>/assets/. Nunca imagem gerada por IA. Troque status para 'ready' e rode factory scenes2d <slug>.",
+        scenes.append(dict(id=sh["id"], piece="custom", desc=sh.get("desc"),
+                           params={"html": "scenes/%s.html" % sh["id"], "events": []}))
+    return {"status": "draft", "format": "2d", "_instrucoes": "Modo 2D. Replique a referência cena a cena (contracts/reference-blueprint.json). "
+            "Use piece=custom com HTML próprio em scenes/<shot>.html, ou uma peça validada só se ela coincidir com o original. "
+            "Não monte o vídeo com a família fixa 2d-v2-infografico. Produto só em foto original real. Nunca imagem gerada por IA. "
+            "Troque status para 'ready' e rode factory scenes2d <slug>.",
             "transitions": [], "captions": {"start": None, "skip": []}, "scenes": scenes}
 
 
@@ -306,6 +324,8 @@ def scenes2d(P, dry=False):
     sem = res["semantic"]
     if "productReveal" in sem:
         ov["productRevealT"] = sem["productReveal"]["t"]; ov["productRevealPct"] = round(sem["productReveal"]["t"] / tl["duration"], 3)
+    elif c.get("productRevealT") is not None:
+        ov["productRevealT"] = float(c["productRevealT"]); ov["productRevealPct"] = round(ov["productRevealT"] / tl["duration"], 3)
     pills = []
     if "proof" in sem: pills.append([sem["proof"]["t"], round(sem["proof"]["t"] + 1.5, 2), sem["proof"]["text"], "yellow", None, "S1"])
     if "cta" in sem: pills.append([sem["cta"]["t"], tl["duration"], s["cartCta"], "red", None, "S1"])

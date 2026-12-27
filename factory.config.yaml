@@ -19,7 +19,7 @@ tools:
 voice:
   provider: elevenlabs
   voice_name: Will
-  voice_id: CstacWqMhJQlnfLPxRG4  # Will: padrão PERMANENTE (não trocar sem ordem explícita do Arthur)
+  voice_id: CstacWqMhJQlnfLPxRG4  # Will: narrador padrão quando a referência não pede outra voz (desde 28/12/2026)
   model_id: eleven_v4             # sempre o modelo mais novo (V4)
   output_format: mp3_44100_128
   language_code: pt

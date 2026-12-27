@@ -5,7 +5,7 @@ alwaysApply: false
 ---
 - Siga @templates/blender-3d-explainer/README.md e @docs/FORMATO_3D_PADRAO.md. Qualidade técnica de referência: @deliveries/tapete-gelado-cachorro-3d-v1 (não copie personagem, sala nem produto).
 - NÃO mude o harness (argumentos, `EV`/`EVF`, rodapé de render). Caminhos sempre `ROOT + '/assets/...'` (multiplataforma e RunPod).
-- Padrão 3D v3: `clay_studio3d` + `diorama3d` + `clay_actor3d`, AgX Punchy, câmera sempre em movimento (30 fps reais). Proibido IA para imagem/vídeo, `character3d`/`character_v2`, stock/rigado e humano de blocos.
+- Visual segue `contracts/reference-blueprint.json`. Qualidade técnica de `tapete-gelado-cachorro-3d-v1`, sem copiar o molde. Câmera sempre em movimento (30 fps reais). Proibido IA para imagem/vídeo, `character3d`/`character_v2`, stock/rigado e humano de blocos.
 - Desde 24/12/2026: PROIBIDO recriar/modelar o produto em código e proibido inventar peças internas que não existem no produto original; o produto aparece só pela foto original real (`assets/cutout/`), inclusive na capa. Corte transversal só na anatomia, efeito ou fenômeno. Ver @AGENTS.md › 2.1.
 - Registre TODO movimento/aparição com `EV`/`EVF` (zoom_in, grow, appear, rotate, stroke, impact, particles...): vira efeito sonoro (SFX v3).
 - Teste 1 frame antes do render inteiro: `factory render <slug> --test s05:40`. Remova todos os `TODO_AGENT` quando terminar.

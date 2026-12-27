@@ -8,7 +8,7 @@ description: >-
   queue completion.
 ---
 
-> **Desde 25/12/2026:** o foco padrão atual de produção é o **2D HyperFrames** (`AGENTS.md` › 2.0); use esta skill 3D só quando o Arthur pedir 3D. **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`) nem do boneco procedural Python antigo (`lib/blender/character3d.py`) (`AGENTS.md` › 2.2). Referências: garimpo `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20` (`AGENTS.md` › 2.3).
+> **Desde 28/12/2026:** o padrão de produção é o **3D**, replicando a referência viral (`AGENTS.md` › 2.0). **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`) nem do boneco procedural Python antigo (`lib/blender/character3d.py`) (`AGENTS.md` › 2.2). Referências: garimpo `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20 --prefer-format 3d` (`AGENTS.md` › 2.3).
 
 # Produtor Ponta a Ponta — Vídeo 3D TikTok Shop BR
 
@@ -20,14 +20,14 @@ Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./r
 3. Adicione/assuma o item na fila (`factory queue add` + `factory queue claim --worker <agente>`) e envie `heartbeat` periodicamente durante etapas longas.
 
 ## 2. Referência viral e pesquisa real
-1. Rode `factory analyze "<link>" --slug <slug>` e inspecione `analysis/{analysis,transcript}.json` e `analysis/contact_*.jpg`.
+1. Rode `factory analyze "<link>" --slug <slug>` e `factory blueprint <slug>`. Preencha `contracts/reference-blueprint.json` cena a cena e inspecione `analysis/{analysis,transcript}.json` e `analysis/contact_*.jpg`. O vídeo replica essa construção.
 2. Baixe foto real limpa do produto (sem selos de marketplace), recorte o fundo com método clássico (GrabCut/OpenCV, **zero IA generativa**) em `assets/cutout/` e inspecione visualmente.
 3. Preencha `contracts/research.json` com fontes reais (`soldCount: null` se não houver fonte real verificada) e valide com `factory research <slug>`.
 
 ## 3. Roteiro viral multi-voz e hashtags
 1. Alvo: 45–60 s (~135–160 palavras), ~18–22 shots (troca visual a cada 2–3 s), produto real em 65–85% (alvo ~74%).
 2. Gancho 0–2 s inédito, engraçado, no padrão do que já deu certo e casado com o produto (sem frase fixa, sem repetir `analytics/GANCHOS.md`, sem `"Eu sei que você..."`).
-3. Elenco multi-voz: se houver > 1 personagem falando, preencha `voiceSegments` (narrador Will `CstacWqMhJQlnfLPxRG4` + vozes curadas de `factory voices`; nunca vozes rejeitadas). Texto falado concatenado = `voiceText`.
+3. Antes do áudio, preencha `narrationPlan` e `voiceSegments`: 1, 2 ou 3 vozes conforme a referência, quem fala cada linha, `voiceId`, emoção, entonação, pausas e ênfases. Will só quando a referência não pedir outro narrador. Texto falado concatenado = `voiceText`.
 4. Confira volume real de cada hashtag (1 `#tiktokshopbrasil` + até 4 tags ≥ 50k posts, nunca < 15k, sem `#fyp/#viral/#foryou`):
    `python tools/check-hashtags.py --from work/<slug>/contracts/script.json --write`
 5. Preencha `cover.notes`, `retentionFixes` (citando gancho/primeiro frame e personagem) e `checks`; valide com `factory script <slug>`.
@@ -35,7 +35,7 @@ Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./r
 ## 4. Voz V4 e direção 3D v2
 1. Gere o áudio: `factory voice <slug>` (usando `eleven_v4`; confira `voice.json`).
 2. Gere timeline e esqueleto: `factory blender <slug>` (duração 45–60 s e `productRevealPct` 0.65–0.85).
-3. Ative a skill `blender-3d-director` para modelar todos os shots `sNN()` + `s_cover()` no padrão 3D v3 (`clay_studio3d`, `diorama3d`, `clay_actor3d`). Varie personagem, cenário e composição. Desde 24/12/2026: nunca modele o produto em código nem mostre partes internas inexistentes dele; o produto aparece só pela foto original real (`AGENTS.md` › 2.1).
+3. Ative a skill `blender-3d-director` para modelar todos os shots `sNN()` + `s_cover()` com qualidade técnica alta. O visual segue o blueprint da referência, não um diorama fixo. `tapete-gelado-cachorro-3d-v1` é qualidade técnica, não molde. Desde 24/12/2026: nunca modele o produto em código nem mostre partes internas inexistentes dele; o produto aparece só pela foto original real (`AGENTS.md` › 2.1).
 4. Valide com `factory blender <slug>` e `python tools/audit-3d-scene.py work/<slug>/blender/<slug_underscore>_3d.py`.
 5. Teste frames (`--test`) nos shots-chave e em `s_cover:1`, inspecione visualmente e corrija antes do render completo.
 

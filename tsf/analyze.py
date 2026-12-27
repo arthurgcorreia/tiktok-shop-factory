@@ -227,6 +227,10 @@ def analyze_original(slug=None, dry=False):
     write_json(P.p("analysis", "metadata.json"), meta)
     write_json(P.p("analysis", "cuts.json"), [])
     write_json(P.p("analysis", "analysis.json"), summary)
+    from tsf.blueprint import blueprint_template
+    bp_path = P.contract("reference-blueprint.json")
+    if not os.path.isfile(bp_path):
+        write_json(bp_path, blueprint_template(summary, [], [], original=True))
     log("projeto original sem referência: %s" % slug, kind="ok")
     return slug, summary
 
@@ -291,6 +295,10 @@ def analyze(link=None, from_dir=None, dry=False, slug=None):
     summary = summarize(meta, words, cuts, sfx, mot, lufs, meta.get("duration_s"))
     summary.update(link=link, slug=slug, fromDir=from_dir, dryRun=dry)
     write_json(os.path.join(adir_final, "analysis.json"), summary)
+    from tsf.blueprint import blueprint_template
+    bp_path = P.contract("reference-blueprint.json")
+    if not os.path.isfile(bp_path):
+        write_json(bp_path, blueprint_template(summary, cuts, words, original=False))
     log("análise: %s s, %s cortes (média %s s), %s palavras, produto citado em %s" % (
         summary["durationS"], summary["cutCount"], summary["avgShotS"], summary["wordCount"], summary["productFirstMentionPct"]), kind="ok")
     return slug, summary

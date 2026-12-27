@@ -53,8 +53,9 @@ Exit 3 = contrato para preencher (`work/<slug>/contracts/`). Exit 0 = estágios 
 | Estágio | Comando |
 |---|---|
 | análise | `python factory.py analyze <link>` |
+| blueprint | `python factory.py blueprint <slug>` (cena a cena da referência) |
 | pesquisa | `python factory.py research <slug>` |
-| roteiro | `python factory.py script <slug>` |
+| roteiro | `python factory.py script <slug>` (com `narrationPlan` antes do áudio) |
 | voz Will V4 | `python factory.py voice <slug>` |
 | cenas | `python factory.py blender <slug>` |
 | render | `python factory.py render <slug>` (RunPod padrão desde 18/12/2026, GPUs econômicas RTX 3070 e outras baratas desde 23/12/2026; fallback local-cpu na nuvem do Grok Bot; Antigravity: `--backend local-cpu` na nuvem dele) |
@@ -70,11 +71,11 @@ Render 3D: 1º RunPod GPU econômica, RTX 3070 e outras baratas (RunPod padrão 
 
 ## Comandos /3d e /2d
 
-- `/3d` (só se o Arthur pedir 3D): `python factory.py 3d <link>`.
-- Vídeo original, sem referência (2D, padrão atual): `python factory.py 2d --original --slug <slug>`.
-- `/2d` (padrão atual desde 25/12/2026): `python factory.py 2d <link>` ou `python factory.py run <link> --format 2d`.
+- `/3d` (padrão desde 28/12/2026): `python factory.py 3d <link>`.
+- Vídeo original 3D: `python factory.py 3d --original --slug <slug>`.
+- `/2d` (só quando pedido): `python factory.py 2d <link>` ou `python factory.py run <link> --format 2d`.
 
-`/2d` troca `blender`/`render`/`compose` por `scenes2d` (contrato `contracts/scenes2d.json`, só peças validadas de `library/pieces/`) e `render2d` (HyperFrames 1080x1920 30 fps). Depois segue `sfx`, `mix`, `qa`, `deliver`. Validar peças: `python tools/validate-pieces.py`. Padrão visual obrigatório do 2D (desde 17/12/2026): [docs/FORMATO_2D_PADRAO.md](../docs/FORMATO_2D_PADRAO.md), família de peças `2d-v2-infografico`. Textos dos comandos: `docs/commands/`.
+Antes de research: `python factory.py blueprint <slug>`. `/2d` troca `blender`/`render`/`compose` por `scenes2d` (cena `custom` replicando a referência, ou peça validada se coincidir) e `render2d`. A família fixa `2d-v2-infografico` não é mais obrigatória. Textos: `docs/commands/`.
 
 ## QA de áudio
 

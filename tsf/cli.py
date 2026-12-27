@@ -5,13 +5,13 @@ from tsf import config as C, util as U
 from tsf.util import STAGES, WAITING, Project, StageError, StageWaiting, log
 
 # Modo 2D OPCIONAL (secundário). O padrão é o 3D (STAGES). Só entra com --format 2d.
-STAGES_2D = ["analyze", "research", "script", "voice", "scenes2d", "render2d", "sfx", "mix", "qa", "deliver"]
+STAGES_2D = ["analyze", "blueprint", "research", "script", "voice", "scenes2d", "render2d", "sfx", "mix", "qa", "deliver"]
 ALL_STAGES = STAGES + ["scenes2d", "render2d"]
 
 
 def _stage_fn(name):
     from tsf import produce, post, twod
-    return {"scenes2d": twod.scenes2d, "render2d": twod.render2d,"research": produce.research, "script": produce.script, "voice": produce.voice, "blender": produce.blender,
+    return {"scenes2d": twod.scenes2d, "render2d": twod.render2d, "blueprint": produce.blueprint, "research": produce.research, "script": produce.script, "voice": produce.voice, "blender": produce.blender,
             "render": produce.render, "compose": post.compose, "sfx": post.sfx, "mix": post.mix, "qa": post.qa, "deliver": post.deliver}[name]
 
 
@@ -62,9 +62,16 @@ def cmd_run(a):
             if qitem:
                 from tsf import queue as Q; Q.set_slug(qitem["id"], slug)
         fmt = a.format or P.state().get("format") or "3d"
+        if not a.format:
+            bp = U.read_json(P.contract("reference-blueprint.json"), {}) or {}
+            observed = str(bp.get("formatObserved") or "").strip().lower()
+            if observed == "2d" and bp.get("status") == "ready":
+                fmt = "2d"
         if fmt == "2d":
             st = P.state(); st["format"] = "2d"; U.write_json(P.state_path, st)
-            log("modo 2D OPCIONAL (secundário) por --format 2d; o padrão de produção é o 3D", kind="warn")
+            log("modo 2D: só quando pedido ou quando a referência é 2D; o padrão de produção é o 3D", kind="warn")
+        else:
+            st = P.state(); st["format"] = "3d"; U.write_json(P.state_path, st)
         stages = STAGES_2D if fmt == "2d" else STAGES
         if a.from_stage and a.from_stage not in stages: raise StageError("--from %s não existe no formato %s" % (a.from_stage, fmt))
         if a.until and a.until not in stages: raise StageError("--until %s não existe no formato %s" % (a.until, fmt))
@@ -184,7 +191,7 @@ def cmd_config(a):
 
 
 def build_parser():
-    ap = argparse.ArgumentParser(prog="factory", description="TikTok Shop Factory: link do TikTok -> vídeo 3D explicador no app (2D só com --format 2d).")
+    ap = argparse.ArgumentParser(prog="factory", description="TikTok Shop Factory: link do TikTok -> vídeo que replica a referência (3D padrão; 2D só se pedido ou se a referência for 2D).")
     ap.add_argument("--config", help="caminho do factory.config.yaml (padrão: raiz do repo)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run", help="fluxo completo (retomável): analyze -> ... -> deliver")
@@ -192,19 +199,19 @@ def build_parser():
     r.add_argument("--slug"); r.add_argument("--from-analysis", help="usar análise existente (pasta com metadata.json/transcript.json)")
     r.add_argument("--from", dest="from_stage", choices=ALL_STAGES[1:], help="recomeçar a partir deste estágio")
     r.add_argument("--until", choices=ALL_STAGES, help="parar depois deste estágio")
-    r.add_argument("--format", choices=["3d", "2d"], help="3d = padrão (Blender). 2d = modo OPCIONAL secundário (peças de library/, HyperFrames)")
+    r.add_argument("--format", choices=["3d", "2d"], help="3d = padrão (Blender). 2d = só quando pedido (HyperFrames, replicando a referência)")
     r.add_argument("--next", action="store_true", help="pegar o próximo item da fila (claim) e rodar")
     r.add_argument("--force", action="store_true"); r.add_argument("--dry-run", action="store_true", help="não baixa, não gasta API, não renderiza")
     r.add_argument("--original", action="store_true", help="vídeo original sem referência (pede --slug; padrão 3D)")
     r.set_defaults(fn=cmd_run)
-    p3 = sub.add_parser("3d", help="atalho universal /3d: vídeo 3D (padrão)")
+    p3 = sub.add_parser("3d", help="atalho universal /3d: vídeo 3D (padrão de produção)")
     p3.add_argument("target", nargs="?", help="link do TikTok ou slug")
     p3.add_argument("--slug"); p3.add_argument("--from-analysis"); p3.add_argument("--from", dest="from_stage", choices=ALL_STAGES[1:])
     p3.add_argument("--until", choices=ALL_STAGES); p3.add_argument("--next", action="store_true")
     p3.add_argument("--force", action="store_true"); p3.add_argument("--dry-run", action="store_true")
     p3.add_argument("--original", action="store_true", help="vídeo original sem referência (pede --slug)")
     p3.set_defaults(fn=cmd_run, format="3d")
-    p2 = sub.add_parser("2d", help="atalho universal /2d: vídeo 2D só quando pedido")
+    p2 = sub.add_parser("2d", help="atalho universal /2d: vídeo 2D só quando pedido, replicando a referência")
     p2.add_argument("target", nargs="?", help="link do TikTok ou slug")
     p2.add_argument("--slug"); p2.add_argument("--from-analysis"); p2.add_argument("--from", dest="from_stage", choices=ALL_STAGES[1:])
     p2.add_argument("--until", choices=ALL_STAGES); p2.add_argument("--next", action="store_true")
@@ -215,7 +222,8 @@ def build_parser():
     an.add_argument("link", nargs="?"); an.add_argument("--slug"); an.add_argument("--from-analysis"); an.add_argument("--dry-run", action="store_true")
     an.add_argument("--original", action="store_true", help="abre projeto original sem baixar referência (pede --slug)")
     an.set_defaults(fn=cmd_analyze)
-    for name, h in (("research", "contrato research.json (agente)"), ("script", "contrato script.json (agente)"), ("voice", "ElevenLabs Will V4"),
+    for name, h in (("blueprint", "contrato reference-blueprint.json: análise cena a cena da referência (agente)"),
+                    ("research", "contrato research.json (agente)"), ("script", "contrato script.json (agente)"), ("voice", "ElevenLabs eleven_v4 (elenco da referência)"),
                     ("blender", "timeline/overlay + esqueleto das cenas (agente modela)"), ("render", "RunPod GPU econômica, RTX 3070 e outras baratas (padrão desde 18/12/2026); Blender local-cpu = fallback"),
                     ("scenes2d", "[2D opcional] contrato scenes2d.json -> projeto HyperFrames com peças validadas"), ("render2d", "[2D opcional] render HyperFrames 1080x1920 30 fps local"),
                     ("compose", "frames + overlay -> vídeo sem áudio"), ("sfx", "SFX v3 + mix -14 LUFS"), ("mix", "mux + web + capa"),

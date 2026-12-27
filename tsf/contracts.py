@@ -11,9 +11,10 @@ from tsf.util import has_placeholder
 FORBIDDEN_TAGS = {"#fyp", "#foryou", "#foryoupage", "#viral", "#fy", "#parati", "#pravoce"}
 CHECK_KEYS = ["format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared",
               "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard",
-              "cartCtaFormat", "maxFiveHashtags", "coverDeliverable", "relatableCharacter"]
+              "cartCtaFormat", "maxFiveHashtags", "coverDeliverable", "relatableCharacter", "followsReferenceConstruction"]
 # regra nova só vale para roteiros criados a partir desta data (createdAt no script.json; sem data = vale)
-CHECK_REQUIRED_FROM = {"relatableCharacter": "2026-12-15"}
+CHECK_REQUIRED_FROM = {"relatableCharacter": "2026-12-15", "followsReferenceConstruction": "2026-12-27"}
+CHECK_LEGACY_STRUCTURE = {"format3dExplainer", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "relatableCharacter"}
 HASHTAG_RULE_FROM = "2026-12-15"
 # Pedido do Arthur em 18/12/2026 (14:50 BRT): o gancho segue o padrão do que já deu certo, sem frase fixa.
 # O vídeo que viralizou (corda-pular-3d-v1) abre com "Como funciona uma corda de pular com rolamento?",
@@ -76,11 +77,12 @@ def script_template(research, analysis):
     return {
         "status": "draft",
         "createdAt": __import__("datetime").date.today().isoformat(),
-        "_instrucoes": "Siga docs/FORMATO_3D_PADRAO.md e AGENTS.md. Roteiro 140–170 palavras (45–60 s com Will V4). "
-                       "Gancho: siga o padrão do que já deu certo (o vídeo que viralizou, corda-pular-3d-v1, é informativo e de curiosidade e abre com 'Como funciona uma corda de pular com rolamento?') e a referência deste vídeo. Quanto menos parecer anúncio, melhor. Sem frase fixa nem abertura obrigatória. "
-                       "Consulte analytics/GANCHOS.md para não repetir ganchos já usados. "
-                       "Multi-voz (22/12/2026): se houver mais de 1 personagem falando, preencha voiceSegments com o narrador Will + vozes secundárias curadas de 'factory voices' (ver tsf/voices.py). "
-                       "Shots: troca visual a cada 2–3 s (startWord = palavra/trecho da fala onde o shot começa). Produto real entra em ~75%. "
+        "_instrucoes": "Siga AGENTS.md. Replique a construção da referência (contracts/reference-blueprint.json): gancho, estilo, personagens, cenários, paleta, câmera, cortes, legendas, narrativa, vozes e som. "
+                       "Padronize só o processo técnico e a qualidade. Roteiro 140–170 palavras (45–60 s, eleven_v4). "
+                       "Gancho no padrão do que já deu certo e da referência, sem frase fixa. Consulte analytics/GANCHOS.md. "
+                       "Antes do áudio, preencha narrationPlan e voiceSegments: 1, 2 ou 3 vozes, quem fala cada linha, voice_id, emoção, entonação, pausas e ênfases. "
+                       "Will (CstacWqMhJQlnfLPxRG4) só quando a referência não pedir outro narrador. "
+                       "Shots: siga os cortes da referência (startWord = palavra/trecho da fala onde o shot começa). Produto real em foto original. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
         "caption": "<PREENCHER texto curto (≤100 caracteres) + até 5 hashtags: exatamente 1 #tiktokshopbrasil + tags do nicho ≥ 50 mil posts (nunca < 15 mil)>",
@@ -92,6 +94,22 @@ def script_template(research, analysis):
         "socialProofUnavailable": sold is None,
         "voiceText": "<PREENCHER [curious] abertura no padrão do que já deu certo e da referência. ... (audio tags do V4, números por extenso)>",
         "voiceSegments": None,
+        "narrationPlan": {
+            "voiceCount": "<PREENCHER 1, 2 ou 3 conforme a referência>",
+            "cast": [{"speaker": "<PREENCHER>", "role": "narrator", "voiceId": "CstacWqMhJQlnfLPxRG4",
+                      "voiceName": "Will", "why": "<PREENCHER por que esta voz casa com a referência>"}],
+            "lines": [{"sceneId": "s01", "speaker": "<PREENCHER>", "voiceId": "<PREENCHER>",
+                       "text": "<PREENCHER fala desta cena>", "emotion": "<PREENCHER>",
+                       "intonation": "<PREENCHER>", "pauses": "<PREENCHER>", "emphasis": "<PREENCHER>"}],
+            "copyNotes": "<PREENCHER copy natural em pt-BR, falas bem divididas>",
+        },
+        "referenceReplication": {
+            "hook": "<PREENCHER>", "visualStyle": "<PREENCHER>", "characters": "<PREENCHER>",
+            "sets": "<PREENCHER>", "palette": "<PREENCHER>", "framing": "<PREENCHER>",
+            "camera": "<PREENCHER>", "cuts": "<PREENCHER>", "transitions": "<PREENCHER>",
+            "captions": "<PREENCHER>", "narrative": "<PREENCHER>", "voices": "<PREENCHER>",
+            "sound": "<PREENCHER>",
+        },
         "title": ["<PREENCHER linha 1 da cena>", "<PREENCHER linha 2>"],
         "shots": [
             {"id": "s01", "kind": "hook", "startWord": None, "desc": "<PREENCHER abertura no padrão do que já deu certo + título da cena>"},
@@ -216,8 +234,13 @@ def validate_script(s, research=None):
     for x in shots[1:]:
         if not x.get("startWord"): errs.append("shot %s sem startWord" % x.get("id"))
     kinds = {x.get("kind") for x in shots}
-    for need in ("hook", "mechanism", "satisfying", "myth", "wrong", "product", "cta"):
-        if need not in kinds: errs.append("falta shot do tipo '%s' (estrutura do formato 3D)" % need)
+    created = str(s.get("createdAt") or "")
+    if created >= "2026-12-27":
+        for need in ("hook", "product", "cta"):
+            if need not in kinds: errs.append("falta shot do tipo '%s'" % need)
+    else:
+        for need in ("hook", "mechanism", "satisfying", "myth", "wrong", "product", "cta"):
+            if need not in kinds: errs.append("falta shot do tipo '%s' (estrutura do formato 3D)" % need)
     if s.get("productShotId") not in ids: errs.append("productShotId não é um shot")
     if s.get("socialProofText"):
         if not re.search(r"vendid", s["socialProofText"], re.I): errs.append("socialProofText deve ser '+X mil vendidos'")
@@ -227,13 +250,16 @@ def validate_script(s, research=None):
         if p.get("style") not in PILL_STYLES: errs.append("pílula '%s' com estilo inválido" % p.get("text"))
         if len(str(p.get("text", "")).split()) > 4 and p.get("text") != cta: warns.append("pílula longa: '%s' (1–3 palavras)" % p.get("text"))
     ch = s.get("checks") or {}
-    keys = [("format2dLego" if (k == "format3dExplainer" and s.get("format") == "2d") else k) for k in CHECK_KEYS]  # 2D = modo opcional
+    keys = [("followsReferenceConstruction" if (k == "format3dExplainer" and str(s.get("createdAt") or "") >= "2026-12-27")
+             else ("format2dLego" if (k == "format3dExplainer" and s.get("format") == "2d") else k)) for k in CHECK_KEYS]
     for k in keys:
         if k in CHECK_REQUIRED_FROM and str(s.get("createdAt") or "9999") < CHECK_REQUIRED_FROM[k]: continue
+        if str(s.get("createdAt") or "") >= "2026-12-27" and k in CHECK_LEGACY_STRUCTURE: continue
         v = ch.get(k)
         if not (isinstance(v, dict) and v.get("ok") is True and str(v.get("note", "")).strip()):
             errs.append("checks.%s precisa de ok=true + nota" % k)
     vsegs = s.get("voiceSegments")
+    allow_alt = str(s.get("createdAt") or "") >= "2026-12-27"
     if vsegs is not None:
         from tsf import voices as V
         if not isinstance(vsegs, list) or not vsegs:
@@ -243,11 +269,11 @@ def validate_script(s, research=None):
             joined_parts = []
             for idx, seg in enumerate(vsegs, 1):
                 try:
-                    res = V.resolve_segment_voice(seg)
+                    res = V.resolve_segment_voice(seg, allow_alt_narrator=allow_alt)
                 except ValueError as exc:
                     errs.append("voiceSegments[%d]: %s" % (idx, exc))
                     continue
-                if res["isNarrator"] and res["voiceId"] == V.NARRATOR["voiceId"]:
+                if res["isNarrator"]:
                     has_narrator = True
                 if seg.get("pauseAfterMs") is not None:
                     pm = seg.get("pauseAfterMs")
@@ -255,7 +281,10 @@ def validate_script(s, research=None):
                         errs.append("voiceSegments[%d]: pauseAfterMs deve estar entre 0 e 1500 ms" % idx)
                 joined_parts.append(res["text"])
             if not has_narrator:
-                errs.append("voiceSegments precisa ter pelo menos 1 trecho do narrador Will (%s)" % V.NARRATOR["voiceId"])
+                if allow_alt:
+                    errs.append("voiceSegments precisa ter pelo menos 1 trecho de narrador")
+                else:
+                    errs.append("voiceSegments precisa ter pelo menos 1 trecho do narrador Will (%s)" % V.NARRATOR["voiceId"])
             if len(joined_parts) == len(vsegs):
                 seg_words = _norm(speech_text(" ".join(joined_parts))).split()
                 vt_words = _norm(vt).split()
@@ -266,4 +295,8 @@ def validate_script(s, research=None):
                     )
     from tools.tiktok_insights.gate import script_errors
     errs.extend(script_errors(s))
+    from tsf.narration import validate_narration
+    from tsf.blueprint import replication_errors
+    errs.extend(validate_narration(s))
+    errs.extend(replication_errors(s))
     return errs, warns

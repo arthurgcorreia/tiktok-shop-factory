@@ -1,9 +1,10 @@
 # Contratos entre o CLI e o agente
 
-Três estágios precisam de julgamento criativo e **não são automatizados de mentira**: o CLI escreve um modelo, para (exit code **3**, status `waiting_agent`) e espera o agente preencher. Depois de preencher, rode o mesmo estágio (ou `factory run <slug>`) — o CLI valida e segue.
+Quatro estágios precisam de julgamento criativo e **não são automatizados de mentira**: o CLI escreve um modelo, para (exit code **3**, status `waiting_agent`) e espera o agente preencher. Depois de preencher, rode o mesmo estágio (ou `factory run <slug>`) — o CLI valida e segue.
 
 | Estágio | Arquivo a preencher | Brief | Validação |
 |---|---|---|---|
+| blueprint | `work/<slug>/contracts/reference-blueprint.json` | `contracts/BRIEF_blueprint.md` | `tsf/blueprint.py: validate_blueprint` |
 | research | `work/<slug>/contracts/research.json` | `contracts/BRIEF_research.md` | `tsf/contracts.py: validate_research` |
 | script | `work/<slug>/contracts/script.json` | `contracts/BRIEF_script.md` | `tsf/contracts.py: validate_script` |
 | blender | `work/<slug>/blender/<slug_com_underscore>_3d.py` | `contracts/BRIEF_blender.md` | todos os `def sNN()` existem e nenhum `TODO_AGENT` sobrou |
@@ -26,7 +27,9 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 | Campo | Regra |
 |---|---|
 | `voiceText` | 140–170 palavras, audio tags do V4, números por extenso, contém o CTA falado. Desde 18/12/2026 a abertura é livre e segue o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, abre com "Como funciona uma corda de pular com rolamento?"): nenhuma abertura é proibida nem obrigatória, salvo a frase fixa "Eu sei que você..." em entrega nova. Consulte `analytics/GANCHOS.md` para não repetir ganchos já usados. Isso vale para roteiros de qualquer data quanto à liberdade de abertura. O campo `painPoint` não é mais exigido. |
-| `voiceSegments` | opcional (`null` em voz única). **Obrigatório desde 22/12/2026 quando houver mais de 1 personagem falando**: lista de `{speaker, role, voiceId?, voiceName?, text, pauseAfterMs?}` (0–1500 ms). Narrador sempre Will (`CstacWqMhJQlnfLPxRG4`); vozes secundárias curadas de `factory voices` (`tsf/voices.py`; nunca vozes rejeitadas). O texto falado concatenado precisa bater exatamente com `voiceText`. Guia manual ElevenLabs Web: `factory voice <slug> --guide`. |
+| `voiceSegments` | **Obrigatório em roteiro com `createdAt` ≥ 2026-12-28**, mesmo com uma voz. Lista de `{speaker, role, voiceId, voiceName, text, emotion, intonation, emphasis, pauseAfterMs}`. 1, 2 ou 3 vozes distintas. Will só quando a referência não pedir outro narrador. Nunca vozes rejeitadas. O texto falado concatenado precisa bater com `voiceText`. |
+| `narrationPlan` | Obrigatório desde 28/12/2026, antes do áudio: `{voiceCount, cast[], lines[], copyNotes}`. Falas divididas por cena. |
+| `referenceReplication` | Obrigatório desde 28/12/2026: o que foi copiado da referência (hook, visualStyle, characters, sets, palette, framing, camera, cuts, transitions, captions, narrative, voices, sound). |
 | `caption` | ≤ ~100 caracteres + 1–5 hashtags: exatamente 1 `#tiktokshopbrasil` + tags grandes/ativas do nicho (≥ 50 mil posts, nunca < 15 mil), nunca `#fyp/#viral/#foryou` |
 | `hashtagCounts` | mapa `{"#tag": <stats.videoCount>}` com o volume real conferido no endpoint público do TikTok (`tools/check-hashtags.py`); obrigatório a partir de `2026-12-15` e copiado para `deliverable.json` |
 | `cartCta` | CAIXA ALTA + " AQUI", ≤ 30, sem cor/carrinho/botão |

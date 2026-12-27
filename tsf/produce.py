@@ -17,6 +17,39 @@ def _copy_brief(P, name):
     return dst
 
 
+def _flat_words(transcript):
+    if not transcript:
+        return []
+    if isinstance(transcript, list):
+        return transcript
+    words = []
+    for seg in transcript.get("segments") or transcript.get("words") or []:
+        if isinstance(seg, dict) and "text" in seg and "start" in seg:
+            words.append(seg)
+        elif isinstance(seg, dict):
+            words.extend(seg.get("words") or [])
+    return words
+
+
+# ------------------------------------------------------------------ blueprint (agente)
+def blueprint(P, dry=False):
+    from tsf import blueprint as B
+    path = P.contract("reference-blueprint.json")
+    analysis = read_json(P.p("analysis", "analysis.json"), {}) or {}
+    cuts = read_json(P.p("analysis", "cuts.json"), []) or []
+    words = _flat_words(read_json(P.p("analysis", "transcript.json"), []) or [])
+    _copy_brief(P, "BRIEF_blueprint.md")
+    if not os.path.isfile(path):
+        write_json(path, B.blueprint_template(analysis, cuts, words, original=bool(analysis.get("original"))))
+        _copy_brief(P, "BRIEF_blueprint.md")
+    data = read_json(path)
+    errs = B.validate_blueprint(data)
+    if errs:
+        raise StageWaiting("preencha %s (brief: contracts/BRIEF_blueprint.md): %s" % (os.path.relpath(path, C.REPO), "; ".join(errs[:8])))
+    write_json(P.p("analysis", "reference-blueprint.json"), data)
+    return data
+
+
 # ------------------------------------------------------------------ research (agente)
 def research(P, dry=False):
     path = P.contract("research.json")
@@ -25,6 +58,13 @@ def research(P, dry=False):
     if not os.path.isfile(path):
         write_json(path, K.research_template(meta)); _copy_brief(P, "BRIEF_research.md")
     r = read_json(path)
+    from tsf.blueprint import validate_blueprint, RULE_FROM
+    bp = read_json(P.contract("reference-blueprint.json"), {}) or {}
+    created = str((r or {}).get("createdAt") or bp.get("createdAt") or "")
+    if created >= RULE_FROM or (bp and bp.get("status") != "ready" and os.path.isfile(P.contract("reference-blueprint.json"))):
+        berrs = validate_blueprint(bp)
+        if berrs:
+            raise StageWaiting("preencha contracts/reference-blueprint.json antes da pesquisa: %s" % "; ".join(berrs[:6]))
     errs = K.validate_research(r)
     if errs:
         raise StageWaiting("preencha %s (brief: contracts/BRIEF_research.md): %s" % (os.path.relpath(path, C.REPO), "; ".join(errs[:6])))
@@ -45,7 +85,15 @@ def script(P, dry=False):
         write_json(path, K.script_template(r, read_json(P.p("analysis", "analysis.json"))))
         _copy_brief(P, "BRIEF_script.md")
     s = read_json(path)
+    bp = read_json(P.contract("reference-blueprint.json"), {}) or {}
+    from tsf.blueprint import replication_errors, RULE_FROM
     errs, warns = K.validate_script(s, r)
+    if str(s.get("createdAt") or "") >= RULE_FROM:
+        from tsf.blueprint import validate_blueprint
+        berrs = validate_blueprint(bp, s.get("createdAt"))
+        if berrs:
+            raise StageWaiting("preencha contracts/reference-blueprint.json antes do roteiro: %s" % "; ".join(berrs[:6]))
+        errs.extend(replication_errors(s, bp))
     for w in warns: log(w, kind="warn")
     if errs:
         raise StageWaiting("preencha %s (brief: contracts/BRIEF_script.md): %s" % (os.path.relpath(path, C.REPO), "; ".join(errs[:8])))
@@ -158,6 +206,10 @@ def voice(P, dry=False, guide=False):
     import array
     s = read_json(P.contract("script.json"))
     if not s: raise StageError("script.json ausente: rode 'factory script %s'" % P.slug)
+    from tsf.narration import validate_narration
+    nerrs = validate_narration(s)
+    if nerrs:
+        raise StageError("roteiro de narração incompleto (não gero áudio): %s" % "; ".join(nerrs[:8]))
     vid, model = C.get("voice.voice_id"), C.get("voice.model_id")
     lang, fmt = C.get("voice.language_code"), C.get("voice.output_format")
     if vid != "CstacWqMhJQlnfLPxRG4": log("ATENÇÃO: voice_id diferente do Will (padrão permanente)", kind="warn")
@@ -181,7 +233,8 @@ def voice(P, dry=False, guide=False):
     if isinstance(raw_segs, list) and raw_segs:
         from tsf import voices as V
         try:
-            resolved = [V.resolve_segment_voice(seg) for seg in raw_segs]
+            allow_alt = str(s.get("createdAt") or "") >= "2026-12-27"
+            resolved = [V.resolve_segment_voice(seg, allow_alt_narrator=allow_alt) for seg in raw_segs]
         except ValueError as exc:
             raise StageError("voiceSegments inválido: %s" % exc)
         cast, seen_cast = [], set()

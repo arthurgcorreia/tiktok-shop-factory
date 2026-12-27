@@ -46,6 +46,14 @@ SOLDTRACK = {
 }
 VIDEO_RE = re.compile(r"tiktok\.com/@([A-Za-z0-9._]+)/video/(\d{15,})")
 MIN_VIEWS_DEFAULT = 50000  # piso viral obrigatório (Arthur, 26/12/2026): referência flopada é proibida
+FORMAT_3D_RE = re.compile(
+    r"\b(3d|3-d|blender|clay|massinha|diorama|cgi|render\s*3d|anima[cç][aã]o\s*3d)\b",
+    re.I,
+)
+FORMAT_2D_RE = re.compile(
+    r"\b(2d|infogr[aá]fico|motion\s*graphics|whiteboard|animado\s*2d)\b",
+    re.I,
+)
 RADAR_LIMIT_DEFAULT = 30   # janela por perfil: os 3-5 uploads mais recentes ainda têm poucas views
 RADAR_TIMEOUT_DEFAULT = 45
 ID_RE = re.compile(r"(?:/video/|/v/|embed_product_id\"?\s*[:=]\s*\"?)(\d{15,})")
@@ -269,6 +277,27 @@ def fill_missing_views(cands, workers=8):
     return filled
 
 
+def format_hint(cand):
+    blob = " ".join(str(cand.get(k) or "") for k in ("title", "product", "caption", "desc", "creator"))
+    if FORMAT_3D_RE.search(blob):
+        return "3d"
+    if FORMAT_2D_RE.search(blob):
+        return "2d"
+    return "unknown"
+
+
+def rank_candidates(cands, prefer_format="3d"):
+    """Piso já aplicado. Desde 28/12/2026 prioriza 3D viral; views desempatam."""
+    prefer = (prefer_format or "3d").lower()
+    for c in cands:
+        c["formatHint"] = c.get("formatHint") or format_hint(c)
+    def key(c):
+        hint = c.get("formatHint") or "unknown"
+        pri = 0 if hint == prefer else (1 if hint == "unknown" else 2)
+        return (pri, -(c.get("views") or 0))
+    return sorted(cands, key=key)
+
+
 def apply_viral_floor(cands, min_views):
     """Mantém só views verificadas >= min_views e ordena por views decrescente.
 
@@ -288,6 +317,29 @@ def apply_viral_floor(cands, min_views):
         kept.append(c)
     kept.sort(key=lambda c: c["views"], reverse=True)
     return kept, dropped
+
+
+def format_hint(cand):
+    blob = " ".join(str(cand.get(k) or "") for k in ("title", "product", "caption", "desc", "creator"))
+    if FORMAT_3D_RE.search(blob):
+        return "3d"
+    if FORMAT_2D_RE.search(blob):
+        return "2d"
+    return "unknown"
+
+
+def rank_candidates(cands, prefer_format="3d"):
+    """Piso já aplicado. Desde 28/12/2026 prioriza 3D viral; views desempatam."""
+    prefer = (prefer_format or "3d").lower()
+    for c in cands:
+        c["formatHint"] = c.get("formatHint") or format_hint(c)
+
+    def key(c):
+        hint = c.get("formatHint") or "unknown"
+        pri = 0 if hint == prefer else (1 if hint == "unknown" else 2)
+        return (pri, -(c.get("views") or 0))
+
+    return sorted(cands, key=key)
 
 
 def fmt_floor(min_views):
@@ -538,7 +590,7 @@ def build_grid(cands, covers_dir, out_path, cols=5, cw=270, ch=480, min_views=MI
     H = head + pad + rows * ch + (rows - 1) * gap + pad
     canvas = Image.new("RGB", (W, H), (18, 20, 26))
     draw = ImageDraw.Draw(canvas)
-    title = "Garimpo TikTok Shop BR · %s · %d candidatos · piso viral %s · marque os #NN que são IA / 3D / 2D animado" % (
+    title = "Garimpo TikTok Shop BR · %s · %d candidatos · piso viral %s · prioridade 3D · marque os #NN" % (
         dt.datetime.now().strftime("%d/%m/%Y %H:%M"), n, fmt_floor(min_views))
     t, f = fit_text(draw, title, W - 2 * pad, 26)
     draw.text((pad, 18), t, font=f, fill=(255, 255, 255))
@@ -614,6 +666,8 @@ def main():
     ap.add_argument("--radar-workers", type=int, default=6)
     ap.add_argument("--cols", type=int, default=5)
     ap.add_argument("--skip-radar", action="store_true")
+    ap.add_argument("--prefer-format", choices=["3d", "2d", "any"], default="3d",
+                    help="prioriza referências 3D virais (padrão desde 28/12/2026); 2d ou any desliga a prioridade")
     args = ap.parse_args()
 
     out = os.path.abspath(args.out_dir)
@@ -705,8 +759,8 @@ def main():
     if not pool:
         log("NENHUM candidato viral passou do piso %s. Pare e avise: é proibido produzir a partir de referência flopada." % fmt_floor(args.min_views))
 
-    # ordem única: SoldTrack viral + radar viral juntos, por views decrescente
-    order = pool
+    # Desde 28/12/2026: 3D viral primeiro; dentro do grupo, views decrescente.
+    order = rank_candidates(pool, args.prefer_format) if args.prefer_format != "any" else pool
 
     # 4. oEmbed + capas (paralelo), em lotes, até completar --max-videos (quem não tem capa é trocado pelo próximo)
     final, no_cover = [], []
@@ -784,6 +838,7 @@ def main():
         "generatedAt": started.isoformat(timespec="seconds"),
         "minViews": args.min_views,
         "viralFloor": fmt_floor(args.min_views),
+        "preferFormat": args.prefer_format,
         "grid": grid if final else None,
         "counts": {
             "soldtrackVideos": len(st_videos),

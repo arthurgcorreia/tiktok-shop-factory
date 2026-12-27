@@ -86,8 +86,11 @@ chk(!/CARRINHO|LARANJA|VERMELHO|BOT[AÃ]O|AMARELO|VERDE|ROSA/.test(cta), "cartCt
 const pc = d.prerenderChecks || {};
 // Formato obrigatório desde 14/12/2026: explicador 3D (FORMATO_3D_PADRAO.md). O formato antigo só passa se marcado como legado.
 chk(is3d || is2d || d.format === "legacy-pain-hook", `format = "3d-explainer" (padrão) ou "2d-hyperframes" (opcional) (tem ${d.format})`);
+const replicate = String(d.createdAt || "") >= "2026-12-27" && !!(d.narrationPlan || d.referenceReplication || d.referenceBlueprint);
 const req = isNew
-  ? [is2d ? "format2dLego" : "format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
+  ? (replicate
+      ? ["followsReferenceConstruction", "hookHowItWorks2s", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
+      : [is2d ? "format2dLego" : "format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"])
   : ["hookRealPain2s", "beforeAfterInUse", "friendStoryVoice", "sfxLayerStandard"];
 for (const k of req) chk(pc[k] === true, `prerenderChecks.${k} = true`);
 if (isNew) {
@@ -101,7 +104,8 @@ if (isNew) {
 if (isNew) {
   // Voz padrão permanente desde 14/12/2026: Will no eleven_v4 (FORMATO_3D_PADRAO.md › Áudio)
   const vo = d.voice || {};
-  chk(vo.voiceId === "CstacWqMhJQlnfLPxRG4", `voz Will (voiceId CstacWqMhJQlnfLPxRG4; tem ${vo.voiceId})`);
+  if (!replicate) chk(vo.voiceId === "CstacWqMhJQlnfLPxRG4", `voz Will (voiceId CstacWqMhJQlnfLPxRG4; tem ${vo.voiceId})`);
+  else chk(s(vo.voiceId), `voiceId do narrador presente (tem ${vo.voiceId})`);
   chk(vo.model === "eleven_v4" || (vo.model === "eleven_v3" && vo.v4Unavailable === true), `modelo de voz eleven_v4 (tem ${vo.model})`);
   // Elenco multi-voz (desde 22/12/2026): se houver vo.cast, bloquear vozes rejeitadas e exigir campos + eleven_v4
   if (vo.cast !== undefined) {
@@ -127,12 +131,21 @@ if (isNew) {
   }
 }
 if (is2d) {
-  // Modo 2D: só peças validadas pelo tools/validate-pieces.py (library/index.json)
+  // Modo 2D: peças validadas, ou cena custom que replica a referência (desde 28/12/2026)
   const pcs = d.render?.pieces || [];
   chk(pcs.length >= 1, "render.pieces lista as peças 2D usadas");
   const rootDir = (() => { let x = path.resolve(dir); for (let i = 0; i < 8; i++) { if (fs.existsSync(path.join(x, "library", "index.json"))) return x; const up = path.dirname(x); if (up === x) break; x = up; } return null; })();
   if (!rootDir) chk(false, "library/index.json encontrado (peças 2D validadas)");
-  else { const idx = JSON.parse(fs.readFileSync(path.join(rootDir, "library", "index.json"), "utf8")).pieces || {}; for (const pc of pcs) chk(idx[pc]?.passed === true, "peça 2D " + pc + " validada no library/index.json"); }
+  else { const idx = JSON.parse(fs.readFileSync(path.join(rootDir, "library", "index.json"), "utf8")).pieces || {}; for (const pc of pcs) { if (pc === "custom" && replicate) continue; chk(idx[pc]?.passed === true, "peça 2D " + pc + " validada no library/index.json"); } }
+}
+if (replicate) {
+  const plan = d.narrationPlan || {};
+  chk(plan && typeof plan === "object" && [1, 2, 3].includes(Number(plan.voiceCount)), "narrationPlan.voiceCount = 1, 2 ou 3");
+  chk(Array.isArray(plan.lines) && plan.lines.length >= 4, "narrationPlan.lines divide as falas por cena");
+  const rep = d.referenceReplication || {};
+  for (const k of ["hook", "visualStyle", "characters", "sets", "palette", "framing", "camera", "cuts", "transitions", "captions", "narrative", "voices", "sound"]) {
+    chk(s(rep[k]), `referenceReplication.${k} preenchido`);
+  }
 }
 for (const [k, v] of Object.entries(pc)) chk(v === true, `prerenderChecks.${k} não pode ser false`);
 function repoRoot(start) {
