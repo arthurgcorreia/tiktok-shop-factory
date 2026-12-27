@@ -120,6 +120,66 @@ def draw_pill(base, text, style, emoji, t_in, cx, cy, t_out=None):
 def draw_icon(base, emoji, t_in, cx, cy, **kw):
     _paste_scaled(base, icon_layer(emoji, **kw), cx, cy, pop_scale(t_in, 0.26))
 
+def karaoke_chunks(words, max_words=3, max_chars=16):
+    """Agrupa palavras da transcrição em blocos curtos (padrão do vídeo 3D aprovado)."""
+    chunks, buf = [], []
+    for w in words:
+        txt = (w.get("word") or w.get("text") or "").strip()
+        if not txt:
+            continue
+        item = dict(w)
+        item["word"] = txt
+        buf.append(item)
+        end_punct = txt.endswith((".", "!", "?", ","))
+        if len(buf) >= max_words or end_punct or sum(len(x["word"]) for x in buf) >= max_chars:
+            chunks.append({"start": buf[0]["start"], "end": buf[-1]["end"] + 0.12, "words": buf[:]})
+            buf = []
+    if buf:
+        chunks.append({"start": buf[0]["start"], "end": buf[-1]["end"] + 0.25, "words": buf[:]})
+    return chunks
+
+
+def draw_karaoke(base, chunks, t, y=1365, size=74):
+    """Legendas 1–3 palavras, CAIXA ALTA, palavra atual em amarelo."""
+    active = None
+    for ch in chunks:
+        if ch["start"] <= t <= ch["end"]:
+            active = ch
+            break
+    if not active:
+        return
+    f = font(size)
+    words = active["words"]
+    texts = [w["word"].strip().upper() for w in words]
+    gap = 22
+    d0 = ImageDraw.Draw(base)
+    widths = [d0.textbbox((0, 0), tx, font=f)[2] for tx in texts]
+    total_w = sum(widths) + gap * max(0, len(texts) - 1)
+    x = (W - total_w) // 2
+    for idx, w in enumerate(words):
+        tx = texts[idx]
+        is_now = (w["start"] - 0.04) <= t <= (w["end"] + 0.08)
+        fill = (255, 226, 56, 255) if is_now else (255, 255, 255, 255)
+        d0.text((x + 3, y + 6), tx, font=f, fill=(0, 0, 0, 175), stroke_width=10, stroke_fill=(0, 0, 0, 175))
+        d0.text((x, y), tx, font=f, fill=fill, stroke_width=10, stroke_fill=(14, 10, 8, 255))
+        x += widths[idx] + gap
+
+
+def draw_cart_badge(base, text, t_in, x0=64, y0=1520):
+    """Pílula do CTA + bounce, no padrão do vídeo 3D aprovado."""
+    if t_in < 0 or not text:
+        return
+    bounce = int(14 * math.sin(t_in * 7.5))
+    f = font(46)
+    d = ImageDraw.Draw(base)
+    tw = d.textbbox((0, 0), text, font=f)[2]
+    bw, bh = tw + 60, 84
+    yy = y0 + bounce // 2
+    d.rounded_rectangle((x0 + 4, yy + 8, x0 + bw + 4, yy + bh + 8), radius=24, fill=(0, 0, 0, 125))
+    d.rounded_rectangle((x0, yy, x0 + bw, yy + bh), radius=24, fill=(255, 198, 32, 250), outline=(255, 255, 255, 255), width=5)
+    d.text((x0 + 30, yy + 14), text, font=f, fill=(24, 16, 8, 255))
+
+
 def draw_arrow(base, t_in, start=(800, 1180), end=(215, 1585), color=(255, 138, 40, 255)):
     """seta curva animada apontando pro canto inferior esquerdo (onde fica o produto/carrinho no TikTok)."""
     if t_in <= 0: return

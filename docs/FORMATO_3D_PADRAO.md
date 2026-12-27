@@ -30,7 +30,7 @@ Referência: @ashleyzinhaxz "o que acontece se você usar hand grip por 30 dias"
 - **Quando**: aparece do 1º ao último segundo da referência; no nosso formato entra logo depois do gancho (2–6 s) com a dor, volta no meio (o corpo dele por dentro / o resultado / o jeito errado) e fecha **resolvido** (perto do CTA e/ou comparação Dia 1 cinza x Dia 30 colorido).
 - **Dor**: a situação concreta e um pouco vergonhosa que o público vive (perder pro pote de palmito, braço palito, mão tremendo). Mostre com o corpo: tremedeira, gota de suor, boca de esforço, desistir com flash vermelho.
 - **Ligação com o produto**: o mesmo personagem usa o produto no dia a dia (vendo série, no ônibus) e vence a dor (abre o pote fácil, confete). A pergunta final volta para a dor ("qual pote já te venceu?").
-- **Como fazer**: `lib/blender/character3d.py` (`person`, `hold_front`, `shake`, materiais normal e cinza). Registre todo gesto com `EVF` (vira som).
+- **Como fazer**: `lib/blender/clay_actor3d.py` (olhos com brilho, respiração, idle, poses). Espécie e acting ficam livres. Proibido `character3d.py`, stock/rigado e humano de blocos. Registre todo gesto com `EVF` (vira som).
 - `prerenderChecks.relatableCharacter = true` + `prerenderNotes.relatableCharacter` dizendo onde ele aparece; `deliverable.character` com quem/dor/onde aparece/ligação.
 
 ## Regras visuais
@@ -44,7 +44,7 @@ Referência: @ashleyzinhaxz "o que acontece se você usar hand grip por 30 dias"
 - Pode modelar em 3D o que **não** é o produto: personagem, anatomia humana (dente, coluna, pele, fibra muscular), metáforas visuais, cenários, gráficos e efeitos.
 - Regra completa: `AGENTS.md` › 2.1.
 - Troca de visual (corte ou mudança forte) a cada 2–3 s.
-- Legenda: 1–2 palavras por vez, minúsculas, branco ExtraBold (Baloo 2) com contorno azul-marinho grosso, centro da tela (y≈1130), palavra a palavra pelos timestamps da voz.
+- Legenda karaoke (padrão 3D v3): 1–3 palavras por vez, CAIXA ALTA, branco ExtraBold (Baloo 2) com contorno grosso, palavra atual em amarelo, centro-baixo (y≈1365), pelos timestamps da voz.
 - Pílulas/balões no topo (y≈330 e 448): azul numerada ("1 · atrito 🔥"), branca de detalhe, vermelha p/ erro/mito, verde p/ ok, amarela p/ dica e vendidos; ícones em círculo com check/X. Todo pop com SFX.
 - Produto real: foto recortada (GrabCut clássico, sem IA), bordas cortadas saindo pela borda do quadro, sombra suave no chão.
 - PROIBIDO gerar imagem/vídeo com IA. Voz/música ElevenLabs são permitidas.
@@ -83,18 +83,22 @@ Referência de som: @curiio.lab (5,5 M views; análise em `examples/ref-analyses
 - Depois do render (sem áudio): `tools/motion-scan.py` → `tools/sfx-place.py --motion-events` → `tools/audio-qa.py critique --video`. Limites v3: ≥ 0,10 s entre efeitos de tipos diferentes, ≤ 24 distintos por 10 s, nenhum trecho > 3,5 s sem efeito, média ≥ 4 por 10 s. Validador exige `sfxProfile: "padrao-v3"` + `sfxPlan`.
 - A referência real é seletiva e longa (sons de 1–3 s com ticks dentro; a 2ª metade bem mais densa) e **sem música**; nosso v3 é mais estrito (todo evento tem som). Se ficar carregado, simplifique o que se mexe na cena, não tire o efeito.
 
-## Densidade Visual 3D v2 — Cena Rica (obrigatório desde 22/12/2026)
+## Padrão 3D v3 — diorama clay (obrigatório desde 27/12/2026)
 
-Para acabar com vídeos simples ("dois bonecos num fundo vazio", plástico liso e metade superior vazia no reveal), todo vídeo 3D novo segue a **Regra das 3 Camadas** em cada shot (`def sNN()`):
+Referência de qualidade técnica: `deliveries/tapete-gelado-cachorro-3d-v1`. Copie o ofício (luz, material, câmera, diorama, foto real, compose, QA), nunca o personagem, a sala ou o produto.
 
-1. **Camada 1 — Herói / Ação principal:** personagem `character_v2` atuando, corte transversal multi-peça da anatomia/efeito/fenômeno, mecanismo animado (que não seja o produto nem o interior inventado dele) ou recorte real do produto.
-2. **Camada 2 — Cenário 3D completo em profundidade:** ambiente real de `lib/blender/scene_kit3d.py` (`env_bathroom`, `env_cafe_date`, `env_living_room`, `env_bedroom`, `env_studio_stage`) ou bloco anatômico/mecânico rico com **≥ 4–6 elementos 3D** em primeiro, médio e fundo planos.
-3. **Camada 3 — Elemento dinâmico / infográfico 3D:** pelo menos 1 componente vivo dentro da cena (`gauge_3d`, `timer_3d`, `progress_bar_3d`, `badge_check_3d`, `badge_x_3d`, `magnifier_ring_3d`, `split_divider_3d`, `water_jet_3d`, `particle_burst_3d`, `prop_sparkles`, `prop_stink_waves`, `prop_heart_3d`).
+Todo vídeo 3D novo segue a **Regra das 3 Camadas** em cada shot (`def sNN()`):
+
+1. **Camada 1 — Herói / Ação principal:** personagem clay com vida (`clay_actor3d`), corte transversal da anatomia/efeito/fenômeno, mecanismo animado (que não seja o produto) ou foto original real do produto.
+2. **Camada 2 — Diorama 3D completo em profundidade:** `diorama3d.build_interior` / `build_furnished_diorama` ou ambiente de `scene_kit3d` com **≥ 4–6 elementos 3D**.
+3. **Camada 3 — Elemento dinâmico / infográfico 3D:** ondas, brilhos, setas térmicas, ventilador, termômetro ou infográfico de `scene_kit3d`.
 
 Padrões técnicos:
-- **Personagem `character_v2` (`lib/blender/character3d.py`):** corpo adulto completo (pernas, tênis com sola branca, cinto/colar), juntas contínuas em ombros/cotovelos/punhos, mãos com polegar e dedos, pálpebras piscando (`animate_blink`), respiração (`animate_breathe`) e expressões (`set_expression`).
-- **Materiais táteis & iluminação (`lib/blender/clay3d.py`):** use `clay_textured`, `tile_mat`, `wood_mat`, `metal_mat`, `glass_mat`, `emissive_mat` e `lighting_preset(...)` (`studio_bright`, `bathroom_clean`, `cozy_indoor`, `dramatic_macro`, `hero_product`).
-- **Cortes transversais multi-peça:** mínimo de 4 subcomponentes + 1 infográfico 3D + ação contínua — sempre da anatomia, do efeito ou do fenômeno, **nunca** do produto nem de peças internas inventadas dele (desde 24/12/2026).
-- **Reveal do produto sem vazio:** use `hero_product_stage` (arco luminoso + pedestal chanfrado duplo + partículas + props temáticos orbitando); proibido > 35% de céu/fundo morto.
-- **Skills e auditoria obrigatória antes do render:** siga `.agents/skills/blender-3d-director/SKILL.md`, valide com `python tools/audit-3d-scene.py work/<slug>/blender/<slug_underscore>_3d.py` e inspecione frames `--test` (incluindo `s_cover:1` para capa dedicada 3D) antes de renderizar tudo.
+- **Render:** Cycles, AgX Punchy, exposure 0.15, 720x1280, 6 amostras, OIDN. Compose sobe para 1080x1920 com Lanczos + unsharp.
+- **Câmera:** `setup_camera` com TRACK_TO, DOF quando o close pedir, movimento bezier contínuo.
+- **Luz:** `set_world_and_lights('hot'|'cool'|'studio')` em 3 pontos.
+- **Produto:** só `real_product_plane` / `hero_photo_stage` com a foto original. Nunca malha do produto.
+- **Capa:** `s_cover()` com composição própria; o compose prefere `frames/s_cover/f_0001.png`.
+- **Proibido:** `character3d`/`character_v2`, stock/rigado, humano de blocos.
+- **Skills e auditoria:** `.agents/skills/blender-3d-director/SKILL.md`, `factory blender` + `python tools/audit-3d-scene.py`, frames `--test` incluindo `s_cover:1`.
 

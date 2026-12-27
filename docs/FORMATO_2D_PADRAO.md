@@ -58,6 +58,9 @@ Include em peça: `/*@include stage.css*/`, `<!--@include stage.html-->`, `//@in
 ## Gancho e roteiro (iguais ao 3D)
 Gancho (desde 18/12/2026): siga o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade) e a referência do vídeo; quanto menos parecer anúncio, melhor; sem frase fixa. A regra antiga de ferida emocional em 2ª pessoa foi revogada. Depois do gancho vem a estrutura da referência (desafio de dias, mecanismo, resultado, produto, CTA), sem promessa milagrosa. Shots com `kind` hook/mechanism/satisfying/myth/wrong/product/cta. Voz Will `eleven_v4` (se houver mais de 1 personagem falando, use `voiceSegments` com vozes secundárias curadas de `factory voices`; guia manual via `factory voice <slug> --guide`), 45–60 s, 120–175 palavras.
 
+## Qualidade transferível do 3D v3 (desde 27/12/2026)
+O 2D continua o formato padrão, inclusive na rotina noturna. Do vídeo 3D aprovado entram só estes princípios: produto exclusivamente em foto original real; personagem com acting contínuo; cenário com profundidade (nada de fundo chapado); legendas legíveis com destaque amarelo; capa dedicada com título fora do rosto; QA visual shot a shot; encode 1080x1920 a 30 fps.
+
 ## Revisão obrigatória antes de entregar
 - Folha a cada 0,5 s do vídeo inteiro; folha dos cortes (4 quadros por corte); folha do trecho do produto até o fim. Salve em `work/<slug>/qa/review/`.
 - Confira: personagem com braços e pernas, objeto na mão, nenhum corte vazio, produto contínuo do reveal até o fim, recorte real (não desenho) em toda aparição do produto e na capa, nenhuma parte interna inventada do produto, legenda legível.

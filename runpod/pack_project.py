@@ -6,7 +6,7 @@ Uso:  python3 pack_project.py work/<slug> [--out DIR] [--verify [SHOT:FRAME]] [-
 O pacote tem:
   job.json                  manifesto (shots, frames, caminhos de origem a remapear, perfil de render)
   pod/                      pod_bootstrap.sh + blender_runner.py (+ este manifesto de scripts do pod)
-  pipeline/blender/*.py     clay3d.py e overlay_lib.py (o script de cenas importa clay3d)
+  pipeline/blender/*.py     clay3d.py, clay_studio3d.py, diorama3d.py, clay_actor3d.py e overlay_lib.py
   project/                  timeline.json, blender/<script>.py (+ irmaos), assets referenciados, .blend empacotados
 Os arquivos originais do projeto NUNCA sao alterados (so lidos). Os caminhos absolutos do script
 (ROOT do projeto e pasta blender/ do pipeline) sao trocados em memoria pelo blender_runner.py.

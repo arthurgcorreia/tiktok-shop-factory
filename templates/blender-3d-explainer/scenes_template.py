@@ -1,6 +1,6 @@
-"""Cenas 3D do vídeo (formato FORMATO_3D_PADRAO — explicador "como funciona" em massinha, Blender 4.5 + Cycles).
-Gerado por 'factory blender <slug>' a partir de templates/blender-3d-explainer/scenes_template.py
-(generalizado de examples/extratora-wap-3d-v1/blender/extratora_3d.py, o vídeo aprovado mais recente).
+"""Cenas 3D do vídeo (FORMATO_3D_PADRAO — padrão 3D v3 diorama clay, Blender 4.5 + Cycles).
+Gerado por 'factory blender <slug>' a partir de templates/blender-3d-explainer/scenes_template.py.
+Qualidade técnica de referência: deliveries/tapete-gelado-cachorro-3d-v1 (AgX, diorama, foto real, câmera viva).
 
 Contrato (NÃO mude a interface; o render local, o RunPod e o factory dependem dela):
   blender -b -P <este>.py -- <shot> [--range A B] [--samples N] [--threads N] [--res WxH] [--nopersist]
@@ -8,7 +8,8 @@ Contrato (NÃO mude a interface; o render local, o RunPod e o factory dependem d
   - grava frames em <projeto>/frames/<shot>/f_NNNN.png (frame local do shot, 1..frames)
   - grava eventos visuais (SFX v3) em <projeto>/blender/events/<shot>.json via EV()/EVF()
   - caminhos SEMPRE relativos a ROOT (ROOT + '/assets/...'): funciona em Windows/macOS/Linux e no pod do RunPod
-Proibido: imagem/vídeo de IA. Produto real só como foto recortada (assets/cutout/*.png) no shot do produto (~75%).
+Proibido: imagem/vídeo de IA. Produto real só como foto original (assets/cutout/*.png).
+Proibido: boneco procedural antigo, modelo stock/rigado e humano de blocos.
 """
 import bpy, sys, math, random, os, json
 from mathutils import Vector
@@ -27,8 +28,8 @@ def _find_lib():
 
 
 sys.path.insert(0, _find_lib())
-import importlib, clay3d as C, character3d as P3, scene_kit3d as SK
-importlib.reload(C); importlib.reload(P3); importlib.reload(SK)
+import importlib, clay3d as C, scene_kit3d as SK, clay_studio3d as CS, diorama3d as DR, clay_actor3d as CA
+importlib.reload(C); importlib.reload(SK); importlib.reload(CS); importlib.reload(DR); importlib.reload(CA)
 
 TL = json.load(open(ROOT + '/timeline.json', encoding='utf-8'))
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
@@ -146,9 +147,37 @@ def soft_shadow(loc, sx, sy, strength=0.35):
 
 def scene(sky=None, floor=True, floor_rgb=None, fz=0.0):
     C.new_scene(NF(), res=RES, samples=SAMPLES, engine='CYCLES'); M = mats()
+    CS.apply_color_management()
     C.sky_world(*(sky or (None, None)))
     if floor: C.floor(color=floor_rgb or (0.93, 0.82, 0.70), z=fz)
     return M
+
+def studio_shot(mood='studio'):
+    """Abre o shot no perfil do vídeo aprovado: Cycles + AgX Punchy + luz de 3 pontos."""
+    CS.clear_scene(samples=SAMPLES, res=RES, fps=FPS, frames=NF())
+    CS.set_world_and_lights(mood)
+    return CS
+
+def diorama(mood='studio', furnished=True, **kw):
+    CS.set_world_and_lights(mood)
+    if furnished:
+        return DR.build_furnished_diorama(mood=mood, frames=NF(), **kw)
+    return DR.build_interior(mood=mood)
+
+def actor(loc=(0, 0, 0), **kw):
+    kw.setdefault('frames', NF())
+    return CA.build_quadruped(loc=loc, **kw)
+
+def real_product(path, width=1.1, loc=(0, 0, 0.01), rot=(0, 0, 0)):
+    return CS.real_product_plane(path, width=width, loc=loc, rot=rot)
+
+def hero_photo(path, width=0.96, loc=(0.0, 0.0, 0.66)):
+    return CS.hero_photo_stage(path, width=width, loc=loc)
+
+def cam_look(loc, target, lens=40.0, dof=None, fstop=4.0, label='câmera'):
+    cam, tgt = CS.setup_camera(loc, target, lens=lens, dof_dist=dof, fstop=fstop)
+    EVF('camera_move', 1, label)
+    return cam, tgt
 
 def camera(l0, t0, l1, t1, lens=40, f0=1, f1=None, label='câmera avança', typ='zoom_in', dof=None):
     cam, t = C.camera(l0, t0, lens=lens, dof=dof)
@@ -202,9 +231,10 @@ os.makedirs(ROOT + '/blender/scenes', exist_ok=True)
 if TEST is None and SHOT != 's_cover' and ('--range' not in args or int(args[args.index('--range') + 1]) == 1):
     bpy.ops.wm.save_as_mainfile(filepath=ROOT + '/blender/scenes/%s.blend' % SHOT)
 sc.render.engine = 'CYCLES'; c = sc.cycles; c.samples = SAMPLES; c.use_denoising = True; c.device = 'CPU'
-c.use_adaptive_sampling = True; c.adaptive_threshold = 0.03; c.max_bounces = 3; c.diffuse_bounces = 1; c.glossy_bounces = 1
+c.use_adaptive_sampling = True; c.adaptive_threshold = 0.03; c.max_bounces = 4; c.diffuse_bounces = 2; c.glossy_bounces = 2
 c.transmission_bounces = 2; c.transparent_max_bounces = 8; c.denoiser = 'OPENIMAGEDENOISE'; c.denoising_input_passes = 'RGB_ALBEDO_NORMAL'
 c.denoising_prefilter = 'ACCURATE'
+CS.apply_color_management(sc)
 if DEVICE.upper() == 'GPU':  # GPU local: OPTIX/CUDA (NVIDIA), HIP (AMD), METAL (Apple Silicon), ONEAPI (Intel)
     prefs = bpy.context.preferences.addons['cycles'].preferences
     want = _opt('--gpu-type', 'auto').upper()
