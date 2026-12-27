@@ -5,6 +5,7 @@ O agente preenche, troca "status" para "ready" e roda o estágio de novo. O CLI 
 Ver docs/CONTRATOS.md para o formato completo de cada um."""
 import re, unicodedata
 
+from tsf.reference import extract_tiktok_reference, is_tiktok_video_url
 from tsf.util import has_placeholder
 
 FORBIDDEN_TAGS = {"#fyp", "#foryou", "#foryoupage", "#viral", "#fy", "#parati", "#pravoce"}
@@ -28,10 +29,11 @@ def research_template(meta):
     a = (meta or {}).get("shop_anchor") or {}
     return {
         "status": "draft",
-        "_instrucoes": "Preencha com dados REAIS do TikTok Shop BR (TokConnect, FastMoss, Kalodata, página do produto). Nunca invente número de vendas: sem fonte, soldCount = null. Troque status para 'ready'.",
+        "_instrucoes": "Preencha com dados REAIS do TikTok Shop BR (TokConnect, FastMoss, Kalodata, página do produto). Nunca invente número de vendas: sem fonte, soldCount = null. referenceUrl é o link do vídeo do TikTok com o produto na cesta amarela (obrigatório para o Arthur postar). Troque status para 'ready'.",
         "productName": a.get("title") or "<PREENCHER nome EXATO do produto no TikTok Shop BR>",
         "productId": a.get("product_id"),
         "tiktokShopUrl": a.get("url") or "<PREENCHER url do produto no TikTok Shop>",
+        "referenceUrl": extract_tiktok_reference(meta) or "<PREENCHER link do vídeo de referência no TikTok>",
         "searchTerm": None,
         "searchTermEvidence": None,
         "soldCount": None,
@@ -51,6 +53,9 @@ def validate_research(r):
     if r.get("status") != "ready": errs.append("status != 'ready'")
     if has_placeholder({k: v for k, v in r.items() if not k.startswith("_") and k != "soldCountExample"}): errs.append("ainda há <PREENCHER> no contrato")
     if not (r.get("productName") or "").strip(): errs.append("productName vazio")
+    ref = extract_tiktok_reference(r.get("referenceUrl"), r.get("reference"))
+    if not ref or not is_tiktok_video_url(ref):
+        errs.append("referenceUrl precisa ser o link real do vídeo de referência no TikTok (cesta amarela)")
     evidence = r.get("searchTermEvidence") or {}
     notes = ""
     if isinstance(evidence, dict):

@@ -3,6 +3,7 @@ import glob, json, os, re, shutil
 from collections import Counter
 
 from tsf import config as C
+from tsf.reference import extract_tiktok_reference
 from tsf.util import Project, StageError, StageWaiting, ffmpeg, log, node, read_json, run, write_json
 
 TOOLS = os.path.join(C.REPO, "tools")
@@ -157,6 +158,13 @@ def build_deliverable(P, qa_passed=None, dry=False):
         sfxProfile="padrao-v3", sfxPlan="audio/out/plan.json", script=re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", s.get("voiceText") or "")).strip(),
         research=dict(whyProduct=r.get("whyProduct"), priceRange=r.get("priceRange"), soldCount=r.get("soldCount"), sources="contracts/research.json"),
         reference=read_json(P.p("analysis", "analysis.json"), {}).get("link"),
+        referenceUrl=extract_tiktok_reference(
+            r.get("referenceUrl"),
+            old.get("referenceUrl"),
+            old.get("reference"),
+            read_json(P.p("analysis", "analysis.json"), {}).get("link"),
+            read_json(P.p("analysis", "metadata.json"), {}),
+        ),
         audio=dict(voice="ElevenLabs %s %s, %s" % (vo.get("name"), vo.get("voiceId"), vo.get("model")), finalLufs=C.get("video.final_lufs") or -14),
         render=(dict(backend="hyperframes-local", resolution="1080x1920", fps=30, pieces=ov.get("pieces")) if ov.get("format") == "2d"
                 else dict(backend=C.get("render.backend"), samples=C.get("render.samples"), resolution=C.get("render.resolution"))),
@@ -205,15 +213,22 @@ def qa(P, dry=False):
 
 
 # ------------------------------------------------------------------ deliver: pacote do app (só o que o app mostra)
-APP_FIELDS = ("productName", "caption", "cartCta")
+# Desde 26/12/2026 o Arthur posta com: vídeo, capa, legenda e o link do vídeo de referência.
+# productName/cartCta ficam no card por retrocompatibilidade do app atual e do QA interno.
+APP_FIELDS = ("caption", "referenceUrl")
 
 
 def deliver(P, dry=False, to=None):
     d = read_json(P.p("deliverable.json"))
     if not d: raise StageError("deliverable.json ausente: rode 'factory qa %s'" % P.slug)
     if not dry and not d.get("audioQaPassed"): raise StageError("QA não passou; não entrego")
+    reference_url = extract_tiktok_reference(d.get("referenceUrl"), d.get("reference"))
+    if not dry and not reference_url:
+        raise StageError("referenceUrl do TikTok ausente: o Arthur abre esse vídeo para achar o produto na cesta amarela")
     card = dict(id=P.slug, video="video-web.mp4", cover="cover.jpg", caption=d["caption"],
                 productName=d["productName"], cartCta=d["cartCta"])
+    if reference_url:
+        card["referenceUrl"] = reference_url
     if d.get("searchTerm"):
         card["searchTerm"] = d["searchTerm"]
     app = P.p("app"); os.makedirs(app, exist_ok=True)
@@ -230,5 +245,5 @@ def deliver(P, dry=False, to=None):
         copied = archive_for_delivery(P.root, P.slug, C.REPO)
         if copied:
             log("timeline para a retenção em deliveries/%s/: %s" % (P.slug, ", ".join(copied)), kind="ok")
-    log("entrega: %s (card.json com vídeo, capa, legenda, nome do produto e texto do botão)" % os.path.relpath(app, C.REPO), kind="ok")
+    log("entrega: %s (card.json com vídeo, capa, legenda e link do vídeo de referência)" % os.path.relpath(app, C.REPO), kind="ok")
     return card

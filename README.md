@@ -1,6 +1,6 @@
 # TikTok Shop Factory
 
-Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo do TikTok que está vendendo, e ela produz um vídeo novo no formato **explicador 3D "como funciona"** (Blender, estilo massinha), com voz **Will (ElevenLabs V4)**, efeito sonoro em cada movimento e o produto real entrando em ~75% do vídeo. Sai pronto para o app: vídeo, capa dedicada, legenda com hashtags, nome exato do produto e texto do botão.
+Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo do TikTok que está vendendo, e ela produz um vídeo novo no formato **explicador 3D "como funciona"** (Blender, estilo massinha), com voz **Will (ElevenLabs V4)**, efeito sonoro em cada movimento e o produto real entrando em ~75% do vídeo. Sai pronto para o app: vídeo, capa dedicada, legenda com hashtags e o link do vídeo de referência do TikTok.
 
 ```bash
 ./factory run https://vt.tiktok.com/XXXXXXX/          # macOS/Linux
@@ -88,12 +88,12 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 Contratos dos estágios de agente: `docs/CONTRATOS.md`. Orquestrador Gemini: `docs/GEMINI_ANTIGRAVITY.md`.
 
 ## Entrega no app
-O app (PWA pessoal no iPhone) mostra **só**: vídeo (+ Salvar vídeo), capa (+ Salvar capa), legenda + hashtags, nome exato do produto e texto do botão — cópia em um toque, sem URLs nem nada técnico. O `factory deliver` gera:
+O app (PWA pessoal no iPhone) mostra **só**: vídeo (+ Salvar vídeo), capa (+ Salvar capa), legenda + hashtags e o link do vídeo de referência do TikTok — cópia em um toque. O Arthur abre esse vídeo para adicionar o produto exato pela cesta amarela. O `factory deliver` gera:
 ```json
 { "id": "<slug>", "video": "video-web.mp4", "cover": "cover.jpg", "caption": "... #tiktokshopbrasil ...",
-  "productName": "...", "cartCta": "PRODUTO AQUI" }
+  "referenceUrl": "https://vt.tiktok.com/XXXXXXX/" }
 ```
-`card.json` antigo com `searchTerm` continua válido. Entrega nova não exige esse campo e não usa Creator Search Insights.
+`productName` e `cartCta` seguem no `deliverable.json` para produção e QA. `card.json` antigo com `searchTerm`, `productName` ou `cartCta` continua válido. Entrega nova exige `referenceUrl` real do TikTok e não usa Creator Search Insights.
 Toda pasta `deliveries/<slug>/` na `main` é publicada sozinha no app único `https://tiktok-shop-app-eta.vercel.app` (repo `github.com/arthurgcorreia/tiktok-shop-app`), sem separar por IA. Copiar para o projeto do app: `./factory deliver <slug> --to <pasta-de-assets-do-app>` (ou `paths.app_export_dir`). O deploy do app (Vercel, sempre a mesma URL) acontece no repositório do app, não aqui.
 Capa: `docs/CAPA_PADRAO.md`. RunPod: `docs/RUNPOD.md`.
 

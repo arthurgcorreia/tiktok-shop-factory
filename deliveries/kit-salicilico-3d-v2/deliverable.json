@@ -113,5 +113,6 @@
   "sfxTimelinePlaced": true,
   "audioQaPassed": true,
   "audioQaReport": "qa/audio/report.json",
-  "sfxPlan": "audio/out/plan.json"
+  "sfxPlan": "audio/out/plan.json",
+  "referenceUrl": "https://www.tiktok.com/@felpera_s/video/7719183755541318964"
 }

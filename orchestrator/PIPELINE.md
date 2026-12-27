@@ -82,7 +82,7 @@ Render 3D: 1º RunPod GPU econômica, RTX 3070 e outras baratas (RunPod padrão 
 
 ## Entrega
 
-Copie para `deliveries/<slug>/` só isto: `work/<slug>/app/video-web.mp4` (até 8 MB), `cover.jpg`, `card.json`, mais `work/<slug>/deliverable.json`. Não copie o `video.mp4` master nem o resto de `work/`. O `factory deliver` também deixa `timeline.json` e `scene-plan.json` nessa pasta quando eles existem, para a retenção mapear a cena.
+Copie para `deliveries/<slug>/` só isto: `work/<slug>/app/video-web.mp4` (até 8 MB), `cover.jpg`, `card.json` (com `referenceUrl` do TikTok), mais `work/<slug>/deliverable.json`. Não copie o `video.mp4` master nem o resto de `work/`. O `factory deliver` também deixa `timeline.json` e `scene-plan.json` nessa pasta quando eles existem, para a retenção mapear a cena.
 
 Se o git ignorar `.mp4` ou `.jpg`, force só essa pasta: `git add -f deliveries/<slug>/`.
 

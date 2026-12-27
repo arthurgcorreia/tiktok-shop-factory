@@ -13,8 +13,9 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 ## research.json
 | Campo | Regra |
 |---|---|
-| `productName` | nome EXATO do produto no TikTok Shop BR |
+| `productName` | nome EXATO do produto no TikTok Shop BR (produção e QA; o app de postagem não mostra mais esse campo) |
 | `productId`, `tiktokShopUrl` | id/URL do produto (pré-preenchidos pela âncora do vídeo de referência, quando a página expõe) |
+| `referenceUrl` | link real do vídeo de referência no TikTok (`vt.tiktok.com`, `vm.tiktok.com` ou `tiktok.com/@…/video/…`). Obrigatório desde 26/12/2026: o Arthur abre esse vídeo para adicionar o produto pela cesta amarela. YouTube, página de produto ou link inventado reprova. Vídeo original também exige esse link. |
 | `searchTerm` + `searchTermEvidence` | opcional e legado. Entrega nova não exige e não usa Creator Search Insights. Card antigo com o campo continua válido. |
 | `soldCount` | `null` ou `{value, text: "+X mil vendidos", window, sourceUrl, checkedAt}` — **sem fonte = null** |
 | `soldCountNote`, `priceRange`, `whyProduct`, `trend` | texto com fontes (TokConnect, FastMoss, Kalodata, Shopee/ML como apoio) |
@@ -52,4 +53,4 @@ Gerado por `factory blender` de `templates/blender-3d-explainer/scenes_template.
 Ajuste fino depois de ouvir/rodar o audio-qa: lista de `{"t": 6.17, "type": "transition", "levelDb": -1, "shift": 0, "file": "transition/x.wav", "add": false}`. Rode `factory sfx <slug>`, `mix` e `qa` de novo.
 
 ## Arquivos gerados automaticamente (não editar à mão)
-`timeline.json` (shots/cortes a partir das palavras da voz), `scene-plan.json` (o que a retenção mapeia), `overlay.json` (tempos de título/pílulas/ícones/seta/capa), `audio/tx/transcript.json` (alinhamento da ElevenLabs), `audio/sfx_timeline.json`, `audio/out/plan.json`, `deliverable.json`, `app/card.json`.
+`timeline.json` (shots/cortes a partir das palavras da voz), `scene-plan.json` (o que a retenção mapeia), `overlay.json` (tempos de título/pílulas/ícones/seta/capa), `audio/tx/transcript.json` (alinhamento da ElevenLabs), `audio/sfx_timeline.json`, `audio/out/plan.json`, `deliverable.json` (inclui `referenceUrl`), `app/card.json` (legenda, capa, vídeo e `referenceUrl`).

@@ -41,6 +41,8 @@ FORBIDDEN_IN_INSTRUCTIONS = [
     ("de preferência conferido no Creator Search Insights", "CSI não pode ser sugerido"),
     ("verified true só se conferido no Creator Search Insights", "CSI não pode ser exigido"),
     ("Termo de busca = o termo REAL", "searchTerm deixou de ser obrigatório"),
+    ("nome exato do produto e texto do botão", "postagem agora usa o link do vídeo de referência, não o nome/botão"),
+    ("Sem URLs, sem dados falsos", "o app agora entrega o link do vídeo de referência"),
     ("o produto em 3D, a peça escondida", "produto recriado em 3D é proibido desde 24/12/2026 (use a foto original real)"),
 ]
 
@@ -72,6 +74,8 @@ REQUIRED_IN_AGENTS = [
     "Sem poluição visual",
     "720x1280",
     "analytics/GANCHOS.md",
+    "referenceUrl",
+    "cesta amarela",
     "--original",
     "Elenco multi-voz",
     "voiceSegments",
@@ -244,6 +248,10 @@ def check():
         if rel.replace("\\", "/").startswith("docs/commands/") or rel.replace("\\", "/").startswith(".claude/commands/"):
             if "Creator Search Insights" in body and "Não peça Creator Search Insights" not in body:
                 errors.append("%s ainda instrui Creator Search Insights" % rel)
+            if "referenceUrl" not in body:
+                errors.append("%s sem referenceUrl (link do vídeo de referência, AGENTS.md seção 6)" % rel)
+    if "Sem URLs" in agents:
+        errors.append("AGENTS.md ainda diz Sem URLs; o app agora entrega o link do vídeo de referência")
     val = _read(os.path.join("tools", "validate-deliverable.mjs")) or ""
     if 'chk(s(d.searchTerm), "searchTerm presente")' in val:
         errors.append("validate-deliverable.mjs ainda exige searchTerm")

@@ -89,12 +89,31 @@ def check_delivery(folder):
             deliverable = _load(os.path.join(folder, "deliverable.json"))
     except json.JSONDecodeError:
         errors.append("%s: deliverable.json inválido" % slug)
-    for key in ("id", "video", "cover", "caption", "productName", "cartCta"):
+    for key in ("id", "video", "cover", "caption"):
         if key == "id":
             if not (card.get("id") or card.get("slug")):
                 errors.append("%s: card.json sem id" % slug)
         elif not str(card.get(key) or "").strip():
             errors.append("%s: card.json sem %s" % (slug, key))
+    # productName/cartCta continuam no card antigo e no QA interno; o app de postagem
+    # desde 26/12/2026 usa vídeo, capa, legenda e o link do vídeo de referência.
+    sys.path.insert(0, REPO)
+    from tsf.reference import extract_tiktok_reference, is_tiktok_video_url, reference_required
+    ref = extract_tiktok_reference(
+        card.get("referenceUrl"),
+        deliverable.get("referenceUrl"),
+        deliverable.get("reference"),
+    )
+    created = str(deliverable.get("createdAt") or "")
+    if ref and not is_tiktok_video_url(ref):
+        errors.append("%s: referenceUrl inválido (%s)" % (slug, ref))
+    if reference_required(created) and slug not in _legacy():
+        if not ref:
+            errors.append("%s: card.json sem referenceUrl do TikTok" % slug)
+        elif str(card.get("referenceUrl") or "").strip() and not is_tiktok_video_url(card.get("referenceUrl")):
+            errors.append("%s: card.json referenceUrl não é vídeo do TikTok" % slug)
+        elif not str(card.get("referenceUrl") or "").strip():
+            errors.append("%s: card.json sem referenceUrl do TikTok" % slug)
     # searchTerm em card antigo é retrocompatível; entrega nova não exige.
     sys.path.insert(0, os.path.join(REPO, "tools"))
     from importlib.machinery import SourceFileLoader

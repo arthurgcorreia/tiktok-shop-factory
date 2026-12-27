@@ -27,6 +27,20 @@ const extractTagCount = (map, tag) => {
   return null;
 };
 chk(s(d.productName), "productName presente");
+const tiktokVideoRe = /^https?:\/\/(?:(?:vt|vm)\.tiktok\.com\/[A-Za-z0-9]+\/?|(?:www\.|m\.)?tiktok\.com\/@[^/\s]+\/video\/\d+|(?:www\.|m\.)?tiktok\.com\/v\/\d+)(?:[/?#].*)?$/i;
+const refCandidate = (() => {
+  const pick = (v) => {
+    if (!v) return "";
+    if (typeof v === "string") return v.trim();
+    if (typeof v === "object") return String(v.referenceUrl || v.resolved || v.url || v.link || "").trim();
+    return "";
+  };
+  return pick(d.referenceUrl) || pick(d.reference);
+})();
+const strictReference = String(d.createdAt || "9999") >= "2026-12-27";
+if (strictReference || d.referenceUrl) {
+  chk(tiktokVideoRe.test(refCandidate), `referenceUrl do TikTok presente (tem ${refCandidate || "vazio"})`);
+}
 // searchTerm: retrocompatível. Entrega antiga pode ter; entrega nova não exige e não usa Creator Search Insights.
 if (d.searchTerm !== undefined && d.searchTerm !== null && String(d.searchTerm).trim() === "") {
   chk(false, "searchTerm vazio (omita o campo ou preencha; não é obrigatório em entrega nova)");
