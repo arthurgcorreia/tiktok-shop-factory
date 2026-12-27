@@ -116,5 +116,6 @@
  "audioQaReport": "qa/audio/report.json",
  "audioQaReportWeb": "qa/audio-web/report.json",
  "sfxPlan": "audio/out/plan.json",
- "durationS": 54.5
+ "durationS": 54.5,
+ "referenceUrl": "https://www.tiktok.com/@milly._indica/video/7709311040638717202"
 }

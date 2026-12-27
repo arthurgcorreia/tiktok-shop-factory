@@ -117,5 +117,6 @@
  "sfxTimelinePlaced": true,
  "audioQaPassed": true,
  "audioQaReport": "qa/audio/report.json",
- "sfxPlan": "audio/out/plan.json"
+ "sfxPlan": "audio/out/plan.json",
+ "referenceUrl": "https://www.tiktok.com/@ashleyzinhaxz/video/7715546964862962951"
 }

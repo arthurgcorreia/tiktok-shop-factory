@@ -15,6 +15,9 @@ import subprocess
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if REPO not in sys.path:
+    sys.path.insert(0, REPO)
+from tsf.reference import extract_tiktok_reference
 DEFAULT_OUT = os.path.join(REPO, "deliveries", "index.json")
 REQUIRED_FILES = ("card.json", "deliverable.json", "video-web.mp4", "cover.jpg")
 FACTORY_REPO = "arthurgcorreia/tiktok-shop-factory"
@@ -184,6 +187,13 @@ def build_index(repo=None):
             }
             if card.get("searchTerm"):
                 item["searchTerm"] = str(card.get("searchTerm")).strip()
+            reference_url = extract_tiktok_reference(
+                card.get("referenceUrl"),
+                deliv.get("referenceUrl"),
+                deliv.get("reference"),
+            )
+            if reference_url:
+                item["referenceUrl"] = reference_url
             entries.append(item)
 
     entries.sort(key=lambda item: item["id"])
