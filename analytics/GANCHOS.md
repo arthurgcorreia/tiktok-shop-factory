@@ -60,3 +60,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - `fone-qkz-enzo-2d-v1` (2026-12-26, 2D HyperFrames): **Gancho:** "Dedé! Tem dois na direita! — Quê? Arroz na marmita?!" | **Legenda:** "O microfone ficou bom até demais 😭 Qual amigo fala de dentro do liquidificador? #tiktokshopbrasil #setupgamer #fonedeouvido #gamer #games"
 
 - **garrafa-termica-calor-2d-v1** (2026-12-27, 2D HyperFrames): **Gancho:** "Por que o gelo some tão rápido num copo comum?" | **Legenda:** "Por que o gelo some tão rápido no seu copo? 🧊 #tiktokshopbrasil #garrafatermica #curiosidades #ciencia #dicasdecasa"
+
+- **cera-cabelo-fixacao-2d-v1** (2026-12-27, 2D HyperFrames): **Gancho:** "Penteou o cabelo, e ele levantou de novo?" | **Legenda:** "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀 #tiktokshopbrasil #cabelo #penteado #frizz #curiosidades"

@@ -524,6 +524,18 @@
       ],
       "source": "deliveries/garrafa-termica-calor-2d-v1/deliverable.json",
       "notes": "Produção noturna 2D HyperFrames slot #1 (27/12/2026), referência @kalvo1llo7 (7722487205930847509). Produto real apenas em foto original recortada; voz Will eleven_v4."
+    },
+    {
+      "slug": "cera-cabelo-fixacao-2d-v1",
+      "format": "2d",
+      "spokenHook": "Penteou o cabelo, e ele levantou de novo?",
+      "captionHook": "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀",
+      "usedHookPhrases": [
+        "Penteou o cabelo, e ele levantou de novo?",
+        "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀"
+      ],
+      "source": "deliveries/cera-cabelo-fixacao-2d-v1/deliverable.json",
+      "notes": "Produção noturna 2D HyperFrames slot #3 (27/12/2026), referência @felpera_s (7718199819994418440). Produto real apenas em foto original recortada; voz Will eleven_v4."
     }
   ]
 }

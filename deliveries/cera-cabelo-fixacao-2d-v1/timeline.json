@@ -1,0 +1,219 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 53.47,
+ "cuts": [
+  3.08,
+  5.12,
+  7.64,
+  9.94,
+  11.94,
+  14.48,
+  16.5,
+  18.96,
+  20.96,
+  23.1,
+  25.84,
+  28.6,
+  31.44,
+  34.28,
+  37.5,
+  39.98,
+  42.16,
+  44.22,
+  47.02,
+  49.58
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.08,
+   "frames": 92,
+   "kind": "hook",
+   "desc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
+   "piece": "split-vs"
+  },
+  {
+   "id": "s02",
+   "start": 3.08,
+   "end": 5.12,
+   "frames": 62,
+   "kind": "character",
+   "desc": "Rafael penteia o cabelo antes de sair.",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s03",
+   "start": 5.12,
+   "end": 7.64,
+   "frames": 75,
+   "kind": "problem",
+   "desc": "Linha do tempo da saída até a entrevista.",
+   "piece": "day-timeline"
+  },
+  {
+   "id": "s04",
+   "start": 7.64,
+   "end": 9.94,
+   "frames": 69,
+   "kind": "problem",
+   "desc": "Rafael preocupado com os fios desarrumados.",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s05",
+   "start": 9.94,
+   "end": 11.94,
+   "frames": 60,
+   "kind": "mechanism",
+   "desc": "Corte ilustrativo do couro cabeludo e dos fios.",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s06",
+   "start": 11.94,
+   "end": 14.48,
+   "frames": 76,
+   "kind": "mechanism",
+   "desc": "Gotas de umidade chegam aos fios.",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s07",
+   "start": 14.48,
+   "end": 16.5,
+   "frames": 61,
+   "kind": "mechanism",
+   "desc": "Fios curvando com a umidade.",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s08",
+   "start": 16.5,
+   "end": 18.96,
+   "frames": 74,
+   "kind": "mechanism",
+   "desc": "Comparação entre fios soltos e mechas reunidas.",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s09",
+   "start": 18.96,
+   "end": 20.96,
+   "frames": 60,
+   "kind": "wrong",
+   "desc": "Rafael tenta resolver de forma errada.",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s10",
+   "start": 20.96,
+   "end": 23.1,
+   "frames": 64,
+   "kind": "wrong",
+   "desc": "Comparação entre excesso concentrado e distribuição uniforme.",
+   "piece": "compare-items"
+  },
+  {
+   "id": "s11",
+   "start": 23.1,
+   "end": 25.84,
+   "frames": 82,
+   "kind": "wrong",
+   "desc": "Mechas sobrecarregadas por excesso de finalizador.",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s12",
+   "start": 25.84,
+   "end": 28.6,
+   "frames": 83,
+   "kind": "myth",
+   "desc": "Medidor qualitativo: quantidade não é fixação.",
+   "piece": "gauge-meter"
+  },
+  {
+   "id": "s13",
+   "start": 28.6,
+   "end": 31.44,
+   "frames": 85,
+   "kind": "tip",
+   "desc": "Rafael aprende a começar com pouca quantidade.",
+   "piece": "hero-scene"
+  },
+  {
+   "id": "s14",
+   "start": 31.44,
+   "end": 34.28,
+   "frames": 85,
+   "kind": "tip",
+   "desc": "Etapas de aplicação: pouca quantidade e mãos.",
+   "piece": "day-timeline"
+  },
+  {
+   "id": "s15",
+   "start": 34.28,
+   "end": 37.5,
+   "frames": 97,
+   "kind": "satisfying",
+   "desc": "Fios alinhados e unidos pela película.",
+   "piece": "xray-mechanism"
+  },
+  {
+   "id": "s16",
+   "start": 37.5,
+   "end": 39.98,
+   "frames": 74,
+   "kind": "product",
+   "desc": "Foto original real da Cera Caramelito.",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s17",
+   "start": 39.98,
+   "end": 42.16,
+   "frames": 66,
+   "kind": "product",
+   "desc": "Foto real e quantidade por pote.",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s18",
+   "start": 42.16,
+   "end": 44.22,
+   "frames": 62,
+   "kind": "product",
+   "desc": "Foto real e fórmula à base de água.",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s19",
+   "start": 44.22,
+   "end": 47.02,
+   "frames": 84,
+   "kind": "product",
+   "desc": "Foto real, fixação e aspecto natural.",
+   "piece": "product-scale"
+  },
+  {
+   "id": "s20",
+   "start": 47.02,
+   "end": 49.58,
+   "frames": 76,
+   "kind": "cta",
+   "desc": "Pedestal com foto real, botão e seta.",
+   "piece": "cta-pedestal"
+  },
+  {
+   "id": "s21",
+   "start": 49.58,
+   "end": 53.47,
+   "frames": 117,
+   "kind": "cta",
+   "desc": "Pergunta final com a foto real e Rafael satisfeito.",
+   "piece": "cta-pedestal"
+  }
+ ]
+}

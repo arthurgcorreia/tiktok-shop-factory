@@ -1,0 +1,108 @@
+{
+ "slug": "cera-cabelo-fixacao-2d-v1",
+ "createdAt": "2026-12-27",
+ "format": "2d-hyperframes",
+ "productName": "1 ou 3 Pomada Cera Caramelito 80g cada Infinity Looks Hair Modela Com Alta Fixação e Hidrata os Fios Fox",
+ "caption": "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀 #tiktokshopbrasil #cabelo #penteado #frizz #curiosidades",
+ "cartCta": "CERA CAPILAR AQUI",
+ "spokenCta": "Toca em cera capilar aqui embaixo",
+ "commentQuestion": "E você, prefere cabelo natural ou bem marcado?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.703,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.06, loudnorm -16"
+ },
+ "prerenderChecks": {
+  "format2dLego": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format2dLego": "Vídeo 2D HyperFrames montado com peças validadas da família 2d-v2-infografico.",
+  "hookHowItWorks2s": "Gancho no primeiro frame: pergunta sobre o cabelo que levanta depois de penteado, com Rafael em movimento desde o primeiro segundo.",
+  "crossSectionMechanism": "Corte ilustrativo do couro cabeludo e dos fios de cabelo; o produto não é aberto nem recriado.",
+  "satisfyingResult": "Película fina envolvendo os fios e reunindo as mechas.",
+  "mythBusting": "Desfaz o mito de que mais quantidade significa mais fixação.",
+  "wrongWayCompared": "Rafael concentrando excesso num lugar só, comparado com pouca quantidade bem distribuída.",
+  "realProductCutoutLate": "Foto original real recortada a partir de s16, contínua até o fim.",
+  "socialProof": "Sem número real de vendas; nenhum selo de vendas, socialProofUnavailable verdadeiro.",
+  "commentQuestion": "Pergunta final: cabelo natural ou bem marcado?",
+  "visualChangeEvery3s": "Cortes a cada dois ou três segundos com animação contínua.",
+  "noAiImageVideo": "Somente ilustrações 2D em código e foto original do anúncio.",
+  "sfxLayerStandard": "Efeitos SFX v3 sincronizados aos eventos visuais e música sutil.",
+  "cartCtaFormat": "CERA CAPILAR AQUI.",
+  "maxFiveHashtags": "Cinco hashtags com volumes reais verificados no TikTok.",
+  "coverDeliverable": "Capa dedicada com título fora do rosto.",
+  "relatableCharacter": "Rafael, personagem 2D de corpo inteiro, aparece no gancho, vive o problema do cabelo desarrumado antes de uma entrevista, mostra o jeito errado e retorna no fim."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Penteou o cabelo, e ele levantou de novo? O Rafael arrumou tudo antes de sair pra uma entrevista de emprego. Chegou lá... cada fio apontava pra um lado! Olha o que acontece nesses fios. A umidade do ar entra no cabelo e muda a forma dele. Sem nada pra juntar as mechas, elas se separam com o vento. Aí o Rafael tenta passar finalizador demais, tudo num lugar só. O excesso pesa e deixa a mecha grudada. Mais quantidade não significa mais fixação. O jeito certo é começar com pouco, espalhar bem entre as mãos e distribuir pelos fios. Uma camada fina ajuda as mechas a ficarem juntas. Esta é a Cera Caramelito, da Infinity, com oitenta gramas por pote. Segundo o rótulo, a fórmula é à base de água, com alta fixação e aspecto natural. Toca em cera capilar aqui embaixo. E você, prefere cabelo natural ou bem marcado?",
+ "research": {
+  "whyProduct": "Vídeo brasileiro animado com 329.200 visualizações reais e cera modeladora ancorada na cesta do TikTok Shop BR. Explica por que o frizz volta no topo da cabeça.",
+  "priceRange": "Preço não verificado; não citado no vídeo.",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.tiktok.com/@felpera_s/video/7718199819994418440",
+ "referenceUrl": "https://www.tiktok.com/@felpera_s/video/7718199819994418440",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "compare-items",
+   "cta-pedestal",
+   "day-timeline",
+   "gauge-meter",
+   "hero-scene",
+   "product-scale",
+   "split-vs",
+   "xray-mechanism"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Capa dedicada 1080x1920 construída separadamente: título na faixa superior, foto original real da Cera Caramelito e Rafael de corpo inteiro, com o rosto livre; fundo azul e amarelo de alto contraste.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3220207,
+  "#cabelo": 4843323,
+  "#penteado": 485235,
+  "#frizz": 187243,
+  "#curiosidades": 6157252
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 20% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 31 de 39 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `corda-de-pular-esteira-2d-v1` — 80% ainda assistem em 1 s, 61% em 2 s, média 6 s. Legenda que foi ao ar: \"10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento\".\n- Primeira cena desse vídeo: Gancho forte no primeiro frame e primeiro segundo (0–2 s): duelo visual 10 MIN CORDA vs 30 MIN ESTEIRA já abre em movimento com personagem expressivo e pergunta curiosa, corrigindo o momento fraco do gancho (0–2 s)..\n- O segundo melhor é `kit-shakan-bodysplash-2d-v1` (79% em 1 s). Legenda: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\". Primeira cena: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'.\n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `corda-de-pular-esteira-2d-v1` ainda tem 61% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}
