@@ -1,0 +1,193 @@
+{
+  "fps": 30,
+  "duration": 54.85,
+  "productRevealT": 36.34,
+  "productRevealPct": 0.663,
+  "cuts": [
+    3.0,
+    5.1,
+    7.22,
+    9.68,
+    11.7,
+    13.54,
+    15.5,
+    17.64,
+    20.22,
+    22.36,
+    24.64,
+    27.72,
+    29.68,
+    31.74,
+    33.76,
+    36.24,
+    38.44,
+    41.22,
+    43.4,
+    46.06,
+    48.72,
+    51.56
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 3.0,
+      "kind": "hook",
+      "desc": "Duelo inicial: gelo da manhã contra água morna do almoço"
+    },
+    {
+      "id": "s02",
+      "start": 3.0,
+      "end": 5.1,
+      "kind": "character",
+      "desc": "Léo segura o copo com gelo antes do trabalho"
+    },
+    {
+      "id": "s03",
+      "start": 5.1,
+      "end": 7.22,
+      "kind": "problem",
+      "desc": "O tempo passa entre a saída e o almoço"
+    },
+    {
+      "id": "s04",
+      "start": 7.22,
+      "end": 9.68,
+      "kind": "problem",
+      "desc": "Léo decepcionado ao encontrar água morna"
+    },
+    {
+      "id": "s05",
+      "start": 9.68,
+      "end": 11.7,
+      "kind": "mechanism",
+      "desc": "Calor do ambiente entra no copo comum"
+    },
+    {
+      "id": "s06",
+      "start": 11.7,
+      "end": 13.54,
+      "kind": "mechanism",
+      "desc": "Partículas ilustram transferência do quente para o frio"
+    },
+    {
+      "id": "s07",
+      "start": 13.54,
+      "end": 15.5,
+      "kind": "mechanism",
+      "desc": "Copo aberto recebe calor do ambiente"
+    },
+    {
+      "id": "s08",
+      "start": 15.5,
+      "end": 17.64,
+      "kind": "mechanism",
+      "desc": "Comparação entre contato e ar quente"
+    },
+    {
+      "id": "s09",
+      "start": 17.64,
+      "end": 20.22,
+      "kind": "satisfying",
+      "desc": "Gelo derrete ao absorver calor"
+    },
+    {
+      "id": "s10",
+      "start": 20.22,
+      "end": 22.36,
+      "kind": "myth",
+      "desc": "Mito: o gelo não fabrica frio"
+    },
+    {
+      "id": "s11",
+      "start": 22.36,
+      "end": 24.64,
+      "kind": "myth",
+      "desc": "Medidor ilustrativo da transferência de calor"
+    },
+    {
+      "id": "s12",
+      "start": 24.64,
+      "end": 27.72,
+      "kind": "wrong",
+      "desc": "Léo mantém a bebida aberta: jeito errado"
+    },
+    {
+      "id": "s13",
+      "start": 27.72,
+      "end": 29.68,
+      "kind": "tip",
+      "desc": "Léo começa com a bebida já gelada"
+    },
+    {
+      "id": "s14",
+      "start": 29.68,
+      "end": 31.74,
+      "kind": "tip",
+      "desc": "Comparação entre bebida exposta e protegida"
+    },
+    {
+      "id": "s15",
+      "start": 31.74,
+      "end": 33.76,
+      "kind": "wrong",
+      "desc": "Carro parado sob o sol"
+    },
+    {
+      "id": "s16",
+      "start": 33.76,
+      "end": 36.24,
+      "kind": "wrong",
+      "desc": "Léo preocupado com a bebida exposta ao sol"
+    },
+    {
+      "id": "s17",
+      "start": 36.24,
+      "end": 38.44,
+      "kind": "product",
+      "desc": "Foto real da garrafa térmica"
+    },
+    {
+      "id": "s18",
+      "start": 38.44,
+      "end": 41.22,
+      "kind": "product",
+      "desc": "Foto real e opções de capacidade"
+    },
+    {
+      "id": "s19",
+      "start": 41.22,
+      "end": 43.4,
+      "kind": "product",
+      "desc": "Foto real e conservação de bebida fria"
+    },
+    {
+      "id": "s20",
+      "start": 43.4,
+      "end": 46.06,
+      "kind": "product",
+      "desc": "Foto real e conservação de bebida quente"
+    },
+    {
+      "id": "s21",
+      "start": 46.06,
+      "end": 48.72,
+      "kind": "product",
+      "desc": "Foto real e filtro para chá"
+    },
+    {
+      "id": "s22",
+      "start": 48.72,
+      "end": 51.56,
+      "kind": "cta",
+      "desc": "Foto real no pedestal e chamada para o carrinho"
+    },
+    {
+      "id": "s23",
+      "start": 51.56,
+      "end": 54.85,
+      "kind": "cta",
+      "desc": "Pergunta final com foto real"
+    }
+  ]
+}

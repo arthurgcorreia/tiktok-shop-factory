@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "garrafa-termica-calor-2d-v1",
+      "productName": "Garrafa térmica de aço inoxidável de 1000/800 mililitros com filtro, refrigeração por 24 horas/isolamento térmico por 12 horas",
+      "caption": "Por que o gelo some tão rápido no seu copo? 🧊 #tiktokshopbrasil #garrafatermica #curiosidades #ciencia #dicasdecasa",
+      "cartCta": "GARRAFA TÉRMICA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-27T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7246445,
+      "videoSha1": "ab866e2d0161e96dfcedc97441b74787c3cae349",
+      "coverBytes": 259718,
+      "coverSha1": "a7f7276bd4adb44efdcad03053cd7e4d09d9ffd7",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@kalvo1llo7/video/7722487205930847509"
+    },
+    {
       "id": "fone-qkz-enzo-2d-v1",
       "productName": "Fone de Ouvido Intra-Auricular Gamer QKZ Enzo com Microfone e Case",
       "caption": "O microfone ficou bom até demais 😭 Qual amigo fala de dentro do liquidificador? #tiktokshopbrasil #setupgamer #fonedeouvido #gamer #games",
