@@ -56,3 +56,5 @@ Este arquivo é a memória do que já foi falado na abertura. Antes de escrever 
 
 Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existentes não foram alteradas.
 | `barra-fixa-100-dias-2d-v1` | 2d | O que acontece fazendo barra fixa em casa por cem dias? | O que acontece se fizer barra fixa em casa por 100 dias? |
+
+- `fone-qkz-enzo-2d-v1` (2026-12-26, 2D HyperFrames): **Gancho:** "Dedé! Tem dois na direita! — Quê? Arroz na marmita?!" | **Legenda:** "O microfone ficou bom até demais 😭 Qual amigo fala de dentro do liquidificador? #tiktokshopbrasil #setupgamer #fonedeouvido #gamer #games"

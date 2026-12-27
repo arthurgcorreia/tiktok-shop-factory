@@ -1,0 +1,135 @@
+{
+  "slug": "fone-qkz-enzo-2d-v1",
+  "createdAt": "2026-12-26",
+  "format": "2d-hyperframes",
+  "productName": "Fone de Ouvido Intra-Auricular Gamer QKZ Enzo com Microfone e Case",
+  "caption": "O microfone ficou bom até demais 😭 Qual amigo fala de dentro do liquidificador? #tiktokshopbrasil #setupgamer #fonedeouvido #gamer #games",
+  "cartCta": "FONE QKZ ENZO AQUI",
+  "spokenCta": "toca em fone QKZ Enzo aqui embaixo",
+  "commentQuestion": "Qual amigo fala de dentro do liquidificador?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.686,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "Multi-voz eleven_v4 (Will narrador + Davi Andrei Juninho + Lax Dedé + Amandoca Mãe), audio tags V4, números por extenso, loudnorm -16",
+    "cast": [
+      {
+        "speaker": "Will",
+        "role": "narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "Juninho",
+        "role": "jovem_masculino",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "voiceName": "Davi Andrei",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "Dede",
+        "role": "colega_zoeiro",
+        "voiceId": "tS45q0QcrDHqHoaWdCDR",
+        "voiceName": "Lax",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "Mae",
+        "role": "feminina_vibrante",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "voiceName": "Amandoca",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format2dLego": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format2dLego": "2D HyperFrames 1080x1920 30 fps fiel à referência viral @bytestore7 (1,3M views) com 22 cenas animadas em SVG/GSAP + fotos reais do produto",
+    "hookHowItWorks2s": "Gancho cômico instantâneo no frame 1: Juninho gritando na call com mic abafado de 2005 e Dedé entendendo 'arroz na marmita'",
+    "crossSectionMechanism": "Diagrama acústico de isolamento intra-auricular (barulho externo rebatido vs selo acústico e áudio limpo), sem inventar peças internas do produto",
+    "satisfyingResult": "Medidor de clareza subindo de ABAFADO para VOZ LIMPA + retorno à call cristalina com reviravolta cômica da mãe",
+    "mythBusting": "Mito de aumentar o volume no máximo (100%) desmentido visualmente em vermelho",
+    "wrongWayCompared": "Comparação direta do headset barato de haste (capta ventilador, teclado e eco) vs fone intra-auricular com microfone dedicado no cabo",
+    "realProductCutoutLate": "Reveal oficial em 68,6% (39,5s) usando exclusivamente fotos reais originais recortadas do QKZ Enzo (KZ Music Store e Ion Cabos)",
+    "socialProof": "Sem número oficial de vendas no TikTok Shop BR; socialProofUnavailable = true",
+    "commentQuestion": "Pergunta final nos comentários: Qual amigo fala de dentro do liquidificador?",
+    "visualChangeEvery3s": "22 cenas distintas em 57,7s (~2,6s por cena) com movimento contínuo em GSAP",
+    "noAiImageVideo": "Zero imagem ou vídeo gerado por IA; 100% ilustração vetorial 2D animada + fotos reais originais do QKZ Enzo",
+    "sfxLayerStandard": "SFX v3 padrao-v3 sincronizados em 35 cues via sfx-place.py, -14,22 LUFS, pico <= -1,5 dBTP",
+    "cartCtaFormat": "FONE QKZ ENZO AQUI sem citar cor/carrinho/botão",
+    "maxFiveHashtags": "5 hashtags validadas com check-hashtags.py, todas >= 378 mil posts",
+    "coverDeliverable": "Capa dedicada 1080x1920 (164 KB) com Juninho 2D expressivo à esquerda, foto real recortada do QKZ Enzo à direita e título curto MIC LIMPO ATÉ DEMAIS? na zona segura",
+    "relatableCharacter": "Elenco 2D identificável (Juninho, Dedé e Mãe) vivendo o perrengue clássico de microfone ruim na call com amigos"
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Dedé! Tem dois na direita! Dois na direita! Quê? Arroz na marmita? Dois na direita, mano! Que marmita?! Mano, tu tá falando de dentro de um liquidificador? Joga essa bomba fora! Sabe por que headset barato abafa a sua voz na call? Aquele microfone velho de haste capta o ruído do quarto inteiro e distorce cada palavra. E aumentar o volume no máximo só piora o chiado. Já um fone intra-auricular com microfone dedicado no cabo isola o barulho externo e entrega a sua voz limpa na hora. Dois na direita! Boa! Agora eu te ouvi, moleque! Juninho! Vem lavar essa louça, menino! E a tua mãe eu ouvi também! Tá pegando bem até demais... Esse é o Fone QKZ Enzo! Microfone com botão direto no cabo e entrada P dois de três vírgula cinco milímetros. Driver dinâmico de onze milímetros pra dar aquele grave limpo, encaixe firme atrás da orelha e ainda vem com a case pra guardar. Toca em fone QKZ Enzo aqui embaixo. E comenta: qual amigo fala de dentro do liquidificador?",
+  "research": {
+    "whyProduct": "Fone gamer intra-auricular QKZ Enzo com driver dinâmico de 11mm, microfone no cabo, conector P2 3,5mm e ótimo custo-benefício; referência direta do Arthur (@bytestore7, 1,3M views).",
+    "priceRange": "R$ 35 a R$ 65 (Mercado Livre, Magazine Luiza, KZ Music Store, Ion Cabos)",
+    "soldCount": null,
+    "sources": "https://vt.tiktok.com/ZStLRwkLf/"
+  },
+  "reference": "https://www.tiktok.com/@bytestore7/video/7722177208760159508",
+  "audio": {
+    "voice": "ElevenLabs Multi-voz eleven_v4: Will (CstacWqMhJQlnfLPxRG4), Davi Andrei (2CECaLAGTS5NRGxgbcxr), Lax (tS45q0QcrDHqHoaWdCDR), Amandoca (r2fkFV8WAqXq2AqBpgJT)",
+    "finalLufs": -14.22
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "pieces": [
+      "captions",
+      "cta-pedestal",
+      "gauge-meter",
+      "hero-scene",
+      "product-scale",
+      "split-vs",
+      "xray-mechanism"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada 1080x1920 em fundo escuro radial com destaque dourado, personagem 2D Juninho à esquerda reagindo em choque sem texto sobre o rosto ou olhos, foto original real recortada do Fone QKZ Enzo à direita e título curto de curiosidade MIC LIMPO ATÉ DEMAIS? centralizado na zona segura 3:4 e 9:16.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3219016,
+    "#setupgamer": 410995,
+    "#fonedeouvido": 378568,
+    "#gamer": 30666059,
+    "#games": 21395265
+  },
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 27 de 34 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,1 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}
