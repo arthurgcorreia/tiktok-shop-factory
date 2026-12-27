@@ -63,6 +63,7 @@ REQUIRED_IN_AGENTS = [
     "padrão do que já deu certo",
     "CstacWqMhJQlnfLPxRG4",
     "eleven_v4",
+    "reference-blueprint.json",
     "RUNPOD_API_KEY",
     "--backend runpod",
     "cover.jpg",
@@ -228,9 +229,23 @@ def check():
     from sync_agent_docs import parallel_rule_files  # noqa: E402
     for rel in parallel_rule_files():
         errors.append("%s existe: arquivo paralelo de regras proibido; AGENTS.md é o único padrão (apague-o)" % rel)
-    for needle in ("garimpo_videos_ia.py", "radar_perfis_ia.json", "man-rigged.glb", "foco padrão atual de produção é o vídeo 2D", "clay_studio3d", "padrão 3D v3"):
+    for needle in ("garimpo_videos_ia.py", "radar_perfis_ia.json", "man-rigged.glb", "clay_studio3d"):
         if needle not in agents:
-            errors.append("AGENTS.md sem trecho obrigatório de 25/12/2026: %s" % needle)
+            errors.append("AGENTS.md sem trecho obrigatório: %s" % needle)
+    for needle in (
+        "replica a construção da referência viral",
+        "factory blueprint",
+        "narrationPlan",
+        "--prefer-format 3d",
+        "visual-reference-qa.py",
+        "tapete-gelado-cachorro-3d-v1",
+    ):
+        if needle not in agents:
+            errors.append("AGENTS.md sem trecho obrigatório de 28/12/2026: %s" % needle)
+    if "foco padrão atual de produção é o vídeo 2D" in agents:
+        errors.append("AGENTS.md ainda diz que o foco padrão é o 2D (revogado em 28/12/2026)")
+    if "Use no mínimo 6 das 8 peças da família" in agents:
+        errors.append("AGENTS.md ainda obriga a família 2d-v2-infografico")
     errors.extend(check_garimpo_and_banned_assets())
     cmd3_docs = _read(os.path.join("docs", "commands", "3d.md"))
     cmd2_docs = _read(os.path.join("docs", "commands", "2d.md"))

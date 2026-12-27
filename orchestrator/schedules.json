@@ -70,7 +70,11 @@
     "antigravity": "só na nuvem dele; nunca no PC do Arthur, nunca no RunPod",
     "format": {
       "default": "3d",
-      "optional": "2d (/2d ou --format 2d)"
+      "optional": "2d (/2d ou --format 2d)",
+      "replicateReference": true,
+      "garimpo": "python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20 --prefer-format 3d",
+      "blueprint": "python factory.py blueprint <slug>",
+      "note": "Desde 28/12/2026 a rotina prioriza 3D viral e replica a referência. 2D só quando pedido."
     }
   }
 }

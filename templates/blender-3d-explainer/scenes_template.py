@@ -1,6 +1,7 @@
-"""Cenas 3D do vídeo (FORMATO_3D_PADRAO — padrão 3D v3 diorama clay, Blender 4.5 + Cycles).
+"""Cenas 3D do vídeo (replica a referência; Blender 4.5 + Cycles).
 Gerado por 'factory blender <slug>' a partir de templates/blender-3d-explainer/scenes_template.py.
-Qualidade técnica de referência: deliveries/tapete-gelado-cachorro-3d-v1 (AgX, diorama, foto real, câmera viva).
+Qualidade técnica de referência: deliveries/tapete-gelado-cachorro-3d-v1 (não copie o visual).
+Leia contracts/reference-blueprint.json antes de modelar.
 
 Contrato (NÃO mude a interface; o render local, o RunPod e o factory dependem dela):
   blender -b -P <este>.py -- <shot> [--range A B] [--samples N] [--threads N] [--res WxH] [--nopersist]

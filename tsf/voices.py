@@ -11,7 +11,7 @@ NARRATOR = {
     "gender": "male",
     "age": "middle_aged",
     "style": "envolvente, narrativa, calorosa (#1 pt-BR masc., 1,05 bi chars/ano)",
-    "whenToUse": "Narrador principal obrigatório (gancho, explicação, mecanismo, CTA). Nunca substituir sem ordem explícita do Arthur.",
+    "whenToUse": "Narrador padrão quando a referência não pede outra voz. Desde 28/12/2026 o elenco segue a referência (1, 2 ou 3 vozes).",
 }
 
 SECONDARY_CAST = {
@@ -193,7 +193,7 @@ def is_narrator_role(speaker=None, role=None):
     return _norm_text(role) in _NARRATOR_KEYS or _norm_text(speaker) in _NARRATOR_KEYS
 
 
-def resolve_segment_voice(seg):
+def resolve_segment_voice(seg, allow_alt_narrator=False):
     if not isinstance(seg, dict):
         raise ValueError("segmento de voz deve ser um objeto JSON")
     speaker = str(seg.get("speaker") or "").strip()
@@ -222,13 +222,19 @@ def resolve_segment_voice(seg):
     is_narr = is_narrator_role(speaker=speaker, role=role)
     if is_narr:
         if vid and vid != NARRATOR["voiceId"]:
-            raise ValueError(
-                "narrador '%s' deve usar sempre Will (%s), não %s" % (speaker, NARRATOR["voiceId"], vid)
-            )
-        vid = NARRATOR["voiceId"]
-        vname = NARRATOR["voiceName"]
-        lib_name = NARRATOR["libraryName"]
-        role = "narrator"
+            if not allow_alt_narrator:
+                raise ValueError(
+                    "narrador '%s' deve usar sempre Will (%s), não %s" % (speaker, NARRATOR["voiceId"], vid)
+                )
+            if not vname:
+                raise ValueError("narrador '%s' com voiceId '%s' precisa de 'voiceName'" % (speaker, vid))
+            lib_name = lib_name or vname
+            role = "narrator"
+        else:
+            vid = NARRATOR["voiceId"]
+            vname = NARRATOR["voiceName"]
+            lib_name = NARRATOR["libraryName"]
+            role = "narrator"
     elif role in SECONDARY_CAST:
         entry = SECONDARY_CAST[role]
         if vid and vid != entry["voiceId"]:

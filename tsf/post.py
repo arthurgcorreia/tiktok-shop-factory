@@ -1,5 +1,5 @@
 """Estágios compose, sfx, mix, qa e deliver (automáticos)."""
-import glob, json, os, re, shutil
+import glob, json, os, re, shutil, sys
 from collections import Counter
 
 from tsf import config as C
@@ -97,8 +97,11 @@ def make_sfx_timeline(P):
             pool.append({k: v for k, v in dict(type=a["type"], t=a["t"] + a.get("shift", 0), label=a.get("label", "ajuste audio-qa"),
                                                 levelDb=a.get("levelDb"), file=a.get("file")).items() if v is not None})
     vis.sort(key=lambda v: v["t"])
+    music = os.path.join(C.REPO, "assets", "music", "lofi-bed-v1.mp3")
     out = dict(fps=tl["fps"], duration=dur, sfxProfile="padrao-v3", voice=os.path.join(A, "vo_offset.wav"), words=words, cuts=tl["cuts"],
                events=sorted(ev, key=lambda e: e.get("t", dur - 6)), visualEvents=vis)
+    if os.path.isfile(music):
+        out["music"] = music
     write_json(os.path.join(A, "sfx_timeline.json"), out)
     log("SFX: %d eventos semânticos, %d eventos visuais %s" % (len(ev), len(vis), dict(Counter(v["type"] for v in vis))), kind="ok")
     return out
@@ -158,6 +161,9 @@ def build_deliverable(P, qa_passed=None, dry=False):
         sfxProfile="padrao-v3", sfxPlan="audio/out/plan.json", script=re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", s.get("voiceText") or "")).strip(),
         research=dict(whyProduct=r.get("whyProduct"), priceRange=r.get("priceRange"), soldCount=r.get("soldCount"), sources="contracts/research.json"),
         reference=read_json(P.p("analysis", "analysis.json"), {}).get("link"),
+        referenceReplication=s.get("referenceReplication"),
+        narrationPlan=s.get("narrationPlan"),
+        referenceBlueprint=read_json(P.contract("reference-blueprint.json"), {}) or None,
         referenceUrl=extract_tiktok_reference(
             r.get("referenceUrl"),
             old.get("referenceUrl"),
@@ -201,6 +207,8 @@ def qa(P, dry=False):
             "--deliverable", P.p("deliverable.json"), "--voice", P.p("audio", "vo_offset.wav"), "--video", P.p("build-tmp", "video_noaudio.mp4"),
             "--fps", str(C.get("video.fps") or 30), "--out", P.p("qa", "audio")]
     if os.path.isfile(P.p("audio", "motion-events.json")): args += ["--motion-events", P.p("audio", "motion-events.json")]
+    music_stem = P.p("audio", "out", "stems", "music.wav")
+    if os.path.isfile(music_stem): args += ["--music", music_stem]
     run(args, check=False)
     rep = read_json(P.p("qa", "audio", "report.json"), {}) or {}
     build_deliverable(P, qa_passed=rep.get("passed") is True)
@@ -209,6 +217,9 @@ def qa(P, dry=False):
     p = run([node(), os.path.join(TOOLS, "validate-deliverable.mjs"), P.root], check=False, capture=True)
     print(p.stdout[-4000:])
     if p.returncode != 0: raise StageError("validate-deliverable reprovou (veja acima)")
+    vis = run([sys.executable, os.path.join(TOOLS, "visual-reference-qa.py"), P.root], check=False, capture=True)
+    print((vis.stdout or "")[-2000:])
+    if vis.returncode != 0: raise StageError("visual-reference-qa reprovou (veja acima)")
     log("QA PASSOU", kind="ok")
 
 

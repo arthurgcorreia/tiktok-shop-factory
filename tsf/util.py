@@ -3,8 +3,8 @@ import datetime as _dt, json, os, re, shutil, subprocess, sys, unicodedata
 
 from tsf import config as C
 
-STAGES = ["analyze", "research", "script", "voice", "blender", "render", "compose", "sfx", "mix", "qa", "deliver"]
-AGENT_STAGES = {"research", "script", "blender"}   # exigem julgamento criativo do agente (contrato a preencher)
+STAGES = ["analyze", "blueprint", "research", "script", "voice", "blender", "render", "compose", "sfx", "mix", "qa", "deliver"]
+AGENT_STAGES = {"blueprint", "research", "script", "blender"}   # exigem julgamento criativo do agente (contrato a preencher)
 WAITING = 3   # exit code: aguardando o agente preencher um contrato
 
 

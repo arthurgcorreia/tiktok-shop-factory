@@ -3,7 +3,7 @@
 Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao final, `node tools/validate-deliverable.mjs <pasta>` tem que PASSAR.
 
 ## Conteúdo (prerenderChecks no deliverable.json, todos true com honestidade)
-1. `format3dExplainer`: 3D feito à mão no Blender, estilo massinha, estrutura do FORMATO_3D_PADRAO, 45–60 s.
+1. `followsReferenceConstruction` (desde 28/12/2026): o vídeo replica o blueprint da referência. Entrega antiga ainda usa `format3dExplainer` / `format2dLego`.
 2. `hookHowItWorks2s`: nos 2 primeiros segundos, abertura que prende a atenção. Desde 18/12/2026 (pedido do Arthur): siga o padrão do que já deu certo (o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade) e a referência do vídeo; quanto menos parecer anúncio, melhor; sem frase fixa. Não há frase fixa nem abertura obrigatória, e "Como funciona...?" é permitido (foi a abertura do vídeo que viralizou), sem ser obrigatório. A exigência de ferida emocional em 2ª pessoa e de `painPoint` foi revogada. Confira `analytics/GANCHOS.md` para não repetir ganchos já usados.
 3. `crossSectionMechanism`: mecanismo mostrado em corte transversal na anatomia, no efeito ou no fenômeno — nunca cortando/abrindo o produto nem inventando peças internas dele.
 4. `satisfyingResult`: momento satisfatório (corte, sucção, enchendo…).
@@ -26,7 +26,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
     - Roteiro/deliverable com `createdAt` ≥ 2026-12-17: as notas (`checks`, `retentionFixes` ou `prerenderNotes`) precisam citar como este vídeo corrige cada momento recorrente (gancho: as palavras "gancho", "primeiro frame" ou "primeiro segundo"). Sem `analytics/learnings.json`, ou em entrega mais antiga, o validador não reprova.
 
 ## Som
-Voz Will `CstacWqMhJQlnfLPxRG4` no eleven_v4 (padrão permanente desde 14/12/2026; `voice` no deliverable.json); quando houver mais de 1 personagem falando, elenco secundário curado via `voiceSegments` (`factory voices`, sem vozes rejeitadas, registrado em `voice.cast`; guia manual via `factory voice <slug> --guide`), música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.
+ElevenLabs `eleven_v4`; Will só como narrador padrão quando a referência não pedir outra voz. Roteiro novo exige `narrationPlan` e `voiceSegments` com emoção, entonação, pausas e ênfases. Música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.
 
 ## Arquivos
 video.mp4 (H.264 High yuv420p 1080x1920, AAC, faststart, 45–60 s) · video-web.mp4 ≤ 8 MB (CRF ~22) · cover.jpg 1080x1920 ≤ 300 KB (capa dedicada, `docs/CAPA_PADRAO.md`) · deliverable.json (productName exato e cartCta para produção/QA, caption ≤ 5 hashtags com exatamente 1 `#tiktokshopbrasil` e tags ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, `hashtagCounts` com o `stats.videoCount` de cada tag, `referenceUrl` do vídeo de referência no TikTok, `coverNotes` em entrega nova). Sem `searchTerm` obrigatório e sem Creator Search Insights.

@@ -140,6 +140,10 @@ def check_delivery(folder):
         notes = str(deliverable.get("coverNotes") or "").strip()
         if len(notes) < 24:
             errors.append("%s: coverNotes obrigatório em entrega nova" % slug)
+        sys.path.insert(0, os.path.join(REPO, "tools"))
+        from importlib.machinery import SourceFileLoader
+        vis = SourceFileLoader("visual_reference_qa", os.path.join(REPO, "tools", "visual-reference-qa.py")).load_module()
+        errors.extend("%s: %s" % (slug, e) for e in vis.check(folder))
     return errors
 
 

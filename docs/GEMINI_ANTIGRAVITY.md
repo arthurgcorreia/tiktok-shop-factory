@@ -18,8 +18,9 @@ O executor trabalha só nessa pasta, commita na branch e dá push dela. O orques
 ## Ciclo por item
 ```bash
 factory queue claim --worker gemini-antigravity      # imprime o item (JSON) ou "null" (exit 4 = fila vazia)
-factory run <link-do-item> --slug <slug-opcional>      # roda até parar num contrato (exit 3) ou terminar (exit 0)
-factory 3d --original --slug <slug>                    # vídeo original 3D, sem referência
+factory run <link-do-item> --slug <slug-opcional>      # padrão 3D; replica a referência; para em contrato (exit 3)
+factory 3d --original --slug <slug>                    # vídeo original 3D (padrão desde 28/12/2026)
+factory blueprint <slug>                               # análise cena a cena da referência
 factory status <slug>                                  # mostra qual estágio espera e a mensagem
 # ... executor preenche o contrato ...
 factory run <slug>                                     # retoma de onde parou
@@ -31,9 +32,10 @@ Atalho: `factory run --next` faz claim + run e marca `done`/`failed` sozinho (se
 | Estágio | Comando | Quem | Saída principal |
 |---|---|---|---|
 | analyze | `factory analyze <link> [--slug S]` | automático | `work/S/analysis/{metadata,analysis,transcript,cuts,sfx,motion-events}.json`, `contact_*.jpg` |
+| blueprint | `factory blueprint S` | **executor** preenche `contracts/reference-blueprint.json` | blueprint ready |
 | research | `factory research S` | **executor** preenche `contracts/research.json` | `research/research.json` |
-| script | `factory script S` | **executor** preenche `contracts/script.json` | `audio/vo_prompt.txt` |
-| voice | `factory voice S` | automático (ElevenLabs Will V4) | `audio/vo.wav`, `audio/tx/transcript.json` |
+| script | `factory script S` | **executor** preenche `contracts/script.json` + `narrationPlan` | `audio/vo_prompt.txt` |
+| voice | `factory voice S` | automático (ElevenLabs eleven_v4, elenco da referência) | `audio/vo.wav`, `audio/tx/transcript.json` |
 | blender | `factory blender S` | **executor(es)** modelam `blender/<slug>_3d.py` | `timeline.json`, `overlay.json`, `blender/jobs.json` |
 | render | `factory render S [--test s05:40] [--backend local-cpu/local-gpu/runpod] [--shots s03,s04]` | automático | `frames/<shot>/f_NNNN.png` |
 | compose | `factory compose S` | automático | `build-tmp/video_noaudio.mp4` |

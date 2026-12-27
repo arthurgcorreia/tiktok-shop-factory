@@ -3,21 +3,21 @@ name: blender-3d-director
 description: >-
   Use this skill whenever designing, writing, reviewing, or upgrading Blender 3D explainer
   scenes (tiktok-shop-factory, FORMATO_3D_PADRAO, scenes_template.py, blender/*_3d.py).
-  Enforces the 3D v3 diorama clay standard: AgX lighting, furnished sets, living clay
-  actors, real product photos, and mandatory pre-render frame audits.
+  Enforces technical 3D quality and replication of the viral reference: lighting, depth,
+  living characters matching the reference, real product photos, and pre-render audits.
 ---
 
-> **Desde 25/12/2026:** o foco padrão atual de produção é o **2D HyperFrames** (`AGENTS.md` › 2.0); use esta skill 3D só quando o Arthur pedir 3D. **Desde 27/12/2026:** vídeos 3D seguem o padrão 3D v3 (diorama clay) tirado de `tapete-gelado-cachorro-3d-v1`, sem copiar o cachorro, a sala ou o produto. **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`), nada do boneco procedural Python antigo (`lib/blender/character3d.py`) e nada de humano de blocos (`AGENTS.md` › 2.2). Referências: garimpo `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20` (`AGENTS.md` › 2.3).
+> **Desde 28/12/2026:** o padrão de produção é o **3D**, replicando a referência (`AGENTS.md` › 2.0). `tapete-gelado-cachorro-3d-v1` é qualidade técnica, não molde visual. **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`), nada do boneco procedural Python antigo (`lib/blender/character3d.py`) e nada de humano de blocos (`AGENTS.md` › 2.2). Referências: garimpo `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20 --prefer-format 3d`.
 
-# Diretor de Cenas 3D v3 (diorama clay)
+# Diretor de Cenas 3D
 
-Esta skill garante qualidade técnica de estúdio em todo vídeo 3D: diorama habitado, personagem clay com vida, foto original do produto, câmera viva e capa dedicada.
+Esta skill garante qualidade técnica de estúdio e fidelidade à referência: leia `contracts/reference-blueprint.json` antes de modelar. Personagem, cenário, paleta e câmera seguem o original. Foto original do produto, câmera viva e capa dedicada.
 
 Leia os detalhes sob demanda:
 - Catálogo: [component_catalog.md](./references/component_catalog.md)
 - Rubrica: [shot_craft_rubric.md](./references/shot_craft_rubric.md)
 
-## Regra das 3 Camadas (obrigatória em TODO shot `def sNN()`)
+## Regra das 3 Camadas (quando a referência pedir profundidade / diorama)
 
 1. **Camada 1 — Herói / Ação:** personagem clay (`clay_actor3d`) atuando, corte da anatomia/efeito/fenômeno, ou foto original real do produto.
 2. **Camada 2 — Diorama em profundidade:** `diorama3d` ou ambiente rico com ≥ 4–6 elementos. Paleta e props variam por vídeo.

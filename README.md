@@ -1,6 +1,6 @@
 # TikTok Shop Factory
 
-Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo do TikTok que está vendendo, e ela produz um vídeo novo no formato **explicador 3D "como funciona"** (Blender, estilo massinha), com voz **Will (ElevenLabs V4)**, efeito sonoro em cada movimento e o produto real entrando em ~75% do vídeo. Sai pronto para o app: vídeo, capa dedicada, legenda com hashtags e o link do vídeo de referência do TikTok.
+Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo viral do TikTok, analisa a referência cena a cena e produz um vídeo novo que **replica a construção do original**. Desde 28/12/2026 o padrão é **3D** (Blender). O 2D fica disponível quando pedido. Voz ElevenLabs `eleven_v4` (Will só como padrão), SFX em cada movimento, música e produto só em foto original. Sai pronto para o app: vídeo, capa dedicada, legenda com hashtags e o link do vídeo de referência do TikTok.
 
 ```bash
 ./factory run https://vt.tiktok.com/XXXXXXX/          # macOS/Linux
@@ -52,10 +52,10 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 
 ## Como rodar
 ```bash
-./factory 2d <link>                  # comando universal /2d (padrão atual desde 25/12/2026)
-./factory 3d <link>                  # comando universal /3d (Blender, só se o Arthur pedir 3D)
-./factory 3d --original --slug <slug>  # vídeo original 3D, sem referência
+./factory 3d <link>                  # comando universal /3d (padrão desde 28/12/2026)
+./factory 3d --original --slug <slug>  # vídeo original 3D
 ./factory 2d <link>                  # comando universal /2d (só quando o 2D for pedido)
+./factory blueprint <slug>           # análise cena a cena da referência
 ./factory run <link>                 # fluxo completo, retomável (para em contratos do agente com exit 3)
 ./factory run <slug>                 # retoma um projeto
 ./factory run <link> --dry-run       # mostra tudo que faria, sem baixar/gastar/renderizar
@@ -74,9 +74,10 @@ O setup nunca precisa de admin: o Blender vai para `.tools/` e os pacotes para `
 | # | Estágio | Automático? | O que faz |
 |---|---|---|---|
 | 1 | **analyze** | sim | `yt-dlp` baixa a referência (fica em `work/_refs/`), metadados (views, likes, autor, legenda), **âncora do produto** do TikTok Shop, folhas de contato (1 frame/s), cortes (ffmpeg scene), transcrição com tempo por palavra (faster-whisper), densidade de efeitos (librosa), movimentos (motion-scan), loudness → `analysis/analysis.json` |
-| 2 | **research** | **agente** | nome exato no TikTok Shop BR, vendas só com fonte real (ou nenhuma), preço, tendência, fotos reais e recortes |
-| 3 | **script** | **agente** | roteiro do explicador 3D (140–170 palavras, audio tags V4). Gancho no padrão do que já deu certo (informativo, de curiosidade), muito forte e engraçado, sem frase fixa (`analytics/GANCHOS.md`). Shots a cada 2–3 s, pílulas, CTA, legenda, hashtags, checklist |
-| 4 | **voice** | sim | ElevenLabs Will `CstacWqMhJQlnfLPxRG4` + `eleven_v4` (com `voiceSegments`: elenco secundário curado de `factory voices`, costura com igualação de volume e pausa natural; guia manual com `--guide`) → `atempo` + loudnorm -16 → palavras alinhadas |
+| 2 | **blueprint** | **agente** | `contracts/reference-blueprint.json`: gancho, estilo, personagens, cenários, paleta, câmera, cortes, legendas, narrativa, vozes e som da referência |
+| 3 | **research** | **agente** | nome exato no TikTok Shop BR, vendas só com fonte real (ou nenhuma), preço, tendência, fotos reais e recortes |
+| 4 | **script** | **agente** | roteiro que replica a referência (140–170 palavras, audio tags V4) + `narrationPlan` (1–3 vozes, emoção, entonação, pausas, ênfases). Sem frase fixa (`analytics/GANCHOS.md`) |
+| 5 | **voice** | sim | ElevenLabs `eleven_v4` no elenco do roteiro (Will só como padrão; `voiceSegments`; guia `--guide`) → `atempo` + loudnorm -16 → palavras alinhadas |
 | 5 | **blender** | sim + **agente** | gera `timeline.json` (cortes nas palavras), `overlay.json`, jobs de render e o esqueleto das cenas; o agente modela cada shot |
 | 6 | **render** | sim | RunPod GPU econômica (`runpod/`, padrão desde 18/12/2026); Blender local-cpu em blocos retomáveis só como fallback |
 | 7 | **compose** | sim | frames + legendas 1 palavra + pílulas + ícones + seta → vídeo sem áudio 1080x1920 |
