@@ -64,3 +64,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **cera-cabelo-fixacao-2d-v1** (2026-12-27, 2D HyperFrames): **Gancho:** "Penteou o cabelo, e ele levantou de novo?" | **Legenda:** "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀 #tiktokshopbrasil #cabelo #penteado #frizz #curiosidades"
 
 - **facas-laminas-caos-aura-v1** (2026-12-28, edit drop-aura): **Gancho:** visual, Kratos em preto e branco no trono com a tipografia "O QUE" no primeiro frame (sem narração) | **Legenda:** "O pai do churrasco vai entender esse presente na hora. Lâminas do Caos na tábua, e o drop chega junto. #tiktokshop #churrasco #presente #games #achadinhos"
+
+- **carregador-magsafe-inducao-aura-v1** (2026-12-28, edit drop-aura multi-fonte): **Gancho:** visual, Iron Man Mark III (Arc Reactor + capacete fechando no drop) com tipografia cinética "BATERIA EM 1%" -> "NA RUA, SEM TOMADA" -> "SÓ ENCAIXA." | **Legenda:** "Bateria em 1% no meio da rua sem tomada? Esse carregador MagSafe resolve num encaixe. #tiktokshop #magsafe #iphone #tech #achadinhos"

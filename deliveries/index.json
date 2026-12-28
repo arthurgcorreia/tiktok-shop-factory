@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "carregador-magsafe-inducao-aura-v1",
+      "productName": "Carregador Portátil por Indução MagSafe 5000/10000mAh",
+      "caption": "Bateria em 1% no meio da rua sem tomada? Esse carregador MagSafe resolve num encaixe. #tiktokshop #magsafe #iphone #tech #achadinhos",
+      "cartCta": "NO CARRINHO ABAIXO",
+      "sfxProfile": "tiktok-viral-phonk-drop",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-28T16:35:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7361190,
+      "videoSha1": "9bfa1f55f03fd1d0b3b253b3f53112610f4fb7a1",
+      "coverBytes": 196717,
+      "coverSha1": "86d5fad494476395698a16d41f038d7af5c9f164",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@bbku863/video/7722796714653977864",
+      "audioUrl": "https://www.tiktok.com/music/audio-7117050659735603202",
+      "audioLabel": "WAKE UP! - MoonDeity"
+    },
+    {
       "id": "facas-laminas-caos-aura-v1",
       "productName": "Utensílio culinário temático Lâminas do Caos (faca + cutelo) para churrasco",
       "caption": "O pai do churrasco vai entender esse presente na hora. Lâminas do Caos na tábua, e o drop chega junto. #tiktokshop #churrasco #presente #games #achadinhos",

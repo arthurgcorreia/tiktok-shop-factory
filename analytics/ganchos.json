@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-28",
   "purpose": "Registrar os ganchos já usados, para o próximo vídeo variar e não repetir.",
   "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
   "entries": [
@@ -548,6 +548,20 @@
       ],
       "source": "deliveries/facas-laminas-caos-aura-v1/deliverable.json",
       "notes": "Edit drop-aura (28/12/2026), referência @henri09.0 (7717092158255140116, 3,5 mi views), som original sound - Loragreen.bh. Produto revelado no drop em 16,46 s em filmagem real."
+    },
+    {
+      "slug": "carregador-magsafe-inducao-aura-v1",
+      "format": "edit-drop-aura",
+      "spokenHook": null,
+      "captionHook": "Bateria em 1% no meio da rua sem tomada? Esse carregador MagSafe resolve num encaixe.",
+      "source": "deliveries/carregador-magsafe-inducao-aura-v1/deliverable.json",
+      "notes": "Edit drop-aura multi-fonte (6 fontes reais: 4 vídeos + 2 fotos). Build-up Iron Man Mark III + WAKE UP! - MoonDeity.",
+      "usedHookPhrases": [
+        "BATERIA EM 1%",
+        "NA RUA, SEM TOMADA",
+        "SEM CABO. SEM FIO.",
+        "ENCAIXOU. CARREGOU."
+      ]
     }
   ]
 }

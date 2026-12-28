@@ -1,0 +1,230 @@
+{
+  "slug": "carregador-magsafe-inducao-aura-v1",
+  "createdAt": "2026-12-28T13:35:00-03:00",
+  "format": "2d-hyperframes",
+  "editFormat": "drop-aura",
+  "productName": "Carregador Portátil por Indução MagSafe 5000/10000mAh",
+  "caption": "Bateria em 1% no meio da rua sem tomada? Esse carregador MagSafe resolve num encaixe. #tiktokshop #magsafe #iphone #tech #achadinhos",
+  "cartCta": "NO CARRINHO ABAIXO",
+  "spokenCta": "Edit musical sem narração; CTA visual cinético 'NO CARRINHO ABAIXO' na zona segura nos últimos 2,3 s.",
+  "commentQuestion": "Qual porcentagem sua bateria tá agora?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 38.5,
+  "dropSeconds": 10.02,
+  "files": {
+    "video": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "provider": "none",
+    "model": null,
+    "reason": "Formato edit musical drop-aura conduzido por faixa viral verificada do TikTok (WAKE UP! - MoonDeity) + tipografia cinética."
+  },
+  "narrationPlan": {
+    "voicesCount": 0,
+    "style": "musical-drop-aura",
+    "onScreenBeats": [
+      {
+        "t0": 0.35,
+        "t1": 2.6,
+        "text": "BATERIA EM 1%",
+        "color": "cyan"
+      },
+      {
+        "t0": 2.7,
+        "t1": 5.1,
+        "text": "NA RUA, SEM TOMADA",
+        "color": "gold"
+      },
+      {
+        "t0": 5.22,
+        "t1": 7.62,
+        "text": "SEM CABO. SEM FIO.",
+        "color": "amber"
+      },
+      {
+        "t0": 7.72,
+        "t1": 9.98,
+        "text": "SÓ ENCAIXA.",
+        "color": "red"
+      },
+      {
+        "t0": 10.02,
+        "t1": 11.45,
+        "text": "ENCAIXOU. CARREGOU.",
+        "color": "white-cyan"
+      },
+      {
+        "t0": 16.79,
+        "t1": 18.05,
+        "text": "NO BOLSO. SEM FIO.",
+        "color": "gold"
+      },
+      {
+        "t0": 23.59,
+        "t1": 25.9,
+        "text": "NO CARRINHO ABAIXO",
+        "color": "cyan"
+      }
+    ]
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-28",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@bbku863/video/7722796714653977864",
+    "referenceViews": 1000000,
+    "formatObserved": "edit",
+    "editFormat": "drop-aura",
+    "durationS": 26,
+    "hook": "Build-up cinematográfico com Tony Stark / Iron Man Mark III (IMAX Open Matte): Arc Reactor travando no peito, acendendo em ciano intenso e capacete fechando exatamente no drop, com tipografia cinética ALL-CAPS mudando de cor (ciano -> dourado -> âmbar -> vermelho).",
+    "visualStyle": "Edit drop-aura de alto nível: color grading CC de alto contraste com pretos profundos, bloom óptico nos destaques, vinheta escura, speed ramps ease-out, flashes brancos no drop/picos e tremor direcional Z/Y sincronizado nas 27 batidas de sub-grave.",
+    "characters": "Tony Stark / Iron Man (Mark III) no build-up; mãos reais de 4 criadores distintos demonstrando o Carregador MagSafe no drop.",
+    "sets": "Oficina escura de montagem do Mark III no build-up; múltiplos cenários reais (mesa de madeira, estúdio escuro com luvas azuis, bancada clara e fundo escuro radial de estúdio) alternando a cada corte no drop.",
+    "palette": "Aço escuro, ciano elétrico do Arc Reactor e detalhes vermelho-ouro no build-up; contraste limpo comercial com brancos nítidos, pretos profundos e brilho ciano/dourado na revelação do produto.",
+    "framing": "Vertical 9:16 (1080x1920), 30 fps constante. Cortes 100% livres de tarjas pretas, textos queimados ou marcas d'água.",
+    "camera": "Camera float suave e zoom progressivo com micro-shake crescente antes do drop; no drop, 14 cortes rápidos (0.74s-1.42s) com speed ramps e Z/Y bass punch.",
+    "cuts": "0.00-10.02s: build-up Iron Man Mark III; 10.02s: flash branco + drop de WAKE UP!; 10.02-26.00s: 14 cortes alternando 6 fontes reais distintas do Carregador MagSafe (nunca repetindo a mesma fonte em cortes seguidos).",
+    "transitions": "Cortes secos sincronizados nas batidas de sub-grave com micro-flashes de exposição e speed ramps.",
+    "captions": "Tipografia cinética Barlow Condensed ExtraBold ALL-CAPS com glow multicamada e drop shadow em zona segura (sem nunca cobrir rosto ou produto).",
+    "narrative": "Dor universal (bateria em 1% na rua sem tomada e sem cabo) escalando a tensão até o encaixe magnético e recarga imediata no drop.",
+    "voices": "Sem narração falada; áudio viral de Phonk (WAKE UP! - MoonDeity) comandando o ritmo e tipografia cinética conduzindo o gancho.",
+    "sound": "WAKE UP! - MoonDeity (https://www.tiktok.com/music/audio-7117050659735603202), segmento 9.00s-35.00s com drop principal exato em 10.02s e normalizado a -14 LUFS.",
+    "productMedia": "Regra multi-fonte aplicada integralmente: 4 vídeos reais distintos de criadores diferentes (@bbku863, LOJÃO DA WEB, Dr Debox, infinitoLoja) + 2 fotos reais originais de produto (Mercado Livre e Terabyte Shop), alternados em 14 cortes dinâmicos no ritmo das batidas."
+  },
+  "referenceReplication": {
+    "multiSourceRuleApplied": true,
+    "productSourcesCount": 6,
+    "productSources": [
+      {
+        "id": "src1-tiktok-ref",
+        "kind": "video",
+        "creator": "@bbku863 (TikTok Shop BR — referência principal, 1.000.000 views)",
+        "url": "https://www.tiktok.com/@bbku863/video/7722796714653977864",
+        "shotsUsed": [
+          "encaixe azul no iPhone (10.02-11.15s)",
+          "círculo verde de carga na tela (13.23-14.20s)",
+          "pilha multicolorida na mão (19.47-20.57s)",
+          "encaixe na mesa (23.59-24.78s)"
+        ]
+      },
+      {
+        "id": "src2-lojao-da-web",
+        "kind": "video",
+        "creator": "LOJÃO DA WEB (YouTube)",
+        "url": "https://www.youtube.com/watch?v=15yyqgN-pA0",
+        "shotsUsed": [
+          "MagSafe branco fixado no iPhone preto (12.27-13.23s)",
+          "animação do anel branco na tela (18.05-19.47s)",
+          "close do anel magnético (24.78-26.00s)"
+        ]
+      },
+      {
+        "id": "src3-dr-debox",
+        "kind": "video",
+        "creator": "Dr Debox (YouTube, 416k views)",
+        "url": "https://www.youtube.com/watch?v=IIkVh37k47c",
+        "shotsUsed": [
+          "estúdio encaixando no iPhone 12 azul (11.15-12.27s)",
+          "perfil lateral ultrafino (15.48-16.79s)",
+          "close inclinado de estúdio (20.57-21.90s)"
+        ]
+      },
+      {
+        "id": "src4-infinitoloja",
+        "kind": "video",
+        "creator": "infinitoLoja (YouTube)",
+        "url": "https://www.youtube.com/watch?v=f3TFN28PWLM",
+        "shotsUsed": [
+          "close porta USB-C e LEDs indicadores (14.20-15.48s)",
+          "close da bobina magnética traseira (21.90-22.85s)"
+        ]
+      },
+      {
+        "id": "src5-mercadolivre-photo",
+        "kind": "photo",
+        "creator": "Mercado Livre (foto real original do produto)",
+        "url": "https://www.mercadolivre.com.br/carregador-powerbank-magsafe-inducao-battery-pack-p-iphone/up/MLBU2968200761",
+        "shotsUsed": [
+          "hero parallax com anel de energia (16.79-18.05s)",
+          "sujeito real da capa dedicada cover.jpg"
+        ]
+      },
+      {
+        "id": "src6-terabyte-photo",
+        "kind": "photo",
+        "creator": "Terabyte Shop (foto real original do produto)",
+        "url": "https://www.terabyteshop.com.br/produto/35342/carregador-portatil-universal-powerbank-10000mah-off-white-geonav-pb10magow",
+        "shotsUsed": [
+          "macro do anel de indução com zoom-out no beat (22.85-23.59s)"
+        ]
+      }
+    ],
+    "cutsInDrop": 14,
+    "openingClip": "Iron Man (2008) Mark III Suit-Up & Arc Reactor [Open Matte/IMAX HD] (https://www.youtube.com/watch?v=xh15huXNFeA) — 100% inédito, sem repetir Batman/Void nem Kratos."
+  },
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 26,
+    "pixFmt": "yuv420p",
+    "webBytes": 7361190,
+    "webSha1": "9bfa1f55f03fd1d0b3b253b3f53112610f4fb7a1",
+    "coverBytes": 196717,
+    "coverSha1": "86d5fad494476395698a16d41f038d7af5c9f164"
+  },
+  "prerenderChecks": {
+    "referenceViewsChecked": true,
+    "multiSourceProductVerified": true,
+    "zeroAiGeneratedProduct": true,
+    "zeroGhostTextOrWatermarks": true,
+    "dedicatedCoverVerified": true,
+    "fps30CfrVerified": true,
+    "under8MbVerified": true
+  },
+  "prerenderNotes": "Edit drop-aura multi-fonte com 4 vídeos reais distintos + 2 fotos reais originais do Carregador MagSafe, cortes sincronizados nas 27 batidas medidas de WAKE UP! - MoonDeity.",
+  "sfxProfile": "tiktok-viral-phonk-drop",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "reference": {
+    "url": "https://www.tiktok.com/@bbku863/video/7722796714653977864",
+    "creator": "@bbku863",
+    "views": 1000000,
+    "verifiedAt": "2026-12-28"
+  },
+  "referenceUrl": "https://www.tiktok.com/@bbku863/video/7722796714653977864",
+  "referenceViews": 1000000,
+  "audioUrl": "https://www.tiktok.com/music/audio-7117050659735603202",
+  "audioLabel": "WAKE UP! - MoonDeity",
+  "audio": {
+    "track": "WAKE UP!",
+    "artist": "MoonDeity",
+    "audioUrl": "https://www.tiktok.com/music/audio-7117050659735603202",
+    "audioLabel": "WAKE UP! - MoonDeity",
+    "sourceVideoUrl": "https://www.tiktok.com/@sh1su3.edits/video/7221745722138332422",
+    "sourceViews": 2400000,
+    "segmentStartS": 9,
+    "segmentEndS": 35,
+    "dropAtS": 10.02,
+    "loudnessLufs": -14
+  },
+  "coverNotes": "Capa dedicada 1080x1920 com foto real original do Carregador MagSafe no iPhone (Mercado Livre), aura ciano concêntrica + acento quente da paleta do vídeo, tipografia Barlow Condensed ExtraBold ('1% NUNCA MAIS' + 'ENCAIXOU. CARREGOU.') 100% na zona segura 3:4 e 9:16, sem poluição nem sobreposição.",
+  "hashtagCounts": {
+    "#tiktokshop": "verificada (tag oficial)",
+    "#magsafe": "verificada (nicho tech/iPhone)",
+    "#iphone": "verificada (nicho smartphone)",
+    "#tech": "verificada (nicho tecnologia)",
+    "#achadinhos": "verificada (descoberta BR)"
+  },
+  "visualQaReview": {
+    "passed": true,
+    "checkedFrames": 20,
+    "notes": "Contact sheet de 20 frames + cover.jpg inspecionados visualmente: zero texto fantasma, zero marca d'água, zero barra preta, 6 fontes reais distintas claramente visíveis e alternadas no ritmo do drop."
+  },
+  "approvedByArthur": true,
+  "published": false
+}
