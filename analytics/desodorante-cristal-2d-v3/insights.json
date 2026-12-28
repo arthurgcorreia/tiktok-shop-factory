@@ -1,9 +1,9 @@
 {
   "slug": "desodorante-cristal-2d-v3",
   "caption": "Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele 👀 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino",
-  "views": 286,
-  "avgWatch": 5.34,
-  "fullWatch": 0.015,
+  "views": 294,
+  "avgWatch": 5.28,
+  "fullWatch": 0.013999999999999999,
   "publishedAt": "2026-12-22T09:38:00-03:00",
   "postId": "7722106864103591189",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722106864103591189",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 120.03,
+  "ageHours": 144.18,
   "firstScene": "s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
   "hasTimeline": true,
   "duration": 57.51,
@@ -37,8 +37,8 @@
       "start": 7.28,
       "end": 9.98,
       "atStart": 0.1272,
-      "atEnd": 0.09019999999999999,
-      "drop": 0.03700000000000002,
+      "atEnd": 0.0804,
+      "drop": 0.04680000000000001,
       "sceneId": "s03",
       "sceneDesc": "Personagem passando spray de manhã com relógio meio-dia e medidor de odor"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 9.98,
       "end": 12.64,
-      "atStart": 0.09019999999999999,
-      "atEnd": 0.0718,
-      "drop": 0.018399999999999986,
+      "atStart": 0.0804,
+      "atEnd": 0.0712,
+      "drop": 0.0092,
       "sceneId": "s04",
       "sceneDesc": "Personagem repetindo o erro diário com camiseta manchada e spray"
     }
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 4.12,
       "atStart": 1.0,
-      "atEnd": 0.224,
-      "drop": 0.776
+      "atEnd": 0.214,
+      "drop": 0.786
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 4.12,
       "end": 7.28,
-      "atStart": 0.224,
+      "atStart": 0.214,
       "atEnd": 0.1272,
-      "drop": 0.0968
+      "drop": 0.08679999999999999
     },
     {
       "id": "s03",
@@ -131,8 +131,8 @@
       "start": 7.28,
       "end": 9.98,
       "atStart": 0.1272,
-      "atEnd": 0.09019999999999999,
-      "drop": 0.03700000000000002
+      "atEnd": 0.0804,
+      "drop": 0.04680000000000001
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 9.98,
       "end": 12.64,
-      "atStart": 0.09019999999999999,
-      "atEnd": 0.0718,
-      "drop": 0.018399999999999986
+      "atStart": 0.0804,
+      "atEnd": 0.0712,
+      "drop": 0.0092
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "myth",
       "start": 12.64,
       "end": 15.0,
-      "atStart": 0.0718,
-      "atEnd": 0.06,
-      "drop": 0.011800000000000005
+      "atStart": 0.0712,
+      "atEnd": 0.057499999999999996,
+      "drop": 0.013700000000000004
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 15.0,
       "end": 17.02,
-      "atStart": 0.06,
-      "atEnd": 0.05326666666666667,
-      "drop": 0.006733333333333327
+      "atStart": 0.057499999999999996,
+      "atEnd": 0.052450000000000004,
+      "drop": 0.005049999999999992
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 17.02,
       "end": 19.8,
-      "atStart": 0.05326666666666667,
+      "atStart": 0.052450000000000004,
       "atEnd": 0.041,
-      "drop": 0.012266666666666669
+      "drop": 0.011450000000000002
     },
     {
       "id": "s08",

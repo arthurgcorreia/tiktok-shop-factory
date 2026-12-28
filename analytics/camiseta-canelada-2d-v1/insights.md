@@ -5,7 +5,7 @@
 - Post: `7721312199565643029`
 - Legenda que foi ao ar: Por que a mesma pessoa parece ter outro corpo só trocando a camiseta? 👀 #tiktokshopbrasil #modamasculina #estilomasculino #camiseta #estilo
 - Publicado em: 2026-12-20T06:14:00-03:00
-- Views: 787 · tempo médio: 6,3 s · viram até o fim: 1,0%
+- Views: 806 · tempo médio: 6,3 s · viram até o fim: 1,0%
 - No segundo 1 ainda estão 72% (saíram 28%). No segundo 2: 56%. No segundo 3: 46%.
 - Snapshot: `7d`
 - Primeira cena: s01: gancho de curiosidade em tela dividida: CAMISA LARGA vs CANELADA com personagem de corpo inteiro já no primeiro frame

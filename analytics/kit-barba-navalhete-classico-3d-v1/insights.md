@@ -5,9 +5,9 @@
 - Post: `7723255784498269461`
 - Legenda que foi ao ar: A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro
 - Publicado em: 2026-12-25T11:57:00-03:00
-- Views: 3865 · tempo médio: 4,9 s · viram até o fim: 0,3%
+- Views: 3867 · tempo médio: 4,9 s · viram até o fim: 0,3%
 - No segundo 1 ainda estão 60% (saíram 40%). No segundo 2: 36%. No segundo 3: 28%.
-- Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
+- Snapshot: `48h`
 - Primeira cena: s01: Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço
 
 ### Momentos-chave

@@ -5,9 +5,9 @@
 - Post: `7723271839404805396`
 - Legenda que foi ao ar: Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 #tiktokshopbrasil #sorriso #higienebucal #dentes #dentesbrancos
 - Publicado em: 2026-12-25T12:59:00-03:00
-- Views: 270 · tempo médio: 1,7 s · viram até o fim: 0,0%
+- Views: 271 · tempo médio: 1,7 s · viram até o fim: 0,0%
 - No segundo 1 ainda estão 41% (saíram 59%). No segundo 2: 20%. No segundo 3: 13%.
-- Snapshot: `48h` (lido antes de completar 48 h; o de 7 dias fica para o job)
+- Snapshot: `48h`
 - Primeira cena: s01: Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.
 
 ### Momentos-chave

@@ -1,6 +1,6 @@
 # Aprendizados de retenção
 
-Atualizado em 2026-12-27T12:40:00+00:00. Este arquivo é obrigatório em todo vídeo novo: research, roteiro e cenas leem isto antes de produzir. Um clone novo do `main` já traz o baseline.
+Atualizado em 2026-12-28T12:49:00+00:00. Este arquivo é obrigatório em todo vídeo novo: research, roteiro e cenas leem isto antes de produzir. Um clone novo do `main` já traz o baseline.
 
 ## O que a retenção mostrou
 
@@ -21,7 +21,7 @@ Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do g
 ## Momentos fracos que se repetem
 
 - **gancho (0–2 s)** — em 41 vídeo(s), queda média 40% no trecho. O roteiro novo tem que dizer, nas notas, como este vídeo corrige isso (basta uma destas palavras: gancho, primeiro frame, primeiro segundo).
-- **entrada do personagem** — em 7 vídeo(s), queda média 11,6% no trecho. O roteiro novo tem que dizer, nas notas, como este vídeo corrige isso (basta uma destas palavras: personagem, boneco).
+- **entrada do personagem** — em 7 vídeo(s), queda média 11,4% no trecho. O roteiro novo tem que dizer, nas notas, como este vídeo corrige isso (basta uma destas palavras: personagem, boneco).
 
 ## Ainda sem post ou sem curva
 

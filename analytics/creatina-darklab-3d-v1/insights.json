@@ -1,9 +1,9 @@
 {
   "slug": "creatina-darklab-3d-v1",
   "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",
-  "views": 510,
-  "avgWatch": 5.22,
-  "fullWatch": 0.006999999999999999,
+  "views": 619,
+  "avgWatch": 5.44,
+  "fullWatch": 0.006,
   "publishedAt": "2026-12-24T07:00:00-03:00",
   "postId": "7722694831478443284",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722694831478443284",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 74.67,
+  "ageHours": 98.82,
   "firstScene": "s01: Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
   "hasTimeline": true,
   "duration": 55.35,
-  "at1": 0.69,
-  "at2": 0.46,
-  "at3": 0.36,
-  "dropAt1": 0.31000000000000005,
+  "at1": 0.7,
+  "at2": 0.47,
+  "at3": 0.37,
+  "dropAt1": 0.30000000000000004,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.46,
-      "drop": 0.54,
+      "atEnd": 0.47,
+      "drop": 0.53,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 5.08,
       "end": 7.4,
-      "atStart": 0.23759999999999998,
-      "atEnd": 0.16399999999999998,
-      "drop": 0.0736,
+      "atStart": 0.2484,
+      "atEnd": 0.174,
+      "drop": 0.07440000000000002,
       "sceneId": "s02",
       "sceneDesc": "Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho"
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.31000000000000005,
-      "perSecond": 0.31000000000000005,
+      "drop": 0.30000000000000004,
+      "perSecond": 0.30000000000000004,
       "fromPct": 1.0,
-      "toPct": 0.69,
+      "toPct": 0.7,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.22999999999999993,
-      "perSecond": 0.22999999999999993,
-      "fromPct": 0.69,
-      "toPct": 0.46,
+      "drop": 0.22999999999999998,
+      "perSecond": 0.22999999999999998,
+      "fromPct": 0.7,
+      "toPct": 0.47,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.10000000000000003,
-      "perSecond": 0.10000000000000003,
-      "fromPct": 0.46,
-      "toPct": 0.36,
+      "drop": 0.09999999999999998,
+      "perSecond": 0.09999999999999998,
+      "fromPct": 0.47,
+      "toPct": 0.37,
       "sceneId": "s01",
       "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 5.08,
       "atStart": 1.0,
-      "atEnd": 0.23759999999999998,
-      "drop": 0.7624
+      "atEnd": 0.2484,
+      "drop": 0.7516
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "character",
       "start": 5.08,
       "end": 7.4,
-      "atStart": 0.23759999999999998,
-      "atEnd": 0.16399999999999998,
-      "drop": 0.0736
+      "atStart": 0.2484,
+      "atEnd": 0.174,
+      "drop": 0.07440000000000002
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "character",
       "start": 7.4,
       "end": 12.26,
-      "atStart": 0.16399999999999998,
+      "atStart": 0.174,
       "atEnd": 0.0874,
-      "drop": 0.07659999999999997
+      "drop": 0.08659999999999998
     },
     {
       "id": "s04",
@@ -151,8 +151,8 @@
       "start": 14.4,
       "end": 17.46,
       "atStart": 0.07300000000000001,
-      "atEnd": 0.057699999999999994,
-      "drop": 0.015300000000000015
+      "atEnd": 0.05846666666666666,
+      "drop": 0.01453333333333335
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 17.46,
       "end": 19.88,
-      "atStart": 0.057699999999999994,
-      "atEnd": 0.041200000000000014,
-      "drop": 0.01649999999999998
+      "atStart": 0.05846666666666666,
+      "atEnd": 0.05040000000000001,
+      "drop": 0.008066666666666653
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 19.88,
       "end": 23.06,
-      "atStart": 0.041200000000000014,
-      "atEnd": 0.03388,
-      "drop": 0.007320000000000014
+      "atStart": 0.05040000000000001,
+      "atEnd": 0.03848571428571429,
+      "drop": 0.011914285714285718
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "mechanism",
       "start": 23.06,
       "end": 25.46,
-      "atStart": 0.03388,
-      "atEnd": 0.029488888888888884,
-      "drop": 0.0043911111111111165
+      "atStart": 0.03848571428571429,
+      "atEnd": 0.035057142857142856,
+      "drop": 0.0034285714285714336
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "satisfying",
       "start": 25.46,
       "end": 29.16,
-      "atStart": 0.029488888888888884,
-      "atEnd": 0.025377777777777777,
-      "drop": 0.004111111111111107
+      "atStart": 0.035057142857142856,
+      "atEnd": 0.029679999999999998,
+      "drop": 0.005377142857142858
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "myth",
       "start": 29.16,
       "end": 30.2,
-      "atStart": 0.025377777777777777,
-      "atEnd": 0.02422222222222222,
-      "drop": 0.0011555555555555555
+      "atStart": 0.029679999999999998,
+      "atEnd": 0.0276,
+      "drop": 0.0020799999999999985
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "myth",
       "start": 30.2,
       "end": 34.24,
-      "atStart": 0.02422222222222222,
+      "atStart": 0.0276,
       "atEnd": 0.019759999999999996,
-      "drop": 0.004462222222222225
+      "drop": 0.007840000000000003
     },
     {
       "id": "s12",

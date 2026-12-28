@@ -5,7 +5,7 @@
 - Post: `7722106864103591189`
 - Legenda que foi ao ar: Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele 👀 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino
 - Publicado em: 2026-12-22T09:38:00-03:00
-- Views: 286 · tempo médio: 5,3 s · viram até o fim: 1,5%
+- Views: 294 · tempo médio: 5,3 s · viram até o fim: 1,4%
 - No segundo 1 ainda estão 60% (saíram 40%). No segundo 2: 36%. No segundo 3: 26%.
 - Snapshot: `48h`
 - Primeira cena: s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
@@ -13,9 +13,9 @@
 ### Momentos-chave
 
 - **gancho (0–2 s)** (0 s–2 s): 100% → 36%, queda 64% — `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
-- **entrada do personagem** (7,3 s–10 s): 12,7% → 9%, queda 3,7% — `s03` Personagem passando spray de manhã com relógio meio-dia e medidor de odor
+- **entrada do personagem** (7,3 s–10 s): 12,7% → 8%, queda 4,7% — `s03` Personagem passando spray de manhã com relógio meio-dia e medidor de odor
 - **revelação do produto** (44,4 s–47,4 s): 1,2% → 1%, queda 0,2% — `s20` Produto real recortado (par completo) + régua vertical 60 G
-- **CTA / final** (10 s–12,6 s): 9% → 7,2%, queda 1,8% — `s04` Personagem repetindo o erro diário com camiseta manchada e spray
+- **CTA / final** (10 s–12,6 s): 8% → 7,1%, queda 0,9% — `s04` Personagem repetindo o erro diário com camiseta manchada e spray
 
 ### Maiores quedas
 
@@ -27,13 +27,13 @@
 
 | Cena | Intervalo | Queda |
 |---|---|---|
-| `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor | 0 s–4,1 s | 77,6% |
-| `s02` Split comparativo informativo: não é falta de banho — spray comum vs pedra mineral | 4,1 s–7,3 s | 9,7% |
-| `s03` Personagem passando spray de manhã com relógio meio-dia e medidor de odor | 7,3 s–10 s | 3,7% |
-| `s04` Personagem repetindo o erro diário com camiseta manchada e spray | 10 s–12,6 s | 1,8% |
-| `s05` Mito derrubado: corte full-bleed da pele mostrando suor limpo saindo das glândulas | 12,6 s–15 s | 1,2% |
-| `s06` Corte full-bleed da pele: 99% água + sais, suor praticamente inodoro | 15 s–17 s | 0,7% |
-| `s07` Corte full-bleed da pele: bactérias quebrando o suor e gerando gases de odor | 17 s–19,8 s | 1,2% |
+| `s01` Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor | 0 s–4,1 s | 78,6% |
+| `s02` Split comparativo informativo: não é falta de banho — spray comum vs pedra mineral | 4,1 s–7,3 s | 8,7% |
+| `s03` Personagem passando spray de manhã com relógio meio-dia e medidor de odor | 7,3 s–10 s | 4,7% |
+| `s04` Personagem repetindo o erro diário com camiseta manchada e spray | 10 s–12,6 s | 0,9% |
+| `s05` Mito derrubado: corte full-bleed da pele mostrando suor limpo saindo das glândulas | 12,6 s–15 s | 1,4% |
+| `s06` Corte full-bleed da pele: 99% água + sais, suor praticamente inodoro | 15 s–17 s | 0,5% |
+| `s07` Corte full-bleed da pele: bactérias quebrando o suor e gerando gases de odor | 17 s–19,8 s | 1,1% |
 | `s08` Jeito errado: spray perfumado jogado por cima das bactérias vivas | 19,8 s–21,5 s | 0,3% |
 | `s09` Jeito errado: mistura de perfume, suor e resíduo amarelo que mancha a camiseta | 21,5 s–23,6 s | 0,3% |
 | `s10` Personagem apresentando a pedra de cristal mineral com props minerais | 23,6 s–26,3 s | 0,4% |

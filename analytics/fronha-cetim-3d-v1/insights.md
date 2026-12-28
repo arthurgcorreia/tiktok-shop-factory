@@ -5,8 +5,8 @@
 - Post: `7722138426581126420`
 - Legenda que foi ao ar: Acordou com cabelo arrepiado e rosto marcado? Olha o motivo ✨ #tiktokshopbrasil #antifrizz #cabelo #skincare #achadinhos
 - Publicado em: 2026-12-22T11:41:00-03:00
-- Views: 206 · tempo médio: 4 s · viram até o fim: 0,8%
-- No segundo 1 ainda estão 61% (saíram 39%). No segundo 2: 41%. No segundo 3: 25%.
+- Views: 227 · tempo médio: 4 s · viram até o fim: 0,7%
+- No segundo 1 ainda estão 63% (saíram 37%). No segundo 2: 41%. No segundo 3: 25%.
 - Snapshot: `48h`
 - Primeira cena: s01: close 3D com lupa na trama brilhante de cetim + título 'acordou arrepiado' (sem 'como funciona')
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
@@ -20,6 +20,6 @@
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−39%): 100% → 61%.
-- **1 s → 2 s** (−20%): 61% → 41%.
+- **0 s → 1 s** (−37%): 100% → 63%.
+- **1 s → 2 s** (−22%): 63% → 41%.
 - **2 s → 3 s** (−16%): 41% → 25%.

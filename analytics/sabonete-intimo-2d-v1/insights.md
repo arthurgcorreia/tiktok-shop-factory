@@ -5,9 +5,9 @@
 - Post: `7721312003276508436`
 - Legenda que foi ao ar: A Isa foi pagar um gló gló gló e precisou abrir as duas janelas 👀 #tiktokshopbrasil #autocuidado #homem #higiene #casal
 - Publicado em: 2026-12-20T12:00:00-03:00
-- Views: 5425 · tempo médio: 6,2 s · viram até o fim: 1,0%
+- Views: 5434 · tempo médio: 6,2 s · viram até o fim: 1,0%
 - No segundo 1 ainda estão 64% (saíram 36%). No segundo 2: 44%. No segundo 3: 33%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: Abre no sofá da sala com o casal adulto Isa e Lucas e o gancho fiel à referência ZSGg5YsVN ('A Isa foi pagar um gló, gló, gló pro namorado... e só de sentir o fedor saindo da calça dele, quase desmaiou!').
 - Sem `timeline.json` neste slug: os momentos abaixo usam o relógio (0–2 s, 3–6 s, CTA no fim) e a nota do deliverable, quando existe.
 
