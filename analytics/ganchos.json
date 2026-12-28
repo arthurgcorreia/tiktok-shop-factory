@@ -562,6 +562,18 @@
         "SEM CABO. SEM FIO.",
         "ENCAIXOU. CARREGOU."
       ]
+    },
+    {
+      "slug": "depilador-4em1-3d-v1",
+      "format": "3d-explainer",
+      "spokenHook": "Na cera, você paga pra sofrer, AAAI! E ainda espera pelo crescer pra poder tirar.",
+      "captionHook": "Cera dói, pinça demora e gilete irrita?",
+      "usedHookPhrases": [
+        "Na cera, você paga pra sofrer",
+        "Cera dói, pinça demora e gilete irrita?"
+      ],
+      "source": "deliveries/depilador-4em1-3d-v1/deliverable.json",
+      "notes": "3D clay explicador (28/12/2026), referência @dicasdaloli (7719396194862124309, 1,3 mi views). Duas vozes: Raquel (narradora) + Amandoca (AAAI! da boneca). Produto real em foto original a partir de ~25,5 s."
     }
   ]
 }

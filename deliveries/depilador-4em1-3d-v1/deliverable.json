@@ -1,0 +1,458 @@
+{
+ "slug": "depilador-4em1-3d-v1",
+ "createdAt": "2026-12-28",
+ "format": "3d-explainer",
+ "productName": "Depilador Elétrico Feminino 4 em 1 Recarregável USB",
+ "caption": "Cera dói, pinça demora e gilete irrita? Olha esse 4 em 1 ✨ #tiktokshopbrasil #depilacao #autocuidado #beleza #dicasdebeleza",
+ "cartCta": "DEPILADOR ELÉTRICO AQUI",
+ "spokenCta": "Toca em depilador elétrico aqui embaixo pra conferir.",
+ "commentQuestion": "Time cera ou time gilete?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.675,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Raquel - For Conversational",
+  "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.03, loudnorm -16",
+  "cast": [
+   {
+    "speaker": "boneca_cera",
+    "role": "feminina_vibrante",
+    "voiceName": "Amandoca",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "followsReferenceConstruction": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "3D Blender Cycles estilizado replicando fielmente @dicasdaloli",
+  "hookHowItWorks2s": "s01 abre direto na puxada de cera na boneca 3D + 'AAAI!'",
+  "crossSectionMechanism": "s03/s04/s07 mostram efeito na pele e folículos sem inventar peças internas do produto",
+  "satisfyingResult": "s07 cabeça de tela limpa perna peluda deixando pele lisa em tempo real",
+  "mythBusting": "s05 derruba o gasto recorrente de lâminas descartáveis toda semana",
+  "wrongWayCompared": "s03/s04 comparam passar gilete pra cima vs pra baixo",
+  "realProductCutoutLate": "s06-s12 usam exclusivamente foto original real recortada do Depilador 4 em 1",
+  "socialProof": "socialProofUnavailable=true (sem número inventado)",
+  "commentQuestion": "s12 fecha com 'Você é do time da cera ou da gilete?'",
+  "visualChangeEvery3s": "12 shots em ~58-62s com mudança de estúdio e ação contínua",
+  "noAiImageVideo": "100% Blender 3D + fotos originais reais da Amazon BR",
+  "sfxLayerStandard": "SFX v3 denso planejado por evento visual + trilha lofi-bed-v1",
+  "cartCtaFormat": "DEPILADOR 4 EM 1 AQUI (21 chars, sem 'laranja')",
+  "maxFiveHashtags": "5 hashtags verificadas >= 169k posts cada, 1 #tiktokshopbrasil",
+  "coverDeliverable": "Capa dedicada 1080x1920 com foto original real no pedestal 3D",
+  "relatableCharacter": "Boneca 3D estilizada sofrendo com a cera na abertura (boneca clay própria da cena, sem boneco pronto)",
+  "followsReferenceConstruction": "Replica fielmente estrutura, paleta, cortes, carimbos, ritmo e vozes de #04 @dicasdaloli"
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Na cera, você paga pra sofrer, AAAI! E ainda espera pelo crescer pra poder tirar. Na pinça, buço e sobrancelha levam uma eternidade. Na gilete, se você passa pra cima, irrita a pele e enche de bolinha vermelha. Se passa pra baixo, no outro dia a perna já tá áspera e cheia de pontinho preto. Fora comprar gilete nova toda semana. Então joga isso fora e olha essa maquininha aqui, 4 em 1. Feita pra quem não se dá bem com cera nem com lâmina. É só trocar a cabeça. A grande de tela é pra perna, axila e virilha. Corta a rente sem a lâmina raspar a pele. A redondinha é pro rosto e pro buço. A fininha, com pente, acerta a sobrancelha. E ainda tem uma pro nariz. Que ninguém precisa saber. Não dói, não precisa esperar crescer. E é só carregar no cabo, igual o celular. E o preço parece erro no anúncio. Toca em depilador elétrico aqui embaixo e confere. E comenta, você é do time da cera ou da gilete?",
+ "research": {
+  "whyProduct": "Vídeo de referência 3D viral do @dicasdaloli com 1,3 milhão de views reais (15/12/2026), dor universal feminina/autocuidado, demonstração visual muito satisfatória em 3D e produto inédito nas entregas da fábrica.",
+  "priceRange": "R$ 28,98 a R$ 34,98 na Amazon Brasil (verificado em 27/12/2026)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": null,
+ "referenceReplication": {
+  "hook": "Boneca 3D estilizada sentada com perna peluda levando puxada de tira de cera + 'AAAI!' + carimbo 'SOFRIMENTO X'.",
+  "visualStyle": "3D estilizado clay/matte no Blender Cycles com fundos pastéis limpos e iluminação suave de estúdio.",
+  "characters": "Boneca 3D estilizada fofa (estilo clay fosco) no gancho + closes anatômicos 3D de pele e folículos (sem boneco procedural antigo e sem boneco pronto de banco).",
+  "sets": "Estúdios pastéis minimalistas (rosa, lilás, menta, coral), piso de ladrilho sutil e pedestais cilíndricos 3D limpos.",
+  "palette": "Rosa pastel (#F9D7E3), lilás (#E3D4F8), menta (#B8F0E0 / #14B88A), coral (#F2739C) e branco/rose gold do produto real.",
+  "framing": "Vertical 9:16 com sujeito grande centralizado, espaço superior para pílulas/carimbos e terço inferior reservado para legendas curtas.",
+  "camera": "Zoom rápido na puxada da cera, travellings lentos sobre a pele na pinça/gilete e órbita suave + push-in nos pedestais das 4 cabeças.",
+  "cuts": "Cortes secos a cada 2,5–4s travados nas viradas de frase.",
+  "transitions": "Carimbos inclinados com pop e leve impacto de câmera; cortes diretos entre cores de estúdio.",
+  "captions": "1–2 palavras por vez em pílula arredondada limpa com destaque na palavra falada.",
+  "narrative": "Dor (cera -> pinça -> gilete pra cima -> gilete pra baixo -> gasto semanal) -> revelação da solução 4 em 1 -> 4 cabeças uma a uma -> praticidade USB -> curiosidade de preço + CTA + enquete.",
+  "voices": "2 vozes femininas pt-BR em eleven_v4: Raquel (narradora principal) + Amandoca (reação curta da cera).",
+  "sound": "SFX denso em cada puxada, pinçada, raspada, bolinha, lixo, troca de cabeça e carga USB + trilha suave lofi-bed-v1."
+ },
+ "narrationPlan": {
+  "voiceCount": 2,
+  "cast": [
+   {
+    "speaker": "narradora",
+    "role": "jovem_feminina",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "voiceName": "Raquel - For Conversational",
+    "why": "A referência @dicasdaloli (1,3 mi views) usa narração feminina brasileira natural, próxima e expressiva; Raquel entrega o mesmo ritmo conversacional de alta retenção."
+   },
+   {
+    "speaker": "boneca_cera",
+    "role": "feminina_vibrante",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "voiceName": "Amandoca",
+    "why": "Entrada curta e cômica ('AAAI!') no momento exato da puxada da tira de cera no gancho, reforçando a identificação e o humor visual da referência."
+   }
+  ],
+  "lines": [
+   {
+    "sceneId": "s01",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[conversational] Na cera, você paga pra sofrer",
+    "emotion": "empathetic_wry",
+    "intonation": "Ritmo ágil e natural, leve ênfase irônica em 'sofrer'.",
+    "pauses": "80ms após a fala",
+    "emphasis": "cera, sofrer"
+   },
+   {
+    "sceneId": "s01",
+    "speaker": "boneca_cera",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "[surprised] AAAI!",
+    "emotion": "comic_pain",
+    "intonation": "Grito curto e engraçado no exato instante da puxada da cera.",
+    "pauses": "110ms após a fala",
+    "emphasis": "AAAI"
+   },
+   {
+    "sceneId": "s01",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[conversational] e ainda espera o pelo crescer.",
+    "emotion": "frustrated_relatable",
+    "intonation": "Cadência rápida, descendo no final da frase.",
+    "pauses": "150ms após a fala",
+    "emphasis": "espera, crescer"
+   },
+   {
+    "sceneId": "s02",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[sighs] Na pinça, buço e sobrancelha levam uma ETERNIDADE.",
+    "emotion": "exasperated",
+    "intonation": "Alongamento leve e expressivo em 'ETERNIDADE'.",
+    "pauses": "150ms após a fala",
+    "emphasis": "pinça, ETERNIDADE"
+   },
+   {
+    "sceneId": "s03",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[curious] Na gilete, passou pra cima, irrita e enche de bolinha vermelha.",
+    "emotion": "informative_relatable",
+    "intonation": "Tom explicativo ágil, marcando causa e efeito.",
+    "pauses": "140ms após a fala",
+    "emphasis": "pra cima, bolinha vermelha"
+   },
+   {
+    "sceneId": "s04",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[conversational] Passou pra baixo, no outro dia tá áspera e cheia de pontinho preto.",
+    "emotion": "matter_of_fact",
+    "intonation": "Contraste direto com a frase anterior; ênfase em 'áspera' e 'pontinho preto'.",
+    "pauses": "150ms após a fala",
+    "emphasis": "pra baixo, áspera, pontinho preto"
+   },
+   {
+    "sceneId": "s05",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[conversational] Fora comprar lâmina nova toda semana. [short pause] Joga isso fora",
+    "emotion": "decisive",
+    "intonation": "Pausa curta antes do corte para a lixeira, entregando 'Joga isso fora' com energia.",
+    "pauses": "110ms após a fala",
+    "emphasis": "toda semana, Joga isso fora"
+   },
+   {
+    "sceneId": "s06",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[excited] e conhece esse depilador elétrico quatro em um, feito pra quem não se dá bem com cera nem lâmina.",
+    "emotion": "enthusiastic_discovery",
+    "intonation": "Abertura brilhante na revelação do produto, ritmo firme e acolhedor.",
+    "pauses": "150ms após a fala",
+    "emphasis": "depilador elétrico, quatro em um"
+   },
+   {
+    "sceneId": "s07",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[conversational] Só trocar a cabeça: a grande, de tela, limpa perna, axila e virilha rente, sem raspar a pele.",
+    "emotion": "clear_demo",
+    "intonation": "Clara e satisfatória, acompanhando o deslize suave na perna 3D.",
+    "pauses": "140ms após a fala",
+    "emphasis": "grande, rente, sem raspar"
+   },
+   {
+    "sceneId": "s08",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[conversational] A redondinha cuida do rosto e do buço.",
+    "emotion": "gentle_confident",
+    "intonation": "Leve e suave, combinando com o pedestal rosa pastel.",
+    "pauses": "130ms após a fala",
+    "emphasis": "redondinha, rosto, buço"
+   },
+   {
+    "sceneId": "s09",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[conversational] A fininha, com pente, acerta a sobrancelha.",
+    "emotion": "precise",
+    "intonation": "Ritmo limpo e direto.",
+    "pauses": "130ms após a fala",
+    "emphasis": "fininha, sobrancelha"
+   },
+   {
+    "sceneId": "s10",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[chuckles] E tem uma pro nariz, que ninguém precisa saber.",
+    "emotion": "playful_wink",
+    "intonation": "Sorriso na voz, leve cumplicidade no final.",
+    "pauses": "150ms após a fala",
+    "emphasis": "nariz, ninguém precisa"
+   },
+   {
+    "sceneId": "s11",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[excited] Não dói, não espera crescer e carrega no cabo USB, igual celular.",
+    "emotion": "practical_relief",
+    "intonation": "Lista rápida e ritmada dos benefícios reais, com entonação crescente.",
+    "pauses": "150ms após a fala",
+    "emphasis": "Não dói, cabo USB, igual celular"
+   },
+   {
+    "sceneId": "s12",
+    "speaker": "narradora",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "[surprised] E o preço parece erro no anúncio. [short pause] Toca em depilador elétrico aqui embaixo pra conferir. E comenta: time cera ou time gilete?",
+    "emotion": "curious_cta",
+    "intonation": "Surpresa genuína no preço, convite natural no CTA e pergunta final direta para comentários.",
+    "pauses": "0ms após a fala",
+    "emphasis": "preço, erro no anúncio, cera, gilete"
+   }
+  ],
+  "copyNotes": "Copy natural em pt-BR fiel à estrutura vencedora da referência #04 (@dicasdaloli, 1,3M views): gancho direto na dor da cera com reação sonora, escalada rápida por pinça e gilete (pra cima = bolinha vermelha, pra baixo = pontinho preto), descarte das lâminas, revelação do depilador 4 em 1 real, demonstração objetiva das 4 cabeças, benefícios reais (USB, sem dor) sem prova social inventada, fechamento com curiosidade de preço e pergunta polarizadora nos comentários."
+ },
+ "referenceBlueprint": {
+  "status": "ready",
+  "createdAt": "2026-12-27",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7719396194862124309",
+  "creator": "@dicasdaloli",
+  "views": 1300000,
+  "formatObserved": "3d",
+  "durationS": 63.4,
+  "hook": "Close 3D de uma perna peluda de personagem estilizado clay sentada recebendo puxada de tira de cera rosa que deixa faixa lisa, reação cômica 'AAAI!' e carimbo inclinado 'SOFRIMENTO X' nos primeiros 2 segundos.",
+  "visualStyle": "3D estilizado clay/matte limpo (Cycles), fundos em blocos pastéis vibrantes que mudam por seção (rosa claro, lilás, verde menta, ciano, magenta), iluminação suave de estúdio sem sombras duras, piso de ladrilhos sutis e pedestais cilíndricos 3D limpos.",
+  "characters": "Boneca 3D estilizada fofa (estilo clay fosco) sentada na abertura com perna com pelos grossos 3D, mais closes anatômicos 3D estilizados de pele/perna/rosto com fios densos, bolinhas vermelhas de irritação e pontinhos pretos de pelo nascendo.",
+  "sets": "Estúdio 3D minimalista pastel com piso de ladrilhos sutis, fundo ciclorama colorido por seção (rosa, lilás, menta, magenta), lixeira 3D com tampa basculante e pedestais circulares brancos com tampo colorido para revelar o produto real.",
+  "palette": {
+   "cera": [
+    "#F9D7E3",
+    "#E899B8",
+    "#D93848"
+   ],
+   "pinca": [
+    "#E3D4F8",
+    "#9D7AD8",
+    "#D93848"
+   ],
+   "gilete": [
+    "#F7D7DF",
+    "#DFC9F5",
+    "#B8F0E0"
+   ],
+   "heroProduto": [
+    "#F2739C",
+    "#FFFFFF",
+    "#E6B8A2"
+   ],
+   "cabecas": [
+    "#14B88A",
+    "#F6A6B8",
+    "#A57CE8",
+    "#2CC8A0"
+   ]
+  },
+  "framing": "Enquadramento vertical 9:16 centralizado com sujeito grande ocupando o centro (30%-75% da altura), área superior livre para selos/carimbos de contexto e terço médio-inferior limpo para pílulas curtas de legenda.",
+  "camera": "Plano médio/close frontal na perna da boneca na cera com zoom rápido na puxada; macro inclinado na pele na pinça e na gilete; push-in suave e leve paralaxe orbital em pedestal 3D na revelação do produto real e em cada uma das 4 cabeças.",
+  "cuts": "Cortes secos rítmicos a cada 2,5–5s sincronizados à troca de assunto na narração, mantendo mudança de cor de fundo a cada bloco para renovar a atenção.",
+  "transitions": "Cortes diretos secos sem fades lentos, apoiados por entrada pop + micro-shake nos carimbos inclinados ('SOFRIMENTO X', 'ETERNIDADE X', 'IRRITA X', 'TODA SEMANA X').",
+  "captions": "Legendas curtas (1–2 palavras por vez) centralizadas em pílula arredondada com destaque na palavra ativa, sem sobrepor o rosto ou o ponto focal do produto.",
+  "narrative": "Comparação rápida das 3 dores universais de depilação (cera dói e precisa esperar crescer -> pinça demora uma eternidade -> gilete pra cima irrita/bolinhas, pra baixo fica áspera/pontinhos e gasta toda semana -> joga fora) -> revelação do Depilador 4 em 1 em pedestal -> demonstração satisfatória das 4 cabeças -> benefícios práticos (sem dor, USB) -> curiosidade no preço -> CTA para o produto + pergunta polarizadora (time cera ou time gilete).",
+  "voices": {
+   "count": 2,
+   "notes": "Narração principal feminina brasileira natural, próxima e expressiva (Raquel, GDzHdQOi6jjf8zaXhCYD) + reação curta cômica de dor ('AAAI!') na puxada da cera (Amandoca, r2fkFV8WAqXq2AqBpgJT), replicando o ritmo ágil e conversacional da referência @dicasdaloli."
+  },
+  "sound": "SFX denso em cada evento visual: rasgo de tira de cera, pinçadas, raspada de gilete, pops de bolinhas vermelhas, onda de pontinhos, queda de giletes na lixeira, whoosh do pedestal, zumbido suave do depilador elétrico limpando a pele, troca das 4 cabeças e som de recarga USB + trilha leve de fundo (~ -23 dB sob a voz).",
+  "scenes": [
+   {
+    "id": "r01",
+    "t0": 0,
+    "t1": 5.4,
+    "visual": "Perna 3D peluda de boneca clay sentada sobre fundo rosa pastel; tira de cera rosa puxa deixando faixa lisa de pele, balão 'AAAI!' e carimbo 'SOFRIMENTO X'.",
+    "speech": "Na cera, você paga pra sofrer — AAAI! — e ainda espera o pelo crescer.",
+    "camera": "Close frontal na perna com micro zoom-in na puxada.",
+    "transitionOut": "Corte seco para fundo lilás."
+   },
+   {
+    "id": "r02",
+    "t0": 5.4,
+    "t1": 9.4,
+    "visual": "Close macro 3D em superfície curva de pele peluda sobre pedestal lilás; pinça metálica 3D puxa fio por fio lentamente + carimbo 'ETERNIDADE X'.",
+    "speech": "Na pinça, buço e sobrancelha levam uma ETERNIDADE.",
+    "camera": "Macro inclinado com leve avanço.",
+    "transitionOut": "Corte seco para fundo rosa claro."
+   },
+   {
+    "id": "r03",
+    "t0": 9.4,
+    "t1": 15.4,
+    "visual": "Perna 3D horizontal peluda; gilete 3D rosa/roxa passa contra o pelo ('PRA CIMA') e bolinhas vermelhas 3D pipocam na pele + carimbo 'IRRITA X'.",
+    "speech": "Na gilete, passou pra cima, irrita e enche de bolinha vermelha.",
+    "camera": "Plano lateral macro acompanhando a gilete e aproximando nas bolinhas.",
+    "transitionOut": "Corte seco para fundo lavanda."
+   },
+   {
+    "id": "r04",
+    "t0": 15.4,
+    "t1": 20.4,
+    "visual": "Perna 3D horizontal inicialmente lisa ('PRA BAIXO'); no dia seguinte, dezenas de pontinhos pretos ásperos surgem em onda pela pele.",
+    "speech": "Passou pra baixo, no outro dia tá áspera e cheia de pontinho preto.",
+    "camera": "Macro lateral estável com leve zoom-in nos pontinhos.",
+    "transitionOut": "Corte seco para fundo menta."
+   },
+   {
+    "id": "r05",
+    "t0": 20.4,
+    "t1": 24.5,
+    "visual": "Pilha de giletes descartáveis 3D com carimbo 'TODA SEMANA X' caindo dentro de lixeira 3D cinza com tampa aberta e placa 'TCHAU'.",
+    "speech": "Fora comprar lâmina nova toda semana. Joga isso fora",
+    "camera": "Plano médio centralizado acompanhando queda na lixeira.",
+    "transitionOut": "Corte seco para estúdio rosa/coral."
+   },
+   {
+    "id": "r06",
+    "t0": 24.5,
+    "t1": 31.3,
+    "visual": "Revelação HERO do Depilador Elétrico 4 em 1 Rose Gold (foto original real recortada com nitidez) e suas 4 cabeças sobre pedestal circular 3D branco/rosa em estúdio rosa vibrante.",
+    "speech": "e conhece esse depilador elétrico quatro em um, feito pra quem não se dá bem com cera nem lâmina.",
+    "camera": "Push-in suave centralizado no pedestal.",
+    "transitionOut": "Corte seco para estúdio verde menta."
+   },
+   {
+    "id": "r07",
+    "t0": 31.3,
+    "t1": 39.1,
+    "visual": "Cabeça grande de tela (foto real recortada) deslizando sobre perna 3D peluda em fundo verde menta, removendo os pelos rente e deixando a pele totalmente lisa sem raspar.",
+    "speech": "Só trocar a cabeça: a grande, de tela, limpa perna, axila e virilha rente, sem raspar a pele.",
+    "camera": "Plano lateral acompanhando o deslize contínuo da cabeça grande.",
+    "transitionOut": "Corte seco para pedestal rosa pastel."
+   },
+   {
+    "id": "r08",
+    "t0": 39.1,
+    "t1": 41.4,
+    "visual": "Cabeça redondinha (foto real recortada) em destaque sobre pedestal circular 3D rosa pastel com selo 'A REDONDINHA' e tags 'rosto' / 'buço'.",
+    "speech": "A redondinha cuida do rosto e do buço.",
+    "camera": "Close centralizado com leve push-in.",
+    "transitionOut": "Corte seco para pedestal lilás."
+   },
+   {
+    "id": "r09",
+    "t0": 41.4,
+    "t1": 43.9,
+    "visual": "Cabeça fininha com pente (foto real recortada) em destaque sobre pedestal circular 3D lilás com selo 'A FININHA' e tag 'com pente'.",
+    "speech": "A fininha, com pente, acerta a sobrancelha.",
+    "camera": "Close centralizado com leve push-in.",
+    "transitionOut": "Corte seco para pedestal verde menta."
+   },
+   {
+    "id": "r10",
+    "t0": 43.9,
+    "t1": 46.8,
+    "visual": "Cabeça aparador de nariz (foto real recortada) em destaque sobre pedestal circular 3D verde menta com partículas suaves e selo 'NARIZ'.",
+    "speech": "E tem uma pro nariz, que ninguém precisa saber.",
+    "camera": "Close centralizado com leve push-in.",
+    "transitionOut": "Corte seco para estúdio rosa/menta."
+   },
+   {
+    "id": "r11",
+    "t0": 46.8,
+    "t1": 52.5,
+    "visual": "Kit completo real do Depilador 4 em 1 no pedestal 3D com checks ('não dói', 'não espera crescer') e ícone 3D de bateria carregando via USB.",
+    "speech": "Não dói, não espera crescer e carrega no cabo USB, igual celular.",
+    "camera": "Plano médio centralizado com leve movimento orbital.",
+    "transitionOut": "Corte seco para estúdio magenta/lavanda."
+   },
+   {
+    "id": "r12",
+    "t0": 52.5,
+    "t1": 63.4,
+    "visual": "Kit real em destaque no pedestal 3D com selo 'R$ ???', seta animada apontando para baixo (botão do produto) e duelo visual 'CERA vs GILETE'.",
+    "speech": "E o preço parece erro no anúncio. Toca em depilador elétrico aqui embaixo pra conferir. E comenta: time cera ou time gilete?",
+    "camera": "Push-in firme final mantendo produto centralizado.",
+    "transitionOut": "Fim."
+   }
+  ]
+ },
+ "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7719396194862124309",
+ "editFormat": "reference",
+ "audio": {
+  "voice": "ElevenLabs Raquel - For Conversational GDzHdQOi6jjf8zaXhCYD, eleven_v4",
+  "finalLufs": -14,
+  "cast": [
+   {
+    "speaker": "boneca_cera",
+    "role": "feminina_vibrante",
+    "voiceName": "Amandoca",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Composição dedicada 1080x1920: foto original real recortada do Depilador 4 em 1 Rose Gold sobre pedestal 3D rosa pastel limpo, espaço superior reservado para título em 2 linhas dentro da zona segura 3:4/9:16, sem poluição visual.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3228369,
+  "#depilacao": 169135,
+  "#autocuidado": 4126715,
+  "#beleza": 3548117,
+  "#dicasdebeleza": 1007655
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

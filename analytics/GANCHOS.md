@@ -66,3 +66,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **facas-laminas-caos-aura-v1** (2026-12-28, edit drop-aura): **Gancho:** visual, Kratos em preto e branco no trono com a tipografia "O QUE" no primeiro frame (sem narração) | **Legenda:** "O pai do churrasco vai entender esse presente na hora. Lâminas do Caos na tábua, e o drop chega junto. #tiktokshop #churrasco #presente #games #achadinhos"
 
 - **carregador-magsafe-inducao-aura-v1** (2026-12-28, edit drop-aura multi-fonte): **Gancho:** visual, Iron Man Mark III (Arc Reactor + capacete fechando no drop) com tipografia cinética "BATERIA EM 1%" -> "NA RUA, SEM TOMADA" -> "SÓ ENCAIXA." | **Legenda:** "Bateria em 1% no meio da rua sem tomada? Esse carregador MagSafe resolve num encaixe. #tiktokshop #magsafe #iphone #tech #achadinhos"
+
+- **depilador-4em1-3d-v1** (2026-12-28, 3D explainer): **Gancho:** "Na cera, você paga pra sofrer, AAAI! E ainda espera pelo crescer pra poder tirar." | **Legenda:** "Cera dói, pinça demora e gilete irrita? Olha esse 4 em 1 ✨ #tiktokshopbrasil #depilacao #autocuidado #beleza #dicasdebeleza"
