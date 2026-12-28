@@ -3,6 +3,8 @@ import glob, json, os, re, shutil, sys
 from collections import Counter
 
 from tsf import config as C
+from tsf.audio_link import audio_fields_from
+from tsf.edit_format import edit_format_of
 from tsf.reference import extract_tiktok_reference
 from tsf.util import Project, StageError, StageWaiting, ffmpeg, log, node, read_json, run, write_json
 
@@ -171,6 +173,7 @@ def build_deliverable(P, qa_passed=None, dry=False):
             read_json(P.p("analysis", "analysis.json"), {}).get("link"),
             read_json(P.p("analysis", "metadata.json"), {}),
         ),
+        editFormat=edit_format_of(s, r, old),
         audio=dict(voice="ElevenLabs %s %s, %s" % (vo.get("name"), vo.get("voiceId"), vo.get("model")), finalLufs=C.get("video.final_lufs") or -14),
         render=(dict(backend="hyperframes-local", resolution="1080x1920", fps=30, pieces=ov.get("pieces")) if ov.get("format") == "2d"
                 else dict(backend=C.get("render.backend"), samples=C.get("render.samples"), resolution=C.get("render.resolution"))),
@@ -183,6 +186,11 @@ def build_deliverable(P, qa_passed=None, dry=False):
     hc = s.get("hashtagCounts") if s.get("hashtagCounts") is not None else old.get("hashtagCounts")
     if hc is not None:
         d["hashtagCounts"] = hc
+    audio_url, audio_label = audio_fields_from(s, r, old, d)
+    if audio_url:
+        d["audioUrl"] = audio_url
+        if audio_label:
+            d["audioLabel"] = audio_label
     # searchTerm só entra se já existia (retrocompatibilidade de card antigo). Entrega nova não exige.
     legacy_term = s.get("searchTerm") or r.get("searchTerm") or old.get("searchTerm")
     if legacy_term:
@@ -226,7 +234,7 @@ def qa(P, dry=False):
 # ------------------------------------------------------------------ deliver: pacote do app (só o que o app mostra)
 # Desde 26/12/2026 o Arthur posta com: vídeo, capa, legenda e o link do vídeo de referência.
 # productName/cartCta ficam no card por retrocompatibilidade do app atual e do QA interno.
-APP_FIELDS = ("caption", "referenceUrl")
+APP_FIELDS = ("caption", "referenceUrl", "audioUrl", "audioLabel")
 
 
 def deliver(P, dry=False, to=None):
@@ -240,6 +248,11 @@ def deliver(P, dry=False, to=None):
                 productName=d["productName"], cartCta=d["cartCta"])
     if reference_url:
         card["referenceUrl"] = reference_url
+    audio_url, audio_label = audio_fields_from(d)
+    if audio_url:
+        card["audioUrl"] = audio_url
+        if audio_label:
+            card["audioLabel"] = audio_label
     if d.get("searchTerm"):
         card["searchTerm"] = d["searchTerm"]
     app = P.p("app"); os.makedirs(app, exist_ok=True)
@@ -256,5 +269,6 @@ def deliver(P, dry=False, to=None):
         copied = archive_for_delivery(P.root, P.slug, C.REPO)
         if copied:
             log("timeline para a retenção em deliveries/%s/: %s" % (P.slug, ", ".join(copied)), kind="ok")
-    log("entrega: %s (card.json com vídeo, capa, legenda e link do vídeo de referência)" % os.path.relpath(app, C.REPO), kind="ok")
+    extra = " e link do áudio do TikTok" if card.get("audioUrl") else ""
+    log("entrega: %s (card.json com vídeo, capa, legenda, link do vídeo de referência%s)" % (os.path.relpath(app, C.REPO), extra), kind="ok")
     return card

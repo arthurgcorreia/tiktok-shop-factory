@@ -9,7 +9,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 4. `satisfyingResult`: momento satisfatório (corte, sucção, enchendo…).
 5. `mythBusting`: mito derrubado.
 6. `wrongWayCompared`: jeito errado comparado.
-7. `realProductCutoutLate`: produto real (foto recortada, sem texto de marketplace) só a partir de ~70–75% do vídeo.
+7. `realProductCutoutLate`: produto real (foto recortada ou vídeo original, sem texto de marketplace) só a partir de ~70–75% do vídeo no explicador. Nos formatos `drop-aura` e `surprise-reveal`, o produto entra no drop/virada, ainda só em mídia original.
 7a. **PROIBIDO recriar ou modelar o produto em código (desde 24/12/2026, 08:42 BRT, pedido do Arthur; 2D e 3D):** nenhuma aparição do produto (vídeo ou `cover.jpg`) é desenho/modelo feito em código (SVG/HTML/Canvas/HyperFrames ou Blender); sempre a foto original real. Nenhuma peça/mecanismo interno do produto que não existe no original. Corte transversal só na anatomia, efeito ou fenômeno. Motivo: restrição no TikTok por representação enganosa após um vídeo recriar um irrigador bucal em 3D com partes internas inexistentes. Ver `AGENTS.md` › 2.1.
 8. `socialProof`: selo "+X mil vendidos".
 9. `commentQuestion`: pergunta pra comentar no fim.
@@ -29,7 +29,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 ElevenLabs `eleven_v4`; Will só como narrador padrão quando a referência não pedir outra voz. Roteiro novo exige `narrationPlan` e `voiceSegments` com emoção, entonação, pausas e ênfases. Música ~23 dB sob a voz, mix -14 LUFS ±0,5, pico ≤ -1,5 dBTP.
 
 ## Arquivos
-video.mp4 (H.264 High yuv420p 1080x1920, AAC, faststart, 45–60 s) · video-web.mp4 ≤ 8 MB (CRF ~22) · cover.jpg 1080x1920 ≤ 300 KB (capa dedicada, `docs/CAPA_PADRAO.md`) · deliverable.json (productName exato e cartCta para produção/QA, caption ≤ 5 hashtags com exatamente 1 `#tiktokshopbrasil` e tags ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, `hashtagCounts` com o `stats.videoCount` de cada tag, `referenceUrl` do vídeo de referência no TikTok, `coverNotes` em entrega nova). Sem `searchTerm` obrigatório e sem Creator Search Insights.
+video.mp4 (H.264 High yuv420p 1080x1920, AAC, faststart, 45–60 s no explicador; 25–90 s em `drop-aura`/`surprise-reveal`) · video-web.mp4 ≤ 8 MB (CRF ~22) · cover.jpg 1080x1920 ≤ 300 KB (capa dedicada, `docs/CAPA_PADRAO.md`) · deliverable.json (productName exato e cartCta para produção/QA, caption ≤ 5 hashtags com exatamente 1 `#tiktokshopbrasil` e tags ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, `hashtagCounts` com o `stats.videoCount` de cada tag, `referenceUrl` do vídeo de referência no TikTok, `audioUrl`/`audioLabel` opcionais se o som for do TikTok, `coverNotes` em entrega nova). Sem `searchTerm` obrigatório e sem Creator Search Insights.
 
 Formato antigo (gancho de dor + antes/depois com fotos): só como referência histórica (papa-bolinhas-v1); não usar mais como estrutura principal.
 

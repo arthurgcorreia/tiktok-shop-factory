@@ -239,6 +239,11 @@ def check():
         "--prefer-format 3d",
         "visual-reference-qa.py",
         "tapete-gelado-cachorro-3d-v1",
+        "audioUrl",
+        "crave clipes fixos",
+        "drop-aura",
+        "surprise-reveal",
+        "Tipografia cinética",
     ):
         if needle not in agents:
             errors.append("AGENTS.md sem trecho obrigatório de 28/12/2026: %s" % needle)

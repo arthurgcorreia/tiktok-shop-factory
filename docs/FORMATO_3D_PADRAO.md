@@ -39,7 +39,7 @@ Referência: @ashleyzinhaxz "o que acontece se você usar hand grip por 30 dias"
 ## Produto real: PROIBIDO recriar ou modelar o produto em código (obrigatório desde 24/12/2026, 08:42 BRT, pedido do Arthur)
 - **PROIBIDO recriar ou modelar o produto em código** no Blender (malhas procedurais, props 3D) ou em qualquer outra ferramenta.
 - **PROIBIDO inventar ou mostrar peças/mecanismos internos do produto que não existem no produto original.** Motivo real: o Arthur tomou uma restrição no TikTok por representação enganosa depois que um vídeo recriou um irrigador bucal no Blender em 3D e mostrou partes internas inexistentes no produto original.
-- **Sempre que falar do produto ou mostrá-lo em tela**, inclusive dentro de cenas 3D e na capa (`cover.jpg`), **use APENAS as imagens/fotos originais reais do produto** (recorte de `assets/cutout/`), que pode flutuar, ganhar sombra, pedestal e props de cenário ao redor.
+- **Sempre que falar do produto ou mostrá-lo em tela**, inclusive dentro de cenas 3D e na capa (`cover.jpg`), **use APENAS as imagens/fotos ou os vídeos originais reais do produto** (recorte de `assets/cutout/` ou tomada real), que pode flutuar, ganhar sombra, pedestal e props de cenário ao redor.
 - Pode modelar em 3D o que **não** é o produto: personagem, anatomia humana (dente, coluna, pele, fibra muscular), metáforas visuais, cenários, gráficos e efeitos.
 - Regra completa: `AGENTS.md` › 2.1.
 - Troca de visual (corte ou mudança forte) a cada 2–3 s.
@@ -57,7 +57,8 @@ Referência: @ashleyzinhaxz "o que acontece se você usar hand grip por 30 dias"
 ## Regras mantidas
 - Legenda do post (obrigatório desde 15/12/2026): texto curto + no máximo 5 hashtags — exatamente uma `#tiktokshopbrasil` e as outras tags grandes e ativas do nicho, com 50 mil posts ou mais (nunca abaixo de 15 mil); nunca `#fyp`, `#foryou`, `#viral` (nem `#fy`, `#parati`, `#pravoce`, `#foryoupage`). Antes de entregar, confira o volume real de CADA hashtag no endpoint público `https://www.tiktok.com/api/challenge/detail/?challengeName=<tag>` (campo `stats.videoCount`, helper `tools/check-hashtags.py`) e grave em `hashtagCounts` no `deliverable.json`.
 - `cartCta`: CAIXA ALTA "<PRODUTO> AQUI" ≤ 30 caracteres; nunca "carrinho laranja" nem cor. O CTA falado usa o nome do produto.
-- Entrega: video.mp4, video-web.mp4 (≤ 8 MB), cover.jpg (capa dedicada, `docs/CAPA_PADRAO.md`), deliverable.json (caption, hashtagCounts, productName, cartCta, `referenceUrl` do TikTok, coverNotes, checks). O app de postagem mostra vídeo, capa, legenda e o link de referência. Sem Creator Search Insights.
+- Entrega: video.mp4, video-web.mp4 (≤ 8 MB), cover.jpg (capa dedicada, `docs/CAPA_PADRAO.md`), deliverable.json (caption, hashtagCounts, productName, cartCta, `referenceUrl` do TikTok, `audioUrl`/`audioLabel` opcionais quando o som for reutilizado do TikTok, coverNotes, checks). O app de postagem mostra vídeo, capa, legenda e o link de referência. Sem Creator Search Insights.
+- Edição de alto nível (desde 28/12/2026): tipografia cinética, color grading CC, camera float, speed ramps, flashes e tremor sincronizados com a música, sempre adaptados ao vídeo. Nunca crave clipe ou template fixo (`AGENTS.md` › 2.4). Formatos `drop-aura` e `surprise-reveal`: `AGENTS.md` › 2.5. Produto só em foto ou vídeo original real.
 
 ## Ferramentas
 - Blender 4.5.17 LTS: detectado pelo `factory doctor` (instalado por `python scripts/setup.py --blender` em `.tools/`, ou `BLENDER_BIN`) (headless: `blender -b -P script.py -- args`).

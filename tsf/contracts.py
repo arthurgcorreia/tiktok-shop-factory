@@ -5,6 +5,8 @@ O agente preenche, troca "status" para "ready" e roda o estágio de novo. O CLI 
 Ver docs/CONTRATOS.md para o formato completo de cada um."""
 import re, unicodedata
 
+from tsf.audio_link import validate_optional_audio
+from tsf.edit_format import edit_format_of, is_drop_format
 from tsf.reference import extract_tiktok_reference, is_tiktok_video_url
 from tsf.util import has_placeholder
 
@@ -35,6 +37,8 @@ def research_template(meta):
         "productId": a.get("product_id"),
         "tiktokShopUrl": a.get("url") or "<PREENCHER url do produto no TikTok Shop>",
         "referenceUrl": extract_tiktok_reference(meta) or "<PREENCHER link do vídeo de referência no TikTok>",
+        "audioUrl": None,
+        "audioLabel": None,
         "searchTerm": None,
         "searchTermEvidence": None,
         "soldCount": None,
@@ -57,6 +61,7 @@ def validate_research(r):
     ref = extract_tiktok_reference(r.get("referenceUrl"), r.get("reference"))
     if not ref or not is_tiktok_video_url(ref):
         errs.append("referenceUrl precisa ser o link real do vídeo de referência no TikTok (cesta amarela)")
+    errs.extend(validate_optional_audio(r.get("audioUrl"), r.get("audioLabel"), where="research.json"))
     evidence = r.get("searchTermEvidence") or {}
     notes = ""
     if isinstance(evidence, dict):
@@ -85,6 +90,9 @@ def script_template(research, analysis):
                        "Shots: siga os cortes da referência (startWord = palavra/trecho da fala onde o shot começa). Produto real em foto original. "
                        "Pílulas: 1–3 palavras, 'at' = palavra da fala onde aparece. Troque status para 'ready'.",
         "productName": name,
+        "editFormat": "reference",
+        "audioUrl": (research or {}).get("audioUrl"),
+        "audioLabel": (research or {}).get("audioLabel"),
         "caption": "<PREENCHER texto curto (≤100 caracteres) + até 5 hashtags: exatamente 1 #tiktokshopbrasil + tags do nicho ≥ 50 mil posts (nunca < 15 mil)>",
         "hashtagCounts": {"#tiktokshopbrasil": "<PREENCHER stats.videoCount do TikTok>"},
         "cartCta": "<PREENCHER NOME EM CAIXA ALTA AQUI (≤30)>",
@@ -115,7 +123,7 @@ def script_template(research, analysis):
             {"id": "s01", "kind": "hook", "startWord": None, "desc": "<PREENCHER abertura no padrão do que já deu certo + título da cena>"},
             {"id": "s02", "kind": "problem", "startWord": "<PREENCHER>", "desc": "<PREENCHER>"},
         ],
-        "productShotId": "<PREENCHER id do primeiro shot com a FOTO REAL do produto (~75%)>",
+        "productShotId": "<PREENCHER id do primeiro shot com a FOTO ou VÍDEO REAL do produto (explicador ~75%; drop/surpresa no pico)>",
         "pills": [{"text": "<PREENCHER>", "style": "blue", "emoji": None, "slot": "S1", "at": "<palavra>", "dur": None}],
         "icons": [],
         "arrowAt": "toca",
@@ -222,7 +230,15 @@ def validate_script(s, research=None):
         if len(cover_notes) < 24 or cover_notes.startswith("<PREENCHER"):
             errs.append("cover.notes descreve a capa dedicada (docs/CAPA_PADRAO.md)")
     n = len(vt.split())
-    if not 120 <= n <= 175: errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
+    fmt = edit_format_of(s)
+    if s.get("editFormat") not in (None, "") and fmt not in ("reference", "drop-aura", "surprise-reveal"):
+        errs.append("editFormat inválido (use reference, drop-aura ou surprise-reveal)")
+    if is_drop_format(fmt):
+        if not 40 <= n <= 175:
+            errs.append("voiceText com %d palavras (formato %s: 40–175; a música carrega o drop)" % (n, fmt))
+    elif not 120 <= n <= 175:
+        errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
+    errs.extend(validate_optional_audio(s.get("audioUrl"), s.get("audioLabel"), where="script.json"))
     if re.search(r"\d", vt): warns.append("voiceText tem dígitos: no V4 prefira números por extenso (ex.: 'mil quatrocentos e cinquenta')")
     if "toca em" not in vt.lower(): errs.append("voiceText precisa conter o CTA falado ('toca em ... aqui embaixo')")
     if not re.search(r"\[[a-z ]+\]", s.get("voiceText") or ""): warns.append("voiceText sem audio tags do V4 ([curious], [excited], [short pause]...)")

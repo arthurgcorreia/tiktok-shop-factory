@@ -41,6 +41,22 @@ const strictReference = String(d.createdAt || "9999") >= "2026-12-27";
 if (strictReference || d.referenceUrl) {
   chk(tiktokVideoRe.test(refCandidate), `referenceUrl do TikTok presente (tem ${refCandidate || "vazio"})`);
 }
+// audioUrl / audioLabel: opcionais desde 28/12/2026. Entrega sem som reutilizado do TikTok passa.
+const tiktokAudioRe = /^https?:\/\/(?:(?:vt|vm)\.tiktok\.com\/[A-Za-z0-9]+\/?|(?:www\.|m\.)?tiktok\.com\/t\/[A-Za-z0-9]+\/?|(?:www\.|m\.)?tiktok\.com\/music\/[^/\s?#]+|(?:www\.|m\.)?tiktok\.com\/@[^/\s]+\/video\/\d+|(?:www\.|m\.)?tiktok\.com\/v\/\d+)(?:[/?#].*)?$/i;
+if (d.audioUrl !== undefined && d.audioUrl !== null) {
+  const audioUrl = String(d.audioUrl || "").trim();
+  chk(audioUrl.length > 0, "audioUrl vazio (omita o campo ou preencha um link do TikTok)");
+  if (audioUrl) chk(tiktokAudioRe.test(audioUrl), `audioUrl do TikTok válido (tem ${audioUrl})`);
+}
+if (d.audioLabel !== undefined && d.audioLabel !== null) {
+  chk(String(d.audioLabel || "").trim().length > 0, "audioLabel vazio (omita o campo ou preencha o nome do som)");
+  chk(String(d.audioUrl || "").trim().length > 0, "audioLabel exige audioUrl");
+}
+const editFormat = String(d.editFormat || "reference").trim().toLowerCase().replace(/_/g, "-");
+const dropFormat = editFormat === "drop-aura" || editFormat === "surprise-reveal" || editFormat === "drop" || editFormat === "surprise" || editFormat === "phonk" || editFormat === "surpresa";
+if (d.editFormat !== undefined && d.editFormat !== null && String(d.editFormat).trim() !== "") {
+  chk(["reference", "drop-aura", "surprise-reveal", "drop", "surprise", "phonk", "surpresa", "explainer"].includes(editFormat), `editFormat conhecido (tem ${d.editFormat})`);
+}
 // searchTerm: retrocompatível. Entrega antiga pode ter; entrega nova não exige e não usa Creator Search Insights.
 if (d.searchTerm !== undefined && d.searchTerm !== null && String(d.searchTerm).trim() === "") {
   chk(false, "searchTerm vazio (omita o campo ou preencha; não é obrigatório em entrega nova)");
@@ -94,7 +110,11 @@ const req = isNew
   : ["hookRealPain2s", "beforeAfterInUse", "friendStoryVoice", "sfxLayerStandard"];
 for (const k of req) chk(pc[k] === true, `prerenderChecks.${k} = true`);
 if (isNew) {
-  chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.65 && d.productRevealPct <= 0.85, `produto real entra entre 65–85% (${d.productRevealPct})`);
+  if (dropFormat) {
+    chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.28 && d.productRevealPct <= 0.88, `produto real entra no drop/virada, 28–88% (${d.productRevealPct})`);
+  } else {
+    chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.65 && d.productRevealPct <= 0.85, `produto real entra entre 65–85% (${d.productRevealPct})`);
+  }
   // Sem número real de vendas NÃO se inventa selo (AGENTS.md): aceita socialProofUnavailable = true sem socialProofText
   chk(/vendid/i.test(d.socialProofText || "") || (d.socialProofUnavailable === true && !d.socialProofText), "socialProofText com '+X mil vendidos' (ou socialProofUnavailable sem selo inventado)");
   chk(/\?\s*$/.test(d.commentQuestion || ""), "commentQuestion termina com '?'");
@@ -248,7 +268,8 @@ for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-w
   const durRaw = probe(p, ["-show_entries", "format=duration", "-of", "csv=p=0"]);
   const dur = durRaw !== null ? parseFloat(durRaw) : NaN;
   const durTxt = Number.isFinite(dur) ? `${dur.toFixed(1)} s` : "ffprobe ausente ou falhou";
-  if (isNew) chk(Number.isFinite(dur) && dur >= 45 && dur <= 60.5, `${f} 45–60 s (${durTxt})`); else chk(Number.isFinite(dur) && dur >= 30 && dur <= 45.5, `${f} 30–45 s (${durTxt})`);
+  if (isNew && dropFormat) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90, `${f} 25–90 s no formato drop/surpresa (${durTxt})`);
+  else if (isNew) chk(Number.isFinite(dur) && dur >= 45 && dur <= 60.5, `${f} 45–60 s (${durTxt})`); else chk(Number.isFinite(dur) && dur >= 30 && dur <= 45.5, `${f} 30–45 s (${durTxt})`);
   const head = fs.readFileSync(p).subarray(0, 4096).toString("latin1"); const mo = head.indexOf("moov"), md = head.indexOf("mdat");
   chk(mo >= 0 && (md < 0 || mo < md), `${f} faststart (moov antes de mdat)`);
 }

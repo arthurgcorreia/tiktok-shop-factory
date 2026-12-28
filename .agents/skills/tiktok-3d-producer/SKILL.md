@@ -47,7 +47,7 @@ Siga esta ordem exata (sem pular etapas). Consulte [viral_hooks_playbook.md](./r
 
 ## 6. Entrega (5 passos obrigatórios)
 1. `factory deliver <slug>`.
-2. Copie `work/<slug>/app/{video-web.mp4,cover.jpg,card.json}` + `deliverable.json` (e `timeline.json`/`scene-plan.json`) para `deliveries/<slug>/` (`video-web.mp4` ≤ 8 MB, `cover.jpg` ≤ 300 KB; nunca copie `video.mp4`). O `card.json` leva `referenceUrl` do vídeo de referência no TikTok.
+2. Copie `work/<slug>/app/{video-web.mp4,cover.jpg,card.json}` + `deliverable.json` (e `timeline.json`/`scene-plan.json`) para `deliveries/<slug>/` (`video-web.mp4` ≤ 8 MB, `cover.jpg` ≤ 300 KB; nunca copie `video.mp4`). O `card.json` leva `referenceUrl` do vídeo de referência no TikTok e, se o som for reutilizado, `audioUrl`/`audioLabel`.
 3. Registre o gancho em `analytics/GANCHOS.md` e `analytics/ganchos.json`.
 4. Rode `tools/validate-delivery.py`, `scripts/run-guards.py` e os testes (`unittest`).
 5. Commit + push na branch, merge na `main` + push (`.github/workflows/publish-app.yml` publica no app automaticamente), `factory queue done <id> --slug <slug>` e reporte hash do commit + caminho `deliveries/<slug>/`.

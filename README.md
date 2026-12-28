@@ -92,8 +92,11 @@ Contratos dos estágios de agente: `docs/CONTRATOS.md`. Orquestrador Gemini: `do
 O app (PWA pessoal no iPhone) mostra **só**: vídeo (+ Salvar vídeo), capa (+ Salvar capa), legenda + hashtags e o link do vídeo de referência do TikTok — cópia em um toque. O Arthur abre esse vídeo para adicionar o produto exato pela cesta amarela. O `factory deliver` gera:
 ```json
 { "id": "<slug>", "video": "video-web.mp4", "cover": "cover.jpg", "caption": "... #tiktokshopbrasil ...",
-  "referenceUrl": "https://vt.tiktok.com/XXXXXXX/" }
+  "referenceUrl": "https://vt.tiktok.com/XXXXXXX/",
+  "audioUrl": "https://www.tiktok.com/music/nome-do-som-123",
+  "audioLabel": "nome do som" }
 ```
+`audioUrl` e `audioLabel` são opcionais: entram só quando o vídeo reutiliza um som do TikTok. Entrega sem esses campos continua válida.
 `productName` e `cartCta` seguem no `deliverable.json` para produção e QA. `card.json` antigo com `searchTerm`, `productName` ou `cartCta` continua válido. Entrega nova exige `referenceUrl` real do TikTok e não usa Creator Search Insights.
 Toda pasta `deliveries/<slug>/` na `main` é publicada sozinha no app único `https://tiktok-shop-app-eta.vercel.app` (repo `github.com/arthurgcorreia/tiktok-shop-app`), sem separar por IA. Copiar para o projeto do app: `./factory deliver <slug> --to <pasta-de-assets-do-app>` (ou `paths.app_export_dir`). O deploy do app (Vercel, sempre a mesma URL) acontece no repositório do app, não aqui.
 Capa: `docs/CAPA_PADRAO.md`. RunPod: `docs/RUNPOD.md`.

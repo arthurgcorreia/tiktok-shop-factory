@@ -25,7 +25,8 @@ Leia os detalhes sob demanda:
 
 ## Produto real: PROIBIDO recriar ou modelar o produto em código (desde 24/12/2026, 08:42 BRT)
 - Nunca modele o produto no Blender e nunca mostre peças internas inexistentes.
-- Sempre que o produto aparecer (vídeo, cena 3D ou `s_cover`), use só a foto original real.
+- Sempre que o produto aparecer (vídeo, cena 3D ou `s_cover`), use só a foto ou o vídeo original real.
+- Edição de alto nível (`AGENTS.md` › 2.4): tipografia cinética, grade CC, float, speed ramp, flash e tremor no ritmo da música, adaptados a cada vídeo. Nunca crave clipe ou template fixo.
 - Ver `AGENTS.md` › 2.1.
 
 ## Ofício técnico
