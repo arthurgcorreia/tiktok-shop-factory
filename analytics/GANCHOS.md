@@ -68,3 +68,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **carregador-magsafe-inducao-aura-v1** (2026-12-28, edit drop-aura multi-fonte): **Gancho:** visual, Iron Man Mark III (Arc Reactor + capacete fechando no drop) com tipografia cinética "BATERIA EM 1%" -> "NA RUA, SEM TOMADA" -> "SÓ ENCAIXA." | **Legenda:** "Bateria em 1% no meio da rua sem tomada? Esse carregador MagSafe resolve num encaixe. #tiktokshop #magsafe #iphone #tech #achadinhos"
 
 - **depilador-4em1-3d-v1** (2026-12-28, 3D explainer): **Gancho:** "Na cera, você paga pra sofrer, AAAI! E ainda espera pelo crescer pra poder tirar." | **Legenda:** "Cera dói, pinça demora e gilete irrita? Olha esse 4 em 1 ✨ #tiktokshopbrasil #depilacao #autocuidado #beleza #dicasdebeleza"
+
+- **fone-gamer-qkz-enzo-2d-v1** (2026-12-28, 2D motion graphics tático): **Gancho:** "Sabe aquele inimigo que surge do nada e te elimina pelas costas?" | **Legenda:** "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer"

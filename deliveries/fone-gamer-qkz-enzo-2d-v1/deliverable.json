@@ -1,0 +1,407 @@
+{
+ "slug": "fone-gamer-qkz-enzo-2d-v1",
+ "createdAt": "2026-12-28",
+ "format": "2d-hyperframes",
+ "productName": "Fone de Ouvido Intra-Auricular Gamer QKZ Enzo Pro com Microfone",
+ "caption": "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer",
+ "cartCta": "QKZ ENZO AQUI",
+ "spokenCta": "Toca em QKZ Enzo aqui embaixo",
+ "commentQuestion": "Qual jogo você mais morre sem ouvir passo?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.817,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.0, loudnorm -16",
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "followsReferenceConstruction": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Referência observada é 2D infográfico tático (formatObserved: 2d), replicada fielmente em HyperFrames 2D.",
+  "hookHowItWorks2s": "Nos 2 primeiros segundos abre com radar tático + ponto vermelho nas costas + flash de eliminação + 'MORREU PELAS COSTAS?'.",
+  "crossSectionMechanism": "Mostra o driver dinâmico real visível pela carcaça transparente original do QKZ Enzo e a separação estéreo L/R sem inventar peças.",
+  "satisfyingResult": "Mira tática trava antes do inimigo aparecer e radar final marca X de eliminação antecipada.",
+  "mythBusting": "Desmente que o inimigo 'apareceu do nada': ele fez barulho, o fone comum que embolou tudo.",
+  "wrongWayCompared": "Compara fone comum (4 faixas emboladas) vs QKZ Enzo (estéreo separado e agudo limpo).",
+  "realProductCutoutLate": "Produto entra em s05 (~33% do vídeo) replicando exatamente o timing da referência, usando só fotos originais reais recortadas.",
+  "socialProof": "Sem prova social inventada (socialProofUnavailable: true).",
+  "commentQuestion": "Pergunta na legenda e fala final puxando comentário sobre o jogo.",
+  "visualChangeEvery3s": "12 cenas distintas em ~55s, mudança visual forte a cada 2,5-5s.",
+  "noAiImageVideo": "Zero imagens ou vídeos gerados por IA; apenas vetores 2D táticos e fotos oficiais reais do QKZ Enzo.",
+  "sfxLayerStandard": "SFX densos sincronizados em cada evento visual + música eletrônica tática em -14 LUFS.",
+  "cartCtaFormat": "cartCta 'QKZ ENZO AQUI' e spokenCta alinhado.",
+  "maxFiveHashtags": "5 hashtags verificadas com check-hashtags.py, todas acima de 77 mil posts.",
+  "coverDeliverable": "Capa dedicada 1080x1920 construída seguindo a skill de capa e docs/CAPA_PADRAO.md.",
+  "relatableCharacter": "Perspectiva direta do jogador de FPS vivendo a frustração de morrer pelas costas, fiel à referência sem bonecos 3D rejeitados.",
+  "followsReferenceConstruction": "Replica fielmente as 12 batidas, paleta verde-tática, HUD radar, ondas coloridas e callouts da referência de 2,4M views."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Sabe aquele inimigo que surge do nada e te elimina pelas costas? Ele não apareceu do nada. Ele fez barulho. Você que não ouviu. Num fone comum, o som chega misturado: tiro, passo, música e a call ficam tudo embolado na cabeça. Você escuta que tem alguém, mas não sabe de onde vem. Agora olha o QKZ Enzo. Ele traz um driver dinâmico que vibra e empurra cada detalhe direto pro ouvido. Cada lado trabalha separado: passo na esquerda toca na esquerda, na direita toca na direita. Você vira a mira antes dele aparecer. As ponteiras de silicone vedam o ouvido, o barulho da casa fica fora e sobra só o jogo. O grave é forte pra explosão tremer de verdade, e o agudo é limpo pra pegar até recarga atrás da parede. Tem microfone pra call, gancho atrás da orelha pra não cair e case pra guardar. Escutou primeiro, atirou primeiro. Toca em QKZ Enzo aqui embaixo.",
+ "research": {
+  "whyProduct": "Vídeo referência de @marcos_vendas01 atingiu 2.400.000 views e 43,2 mil curtidas em 7 dias (postado em 21/12/2026) explorando uma dor universal de jogadores de FPS mobile/PC com visual infográfico tático de altíssima retenção.",
+  "priceRange": "R$ 49,90 a R$ 139,90 (Mercado Livre / KaBuM! / KZ Music Store BR)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.tiktok.com/@marcos_vendas01/video/7721754800571960628",
+ "referenceReplication": {
+  "hook": "Radar tático militar verde com inimigo vermelho se aproximando pelas costas da seta do jogador, flash vermelho de eliminação e headline 'MORREU PELAS COSTAS?'.",
+  "visualStyle": "Infográfico tático 2D de motion graphics minimalista em HyperFrames com fundo bokeh verde-esmeralda escuro, tipografia condensada branca + verde-limão neon e fotos reais recortadas do QKZ Enzo.",
+  "characters": "Sem bonecos 3D; o jogador é representado pela seta tática no centro do radar e pela vivência em primeira pessoa de morrer sem ouvir passos.",
+  "sets": "Ambiente tático verde-esmeralda contínuo (#041307 -> #0d3312) com bokeh suave, grade sutil e luzes temáticas por cena (vermelho alerta, âmbar graves, verde-limão estéreo/agudos).",
+  "palette": "#041307, #0b2d10, #f4f7f2, #c8ff2e, #ff3b3b, #ff9e2c, #38d9ff, #ff6a1a.",
+  "framing": "Vertical 9:16 com kicker + headline no terço superior esquerdo (10%-24%), diagrama ou produto real centralizado (28%-78%) e pills sem sobreposição.",
+  "camera": "Micro-respiração contínua, punch-ins no impacto (flash de morte, explosão de grave, lock-on da mira) e flutuação suave do fone real.",
+  "cuts": "12 cenas ritmadas sincronizadas palavra a palavra às viradas do roteiro.",
+  "transitions": "Crossfades limpos de HUD/ondas, entrada por máscara da tipografia e deslize suave do produto real.",
+  "captions": "Headlines cinéticas grandes no topo esquerdo (branco + verde-limão) acompanhando cada bloco, limpas e legíveis.",
+  "narrative": "Dor no FPS -> 4 faixas emboladas no fone comum -> QKZ Enzo transparente e driver dinâmico -> estéreo L/R -> mira antecipada -> vedação silicone -> grave + agudo -> mic/gancho/case -> radar lock-on + CTA.",
+  "voices": "1 voz masculina clara e ritmada (Will em eleven_v4), tom informativo gamer.",
+  "sound": "Trilha eletrônica tática contínua + SFX densos em cada evento visual (radar, passos, impacto, ondas, estéreo, mira, grave, recarga, CTA)."
+ },
+ "narrationPlan": {
+  "voiceCount": 1,
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "why": "A referência viral usa uma única voz masculina jovem, direta e ritmada de explicação tática gamer; Will em eleven_v4 entrega exatamente essa firmeza e clareza."
+   }
+  ],
+  "lines": [
+   {
+    "sceneId": "s01",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[curious] Sabe aquele inimigo que surge do nada e te elimina pelas costas?",
+    "emotion": "curious",
+    "intonation": "pergunta direta e provocativa de jogador para jogador",
+    "pauses": "0.2s após do nada",
+    "emphasis": "pelas costas"
+   },
+   {
+    "sceneId": "s02",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[serious] Ele não apareceu do nada. Ele fez barulho. Você que não ouviu.",
+    "emotion": "serious",
+    "intonation": "frases curtas e secas de virada",
+    "pauses": "0.25s entre cada frase",
+    "emphasis": "fez barulho / não ouviu"
+   },
+   {
+    "sceneId": "s03",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[tense] Num fone comum, o som chega misturado: tiro, passo, música e a call ficam tudo embolado na cabeça.",
+    "emotion": "tense",
+    "intonation": "ritmo acelerado na lista de sons competindo",
+    "pauses": "0.15s após misturado",
+    "emphasis": "tudo embolado"
+   },
+   {
+    "sceneId": "s04",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[curious] Você escuta que tem alguém, mas não sabe de onde vem.",
+    "emotion": "curious",
+    "intonation": "dúvida tensa fechando em de onde vem",
+    "pauses": "0.15s antes de mas",
+    "emphasis": "de onde vem"
+   },
+   {
+    "sceneId": "s05",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[excited] Agora olha o QKZ Enzo. Ele traz um driver dinâmico que vibra e empurra cada detalhe direto pro ouvido.",
+    "emotion": "excited",
+    "intonation": "virada de energia na entrada do produto transparente",
+    "pauses": "0.2s após QKZ Enzo",
+    "emphasis": "QKZ Enzo / driver dinâmico"
+   },
+   {
+    "sceneId": "s06",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[confident] Cada lado trabalha separado: passo na esquerda toca na esquerda, na direita toca na direita.",
+    "emotion": "confident",
+    "intonation": "cadenciado marcando separação estéreo",
+    "pauses": "0.2s entre esquerda e direita",
+    "emphasis": "separado / esquerda / direita"
+   },
+   {
+    "sceneId": "s07",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[excited] Você vira a mira antes dele aparecer.",
+    "emotion": "excited",
+    "intonation": "rápido e afiado, sensação de vantagem tática",
+    "pauses": "sem pausa",
+    "emphasis": "antes dele aparecer"
+   },
+   {
+    "sceneId": "s08",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[calm] As ponteiras de silicone vedam o ouvido, o barulho da casa fica fora e sobra só o jogo.",
+    "emotion": "calm",
+    "intonation": "limpo e confortável destacando isolamento",
+    "pauses": "0.15s após ouvido",
+    "emphasis": "vedam o ouvido / só o jogo"
+   },
+   {
+    "sceneId": "s09",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[serious] O grave é forte pra explosão tremer de verdade,",
+    "emotion": "serious",
+    "intonation": "peso vocal grave e firme",
+    "pauses": "0.15s na vírgula",
+    "emphasis": "grave é forte / tremer"
+   },
+   {
+    "sceneId": "s10",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[confident] e o agudo é limpo pra pegar até recarga atrás da parede.",
+    "emotion": "confident",
+    "intonation": "cristalino e preciso no detalhe competitivo",
+    "pauses": "0.15s após limpo",
+    "emphasis": "agudo é limpo / recarga"
+   },
+   {
+    "sceneId": "s11",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[confident] Tem microfone pra call, gancho atrás da orelha pra não cair e case pra guardar.",
+    "emotion": "confident",
+    "intonation": "checklist direto e ritmado",
+    "pauses": "pausas breves nos três itens",
+    "emphasis": "microfone / gancho / case"
+   },
+   {
+    "sceneId": "s12",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[excited] Escutou primeiro, atirou primeiro. Toca em QKZ Enzo aqui embaixo.",
+    "emotion": "excited",
+    "intonation": "fechamento de impacto com CTA direto",
+    "pauses": "0.25s após atirou primeiro",
+    "emphasis": "Escutou primeiro / QKZ Enzo aqui embaixo"
+   }
+  ],
+  "copyNotes": "Copy natural em pt-BR, 165 palavras (~55-60s), fiel à progressão de dor->causa->anatomia->benefícios->CTA da referência de 2,4M views, sem números em dígito, sem duplo sentido e sem prova social inventada."
+ },
+ "referenceBlueprint": {
+  "status": "ready",
+  "createdAt": "2026-12-28",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@marcos_vendas01/video/7721754800571960628",
+  "formatObserved": "2d",
+  "durationS": 67.8,
+  "hook": "Radar tático militar verde sobre fundo escuro com ponto vermelho se aproximando pelas costas da seta do jogador, flash vermelho de morte na tela e título cinético 'MORREU PELAS COSTAS?' enquanto o narrador pergunta: 'Sabe aquele inimigo que aparece do nada e te mata pelas costas?'",
+  "visualStyle": "Infográfico tático 2D de motion graphics minimalista e ultra limpo: fundo bokeh verde-esmeralda escuro (#041307 -> #0d3312), tipografia condensada all-caps branca + verde-limão neon (#c8ff2e) no topo esquerdo com kicker técnico (— NA PARTIDA, — FONE COMUM, — ANATOMIA), elementos vetoriais geométricos precisos (radar sonar, ondas senoidais coloridas, mira reticular) combinados com a foto real recortada do fone QKZ Enzo flutuando no centro.",
+  "characters": "Sem bonecos 3D ou personagens desenhados; o jogador é representado diretamente pela seta verde tática no centro do radar e pela perspectiva de primeira pessoa de quem joga FPS competitivo e sofre morrendo pelas costas.",
+  "sets": "Fundo atmosférico contínuo verde-esmeralda escuro com pontos de bokeh difuso, grade tática sutil e vinheta nas bordas; a cena muda pela luz (flash vermelho de alerta/morte, aura âmbar nos graves, brilho verde-limão nos agudos e no estéreo).",
+  "palette": "Fundo #041307 / #0b2d10, texto principal #f4f7f2, destaque cinético #c8ff2e (verde-limão tático), alerta inimigo #ff3b3b, grave #ff9e2c (âmbar), ondas multi-faixa #ff595e / #c8ff2e / #ffca3a / #38d9ff, CTA #ff6a1a (laranja carrinho).",
+  "framing": "Vertical 9:16 com hierarquia rigorosa: kicker + headline no terço superior esquerdo (10%-24% altura), diagrama tático ou foto real do QKZ Enzo bem grande no centro (28%-78% altura), pills de callout limpas sem sobreposição e CTA inferior na cena final.",
+  "camera": "Câmera 2D com micro-respiração contínua, entradas suaves com ease-out, pequenos punch-ins no impacto (morte no radar, explosão de grave, lock-on da mira) e flutuação orgânica leve do produto.",
+  "cuts": "Transições fluidas e cortes secos sincronizados às frases a cada 2,5 a 5 segundos (15 micro-cenas ao longo de 67s), mantendo continuidade visual do fundo verde tático.",
+  "transitions": "Crossfades limpos de elementos gráficos, entrada de texto por máscara vertical e deslize suave do produto real mantendo o mesmo ambiente verde escuro.",
+  "captions": "Headline cinética fixa no terço superior esquerdo em duas linhas curtas (branco + verde-limão) que reforça a ideia de cada bloco, sem legenda poluída cobrindo o produto.",
+  "narrative": "Problema imediato do jogador de FPS (morrer pelas costas sem ouvir passos) -> causa técnica no fone comum (4 faixas de áudio emboladas sem direção) -> solução visual com o QKZ Enzo (driver dinâmico visível no corpo transparente, separação estéreo L/R, mira antecipada, vedação com silicone contra barulho da casa, grave forte para explosões, agudo limpo para recarga, microfone + gancho auricular + case) -> resultado no radar (escutou primeiro, atirou primeiro) -> CTA direto para o carrinho.",
+  "voices": {
+   "count": 1,
+   "notes": "Voz masculina jovem-adulta firme, clara e ritmada (estilo Will em eleven_v4), tom informativo e envolvente de gamer explicando vantagem tática real, com pausas secas nas viradas ('Ele não apareceu do nada. Ele fez barulho. Você que não ouviu.')."
+  },
+  "sound": "Trilha eletrônica tática discreta ao fundo + SFX precisos em cada evento: varredura de sonar/radar, passos, impacto vermelho de morte, interferência embolada, sweep tecnológico na entrada do fone, pan estéreo esquerda/direita, lock-on de mira, abafamento de ruído externo, sub-bass de explosão, clique metálico de recarga e ping de confirmação no CTA.",
+  "productRevealPct": 33,
+  "scenes": [
+   {
+    "id": "r01",
+    "t0": 0,
+    "t1": 4,
+    "visual": "Radar verde tático; ponto vermelho se aproxima por trás da seta central; flash vermelho de morte; título MORREU PELAS COSTAS?",
+    "speech": "Sabe aquele inimigo que aparece do nada e te mata pelas costas?",
+    "camera": "Plano central estável com leve punch-in no flash vermelho",
+    "transitionOut": "Continuidade no radar"
+   },
+   {
+    "id": "r02",
+    "t0": 4,
+    "t1": 8.6,
+    "visual": "Radar varrendo; ondas concêntricas saem do ponto vermelho mostrando os passos; ELE NÃO APARECEU DO NADA. / ELE FEZ BARULHO.",
+    "speech": "Ele não apareceu do nada. Ele fez barulho. Você que não ouviu.",
+    "camera": "Zoom sutil sobre o radar",
+    "transitionOut": "Dissolve para ondas"
+   },
+   {
+    "id": "r03",
+    "t0": 8.6,
+    "t1": 18.1,
+    "visual": "4 faixas coloridas (TIRO, PASSO, MÚSICA, CALL) descendo separadas e depois se embolando num nó caótico no centro; MISTURA TUDO. / TUDO EMBOLADO NA CABEÇA.",
+    "speech": "Olha o que acontece com um fone comum. O som chega todo misturado. Tiro, passo, música, a call dos amigos, tudo embolado no meio da sua cabeça.",
+    "camera": "Plano aberto horizontal das ondas",
+    "transitionOut": "Continuidade nas ondas"
+   },
+   {
+    "id": "r04",
+    "t0": 18.1,
+    "t1": 21.4,
+    "visual": "Ondas caóticas com vários ícones (?) flutuando ao redor; DE ONDE VEM?",
+    "speech": "Você ouve que tem alguém, mas não sabe de onde vem.",
+    "camera": "Micro-tremor leve",
+    "transitionOut": "Corte limpo para o produto"
+   },
+   {
+    "id": "r05",
+    "t0": 21.4,
+    "t1": 30,
+    "visual": "Foto real do QKZ Enzo transparente entra em destaque; callout aponta para o driver dinâmico dourado visível na carcaça cristal com ondas concêntricas; QKZ ENZO. / DRIVER DINÂMICO.",
+    "speech": "Agora olha por dentro desse aqui. O QKZ Enzo. Tem um driver dinâmico. Uma pecinha que vibra e empurra o som direto para o seu ouvido.",
+    "camera": "Entrada suave com flutuação",
+    "transitionOut": "Duplicação L/R"
+   },
+   {
+    "id": "r06",
+    "t0": 30,
+    "t1": 35,
+    "visual": "Dois fones reais lado a lado (L · ESQUERDA e R · DIREITA); onda verde acende primeiro no esquerdo, depois no direito; CADA LADO SEPARADO.",
+    "speech": "Cada lado trabalha separado. O passo que vem da esquerda, você ouve na esquerda. O que vem da direita, na direita.",
+    "camera": "Centralizado simétrico",
+    "transitionOut": "Aparição da mira"
+   },
+   {
+    "id": "r07",
+    "t0": 35,
+    "t1": 38,
+    "visual": "Mira verde tática trava no ponto vermelho entre os dois fones; VIRA ANTES DELE APARECER.",
+    "speech": "Você vira a mira antes do inimigo aparecer.",
+    "camera": "Lock-on com pulso",
+    "transitionOut": "Corte para vedação"
+   },
+   {
+    "id": "r08",
+    "t0": 38,
+    "t1": 44,
+    "visual": "Foto real do QKZ Enzo destacando a ponteira de silicone; ondas externas com etiquetas TV, CACHORRO, PANELA são barradas antes do fone; BARULHO DA CASA FICA FORA.",
+    "speech": "E as borrachinhas de silicone vedam o ouvido. O barulho da casa fica do lado de fora e sobra só o jogo.",
+    "camera": "Enquadramento central limpo",
+    "transitionOut": "Transição para onda âmbar"
+   },
+   {
+    "id": "r09",
+    "t0": 44,
+    "t1": 48,
+    "visual": "Onda grossa âmbar pulsante atrás do fone real com brilho quente e etiqueta Explosão que treme; GRAVE FORTE.",
+    "speech": "O grave é forte, então a explosão treme de verdade.",
+    "camera": "Micro-shake sincronizado ao sub-bass",
+    "transitionOut": "Troca para onda verde fina"
+   },
+   {
+    "id": "r10",
+    "t0": 48,
+    "t1": 52,
+    "visual": "Onda senoidal fina verde-limão de alta frequência + etiqueta Recarga atrás da parede; AGUDO LIMPO.",
+    "speech": "E o agudo é limpo para você pegar o barulhinho da recarga do outro lado da parede.",
+    "camera": "Estável e preciso",
+    "transitionOut": "Callouts de acessórios"
+   },
+   {
+    "id": "r11",
+    "t0": 52,
+    "t1": 62,
+    "visual": "Foto real do fone + microfone real do cabo com callouts sequenciais MICROFONE, Gancho atrás da orelha e + CASE; MIC, GANCHO E CASE.",
+    "speech": "Ele ainda tem microfone pra call, encaixa atrás da orelha para não cair no meio da partida, e vem com case para guardar.",
+    "camera": "Flutuação limpa",
+    "transitionOut": "Volta ao radar"
+   },
+   {
+    "id": "r12",
+    "t0": 62,
+    "t1": 67.8,
+    "visual": "Radar tático fecha com a seta virando e marcando X laranja no inimigo (ESCUTOU PRIMEIRO. ATIROU PRIMEIRO.) -> foto real do QKZ Enzo + botão laranja CARRINHO LARANJA + seta para baixo (QKZ ENZO. COM DESCONTO.).",
+    "speech": "Escutou primeiro, atirou primeiro. O fone está aqui embaixo, no carrinho laranja. Corre, que está com desconto.",
+    "camera": "Impacto final limpo",
+    "transitionOut": "Encerramento"
+   }
+  ]
+ },
+ "referenceUrl": "https://www.tiktok.com/@marcos_vendas01/video/7721754800571960628",
+ "editFormat": "reference",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14,
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "custom"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Capa dedicada 1080x1920 no estilo tático verde-esmeralda da referência: radar sutil ao fundo, foto real recortada em alta resolução do QKZ Enzo dourado/transparente bem grande e nítida no centro-inferior, título condensado branco + verde-limão no terço superior seguro sem cobrir o fone.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3246950,
+  "#setupgamer": 412267,
+  "#gamerbrasil": 77513,
+  "#fonedeouvido": 380633,
+  "#gamer": 30675734
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

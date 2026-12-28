@@ -1,0 +1,105 @@
+{
+  "fps": 30,
+  "duration": 57.69,
+  "productRevealT": 47.16,
+  "productRevealPct": 0.817,
+  "cuts": [
+    3.98,
+    8.38,
+    15.38,
+    18.64,
+    25.98,
+    31.92,
+    34.5,
+    40.36,
+    43.64,
+    47.16,
+    51.9
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0.0,
+      "end": 3.98,
+      "kind": "hook",
+      "desc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
+    },
+    {
+      "id": "s02",
+      "start": 3.98,
+      "end": 8.38,
+      "kind": "problem",
+      "desc": "Radar varrendo com anéis acústicos saindo do ponto vermelho: ELE NÃO APARECEU DO NADA. / ELE FEZ BARULHO."
+    },
+    {
+      "id": "s03",
+      "start": 8.38,
+      "end": 15.38,
+      "kind": "problem",
+      "desc": "4 ondas coloridas (TIRO, PASSO, MÚSICA, CALL) colapsando num nó caótico no centro: TUDO EMBOLADO NA CABEÇA."
+    },
+    {
+      "id": "s04",
+      "start": 15.38,
+      "end": 18.64,
+      "kind": "problem",
+      "desc": "Ondas caóticas pulsando com vários ícones (?) flutuando: DE ONDE VEM?"
+    },
+    {
+      "id": "s05",
+      "start": 18.64,
+      "end": 25.98,
+      "kind": "product",
+      "desc": "Foto real recortada do QKZ Enzo transparente entrando em destaque + callout no driver dinâmico dourado visível na carcaça cristal: QKZ ENZO. / DRIVER DINÂMICO."
+    },
+    {
+      "id": "s06",
+      "start": 25.98,
+      "end": 31.92,
+      "kind": "mechanism",
+      "desc": "Dois fones reais QKZ Enzo lado a lado (L · ESQUERDA e R · DIREITA) acendendo ondas verdes separadas: CADA LADO SEPARADO."
+    },
+    {
+      "id": "s07",
+      "start": 31.92,
+      "end": 34.5,
+      "kind": "result",
+      "desc": "Mira reticular verde tática travando no ponto vermelho entre os dois fones: VIRA ANTES DELE APARECER."
+    },
+    {
+      "id": "s08",
+      "start": 34.5,
+      "end": 40.36,
+      "kind": "mechanism",
+      "desc": "Foto real destacando a ponteira de silicone + ondas externas TV, CACHORRO e PANELA barradas antes do fone: BARULHO DA CASA FICA FORA."
+    },
+    {
+      "id": "s09",
+      "start": 40.36,
+      "end": 43.64,
+      "kind": "mechanism",
+      "desc": "Onda âmbar espessa de sub-bass + brilho quente + callout Explosão que treme: GRAVE FORTE."
+    },
+    {
+      "id": "s10",
+      "start": 43.64,
+      "end": 47.16,
+      "kind": "mechanism",
+      "desc": "Onda senoidal fina verde-limão de alta frequência + callout Recarga atrás da parede: AGUDO LIMPO."
+    },
+    {
+      "id": "s11",
+      "start": 47.16,
+      "end": 51.9,
+      "kind": "product",
+      "desc": "Foto real do QKZ Enzo + foto real do microfone do cabo com callouts MICROFONE, Gancho atrás da orelha e + CASE: MIC, GANCHO E CASE."
+    },
+    {
+      "id": "s12",
+      "start": 51.9,
+      "end": 57.69,
+      "kind": "cta",
+      "desc": "Radar tático virando e travando X laranja no inimigo (ESCUTOU PRIMEIRO. ATIROU PRIMEIRO.) -> foto real QKZ Enzo + CTA laranja CARRINHO LARANJA + seta."
+    }
+  ]
+}

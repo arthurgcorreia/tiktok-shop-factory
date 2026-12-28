@@ -308,7 +308,7 @@ def scenes2d(P, dry=False):
     scenes = []
     for sh in tl["shots"]:
         x = by[sh["id"]]; prm = dict(x.get("params") or {})
-        spec = manifest(x["piece"]).get("params", {})
+        spec = {} if x["piece"] == "custom" else manifest(x["piece"]).get("params", {})
         if "TALK" in spec and "TALK" not in prm:
             prm["TALK"] = [[round(max(0, w["start"] - sh["start"]), 3), round(min(sh["end"], w["end"]) - sh["start"], 3)] for w in ws if w["end"] > sh["start"] and w["start"] < sh["end"]]
         scenes.append(dict(id=sh["id"], piece=x["piece"], start=sh["start"], end=sh["end"], params=prm))
