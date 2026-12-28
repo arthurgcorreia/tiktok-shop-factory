@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "fone-gamer-qkz-enzo-2d-v1",
+      "productName": "Fone de Ouvido Intra-Auricular Gamer QKZ Enzo Pro com Microfone",
+      "caption": "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer",
+      "cartCta": "QKZ ENZO AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-28T23:08:49Z",
+      "commitSha": "7098f84446c49898a2ce57bf85aa23b736b17336",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 5471196,
+      "videoSha1": "74cd7206c36c2cc5d028b1eac67b6edad713b7f2",
+      "coverBytes": 282477,
+      "coverSha1": "bd7ca4320fd69a11afd59408722902665be68147",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@marcos_vendas01/video/7721754800571960628"
+    },
+    {
       "id": "depilador-4em1-3d-v1",
       "productName": "Depilador Elétrico Feminino 4 em 1 Recarregável USB",
       "caption": "Cera dói, pinça demora e gilete irrita? Olha esse 4 em 1 ✨ #tiktokshopbrasil #depilacao #autocuidado #beleza #dicasdebeleza",
