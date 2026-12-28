@@ -1,0 +1,153 @@
+{
+ "slug": "facas-laminas-caos-aura-v1",
+ "createdAt": "2026-12-28",
+ "format": "2d-hyperframes",
+ "editFormat": "drop-aura",
+ "productName": "Utensílio culinário temático Lâminas do Caos (faca + cutelo) para churrasco",
+ "caption": "O pai do churrasco vai entender esse presente na hora. Lâminas do Caos na tábua, e o drop chega junto. #tiktokshop #churrasco #presente #games #achadinhos",
+ "cartCta": "LAMINAS DO CAOS AQUI",
+ "spokenCta": "Sem CTA falado (edit musical sem narração); o texto do botão interno seria 'laminas do caos aqui'.",
+ "commentQuestion": "Seu pai é fã de churrasco?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.614,
+ "dropSeconds": 16.46,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Sem narração (edit musical)",
+  "voiceId": null,
+  "model": null,
+  "narration": false,
+  "settings": "Sem voz ElevenLabs: trilha original sound - Loragreen.bh do TikTok, com tipografia cinética no ritmo."
+ },
+ "narrationPlan": {
+  "voiceCount": 1,
+  "cast": [],
+  "lines": [
+   {
+    "scene": "build-up 0–16,46 s",
+    "speaker": "texto em tela",
+    "text": "O QUE / PAI? / DA MORTE / ME DERROTAR. / DO DESTINO / E VOCÊ / O FIM DESTE DIA.",
+    "intonation": "Sem fala; texto bold maiúsculo com glow mudando de cor no ritmo da música."
+   },
+   {
+    "scene": "pré-drop",
+    "speaker": "texto em tela",
+    "text": "EU VOU TER",
+    "intonation": "Sem fala; tensão antes do drop."
+   },
+   {
+    "scene": "drop 16,46 s",
+    "speaker": "música",
+    "text": "(drop da faixa)",
+    "intonation": "Flash e tremor no grave; corte seco para o produto."
+   },
+   {
+    "scene": "revelação 16,46–26,8 s",
+    "speaker": "música",
+    "text": "(tomadas reais do produto na tábua)",
+    "intonation": "Sem fala; cortes rápidos sincronizados com a batida."
+   }
+  ],
+  "copyNotes": "Edit drop-aura sem narração falada: a copy é a tipografia cinética em tela e a legenda da postagem."
+ },
+ "referenceBlueprint": {
+  "status": "ready",
+  "createdAt": "2026-12-28",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@henri09.0/video/7717092158255140116",
+  "referenceViews": 3500000,
+  "formatObserved": "edit",
+  "editFormat": "drop-aura",
+  "durationS": 27.17,
+  "hook": "Close de carne sendo cortada com a legenda 'se seu pai é fã de churrasco acho que você acabou de acha o presente perfeito.' e corte para um edit em preto e branco de Kratos (God of War) sentado no trono, com a mesma legenda fixa no centro.",
+  "visualStyle": "Edit de aura: montagem de cenas de Kratos em preto e branco, alto contraste, com texto centralizado; depois do drop, filmagem real colorida do produto sobre a tábua de madeira.",
+  "characters": "Kratos (God of War) em cenas do edit, sério, no trono e em closes; mãos reais manuseando as lâminas na parte do produto.",
+  "sets": "Salão escuro com colunas e trono (cenas de Kratos); tábua redonda de madeira clara com as duas lâminas (parte do produto).",
+  "palette": "Preto e branco de alto contraste no build-up; madeira clara, aço azulado e cabo escuro com detalhes dourados na revelação do produto.",
+  "framing": "Vertical 9:16. Kratos centralizado em plano médio/close; legenda no centro. Produto em plano de cima sobre a tábua, ocupando o centro do quadro.",
+  "camera": "Cortes entre planos de Kratos com leve movimento; na parte do produto, câmera fixa de cima enquanto as mãos pegam, giram e mostram as lâminas.",
+  "cuts": "0 até ~16,5 s: build-up com Kratos e a legenda do presente; ~16,5 s: drop da música e revelação do produto; ~16,5–27 s: tomadas reais das Lâminas do Caos na tábua, cortes rápidos no ritmo.",
+  "transitions": "Cortes secos; corte seco no drop para a revelação do produto.",
+  "captions": "Legenda fixa central em letras brancas minúsculas com sombra: 'se seu pai é fã de churrasco acho que você acabou de acha o presente perfeito.'",
+  "narrative": "Promessa de presente para o pai fã de churrasco durante o build-up; no drop, o produto aparece como o presente.",
+  "voices": "Sem narração; só a música e o texto em tela.",
+  "sound": "original sound - Loragreen.bh (https://www.tiktok.com/music/audio-7651058700648286983), com drop por volta de 16,5 s.",
+  "productMedia": "Na referência, o produto aparece só em filmagem real. Nesta entrega a revelação também usa um único vídeo de terceiro; a partir de 28/12/2026 10:22 BRT os próximos vídeos devem combinar vários vídeos e fotos reais de fontes diferentes (AGENTS.md 2.5)."
+ },
+ "referenceReplication": {
+  "hook": "Build-up com as cenas em preto e branco de Kratos no trono, como na referência, antes de mostrar o produto.",
+  "visualStyle": "Edit de aura em preto e branco de alto contraste no build-up, com filtro CC, vinheta e revelação colorida do produto real depois do drop.",
+  "characters": "Kratos nas cenas do build-up, como na referência; mãos reais com as lâminas na revelação.",
+  "sets": "Salão escuro com trono no build-up; tábua redonda de madeira na revelação do produto.",
+  "palette": "Preto e branco no build-up; madeira clara e aço na revelação.",
+  "framing": "Vertical 9:16, personagem centralizado no build-up e produto centralizado sobre a tábua.",
+  "camera": "Cortes entre planos de Kratos; câmera de cima acompanhando as mãos com as lâminas.",
+  "cuts": "Build-up até o drop em 16,46 s; depois cortes rápidos das tomadas reais do produto no ritmo da batida.",
+  "transitions": "Cortes secos, com flash e tremor no drop.",
+  "captions": "Tipografia bold maiúscula com glow trocando de cor (branco, dourado, laranja, vermelho), no padrão de edição de alto nível da seção 2.4.",
+  "narrative": "Build-up de aura e, no drop, a revelação das Lâminas do Caos como presente para o pai do churrasco.",
+  "voices": "Sem narração, como a referência; só música e texto em tela.",
+  "sound": "Mesmo som da referência: original sound - Loragreen.bh, drop em 16,46 s."
+ },
+ "render": {
+  "pieces": [
+   "custom"
+  ],
+  "engine": "ffmpeg + limpeza neural LaMa por quadro",
+  "resolution": "1080x1920",
+  "fps": 30
+ },
+ "prerenderChecks": {
+  "followsReferenceConstruction": true,
+  "hookHowItWorks2s": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true
+ },
+ "prerenderNotes": {
+  "hookHowItWorks2s": "Gancho no primeiro frame e primeiro segundo: Kratos em preto e branco no trono com a tipografia 'O QUE', abrindo o build-up de aura.",
+  "character": "O personagem Kratos aparece desde o primeiro frame e conduz o build-up até o drop.",
+  "realProductCutoutLate": "Produto revelado no drop em 16,46 s (61,4%), somente em filmagem real original. Observação do Arthur em 28/12/2026: esta entrega usou um único vídeo de terceiro para o produto; ele aprovou postar assim mesmo, e os próximos devem misturar vários vídeos e fotos reais de fontes diferentes.",
+  "socialProof": "Sem número real de vendas; socialProofUnavailable = true.",
+  "noAiImageVideo": "Sem imagem ou vídeo de produto gerado por IA; LaMa usado só para remover texto original dos quadros do build-up.",
+  "coverDeliverable": "Capa dedicada com título 'O PRESENTE DO CHURRASCO'."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "reference": "https://www.tiktok.com/@henri09.0/video/7717092158255140116",
+ "referenceUrl": "https://www.tiktok.com/@henri09.0/video/7717092158255140116",
+ "referenceViews": 3500000,
+ "audioUrl": "https://www.tiktok.com/music/audio-7651058700648286983",
+ "audioLabel": "original sound - Loragreen.bh",
+ "audio": {
+  "music": "original sound - Loragreen.bh",
+  "audioUrl": "https://www.tiktok.com/music/audio-7651058700648286983",
+  "dropSeconds": 16.46
+ },
+ "coverNotes": "Capa dedicada 1080x1920: Kratos em preto e branco ao fundo, título bold 'O PRESENTE DO CHURRASCO' em branco no topo dentro da zona segura, e quadro com borda laranja brilhante mostrando a filmagem real das duas Lâminas do Caos sobre a tábua de madeira, sem cobrir o rosto.",
+ "hashtagCounts": {
+  "#tiktokshop": 192061623,
+  "#churrasco": 1147028,
+  "#presente": 1871411,
+  "#games": 21405429,
+  "#achadinhos": 7362266
+ },
+ "visualQaReview": "Revisão quadro a quadro do vídeo final: resquícios de texto do clipe original no build-up removidos com limpeza neural LaMa nos 496 quadros antes do drop; tipografia bold maiúscula com glow; flash e tremor no drop em 16,46 s; produto só em filmagem real.",
+ "approvedByArthur": "28/12/2026: 'Mas vou postar esse aí do jeito que está. Já pode colocar no app, tá?'",
+ "published": false
+}

@@ -62,3 +62,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **garrafa-termica-calor-2d-v1** (2026-12-27, 2D HyperFrames): **Gancho:** "Por que o gelo some tão rápido num copo comum?" | **Legenda:** "Por que o gelo some tão rápido no seu copo? 🧊 #tiktokshopbrasil #garrafatermica #curiosidades #ciencia #dicasdecasa"
 
 - **cera-cabelo-fixacao-2d-v1** (2026-12-27, 2D HyperFrames): **Gancho:** "Penteou o cabelo, e ele levantou de novo?" | **Legenda:** "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀 #tiktokshopbrasil #cabelo #penteado #frizz #curiosidades"
+
+- **facas-laminas-caos-aura-v1** (2026-12-28, edit drop-aura): **Gancho:** visual, Kratos em preto e branco no trono com a tipografia "O QUE" no primeiro frame (sem narração) | **Legenda:** "O pai do churrasco vai entender esse presente na hora. Lâminas do Caos na tábua, e o drop chega junto. #tiktokshop #churrasco #presente #games #achadinhos"

@@ -536,6 +536,18 @@
       ],
       "source": "deliveries/cera-cabelo-fixacao-2d-v1/deliverable.json",
       "notes": "Produção noturna 2D HyperFrames slot #3 (27/12/2026), referência @felpera_s (7718199819994418440). Produto real apenas em foto original recortada; voz Will eleven_v4."
+    },
+    {
+      "slug": "facas-laminas-caos-aura-v1",
+      "format": "drop-aura",
+      "spokenHook": "Sem narração; gancho visual com Kratos em preto e branco e a tipografia 'O QUE' no primeiro frame",
+      "captionHook": "O pai do churrasco vai entender esse presente na hora.",
+      "usedHookPhrases": [
+        "O QUE",
+        "O pai do churrasco vai entender esse presente na hora."
+      ],
+      "source": "deliveries/facas-laminas-caos-aura-v1/deliverable.json",
+      "notes": "Edit drop-aura (28/12/2026), referência @henri09.0 (7717092158255140116, 3,5 mi views), som original sound - Loragreen.bh. Produto revelado no drop em 16,46 s em filmagem real."
     }
   ]
 }
