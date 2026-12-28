@@ -480,15 +480,17 @@ def blender(P, dry=False):
     words = read_json(P.p("audio", "tx", "transcript.json"))
     if not s or not words: raise StageError("precisa de script.json e da voz (factory voice %s)" % P.slug)
     tl = build_timeline(P, s, words)
-    mn, mx = C.get("video.min_seconds") or 45, C.get("video.max_seconds") or 60
-    if not (mn <= tl["duration"] <= mx + 0.5):
+    from tsf.edit_format import duration_window, edit_format_of, reveal_error, reveal_ok
+    fmt = edit_format_of(s)
+    mn, mx = duration_window(fmt, C.get("video.min_seconds") or 45, C.get("video.max_seconds") or 60)
+    if not (mn <= tl["duration"] <= mx):
         msg = "duração %.1f s fora de %s–%s s: ajuste o voiceText" % (tl["duration"], mn, mx)
         if dry: log(msg + " (dry-run segue)", kind="warn")
         else: raise StageWaiting(msg)
     write_json(P.p("timeline.json"), tl)
     ov = build_overlay(P, s, words, tl)
-    if not 0.65 <= ov["productRevealPct"] <= 0.85:
-        msg = "produto real entra em %.0f%% (precisa 65–85%%, alvo 75%%): mude productShotId/startWord" % (ov["productRevealPct"] * 100)
+    if not reveal_ok(ov["productRevealPct"], fmt):
+        msg = reveal_error(ov["productRevealPct"], fmt)
         if dry: log(msg + " (dry-run segue)", kind="warn")
         else: raise StageWaiting(msg)
     write_json(P.p("overlay.json"), ov)

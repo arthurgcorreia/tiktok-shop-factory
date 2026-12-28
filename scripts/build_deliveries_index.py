@@ -17,6 +17,7 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if REPO not in sys.path:
     sys.path.insert(0, REPO)
+from tsf.audio_link import audio_fields_from
 from tsf.reference import extract_tiktok_reference
 DEFAULT_OUT = os.path.join(REPO, "deliveries", "index.json")
 REQUIRED_FILES = ("card.json", "deliverable.json", "video-web.mp4", "cover.jpg")
@@ -194,6 +195,11 @@ def build_index(repo=None):
             )
             if reference_url:
                 item["referenceUrl"] = reference_url
+            audio_url, audio_label = audio_fields_from(card, deliv)
+            if audio_url:
+                item["audioUrl"] = audio_url
+                if audio_label:
+                    item["audioLabel"] = audio_label
             entries.append(item)
 
     entries.sort(key=lambda item: item["id"])

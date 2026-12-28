@@ -12,7 +12,8 @@ Desde 28/12/2026 o 2D **não** é o padrão de produção. Use este formato só 
 - Caminho padrão: `"piece": "custom"` e HTML próprio em `work/<slug>/scenes/<shot>.html`, copiando enquadramento, paleta, personagem, cortes e legendas da referência.
 - Peças de `library/pieces/` só entram se coincidirem com o original e estiverem validadas.
 - **PROIBIDO** montar vídeo novo com no mínimo 6 peças da família `2d-v2-infografico` (`split-vs`, `day-timeline`, `hero-scene`, `xray-mechanism`, `gauge-meter`, `compare-items`, `product-scale`, `cta-pedestal`). `tools/visual-reference-qa.py` bloqueia essa repetição em entrega nova.
-- Produto só em foto original real (`AGENTS.md` › 2.1).
+- Produto só em foto ou vídeo original real (`AGENTS.md` › 2.1).
+- Edição de alto nível adaptável (`AGENTS.md` › 2.4) e formatos drop/surpresa (`AGENTS.md` › 2.5) valem também no 2D, sem template fixo.
 - Sem imagem ou vídeo gerado por IA.
 - Encode 1080x1920, 30 fps.
 
@@ -22,7 +23,7 @@ As peças `2d-v2-infografico` e o primeiro vídeo `deliveries/hand-grip-2d-v1/` 
 ## Produto real: PROIBIDO recriar ou modelar o produto em código (obrigatório desde 24/12/2026, 08:42 BRT, pedido do Arthur)
 - **PROIBIDO recriar ou modelar o produto em código** em 2D (SVG, HTML, CSS, Canvas, peças da `library/`, HyperFrames).
 - **PROIBIDO inventar ou mostrar peças/mecanismos internos do produto que não existem no produto original.**
-- **Sempre que falar do produto ou mostrá-lo em tela**, inclusive na capa (`cover.jpg`), **use APENAS as imagens/fotos originais reais do produto**.
+- **Sempre que falar do produto ou mostrá-lo em tela**, inclusive na capa (`cover.jpg`), **use APENAS as imagens/fotos ou os vídeos originais reais do produto**.
 - Pode ilustrar em 2D o que **não** é o produto: personagem, anatomia, objetos de contexto, metáforas, cenários e gráficos.
 - Regra completa: `AGENTS.md` › 2.1.
 

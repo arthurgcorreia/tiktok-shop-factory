@@ -12,6 +12,8 @@ Antes de `factory voice`, preencha:
 
 Will (`CstacWqMhJQlnfLPxRG4`) só quando a referência não pedir outro narrador. Modelo `eleven_v4`. Vozes rejeitadas proibidas. Guia manual: `factory voice <slug> --guide`.
 
-Shots: siga os cortes da referência. `startWord` = palavras da fala onde o corte acontece. Produto só em foto original real.
+Shots: siga os cortes da referência. `startWord` = palavras da fala onde o corte acontece. Produto só em foto ou vídeo original real.
+`editFormat`: `reference` (padrão), `drop-aura` (desfecho no drop / farmando aura) ou `surprise-reveal`. Edição de alto nível adaptável: `AGENTS.md` › 2.4 — nunca crave clipe ou template fixo.
+Se o som for reutilizado do TikTok, copie `audioUrl` / `audioLabel` do research.
 Hashtags: no máximo 5 — exatamente uma `#tiktokshopbrasil` e tags ≥ 50 mil posts (nunca < 15 mil), nunca `#fyp/#viral/#foryou`. Confira com `tools/check-hashtags.py --from contracts/script.json --write`.
 Preencha `checks.followsReferenceConstruction` e `cover.notes`. Troque `status` para `ready` e rode `factory script <slug>`.

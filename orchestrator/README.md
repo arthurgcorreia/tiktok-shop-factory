@@ -13,7 +13,7 @@ Qualquer IA (Claude, Grok, Gemini/Antigravity, Codex ou outra) começa **aqui**,
 
 ## Onde cada um trabalha e renderiza
 
-- **Formato:** desde 28/12/2026 o padrão é o **3D**, replicando a referência viral (`factory blueprint`). Garimpo: `--prefer-format 3d`. Vídeo original: `factory 3d --original --slug <slug>`. O 2D (`/2d`) só quando pedido. Sem os bonecos 3D proibidos (`AGENTS.md` › 2.0 e 2.2). Gancho: `analytics/GANCHOS.md`.
+- **Formato:** desde 28/12/2026 o padrão é o **3D**, replicando a referência viral (`factory blueprint`). Garimpo: `--prefer-format 3d`. Vídeo original: `factory 3d --original --slug <slug>`. O 2D (`/2d`) só quando pedido. Sem os bonecos 3D proibidos (`AGENTS.md` › 2.0 e 2.2). Gancho: `analytics/GANCHOS.md`. Edição de alto nível adaptável: `AGENTS.md` › 2.4. Formatos drop/surpresa: `AGENTS.md` › 2.5. Entrega pode levar `audioUrl` opcional.
 - **Render 3D:** 1º RunPod GPU econômica (padrão do `factory render` desde 18/12/2026; desde 23/12/2026 fila RTX 3070 → A5000 → A4000 → 3080 / 3080 Ti / A4500 / 4070 Ti / 4000 Ada, Community Cloud primeiro pelo menor preço, depois Secure Cloud; fallback automático só 3090/3090 Ti, nunca GPUs caras como 4090); 2º Blender local-cpu na nuvem do Grok Bot, só como fallback (sem RUNPOD_API_KEY ou se o RunPod falhar). Sempre 720x1280, 6 amostras, OIDN, `--existing skip`.
 - **Antigravity:** faz todo o trabalho, render incluso, exclusivamente na nuvem dele. Nunca no PC do Arthur, nunca no RunPod.
 

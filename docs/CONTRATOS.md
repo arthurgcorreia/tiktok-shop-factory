@@ -17,6 +17,8 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 | `productName` | nome EXATO do produto no TikTok Shop BR (produção e QA; o app de postagem não mostra mais esse campo) |
 | `productId`, `tiktokShopUrl` | id/URL do produto (pré-preenchidos pela âncora do vídeo de referência, quando a página expõe) |
 | `referenceUrl` | link real do vídeo de referência no TikTok (`vt.tiktok.com`, `vm.tiktok.com` ou `tiktok.com/@…/video/…`). Obrigatório desde 26/12/2026: o Arthur abre esse vídeo para adicionar o produto pela cesta amarela. YouTube, página de produto ou link inventado reprova. Vídeo original também exige esse link. |
+| `audioUrl` | opcional desde 28/12/2026. Link do som/áudio reutilizado no TikTok (`/music/…`, atalho `vt`/`vm`/`t`, ou o vídeo de onde o som sai). Omita se o vídeo não usa som reutilizado. YouTube, Spotify ou URL inventada reprova. |
+| `audioLabel` | opcional. Nome do som, só junto com `audioUrl`. |
 | `searchTerm` + `searchTermEvidence` | opcional e legado. Entrega nova não exige e não usa Creator Search Insights. Card antigo com o campo continua válido. |
 | `soldCount` | `null` ou `{value, text: "+X mil vendidos", window, sourceUrl, checkedAt}` — **sem fonte = null** |
 | `soldCountNote`, `priceRange`, `whyProduct`, `trend` | texto com fontes (TokConnect, FastMoss, Kalodata, Shopee/ML como apoio) |
@@ -38,7 +40,9 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 | `socialProofText` / `socialProofUnavailable` | "+X mil vendidos" só se `research.soldCount` tem fonte; senão `null` + `true` |
 | `title` | 2 linhas do título do gancho. Frase curta da cena (ex.: ["seu sofá", "mente"]). Desde 18/12/2026 não há título proibido nem obrigatório. |
 | `shots[]` | `{id: "sNN", kind, startWord, desc, innerCuts?}` — `startWord` = 1–3 palavras da fala onde o shot começa; ~18–24 shots (troca a cada 2–3 s). `kind` ∈ hook, problem, mechanism, satisfying, myth, wrong, tip, product, proof, howto, cta, other (precisa ter hook, mechanism, satisfying, myth, wrong, product, cta) |
-| `productShotId` | primeiro shot com a foto real (o CLI exige que caia entre 65–85% do vídeo) |
+| `editFormat` | `reference` (padrão: replica a referência), `drop-aura` (desfecho no drop) ou `surprise-reveal` (vídeo de surpresa). Desde 28/12/2026. |
+| `audioUrl` / `audioLabel` | opcionais; o mesmo contrato do research. Copiados para `deliverable.json` e `card.json`. |
+| `productShotId` | primeiro shot com a foto ou o vídeo real do produto. No explicador o CLI exige 65–85%. Em `drop-aura` / `surprise-reveal` o produto entra no drop/virada (28–88%). |
 | `pills[]` | `{text, style (white/blue/red/yellow/green/orange), emoji, slot S1/S2 ou [x,y], at (palavra da fala) ou t0, dur?}`; a pílula com o texto do `cartCta` fica até o fim |
 | `icons[]` | `{emoji, at ou t0, dur, pos [x,y], cross?, check?}` |
 | `arrowAt` | palavra onde a seta pro carrinho começa (padrão "toca") |
@@ -56,4 +60,4 @@ Gerado por `factory blender` de `templates/blender-3d-explainer/scenes_template.
 Ajuste fino depois de ouvir/rodar o audio-qa: lista de `{"t": 6.17, "type": "transition", "levelDb": -1, "shift": 0, "file": "transition/x.wav", "add": false}`. Rode `factory sfx <slug>`, `mix` e `qa` de novo.
 
 ## Arquivos gerados automaticamente (não editar à mão)
-`timeline.json` (shots/cortes a partir das palavras da voz), `scene-plan.json` (o que a retenção mapeia), `overlay.json` (tempos de título/pílulas/ícones/seta/capa), `audio/tx/transcript.json` (alinhamento da ElevenLabs), `audio/sfx_timeline.json`, `audio/out/plan.json`, `deliverable.json` (inclui `referenceUrl`), `app/card.json` (legenda, capa, vídeo e `referenceUrl`).
+`timeline.json` (shots/cortes a partir das palavras da voz), `scene-plan.json` (o que a retenção mapeia), `overlay.json` (tempos de título/pílulas/ícones/seta/capa), `audio/tx/transcript.json` (alinhamento da ElevenLabs), `audio/sfx_timeline.json`, `audio/out/plan.json`, `deliverable.json` (inclui `referenceUrl` e, se houver, `audioUrl`/`audioLabel`), `app/card.json` (legenda, capa, vídeo, `referenceUrl` e, se houver, `audioUrl`/`audioLabel`). O empacotador `scripts/build_deliveries_index.py` copia esses campos opcionais para `deliveries/index.json`. Entrega antiga sem `audioUrl` continua válida.

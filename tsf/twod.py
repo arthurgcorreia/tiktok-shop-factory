@@ -332,8 +332,10 @@ def scenes2d(P, dry=False):
     if "arrow" in sem: ov["arrowT0"] = sem["arrow"]["t"]
     ov.update(pills=pills, icons=[], captionStart=cstart, socialProofText=sem.get("proof", {}).get("text") or s.get("socialProofText"),
               format="2d", pieces=res["pieces"], titleT=sem.get("title", {}).get("t"))
-    if not 0.65 <= ov["productRevealPct"] <= 0.85:
-        raise StageWaiting("produto real entra em %.0f%% (precisa 65–85%%)" % (ov["productRevealPct"] * 100))
+    from tsf.edit_format import edit_format_of, reveal_error, reveal_ok
+    fmt = edit_format_of(s, c)
+    if not reveal_ok(ov.get("productRevealPct"), fmt):
+        raise StageWaiting(reveal_error(ov.get("productRevealPct"), fmt))
     write_json(P.p("timeline.json"), tl); write_json(P.p("overlay.json"), ov); write_json(P.p("scene-spec-2d.json"), spec)
     os.makedirs(P.p("events"), exist_ok=True); write_json(P.p("events", "pieces2d.json"), res["events"])
     from tools.tiktok_insights.timeline import write_scene_plan

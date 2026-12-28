@@ -98,6 +98,7 @@ def check_delivery(folder):
     # productName/cartCta continuam no card antigo e no QA interno; o app de postagem
     # desde 26/12/2026 usa vídeo, capa, legenda e o link do vídeo de referência.
     sys.path.insert(0, REPO)
+    from tsf.audio_link import validate_optional_audio
     from tsf.reference import extract_tiktok_reference, is_tiktok_video_url, reference_required
     ref = extract_tiktok_reference(
         card.get("referenceUrl"),
@@ -114,6 +115,18 @@ def check_delivery(folder):
             errors.append("%s: card.json referenceUrl não é vídeo do TikTok" % slug)
         elif not str(card.get("referenceUrl") or "").strip():
             errors.append("%s: card.json sem referenceUrl do TikTok" % slug)
+    errors.extend(
+        validate_optional_audio(
+            card.get("audioUrl") if "audioUrl" in card else deliverable.get("audioUrl"),
+            card.get("audioLabel") if "audioLabel" in card else deliverable.get("audioLabel"),
+            where=slug,
+        )
+    )
+    if "audioUrl" in deliverable or "audioLabel" in deliverable:
+        errors.extend(validate_optional_audio(deliverable.get("audioUrl"), deliverable.get("audioLabel"), where=slug + " deliverable.json"))
+    if str(card.get("audioUrl") or "").strip() and str(deliverable.get("audioUrl") or "").strip():
+        if str(card.get("audioUrl")).strip() != str(deliverable.get("audioUrl")).strip():
+            errors.append("%s: audioUrl do card.json diverge do deliverable.json" % slug)
     # searchTerm em card antigo é retrocompatível; entrega nova não exige.
     sys.path.insert(0, os.path.join(REPO, "tools"))
     from importlib.machinery import SourceFileLoader
