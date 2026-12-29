@@ -96,3 +96,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **climatizador-elgin-smart-aang-aura-v1** (2026-12-29, drop-aura Aang / Avatar: A Lenda de Aang): **Gancho:** "Falta um vento nessa casa" | **Legenda:** "Sua casa parece um forno? Conheça o climatizador Elgin Smart Frio. #tiktokshopbrasil #verao #calor #dicasdecasa #elgin"
 
 - **adesivo-hidrocoloide-espinhas-3d-v1** (2026-12-29, 3D): **Gancho:** "Que mágica esse adesivo faz na espinha?" | **Legenda:** "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne"
+
+- **sea-salt-better-3d-v1** (2026-12-29, 3D): **Gancho:** "Já reparou que seu cabelo fica melhor depois de um dia na praia?" | **Legenda:** "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados"

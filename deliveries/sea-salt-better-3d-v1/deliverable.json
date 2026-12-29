@@ -1,0 +1,650 @@
+{
+  "slug": "sea-salt-better-3d-v1",
+  "createdAt": "2026-12-29",
+  "format": "3d-explainer",
+  "productName": "Spray Texturizador Sea Salt Better 200ml",
+  "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",
+  "cartCta": "SEA SALT AQUI",
+  "spokenCta": "Toca em Sea Salt aqui embaixo.",
+  "commentQuestion": "Você prefere cabelo fosco ou com brilho?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.466,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.03, loudnorm -16",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Corte do couro cabeludo e comparação entre água do mar, gel, pomada e spray, seguindo a referência.",
+    "hookHowItWorks2s": "Abertura imediata no bloco de cabelo com pergunta sobre o efeito da praia.",
+    "crossSectionMechanism": "Corte do couro cabeludo e comparação entre água do mar, gel, pomada e spray, seguindo a referência.",
+    "satisfyingResult": "Corte do couro cabeludo e comparação entre água do mar, gel, pomada e spray, seguindo a referência.",
+    "mythBusting": "Corte do couro cabeludo e comparação entre água do mar, gel, pomada e spray, seguindo a referência.",
+    "wrongWayCompared": "Corte do couro cabeludo e comparação entre água do mar, gel, pomada e spray, seguindo a referência.",
+    "realProductCutoutLate": "Primeiro produto real no s09, aos aproximadamente 46%, no mesmo momento da referência; alterna fotos oficiais, fotos do Mercado Livre e vídeos reais.",
+    "socialProof": "Sem prova social: nenhum número de vendas ou avaliação verificado; a estrela permanece apenas como decoração.",
+    "commentQuestion": "Pergunta falada no s17: Você prefere cabelo fosco ou com brilho?",
+    "visualChangeEvery3s": "Câmera em movimento constante e elementos animados dentro de cada plano.",
+    "noAiImageVideo": "Cenário e cabelo feitos em geometria Blender; produto somente em fotos e vídeos reais originais.",
+    "sfxLayerStandard": "Efeitos densos de gotas, cristais, gel, trânsito, pops e confetes, com música e mix em torno de -14 LUFS.",
+    "cartCtaFormat": "Toca em Sea Salt aqui embaixo.",
+    "maxFiveHashtags": "Cinco hashtags, incluindo exatamente uma #tiktokshopbrasil.",
+    "coverDeliverable": "Capa dedicada s_cover, salva antes do mix e restaurada depois.",
+    "relatableCharacter": "O cabelo representa quem tenta manter volume e se frustra com gel, pomada e cabelo murcho.",
+    "followsReferenceConstruction": "Segue as 18 cenas do blueprint, com a mesma praia, ordem narrativa, legendas e narração única."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Já reparou que seu cabelo fica melhor depois de um dia na praia? É a água do mar. Conforme ela evapora, o sal e os minerais ficam nos fios, que ganham aderência e se separam. O cabelo ganha volume e textura, sem tanto brilho. Aí você tenta o gel. O cabelo brilha, fica duro igual capacete e cria casquinhas. Então você passa pomada em excesso. Ela pesa, deixa o fio engordurado e o volume some antes do almoço. E se você fosse à praia toda manhã? Duas horas de trânsito, areia no carro e você chegando atrasado no trabalho. É aí que entra o Sea Salt da Better, um spray texturizador. A fórmula usa água marinha coletada em Noirmoutier, uma ilha na costa da França. Sulfato de magnésio e cloreto de sódio ajudam a criar a textura. E a glicerina ajuda a reter a hidratação dos fios. Borrifa no cabelo úmido, amassa as mechas com as mãos e deixa secar. Pode secar naturalmente ou usar o difusor. O cabelo fica com movimento e acabamento fosco, pronto pro dia a dia. Pronto! Você acabou de levar a praia pro seu banheiro. Toca em Sea Salt aqui embaixo. Prefere cabelo fosco ou com brilho?",
+  "research": {
+    "whyProduct": "Vídeo 3D brasileiro do @curiio.lab com 1.165.437 visualizações, região Brasil e cesta do TikTok Shop confirmada. O frasco da referência corresponde às fotos oficiais da Better.",
+    "priceRange": "R$ 85,00 na loja oficial Better em 29/12/2026; preço não citado no vídeo.",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://www.tiktok.com/@curiio.lab/video/7710014783654841620",
+  "referenceReplication": {
+    "hook": "Primeiro frame mostra um bloco 3D de couro cabeludo cheio de fios castanhos, numa praia ensolarada com céu azul e nuvens. A narração pergunta: 'Já reparou que o seu cabelo fica melhor depois de um dia de praia?'. A câmera avança imediatamente.",
+    "visualStyle": "Diorama 3D estilizado de brinquedo, formas arredondadas e materiais foscos tipo vinil, cores pastel saturadas, cenário contínuo de praia.",
+    "characters": "Não há pessoa humana na referência. O protagonista é o próprio cabelo, representado por blocos de couro cabeludo que reagem a água, gel, pomada e spray. Carros de brinquedo representam o trânsito.",
+    "sets": "Praia contínua com areia, linha do mar, céu azul e sol; guarda-sol listrado vermelho e branco, nuvens arredondadas, estrada cinza, corte do oceano e ilha, piso branco de banheiro no final.",
+    "palette": "{\"ceu\": [\"#6FA6DC\", \"#A9CBEF\"], \"areia\": [\"#F3E3B5\"], \"cabelo\": [\"#4A3025\", \"#6B4632\"], \"couro\": [\"#F0C9A0\", \"#E99A8C\", \"#D9534F\", \"#5B8FC7\"], \"agua\": [\"#79C7EE\"], \"gel\": [\"#55C98A\"], \"destaques\": [\"#F6D85B\", \"#E85B55\", \"#FFFFFF\"]}",
+    "framing": "Vertical 9:16. Blocos de cabelo ocupam a faixa central e toda a largura. Macros preenchem a tela com fios. Produto centralizado em primeiro plano. Legenda no centro.",
+    "camera": "Câmera quase sempre em movimento contínuo: avanços, recuos e travellings laterais de um bloco para o próximo, com pouca profundidade de campo nos macros.",
+    "cuts": "Apenas um corte forte detectado, em 67,7 s. A maioria das mudanças é feita por movimento de câmera dentro do mesmo cenário contínuo.",
+    "transitions": "Travellings laterais e aproximações; objetos surgem com pop; confetes na comemoração.",
+    "captions": "Uma palavra por vez, no centro da tela, branca, muito pesada, com contorno preto. Título final 'SEA SALT SPRAY' no topo.",
+    "narrative": "Pergunta curiosa sobre o cabelo depois da praia -> explicação do sal e magnésio -> tentativas frustradas com gel e pomada -> exagero cômico de ir à praia todo dia -> apresentação do produto -> origem e composição -> modo de uso -> resultado -> prova social -> conclusão -> chamada para o carrinho.",
+    "voices": "Um único narrador masculino, curioso, bem-humorado e conversacional. Frequência mediana medida geralmente entre 105 e 200 Hz. Will combina com esse registro.",
+    "sound": "Narração contínua, música leve e efeitos sonoros sincronizados: gotas, cristais, queda do gel, trânsito, pops e confetes. Intensidade da referência: -16 LUFS."
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "A referência usa um único narrador masculino, curioso e bem-humorado; o timbre grave e conversacional do Will combina com essa narrativa."
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[curious] Já reparou que seu cabelo fica melhor depois de um dia na praia?",
+        "emotion": "curiosidade imediata",
+        "intonation": "pergunta direta, subindo no final",
+        "pauses": "depois da pergunta completa",
+        "emphasis": "dia",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s02",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[intrigued] É a água do mar. Conforme ela evapora,",
+        "emotion": "mistério leve",
+        "intonation": "tom próximo de quem revela um segredo",
+        "pauses": "pausa breve após mar",
+        "emphasis": "água do mar",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s03",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[fascinated] o sal e os minerais ficam nos fios, que ganham aderência e se separam.",
+        "emotion": "admiração explicativa",
+        "intonation": "ritmo contínuo e claro",
+        "pauses": "pausa curta na vírgula",
+        "emphasis": "sal, minerais, atrito",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s04",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[happy] O cabelo ganha volume e textura, sem tanto brilho.",
+        "emotion": "satisfação",
+        "intonation": "entonações ascendentes na enumeração",
+        "pauses": "pausa ao terminar",
+        "emphasis": "volume, natural",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s05",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[matter-of-fact] Aí você tenta o gel. [disappointed] O cabelo brilha, fica duro igual capacete e cria casquinhas.",
+        "emotion": "frustração bem-humorada",
+        "intonation": "começa cotidiano e desce para decepção",
+        "pauses": "pausa depois de gel",
+        "emphasis": "gel, capacete",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s06",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[wry] Então você passa pomada em excesso. [frustrated] Ela pesa, deixa o fio engordurado e o volume some antes do almoço.",
+        "emotion": "desânimo cômico",
+        "intonation": "ritmo desacelerando em pesa e acaba",
+        "pauses": "pausa depois de pomada",
+        "emphasis": "pomada, pesa, almoço",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s07",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[amused] E se você fosse à praia toda manhã?",
+        "emotion": "ironia",
+        "intonation": "pergunta retórica com sorriso na voz",
+        "pauses": "pausa cômica antes da próxima cena",
+        "emphasis": "toda manhã",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s08",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[playful] Duas horas de trânsito, areia no carro e você chegando atrasado no trabalho.",
+        "emotion": "humor crescente",
+        "intonation": "acelera a lista de inconvenientes",
+        "pauses": "pausas curtas entre os itens",
+        "emphasis": "trânsito, atrasado",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s09",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[excited] É aí que entra o Sea Salt da Better, um spray texturizador.",
+        "emotion": "descoberta",
+        "intonation": "animação contida e clara",
+        "pauses": "pausa depois da apresentação",
+        "emphasis": "Sea Salt, Better",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s10",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[curious] A fórmula usa água marinha coletada em Noirmoutier, uma ilha na costa da França.",
+        "emotion": "curiosidade informativa",
+        "intonation": "desacelera em Noirmoutier para articular",
+        "pauses": "pausa curta após água marinha",
+        "emphasis": "Noirmoutier, França",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s11",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[matter-of-fact] Sulfato de magnésio e cloreto de sódio ajudam a criar a textura.",
+        "emotion": "explicativo",
+        "intonation": "dicção precisa e ritmo médio",
+        "pauses": "pausa final breve",
+        "emphasis": "sulfato de magnésio, cloreto de sódio",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s12",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[warm] E a glicerina ajuda a reter a hidratação dos fios.",
+        "emotion": "acolhedor",
+        "intonation": "fala suave e tranquila",
+        "pauses": "pausa curta na vírgula",
+        "emphasis": "glicerina, hidratação",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s13",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[friendly] Borrifa no cabelo úmido, amassa as mechas com as mãos e deixa secar.",
+        "emotion": "orientador",
+        "intonation": "três instruções curtas e ritmadas",
+        "pauses": "pausas entre instruções",
+        "emphasis": "borrifa, amassa, secar",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s14",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[upbeat] Pode secar naturalmente ou usar o difusor.",
+        "emotion": "leve",
+        "intonation": "entonação alternativa entre as duas opções",
+        "pauses": "pausa no ponto e vírgula",
+        "emphasis": "difusor, ar",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s15",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[satisfied] O cabelo fica com movimento e acabamento fosco, pronto pro dia a dia.",
+        "emotion": "satisfação",
+        "intonation": "tom relaxado e conclusivo",
+        "pauses": "pausa ao concluir",
+        "emphasis": "movimento, fosco",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s16",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[excited] Pronto! Você acabou de levar a praia pro seu banheiro.",
+        "emotion": "comemoração",
+        "intonation": "entonação alegre e expansiva",
+        "pauses": "pausa após Pronto",
+        "emphasis": "efeito de praia",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      },
+      {
+        "sceneId": "s17",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "text": "[friendly] Toca em Sea Salt aqui embaixo. [curious] Prefere cabelo fosco ou com brilho?",
+        "emotion": "convite",
+        "intonation": "convite natural seguido de pergunta ascendente",
+        "pauses": "pausa entre convite e pergunta",
+        "emphasis": "Sea Salt, fosco, brilho",
+        "rhythm": "ritmo moderado, cerca de três palavras por segundo"
+      }
+    ],
+    "copyNotes": "Conversa natural em pt-BR: pergunta sobre a praia, explicação dos minerais, tentativas frustradas com humor e solução com composição e modo de uso verificados. Sem prova social inventada."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29T02:18:06.835859-03:00",
+    "_instrucoes": "Assista a referência cena a cena (analysis/contact_*.jpg, cuts.json, transcript.json). Descreva a construção do original. O nosso vídeo replica essa construção: gancho, estilo, personagens, cenários, paleta, enquadramentos, câmera, cortes, transições, legendas, narrativa, vozes e som. Não imponha o visual de outro vídeo nosso. Produto só em foto original real. Troque status para 'ready'.",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7710014783654841620",
+    "formatObserved": "3d",
+    "durationS": 73.1,
+    "hook": "Primeiro frame mostra um bloco 3D de couro cabeludo cheio de fios castanhos, numa praia ensolarada com céu azul e nuvens. A narração pergunta: 'Já reparou que o seu cabelo fica melhor depois de um dia de praia?'. A câmera avança imediatamente.",
+    "visualStyle": "Diorama 3D estilizado de brinquedo, formas arredondadas e materiais foscos tipo vinil, cores pastel saturadas, cenário contínuo de praia.",
+    "characters": "Não há pessoa humana na referência. O protagonista é o próprio cabelo, representado por blocos de couro cabeludo que reagem a água, gel, pomada e spray. Carros de brinquedo representam o trânsito.",
+    "sets": "Praia contínua com areia, linha do mar, céu azul e sol; guarda-sol listrado vermelho e branco, nuvens arredondadas, estrada cinza, corte do oceano e ilha, piso branco de banheiro no final.",
+    "palette": {
+      "ceu": [
+        "#6FA6DC",
+        "#A9CBEF"
+      ],
+      "areia": [
+        "#F3E3B5"
+      ],
+      "cabelo": [
+        "#4A3025",
+        "#6B4632"
+      ],
+      "couro": [
+        "#F0C9A0",
+        "#E99A8C",
+        "#D9534F",
+        "#5B8FC7"
+      ],
+      "agua": [
+        "#79C7EE"
+      ],
+      "gel": [
+        "#55C98A"
+      ],
+      "destaques": [
+        "#F6D85B",
+        "#E85B55",
+        "#FFFFFF"
+      ]
+    },
+    "framing": "Vertical 9:16. Blocos de cabelo ocupam a faixa central e toda a largura. Macros preenchem a tela com fios. Produto centralizado em primeiro plano. Legenda no centro.",
+    "camera": "Câmera quase sempre em movimento contínuo: avanços, recuos e travellings laterais de um bloco para o próximo, com pouca profundidade de campo nos macros.",
+    "cuts": "Apenas um corte forte detectado, em 67,7 s. A maioria das mudanças é feita por movimento de câmera dentro do mesmo cenário contínuo.",
+    "transitions": "Travellings laterais e aproximações; objetos surgem com pop; confetes na comemoração.",
+    "captions": "Uma palavra por vez, no centro da tela, branca, muito pesada, com contorno preto. Título final 'SEA SALT SPRAY' no topo.",
+    "narrative": "Pergunta curiosa sobre o cabelo depois da praia -> explicação do sal e magnésio -> tentativas frustradas com gel e pomada -> exagero cômico de ir à praia todo dia -> apresentação do produto -> origem e composição -> modo de uso -> resultado -> prova social -> conclusão -> chamada para o carrinho.",
+    "voices": {
+      "count": 1,
+      "notes": "Um único narrador masculino, curioso, bem-humorado e conversacional. Frequência mediana medida geralmente entre 105 e 200 Hz. Will combina com esse registro."
+    },
+    "sound": "Narração contínua, música leve e efeitos sonoros sincronizados: gotas, cristais, queda do gel, trânsito, pops e confetes. Intensidade da referência: -16 LUFS.",
+    "productRevealPct": 0.4624,
+    "scenes": [
+      {
+        "id": "r01",
+        "t0": 0,
+        "t1": 3.3,
+        "visual": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
+        "speech": "Já reparou que o seu cabelo fica melhor depois de um dia de praia?",
+        "camera": "Plano médio frontal; câmera avança e desliza para a direita.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Plano médio frontal",
+        "voice": "narrador"
+      },
+      {
+        "id": "r02",
+        "t0": 3.3,
+        "t1": 6.5,
+        "visual": "Macro dos fios ondulados cobertos por gotas azuis de água do mar, que diminuem à medida que secam.",
+        "speech": "É a água do mar. Quando seca,",
+        "camera": "Aproximação rápida para macro.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Aproximação rápida para macro.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r03",
+        "t0": 6.5,
+        "t1": 10.5,
+        "visual": "Cristais brancos e rosados de sal e minerais ficam presos nos fios, que se separam uns dos outros.",
+        "speech": "o sal e o magnésio ficam presos no fio. Cada fio ganha aderência, se separa do vizinho",
+        "camera": "Macro lateral com leve órbita.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Macro lateral com leve órbita.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r04",
+        "t0": 10.5,
+        "t1": 14.1,
+        "visual": "Os fios ondulados e texturizados balançam; a câmera recua mostrando a base rosada do bloco e as nuvens.",
+        "speech": "e o cabelo ganha volume e textura sem brilho.",
+        "camera": "Recuo para plano médio.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Recuo para plano médio.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r05",
+        "t0": 14.1,
+        "t1": 19.4,
+        "visual": "Uma massa verde translúcida de gel desce em bolhas sobre outro bloco de cabelo e o deixa escuro, brilhante e rígido.",
+        "speech": "Então você tenta gel. O cabelo vira um capacete brilhante, duro e quebradiço.",
+        "camera": "Travelling lateral para o bloco seguinte.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Travelling lateral para o bloco seguinte.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r06",
+        "t0": 19.4,
+        "t1": 25.4,
+        "visual": "Uma bolota branca de pomada fica entre os fios; outro pedaço cinza aparece depois na estrada. Os fios ficam oleosos e murcham.",
+        "speech": "Então você tenta pomada. Ela pesa, deixa o fio oleoso e o volume murcha antes do almoço.",
+        "camera": "Travelling lateral e leve aproximação.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Travelling lateral e leve aproximação.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r07",
+        "t0": 25.4,
+        "t1": 29.0,
+        "visual": "Relógio grande ao fundo; blocos de cabelo alinhados junto a uma estrada de areia, com guarda-sóis.",
+        "speech": "Então você decide ir à praia toda manhã. Duas horas",
+        "camera": "Plano aberto, câmera acompanha lateralmente.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Plano aberto, câmera acompanha lateralmente.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r08",
+        "t0": 29.0,
+        "t1": 33.1,
+        "visual": "Carros de brinquedo vermelho e branco e azul passam pela estrada de areia; o bloco de cabelo fica atrás, próximo à faixa do mar.",
+        "speech": "de trânsito, areia no carro e você chega atrasado no trabalho.",
+        "camera": "Plano aberto com deslocamento lateral.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Plano aberto com deslocamento lateral.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r09",
+        "t0": 33.1,
+        "t1": 38.0,
+        "visual": "A câmera volta ao cabelo e a foto do frasco preto Better Sea Salt Spray surge em primeiro plano.",
+        "speech": "Finalmente, você conhece o Sea Salt Spray da Better.",
+        "camera": "Aproximação; produto entra crescendo.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Aproximação",
+        "voice": "narrador"
+      },
+      {
+        "id": "r10",
+        "t0": 38.0,
+        "t1": 43.9,
+        "visual": "Corte do oceano em azul e camadas de areia, ilha verde com mastro rosa; gota azul sobe por uma coluna até a superfície.",
+        "speech": "No centro da fórmula está Earth Marine Water, uma água marinha profunda, coletada na ilha de Noirmoutier, na França.",
+        "camera": "Travelling para a ilha; câmera desce levemente.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Travelling para a ilha",
+        "voice": "narrador"
+      },
+      {
+        "id": "r11",
+        "t0": 43.9,
+        "t1": 47.4,
+        "visual": "Frasco em primeiro plano; pequenos cristais coloridos flutuam acima do cabelo.",
+        "speech": "Sulfato de magnésio e cloreto de sódio criam a textura.",
+        "camera": "Retorno ao produto, aproximação lenta.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Retorno ao produto, aproximação lenta.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r12",
+        "t0": 47.4,
+        "t1": 50.6,
+        "visual": "O frasco permanece diante do cabelo enquanto gotas de hidratação aparecem.",
+        "speech": "E a glicerina segura a hidratação para não ressecar.",
+        "camera": "Leve órbita ao redor do produto.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Leve órbita ao redor do produto.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r13",
+        "t0": 50.6,
+        "t1": 54.2,
+        "visual": "Macro dos fios com gotas azuis claras e um sol amarelo enorme ao fundo.",
+        "speech": "Borrifa no cabelo úmido, amassa com as mãos e deixa secar.",
+        "camera": "Corte/movimento rápido para macro.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Corte/movimento rápido para macro.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r14",
+        "t0": 54.2,
+        "t1": 58.0,
+        "visual": "Sol amarelo parcialmente visível no alto; os fios ondulados ganham volume e balançam.",
+        "speech": "No sol ou no difusor, a textura fica ainda maior.",
+        "camera": "Macro com recuo suave.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Macro com recuo suave.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r15",
+        "t0": 58.0,
+        "t1": 63.7,
+        "visual": "Cabelo com acabamento fosco; estrela amarela surge ao lado dos fios, com o mar ao fundo.",
+        "speech": "Acabamento mate, uso diário e mais de mil avaliações com nota 4,9.",
+        "camera": "Plano médio, aproximação lenta.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Plano médio, aproximação lenta.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r16",
+        "t0": 63.7,
+        "t1": 67.3,
+        "visual": "Confetes coloridos caem; o frasco está sobre a areia, com o cabelo e a praia atrás.",
+        "speech": "Parabéns! Você acabou de levar a praia para o seu banheiro.",
+        "camera": "Plano médio do produto.",
+        "transitionOut": "corte seco",
+        "framing": "Plano médio do produto.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r17",
+        "t0": 67.3,
+        "t1": 70.5,
+        "visual": "Frasco centralizado sobre o piso branco, com fundo de cabelo e praia.",
+        "speech": "Toca no carrinho laranja e garante o seu Sea Salt Better.",
+        "camera": "Aproximação final.",
+        "transitionOut": "movimento contínuo de câmera",
+        "framing": "Aproximação final.",
+        "voice": "narrador"
+      },
+      {
+        "id": "r18",
+        "t0": 70.5,
+        "t1": 73.1,
+        "visual": "Tela final com o frasco e o título 'SEA SALT SPRAY' no alto.",
+        "speech": "silêncio",
+        "camera": "Plano final quase estável.",
+        "transitionOut": "fim",
+        "framing": "Plano final quase estável.",
+        "voice": "nenhuma"
+      }
+    ],
+    "materials": "Cabelo castanho fosco, depois brilhante quando coberto de gel ou pomada; couro cabeludo em camadas bege, rosa, vermelha, azul e amarela; gotas azuis translúcidas; cristais brancos; areia creme; mar azul.",
+    "lighting": "Luz diurna ampla e suave, vinda do alto à esquerda, preenchimento claro e sombras difusas no chão.",
+    "creator": "@curiio.lab",
+    "views": 1165437,
+    "recordedAt": "2026-12-29T02:18:06.835859-03:00",
+    "adaptations": "Não repetir avaliações nem prova social sem verificação. Usar somente fotos e vídeos reais do mesmo produto, de várias fontes. Encerrar com CTA falado e pergunta para comentários.",
+    "referenceViews": 1165437,
+    "trend": {
+      "referenceViews": 1165437
+    }
+  },
+  "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7710014783654841620",
+  "editFormat": "reference",
+  "audio": {
+    "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+    "finalLufs": -14,
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "render": {
+    "backend": "runpod",
+    "samples": 6,
+    "resolution": "720x1280"
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada renderizada no Blender: bloco de cabelo castanho ondulado com gotas azuis, praia ensolarada e foto real do Sea Salt Better; título grande no topo da área segura, sem cobrir o frasco.",
+  "followReferenceTiming": {
+    "durationS": 73.1,
+    "productRevealPct": 0.4624,
+    "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7710014783654841620"
+  },
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3250977,
+    "#cabelomasculino": 52990,
+    "#dicasdecabelo": 203180,
+    "#cuidadoscomcabelo": 358969,
+    "#penteados": 312654
+  },
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+  "referenceViews": 1165437,
+  "productSources": [
+    {
+      "type": "photo",
+      "url": "https://www.usebetter.com.br/products/spray-texturizador-sea-salt",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0959/3595/5254/files/Sea_Salt_Spray_01_55906cc8-f88a-46e4-ba07-b6a2ab7885b5.png?v=1776183682",
+      "file": "assets/cutout/better_front.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://www.usebetter.com.br/products/spray-texturizador-sea-salt",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0959/3595/5254/files/Sea_Salt_Spray_03.png?v=1776183682",
+      "file": "assets/cutout/better_back.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://www.mercadolivre.com.br/spray-texturizador-cabelo-masculino-sea-salt-better-200ml/p/MLB73161947",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_625177-MLA111965214414_062026-O.webp",
+      "file": "assets/cutout/better_retail.png"
+    },
+    {
+      "type": "photo",
+      "url": "https://www.mercadolivre.com.br/spray-texturizador-cabelo-masculino-sea-salt-better-200ml/up/MLBU3827281678",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_617996-MLB107318407728_032026-O-spray-texturizador-cabelo-masculino-sea-salt-better-200ml.webp",
+      "file": "assets/cutout/better_retail2.png"
+    },
+    {
+      "type": "video",
+      "file": "assets/product/brand3.mp4",
+      "creator": "@usebetter.br",
+      "url": "https://www.tiktok.com/@usebetter.br/video/7714730218488859911"
+    },
+    {
+      "type": "video",
+      "file": "assets/product/brand2.mp4",
+      "creator": "@usebetter.br",
+      "url": "https://www.tiktok.com/@usebetter.br/video/7715530070659648786"
+    },
+    {
+      "type": "video",
+      "file": "assets/product/ml1.mp4",
+      "creator": "Mercado Livre Clips",
+      "url": "https://www.mercadolivre.com.br/shorts/clips/anEuUI/spray-texturizador-cabelo-masculino-sea-salt-better-200ml"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "ferramenta": "tools/video-qa.py",
+  "geradoEm": "2026-12-29T06:50:31-0300",
+  "criterios": {
+    "resolucao": "1080x1920",
+    "fps": "30 constante (sem VFR)",
+    "duracao_s": [
+      25.0,
+      90.0
+    ],
+    "dessincronia_av_max_s": 0.35,
+    "video_web_max_mb": 8.0,
+    "preto": {
+      "media_menor_que": 12.0,
+      "desvio_menor_que": 10.0,
+      "max_s": 0.5
+    },
+    "chapado": {
+      "desvio_menor_que": 8.0,
+      "max_s": 0.5
+    },
+    "congelado": {
+      "diferenca_menor_que": 0.8,
+      "max_s": 2.5
+    },
+    "capa": {
+      "resolucao": "1080x1920",
+      "max_kb": 300,
+      "media_min": 18.0,
+      "desvio_min": 15.0
+    }
+  },
+  "totalFalhas": 0,
+  "passou": true,
+  "resultados": [
+    {
+      "arquivo": "work/sea-salt-better-3d-v1/app/video-web.mp4",
+      "tipo": "video",
+      "falhas": [],
+      "avisos": [],
+      "metricas": {
+        "bytes": 7194115,
+        "mb": 6.861,
+        "resolucao": "1080x1920",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "fps": 30.0,
+        "duracao_s": 73.1,
+        "dessincronia_av_s": 0.0,
+        "limite_mb": 8.0,
+        "frames_analisados": 146,
+        "amostragem_fps": 2.0,
+        "menor_media_luminancia": 111.79,
+        "menor_desvio": 41.99,
+        "menor_diferenca_entre_frames": 1.202,
+        "diferenca_media_entre_frames": 19.998
+      },
+      "trechos_pretos": [],
+      "trechos_chapados": [],
+      "trechos_congelados": [],
+      "segundos": 2.05
+    },
+    {
+      "arquivo": "work/sea-salt-better-3d-v1/app/cover.jpg",
+      "tipo": "capa",
+      "falhas": [],
+      "avisos": [],
+      "metricas": {
+        "bytes": 255772,
+        "formato": "JPEG",
+        "resolucao": "1080x1920",
+        "media_luminancia": 167.12,
+        "desvio": 76.86
+      },
+      "segundos": 0.04
+    }
+  ]
+}

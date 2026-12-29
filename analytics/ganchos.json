@@ -691,6 +691,14 @@
       "hook": "Que mágica esse adesivo faz na espinha?",
       "caption": "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne",
       "source": "deliveries/adesivo-hidrocoloide-espinhas-3d-v1/deliverable.json"
+    },
+    {
+      "slug": "sea-salt-better-3d-v1",
+      "date": "2026-12-29",
+      "format": "3d-explainer",
+      "hook": "Já reparou que seu cabelo fica melhor depois de um dia na praia?",
+      "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",
+      "source": "deliveries/sea-salt-better-3d-v1/deliverable.json"
     }
   ]
 }
