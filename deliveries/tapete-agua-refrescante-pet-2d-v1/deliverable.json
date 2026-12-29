@@ -1,0 +1,252 @@
+{
+  "slug": "tapete-agua-refrescante-pet-2d-v1",
+  "createdAt": "2026-12-28",
+  "format": "2d-hyperframes",
+  "productName": "Tapete Refrescante de Água Gelado para Cães e Gatos Azul Flocos de Neve",
+  "caption": "Nunca faça isso com seu cachorro no calor! Qual o nome do seu pet? #tiktokshopbrasil #cachorros #pet #cachorro #pets",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3247933,
+    "#cachorros": 1985893,
+    "#pet": 24831956,
+    "#cachorro": 5171877,
+    "#pets": 17489020
+  },
+  "cartCta": "TAPETE GELADO AQUI",
+  "spokenCta": "Toca em tapete gelado aqui embaixo.",
+  "commentQuestion": "Qual o nome do seu pet?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.673,
+  "referenceUrl": "https://www.tiktok.com/@nicollerochaa7/video/7723226767355284754",
+  "reference": {
+    "url": "https://www.tiktok.com/@nicollerochaa7/video/7723226767355284754",
+    "views": 1200000,
+    "creator": "@nicollerochaa7",
+    "formatObserved": "2d"
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "referenceUrl": "https://www.tiktok.com/@nicollerochaa7/video/7723226767355284754",
+    "creator": "@nicollerochaa7",
+    "viewsVerified": 1200000,
+    "durationSec": 44.93,
+    "formatObserved": "2d",
+    "formatChosen": "2d-hyperframes",
+    "visualStyle": "Cartoon 2D vibrante com traço escuro espesso (#1a1a2e), fundos sunburst radiais em tons pastel que trocam por cena, legendas cinéticas em caixa alta com contorno escuro + pílulas coloridas de destaque, e fotos reais recortadas do tapete refrescante de água azul com flocos de neve.",
+    "characters": [
+      {
+        "name": "Bolinha",
+        "role": "Cachorro cartoon fofo cinza-escuro e branco vivendo o calor e o alívio"
+      },
+      {
+        "name": "Nina",
+        "role": "Tutora cartoon de rabo de cavalo loiro e tiara roxa"
+      },
+      {
+        "name": "Mimi",
+        "role": "Gatinho cartoon caramelo na cena cachorro e gato"
+      }
+    ],
+    "scenesCount": 22,
+    "productRevealPct": 0.598,
+    "notes": "Replicação fiel cena a cena da estrutura narrativa, paleta sunburst, tipografia e ritmo da referência viral (1,2M views), substituindo qualquer desenho do produto pelas fotos originais reais recortadas."
+  },
+  "referenceReplication": {
+    "formatObserved": "2d",
+    "formatBuilt": "2d-hyperframes",
+    "scenesReplicated": 22,
+    "hook": "Abre no primeiro frame (0,0s) com o gancho 'Nunca faça isso com seu cachorro no calor', cachorro ofegante sob sol bravo e pílula vermelha 'NÃO FAÇA ISSO!'.",
+    "visualStyle": "Cartoon 2D vibrante com traço escuro espesso (#1a1a2e), fundos sunburst radiais em tons pastel e fotos reais recortadas do produto.",
+    "characters": "Cachorro cartoon fofo cinza-escuro/branco (Bolinha), tutora cartoon loira com tiara roxa (Nina) e gatinho caramelo (Mimi), criados sob medida para este vídeo.",
+    "sets": "Fundos sunburst pastel rotativos trocando a cada cena, piso de azulejos do banheiro, piso quente vs frio e piso de madeira na cena do tapete.",
+    "palette": "Pêssego (#FFD9BA), azul-céu (#BAE6FD), rosa pastel (#FFD6E0), laranja quente (#FFB07C), lilás (#DDD6FE), verde-menta (#BBF7D0) e amarelo dourado (#FEF08A).",
+    "framing": "Enquadramento vertical 9:16 centrado com legendas cinéticas no topo (y=150px), pílula de destaque abaixo (y=300px) e personagens/produto livres na zona central.",
+    "camera": "Cortes secos rítmicos, zoom-spin na saída do ventilador e movimentos de entrada com easing elástico.",
+    "cuts": "22 planos/sub-cenas sincronizados palavra a palavra com a narração (mudança visual a cada 1,5–3,9 s).",
+    "transitions": "Cortes secos no tempo da fala com swooshes e pops sonoros, além de zoom-spin entre s02 e s03.",
+    "captions": "Legendas cinéticas em caixa alta (Baloo 2) de 2–3 palavras com contorno escuro espesso e palavras-chave em amarelo, mais pílulas coloridas por cena.",
+    "narrative": "Erro comum (ventilador) -> explicação biológica (patinha) -> erro 2 (toalha vira sauna) -> virada (barriga) -> identificação (caminha cara vs chão do banheiro) -> frio por baixo -> demonstração real do tapete de água -> 3 benefícios -> limpeza fácil -> cão e gato + 4 tamanhos -> compartilhamento e CTA.",
+    "voices": "1 voz expressiva (Will, CstacWqMhJQlnfLPxRG4, ElevenLabs eleven_v4) com marcações de emoção e entonação por fala.",
+    "sound": "76 cues de SFX da sound-library sincronizados em cada corte e ação visual + trilha lofi-bed-v1 nivelada em -14 LUFS."
+  },
+  "narrationPlan": {
+    "voicesCount": 1,
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "model": "eleven_v4"
+      }
+    ],
+    "lines": [
+      {
+        "scene": "s01",
+        "speaker": "Narrador",
+        "emotion": "urgent",
+        "intonation": "alerta firme e imediato",
+        "text": "Nunca faça isso com seu cachorro no calor."
+      },
+      {
+        "scene": "s02",
+        "speaker": "Narrador",
+        "emotion": "skeptical",
+        "intonation": "irônica e direta",
+        "text": "Ligar o ventilador e achar que resolveu."
+      },
+      {
+        "scene": "s03",
+        "speaker": "Narrador",
+        "emotion": "matter-of-fact",
+        "intonation": "explicativa com ênfase em corpo todo",
+        "text": "Em você funciona, porque você sua pelo corpo todo."
+      },
+      {
+        "scene": "s04",
+        "speaker": "Narrador",
+        "emotion": "emphatic",
+        "intonation": "contraste seco seguido de revelação curiosa",
+        "text": "Ele não. Ele só sua pela patinha."
+      },
+      {
+        "scene": "s05",
+        "speaker": "Narrador",
+        "emotion": "conversational",
+        "intonation": "cúmplice e narrativa",
+        "text": "Aí você joga uma toalha molhada por cima dele."
+      },
+      {
+        "scene": "s06",
+        "speaker": "Narrador",
+        "emotion": "alarmed",
+        "intonation": "urgência crescente em Pior ainda e abafa o calor",
+        "text": "Pior ainda. Ela esquenta e abafa o calor ali dentro."
+      },
+      {
+        "scene": "s07",
+        "speaker": "Narrador",
+        "emotion": "curious",
+        "intonation": "pergunta aberta com pausa de suspense",
+        "text": "Sabe o que refresca ele de verdade?"
+      },
+      {
+        "scene": "s08",
+        "speaker": "Narrador",
+        "emotion": "excited",
+        "intonation": "revelação alegre com ênfase em barriga",
+        "text": "A barriga! Ali quase não tem pelo."
+      },
+      {
+        "scene": "s09",
+        "speaker": "Narrador",
+        "emotion": "playful",
+        "intonation": "divertida e identificável com pausa antes do banheiro",
+        "text": "É por isso que ele larga a caminha cara que você comprou... e vai se esparramar no chão do banheiro."
+      },
+      {
+        "scene": "s10",
+        "speaker": "Narrador",
+        "emotion": "warm",
+        "intonation": "carinhosa e conclusiva em vir por baixo",
+        "text": "Ele não tá doido. Ele tá procurando um lugar fresco pra encostar a barriga. Então o frio tem que vir por baixo."
+      },
+      {
+        "scene": "s11",
+        "speaker": "Narrador",
+        "emotion": "bright",
+        "intonation": "empolgada e prática na demonstração do produto real",
+        "text": "E é isso que esse tapete faz. Você coloca água dentro, fecha, põe no chão e ele deita a barriga no fresquinho."
+      },
+      {
+        "scene": "s12",
+        "speaker": "Narrador",
+        "emotion": "crisp",
+        "intonation": "batida rítmica nos 3 benefícios e leveza na limpeza",
+        "text": "Não usa tomada, não usa gelo e não molha o pelo. Sujou? Passou um pano, tá limpo."
+      },
+      {
+        "scene": "s13",
+        "speaker": "Narrador",
+        "emotion": "enthusiastic",
+        "intonation": "animada e informativa",
+        "text": "Serve pra cachorro e pra gato, e tem quatro tamanhos."
+      },
+      {
+        "scene": "s14",
+        "speaker": "Narrador",
+        "emotion": "friendly",
+        "intonation": "calorosa no compartilhamento, firme no CTA e simpática na pergunta final",
+        "text": "Manda pra quem tem cachorro sofrendo nesse calor... e toca em tapete gelado aqui embaixo. Qual o nome do seu pet?"
+      }
+    ],
+    "voiceCount": 1
+  },
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, números por extenso, atempo 1.0, loudnorm -16",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "render": {
+    "backend": "hyperframes-local",
+    "engine": "hyperframes@0.10.46",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "durationSec": 58,
+    "pieces": [
+      "custom"
+    ],
+    "sfxCues": 76
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Referência viral (1,2M views) é 2D cartoon explainer (formatObserved: 2d), replicada fielmente em HyperFrames 2D.",
+    "hookHowItWorks2s": "Corrige o gancho (0–2 s) abrindo no primeiro frame com cachorro ofegante + sol bravo + pílula vermelha 'NÃO FAÇA ISSO!' e alerta imediato na voz.",
+    "realProductCutoutLate": "Primeiro tease visual do tapete real em 34,7s (59,8%, igual à referência) e demonstração ativa completa em uso no chão em 39,05s (67,3%), sempre usando apenas fotos originais reais recortadas (mat_cutout.png e mat_corgi_cutout.png).",
+    "socialProof": "Sem prova social ou preço inventados (socialProofUnavailable: true).",
+    "noAiImageVideo": "Zero imagens ou vídeos gerados por IA; apenas vetores 2D customizados e fotos reais originais do tapete refrescante.",
+    "relatableCharacter": "Corrige a entrada do personagem logo no primeiro segundo: o cachorro cartoon ofegante (Bolinha) e a tutora (Nina) vivem o calor real desde o início sem usar nenhum boneco 3D proibido."
+  },
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-web/report.json",
+  "coverNotes": "Capa dedicada 1080x1920 construída do zero no estilo 2D sunburst da referência: divisão quente/frio (pêssego com sol bravo + cachorrinho espiando em cima, azul-céu com floquinhos embaixo), título de curiosidade 'NUNCA FAÇA ISSO! NO CALOR COM SEU CACHORRO' em zona segura 3:4 e 9:16 sem cobrir nenhum rosto, e foto real original recortada do tapete refrescante de água azul com flocos de neve (corgi real descansando sobre o tapete).",
+  "sfxPlan": "audio/sfx_v3/plan.json"
+}

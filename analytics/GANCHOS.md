@@ -70,3 +70,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **depilador-4em1-3d-v1** (2026-12-28, 3D explainer): **Gancho:** "Na cera, você paga pra sofrer, AAAI! E ainda espera pelo crescer pra poder tirar." | **Legenda:** "Cera dói, pinça demora e gilete irrita? Olha esse 4 em 1 ✨ #tiktokshopbrasil #depilacao #autocuidado #beleza #dicasdebeleza"
 
 - **fone-gamer-qkz-enzo-2d-v1** (2026-12-28, 2D motion graphics tático): **Gancho:** "Sabe aquele inimigo que surge do nada e te elimina pelas costas?" | **Legenda:** "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer"
+
+- **tapete-agua-refrescante-pet-2d-v1** (2026-12-28, 2D HyperFrames cartoon): **Gancho:** "Nunca faça isso com seu cachorro no calor." | **Legenda:** "Nunca faça isso com seu cachorro no calor! Qual o nome do seu pet? #tiktokshopbrasil #cachorros #pet #cachorro #pets"
