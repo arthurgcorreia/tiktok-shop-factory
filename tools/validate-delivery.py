@@ -133,6 +133,11 @@ def check_delivery(folder):
     cover_mod = SourceFileLoader("validate_cover", os.path.join(REPO, "tools", "validate-cover.py")).load_module()
     cover_errs, _ = cover_mod.check_cover(folder)
     errors.extend("%s: %s" % (slug, e) for e in cover_errs)
+    from tsf import aura_rules
+    try:
+        errors.extend("%s: %s" % (slug, e) for e in aura_rules.check_deliverable(folder, deliverable))
+    except (TypeError, ValueError, AttributeError) as exc:
+        errors.append("%s: metadados Aura Drop inválidos (%s)" % (slug, exc))
     legacy = slug in _legacy()
     if not legacy:
         deliverable_scan = {k: v for k, v in deliverable.items() if k != "retentionReport"}

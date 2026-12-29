@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Uso: node tools/validate-deliverable.mjs <pasta-do-video>   (falha com exit 1 se qualquer regra for violada)
-import fs from "node:fs"; import path from "node:path"; import { execFileSync } from "node:child_process";
+import fs from "node:fs"; import { fileURLToPath } from "node:url"; import path from "node:path"; import { execFileSync } from "node:child_process";
 const dir = process.argv[2]; if (!dir) { console.error("uso: validate-deliverable.mjs <pasta>"); process.exit(2); }
 const errs = [], ok = [], warns = [];
 const chk = (c, msg) => (c ? ok : errs).push(msg);
@@ -62,6 +62,33 @@ const ftValid = !!ft && typeof ft === "object" && Number.isFinite(ft.durationS) 
 if (ft != null) chk(ftValid, "followReferenceTiming corresponde à decupagem da referência");
 const dropFormat = editFormat === "drop-aura" || editFormat === "surprise-reveal" || editFormat === "drop" || editFormat === "surprise" || editFormat === "phonk" || editFormat === "surpresa";
 const isAuraDrop = editFormat === "drop-aura" || editFormat === "drop" || editFormat === "aura" || editFormat === "phonk";
+const auraToolRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+let auraMusicOnly = false;
+let auraErrors = [];
+{
+  const fmtAura = String(d.editFormat || d.viralFormat || d.edit_format || "").trim().toLowerCase().replace(/_/g, "-");
+  if (["drop-aura", "drop", "aura", "phonk"].includes(fmtAura)) {
+    let ran = false;
+    for (const bin of [process.env.PYTHON, "python3", "python"].filter(Boolean)) {
+      try {
+        const code = "import json,sys; sys.path.insert(0,sys.argv[1]); from tsf import aura_rules as r; p=sys.argv[2]; d=json.load(open(p+'/deliverable.json',encoding='utf-8')); a=r.applies(d,p); print(json.dumps({'applies':a,'errors':r.check_deliverable(p,d) if a else []}))";
+        const result = JSON.parse(execFileSync(bin, ["-c", code, auraToolRoot, path.resolve(dir)], { encoding: "utf8", cwd: auraToolRoot }));
+        auraMusicOnly = result.applies;
+        auraErrors = result.errors;
+        ran = true;
+        break;
+      } catch (e) {
+        if (e && e.code === "ENOENT") continue;
+        auraMusicOnly = true;
+        auraErrors = ["validação Aura Drop não rodou: " + String(e.stderr || e.message || e).trim()];
+        ran = true;
+        break;
+      }
+    }
+    if (!ran) { auraMusicOnly = true; auraErrors = ["validação Aura Drop não rodou: python ausente"]; }
+  }
+}
+if (auraMusicOnly && !isAuraDrop) chk(false, 'use editFormat = "drop-aura" para identificar o formato Aura Drop');
 const auraStrict = isAuraDrop && (String(d.createdAt || "") >= "2026-12-29" || !!d.auraOverlay);
 if (d.editFormat !== undefined && d.editFormat !== null && String(d.editFormat).trim() !== "") {
   chk(["reference", "drop-aura", "surprise-reveal", "drop", "surprise", "phonk", "surpresa", "explainer"].includes(editFormat), `editFormat conhecido (tem ${d.editFormat})`);
@@ -117,6 +144,10 @@ const req = isNew
       ? ["followsReferenceConstruction", "hookHowItWorks2s", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"]
       : [is2d ? "format2dLego" : "format3dExplainer", "hookHowItWorks2s", "crossSectionMechanism", "satisfyingResult", "mythBusting", "wrongWayCompared", "realProductCutoutLate", "socialProof", "commentQuestion", "visualChangeEvery3s", "noAiImageVideo", "sfxLayerStandard", "cartCtaFormat", "maxFiveHashtags", "coverDeliverable"])
   : ["hookRealPain2s", "beforeAfterInUse", "friendStoryVoice", "sfxLayerStandard"];
+if (auraMusicOnly) {
+  const i = req.indexOf("sfxLayerStandard");
+  if (i >= 0) req[i] = "musicOnlyBeatSync";
+}
 for (const k of req) chk(pc[k] === true, `prerenderChecks.${k} = true`);
 if (isNew) {
   if (ftValid) {
@@ -144,7 +175,7 @@ if (isNew && isAuraDrop) {
     chk(!!ao, "Aura Drop exige auraOverlay no deliverable.json (texto fixo centralizado estilo TikTok Classic)");
     if (ao) {
       const ct = String(ao.centeredText || "").trim();
-      chk(ct.length >= 6 && [...ct].length <= 55, `auraOverlay.centeredText curto e presente (6–55 caracteres; tem ${[...ct].length})`);
+      chk(ct.length >= 6 && [...ct].length <= (auraMusicOnly ? 70 : 55), `auraOverlay.centeredText curto e presente (6–${auraMusicOnly ? 70 : 55} caracteres; tem ${[...ct].length})`);
       chk(ao.fixedCenter === true, "auraOverlay.fixedCenter = true (texto fixo no centro da tela)");
       chk(ao.singleOverlay === true, "auraOverlay.singleOverlay = true (apenas um texto fixo, sem múltiplas legendas)");
       chk(ao.noProductExplanation === true, "auraOverlay.noProductExplanation = true (sem explicar o produto)");
@@ -241,17 +272,31 @@ function ingestGate(out) {
     if (!ran) warns.push("retenção: gate não rodou (python ausente ou módulo indisponível)");
   }
 }
+if (auraMusicOnly) {
+  if (auraErrors.length) for (const e of auraErrors) errs.push(e);
+  else ok.push("Aura Drop somente música, cortes e efeitos na batida e texto adaptado");
+} else {
 chk(["padrao-v1", "padrao-v2", "padrao-v3"].includes(d.sfxProfile), `sfxProfile = padrao-v1, padrao-v2 ou padrao-v3 (tem ${d.sfxProfile})`);
 // SFX v3 — densidade (14/12/2026): no formato 3D o perfil padrao-v3 é OBRIGATÓRIO (SFX_STANDARD.md › SFX v3)
 if (isNew) chk(d.sfxProfile === "padrao-v3", `sfxProfile = padrao-v3 no formato 3d-explainer (tem ${d.sfxProfile})`);
 // Som v2 (14/12/2026): timeline colocada + gate de escuta aprovado (SFX_STANDARD.md › SFX v2)
 chk(pc.sfxTimelinePlaced === true || d.sfxTimelinePlaced === true, "sfxTimelinePlaced = true (efeitos colocados pela timeline, 0 frames de erro)");
+}
 chk(pc.audioQaPassed === true || d.audioQaPassed === true, "audioQaPassed = true");
 {
   const rp = d.audioQaReport || d.audio?.qaReport;
   const rpPath = rp ? (path.isAbsolute(rp) ? rp : path.join(dir, rp)) : null;
   const rex = !!rpPath && fs.existsSync(rpPath); chk(rex, "audioQaReport aponta para um report.json existente" + (rp ? " (" + rp + ")" : ""));
   if (rex) { let rep = null; try { rep = JSON.parse(fs.readFileSync(rpPath, "utf8")); } catch {} chk(rep && rep.passed === true, "audio-qa report.json com passed = true"); }
+}
+
+if (auraMusicOnly) {
+  const rp = d.audioQaReport || d.audio?.qaReport;
+  if (rp) {
+    let report = null;
+    try { report = JSON.parse(fs.readFileSync(path.isAbsolute(rp) ? rp : path.join(dir, rp), "utf8")); } catch {}
+    chk(report?.profile === "music-only" && report?.passed === true, "audio-qa rodou e passou no perfil music-only (Aura Drop somente música)");
+  }
 }
 if (d.sfxProfile === "padrao-v3") {
   // Cada movimento/aparição visual tem o SEU efeito no frame exato; a prova é o plano (sfx-place.py v3) + o scan do vídeo (audio-qa.py v3)

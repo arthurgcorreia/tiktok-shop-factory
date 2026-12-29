@@ -23,9 +23,52 @@ Os hashes exatos de commit de cada repositório avaliado e adotado estão pinado
 ## Uso no pipeline Aura Drop
 
 1. **Detecção de batidas e drop:** `skills/video-editing/beat-synced-edit/beat_map.py` e `tools/aura-drop-edit.py` (usando `librosa` + `scipy`).
-2. **Filtros CC, flashes, tremor e aberração cromática no drop:** cadeias FFmpeg baseadas em `skills/video-editing/aeon-music-video/scripts/dmt_flash_editor.py` e `skills/video-editing/ffmpeg-recipes/references/advanced-editing.md`.
+2. **Filtros CC, flashes, tremor e aberração cromática no drop (somente visuais, sem efeitos sonoros):** cadeias FFmpeg baseadas em `skills/video-editing/aeon-music-video/scripts/dmt_flash_editor.py` e `skills/video-editing/ffmpeg-recipes/references/advanced-editing.md`.
 3. **Instalação opcional do CLI `kajisho5/ffmpeg-skill`** (para tarefas avulsas via agente):
    ```bash
    cargo install --git https://github.com/kajisho5/ffmpeg-skill --rev a0b5294b21bf
    ```
 4. **Fonte padrão TikTok Classic:** `assets/fonts/TikTokSans/TikTokSans-Bold.ttf` (oficial `tiktok/TikTokSans`, licença SIL OFL 1.1).
+
+## Como montar um Aura Drop guiado pela música
+
+As regras estão em [AGENTS.md › 2.4 e 2.5](../../AGENTS.md). Resumo do fluxo:
+
+1. Escolha um phonk famoso de `config/aura_phonk_tracks.json`. **Use somente a música**, sem efeitos sonoros, narração, voz ou áudio original dos clipes.
+2. Crie `work/<slug>/entrada.json`:
+
+```json
+{
+  "trackId": "metamorphosis",
+  "music": "musica.wav",
+  "musicOffset": 0,
+  "duration": 20,
+  "text": "Se seu pai gosta de churrasco, você tem que fazer isso",
+  "heroClips": [{"file": "heroi.mp4", "start": 0}],
+  "productClips": [
+    {"file": "produto-1.mp4", "source": "fonte A"},
+    {"file": "produto-2.jpg", "source": "fonte B"},
+    {"file": "produto-3.mp4", "source": "fonte C"}
+  ]
+}
+```
+
+3. Adapte o texto ao público e ao uso de cada produto. A frase acima é para uma faca de presente ao pai. Para um capacete: "Se você anda de moto todo dia, você tem que fazer isso". Para um tapete gelado: "Se seu cachorro derrete no calor, você tem que ver isso". Não use desafios genéricos como "NÃO CLICA NO CARRINHO LARANJA SE NÃO AGUENTA" e não explique o produto.
+4. Gere o plano e confira o mapa, ou renderize diretamente:
+
+```bash
+python tools/aura-drop-edit.py plan work/<slug>/entrada.json --out work/<slug>
+python tools/aura-drop-edit.py render work/<slug>/entrada.json --out work/<slug>
+```
+
+A ferramenta usa `skills/video-editing/beat-synced-edit/beat_map.py` e `librosa` para detectar batidas, ataques e drop. Por padrão, ela cria cortes, flashes, tremores, zooms e rampas de velocidade nas batidas. Se quiser definir a própria montagem, informe `cuts` (lista de segundos) e `effects` (lista de `{"type": "flash", "t": 1.2}`, tipos `flash`, `shake`, `zoom`, `speed-ramp` e `chromatic-aberration`); a ferramenta ajusta todos para a batida mais próxima. Escolha o trecho da música de modo que o drop fique entre 28% e 88% do vídeo.
+
+5. Complete os demais campos do `deliverable.json` (produto, referência, legenda, capa etc.) e marque `prerenderChecks.musicOnlyBeatSync`. Depois rode o QA:
+
+```bash
+python tools/audio-qa.py critique work/<slug>/video.mp4 --deliverable work/<slug>/deliverable.json --out work/<slug>/qa/audio
+node tools/validate-deliverable.mjs work/<slug>
+python tools/video-qa.py work/<slug>
+```
+
+Registre `audioQaPassed: true` e `audioQaReport: "qa/audio/report.json"` no `deliverable.json` depois que o áudio passar, ou rode `factory qa <slug>`. O `beatMap` e o `auraTimeline` ficam dentro do `deliverable.json`, que é copiado para a entrega.

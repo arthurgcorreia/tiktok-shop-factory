@@ -11,6 +11,9 @@ description: >
   bloom, and aggressive per-beat post-processing).
 ---
 
+> **Uso no Aura Drop deste projeto:** somente um phonk famoso de `config/aura_phonk_tracks.json`, sem efeitos sonoros, narração ou áudio dos clipes. Todos os cortes e efeitos visuais começam nas batidas da música. O texto central é único e adaptado ao público do produto. Veja o [guia de uso](../README.md#como-montar-um-aura-drop-guiado-pela-música) e as regras em `AGENTS.md` › 2.5. As instruções abaixo vêm do projeto original; em caso de diferença, vale o `AGENTS.md`.
+
+
 # aeon-music-video — Audio-Reactive Music Video Builder
 
 Two complementary scripts for turning a music track + a pile of video clips into a finished music video. Both detect the audio's beats, onsets, RMS, and spectral centroid via librosa, then drive ffmpeg filter chains that pulse brightness, hue, zoom, and chromatic aberration in sync with the music.

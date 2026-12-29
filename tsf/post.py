@@ -24,6 +24,16 @@ def compose(P, dry=False):
     run([_py(), os.path.join(C.REPO, "lib", "compose", "compose.py"), P.root, "video"], dry=dry or bool(missing))
 
 
+def _new_aura_project(P):
+    """Projeto Aura Drop novo; entregas anteriores mantêm o comportamento antigo."""
+    from tsf import aura_rules
+    old = read_json(P.p("deliverable.json"), {}) or {}
+    s = read_json(P.contract("script.json"), {}) or {}
+    r = read_json(P.contract("research.json"), {}) or {}
+    fmt = edit_format_of(s, r, old)
+    return fmt == "drop-aura" and P.slug not in aura_rules.LEGACY_AURA_SLUGS
+
+
 # ------------------------------------------------------------------ sfx (SFX v3: todo evento visual com efeito)
 def make_sfx_timeline(P):
     """Generalização de examples/*/scripts/make_sfx_timeline.py. Ajustes finos por vídeo: contracts/sfx_adjust.json."""
@@ -110,6 +120,8 @@ def make_sfx_timeline(P):
 
 
 def sfx(P, dry=False):
+    if _new_aura_project(P):
+        raise StageError("Aura Drop é somente música: não use factory sfx; renderize com tools/aura-drop-edit.py")
     if dry:
         if os.path.isfile(P.p("audio", "vo.wav")): make_sfx_timeline(P)
         log("dry-run: rodaria motion-scan no vídeo sem áudio e sfx-place --motion-events (mix -14 LUFS)", kind="warn"); return
@@ -124,6 +136,8 @@ def sfx(P, dry=False):
 
 # ------------------------------------------------------------------ mix: mux + web + capa
 def mix(P, dry=False):
+    if _new_aura_project(P):
+        raise StageError("Aura Drop é somente música: o áudio já é montado por tools/aura-drop-edit.py render; não misture outras camadas")
     v, m = P.p("build-tmp", "video_noaudio.mp4"), P.p("audio", "out", "mix.wav")
     if not dry:
         for f in (v, m):
@@ -213,6 +227,33 @@ def build_deliverable(P, qa_passed=None, dry=False):
 
 
 def qa(P, dry=False):
+    if _new_aura_project(P):
+        old = read_json(P.p("deliverable.json"), {}) or {}
+        if old.get("editFormat") != "drop-aura" or not old.get("beatMap"):
+            raise StageError("Aura Drop: gere o vídeo e os metadados com tools/aura-drop-edit.py render")
+        if dry:
+            log("dry-run: rodaria audio-qa music-only e validate-deliverable em %s" % P.slug, kind="warn")
+            return
+        run([_py(), os.path.join(TOOLS, "audio-qa.py"), "critique", P.p("video.mp4"),
+             "--deliverable", P.p("deliverable.json"), "--out", P.p("qa", "audio")], check=False)
+        rep = read_json(P.p("qa", "audio", "report.json"), {}) or {}
+        old["audioQaPassed"] = rep.get("passed") is True
+        old["audioQaReport"] = "qa/audio/report.json"
+        if isinstance(old.get("prerenderChecks"), dict) and "audioQaPassed" in old["prerenderChecks"]:
+            old["prerenderChecks"]["audioQaPassed"] = old["audioQaPassed"]
+        write_json(P.p("deliverable.json"), old)
+        if not old["audioQaPassed"]:
+            raise StageError("audio-qa reprovou o Aura Drop: veja %s" % os.path.relpath(P.p("qa", "audio", "report.md"), C.REPO))
+        p = run([node(), os.path.join(TOOLS, "validate-deliverable.mjs"), P.root], check=False, capture=True)
+        print(p.stdout[-4000:])
+        if p.returncode != 0:
+            raise StageError("validate-deliverable reprovou (veja acima)")
+        vis = run([sys.executable, os.path.join(TOOLS, "visual-reference-qa.py"), P.root], check=False, capture=True)
+        print(vis.stdout[-4000:])
+        if vis.returncode != 0:
+            raise StageError("visual-reference-qa reprovou (veja acima)")
+        log("QA PASSOU", kind="ok")
+        return
     build_deliverable(P, dry=dry)
     if dry:
         log("dry-run: rodaria audio-qa critique e validate-deliverable em %s" % os.path.relpath(P.root, C.REPO), kind="warn"); return

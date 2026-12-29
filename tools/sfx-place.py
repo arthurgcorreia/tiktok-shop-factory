@@ -205,6 +205,8 @@ def resolve_t(ev, words, i, what="evento"):
 
 def plan(tl, base):
     prof = tl.get("sfxProfile") or DEFAULT_PROFILE
+    if str(tl.get("editFormat") or "").strip().lower().replace("_", "-") in ("drop-aura", "aura", "drop", "phonk"):
+        raise SystemExit("FALHA: Aura Drop é somente música; não adicione efeitos sonoros (use tools/aura-drop-edit.py)")
     if prof not in PROFILES: raise SystemExit("FALHA: sfxProfile desconhecido: %s (use %s)" % (prof, ", ".join(PROFILES)))
     return plan_v3(tl, base) if prof == "padrao-v3" else plan_v2(tl, base)
 

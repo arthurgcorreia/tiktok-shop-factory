@@ -15,7 +15,7 @@ Formato principal: `FORMATO_3D_PADRAO.md` (explicador 3D "como funciona"). Ao fi
 9. `commentQuestion`: pergunta pra comentar no fim.
 10. `visualChangeEvery3s`: troca de visual a cada 2–3 s; no 3D, legendas karaoke de 1–3 palavras com a palavra atual em amarelo.
 11. `noAiImageVideo`: zero imagem/vídeo de IA.
-12. `sfxLayerStandard`: camada `padrao-v1` aplicada.
+12. `sfxLayerStandard`: camada `padrao-v1` aplicada. **Exceção Aura Drop (`drop-aura`):** somente o phonk famoso, sem efeitos sonoros, narração ou voz; cortes e efeitos visuais nas batidas; um único texto central adaptado ao público do produto. Use `tools/aura-drop-edit.py`. Veja `AGENTS.md` › 2.5. Esta instrução de SFX continua valendo para os outros formatos. No Aura Drop, marque `musicOnlyBeatSync` no lugar de `sfxLayerStandard`.
 13. `cartCtaFormat` / `maxFiveHashtags` (≤ 5 tags: exatamente 1 `#tiktokshopbrasil` + tags grandes/ativas do nicho ≥ 50 mil posts, nunca < 15 mil, sem `#fyp/#viral/#foryou`, conferidas via `stats.videoCount` com `tools/check-hashtags.py` e gravadas em `hashtagCounts`) / `coverDeliverable`.
 14. `relatableCharacter` (desde 14/12/2026): personagem clay vivendo a dor exata do espectador logo depois do gancho e resolvido no fim (ver FORMATO_3D_PADRAO › Personagem identificável). No 3D, use o kit `clay_actor3d` (proibido `character3d`, stock/rigado e humano de blocos).
 15. `retentionLearnings` (desde 16/12/2026, obrigatório em toda produção): antes de research, roteiro e cenas, ler `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. O CLI cola a seção **O que a retenção mostrou** no brief. No catálogo lido no Studio em 16/12/2026, todo vídeo perde 30–64% no primeiro segundo e 8 de 9 já estão abaixo da metade aos 2 s. O gancho é o momento fraco nº 1.
@@ -34,10 +34,12 @@ video.mp4 (H.264 High yuv420p 1080x1920, AAC, faststart, 45–60 s no explicador
 Formato antigo (gancho de dor + antes/depois com fotos): só como referência histórica (papa-bolinhas-v1); não usar mais como estrutura principal.
 
 ## Som v2 (adicionado em 14/12/2026 — ver `SFX_STANDARD.md` › "SFX v2")
+**Exceção Aura Drop (`drop-aura`):** somente o phonk famoso, sem efeitos sonoros, narração ou voz; cortes e efeitos visuais nas batidas; um único texto central adaptado ao público do produto. Use `tools/aura-drop-edit.py`. Veja `AGENTS.md` › 2.5. Esta instrução de SFX continua valendo para os outros formatos.
 - `sfxTimelinePlaced`: efeitos colocados pela timeline com `tools/sfx-place.py` (ou projeto equivalente), no frame exato (0 frames de erro), sem corte seco, espaçamento ≥ 0,25 s, ≤ 6 efeitos por 10 s. Som novo só da biblioteca → Openverse (CC0/PDM/BY com atribuição) → `earshot forge` como último recurso.
 - `audioQaPassed`: `tools/audio-qa.py critique` rodou no `video.mp4` final e **PASSOU**; `audioQaReport` aponta para o `report.json` com `"passed": true`.
 
 ## Som v3 — densidade (adicionado em 14/12/2026 — ver `SFX_STANDARD.md` › "SFX v3 — densidade"; obrigatório no formato 3D)
+**Aura Drop:** não se aplica; use somente música e a montagem de `tools/aura-drop-edit.py`.
 - `sfxProfile` = `"padrao-v3"` no deliverable.json (o validador reprova 3d-explainer em padrao-v1/v2).
 - **Todo evento visual de movimento ou aparição tem o PRÓPRIO efeito no frame exato**: zoom-in, zoom-out, câmera, escala ↑/↓, objeto/ícone/pílula/legenda que surge ou some, pop-up, transição/corte, rotação, slide, contador, golpe repetido, impacto, partículas, textura contínua. A lista completa é `visualEvents` na timeline (exportada do script de cenas) **mais** o que `tools/motion-scan.py` detecta no vídeo renderizado (`--motion-events`).
 - `sfx-place.py` (v3) sai com erro se algum evento ficar sem efeito, se houver trecho > 3,5 s sem efeito, > 24 efeitos distintos em 10 s ou média < 4 por 10 s. Mínimo 0,10 s entre efeitos de tipos diferentes (camadas ok), 0,07 s entre ticks de um trem.

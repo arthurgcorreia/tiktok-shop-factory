@@ -182,10 +182,19 @@ def validate_script(s, research=None):
     if len(cta) > 30: errs.append("cartCta > 30 caracteres")
     if re.search(r"LARANJA|CARRINHO|VERMELHO|BOT[AÃ]O|AMARELO|VERDE|ROSA", cta): errs.append("cartCta não pode citar cor/carrinho/botão")
     sp = s.get("spokenCta") or ""
-    if re.search(r"laranja|carrinho", sp, re.I): errs.append("spokenCta sem 'carrinho laranja'/cor")
-    if "aqui embaixo" not in sp.lower() or "toca em" not in sp.lower(): errs.append("spokenCta deve dizer 'toca em <produto> aqui embaixo'")
-    if cta and cta.replace(" AQUI", "").lower() not in _norm(sp).replace("  ", " ") and cta.replace(" AQUI", "").lower() not in sp.lower():
-        errs.append("spokenCta deve usar o nome do cartCta (%s)" % cta.replace(" AQUI", "").lower())
+    from tsf import aura_rules
+    aura_music = edit_format_of(s) == "drop-aura" and s.get("slug") not in aura_rules.LEGACY_AURA_SLUGS
+    if aura_music:
+        if sp.strip(): errs.append("Aura Drop é somente música: remova spokenCta")
+        center = s.get("centeredText") or ((s.get("auraOverlay") or {}).get("centeredText") if isinstance(s.get("auraOverlay"), dict) else None)
+        errs.extend(aura_rules.text_errors(center))
+        for finding in aura_rules.scan_audio_metadata(s, "script"):
+            errs.append("Aura Drop é somente música: efeito sonoro ou voz proibido (%s)" % finding)
+    else:
+        if re.search(r"laranja|carrinho", sp, re.I): errs.append("spokenCta sem 'carrinho laranja'/cor")
+        if "aqui embaixo" not in sp.lower() or "toca em" not in sp.lower(): errs.append("spokenCta deve dizer 'toca em <produto> aqui embaixo'")
+        if cta and cta.replace(" AQUI", "").lower() not in _norm(sp).replace("  ", " ") and cta.replace(" AQUI", "").lower() not in sp.lower():
+            errs.append("spokenCta deve usar o nome do cartCta (%s)" % cta.replace(" AQUI", "").lower())
     cap = s.get("caption") or ""
     tags = re.findall(r"#[\w\u00C0-\u017F]+", cap)
     tags_low = [t.lower() for t in tags]
@@ -236,7 +245,9 @@ def validate_script(s, research=None):
         errs.append("followReferenceTiming inválido")
     if s.get("editFormat") not in (None, "") and fmt not in ("reference", "drop-aura", "surprise-reveal"):
         errs.append("editFormat inválido (use reference, drop-aura ou surprise-reveal)")
-    if is_drop_format(fmt):
+    if aura_music:
+        if n: errs.append("Aura Drop é somente música: voiceText deve ficar vazio")
+    elif is_drop_format(fmt):
         if not 40 <= n <= 175:
             errs.append("voiceText com %d palavras (formato %s: 40–175; a música carrega o drop)" % (n, fmt))
     elif faithful_timing(s):
@@ -247,14 +258,14 @@ def validate_script(s, research=None):
         errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
     errs.extend(validate_optional_audio(s.get("audioUrl"), s.get("audioLabel"), where="script.json"))
     if re.search(r"\d", vt): warns.append("voiceText tem dígitos: no V4 prefira números por extenso (ex.: 'mil quatrocentos e cinquenta')")
-    if "toca em" not in vt.lower(): errs.append("voiceText precisa conter o CTA falado ('toca em ... aqui embaixo')")
-    if not re.search(r"\[[a-z ]+\]", s.get("voiceText") or ""): warns.append("voiceText sem audio tags do V4 ([curious], [excited], [short pause]...)")
+    if not aura_music and "toca em" not in vt.lower(): errs.append("voiceText precisa conter o CTA falado ('toca em ... aqui embaixo')")
+    if not aura_music and not re.search(r"\[[a-z ]+\]", s.get("voiceText") or ""): warns.append("voiceText sem audio tags do V4 ([curious], [excited], [short pause]...)")
     shots = s.get("shots") or []
     ids = [x.get("id") for x in shots]
     if len(shots) < 12: errs.append("poucos shots (%d): troca visual a cada 2–3 s pede ~18–24" % len(shots))
     if len(set(ids)) != len(ids): errs.append("ids de shot repetidos")
     if any(not re.fullmatch(r"s\d{2}", str(i)) for i in ids): errs.append("ids de shot no formato sNN (s01, s02...)")
-    for x in shots[1:]:
+    for x in ([] if aura_music else shots[1:]):
         if not x.get("startWord"): errs.append("shot %s sem startWord" % x.get("id"))
     kinds = {x.get("kind") for x in shots}
     created = str(s.get("createdAt") or "")
@@ -275,6 +286,8 @@ def validate_script(s, research=None):
     ch = s.get("checks") or {}
     keys = [("followsReferenceConstruction" if (k == "format3dExplainer" and str(s.get("createdAt") or "") >= "2026-12-27")
              else ("format2dLego" if (k == "format3dExplainer" and s.get("format") == "2d") else k)) for k in CHECK_KEYS]
+    if aura_music:
+        keys = ["musicOnlyBeatSync" if k == "sfxLayerStandard" else k for k in keys]
     for k in keys:
         if k in CHECK_REQUIRED_FROM and str(s.get("createdAt") or "9999") < CHECK_REQUIRED_FROM[k]: continue
         if str(s.get("createdAt") or "") >= "2026-12-27" and k in CHECK_LEGACY_STRUCTURE: continue

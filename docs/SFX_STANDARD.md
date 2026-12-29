@@ -1,6 +1,8 @@
 # Padrão de efeitos sonoros — `padrao-v1` (obrigatório)
 
-Camada fixa de efeitos para todo vídeo de TikTok Shop. Os arquivos vêm só de `sound-library/` (ver `sound-library/MANIFEST.md` e `manifest.json`). Nada é inventado nem gerado por vídeo.
+Camada fixa de efeitos para todo vídeo de TikTok Shop, **exceto Aura Drop**.
+
+**Exceção Aura Drop (`drop-aura`):** somente o phonk famoso, sem efeitos sonoros, narração ou voz; cortes e efeitos visuais nas batidas; um único texto central adaptado ao público do produto. Use `tools/aura-drop-edit.py`. Veja `AGENTS.md` › 2.5. Esta instrução de SFX continua valendo para os outros formatos. Os arquivos vêm só de `sound-library/` (ver `sound-library/MANIFEST.md` e `manifest.json`). Nada é inventado nem gerado por vídeo.
 
 ## Conjunto fixo e posicionamento
 | Momento | Arquivo padrão | Onde entra | Nível sob a voz | data-volume |

@@ -1,6 +1,6 @@
 # TikTok Shop Factory
 
-Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo viral do TikTok, analisa a referência cena a cena e produz um vídeo novo que **replica a construção do original**. Desde 28/12/2026 o padrão é **3D** (Blender). O 2D fica disponível quando pedido. Voz ElevenLabs `eleven_v4` (Will só como padrão), SFX em cada movimento, música e produto só em foto original. Sai pronto para o app: vídeo, capa dedicada, legenda com hashtags e o link do vídeo de referência do TikTok.
+Fábrica de vídeos para o TikTok Shop do perfil **Faro de Produtos**: você passa o link de um vídeo viral do TikTok, analisa a referência cena a cena e produz um vídeo novo que **replica a construção do original**. Desde 28/12/2026 o padrão é **3D** (Blender). O 2D fica disponível quando pedido. Voz ElevenLabs `eleven_v4` (Will só como padrão), SFX em cada movimento, música (exceto Aura Drop: somente música, com edição nas batidas — `AGENTS.md` › 2.5) e produto só em foto original. Sai pronto para o app: vídeo, capa dedicada, legenda com hashtags e o link do vídeo de referência do TikTok.
 
 ```bash
 ./factory run https://vt.tiktok.com/XXXXXXX/          # macOS/Linux

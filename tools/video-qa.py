@@ -319,6 +319,23 @@ def main(argv=None):
     for c in covers:
         results.append(check_cover(c))
 
+    import sys as _sys
+    _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    if _root not in _sys.path:
+        _sys.path.insert(0, _root)
+    from tsf import aura_rules as _aura
+    _seen = set()
+    for _alvo in args.alvos:
+        _folder = os.path.abspath(_alvo if os.path.isdir(_alvo) else os.path.dirname(os.path.abspath(_alvo)))
+        if _folder in _seen or not os.path.isfile(os.path.join(_folder, "deliverable.json")):
+            continue
+        _seen.add(_folder)
+        with open(os.path.join(_folder, "deliverable.json"), encoding="utf-8") as _fh:
+            _d = json.load(_fh)
+        if _aura.applies(_d, _folder):
+            results.append(dict(arquivo=os.path.join(_folder, "deliverable.json"), tipo="aura-drop",
+                                falhas=_aura.check_deliverable(_folder, _d), metricas={}))
+
     total = 0
     for r in results:
         nome = r["arquivo"]
@@ -327,7 +344,9 @@ def main(argv=None):
                 print("FALHA %s: %s" % (nome, f))
         else:
             mt = r["metricas"]
-            if r["tipo"] == "video":
+            if r["tipo"] == "aura-drop":
+                print("ok    %s: Aura Drop somente música e sincronizado à batida" % nome)
+            elif r["tipo"] == "video":
                 print("ok    %s: %s, %s fps, %s s, %.2f MB, 0 falhas (%.2f s de análise)" % (
                     nome, mt.get("resolucao"), mt.get("fps"), mt.get("duracao_s"), mt.get("mb", 0), r.get("segundos", 0)))
             else:

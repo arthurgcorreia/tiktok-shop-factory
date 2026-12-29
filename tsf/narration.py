@@ -17,6 +17,12 @@ def _voice_ids(segments):
 def validate_narration(script):
     """Reprova roteiro novo sem plano de vozes completo. Roteiro antigo passa."""
     errs = []
+    from tsf.edit_format import edit_format_of
+    from tsf import aura_rules
+    if edit_format_of(script) == "drop-aura" and (script or {}).get("slug") not in aura_rules.LEGACY_AURA_SLUGS:
+        if (script or {}).get("voiceText") or (script or {}).get("voiceSegments"):
+            errs.append("Aura Drop é somente música: remova voiceText e voiceSegments")
+        return errs
     created = str((script or {}).get("createdAt") or "")
     if created < RULE_FROM:
         return errs

@@ -40,7 +40,7 @@ Regras comuns: troque `"status": "draft"` por `"ready"`; não deixe nenhum `<PRE
 | `socialProofText` / `socialProofUnavailable` | "+X mil vendidos" só se `research.soldCount` tem fonte; senão `null` + `true` |
 | `title` | 2 linhas do título do gancho. Frase curta da cena (ex.: ["seu sofá", "mente"]). Desde 18/12/2026 não há título proibido nem obrigatório. |
 | `shots[]` | `{id: "sNN", kind, startWord, desc, innerCuts?}` — `startWord` = 1–3 palavras da fala onde o shot começa; ~18–24 shots (troca a cada 2–3 s). `kind` ∈ hook, problem, mechanism, satisfying, myth, wrong, tip, product, proof, howto, cta, other (precisa ter hook, mechanism, satisfying, myth, wrong, product, cta) |
-| `editFormat` | `reference` (padrão: replica a referência), `drop-aura` (desfecho no drop) ou `surprise-reveal` (vídeo de surpresa). Desde 28/12/2026. |
+| `editFormat` | `reference` (padrão: replica a referência), `drop-aura` (desfecho no drop) ou `surprise-reveal` (vídeo de surpresa). Desde 28/12/2026. No `drop-aura`: somente música, `audio.mode` = `music-only`, `beatMap` e `auraTimeline` no `deliverable.json`; texto central adaptado ao público (`AGENTS.md` › 2.5). |
 | `audioUrl` / `audioLabel` | opcionais; o mesmo contrato do research. Copiados para `deliverable.json` e `card.json`. |
 | `productShotId` | primeiro shot com a foto ou o vídeo real do produto. No explicador o CLI exige 65–85%. Em `drop-aura` / `surprise-reveal` o produto entra no drop/virada (28–88%). |
 | `pills[]` | `{text, style (white/blue/red/yellow/green/orange), emoji, slot S1/S2 ou [x,y], at (palavra da fala) ou t0, dur?}`; a pílula com o texto do `cartCta` fica até o fim |

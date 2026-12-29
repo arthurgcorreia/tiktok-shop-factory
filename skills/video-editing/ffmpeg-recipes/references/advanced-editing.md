@@ -1,5 +1,7 @@
 # Advanced editing
 
+> **Uso no Aura Drop deste projeto:** somente um phonk famoso de `config/aura_phonk_tracks.json`, sem efeitos sonoros, narração ou áudio dos clipes. Todos os cortes e efeitos visuais começam nas batidas da música. O texto central é único e adaptado ao público do produto. Veja o [guia de uso](../../README.md#como-montar-um-aura-drop-guiado-pela-música) e as regras em `AGENTS.md` › 2.5. As instruções abaixo vêm do projeto original; em caso de diferença, vale o `AGENTS.md`.
+
 Speed changes, jump cuts, social-media cropping, drawtext overlays, subtitle burn-in, watermarking, vertical stacking, and full intro/main/outro assembly.
 
 ## Change playback speed without distorting audio

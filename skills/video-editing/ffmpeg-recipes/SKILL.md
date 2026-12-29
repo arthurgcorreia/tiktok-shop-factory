@@ -7,6 +7,9 @@ metadata:
   version: "1.0"
 ---
 
+> **Uso no Aura Drop deste projeto:** somente um phonk famoso de `config/aura_phonk_tracks.json`, sem efeitos sonoros, narração ou áudio dos clipes. Todos os cortes e efeitos visuais começam nas batidas da música. O texto central é único e adaptado ao público do produto. Veja o [guia de uso](../README.md#como-montar-um-aura-drop-guiado-pela-música) e as regras em `AGENTS.md` › 2.5. As instruções abaixo vêm do projeto original; em caso de diferença, vale o `AGENTS.md`.
+
+
 Scope: this skill writes and reviews ffmpeg command text. If the user wants a file rendered and `ffmpeg-skill` (scripts/*.py, probe -> edit -> check) is installed, hand off to it and stop here.
 
 Build correct FFmpeg commands for media-processing tasks by composing recipes from the references instead of recalling commands from memory. FFmpeg syntax is highly position-sensitive and easy to get subtly wrong, so prefer adapting a known-good command from these references over inventing one.

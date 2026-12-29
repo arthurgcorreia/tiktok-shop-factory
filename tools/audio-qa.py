@@ -202,6 +202,144 @@ def wer(ref, hyp):
     import jiwer
     return float(jiwer.wer(norm_text(ref), norm_text(hyp)))
 
+
+def music_only_qa(a, d):
+    """QA de áudio exclusivo do Aura Drop: compara o resultado com a música original."""
+    import hashlib
+    from pathlib import Path
+    from tsf import aura_rules as R
+
+    folder = Path(a.deliverable).resolve().parent if a.deliverable else Path(a.file).resolve().parent
+    fails = list(R.check_deliverable(folder, d))
+    warns, oks = [], []
+    mix = decode(a.file)
+    st = loudness_stats(a.file)
+    if st["I"] is None or abs(st["I"] - TH["lufs"]) > TH["lufsTol"]:
+        fails.append("loudness integrada %.1f LUFS (alvo -14 ±1)" % (st["I"] if st["I"] is not None else -99))
+    else:
+        oks.append("loudness integrada %.1f LUFS" % st["I"])
+    if st["TP"] is None or st["TP"] > TH["tpMax"]:
+        fails.append("pico verdadeiro %.1f dBTP (máx. -1,0)" % (st["TP"] if st["TP"] is not None else 0))
+    else:
+        oks.append("pico verdadeiro %.1f dBTP" % st["TP"])
+    m2 = decode(a.file, ch=2)
+    clip = int((np.abs(m2) >= 0.999).any(axis=1).sum())
+    if clip > 3:
+        fails.append("%d amostras em 0 dBFS (clipping)" % clip)
+
+    if a.voice:
+        fails.append("Aura Drop não usa voz: remova --voice")
+    if a.script:
+        fails.append("Aura Drop não usa narração: remova --script")
+    if a.plan:
+        if os.path.isfile(a.plan):
+            try:
+                plan = json.load(open(a.plan, encoding="utf-8"))
+                errs = R.scan_audio_metadata(plan, "plan")
+                if errs:
+                    fails.append("Aura Drop é somente música: plano contém efeitos sonoros/voz (" + ", ".join(errs) + ")")
+                if plan.get("cues") or plan.get("events"):
+                    fails.append("Aura Drop é somente música: o plano contém eventos de áudio adicionais")
+            except (OSError, ValueError) as exc:
+                fails.append("plano de áudio inválido: %s" % exc)
+        else:
+            fails.append("plano de áudio ausente: %s" % a.plan)
+
+    audio = d.get("audio") if isinstance(d.get("audio"), dict) else {}
+    layers = audio.get("layers") if isinstance(audio.get("layers"), list) else []
+    layer = layers[0] if layers and isinstance(layers[0], dict) else {}
+    bm = d.get("beatMap")
+    if isinstance(bm, str):
+        try:
+            bm = json.loads((folder / bm).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            bm = {}
+    bm = bm if isinstance(bm, dict) else {}
+    recorded = layer.get("file") or audio.get("music") or audio.get("file")
+    music = a.music or recorded
+
+    def resolve(p):
+        if not p:
+            return None
+        if os.path.isabs(p):
+            return p
+        for base in (str(folder), ROOT):
+            candidate = os.path.join(base, p)
+            if os.path.isfile(candidate):
+                return candidate
+        return os.path.join(str(folder), p)
+
+    music = resolve(music)
+    correlation = None
+    worst = None
+    if not music or not os.path.isfile(music):
+        fails.append("informe a música original com --music para comprovar que o Aura Drop contém somente a música")
+    else:
+        expected_hash = layer.get("sha256") or bm.get("musicSha256")
+        if expected_hash:
+            h = hashlib.sha256()
+            with open(music, "rb") as f:
+                for chunk in iter(lambda: f.read(1024 * 1024), b""):
+                    h.update(chunk)
+            if h.hexdigest() != expected_hash:
+                fails.append("a música comparada não é o mesmo arquivo usado para gerar o beatMap")
+        offset = float(a.music_offset or bm.get("musicOffset", 0) or 0)
+        sr = 22050
+        final = decode(a.file, ch=2, sr=sr)
+        original = decode(music, ch=2, sr=sr)
+        original = original[int(round(offset * sr)):]
+        n = min(len(final), len(original))
+        if n == 0:
+            fails.append("áudio vazio na comparação com a música")
+        else:
+            if abs(len(final) - min(len(original), int(round(float(bm.get("duration") or (len(final) / sr)) * sr)))) > sr * 0.2:
+                fails.append("duração do áudio final difere do trecho da música")
+            # Ignora as bordas dos fades; em janelas de 0,5 s mede quanto difere da música pura.
+            def corr(x, y):
+                x = x.astype(np.float64).ravel()
+                y = y.astype(np.float64).ravel()
+                den = float(np.linalg.norm(x) * np.linalg.norm(y))
+                if den < 1e-12:
+                    return 1.0 if float(np.linalg.norm(x)) < 1e-6 and float(np.linalg.norm(y)) < 1e-6 else 0.0
+                return float(np.dot(x, y) / den)
+
+            begin = min(n, int(0.2 * sr))
+            end = max(begin, n - int(0.7 * sr))
+            correlation = corr(final[begin:end], original[begin:end])
+            window = int(0.5 * sr)
+            bad = []
+            for i in range(begin, max(begin, end - window + 1), window):
+                x, y = final[i:i + window], original[i:i + window]
+                ex, ey = float(np.sqrt(np.mean(x ** 2))), float(np.sqrt(np.mean(y ** 2)))
+                if ex < 0.003 and ey < 0.003:
+                    continue
+                c = corr(x, y)
+                worst = c if worst is None else min(worst, c)
+                if c < 0.90:
+                    bad.append(round(i / sr, 2))
+            if correlation < 0.97 or bad:
+                detail = ("; trechos diferentes em " + ", ".join("%.2f s" % t for t in bad[:8])) if bad else ""
+                fails.append("áudio final difere da música pura (correlação %.3f)%s" % (correlation, detail))
+            else:
+                oks.append("áudio final corresponde à música pura (correlação %.4f)" % correlation)
+
+    passed = not fails
+    rep = dict(file=os.path.abspath(a.file), plan=None, passed=passed, profile="music-only",
+               loudness=dict(I=st["I"], TP=st["TP"], LRA=st["LRA"]), clippingSamples=clip,
+               musicCorrelation=correlation, minimumWindowCorrelation=worst,
+               cues=[], fails=fails, warnings=warns, ok=oks)
+    os.makedirs(a.out, exist_ok=True)
+    with open(os.path.join(a.out, "report.json"), "w", encoding="utf-8") as f:
+        json.dump(rep, f, ensure_ascii=False, indent=2)
+    md = ["# audio-qa — Aura Drop somente música", "", "**%s**" % ("PASSOU" if passed else "REPROVADO"), ""]
+    md += ["- FALHA " + x for x in fails] + ["- AVISO " + x for x in warns] + ["- OK " + x for x in oks]
+    with open(os.path.join(a.out, "report.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(md) + "\n")
+    print("\n".join(["FALHA " + x for x in fails] + ["AVISO " + x for x in warns]))
+    print(("PASSOU" if passed else "REPROVADO: %d falha(s)" % len(fails)) + " — " + os.path.join(a.out, "report.md"))
+    sys.exit(0 if passed else 1)
+
+
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
     c = sub.add_parser("critique"); c.add_argument("file"); c.add_argument("--plan"); c.add_argument("--script"); c.add_argument("--deliverable")
@@ -209,6 +347,16 @@ def main():
     c.add_argument("--fps", type=float); c.add_argument("--out", required=True); c.add_argument("--no-asr", action="store_true")
     c.add_argument("--motion-events"); c.add_argument("--no-motion-scan", action="store_true")
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
+    if ROOT not in sys.path:
+        sys.path.insert(0, ROOT)
+    from tsf import aura_rules as _aura
+    from pathlib import Path as _Path
+    _dp = _Path(a.deliverable) if a.deliverable else _Path(a.file).resolve().parent / "deliverable.json"
+    if _dp.is_file():
+        _d = json.loads(_dp.read_text(encoding="utf-8"))
+        if _aura.applies(_d, _dp.resolve().parent):
+            a.deliverable = str(_dp)
+            music_only_qa(a, _d)
     plan = json.load(open(a.plan, encoding="utf-8")) if a.plan else {"cues": [], "cuts": []}
     fps = a.fps or float(plan.get("fps", 30))
     cues = plan.get("cues", []); plan_cuts = [float(x) for x in plan.get("cuts", [])]

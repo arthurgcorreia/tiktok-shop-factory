@@ -1,5 +1,7 @@
 # Beat-Synced Edit — Claude Code Automation
 
+> **Uso no Aura Drop deste projeto:** somente um phonk famoso de `config/aura_phonk_tracks.json`, sem efeitos sonoros, narração ou áudio dos clipes. Todos os cortes e efeitos visuais começam nas batidas da música. O texto central é único e adaptado ao público do produto. Veja o [guia de uso](../README.md#como-montar-um-aura-drop-guiado-pela-música) e as regras em `AGENTS.md` › 2.5. As instruções abaixo vêm do projeto original; em caso de diferença, vale o `AGENTS.md`.
+
 Automatic beat-synced video editing.
 
 Feed it a song and raw footage. It analyzes the beats, maps the energy, tags every scene, and cuts a ready-to-post edit — zero manual editing.

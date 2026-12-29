@@ -141,20 +141,30 @@ O polimento da edição segue o nível de um corte profissional (After Effects C
 Técnicas obrigatórias de ofício (sem poluição visual; **nunca** crave clipes fixos nem templates repetitivos):
 - **Tipografia padrão TikTok (OBRIGATÓRIA em Aura Drop e padrão recomendado):** fonte oficial **TikTok Sans Bold** (`assets/fonts/TikTokSans/TikTokSans-Bold.ttf`, licença SIL OFL 1.1, estilo *Classic* do TikTok), **texto branco (`#FFFFFF`) com contorno preto (`#000000`)**, legível e limpo. **Proibido** em Aura Drop usar múltiplas legendas cinéticas com glow colorido/laranja ou caixas explicativas.
 - **Color grading / filtro CC forte nos clipes:** alto contraste, pretos profundos, split tonal escuro/frio (teal/aço ou cinematográfico conforme a cena, referência visual `facas-laminas-caos-aura-v1`), nitidez calibrada e vinheta escura. Nunca deixe clipe "cru" ou lavado sem filtro.
-- **Movimento e ritmo na batida:** *speed ramps* entrando no drop, *exposure flashes* curtos, *micro-zoom punch-in* e tremor direcional de câmera sincronizados aos transientes e graves da música.
+- **Movimento e ritmo na batida:** *speed ramps* entrando no drop, *exposure flashes* curtos, *micro-zoom punch-in* e tremor direcional de câmera sincronizados à música. No **Aura Drop** são efeitos **somente visuais**: gere o mapa de batidas, ataques e drop com `tools/aura-drop-edit.py` (skill `beat-synced-edit` + `librosa`) e coloque **todo** corte, flash, tremor, zoom e speed ramp exatamente em uma batida (tolerância de ±1 frame).
 
 Vale para 2D, 3D e edits. Continua proibido gerar imagem ou vídeo do produto com IA, modelar o produto em código e reutilizar o visual de um vídeo nosso anterior.
 
-### 2.5 Formatos virais de edição de produto (atualizado em 29/12/2026, 09:15 BRT, pedido do Arthur)
+### 2.5 Formatos virais de edição de produto (atualizado em 29/12/2026, 10:02 BRT, pedido do Arthur)
 
 Além do explicador que replica a referência, dois formatos de edição entram quando o pedido, a fila ou a referência pedirem. Os dois continuam exigindo referência viral com **≥ 50.000 views** e produto **somente** em foto ou vídeo original real.
 
-- **Desfecho no drop farmando aura** (`editFormat: drop-aura` — **Padrão Aura Drop Phonk desde 29/12/2026**):
+- **Desfecho no drop farmando aura** (`editFormat: drop-aura` — **Padrão Aura Drop Phonk atualizado em 29/12/2026, 10:02 BRT**):
   - **Música obrigatória:** escolha um **phonk famoso que todo mundo conhece** na lista curada `config/aura_phonk_tracks.json` (ex.: *INTERWORLD - METAMORPHOSIS*, *Kordhell - MURDER IN MY MIND*, *DVRST - Close Eyes*, *Hensonn - Sahara*, *MoonDeity - NEON BLADE*, *LXNGVX - Montagem Mysterious Game*, *MVTRIIIX - SLAVA FUNK!*, *Eternxlkz - SLAY!*). Proibido usar música desconhecida/sem personalidade. Sempre grave `audioUrl` e `audioLabel` verificados no `deliverable.json` e no `card.json`.
   - **Clipe herói de AURA épica:** tem que ser uma cena **foda** que transmita aura real (referência aprovada pelo Arthur: Kratos em `facas-laminas-caos-aura-v1`), com **filtro/color grading forte** em todos os clipes.
-  - **ZERO narração e ZERO explicação do produto:** não use voz ElevenLabs (`voice.narration: false`) e **nunca** fique falando/explicando ficha técnica ou benefícios do produto no vídeo.
-  - **UM único texto fixo no centro da tela:** curto (≤ 55 caracteres), direto e feito **só para instigar a pessoa a clicar no carrinho laranja** (ex.: `"NÃO CLICA NO CARRINHO LARANJA SE NÃO AGUENTA"` ou `"O QUE TEM NO CARRINHO LARANJA NÃO É PRA QUALQUER UM"`). Estilo **Classic do TikTok**: **TikTok Sans Bold**, **branco (`#FFFFFF`) com contorno preto (`#000000`)**, sem caixas coloridas nem texto trocando toda hora. Registre os metadados em `auraOverlay` no `deliverable.json` (validado automaticamente por `tools/validate-deliverable.mjs`).
-  - **Drop no produto real:** corte seco no drop/pico do phonk revelando tomadas reais do produto alternadas de múltiplas fontes, com efeitos sincronizados à batida via `tools/aura-drop-edit.py` e skills de `skills/video-editing/`.
+  - **SOMENTE A MÚSICA:** o áudio é exclusivamente o phonk famoso escolhido em `config/aura_phonk_tracks.json`. **Proibido** adicionar qualquer efeito sonoro (*whoosh*, *impact*, *riser*, *hit*, *boom*, etc.), narração, voz, áudio original dos clipes ou outra camada sonora. Só é permitido normalizar o volume e aplicar fades de entrada/saída. Registre `audio.mode: "music-only"` e `voice.narration: false`; não crie `sfxPlan` nem `sfxProfile` com SFX.
+  - **A música conduz toda a edição:** antes de montar, detecte as batidas, os ataques (*onsets*) e o **drop** com a skill `skills/video-editing/beat-synced-edit/` ou `librosa`, por meio de `tools/aura-drop-edit.py`. **Cada corte, flash, tremor, zoom e speed ramp começa exatamente em uma batida**; speed ramps também terminam em uma batida. O ritmo vem da faixa escolhida para aquele vídeo, não de intervalos fixos.
+  - **ZERO explicação do produto:** **nunca** explique ficha técnica, material, funcionamento ou benefícios do produto no vídeo.
+  - **UM único texto fixo no centro da tela:** curto (6–70 caracteres), adaptado **para cada produto** ao seu público e à situação de uso, para a pessoa se identificar com a frase e querer clicar no carrinho laranja. Exemplo aprovado pelo Arthur, para uma faca de presente para o pai: **"Se seu pai gosta de churrasco, você tem que fazer isso"**. Estilo **Classic do TikTok**: **TikTok Sans Bold**, **branco (#FFFFFF) com contorno preto (#000000)**, sem caixas coloridas nem texto trocando toda hora. Registre em `auraOverlay` no `deliverable.json`.
+    - **Bons exemplos adaptados:**
+      - Faca para presente de pai: "Se seu pai gosta de churrasco, você tem que fazer isso"
+      - Capacete para motociclista: "Se você anda de moto todo dia, você tem que fazer isso"
+      - Tapete gelado para cachorro: "Se seu cachorro derrete no calor, você tem que ver isso"
+      - Produto de skincare para presentear a mãe: "Se sua mãe adora cuidar da pele, olha esse presente"
+      - Suporte para celular no carro: "Se você passa o dia dirigindo, você precisa ver isso"
+    - **Exemplos proibidos:** "NÃO CLICA NO CARRINHO LARANJA SE NÃO AGUENTA", "O QUE TEM NO CARRINHO LARANJA NÃO É PRA QUALQUER UM", "CLIQUE NO CARRINHO LARANJA" (desafios e chamadas genéricas que servem para qualquer produto); "Esta faca é feita de aço inoxidável" (explicação do produto). Escreva uma frase própria para o público de cada vídeo.
+  - **Drop no produto real:** corte seco no drop/pico do phonk revelando tomadas reais do produto alternadas de múltiplas fontes, com efeitos visuais na batida via `tools/aura-drop-edit.py` e skills de `skills/video-editing/`.
+  - **QA do Aura Drop:** mantenha dentro do próprio `deliverable.json` os campos `beatMap` e `auraTimeline` gerados pela ferramenta (a entrega não precisa de arquivos extras). Marque `prerenderChecks.musicOnlyBeatSync: true`. Os validadores reprovam SFX ou voz, ausência do mapa de batidas, cortes/efeitos a mais de ±1 frame de uma batida e textos genéricos proibidos. Rode `tools/audio-qa.py critique <vídeo> --deliverable <pasta>/deliverable.json --out <pasta>/qa/audio`, que compara o áudio final com a música original. As entregas anteriores a esta mudança não são reprocessadas.
 - **Vídeos de surpresa** (`editFormat: surprise-reveal`): reação de choque (preço, revelação) e, em seguida, a revelação real do produto. A reação pode ser atuação original, animação de contexto ou clipe de reação cuja licença permita o uso; o produto em si nunca é recriado, modelado nem gerado por IA.
 
 **Vários vídeos e fotos reais do produto na edição (regra permanente desde 28/12/2026, 10:22 BRT, pedido do Arthur):** **nunca use um único vídeo de outra pessoa para mostrar o produto.** Sempre reúna **vários vídeos/clipes reais e fotos reais** do produto de **fontes diferentes** (ex.: vídeos de criadores/análises/unboxings + fotos reais de anúncios e da loja oficial) e alterne esses clipes e fotos de forma dinâmica na edição, sincronizados à batida e ao ritmo.
@@ -162,13 +172,14 @@ Além do explicador que replica a referência, dois formatos de edição entram 
 No explicador que replica a referência, o produto real continua entrando entre 65–85%. Quando a referência sair dessa janela ou de 45–60 s, a entrega pode declarar `followReferenceTiming` para casar com a referência; em `drop-aura` (15–90 s) e `surprise-reveal` (25–90 s), o produto entra no drop ou na virada (28–88%), sempre em foto ou vídeo original real.
 
 ## 3. Voz
+**Exceção Aura Drop (`drop-aura`):** não usa voz nem roteiro de narração; siga a seção 2.5.
 - Sempre ElevenLabs modelo **eleven_v4** (o mais novo), seguindo as boas práticas do V4: audio tags (`[curious]`, `[excited]`, `[surprised]`, `[short pause]`), pontuação para ritmo, MAIÚSCULA rara para ênfase, **números por extenso em pt-BR**.
 - **Will** `CstacWqMhJQlnfLPxRG4` é o narrador **padrão** quando a referência não pede outro narrador. Se a referência tiver outra voz (feminina, jovem, personagem), use a voz curada que casa com ela.
 - Chave em `ELEVENLABS_API_KEY` (`.env`). Rejeitadas: Keren, Matheus, Diego, Paulo Radames, Lucas, Lendário.
 - `eleven_v3` só se o V4 estiver fora do ar (`voice.allow_v3_fallback: true`), e fica registrado (`v4Unavailable`).
 
 ### Roteiro de narração (obrigatório desde 28/12/2026, antes de `factory voice`)
-Todo vídeo novo tem, **antes da geração de áudio**, um roteiro detalhado em `script.json`:
+Todo vídeo novo **narrado** tem, **antes da geração de áudio**, um roteiro detalhado em `script.json` (Aura Drop não tem narração; segue a seção 2.5):
 - falas bem divididas por cena (`narrationPlan.lines[]` com `sceneId`);
 - elenco de **1, 2 ou 3** vozes distintas conforme a referência (`narrationPlan.voiceCount` e `cast[]`);
 - quem fala cada linha, `voiceId`, emoção, entonação, pausas e ênfases (`voiceSegments[]` com `emotion`, `intonation`, `emphasis`, `pauseAfterMs`);
@@ -197,11 +208,12 @@ Sempre que o roteiro tiver **mais de um personagem atuando e falando**, **não**
 - **Handoff manual (ElevenLabs Text-to-Speech Web):** ao passar texto para o Arthur gerar na web, **sempre** entregue separado por personagem/trecho com nome exato da voz na ElevenLabs Web, `voiceId`, modelo `Eleven v4`, idioma `Portuguese`, sliders padrão (`Speed 1.0`), `MP3 44.1 kHz (128kbps)` e ordem agrupada por voz para trocar de voz o mínimo possível. Gere pronto com `factory voice <slug> --guide`.
 
 ## 4. Efeitos sonoros (SFX v3, densidade)
+**Exceção Aura Drop (`drop-aura`): ZERO efeitos sonoros.** Use somente a música e edite nas batidas dela, conforme a seção 2.5. Todo o restante desta seção continua obrigatório para 3D, 2D, `surprise-reveal` e os outros formatos.
 Regras completas: `docs/SFX_STANDARD.md`.
 - **Um som em CADA evento visual**: zoom in/out, crescer/encolher, surgir/sumir, pop-up, texto que aparece, transição/corte, impacto, rotação, slide, contador, golpes repetidos, partículas.
 - No frame exato; **nenhum trecho > 3,5 s sem efeito**; a voz nunca é mascarada; mix final **-14 LUFS**.
 - Fontes: `assets/sound-library/` primeiro; depois Openverse só **CC0/PDM/CC BY** (crédito registrado no manifest para BY; nunca NC, ND ou SA) via `tools/sfx-search.mjs`. Efeito sintetizado por código só em último caso. **Nada de efeito gerado por IA.**
-- `tools/audio-qa.py` tem que PASSAR antes de entregar. Música entra no mix (`assets/music/lofi-bed-v1.mp3`, cerca de 23 dB sob a voz), salvo se a referência for claramente sem trilha e o blueprint registrar isso. No formato desfecho no drop, a faixa (Phonk, Drift Phonk, Brazilian Phonk ou faixa etérea/imersiva) conduz o corte; SFX e flashes batem nos transientes. Se o som for reutilizado do TikTok, grave `audioUrl` na entrega.
+- `tools/audio-qa.py` tem que PASSAR antes de entregar. Música entra no mix (`assets/music/lofi-bed-v1.mp3`, cerca de 23 dB sob a voz), salvo se a referência for claramente sem trilha e o blueprint registrar isso. No formato Aura Drop (`drop-aura`), só a música pode ser ouvida e ela conduz todos os cortes e efeitos visuais. No formato `surprise-reveal`, a faixa pode conduzir o corte, com SFX e flashes nos transientes. Se o som for reutilizado do TikTok, grave `audioUrl` na entrega.
 
 ## 5. Texto, legenda e botão
 - **cartCta**: NOME DO PRODUTO EM CAIXA ALTA + " AQUI", até 30 caracteres. **Nunca "laranja"** nem cor/carrinho/botão.
@@ -322,7 +334,7 @@ Desde 28/12/2026 o 2D **não** é o padrão da produção nem da rotina agendada
 - **Números só reais e com fonte.**
 - **Peças validadas:** se usar peça de `library/pieces/`, ela precisa estar validada (`python tools/validate-pieces.py`). Cena `custom` declara eventos de SFX no contrato.
 - **Render 2D:** HyperFrames na nuvem de quem produz. Saída `build-tmp/video_noaudio.mp4`, depois `sfx`, `mix`, `qa` e `deliver`.
-- **Todas as outras regras valem igual:** blueprint da referência, roteiro de narração, produto em foto original, eleven_v4, SFX v3, música, capa dedicada, hashtags, entrega. O `deliverable.json` sai com `format: "2d-hyperframes"` e `checks.followsReferenceConstruction`.
+- **Todas as outras regras valem igual:** blueprint da referência, roteiro de narração, produto em foto original, eleven_v4, SFX v3, música, capa dedicada, hashtags, entrega. **Aura Drop em 2D segue a seção 2.5: somente música, sem narração e sem SFX.** O `deliverable.json` sai com `format: "2d-hyperframes"` e `checks.followsReferenceConstruction`.
 
 ## 12. Critérios Obrigatórios de QA Visual e Técnico (Zero Bugs) (desde 26/12/2026, pedido do Arthur)
 

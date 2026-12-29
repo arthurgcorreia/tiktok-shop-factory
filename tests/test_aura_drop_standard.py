@@ -56,7 +56,7 @@ class TestAuraDropStandard(unittest.TestCase):
                 "commentQuestion": "Qual cor você pegaria?",
                 "voice": {"narration": False, "voiceId": None, "model": None},
                 "auraOverlay": {
-                    "centeredText": "SE VOCÊ NÃO AGUENTA, NÃO CLICA NO CARRINHO",
+                    "centeredText": "Se você anda de moto todo dia, você tem que fazer isso",
                     "fontFamily": "TikTok Sans Bold",
                     "textColor": "#FFFFFF",
                     "strokeColor": "#000000",
@@ -66,6 +66,10 @@ class TestAuraDropStandard(unittest.TestCase):
                     "noProductExplanation": True,
                 },
             }
+            d["audio"] = {"mode": "music-only", "layers": [{"type": "music", "file": "musica.wav"}]}
+            d["beatMap"] = {"fps": 30, "duration": 20.0, "beats": [i * 0.5 for i in range(40)], "dropTime": 8.5}
+            d["auraTimeline"] = {"cuts": [2.0, 8.5], "effects": [{"type": "flash", "t": 8.5}]}
+            d["productRevealPct"] = 8.5 / 20.0
             p = pathlib.Path(tmp) / "deliverable.json"
             p.write_text(json.dumps(d), encoding="utf-8")
             out_ok = subprocess.run(["node", val_script, tmp], capture_output=True, text=True)
