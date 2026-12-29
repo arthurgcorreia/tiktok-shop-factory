@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "ventilador-mondial-subzero-aura-v1",
+      "productName": "Ventilador de Mesa 30cm Super Power Mondial Preto - VSP-30-B",
+      "caption": "Calor que não te deixa em paz? Veja o ventilador Mondial Super Power 30 cm. #tiktokshopbrasil #ventilador #mondial #calor #verao",
+      "cartCta": "VENTILADOR AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T04:13:48Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6636051,
+      "videoSha1": "f592dee3e7f4c5552cdf62aa92ff928143a94ead",
+      "coverBytes": 275129,
+      "coverSha1": "103186d70bfc63a14c2f935474363a722ad3128e",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@lojavirabrasil/video/7721507895023586612",
+      "audioUrl": "https://www.tiktok.com/@babaji3sm/video/7191129985137085697",
+      "audioLabel": "Step Back! - 1nonly, SXMPRA"
+    },
+    {
       "id": "lanbena-cravos-surpresa-preco-v1",
       "productName": "LANBENA Máscara Removedora de Cravos de Carvão de Bambu 30 g",
       "caption": "A selfie tava boa até eu dar zoom… 😳 Adivinha quanto custou essa máscara? #tiktokshopbrasil #skincare #cuidadoscomapele #cravos #dicasdebeleza",

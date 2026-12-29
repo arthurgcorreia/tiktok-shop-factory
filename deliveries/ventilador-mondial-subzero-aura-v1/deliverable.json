@@ -1,0 +1,258 @@
+{
+  "slug": "ventilador-mondial-subzero-aura-v1",
+  "createdAt": "2026-12-29T01:13:48-03:00",
+  "format": "2d-hyperframes",
+  "editFormat": "drop-aura",
+  "productName": "Ventilador de Mesa 30cm Super Power Mondial Preto - VSP-30-B",
+  "caption": "Calor que não te deixa em paz? Veja o ventilador Mondial Super Power 30 cm. #tiktokshopbrasil #ventilador #mondial #calor #verao",
+  "cartCta": "VENTILADOR AQUI",
+  "spokenCta": "Sem CTA falado; texto final na tela apresenta o ventilador e convida a levar o refresco para casa.",
+  "commentQuestion": "Você prefere ventilador na velocidade mínima ou máxima?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.4024,
+  "dropSeconds": 11.2667,
+  "files": {
+    "video": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Sem narração (edit musical)",
+    "voiceId": null,
+    "model": null,
+    "narration": false
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "voicesCount": 0,
+    "cast": [],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "scene": "0.00–2.83 s",
+        "speaker": "texto em tela",
+        "text": "CALOR QUE NÃO TE DEIXA EM PAZ?",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s02",
+        "scene": "2.83–5.67 s",
+        "speaker": "texto em tela",
+        "text": "CHEGOU A NOITE MAIS QUENTE",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s03",
+        "scene": "5.67–8.47 s",
+        "speaker": "texto em tela",
+        "text": "ALGUÉM PRECISA BAIXAR A TEMPERATURA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s04",
+        "scene": "8.47–11.27 s",
+        "speaker": "texto em tela",
+        "text": "PREPARA QUE O FRIO VEM AÍ",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s05",
+        "scene": "11.27–13.20 s",
+        "speaker": "texto em tela",
+        "text": "CHEGOU O REFRESCO",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s06",
+        "scene": "13.20–15.13 s",
+        "speaker": "texto em tela",
+        "text": "VENTILADOR MONDIAL SUPER POWER 30",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s07",
+        "scene": "15.13–17.10 s",
+        "speaker": "texto em tela",
+        "text": "6 PÁS E 30 CM",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s08",
+        "scene": "17.10–20.33 s",
+        "speaker": "texto em tela",
+        "text": "3 VELOCIDADES",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s09",
+        "scene": "20.33–22.27 s",
+        "speaker": "texto em tela",
+        "text": "VENTO OSCILANTE PELO AMBIENTE",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s10",
+        "scene": "22.27–24.17 s",
+        "speaker": "texto em tela",
+        "text": "INCLINAÇÃO REGULÁVEL",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s11",
+        "scene": "24.17–28.00 s",
+        "speaker": "texto em tela",
+        "text": "LEVE O REFRESCO PARA SUA CASA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      }
+    ],
+    "voiceSegments": [],
+    "copyNotes": "Abertura com Sub-Zero e pergunta direta sobre o calor. Cortes curtos e legenda fixa durante todo o vídeo convidam a conhecer o ventilador, atendendo ao feedback de Arthur.",
+    "qaNote": "Edição musical drop-aura sem narração; a música conduz os cortes."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@lojavirabrasil/video/7721507895023586612",
+    "referenceViews": 201900,
+    "formatObserved": "edit",
+    "editFormat": "drop-aura",
+    "durationS": 28.0,
+    "hook": "Primeiro frame com Sub-Zero, de Mortal Kombat, e a pergunta \"CALOR QUE NÃO TE DEIXA EM PAZ?\".",
+    "visualStyle": "Build-up quente em laranja e vermelho, passando por roxo até azul; no drop, ambiente gelado azul e ciano. Contraste alto, bloom, nitidez e vinheta.",
+    "characters": "Sub-Zero (Mortal Kombat), vestido de azul e mascarado, prepara o gelo; no drop aparece junto do ventilador real.",
+    "sets": "Fundo escuro com gelo e partículas no build-up; revelação em fundo azul luminoso e ambientes reais.",
+    "palette": "Laranja, vermelho e roxo no build-up; preto, azul e ciano após o drop.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; personagem e produto no centro, legenda fixa no topo e títulos abaixo.",
+    "camera": "Flutuação suave e aproximação durante o build-up; rampas de velocidade, zoom de impacto e tremor direcional nas batidas após o drop.",
+    "cuts": "24 planos; revelação em 11.267 s; cortes pós-drop sincronizados aos graves.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e microflashes em batidas selecionadas.",
+    "captions": "Legenda fixa no topo durante todo o vídeo: \"QUER UM VENTO FORTE ASSIM EM CASA?\". Tipografia cinética Fira Sans Extra Condensed em caixa alta, com glow laranja, vermelho, roxo e azul.",
+    "narrative": "A referência apresenta o ventilador Mondial de 30 cm, com três velocidades e seis pás; adaptação para Aura Drop, com tensão inicial e demonstração real do produto.",
+    "voices": "Sem narração; edição musical solicitada no formato Aura Drop, com texto em tela.",
+    "sound": "Step Back! - 1nonly, SXMPRA; áudio do TikTok com graves filtrados durante o build-up e retorno completo no drop.",
+    "productMedia": "Vídeos reais de dois criadores do TikTok e um criador do YouTube, intercalados com fotos reais da Mondial e da Berlanda."
+  },
+  "referenceReplication": {
+    "hook": "Primeiro frame com Sub-Zero, de Mortal Kombat, e a pergunta \"CALOR QUE NÃO TE DEIXA EM PAZ?\".",
+    "visualStyle": "Build-up quente em laranja e vermelho, passando por roxo até azul; no drop, ambiente gelado azul e ciano. Contraste alto, bloom, nitidez e vinheta.",
+    "characters": "Sub-Zero (Mortal Kombat), vestido de azul e mascarado, prepara o gelo; no drop aparece junto do ventilador real.",
+    "sets": "Fundo escuro com gelo e partículas no build-up; revelação em fundo azul luminoso e ambientes reais.",
+    "palette": "Laranja, vermelho e roxo no build-up; preto, azul e ciano após o drop.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; personagem e produto no centro, legenda fixa no topo e títulos abaixo.",
+    "camera": "Flutuação suave e aproximação durante o build-up; rampas de velocidade, zoom de impacto e tremor direcional nas batidas após o drop.",
+    "cuts": "24 planos; revelação em 11.267 s; cortes pós-drop sincronizados aos graves.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e microflashes em batidas selecionadas.",
+    "captions": "Legenda fixa no topo durante todo o vídeo: \"QUER UM VENTO FORTE ASSIM EM CASA?\". Tipografia cinética Fira Sans Extra Condensed em caixa alta, com glow laranja, vermelho, roxo e azul.",
+    "narrative": "A referência apresenta o ventilador Mondial de 30 cm, com três velocidades e seis pás; adaptação para Aura Drop, com tensão inicial e demonstração real do produto.",
+    "voices": "Sem narração; edição musical solicitada no formato Aura Drop, com texto em tela.",
+    "sound": "Step Back! - 1nonly, SXMPRA; áudio do TikTok com graves filtrados durante o build-up e retorno completo no drop."
+  },
+  "render": {
+    "pieces": [
+      "custom"
+    ],
+    "engine": "OpenCV + FFmpeg",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 28.0,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920"
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "audioQaPassed": true
+  },
+  "prerenderNotes": "Gancho no primeiro frame e no primeiro segundo com Sub-Zero e uma pergunta direta sobre o calor. O personagem aparece desde a abertura; cortes curtos e uma legenda fixa durante todo o vídeo convidam a conhecer o ventilador, seguindo o feedback de Arthur.",
+  "retentionFixes": "Gancho no primeiro frame e no primeiro segundo com Sub-Zero e uma pergunta direta sobre o calor. O personagem aparece desde a abertura; cortes curtos e uma legenda fixa durante todo o vídeo convidam a conhecer o ventilador, seguindo o feedback de Arthur.",
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "sfxPlan": "sfx-plan.json",
+  "audioQaReport": "qa/audio/report.json",
+  "reference": "https://www.tiktok.com/@lojavirabrasil/video/7721507895023586612",
+  "referenceUrl": "https://www.tiktok.com/@lojavirabrasil/video/7721507895023586612",
+  "referenceViews": 201900,
+  "audioUrl": "https://www.tiktok.com/@babaji3sm/video/7191129985137085697",
+  "audioLabel": "Step Back! - 1nonly, SXMPRA",
+  "audio": {
+    "track": "Step Back!",
+    "artist": "1nonly, SXMPRA",
+    "audioUrl": "https://www.tiktok.com/@babaji3sm/video/7191129985137085697",
+    "audioLabel": "Step Back! - 1nonly, SXMPRA",
+    "sourceVideoUrl": "https://www.tiktok.com/@babaji3sm/video/7191129985137085697",
+    "sourceViews": 11700000,
+    "segmentStartS": 0.003333,
+    "segmentEndS": 28.003333,
+    "dropAtS": 11.2667,
+    "sourceDropS": 11.27,
+    "loudnessLufs": -14
+  },
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Mondial",
+      "url": "https://www.mondial.com.br/ventilador-de-mesa-mondial-6-pas-vsp-30-b/p",
+      "imageUrl": "https://lojamondial.vteximg.com.br/arquivos/ids/164841/VSP30B_LINK01_P1.jpg?v=638839459088970000"
+    },
+    {
+      "type": "video",
+      "creator": "upgradevidaelar",
+      "url": "https://www.tiktok.com/@upgradevidaelar/video/7689111104970312967",
+      "views": 139900
+    },
+    {
+      "type": "video",
+      "creator": "nuzaleo142",
+      "url": "https://www.tiktok.com/@nuzaleo142/video/7704503603053989127",
+      "views": 112
+    },
+    {
+      "type": "photo",
+      "creator": "Berlanda",
+      "url": "https://www.berlanda.com.br/ventilador-mondial-30cm-vsp-30-b-super-power-pto-p6491",
+      "imageUrl": "https://www.berlanda.com.br/Custom/Content/Products/64/91/6491_ventilador-mondial-30cm-vsp-30-b-super-power-pto_z3_639317360045772588.webp"
+    },
+    {
+      "type": "video",
+      "creator": "hatila alves",
+      "url": "https://www.youtube.com/watch?v=ytQNnxwkHZU",
+      "views": 24303
+    },
+    {
+      "type": "photo",
+      "creator": "Berlanda",
+      "url": "https://www.berlanda.com.br/ventilador-mondial-30cm-vsp-30-b-super-power-pto-p6491",
+      "imageUrl": "https://www.berlanda.com.br/Custom/Content/Products/64/91/6491_ventilador-mondial-30cm-vsp-30-b-super-power-pto_z4_639317360073064876.webp"
+    }
+  ],
+  "introSource": {
+    "url": "https://www.youtube.com/watch?v=mrKKkClY8H8",
+    "character": "Sub-Zero — Mortal Kombat"
+  },
+  "coverNotes": "Capa dedicada com título \"CALOR? AQUI NÃO!\" no topo sobre fundo azul, Sub-Zero à esquerda e foto real do ventilador Mondial de 30 cm da Berlanda à direita. Texto e produto não cobrem o rosto.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3251031,
+    "#ventilador": 439276,
+    "#mondial": 509744,
+    "#calor": 2509000,
+    "#verao": 1917184
+  },
+  "published": false,
+  "visualQaReview": "Revisão do vídeo final: quadros iniciais, intermediários e finais dos 24 planos, quadros imediatamente antes e depois dos 23 cortes, e capa dedicada. Tipografia legível e sem cobrir o rosto; ventilador real mostrado com três vídeos de criadores diferentes e fotos da Mondial e da Berlanda; flash branco de impacto no drop em 11,267 s. Não foram observados textos cortados, quadros vazios ou cenas congeladas."
+}

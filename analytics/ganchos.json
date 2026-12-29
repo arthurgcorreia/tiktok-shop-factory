@@ -627,6 +627,14 @@
       "hook": "Minha selfie tava perfeita... até eu dar zoom no nariz!",
       "caption": "A selfie tava boa até eu dar zoom… 😳 Adivinha quanto custou essa máscara? #tiktokshopbrasil #skincare #cuidadoscomapele #cravos #dicasdebeleza",
       "source": "deliveries/lanbena-cravos-surpresa-preco-v1/deliverable.json"
+    },
+    {
+      "slug": "ventilador-mondial-subzero-aura-v1",
+      "date": "2026-12-29",
+      "format": "drop-aura",
+      "hook": "Calor que não te deixa em paz?",
+      "caption": "Calor que não te deixa em paz? Veja o ventilador Mondial Super Power 30 cm. #tiktokshopbrasil #ventilador #mondial #calor #verao",
+      "source": "deliveries/ventilador-mondial-subzero-aura-v1/deliverable.json"
     }
   ]
 }
