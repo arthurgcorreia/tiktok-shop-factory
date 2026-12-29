@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "adesivo-hidrocoloide-espinhas-3d-v1",
+      "productName": "Adesivos transparentes de hidrocoloide para espinhas, vários tamanhos, 36 unidades",
+      "caption": "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne",
+      "cartCta": "ADESIVO AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-29T09:50:28Z",
+      "commitSha": "e170cf8367d2668de6060098e317f0d8c9d6211e",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6535171,
+      "videoSha1": "cbed386d18b1a5433564d0f4eb3d02bc1ebdbcc5",
+      "coverBytes": 171739,
+      "coverSha1": "ed0c9fa24ff474b06d992f3af0af0c121c21a71b",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7714751345542040853"
+    },
+    {
       "id": "climatizador-elgin-smart-aang-aura-v1",
       "productName": "Climatizador Elgin Smart Frio 3,5L - Umidificação - 3 Velocidades",
       "caption": "Sua casa parece um forno? Conheça o climatizador Elgin Smart Frio. #tiktokshopbrasil #verao #calor #dicasdecasa #elgin",
