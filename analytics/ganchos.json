@@ -707,6 +707,14 @@
       "hook": "Minha couve vive esquecida na geladeira... só de preguiça de fatiar!",
       "caption": "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos",
       "source": "deliveries/kitop-fatiador-couve-surpresa-preco-v1/deliverable.json"
+    },
+    {
+      "slug": "serum-cilios-3d-v1",
+      "date": "2026-12-29",
+      "format": "3d",
+      "hook": "Seu rímel deixa os cílios maiores de verdade?",
+      "caption": "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza",
+      "source": "deliveries/serum-cilios-3d-v1/deliverable.json"
     }
   ]
 }
