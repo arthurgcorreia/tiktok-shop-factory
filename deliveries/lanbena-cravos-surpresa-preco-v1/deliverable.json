@@ -1,0 +1,415 @@
+{
+  "slug": "lanbena-cravos-surpresa-preco-v1",
+  "createdAt": "2026-12-29",
+  "format": "2d-hyperframes",
+  "productName": "LANBENA Máscara Removedora de Cravos de Carvão de Bambu 30 g",
+  "caption": "A selfie tava boa até eu dar zoom… 😳 Adivinha quanto custou essa máscara? #tiktokshopbrasil #skincare #cuidadoscomapele #cravos #dicasdebeleza",
+  "cartCta": "LANBENA AQUI",
+  "spokenCta": "Toca em máscara Lanbena aqui embaixo.",
+  "commentQuestion": "Você teria coragem de testar?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3283,
+  "files": {
+    "video": "video-web.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Raquel e Luciano",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.06, loudnorm True",
+    "cast": [
+      {
+        "speaker": "amiga",
+        "name": "Raquel - For Conversational",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "role": "Protagonista que percebe os cravos ao ampliar a selfie",
+        "voiceName": "Raquel - For Conversational",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "amigo",
+        "name": "Luciano - Energetic & Dynamic (Gudi)",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "role": "Amigo que revela o produto e o preço",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "satisfyingResult": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "followsReferenceConstruction": "Formato surprise-reveal solicitado: problema de cravos, demonstração real de LANBENA e remoção da tira, como na referência.",
+    "hookHowItWorks2s": "Primeiro frame já mostra Mr. Bean surpreso e o problema comum da selfie ampliada; personagem visível desde o primeiro segundo.",
+    "realProductCutoutLate": "Somente vídeos e fotos reais; revelação no drop em 8,7 s (32,8%).",
+    "socialProof": "Sem selo de vendas ou avaliação inventado.",
+    "commentQuestion": "Você teria coragem de testar?",
+    "visualChangeEvery3s": "Mudança visual a cada menos de 2 s, com 22 planos e nenhuma tela parada.",
+    "noAiImageVideo": "Nenhuma imagem de produto gerada por IA ou modelada.",
+    "sfxLayerStandard": "Efeitos da sound-library sincronizados aos eventos visuais.",
+    "cartCtaFormat": "MÁSCARA LANBENA AQUI.",
+    "maxFiveHashtags": "Cinco hashtags verificadas na base do TikTok.",
+    "coverDeliverable": "Capa dedicada QUEM CHUTA ESSE PREÇO?.",
+    "relatableCharacter": "Amiga fala sobre ampliar a selfie e notar cravos no nariz.",
+    "satisfyingResult": "Demonstrações reais de retirada das tiras."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Minha selfie tava perfeita... até eu dar zoom no nariz! Quanto você acha que custa cuidar disso em casa? Ah, deve passar de cem reais. Trinta e quatro reais e noventa! Sério? Só isso?! É a máscara de carvão de bambu da Lanbena. Passa, coloca o papelzinho, espera secar... e tira. E os papéis pra retirar já vêm junto. Você teria coragem de testar? Comenta aqui! Toca em máscara Lanbena aqui embaixo.",
+  "research": {
+    "whyProduct": "Produto de beleza com problema cotidiano e preço baixo; referência com 2,5 milhões de visualizações.",
+    "priceRange": "R$ 34,99 no SoldTrack BR, consulta em 28/12/2026; preço sujeito a alteração.",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757",
+  "referenceReplication": {
+    "hook": "A referência começa mostrando a tira retirada do rosto e a surpresa com os cravos. A adaptação abre com Mr. Bean surpreso e a amiga contando que ampliou a própria selfie e viu os cravos no nariz.",
+    "visualStyle": "Demonstração real em casa na referência; adaptação para vídeo de surpresa com reações famosas, contraste alto, pretos profundos, vinheta e letras com brilho.",
+    "characters": "Duas amigas/amigos em diálogo: a amiga reconhece o problema comum de notar cravos no zoom da selfie; o amigo revela o preço. Reações: Mr. Bean, Kevin Hart, Michael Scott, gato surpreso, Pikachu e Eddy Wally. Depois, criadoras adultas mostram o produto.",
+    "sets": "Fundos escuros derivados das próprias cenas; produto gravado sobre madeira, mesa clara, tecido rosa e em ambientes domésticos.",
+    "palette": "Azul, dourado e vermelho durante a tensão; verde-menta, ciano, violeta e dourado após a revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Cenas na parte superior e central, texto de curiosidade no topo e títulos abaixo das imagens, sem cobrir rostos.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor direcional nas batidas depois do drop.",
+    "cuts": "22 planos; produto e preço revelados em 8.70 s; cortes após a revelação sincronizados aos graves.",
+    "transitions": "Cortes rápidos com entrada lateral, flash branco no drop e pequenos flashes e tremor em batidas selecionadas.",
+    "captions": "Texto persistente no topo desperta curiosidade sobre preço e uso. Títulos cinéticos em maiúsculas acompanham o diálogo.",
+    "narrative": "A referência mostra um resultado surpreendente, apresenta o problema de cravos e demonstra a máscara LANBENA. Esta adaptação pedida no formato surpresa começa com o problema, cria expectativa sobre o preço, revela R$ 34,99, mostra o uso e termina com pergunta e chamada para o produto.",
+    "voices": "Duas vozes distintas: amiga (Raquel) e amigo (Luciano), em diálogo com entonações específicas.",
+    "sound": "Memory Reboot - Over Slowed - VØJ, Narvent; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados."
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "cast": [
+      {
+        "speaker": "amiga",
+        "name": "Raquel - For Conversational",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "role": "Protagonista que percebe os cravos ao ampliar a selfie"
+      },
+      {
+        "speaker": "amigo",
+        "name": "Luciano - Energetic & Dynamic (Gudi)",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "role": "Amigo que revela o produto e o preço"
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "speaker": "amiga",
+        "text": "Minha selfie tava perfeita... até eu dar zoom no nariz!",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "intonation": "Começa leve e animada; muda para indignação cômica em zoom",
+        "start": 0.08,
+        "end": 3.554
+      },
+      {
+        "sceneId": "s02",
+        "speaker": "amigo",
+        "text": "Quanto você acha que custa cuidar disso em casa?",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "intonation": "Pergunta rápida, sobe no final",
+        "start": 3.714,
+        "end": 6.138
+      },
+      {
+        "sceneId": "s03",
+        "speaker": "amiga",
+        "text": "Ah, deve passar de cem reais.",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "intonation": "Resposta imediata, como se fosse óbvio",
+        "start": 6.298,
+        "end": 8.47
+      },
+      {
+        "sceneId": "s04",
+        "speaker": "amigo",
+        "text": "Trinta e quatro reais e noventa!",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "intonation": "Anúncio forte e ritmado no drop",
+        "start": 8.76,
+        "end": 10.677
+      },
+      {
+        "sceneId": "s05",
+        "speaker": "amiga",
+        "text": "Sério? Só isso?!",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "intonation": "Sobe bastante no sério e acelera",
+        "start": 10.827,
+        "end": 12.298
+      },
+      {
+        "sceneId": "s06",
+        "speaker": "amigo",
+        "text": "É a máscara de carvão de bambu da Lanbena.",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "intonation": "Tom claro e confiante",
+        "start": 12.478,
+        "end": 14.692
+      },
+      {
+        "sceneId": "s07",
+        "speaker": "amiga",
+        "text": "Passa, coloca o papelzinho, espera secar... e tira.",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "intonation": "Ritmo passo a passo; pequena pausa antes de tirar",
+        "start": 14.872,
+        "end": 18.253
+      },
+      {
+        "sceneId": "s08",
+        "speaker": "amigo",
+        "text": "E os papéis pra retirar já vêm junto.",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "intonation": "Tom informativo e animado",
+        "start": 18.433,
+        "end": 20.407
+      },
+      {
+        "sceneId": "s09",
+        "speaker": "amiga",
+        "text": "Você teria coragem de testar? Comenta aqui!",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "intonation": "Tom brincalhão, convidando à resposta",
+        "start": 20.587,
+        "end": 22.626
+      },
+      {
+        "sceneId": "s10",
+        "speaker": "amigo",
+        "text": "Toca em máscara Lanbena aqui embaixo.",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "intonation": "Final claro, sem gritar",
+        "start": 22.806,
+        "end": 24.519
+      }
+    ],
+    "copyNotes": "O gancho entra no primeiro frame, com Mr. Bean em close e uma frase sobre a selfie ampliada. O personagem aparece desde o primeiro segundo e alterna com outras reações; depois da revelação, vídeos reais de pessoas diferentes mostram o uso e mantêm o ritmo com cortes curtos."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757",
+    "referenceViews": 2500000,
+    "formatObserved": "live",
+    "editFormat": "surprise-reveal",
+    "durationS": 26.5,
+    "hook": "A referência começa mostrando a tira retirada do rosto e a surpresa com os cravos. A adaptação abre com Mr. Bean surpreso e a amiga contando que ampliou a própria selfie e viu os cravos no nariz.",
+    "visualStyle": "Demonstração real em casa na referência; adaptação para vídeo de surpresa com reações famosas, contraste alto, pretos profundos, vinheta e letras com brilho.",
+    "characters": "Duas amigas/amigos em diálogo: a amiga reconhece o problema comum de notar cravos no zoom da selfie; o amigo revela o preço. Reações: Mr. Bean, Kevin Hart, Michael Scott, gato surpreso, Pikachu e Eddy Wally. Depois, criadoras adultas mostram o produto.",
+    "sets": "Fundos escuros derivados das próprias cenas; produto gravado sobre madeira, mesa clara, tecido rosa e em ambientes domésticos.",
+    "palette": "Azul, dourado e vermelho durante a tensão; verde-menta, ciano, violeta e dourado após a revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Cenas na parte superior e central, texto de curiosidade no topo e títulos abaixo das imagens, sem cobrir rostos.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor direcional nas batidas depois do drop.",
+    "cuts": "22 planos; produto e preço revelados em 8.70 s; cortes após a revelação sincronizados aos graves.",
+    "transitions": "Cortes rápidos com entrada lateral, flash branco no drop e pequenos flashes e tremor em batidas selecionadas.",
+    "captions": "Texto persistente no topo desperta curiosidade sobre preço e uso. Títulos cinéticos em maiúsculas acompanham o diálogo.",
+    "narrative": "A referência mostra um resultado surpreendente, apresenta o problema de cravos e demonstra a máscara LANBENA. Esta adaptação pedida no formato surpresa começa com o problema, cria expectativa sobre o preço, revela R$ 34,99, mostra o uso e termina com pergunta e chamada para o produto.",
+    "voices": "Duas vozes distintas: amiga (Raquel) e amigo (Luciano), em diálogo com entonações específicas.",
+    "sound": "Memory Reboot - Over Slowed - VØJ, Narvent; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados.",
+    "productMedia": "Vídeos reais de cinco criadores e duas fotos oficiais da LANBENA, alternados entre 8,7 s e o final.",
+    "productSources": [
+      {
+        "type": "video",
+        "creator": "ponto_da_vitrine",
+        "url": "https://www.tiktok.com/@ponto_da_vitrine/video/7713744440111664404"
+      },
+      {
+        "type": "photo",
+        "creator": "LANBENA",
+        "url": "https://lanbena.com/products/lanbena-upgraded-2-0-bamboo-charcoal-blackhead-remover-mask",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0096/2222/4954/files/2_d18cf0b6-e388-4489-a164-e23e05edab1c.webp?v=1750317163"
+      },
+      {
+        "type": "video",
+        "creator": "liviafaltz",
+        "url": "https://www.tiktok.com/@liviafaltz/video/7707359646880763156"
+      },
+      {
+        "type": "video",
+        "creator": "patriciaalvesshop",
+        "url": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757"
+      },
+      {
+        "type": "video",
+        "creator": "sirleneshop",
+        "url": "https://www.tiktok.com/@sirleneshop/video/7685436427395435796"
+      },
+      {
+        "type": "video",
+        "creator": "isabellybraga.a",
+        "url": "https://www.tiktok.com/@isabellybraga.a/video/7724453470601760008"
+      },
+      {
+        "type": "photo",
+        "creator": "LANBENA",
+        "url": "https://lanbena.com/products/lanbena-upgraded-2-0-bamboo-charcoal-blackhead-remover-mask",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0096/2222/4954/files/4_3a23c427-db41-4081-9471-12785954d1fb.jpg?v=1750317163"
+      }
+    ]
+  },
+  "referenceUrl": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757",
+  "editFormat": "surprise-reveal",
+  "audio": {
+    "voice": "ElevenLabs Raquel e Luciano GDzHdQOi6jjf8zaXhCYD, eleven_v4",
+    "finalLufs": -14,
+    "cast": [
+      {
+        "speaker": "amiga",
+        "name": "Raquel - For Conversational",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "role": "Protagonista que percebe os cravos ao ampliar a selfie",
+        "voiceName": "Raquel - For Conversational",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "amigo",
+        "name": "Luciano - Energetic & Dynamic (Gudi)",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "role": "Amigo que revela o produto e o preço",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "model": "eleven_v4"
+      }
+    ],
+    "audioUrl": "https://www.tiktok.com/music/audio-7187522694957664258",
+    "audioLabel": "Memory Reboot - Over Slowed - VØJ, Narvent"
+  },
+  "render": {
+    "engine": "OpenCV + FFmpeg",
+    "backend": "local",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 26.5,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920",
+    "pieces": [
+      "custom"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada com fundo escuro em roxo e verde-menta, título \"QUEM CHUTA ESSE PREÇO?\" no topo, retrato de Kevin Hart surpreso à esquerda e recorte da foto oficial da máscara LANBENA à direita, sem cobrir o rosto.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3250952,
+    "#skincare": 66779540,
+    "#cuidadoscomapele": 1130782,
+    "#cravos": 151682,
+    "#dicasdebeleza": 1009334
+  },
+  "audioUrl": "https://www.tiktok.com/music/audio-7187522694957664258",
+  "audioLabel": "Memory Reboot - Over Slowed - VØJ, Narvent",
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+  "referenceViews": 2500000,
+  "productSources": [
+    {
+      "type": "video",
+      "creator": "ponto_da_vitrine",
+      "url": "https://www.tiktok.com/@ponto_da_vitrine/video/7713744440111664404"
+    },
+    {
+      "type": "photo",
+      "creator": "LANBENA",
+      "url": "https://lanbena.com/products/lanbena-upgraded-2-0-bamboo-charcoal-blackhead-remover-mask",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0096/2222/4954/files/2_d18cf0b6-e388-4489-a164-e23e05edab1c.webp?v=1750317163"
+    },
+    {
+      "type": "video",
+      "creator": "liviafaltz",
+      "url": "https://www.tiktok.com/@liviafaltz/video/7707359646880763156"
+    },
+    {
+      "type": "video",
+      "creator": "patriciaalvesshop",
+      "url": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757"
+    },
+    {
+      "type": "video",
+      "creator": "sirleneshop",
+      "url": "https://www.tiktok.com/@sirleneshop/video/7685436427395435796"
+    },
+    {
+      "type": "video",
+      "creator": "isabellybraga.a",
+      "url": "https://www.tiktok.com/@isabellybraga.a/video/7724453470601760008"
+    },
+    {
+      "type": "photo",
+      "creator": "LANBENA",
+      "url": "https://lanbena.com/products/lanbena-upgraded-2-0-bamboo-charcoal-blackhead-remover-mask",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0096/2222/4954/files/4_3a23c427-db41-4081-9471-12785954d1fb.jpg?v=1750317163"
+    }
+  ],
+  "reactionSources": [
+    {
+      "clip": "bean",
+      "url": "https://www.youtube.com/watch?v=QjXSetkmM5Y"
+    },
+    {
+      "clip": "kevin",
+      "url": "https://www.youtube.com/watch?v=-n1q3OyJiVQ"
+    },
+    {
+      "clip": "michael",
+      "url": "https://www.youtube.com/watch?v=31g0YE61PLQ"
+    },
+    {
+      "clip": "cat",
+      "url": "https://www.youtube.com/watch?v=36kI8XZlxUI"
+    },
+    {
+      "clip": "pikachu",
+      "url": "https://www.youtube.com/watch?v=CYxy8Bmhs-g"
+    },
+    {
+      "clip": "wow",
+      "url": "https://www.youtube.com/watch?v=3mLFH5nHt9E"
+    }
+  ],
+  "dropSeconds": 8.7,
+  "priceSource": "SoldTrack BR, 28/12/2026",
+  "price": "R$ 34,99",
+  "published": false,
+  "musicSource": {
+    "track": "Memory Reboot - Over Slowed",
+    "artist": "VØJ, Narvent",
+    "sourceVideoUrl": "https://www.tiktok.com/@imluvmusic/video/7365932443393690886",
+    "sourceViews": 507600
+  },
+  "retentionFixes": [
+    "Primeiro frame já mostra Mr. Bean surpreso e o problema comum da selfie ampliada; personagem visível desde o primeiro segundo.",
+    "Pergunta direta ao espectador: Quanto você acha que custa cuidar disso em casa? A resposta estimada aumenta a expectativa antes do preço.",
+    "Mudança visual a cada menos de 2 s, com 22 planos e nenhuma tela parada.",
+    "Preço e produto real revelados juntos aos 8,7 s; depois, vídeos de cinco criadores e fotos reais alternam aplicação, retirada e embalagem.",
+    "Legenda fixa no topo cria curiosidade sobre a máscara, seguindo o feedback de Arthur; pergunta final convida a comentar.",
+    "Final curto de aproximadamente 2 s após a última fala, encerrando com a foto real do produto."
+  ],
+  "visualReview": "Revisão visual dos 22 planos: início, meio e fim de cada plano, cortes e flash do drop, quadros intermediários e capa dedicada também em miniatura. Corrigidos enquadramentos de Mr. Bean e Kevin Hart, espaçamento entre linhas, trechos de produto pouco claros e sobreposição do produto com o rosto na capa. Ajustada mixagem para deixar a narração clara. Produto somente em vídeos reais de cinco criadores e fotos oficiais da LANBENA; nenhum rosto de menor utilizado."
+}

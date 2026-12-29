@@ -1,0 +1,63 @@
+{
+  "status": "ready",
+  "createdAt": "2026-12-29",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757",
+  "referenceViews": 2500000,
+  "formatObserved": "live",
+  "editFormat": "surprise-reveal",
+  "durationS": 26.5,
+  "hook": "A referência começa mostrando a tira retirada do rosto e a surpresa com os cravos. A adaptação abre com Mr. Bean surpreso e a amiga contando que ampliou a própria selfie e viu os cravos no nariz.",
+  "visualStyle": "Demonstração real em casa na referência; adaptação para vídeo de surpresa com reações famosas, contraste alto, pretos profundos, vinheta e letras com brilho.",
+  "characters": "Duas amigas/amigos em diálogo: a amiga reconhece o problema comum de notar cravos no zoom da selfie; o amigo revela o preço. Reações: Mr. Bean, Kevin Hart, Michael Scott, gato surpreso, Pikachu e Eddy Wally. Depois, criadoras adultas mostram o produto.",
+  "sets": "Fundos escuros derivados das próprias cenas; produto gravado sobre madeira, mesa clara, tecido rosa e em ambientes domésticos.",
+  "palette": "Azul, dourado e vermelho durante a tensão; verde-menta, ciano, violeta e dourado após a revelação.",
+  "framing": "Vertical 1080x1920, 30 fps. Cenas na parte superior e central, texto de curiosidade no topo e títulos abaixo das imagens, sem cobrir rostos.",
+  "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor direcional nas batidas depois do drop.",
+  "cuts": "22 planos; produto e preço revelados em 8.70 s; cortes após a revelação sincronizados aos graves.",
+  "transitions": "Cortes rápidos com entrada lateral, flash branco no drop e pequenos flashes e tremor em batidas selecionadas.",
+  "captions": "Texto persistente no topo desperta curiosidade sobre preço e uso. Títulos cinéticos em maiúsculas acompanham o diálogo.",
+  "narrative": "A referência mostra um resultado surpreendente, apresenta o problema de cravos e demonstra a máscara LANBENA. Esta adaptação pedida no formato surpresa começa com o problema, cria expectativa sobre o preço, revela R$ 34,99, mostra o uso e termina com pergunta e chamada para o produto.",
+  "voices": "Duas vozes distintas: amiga (Raquel) e amigo (Luciano), em diálogo com entonações específicas.",
+  "sound": "Memory Reboot - Over Slowed - VØJ, Narvent; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados.",
+  "productMedia": "Vídeos reais de cinco criadores e duas fotos oficiais da LANBENA, alternados entre 8,7 s e o final.",
+  "productSources": [
+    {
+      "type": "video",
+      "creator": "ponto_da_vitrine",
+      "url": "https://www.tiktok.com/@ponto_da_vitrine/video/7713744440111664404"
+    },
+    {
+      "type": "photo",
+      "creator": "LANBENA",
+      "url": "https://lanbena.com/products/lanbena-upgraded-2-0-bamboo-charcoal-blackhead-remover-mask",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0096/2222/4954/files/2_d18cf0b6-e388-4489-a164-e23e05edab1c.webp?v=1750317163"
+    },
+    {
+      "type": "video",
+      "creator": "liviafaltz",
+      "url": "https://www.tiktok.com/@liviafaltz/video/7707359646880763156"
+    },
+    {
+      "type": "video",
+      "creator": "patriciaalvesshop",
+      "url": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757"
+    },
+    {
+      "type": "video",
+      "creator": "sirleneshop",
+      "url": "https://www.tiktok.com/@sirleneshop/video/7685436427395435796"
+    },
+    {
+      "type": "video",
+      "creator": "isabellybraga.a",
+      "url": "https://www.tiktok.com/@isabellybraga.a/video/7724453470601760008"
+    },
+    {
+      "type": "photo",
+      "creator": "LANBENA",
+      "url": "https://lanbena.com/products/lanbena-upgraded-2-0-bamboo-charcoal-blackhead-remover-mask",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0096/2222/4954/files/4_3a23c427-db41-4081-9471-12785954d1fb.jpg?v=1750317163"
+    }
+  ]
+}

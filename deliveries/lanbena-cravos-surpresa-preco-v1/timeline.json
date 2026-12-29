@@ -1,0 +1,371 @@
+{
+  "fps": 30,
+  "duration": 26.5,
+  "cuts": [
+    1.8666666666666667,
+    3.6666666666666665,
+    5.066666666666666,
+    6.266666666666667,
+    7.433333333333334,
+    8.7,
+    9.933333333333334,
+    10.766666666666667,
+    11.6,
+    12.9,
+    14.1,
+    15.366666666666667,
+    16.6,
+    17.7,
+    18.7,
+    19.666666666666668,
+    20.766666666666666,
+    21.6,
+    22.866666666666667,
+    24.133333333333333,
+    25.333333333333332
+  ],
+  "visualEvents": [
+    {
+      "t": 0.0,
+      "type": "hook"
+    },
+    {
+      "t": 0.9,
+      "type": "appear"
+    },
+    {
+      "t": 1.1,
+      "type": "appear"
+    },
+    {
+      "t": 1.8666666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 3.6666666666666665,
+      "type": "transition"
+    },
+    {
+      "t": 5.066666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 5.266666666666667,
+      "type": "appear"
+    },
+    {
+      "t": 6.266666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 7.433333333333334,
+      "type": "transition"
+    },
+    {
+      "t": 8.7,
+      "type": "reveal"
+    },
+    {
+      "t": 9.133333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 9.666666666666666,
+      "type": "appear"
+    },
+    {
+      "t": 9.933333333333334,
+      "type": "transition"
+    },
+    {
+      "t": 10.766666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 11.6,
+      "type": "transition"
+    },
+    {
+      "t": 11.766666666666667,
+      "type": "appear"
+    },
+    {
+      "t": 12.033333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 12.466666666666667,
+      "type": "appear"
+    },
+    {
+      "t": 12.9,
+      "type": "transition"
+    },
+    {
+      "t": 13.066666666666666,
+      "type": "appear"
+    },
+    {
+      "t": 13.333333333333334,
+      "type": "appear"
+    },
+    {
+      "t": 13.733333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 14.1,
+      "type": "transition"
+    },
+    {
+      "t": 15.366666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 16.6,
+      "type": "transition"
+    },
+    {
+      "t": 17.7,
+      "type": "transition"
+    },
+    {
+      "t": 18.333333333333332,
+      "type": "appear"
+    },
+    {
+      "t": 18.533333333333335,
+      "type": "transition"
+    },
+    {
+      "t": 18.7,
+      "type": "transition"
+    },
+    {
+      "t": 19.666666666666668,
+      "type": "transition"
+    },
+    {
+      "t": 20.233333333333334,
+      "type": "appear"
+    },
+    {
+      "t": 20.766666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 21.6,
+      "type": "transition"
+    },
+    {
+      "t": 22.866666666666667,
+      "type": "cta"
+    },
+    {
+      "t": 24.133333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 24.4,
+      "type": "appear"
+    },
+    {
+      "t": 24.633333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 25.1,
+      "type": "transition"
+    },
+    {
+      "t": 25.333333333333332,
+      "type": "transition"
+    },
+    {
+      "t": 25.5,
+      "type": "appear"
+    },
+    {
+      "t": 25.833333333333332,
+      "type": "appear"
+    }
+  ],
+  "shots": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 1.8666666666666667,
+      "source": "bean",
+      "sourceStart": 0.45,
+      "text": "MINHA SELFIE TAVA PERFEITA..."
+    },
+    {
+      "index": 1,
+      "start": 1.8666666666666667,
+      "end": 3.6666666666666665,
+      "source": "kevin",
+      "sourceStart": 1.8,
+      "text": "ATÉ EU DAR ZOOM NO NARIZ!"
+    },
+    {
+      "index": 2,
+      "start": 3.6666666666666665,
+      "end": 5.066666666666666,
+      "source": "michael",
+      "sourceStart": 0.3,
+      "text": "QUANTO CUSTA CUIDAR DISSO?"
+    },
+    {
+      "index": 3,
+      "start": 5.066666666666666,
+      "end": 6.266666666666667,
+      "source": "cat",
+      "sourceStart": 0.2,
+      "text": "QUANTO CUSTA CUIDAR DISSO?"
+    },
+    {
+      "index": 4,
+      "start": 6.266666666666667,
+      "end": 7.433333333333334,
+      "source": "pikachu",
+      "sourceStart": 0.2,
+      "text": "MAIS DE CEM REAIS?"
+    },
+    {
+      "index": 5,
+      "start": 7.433333333333334,
+      "end": 8.7,
+      "source": "wow",
+      "sourceStart": 2.65,
+      "text": "MAIS DE CEM REAIS?!"
+    },
+    {
+      "index": 6,
+      "start": 8.7,
+      "end": 9.933333333333334,
+      "source": "lan5",
+      "sourceStart": 0.0,
+      "text": "R$ 34,99?!"
+    },
+    {
+      "index": 7,
+      "start": 9.933333333333334,
+      "end": 10.766666666666667,
+      "source": "kevin",
+      "sourceStart": 7.3,
+      "text": "R$ 34,99?!"
+    },
+    {
+      "index": 8,
+      "start": 10.766666666666667,
+      "end": 11.6,
+      "source": "pikachu",
+      "sourceStart": 2.0,
+      "text": "SÉRIO? SÓ ISSO?!"
+    },
+    {
+      "index": 9,
+      "start": 11.6,
+      "end": 12.9,
+      "source": "ph_lbo0",
+      "sourceStart": 0.0,
+      "text": "SÉRIO? SÓ ISSO?!"
+    },
+    {
+      "index": 10,
+      "start": 12.9,
+      "end": 14.1,
+      "source": "lan4",
+      "sourceStart": 4.8,
+      "text": "CARVÃO DE BAMBU"
+    },
+    {
+      "index": 11,
+      "start": 14.1,
+      "end": 15.366666666666667,
+      "source": "lan_ref",
+      "sourceStart": 59.75,
+      "text": "LANBENA 30 G"
+    },
+    {
+      "index": 12,
+      "start": 15.366666666666667,
+      "end": 16.6,
+      "source": "lan2",
+      "sourceStart": 23.4,
+      "text": "1. PASSE A MÁSCARA"
+    },
+    {
+      "index": 13,
+      "start": 16.6,
+      "end": 17.7,
+      "source": "lan6",
+      "sourceStart": 16.5,
+      "text": "2. COLOQUE O PAPEL"
+    },
+    {
+      "index": 14,
+      "start": 17.7,
+      "end": 18.7,
+      "source": "lan6",
+      "sourceStart": 23.7,
+      "text": "3. ESPERE E RETIRE"
+    },
+    {
+      "index": 15,
+      "start": 18.7,
+      "end": 19.666666666666668,
+      "source": "lan5",
+      "sourceStart": 3.65,
+      "text": "JÁ VEM COM OS PAPÉIS"
+    },
+    {
+      "index": 16,
+      "start": 19.666666666666668,
+      "end": 20.766666666666666,
+      "source": "ph_lbo1",
+      "sourceStart": 0.0,
+      "text": "JÁ VEM COM OS PAPÉIS"
+    },
+    {
+      "index": 17,
+      "start": 20.766666666666666,
+      "end": 21.6,
+      "source": "michael",
+      "sourceStart": 5.7,
+      "text": "VOCÊ TESTARIA?"
+    },
+    {
+      "index": 18,
+      "start": 21.6,
+      "end": 22.866666666666667,
+      "source": "lan6",
+      "sourceStart": 31.0,
+      "text": "COMENTE AQUI!"
+    },
+    {
+      "index": 19,
+      "start": 22.866666666666667,
+      "end": 24.133333333333333,
+      "source": "lan4",
+      "sourceStart": 3.3,
+      "text": "LANBENA AQUI"
+    },
+    {
+      "index": 20,
+      "start": 24.133333333333333,
+      "end": 25.333333333333332,
+      "source": "lan2",
+      "sourceStart": 39.3,
+      "text": "LANBENA AQUI"
+    },
+    {
+      "index": 21,
+      "start": 25.333333333333332,
+      "end": 26.5,
+      "source": "ph_lbo0",
+      "sourceStart": 0.0,
+      "text": "LANBENA AQUI"
+    }
+  ]
+}

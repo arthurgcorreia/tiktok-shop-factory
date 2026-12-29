@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "lanbena-cravos-surpresa-preco-v1",
+      "productName": "LANBENA Máscara Removedora de Cravos de Carvão de Bambu 30 g",
+      "caption": "A selfie tava boa até eu dar zoom… 😳 Adivinha quanto custou essa máscara? #tiktokshopbrasil #skincare #cuidadoscomapele #cravos #dicasdebeleza",
+      "cartCta": "LANBENA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6690237,
+      "videoSha1": "3e16a615e8fd59d2f294aa424bc24202e756cfd5",
+      "coverBytes": 291618,
+      "coverSha1": "830b9828947bc35ec0068060a21ea0f7337b9d52",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@patriciaalvesshop/video/7721795052778900757",
+      "audioUrl": "https://www.tiktok.com/music/audio-7187522694957664258",
+      "audioLabel": "Memory Reboot - Over Slowed - VØJ, Narvent"
+    },
+    {
       "id": "body-splash-goat-rengoku-aura-v1",
       "productName": "Body Splash Intense GOAT by Matheus Ueta 200ml Barbours",
       "caption": "Seu perfume some antes do almoço? Conheça o GOAT, cítrico e amadeirado. #tiktokshopbrasil #perfume #bodysplash #perfumaria #perfumes",
