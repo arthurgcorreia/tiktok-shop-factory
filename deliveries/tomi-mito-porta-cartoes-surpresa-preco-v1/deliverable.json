@@ -1,0 +1,596 @@
+{
+  "slug": "tomi-mito-porta-cartoes-surpresa-preco-v1",
+  "createdAt": "2026-12-29",
+  "format": "2d-hyperframes",
+  "productName": "TOMI MITO Porta Cartões de Aço Inoxidável Compacto com Fecho Seguro para Bolsa ou Bolso B769",
+  "caption": "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos",
+  "cartCta": "TOMI MITO AQUI",
+  "spokenCta": "Toca em porta-cartões Tomi Mito aqui embaixo.",
+  "commentQuestion": "Você também vive procurando cartão?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3103,
+  "files": {
+    "video": "video-web.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Davi Andrei e Roberta",
+    "voiceId": "2CECaLAGTS5NRGxgbcxr",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.08, loudnorm True",
+    "cast": [
+      {
+        "speaker": "leo",
+        "name": "Davi Andrei",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "role": "Rapaz que perde tempo procurando o cartão numa carteira cheia",
+        "voiceName": "Davi Andrei",
+        "why": "Rapaz que perde tempo procurando o cartão numa carteira cheia",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "bia",
+        "name": "Roberta (Gudi)",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "role": "Amiga que mostra o porta-cartões e revela o preço",
+        "voiceName": "Roberta (Gudi)",
+        "why": "Amiga que mostra o porta-cartões e revela o preço",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "satisfyingResult": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "followsReferenceConstruction": "Formato surprise-reveal solicitado: problema de organizar cartões, abertura em leque e demonstração real do porta-cartões, como na referência.",
+    "hookHowItWorks2s": "Primeiro frame já mostra Andy Dwyer surpreso; o protagonista fala sobre atrasar a fila procurando um cartão. O personagem aparece desde o primeiro segundo.",
+    "realProductCutoutLate": "Somente vídeos e fotos reais; revelação no drop em 8.97 s (31.0%).",
+    "socialProof": "Sem selo de vendas ou avaliação inventado.",
+    "commentQuestion": "Você também vive procurando cartão?",
+    "visualChangeEvery3s": "Mudança visual a cada menos de 2 s, com 23 planos e nenhuma tela parada.",
+    "noAiImageVideo": "Nenhuma imagem de produto gerada por IA ou modelada.",
+    "sfxLayerStandard": "Efeitos da sound-library sincronizados aos eventos visuais.",
+    "cartCtaFormat": "TOMI MITO AQUI.",
+    "maxFiveHashtags": "Cinco hashtags verificadas no TikTok.",
+    "coverDeliverable": "Capa dedicada MINHA APOSTA DEU RUIM.",
+    "relatableCharacter": "Leo fala sobre procurar um cartão enquanto a fila do caixa espera.",
+    "satisfyingResult": "Demonstrações reais do porta-cartões abrindo em leque e fechando."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Toda vez que chego no caixa, a fila inteira espera eu achar um cartão! E quanto você pagaria pra organizar tudo isso? Se for de metal, uns oitenta reais, fácil. Doze reais! Doze?! Não acredito! É o porta-cartões de aço inoxidável da Tomi Mito. Olha isso! Ele abre todo em leque. Assim eu vejo todos os cartões. E fechado, cabe tanto no bolso quanto na bolsa. Você também vive procurando cartão? Me conta nos comentários! Toca em porta-cartões Tomi Mito aqui embaixo.",
+  "research": {
+    "whyProduct": "Acessório de organização pessoal com preço baixo e problema cotidiano; referência com mais de 665 mil visualizações.",
+    "priceRange": "R$ 12,00 no SoldTrack BR, consulta em 29/12/2026; preço sujeito a alteração.",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512",
+  "referenceReplication": {
+    "hook": "A referência abre com close do porta-cartões e a frase de que até ladrões temem esse produto. A adaptação abre com Andy Dwyer surpreso e o protagonista contando que a fila inteira espera enquanto ele procura um cartão.",
+    "visualStyle": "Referência em vídeo real dentro do carro; adaptação surpresa com reações famosas, alto contraste, sombras azuladas, luzes quentes, vinheta e tipografia itálica com brilho.",
+    "characters": "Dois amigos em diálogo: Leo perde tempo procurando cartões na fila e Bia revela o preço. Reações de Andy Dwyer, Rachel e Phoebe (Friends), Tom, Ron Burgundy, Bob Esponja e Patrick, Jim Halpert e IShowSpeed.",
+    "sets": "Fundos escuros com raios de luz; produto real gravado dentro de carros e sobre uma bancada de granito.",
+    "palette": "Ciano, amarelo e laranja na construção da tensão; rosa, laranja, dourado e ciano depois da revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Quadros com bordas arredondadas na região central; texto fixo acima e títulos abaixo, sem cobrir rostos ou o produto.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+    "cuts": "A referência tem cortes rápidos, em média 1,62 s. Esta edição tem 23 planos; produto e preço revelados em 8.97 s.",
+    "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Texto persistente no topo cria curiosidade sobre cartões perdidos. Títulos cinéticos em maiúsculas acompanham o diálogo.",
+    "narrative": "A referência mostra o fecho, a organização de documentos e cartões em vários compartimentos e termina falando do preço. Esta adaptação no formato surpresa começa com o problema cotidiano, cria expectativa sobre o preço, revela R$ 12,00, mostra o produto aberto e fechado e termina com pergunta e chamada.",
+    "voices": "Duas vozes distintas: Leo (Davi Andrei) e Bia (Roberta), em diálogo com entonações específicas.",
+    "sound": "original sound - 𝙑𝙤𝙣 (Funk Criminal slowed); música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados."
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "cast": [
+      {
+        "speaker": "leo",
+        "name": "Davi Andrei",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "role": "Rapaz que perde tempo procurando o cartão numa carteira cheia",
+        "voiceName": "Davi Andrei",
+        "why": "Rapaz que perde tempo procurando o cartão numa carteira cheia",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "bia",
+        "name": "Roberta (Gudi)",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "role": "Amiga que mostra o porta-cartões e revela o preço",
+        "voiceName": "Roberta (Gudi)",
+        "why": "Amiga que mostra o porta-cartões e revela o preço",
+        "model": "eleven_v4"
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "speaker": "leo",
+        "text": "Toda vez que chego no caixa, a fila inteira espera eu achar um cartão!",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "intonation": "Fala rápida e indignada, como quem conta algo de todo dia",
+        "emotion": "irritação engraçada",
+        "pauses": "Pausa de 120 ms ao final",
+        "emphasis": [
+          "a fila inteira"
+        ],
+        "voiceName": "Davi Andrei",
+        "start": 0.06,
+        "end": 3.481
+      },
+      {
+        "sceneId": "s02",
+        "speaker": "bia",
+        "text": "E quanto você pagaria pra organizar tudo isso?",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "intonation": "Pergunta animada, entonação subindo no final",
+        "emotion": "curiosidade",
+        "pauses": "Pausa de 120 ms ao final",
+        "emphasis": [
+          "quanto"
+        ],
+        "voiceName": "Roberta (Gudi)",
+        "start": 3.601,
+        "end": 6.096
+      },
+      {
+        "sceneId": "s03",
+        "speaker": "leo",
+        "text": "Se for de metal, uns oitenta reais, fácil.",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "intonation": "Responde com certeza e alonga levemente oitenta",
+        "emotion": "convicção",
+        "pauses": "Pausa de 200 ms ao final",
+        "emphasis": [
+          "oitenta reais"
+        ],
+        "voiceName": "Davi Andrei",
+        "start": 6.216,
+        "end": 8.737
+      },
+      {
+        "sceneId": "s04",
+        "speaker": "bia",
+        "text": "Doze reais!",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "intonation": "Anúncio curto e explosivo exatamente no drop",
+        "emotion": "empolgação",
+        "pauses": "Pausa de 100 ms ao final",
+        "emphasis": [
+          "Doze reais"
+        ],
+        "voiceName": "Roberta (Gudi)",
+        "start": 9.007,
+        "end": 10.106
+      },
+      {
+        "sceneId": "s05",
+        "speaker": "leo",
+        "text": "Doze?! Não acredito!",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "intonation": "Surpresa imediata, com ênfase no não",
+        "emotion": "incredulidade",
+        "pauses": "Pausa de 120 ms ao final",
+        "emphasis": [
+          "Não acredito"
+        ],
+        "voiceName": "Davi Andrei",
+        "start": 10.226,
+        "end": 11.89
+      },
+      {
+        "sceneId": "s06",
+        "speaker": "bia",
+        "text": "É o porta-cartões de aço inoxidável da Tomi Mito.",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "intonation": "Tom claro, pronunciando o nome da marca com calma",
+        "emotion": "apresentação",
+        "pauses": "Pausa de 120 ms ao final",
+        "emphasis": [
+          "aço inoxidável"
+        ],
+        "voiceName": "Roberta (Gudi)",
+        "start": 12.02,
+        "end": 14.928
+      },
+      {
+        "sceneId": "s07",
+        "speaker": "leo",
+        "text": "Olha isso! Ele abre todo em leque. Assim eu vejo todos os cartões.",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "intonation": "Tom de descoberta, acompanhando a abertura",
+        "emotion": "descoberta",
+        "pauses": "Pausa de 120 ms ao final",
+        "emphasis": [
+          "abre em leque"
+        ],
+        "voiceName": "Davi Andrei",
+        "start": 15.058,
+        "end": 19.504
+      },
+      {
+        "sceneId": "s08",
+        "speaker": "bia",
+        "text": "E fechado, cabe tanto no bolso quanto na bolsa.",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "intonation": "Frase leve e conclusiva",
+        "emotion": "naturalidade",
+        "pauses": "Pausa de 140 ms ao final",
+        "emphasis": [
+          "bolso"
+        ],
+        "voiceName": "Roberta (Gudi)",
+        "start": 19.634,
+        "end": 22.38
+      },
+      {
+        "sceneId": "s09",
+        "speaker": "leo",
+        "text": "Você também vive procurando cartão? Me conta nos comentários!",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "intonation": "Tom descontraído, convidando o espectador a responder",
+        "emotion": "pergunta",
+        "pauses": "Pausa de 120 ms ao final",
+        "emphasis": [
+          "Você também"
+        ],
+        "voiceName": "Davi Andrei",
+        "start": 22.51,
+        "end": 25.22
+      },
+      {
+        "sceneId": "s10",
+        "speaker": "bia",
+        "text": "Toca em porta-cartões Tomi Mito aqui embaixo.",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "intonation": "Final natural e claro",
+        "emotion": "chamada",
+        "pauses": "Pausa de 0 ms ao final",
+        "emphasis": [
+          "aqui embaixo"
+        ],
+        "voiceName": "Roberta (Gudi)",
+        "start": 25.35,
+        "end": 27.536
+      }
+    ],
+    "copyNotes": "O gancho entra no primeiro frame com uma reação famosa e a situação cotidiana de atrasar a fila procurando um cartão. O personagem aparece desde o primeiro segundo; após a revelação, vídeos reais de criadores diferentes e fotos alternam a abertura e o uso do porta-cartões."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512",
+    "referenceViews": 665500,
+    "formatObserved": "live",
+    "editFormat": "surprise-reveal",
+    "durationS": 28.9,
+    "hook": "A referência abre com close do porta-cartões e a frase de que até ladrões temem esse produto. A adaptação abre com Andy Dwyer surpreso e o protagonista contando que a fila inteira espera enquanto ele procura um cartão.",
+    "visualStyle": "Referência em vídeo real dentro do carro; adaptação surpresa com reações famosas, alto contraste, sombras azuladas, luzes quentes, vinheta e tipografia itálica com brilho.",
+    "characters": "Dois amigos em diálogo: Leo perde tempo procurando cartões na fila e Bia revela o preço. Reações de Andy Dwyer, Rachel e Phoebe (Friends), Tom, Ron Burgundy, Bob Esponja e Patrick, Jim Halpert e IShowSpeed.",
+    "sets": "Fundos escuros com raios de luz; produto real gravado dentro de carros e sobre uma bancada de granito.",
+    "palette": "Ciano, amarelo e laranja na construção da tensão; rosa, laranja, dourado e ciano depois da revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Quadros com bordas arredondadas na região central; texto fixo acima e títulos abaixo, sem cobrir rostos ou o produto.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+    "cuts": "A referência tem cortes rápidos, em média 1,62 s. Esta edição tem 23 planos; produto e preço revelados em 8.97 s.",
+    "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Texto persistente no topo cria curiosidade sobre cartões perdidos. Títulos cinéticos em maiúsculas acompanham o diálogo.",
+    "narrative": "A referência mostra o fecho, a organização de documentos e cartões em vários compartimentos e termina falando do preço. Esta adaptação no formato surpresa começa com o problema cotidiano, cria expectativa sobre o preço, revela R$ 12,00, mostra o produto aberto e fechado e termina com pergunta e chamada.",
+    "voices": "Duas vozes distintas: Leo (Davi Andrei) e Bia (Roberta), em diálogo com entonações específicas.",
+    "sound": "original sound - 𝙑𝙤𝙣 (Funk Criminal slowed); música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados.",
+    "productMedia": "Vídeos reais de três criadores do TikTok e fotos reais de anúncios da Shopee e do Mercado Livre, alternados após a revelação.",
+    "productSources": [
+      {
+        "type": "photo",
+        "creator": "Shopee – anúncio de porta-cartões em aço inox",
+        "url": "https://shopee.com.br/Porta-Cartões-Em-Aço-Inoxidável-Antifurto-–-Compacto-Resistente-E-Com-6-Divisórias-Internas-i.540474809.22193907485",
+        "imageUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7req8-m86zjfz4eksgf2"
+      },
+      {
+        "type": "video",
+        "creator": "titodsjiixe",
+        "url": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512"
+      },
+      {
+        "type": "video",
+        "creator": "josezanello",
+        "url": "https://www.tiktok.com/@josezanello/video/7705505529191304469"
+      },
+      {
+        "type": "video",
+        "creator": "dealves31",
+        "url": "https://www.tiktok.com/@dealves31/video/7708852917679295762"
+      },
+      {
+        "type": "photo",
+        "creator": "Shopee – anúncio de carteira porta-cartões em aço inox",
+        "url": "https://shopee.com.br/Carteira-Porta-Cartões-Masculina-E-Feminina-Em-Aço-Inox-–-Antifurto-Com-6-Compartimentos-i.1012214402.23698379206",
+        "imageUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7renx-m86zupx6ba9351"
+      },
+      {
+        "type": "photo",
+        "creator": "Mercado Livre",
+        "url": "https://www.mercadolivre.com.br/carteira-porta-cartoes-de-metal-aco-inoxidavel-ultrafino-em/p/MLB2001335975",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_865927-CBT80547083275_112024-O.webp"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "r01",
+        "t0": 0.0,
+        "t1": 2.0,
+        "visual": "Mãos mostram o porta-cartões fechado dentro do carro e começam a abri-lo.",
+        "speech": "Um porta cartões que até os ladrões temem,",
+        "camera": "Close vertical das mãos; câmera na mão.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r02",
+        "t0": 2.0,
+        "t1": 3.833,
+        "visual": "O porta-cartões é aberto, revelando cartões e divisórias.",
+        "speech": "aposta que você nunca haviam",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r03",
+        "t0": 3.833,
+        "t1": 5.433,
+        "visual": "Documento é colocado na parte interna.",
+        "speech": "assim. Seu RG,",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r04",
+        "t0": 5.433,
+        "t1": 6.667,
+        "visual": "Cartões aparecem distribuídos em leque.",
+        "speech": "cartões bancários e carteira",
+        "camera": "Close vertical com leve movimento.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r05",
+        "t0": 6.667,
+        "t1": 8.3,
+        "visual": "O porta-cartões é fechado e girado para mostrar a espessura.",
+        "speech": "de motorista, tudo cabe",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r06",
+        "t0": 8.3,
+        "t1": 10.933,
+        "visual": "Cartões inseridos nas divisórias abertas.",
+        "speech": "em um só lugar. Bloquei escareamentos e",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r07",
+        "t0": 10.933,
+        "t1": 11.833,
+        "visual": "Fecho do porta-cartões em destaque.",
+        "speech": "protege contra desmagnetização.",
+        "camera": "Detalhe próximo.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r08",
+        "t0": 11.833,
+        "t1": 13.067,
+        "visual": "Outra mão retira ou insere um cartão.",
+        "speech": "<PREENCHER fala desta cena, ou silêncio>",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r09",
+        "t0": 13.067,
+        "t1": 18.267,
+        "visual": "Cartões são reorganizados e o porta-cartões é fechado.",
+        "speech": "Com vários compartimentos, organiza tudo e é super prático. Os 50 primeiros compradores",
+        "camera": "Alternância de closes do produto aberto e fechado.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r10",
+        "t0": 18.267,
+        "t1": 19.433,
+        "visual": "Porta-cartões prateado fechado nas mãos.",
+        "speech": "hoje garantem",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r11",
+        "t0": 19.433,
+        "t1": 20.567,
+        "visual": "Porta-cartões aberto com cartões coloridos.",
+        "speech": "preço baixo e frete",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r12",
+        "t0": 20.567,
+        "t1": 21.0,
+        "visual": "Imagem final do produto aberto.",
+        "speech": "grates.",
+        "camera": "Close vertical.",
+        "transitionOut": "fim"
+      }
+    ]
+  },
+  "referenceUrl": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512",
+  "editFormat": "surprise-reveal",
+  "audio": {
+    "voice": "ElevenLabs Davi Andrei e Roberta 2CECaLAGTS5NRGxgbcxr, eleven_v4",
+    "finalLufs": -14,
+    "cast": [
+      {
+        "speaker": "leo",
+        "name": "Davi Andrei",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "role": "Rapaz que perde tempo procurando o cartão numa carteira cheia",
+        "voiceName": "Davi Andrei",
+        "why": "Rapaz que perde tempo procurando o cartão numa carteira cheia",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "bia",
+        "name": "Roberta (Gudi)",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "role": "Amiga que mostra o porta-cartões e revela o preço",
+        "voiceName": "Roberta (Gudi)",
+        "why": "Amiga que mostra o porta-cartões e revela o preço",
+        "model": "eleven_v4"
+      }
+    ],
+    "audioUrl": "https://www.tiktok.com/music/audio-7573404841175845654",
+    "audioLabel": "original sound - 𝙑𝙤𝙣 (Funk Criminal slowed)"
+  },
+  "render": {
+    "engine": "OpenCV + FFmpeg",
+    "backend": "local",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 28.9,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920",
+    "pieces": [
+      "custom"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada com fundo escuro e iluminação laranja e azul, título \"MINHA APOSTA DEU RUIM\" no topo, retrato inclinado de Andy Dwyer surpreso à esquerda e recorte de foto real do porta-cartões à direita, sem cobrir o rosto.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3251211,
+    "#organizacao": 852528,
+    "#carteira": 75645,
+    "#acessorios": 1292331,
+    "#acessoriosmasculinos": 108521
+  },
+  "audioUrl": "https://www.tiktok.com/music/audio-7573404841175845654",
+  "audioLabel": "original sound - 𝙑𝙤𝙣 (Funk Criminal slowed)",
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+  "referenceViews": 665500,
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Shopee – anúncio de porta-cartões em aço inox",
+      "url": "https://shopee.com.br/Porta-Cartões-Em-Aço-Inoxidável-Antifurto-–-Compacto-Resistente-E-Com-6-Divisórias-Internas-i.540474809.22193907485",
+      "imageUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7req8-m86zjfz4eksgf2"
+    },
+    {
+      "type": "video",
+      "creator": "titodsjiixe",
+      "url": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512"
+    },
+    {
+      "type": "video",
+      "creator": "josezanello",
+      "url": "https://www.tiktok.com/@josezanello/video/7705505529191304469"
+    },
+    {
+      "type": "video",
+      "creator": "dealves31",
+      "url": "https://www.tiktok.com/@dealves31/video/7708852917679295762"
+    },
+    {
+      "type": "photo",
+      "creator": "Shopee – anúncio de carteira porta-cartões em aço inox",
+      "url": "https://shopee.com.br/Carteira-Porta-Cartões-Masculina-E-Feminina-Em-Aço-Inox-–-Antifurto-Com-6-Compartimentos-i.1012214402.23698379206",
+      "imageUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7renx-m86zupx6ba9351"
+    },
+    {
+      "type": "photo",
+      "creator": "Mercado Livre",
+      "url": "https://www.mercadolivre.com.br/carteira-porta-cartoes-de-metal-aco-inoxidavel-ultrafino-em/p/MLB2001335975",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_865927-CBT80547083275_112024-O.webp"
+    }
+  ],
+  "reactionSources": [
+    {
+      "clip": "andy",
+      "url": "https://www.youtube.com/watch?v=7Mppt5-m1Bs"
+    },
+    {
+      "clip": "friends",
+      "url": "https://www.youtube.com/watch?v=R9RM1IlLd-o"
+    },
+    {
+      "clip": "tom2",
+      "url": "https://www.youtube.com/watch?v=jb08AJIX08U"
+    },
+    {
+      "clip": "ron",
+      "url": "https://www.youtube.com/watch?v=gJUj5EIciIY"
+    },
+    {
+      "clip": "spongebob",
+      "url": "https://www.youtube.com/watch?v=MLis_t4-FEM"
+    },
+    {
+      "clip": "jim",
+      "url": "https://www.youtube.com/watch?v=rK7mx-kJjYQ"
+    },
+    {
+      "clip": "speed",
+      "url": "https://www.youtube.com/watch?v=6u2o2wGnIVg"
+    },
+    {
+      "clip": "tom",
+      "url": "https://www.youtube.com/watch?v=Mp7no1OerZs"
+    }
+  ],
+  "dropSeconds": 8.966666666666667,
+  "priceSource": "SoldTrack BR, 29/12/2026",
+  "price": "R$ 12,00",
+  "published": false,
+  "musicSource": {
+    "track": "original sound",
+    "artist": "𝙑𝙤𝙣",
+    "sourceVideoUrl": "https://www.tiktok.com/@void.aep011/video/7573404818539203843",
+    "sourceViews": 3300000
+  },
+  "productPhotoNote": "As fotos da Shopee e do Mercado Livre mostram porta-cartões de aço inoxidável visualmente semelhantes e não são fotos oficiais da TOMI MITO.",
+  "retentionFixes": [
+    "Primeiro frame já mostra Andy Dwyer surpreso; o protagonista fala sobre atrasar a fila procurando um cartão. O personagem aparece desde o primeiro segundo.",
+    "A pergunta sobre quanto o espectador pagaria e a estimativa de oitenta reais aumentam a expectativa antes do preço.",
+    "Mudança visual a cada menos de 2 s, com 23 planos e nenhuma tela parada.",
+    "Preço e produto real revelados juntos aos 8.97 s; depois, vídeos de três criadores e fotos reais alternam produto aberto, fechado e em uso.",
+    "Legenda fixa no topo instiga o espectador a ver como fica fácil achar cada cartão, seguindo o feedback de Arthur; pergunta final convida a comentar.",
+    "Final curto após a última fala, encerrando com a foto real do produto."
+  ],
+  "visualReview": "Revisão visual dos 23 planos no video-web.mp4: início, meio e fim de cada plano, flash branco do drop e capa dedicada. Corrigidos enquadramentos do produto, sobreposição entre os textos da capa e sobreposição da legenda fixa com os quadros de mídia. Texto completo e legível. Produto mostrado somente com vídeos reais de três criadores do TikTok e fotos reais de anúncios da Shopee e do Mercado Livre."
+}

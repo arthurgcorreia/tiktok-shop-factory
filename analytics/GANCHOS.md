@@ -82,3 +82,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **lanbena-cravos-surpresa-preco-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Minha selfie tava perfeita... até eu dar zoom no nariz!" | **Legenda:** "A selfie tava boa até eu dar zoom… 😳 Adivinha quanto custou essa máscara? #tiktokshopbrasil #skincare #cuidadoscomapele #cravos #dicasdebeleza"
 
 - **ventilador-mondial-subzero-aura-v1** (2026-12-29, drop-aura Sub-Zero / Mortal Kombat): **Gancho:** "Calor que não te deixa em paz?" | **Legenda:** "Calor que não te deixa em paz? Veja o ventilador Mondial Super Power 30 cm. #tiktokshopbrasil #ventilador #mondial #calor #verao"
+
+- **tomi-mito-porta-cartoes-surpresa-preco-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Toda vez que chego no caixa, a fila inteira espera eu achar um cartão!" | **Legenda:** "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos"

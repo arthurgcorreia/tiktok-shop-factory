@@ -1,0 +1,169 @@
+{
+  "status": "ready",
+  "createdAt": "2026-12-29",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512",
+  "referenceViews": 665500,
+  "formatObserved": "live",
+  "editFormat": "surprise-reveal",
+  "durationS": 28.9,
+  "hook": "A referência abre com close do porta-cartões e a frase de que até ladrões temem esse produto. A adaptação abre com Andy Dwyer surpreso e o protagonista contando que a fila inteira espera enquanto ele procura um cartão.",
+  "visualStyle": "Referência em vídeo real dentro do carro; adaptação surpresa com reações famosas, alto contraste, sombras azuladas, luzes quentes, vinheta e tipografia itálica com brilho.",
+  "characters": "Dois amigos em diálogo: Leo perde tempo procurando cartões na fila e Bia revela o preço. Reações de Andy Dwyer, Rachel e Phoebe (Friends), Tom, Ron Burgundy, Bob Esponja e Patrick, Jim Halpert e IShowSpeed.",
+  "sets": "Fundos escuros com raios de luz; produto real gravado dentro de carros e sobre uma bancada de granito.",
+  "palette": "Ciano, amarelo e laranja na construção da tensão; rosa, laranja, dourado e ciano depois da revelação.",
+  "framing": "Vertical 1080x1920, 30 fps. Quadros com bordas arredondadas na região central; texto fixo acima e títulos abaixo, sem cobrir rostos ou o produto.",
+  "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+  "cuts": "A referência tem cortes rápidos, em média 1,62 s. Esta edição tem 23 planos; produto e preço revelados em 8.97 s.",
+  "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+  "captions": "Texto persistente no topo cria curiosidade sobre cartões perdidos. Títulos cinéticos em maiúsculas acompanham o diálogo.",
+  "narrative": "A referência mostra o fecho, a organização de documentos e cartões em vários compartimentos e termina falando do preço. Esta adaptação no formato surpresa começa com o problema cotidiano, cria expectativa sobre o preço, revela R$ 12,00, mostra o produto aberto e fechado e termina com pergunta e chamada.",
+  "voices": "Duas vozes distintas: Leo (Davi Andrei) e Bia (Roberta), em diálogo com entonações específicas.",
+  "sound": "original sound - 𝙑𝙤𝙣 (Funk Criminal slowed); música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados.",
+  "productMedia": "Vídeos reais de três criadores do TikTok e fotos reais de anúncios da Shopee e do Mercado Livre, alternados após a revelação.",
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Shopee – anúncio de porta-cartões em aço inox",
+      "url": "https://shopee.com.br/Porta-Cartões-Em-Aço-Inoxidável-Antifurto-–-Compacto-Resistente-E-Com-6-Divisórias-Internas-i.540474809.22193907485",
+      "imageUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7req8-m86zjfz4eksgf2"
+    },
+    {
+      "type": "video",
+      "creator": "titodsjiixe",
+      "url": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512"
+    },
+    {
+      "type": "video",
+      "creator": "josezanello",
+      "url": "https://www.tiktok.com/@josezanello/video/7705505529191304469"
+    },
+    {
+      "type": "video",
+      "creator": "dealves31",
+      "url": "https://www.tiktok.com/@dealves31/video/7708852917679295762"
+    },
+    {
+      "type": "photo",
+      "creator": "Shopee – anúncio de carteira porta-cartões em aço inox",
+      "url": "https://shopee.com.br/Carteira-Porta-Cartões-Masculina-E-Feminina-Em-Aço-Inox-–-Antifurto-Com-6-Compartimentos-i.1012214402.23698379206",
+      "imageUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7renx-m86zupx6ba9351"
+    },
+    {
+      "type": "photo",
+      "creator": "Mercado Livre",
+      "url": "https://www.mercadolivre.com.br/carteira-porta-cartoes-de-metal-aco-inoxidavel-ultrafino-em/p/MLB2001335975",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_865927-CBT80547083275_112024-O.webp"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "r01",
+      "t0": 0.0,
+      "t1": 2.0,
+      "visual": "Mãos mostram o porta-cartões fechado dentro do carro e começam a abri-lo.",
+      "speech": "Um porta cartões que até os ladrões temem,",
+      "camera": "Close vertical das mãos; câmera na mão.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r02",
+      "t0": 2.0,
+      "t1": 3.833,
+      "visual": "O porta-cartões é aberto, revelando cartões e divisórias.",
+      "speech": "aposta que você nunca haviam",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r03",
+      "t0": 3.833,
+      "t1": 5.433,
+      "visual": "Documento é colocado na parte interna.",
+      "speech": "assim. Seu RG,",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r04",
+      "t0": 5.433,
+      "t1": 6.667,
+      "visual": "Cartões aparecem distribuídos em leque.",
+      "speech": "cartões bancários e carteira",
+      "camera": "Close vertical com leve movimento.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r05",
+      "t0": 6.667,
+      "t1": 8.3,
+      "visual": "O porta-cartões é fechado e girado para mostrar a espessura.",
+      "speech": "de motorista, tudo cabe",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r06",
+      "t0": 8.3,
+      "t1": 10.933,
+      "visual": "Cartões inseridos nas divisórias abertas.",
+      "speech": "em um só lugar. Bloquei escareamentos e",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r07",
+      "t0": 10.933,
+      "t1": 11.833,
+      "visual": "Fecho do porta-cartões em destaque.",
+      "speech": "protege contra desmagnetização.",
+      "camera": "Detalhe próximo.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r08",
+      "t0": 11.833,
+      "t1": 13.067,
+      "visual": "Outra mão retira ou insere um cartão.",
+      "speech": "<PREENCHER fala desta cena, ou silêncio>",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r09",
+      "t0": 13.067,
+      "t1": 18.267,
+      "visual": "Cartões são reorganizados e o porta-cartões é fechado.",
+      "speech": "Com vários compartimentos, organiza tudo e é super prático. Os 50 primeiros compradores",
+      "camera": "Alternância de closes do produto aberto e fechado.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r10",
+      "t0": 18.267,
+      "t1": 19.433,
+      "visual": "Porta-cartões prateado fechado nas mãos.",
+      "speech": "hoje garantem",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r11",
+      "t0": 19.433,
+      "t1": 20.567,
+      "visual": "Porta-cartões aberto com cartões coloridos.",
+      "speech": "preço baixo e frete",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r12",
+      "t0": 20.567,
+      "t1": 21.0,
+      "visual": "Imagem final do produto aberto.",
+      "speech": "grates.",
+      "camera": "Close vertical.",
+      "transitionOut": "fim"
+    }
+  ]
+}

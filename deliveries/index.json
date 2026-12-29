@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "tomi-mito-porta-cartoes-surpresa-preco-v1",
+      "productName": "TOMI MITO Porta Cartões de Aço Inoxidável Compacto com Fecho Seguro para Bolsa ou Bolso B769",
+      "caption": "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos",
+      "cartCta": "TOMI MITO AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7054247,
+      "videoSha1": "4e70d176a3c96fcd18b675de5531171947ee5f24",
+      "coverBytes": 258332,
+      "coverSha1": "00f983ebc867d5f289047e12c99e2a2df7a8def6",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@titodsjiixe/video/7722084292771253512",
+      "audioUrl": "https://www.tiktok.com/music/audio-7573404841175845654",
+      "audioLabel": "original sound - 𝙑𝙤𝙣 (Funk Criminal slowed)"
+    },
+    {
       "id": "ventilador-mondial-subzero-aura-v1",
       "productName": "Ventilador de Mesa 30cm Super Power Mondial Preto - VSP-30-B",
       "caption": "Calor que não te deixa em paz? Veja o ventilador Mondial Super Power 30 cm. #tiktokshopbrasil #ventilador #mondial #calor #verao",
