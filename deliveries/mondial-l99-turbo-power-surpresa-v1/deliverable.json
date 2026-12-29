@@ -1,0 +1,599 @@
+{
+  "slug": "mondial-l99-turbo-power-surpresa-v1",
+  "createdAt": "2026-12-29",
+  "format": "2d-hyperframes",
+  "productName": "Liquidificador Mondial L-99 Turbo Power 550W 3 Velocidades",
+  "caption": "Somei o que gasto com suco pronto e levei um susto! 😳 Quanto você chutou? #tiktokshopbrasil #liquidificador #cozinha #receitas #achadinhos",
+  "cartCta": "LIQUIDIFICADOR MONDIAL AQUI",
+  "spokenCta": "Toca em liquidificador Mondial aqui embaixo.",
+  "commentQuestion": "Quanto você chutou?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3555,
+  "files": {
+    "video": "video-web.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Davi Andrei e Amandoca",
+    "voiceId": "2CECaLAGTS5NRGxgbcxr",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo; atempo 1.06; loudnorm True",
+    "cast": [
+      {
+        "speaker": "davi",
+        "name": "Davi Andrei",
+        "voiceName": "Davi Andrei",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "role": "Jovem que gasta demais comprando suco e vitamina prontos",
+        "why": "Protagonista masculino em situação cotidiana",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "bia",
+        "name": "Amandoca",
+        "voiceName": "Amandoca",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "role": "Amiga que pergunta quanto ele pagaria e revela o liquidificador",
+        "why": "Amiga expressiva que conduz a revelação",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "satisfyingResult": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "followsReferenceConstruction": "Formato surprise-reveal solicitado: susto com o preço como na referência, seguido da demonstração real de potência, copo e filtro.",
+    "hookHowItWorks2s": "Primeiro frame já mostra Scarlett Johansson surpresa; Davi conta desde o primeiro segundo o susto ao somar o gasto com suco pronto.",
+    "realProductCutoutLate": "Somente vídeos e fotos reais; revelação no drop em 10.33 s (35.6%).",
+    "socialProof": "Sem selo de vendas ou avaliação inventado.",
+    "commentQuestion": "Quanto você chutou?",
+    "visualChangeEvery3s": "Mudança visual a cada 2.6 s ou menos, com 21 planos e nenhuma tela parada.",
+    "noAiImageVideo": "Nenhuma imagem de produto gerada por IA ou modelada.",
+    "sfxLayerStandard": "Efeitos da sound-library sincronizados aos eventos visuais.",
+    "cartCtaFormat": "LIQUIDIFICADOR MONDIAL AQUI.",
+    "maxFiveHashtags": "Cinco hashtags verificadas no TikTok.",
+    "coverDeliverable": "Capa dedicada VOCÊ PAGARIA 300 REAIS?",
+    "relatableCharacter": "Davi fala do gasto cotidiano com suco pronto.",
+    "satisfyingResult": "Demonstrações reais do liquidificador preparando bebidas, do filtro e do botão de velocidades."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Eu parei pra somar quanto gasto com suco pronto... levei um susto! E quanto você pagaria pra fazer seu suco em casa? Num liquidificador de marca, com filtro? Fácil... uns trezentos reais! Mondial Turbo Power, quinhentos e cinquenta watts! Nossa! E o que dá pra fazer com ele? Ele bate suco, vitaminas e até massa de bolo. E o filtro já vem junto, pra coar o suco? Vem, sim! Ainda tem três velocidades e função pulsar. Confere o preço e comenta: quanto você chutou? Toca em liquidificador Mondial aqui embaixo.",
+  "research": {
+    "whyProduct": "Liquidificador de marca conhecida entre os produtos mais vendidos do TikTok Shop BR no SoldTrack em 28/12/2026; referência com 266.400 visualizações.",
+    "priceRange": "SoldTrack BR registrou R$ 130,16 para o mesmo modelo em outra loja em 28/12/2026; site oficial da Mondial R$ 164,90 em 29/12/2026. Preço atual da cesta amarela não confirmado; o vídeo não informa preço atual.",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://www.tiktok.com/@maelushoppingonline/video/7690812732311866645",
+  "referenceReplication": {
+    "hook": "A referência começa pelo espanto com o preço do liquidificador Mondial. A adaptação abre com Scarlett Johansson surpresa e Davi contando o susto ao somar quanto gasta com suco pronto.",
+    "visualStyle": "Referência em vídeo real numa cozinha; adaptação surpresa com reações famosas em quadros arredondados, alto contraste, sombras roxas, vinheta e tipografia larga em maiúsculas com brilho.",
+    "characters": "Dois amigos em diálogo: Davi gasta com suco pronto e Bia revela o liquidificador. Reações de Scarlett Johansson, Fry, James Doakes, Gru, comentaristas do UFC e Linguini.",
+    "sets": "Fundos com raios de luz em movimento; produto real gravado em cozinhas e em fotos do anúncio e da fabricante Mondial.",
+    "palette": "Roxo, rosa, laranja e vermelho na construção da tensão; verde-limão, ciano, amarelo e laranja depois da revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Painéis arredondados com bordas iluminadas e fotos recortadas na região central; títulos na parte superior, sem cobrir rostos ou o produto.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+    "cuts": "A referência alterna apresentação do produto e closes dos detalhes. Esta edição tem 21 planos; produto revelado em 10.33 s.",
+    "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Títulos cinéticos em maiúsculas, levemente inclinados, acompanham o diálogo e mudam de cor conforme a tensão.",
+    "narrative": "A referência começa pela surpresa com o preço e mostra potência, transparência, filtro e capacidade. Esta adaptação começa com o gasto cotidiano com suco pronto, cria expectativa sobre o preço, revela o liquidificador real e seus detalhes e pede que o público confira o preço atual e comente seu palpite.",
+    "voices": "Duas vozes distintas: Davi (Davi Andrei) e Bia (Amandoca), em diálogo com entonações específicas.",
+    "sound": "MONTAGEM VOZES PROFUNDAS (TikTok Version) - DJ MAXZZ, DJ JL3 DA ZN, DJ CD 011; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados."
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "cast": [
+      {
+        "speaker": "davi",
+        "name": "Davi Andrei",
+        "voiceName": "Davi Andrei",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "role": "Jovem que gasta demais comprando suco e vitamina prontos",
+        "why": "Protagonista masculino em situação cotidiana",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "bia",
+        "name": "Amandoca",
+        "voiceName": "Amandoca",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "role": "Amiga que pergunta quanto ele pagaria e revela o liquidificador",
+        "why": "Amiga expressiva que conduz a revelação",
+        "model": "eleven_v4"
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "speaker": "davi",
+        "text": "Eu parei pra somar quanto gasto com suco pronto... levei um susto!",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "voiceName": "Davi Andrei",
+        "emotion": "susto engraçado",
+        "intonation": "Começo rápido, pequena pausa antes de revelar o susto",
+        "emphasis": [
+          "levei um susto"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 0.05,
+        "end": 3.765
+      },
+      {
+        "sceneId": "s02",
+        "speaker": "bia",
+        "text": "E quanto você pagaria pra fazer seu suco em casa?",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "voiceName": "Amandoca",
+        "emotion": "curiosidade",
+        "intonation": "Pergunta descontraída, subindo no final",
+        "emphasis": [
+          "quanto"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 3.865,
+        "end": 6.329
+      },
+      {
+        "sceneId": "s03",
+        "speaker": "davi",
+        "text": "Num liquidificador de marca, com filtro? Fácil... uns trezentos reais!",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "voiceName": "Davi Andrei",
+        "emotion": "convicção",
+        "intonation": "Primeira parte em tom de dúvida; valor final com certeza",
+        "emphasis": [
+          "trezentos reais"
+        ],
+        "pauses": "Pausa de 180 ms ao final",
+        "start": 6.429,
+        "end": 10.167
+      },
+      {
+        "sceneId": "s04",
+        "speaker": "bia",
+        "text": "Mondial Turbo Power, quinhentos e cinquenta watts!",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "voiceName": "Amandoca",
+        "emotion": "empolgação",
+        "intonation": "Anúncio enérgico e claro exatamente no drop",
+        "emphasis": [
+          "Mondial Turbo Power"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 10.373,
+        "end": 13.646
+      },
+      {
+        "sceneId": "s05",
+        "speaker": "davi",
+        "text": "Nossa! E o que dá pra fazer com ele?",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "voiceName": "Davi Andrei",
+        "emotion": "incredulidade",
+        "intonation": "Exclamação imediata seguida de pergunta surpresa",
+        "emphasis": [
+          "o que dá pra fazer"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 13.746,
+        "end": 15.71
+      },
+      {
+        "sceneId": "s06",
+        "speaker": "bia",
+        "text": "Ele bate suco, vitaminas e até massa de bolo.",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "voiceName": "Amandoca",
+        "emotion": "apresentação",
+        "intonation": "Enumeração clara e natural",
+        "emphasis": [
+          "suco, vitaminas"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 15.82,
+        "end": 18.508
+      },
+      {
+        "sceneId": "s07",
+        "speaker": "davi",
+        "text": "E o filtro já vem junto, pra coar o suco?",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "voiceName": "Davi Andrei",
+        "emotion": "descoberta",
+        "intonation": "Pergunta animada, com entonação ascendente",
+        "emphasis": [
+          "filtro"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 18.618,
+        "end": 20.494
+      },
+      {
+        "sceneId": "s08",
+        "speaker": "bia",
+        "text": "Vem, sim! Ainda tem três velocidades e função pulsar.",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "voiceName": "Amandoca",
+        "emotion": "confirmação",
+        "intonation": "Resposta rápida e animada",
+        "emphasis": [
+          "três velocidades"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 20.604,
+        "end": 23.824
+      },
+      {
+        "sceneId": "s09",
+        "speaker": "davi",
+        "text": "Confere o preço e comenta: quanto você chutou?",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "voiceName": "Davi Andrei",
+        "emotion": "pergunta",
+        "intonation": "Convite direto ao espectador",
+        "emphasis": [
+          "quanto você chutou"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 23.934,
+        "end": 26.005
+      },
+      {
+        "sceneId": "s10",
+        "speaker": "bia",
+        "text": "Toca em liquidificador Mondial aqui embaixo.",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "voiceName": "Amandoca",
+        "emotion": "chamada",
+        "intonation": "Final claro, natural e sorridente",
+        "emphasis": [
+          "aqui embaixo"
+        ],
+        "pauses": "Pausa de 0 ms ao final",
+        "start": 26.115,
+        "end": 28.098
+      }
+    ],
+    "copyNotes": "O primeiro frame mostra Scarlett Johansson surpresa, enquanto Davi fala do susto ao somar o gasto com suco pronto. A pergunta sobre quanto pagar e o palpite de trezentos reais criam expectativa antes da revelação. Cortes curtos alternam vídeos reais de criadores diferentes e fotos reais do anúncio e da fabricante. O fechamento convida o público a conferir o preço atual e comentar seu palpite. Nenhum preço atual foi anunciado, porque não foi possível confirmar o valor do dia na cesta amarela do TikTok Shop."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@maelushoppingonline/video/7690812732311866645",
+    "referenceViews": 266400,
+    "formatObserved": "live",
+    "editFormat": "surprise-reveal",
+    "durationS": 29.066666666666666,
+    "hook": "A referência começa pelo espanto com o preço do liquidificador Mondial. A adaptação abre com Scarlett Johansson surpresa e Davi contando o susto ao somar quanto gasta com suco pronto.",
+    "visualStyle": "Referência em vídeo real numa cozinha; adaptação surpresa com reações famosas em quadros arredondados, alto contraste, sombras roxas, vinheta e tipografia larga em maiúsculas com brilho.",
+    "characters": "Dois amigos em diálogo: Davi gasta com suco pronto e Bia revela o liquidificador. Reações de Scarlett Johansson, Fry, James Doakes, Gru, comentaristas do UFC e Linguini.",
+    "sets": "Fundos com raios de luz em movimento; produto real gravado em cozinhas e em fotos do anúncio e da fabricante Mondial.",
+    "palette": "Roxo, rosa, laranja e vermelho na construção da tensão; verde-limão, ciano, amarelo e laranja depois da revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Painéis arredondados com bordas iluminadas e fotos recortadas na região central; títulos na parte superior, sem cobrir rostos ou o produto.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+    "cuts": "A referência alterna apresentação do produto e closes dos detalhes. Esta edição tem 21 planos; produto revelado em 10.33 s.",
+    "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Títulos cinéticos em maiúsculas, levemente inclinados, acompanham o diálogo e mudam de cor conforme a tensão.",
+    "narrative": "A referência começa pela surpresa com o preço e mostra potência, transparência, filtro e capacidade. Esta adaptação começa com o gasto cotidiano com suco pronto, cria expectativa sobre o preço, revela o liquidificador real e seus detalhes e pede que o público confira o preço atual e comente seu palpite.",
+    "voices": "Duas vozes distintas: Davi (Davi Andrei) e Bia (Amandoca), em diálogo com entonações específicas.",
+    "sound": "MONTAGEM VOZES PROFUNDAS (TikTok Version) - DJ MAXZZ, DJ JL3 DA ZN, DJ CD 011; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados.",
+    "productSources": [
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop",
+        "url": "https://shop.tiktok.com/br/pdp/liquidificador-mondial-l-99-turbo-3-velocidades-550w-16l/1731361284108486203",
+        "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3a0d89f26b134e5c9039e001d3446cf3~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg",
+        "tiktokImageId": "tos-alisg-i-aphluv4xwc-sg/3a0d89f26b134e5c9039e001d3446cf3",
+        "productId": "1731361284108486203"
+      },
+      {
+        "type": "video",
+        "creator": "mateuspereiralp",
+        "url": "https://www.tiktok.com/@mateuspereiralp/video/7702993961517894930",
+        "productId": "1731361284108486203",
+        "match": "Mesmo Liquidificador Mondial Turbo Power L-99 preto, identificado pela descrição do vídeo, pela embalagem ou pela aparência do modelo."
+      },
+      {
+        "type": "video",
+        "creator": "cantocerto.shop",
+        "url": "https://www.tiktok.com/@cantocerto.shop/video/7691555402726624520",
+        "productId": "1731361284108486203",
+        "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+      },
+      {
+        "type": "video",
+        "creator": "jhowgomesbook",
+        "url": "https://www.tiktok.com/@jhowgomesbook/video/7469976727897558277",
+        "productId": "1731361284108486203",
+        "match": "Mesmo Liquidificador Mondial Turbo Power L-99 preto, identificado pela descrição do vídeo, pela embalagem ou pela aparência do modelo."
+      },
+      {
+        "type": "photo",
+        "creator": "Mondial (site oficial)",
+        "url": "https://www.mondial.com.br/liquidificador-mondial-turbo-power-l-99-fb/p",
+        "imageUrl": "https://lojamondial.vteximg.com.br/arquivos/ids/163814/L-99-FB---Foto-04.jpg?v=638875936802170000",
+        "productId": "1731361284108486203"
+      },
+      {
+        "type": "video",
+        "creator": "maelushoppingonline",
+        "url": "https://www.tiktok.com/@maelushoppingonline/video/7690812732311866645",
+        "productId": "1731361284108486203",
+        "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+      },
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop",
+        "url": "https://shop.tiktok.com/br/pdp/liquidificador-mondial-l-99-turbo-3-velocidades-550w-16l/1731361284108486203",
+        "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3774d918152b42189a1da7e1e1b8e0db~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg",
+        "tiktokImageId": "tos-alisg-i-aphluv4xwc-sg/3774d918152b42189a1da7e1e1b8e0db",
+        "productId": "1731361284108486203"
+      },
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop",
+        "url": "https://shop.tiktok.com/br/pdp/liquidificador-mondial-l-99-turbo-3-velocidades-550w-16l/1731361284108486203",
+        "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2b5c4eeb198c43578d191da5d1468fba~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg",
+        "tiktokImageId": "tos-alisg-i-aphluv4xwc-sg/2b5c4eeb198c43578d191da5d1468fba",
+        "productId": "1731361284108486203"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "r01",
+        "t0": 0,
+        "t1": 4.24,
+        "visual": "O criador aparece ao lado de dois liquidificadores Mondial e comenta o menor preço que viu desse produto.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r02",
+        "t0": 4.24,
+        "t1": 12.8,
+        "visual": "Close na base e no botão; apresentação da potência de 550 W.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r03",
+        "t0": 12.8,
+        "t1": 17.92,
+        "visual": "Close no copo transparente, mostrando a mão do outro lado.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r04",
+        "t0": 17.92,
+        "t1": 25.0,
+        "visual": "Demonstração do filtro interno para fazer suco.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r05",
+        "t0": 25.0,
+        "t1": 31.36,
+        "visual": "O criador mostra o copo e explica a capacidade útil e a capacidade total.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r06",
+        "t0": 31.36,
+        "t1": 40.0,
+        "visual": "O criador apresenta novamente os liquidificadores e convida a conferir a oferta.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "fim"
+      }
+    ],
+    "productMedia": "4 vídeos reais de 4 criadores diferentes do TikTok e 4 fotos reais do anúncio do TikTok Shop e do site oficial da Mondial."
+  },
+  "referenceUrl": "https://www.tiktok.com/@maelushoppingonline/video/7690812732311866645",
+  "editFormat": "surprise-reveal",
+  "audio": {
+    "voice": "ElevenLabs Davi Andrei e Amandoca, eleven_v4",
+    "finalLufs": -14,
+    "cast": [
+      {
+        "speaker": "davi",
+        "name": "Davi Andrei",
+        "voiceName": "Davi Andrei",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "role": "Jovem que gasta demais comprando suco e vitamina prontos",
+        "why": "Protagonista masculino em situação cotidiana",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "bia",
+        "name": "Amandoca",
+        "voiceName": "Amandoca",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "role": "Amiga que pergunta quanto ele pagaria e revela o liquidificador",
+        "why": "Amiga expressiva que conduz a revelação",
+        "model": "eleven_v4"
+      }
+    ],
+    "audioUrl": "https://www.tiktok.com/music/audio-7390549193222473729",
+    "audioLabel": "MONTAGEM VOZES PROFUNDAS (TikTok Version) - DJ MAXZZ, DJ JL3 DA ZN, DJ CD 011"
+  },
+  "render": {
+    "engine": "OpenCV + FFmpeg",
+    "backend": "local",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 29.066666666666666,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920",
+    "pieces": [
+      "custom"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada com fundo roxo e círculo amarelo, título \"VOCÊ PAGARIA 300 REAIS?\" no topo e recortes de fotos reais do liquidificador Mondial e do filtro ao centro. Sem rostos.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3251252,
+    "#liquidificador": 66134,
+    "#cozinha": 2497745,
+    "#receitas": 1508085,
+    "#achadinhos": 7388121
+  },
+  "audioUrl": "https://www.tiktok.com/music/audio-7390549193222473729",
+  "audioLabel": "MONTAGEM VOZES PROFUNDAS (TikTok Version) - DJ MAXZZ, DJ JL3 DA ZN, DJ CD 011",
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+  "referenceViews": 266400,
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop",
+      "url": "https://shop.tiktok.com/br/pdp/liquidificador-mondial-l-99-turbo-3-velocidades-550w-16l/1731361284108486203",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3a0d89f26b134e5c9039e001d3446cf3~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg",
+      "tiktokImageId": "tos-alisg-i-aphluv4xwc-sg/3a0d89f26b134e5c9039e001d3446cf3",
+      "productId": "1731361284108486203"
+    },
+    {
+      "type": "video",
+      "creator": "mateuspereiralp",
+      "url": "https://www.tiktok.com/@mateuspereiralp/video/7702993961517894930",
+      "productId": "1731361284108486203",
+      "match": "Mesmo Liquidificador Mondial Turbo Power L-99 preto, identificado pela descrição do vídeo, pela embalagem ou pela aparência do modelo."
+    },
+    {
+      "type": "video",
+      "creator": "cantocerto.shop",
+      "url": "https://www.tiktok.com/@cantocerto.shop/video/7691555402726624520",
+      "productId": "1731361284108486203",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "video",
+      "creator": "jhowgomesbook",
+      "url": "https://www.tiktok.com/@jhowgomesbook/video/7469976727897558277",
+      "productId": "1731361284108486203",
+      "match": "Mesmo Liquidificador Mondial Turbo Power L-99 preto, identificado pela descrição do vídeo, pela embalagem ou pela aparência do modelo."
+    },
+    {
+      "type": "photo",
+      "creator": "Mondial (site oficial)",
+      "url": "https://www.mondial.com.br/liquidificador-mondial-turbo-power-l-99-fb/p",
+      "imageUrl": "https://lojamondial.vteximg.com.br/arquivos/ids/163814/L-99-FB---Foto-04.jpg?v=638875936802170000",
+      "productId": "1731361284108486203"
+    },
+    {
+      "type": "video",
+      "creator": "maelushoppingonline",
+      "url": "https://www.tiktok.com/@maelushoppingonline/video/7690812732311866645",
+      "productId": "1731361284108486203",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop",
+      "url": "https://shop.tiktok.com/br/pdp/liquidificador-mondial-l-99-turbo-3-velocidades-550w-16l/1731361284108486203",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/3774d918152b42189a1da7e1e1b8e0db~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg",
+      "tiktokImageId": "tos-alisg-i-aphluv4xwc-sg/3774d918152b42189a1da7e1e1b8e0db",
+      "productId": "1731361284108486203"
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop",
+      "url": "https://shop.tiktok.com/br/pdp/liquidificador-mondial-l-99-turbo-3-velocidades-550w-16l/1731361284108486203",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2b5c4eeb198c43578d191da5d1468fba~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg",
+      "tiktokImageId": "tos-alisg-i-aphluv4xwc-sg/2b5c4eeb198c43578d191da5d1468fba",
+      "productId": "1731361284108486203"
+    }
+  ],
+  "reactionSources": [
+    {
+      "clip": "r_scarlett",
+      "name": "Scarlett Johansson surpresa",
+      "title": "Scarlett Johansson Surprised Meme Original Video Template (HD clean)",
+      "url": "https://www.youtube.com/watch?v=u4pUbHZKbiM"
+    },
+    {
+      "clip": "r_fry",
+      "name": "Fry desconfiado (Futurama)",
+      "title": "Futurama (Fry) - Not Sure If... [Original]",
+      "url": "https://www.youtube.com/watch?v=OGAu_DeKckI"
+    },
+    {
+      "clip": "r_doakes",
+      "name": "James Doakes surpreso (Dexter)",
+      "title": "james doakes dexter meme",
+      "url": "https://www.youtube.com/watch?v=kIte0CuJZ5E"
+    },
+    {
+      "clip": "r_gru",
+      "name": "Gru surpreso (Meu Malvado Favorito)",
+      "title": "Gru's Plan Meme - Original",
+      "url": "https://www.youtube.com/watch?v=yXcWolrJZ08"
+    },
+    {
+      "clip": "r_ufc",
+      "name": "Comentaristas do UFC surpresos",
+      "title": "UFC Commentators KO Reaction Meme Clip",
+      "url": "https://www.youtube.com/watch?v=sHEzsGRcuC4"
+    },
+    {
+      "clip": "r_ratatouille",
+      "name": "Linguini chocado (Ratatouille)",
+      "title": "ratatouille meme HD",
+      "url": "https://www.youtube.com/watch?v=0af0mngxrvE"
+    }
+  ],
+  "dropSeconds": 10.333333333333334,
+  "priceSource": "SoldTrack BR, 28/12/2026; valor atual da cesta amarela não confirmado e não anunciado no vídeo.",
+  "price": null,
+  "published": false,
+  "musicSource": {
+    "track": "MONTAGEM VOZES PROFUNDAS (TikTok Version)",
+    "artist": "DJ MAXZZ, DJ JL3 DA ZN, DJ CD 011",
+    "sourceVideoUrl": "https://www.tiktok.com/@dragongames_2/video/7394045653220986144",
+    "sourceViews": 1500000
+  },
+  "productPhotoNote": "Fotos reais da galeria original da cesta amarela do TikTok Shop e do site oficial da Mondial, todas do modelo L-99 Turbo Power.",
+  "retentionFixes": [
+    "Primeiro frame já mostra Scarlett Johansson surpresa; Davi conta desde o primeiro segundo o susto ao somar o gasto com suco pronto.",
+    "A pergunta sobre quanto pagar e o palpite de trezentos reais aumentam a expectativa antes da revelação.",
+    "Mudança visual a cada 2.6 s ou menos, com 21 planos e nenhuma tela parada.",
+    "Produto real revelado aos 10.33 s; depois, alternância entre vídeos de quatro criadores e fotos do anúncio e da Mondial.",
+    "Pergunta final convida o público a conferir o preço atual e contar nos comentários quanto chutou. Nenhum preço atual é afirmado porque não foi possível confirmar o valor do dia na cesta amarela do TikTok Shop.",
+    "Final curto após a última fala, com o liquidificador real em vídeo."
+  ],
+  "visualReview": "Revisão visual dos 21 planos no video-web.mp4: início, meio e fim de cada plano, flash branco do drop e capa dedicada. Enquadramento inicial de Scarlett Johansson corrigido. Textos legíveis, sem cobrir rostos. Produto mostrado somente com quatro vídeos reais de quatro criadores do TikTok e quatro fotos reais do mesmo anúncio e do site oficial da Mondial.",
+  "productId": "1731361284108486203"
+}

@@ -1,0 +1,354 @@
+{
+  "fps": 30,
+  "duration": 29.066666666666666,
+  "cuts": [
+    2.466666666666667,
+    3.8666666666666667,
+    6.433333333333334,
+    8.5,
+    10.333333333333334,
+    11.766666666666667,
+    13.733333333333333,
+    14.7,
+    15.833333333333334,
+    16.833333333333332,
+    17.766666666666666,
+    18.633333333333333,
+    19.666666666666668,
+    20.6,
+    22.033333333333335,
+    22.866666666666667,
+    23.866666666666667,
+    25.133333333333333,
+    26.1,
+    27.2
+  ],
+  "visualEvents": [
+    {
+      "t": 0.0,
+      "type": "hook"
+    },
+    {
+      "t": 1.4,
+      "type": "appear"
+    },
+    {
+      "t": 1.6333333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 2.033333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 2.466666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 3.8666666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 4.4,
+      "type": "appear"
+    },
+    {
+      "t": 4.633333333333334,
+      "type": "appear"
+    },
+    {
+      "t": 6.266666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 6.433333333333334,
+      "type": "transition"
+    },
+    {
+      "t": 7.233333333333333,
+      "type": "zoom_in"
+    },
+    {
+      "t": 7.533333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 8.233333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 8.5,
+      "type": "transition"
+    },
+    {
+      "t": 10.333333333333334,
+      "type": "reveal"
+    },
+    {
+      "t": 11.766666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 13.733333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 13.9,
+      "type": "transition"
+    },
+    {
+      "t": 14.7,
+      "type": "transition"
+    },
+    {
+      "t": 15.166666666666666,
+      "type": "appear"
+    },
+    {
+      "t": 15.5,
+      "type": "transition"
+    },
+    {
+      "t": 15.833333333333334,
+      "type": "transition"
+    },
+    {
+      "t": 16.033333333333335,
+      "type": "appear"
+    },
+    {
+      "t": 16.833333333333332,
+      "type": "transition"
+    },
+    {
+      "t": 17.766666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 18.033333333333335,
+      "type": "appear"
+    },
+    {
+      "t": 18.633333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 19.666666666666668,
+      "type": "transition"
+    },
+    {
+      "t": 20.6,
+      "type": "transition"
+    },
+    {
+      "t": 22.033333333333335,
+      "type": "transition"
+    },
+    {
+      "t": 22.866666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 23.866666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 24.933333333333334,
+      "type": "appear"
+    },
+    {
+      "t": 25.133333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 26.1,
+      "type": "transition"
+    },
+    {
+      "t": 27.2,
+      "type": "transition"
+    },
+    {
+      "t": 28.433333333333334,
+      "type": "appear"
+    },
+    {
+      "t": 28.6,
+      "type": "appear"
+    },
+    {
+      "t": 28.9,
+      "type": "appear"
+    }
+  ],
+  "shots": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 2.466666666666667,
+      "source": "r_scarlett",
+      "sourceStart": 2.55,
+      "text": "QUANTO GASTEI COM SUCO?!"
+    },
+    {
+      "index": 1,
+      "start": 2.466666666666667,
+      "end": 3.8666666666666667,
+      "source": "r_fry",
+      "sourceStart": 0.1,
+      "text": "LEVEI UM SUSTO!"
+    },
+    {
+      "index": 2,
+      "start": 3.8666666666666667,
+      "end": 6.433333333333334,
+      "source": "r_doakes",
+      "sourceStart": 6.35,
+      "text": "QUANTO VOCÊ PAGARIA?"
+    },
+    {
+      "index": 3,
+      "start": 6.433333333333334,
+      "end": 8.5,
+      "source": "r_gru",
+      "sourceStart": 9.25,
+      "text": "DE MARCA E COM FILTRO?"
+    },
+    {
+      "index": 4,
+      "start": 8.5,
+      "end": 10.333333333333334,
+      "source": "r_ufc",
+      "sourceStart": 0.05,
+      "text": "UNS 300 REAIS!"
+    },
+    {
+      "index": 5,
+      "start": 10.333333333333334,
+      "end": 11.766666666666667,
+      "source": "ph_fruits",
+      "sourceStart": 0.0,
+      "text": "MONDIAL TURBO POWER!"
+    },
+    {
+      "index": 6,
+      "start": 11.766666666666667,
+      "end": 13.733333333333333,
+      "source": "p6",
+      "sourceStart": 15.0,
+      "text": "550 WATTS!"
+    },
+    {
+      "index": 7,
+      "start": 13.733333333333333,
+      "end": 14.7,
+      "source": "r_ratatouille",
+      "sourceStart": 10.85,
+      "text": "NOSSA!"
+    },
+    {
+      "index": 8,
+      "start": 14.7,
+      "end": 15.833333333333334,
+      "source": "p4",
+      "sourceStart": 31.0,
+      "text": "O QUE DÁ PRA FAZER COM ELE?"
+    },
+    {
+      "index": 9,
+      "start": 15.833333333333334,
+      "end": 16.833333333333332,
+      "source": "p5",
+      "sourceStart": 18.0,
+      "text": "SUCOS E VITAMINAS"
+    },
+    {
+      "index": 10,
+      "start": 16.833333333333332,
+      "end": 17.766666666666666,
+      "source": "p5",
+      "sourceStart": 26.0,
+      "text": "SUCOS E VITAMINAS"
+    },
+    {
+      "index": 11,
+      "start": 17.766666666666666,
+      "end": 18.633333333333333,
+      "source": "ph_offjuice",
+      "sourceStart": 0.0,
+      "text": "ATÉ MASSA DE BOLO!"
+    },
+    {
+      "index": 12,
+      "start": 18.633333333333333,
+      "end": 19.666666666666668,
+      "source": "p3",
+      "sourceStart": 24.6,
+      "text": "FILTRO JÁ VEM JUNTO?"
+    },
+    {
+      "index": 13,
+      "start": 19.666666666666668,
+      "end": 20.6,
+      "source": "ph_filter",
+      "sourceStart": 0.0,
+      "text": "FILTRO INCLUSO!"
+    },
+    {
+      "index": 14,
+      "start": 20.6,
+      "end": 22.033333333333335,
+      "source": "p3",
+      "sourceStart": 12.0,
+      "text": "VEM, SIM!"
+    },
+    {
+      "index": 15,
+      "start": 22.033333333333335,
+      "end": 22.866666666666667,
+      "source": "p4",
+      "sourceStart": 20.6,
+      "text": "3 VELOCIDADES"
+    },
+    {
+      "index": 16,
+      "start": 22.866666666666667,
+      "end": 23.866666666666667,
+      "source": "ph_empty",
+      "sourceStart": 0.0,
+      "text": "FUNÇÃO PULSAR"
+    },
+    {
+      "index": 17,
+      "start": 23.866666666666667,
+      "end": 25.133333333333333,
+      "source": "r_scarlett",
+      "sourceStart": 2.75,
+      "text": "CONFERE O PREÇO!"
+    },
+    {
+      "index": 18,
+      "start": 25.133333333333333,
+      "end": 26.1,
+      "source": "p5",
+      "sourceStart": 32.8,
+      "text": "QUANTO VOCÊ CHUTOU?"
+    },
+    {
+      "index": 19,
+      "start": 26.1,
+      "end": 27.2,
+      "source": "ph_fruits",
+      "sourceStart": 0.0,
+      "text": "TOCA EM LIQUIDIFICADOR MONDIAL AQUI EMBAIXO"
+    },
+    {
+      "index": 20,
+      "start": 27.2,
+      "end": 29.066666666666666,
+      "source": "p6",
+      "sourceStart": 1.0,
+      "text": "TOCA EM LIQUIDIFICADOR MONDIAL AQUI EMBAIXO"
+    }
+  ]
+}

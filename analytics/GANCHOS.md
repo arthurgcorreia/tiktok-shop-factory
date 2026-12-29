@@ -90,3 +90,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **principia-antiacne-doutor-estranho-aura-v1** (2026-12-29, drop-aura Doutor Estranho / Marvel): **Gancho:** "Pele brilhando antes de sair?" | **Legenda:** "Pele brilhando antes de sair? Veja a rotina Principia em 4 passos. #tiktokshopbrasil #skincare #principia #peleoleosa #cuidadoscomapele"
 
 - **capacete-peels-urb2-mandaloriano-aura-v1** (2026-12-29, drop-aura Mandaloriano / Star Wars): **Gancho:** "Segunda-feira, e o trânsito não anda" | **Legenda:** "Tirar o capacete a cada parada? Conheça o Peels U-RB2 Dynamic. #tiktokshopbrasil #moto #capacete #motociclista #motovlog"
+
+- **mondial-l99-turbo-power-surpresa-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Eu parei pra somar quanto gasto com suco pronto... levei um susto!" | **Legenda:** "Somei o que gasto com suco pronto e levei um susto! 😳 Quanto você chutou? #tiktokshopbrasil #liquidificador #cozinha #receitas #achadinhos"

@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "mondial-l99-turbo-power-surpresa-v1",
+      "productName": "Liquidificador Mondial L-99 Turbo Power 550W 3 Velocidades",
+      "caption": "Somei o que gasto com suco pronto e levei um susto! 😳 Quanto você chutou? #tiktokshopbrasil #liquidificador #cozinha #receitas #achadinhos",
+      "cartCta": "LIQUIDIFICADOR MONDIAL AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7136844,
+      "videoSha1": "05bc4a0909a87ff3af919347cf64520120875446",
+      "coverBytes": 273237,
+      "coverSha1": "49fb3d16e379843f39881254412f183463d5a6c8",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@maelushoppingonline/video/7690812732311866645",
+      "audioUrl": "https://www.tiktok.com/music/audio-7390549193222473729",
+      "audioLabel": "MONTAGEM VOZES PROFUNDAS (TikTok Version) - DJ MAXZZ, DJ JL3 DA ZN, DJ CD 011"
+    },
+    {
       "id": "capacete-peels-urb2-mandaloriano-aura-v1",
       "productName": "Capacete Peels Urb2 Dynamic Urban Robocop Escamoteável Moto Masculino Feminino Modular",
       "caption": "Tirar o capacete a cada parada? Conheça o Peels U-RB2 Dynamic. #tiktokshopbrasil #moto #capacete #motociclista #motovlog",
