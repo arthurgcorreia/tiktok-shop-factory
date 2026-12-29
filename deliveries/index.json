@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "creme-depilatorio-aloe-vera-3d-v1",
+      "productName": "Creme Depilatório Corporal Aloe Vera Botica Brasil 250g",
+      "caption": "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare",
+      "cartCta": "CREME DEPILATÓRIO AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-29T01:06:43Z",
+      "commitSha": "2e7f739ad9d5a36455dfd071501902ef00a9666b",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6938012,
+      "videoSha1": "9244eb38438760895af380d97ed45f860fb47c58",
+      "coverBytes": 168485,
+      "coverSha1": "9b3d41bc1183ec2ad9de4d349d87907f1c2329aa",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@05gate/video/7722611936910740742"
+    },
+    {
       "id": "escova-eletrica-pegadas-3d-v1",
       "productName": "Escova de Dente Elétrica Sônica X-3 Preta (6 modos, IPX7, cabeças trocáveis, recarregável USB)",
       "caption": "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos",
