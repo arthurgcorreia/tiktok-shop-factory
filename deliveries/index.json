@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "capacete-peels-urb2-mandaloriano-aura-v2",
+      "productName": "Capacete Peels U-RB2 Dynamic",
+      "caption": "Quem entendeu já clicou no carrinho laranja. #tiktokshopbrasil #moto #capacete #motociclista #motovlog",
+      "cartCta": "CAPACETE PEELS AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T12:37:21Z",
+      "commitSha": "3cbcef75a642dad1c46973c0ea1255a0469290a5",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6936724,
+      "videoSha1": "6687d698530124f9431d83bdb23ce17dc7f69848",
+      "coverBytes": 159878,
+      "coverSha1": "b170827a83aae276e285a4d4033e57c77ea1f8b9",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@05gate/video/7724079424047516946",
+      "audioUrl": "https://www.tiktok.com/music/METAMORPHOSIS-7034559994680379393",
+      "audioLabel": "METAMORPHOSIS - INTERWORLD"
+    },
+    {
       "id": "serum-cilios-3d-v1",
       "productName": "Sérum para Crescimento de Sobrancelhas e Cílios Senhor Saboeiro Roll-on 10ml - Óleo de Rícino, Alecrim e Cedro Virgínia",
       "caption": "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza",
