@@ -17,3 +17,6 @@ Shots: siga os cortes da referência. `startWord` = palavras da fala onde o cort
 Se o som for reutilizado do TikTok, copie `audioUrl` / `audioLabel` do research.
 Hashtags: no máximo 5 — exatamente uma `#tiktokshopbrasil` e tags ≥ 50 mil posts (nunca < 15 mil), nunca `#fyp/#viral/#foryou`. Confira com `tools/check-hashtags.py --from contracts/script.json --write`.
 Preencha `checks.followsReferenceConstruction` e `cover.notes`. Troque `status` para `ready` e rode `factory script <slug>`.
+
+**Exceção Aura Drop (`drop-aura`):** somente o phonk famoso, sem efeitos sonoros, narração ou voz; cortes e efeitos visuais nas batidas; um único texto central adaptado ao público do produto. Use `tools/aura-drop-edit.py`. Veja `AGENTS.md` › 2.5. Esta instrução de SFX continua valendo para os outros formatos.
+No roteiro de Aura Drop, registre essa frase em `centeredText` e deixe `voiceText`, `voiceSegments` e `spokenCta` vazios.
