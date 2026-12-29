@@ -1,0 +1,149 @@
+{
+ "slug": "kit-dermachem-parque-oleo-2d-v1",
+ "format": "2d-hyperframes",
+ "fps": 30,
+ "totalDuration": 85.217,
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 5.683,
+   "duration": 5.683,
+   "piece": "custom",
+   "lines": [
+    "l01"
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 5.683,
+   "end": 10.273,
+   "duration": 4.59,
+   "piece": "custom",
+   "lines": [
+    "l02"
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 10.273,
+   "end": 19.665,
+   "duration": 9.392,
+   "piece": "custom",
+   "lines": [
+    "l03",
+    "l04"
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 19.665,
+   "end": 25.372,
+   "duration": 5.707,
+   "piece": "custom",
+   "lines": [
+    "l05",
+    "l06"
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 25.372,
+   "end": 33.733,
+   "duration": 8.361,
+   "piece": "custom",
+   "lines": [
+    "l07",
+    "l08",
+    "l09"
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 33.733,
+   "end": 41.36,
+   "duration": 7.627,
+   "piece": "custom",
+   "lines": [
+    "l10",
+    "l11",
+    "l12"
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 41.36,
+   "end": 49.555,
+   "duration": 8.195,
+   "piece": "custom",
+   "lines": [
+    "l13",
+    "l14"
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 49.555,
+   "end": 56.412,
+   "duration": 6.857,
+   "piece": "custom",
+   "lines": [
+    "l15",
+    "l16",
+    "l17"
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 56.412,
+   "end": 58.981,
+   "duration": 2.569,
+   "piece": "custom",
+   "lines": [
+    "l18"
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 58.981,
+   "end": 63.884,
+   "duration": 4.903,
+   "piece": "custom",
+   "lines": [
+    "l19"
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 63.884,
+   "end": 70.127,
+   "duration": 6.243,
+   "piece": "custom",
+   "lines": [
+    "l20",
+    "l21"
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 70.127,
+   "end": 77.098,
+   "duration": 6.971,
+   "piece": "custom",
+   "lines": [
+    "l22",
+    "l23"
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 77.098,
+   "end": 85.217,
+   "duration": 8.119,
+   "piece": "custom",
+   "lines": [
+    "l24"
+   ]
+  }
+ ]
+}

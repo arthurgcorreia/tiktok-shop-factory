@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "kit-dermachem-parque-oleo-2d-v1",
+      "productName": "Kit Dermachem Ácido Salicílico Pele Oleosa e Acneica (Sabonete, Esfoliante, Gel e Sérum Secativo)",
+      "caption": "Meio-dia e a testa já virou frigideira? Qual parte do seu rosto brilha primeiro? #peleoleosa #cravos #espinhas #skincarebrasil #tiktokshopbrasil",
+      "cartCta": "KIT DERMACHEM AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T00:11:39Z",
+      "commitSha": "e015cf8f81b9e3181117da5f3df13c9422391bbc",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7599624,
+      "videoSha1": "3885954fd749010f709bd2815c0980fdbfc41c6e",
+      "coverBytes": 233292,
+      "coverSha1": "19c85b6a610558972f212a5cba12e0abebfe14e9",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@felipe.gco/video/7723689081728666901"
+    },
+    {
       "id": "tapete-agua-refrescante-pet-2d-v1",
       "productName": "Tapete Refrescante de Água Gelado para Cães e Gatos Azul Flocos de Neve",
       "caption": "Nunca faça isso com seu cachorro no calor! Qual o nome do seu pet? #tiktokshopbrasil #cachorros #pet #cachorro #pets",

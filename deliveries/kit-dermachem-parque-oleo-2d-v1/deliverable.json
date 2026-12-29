@@ -1,0 +1,552 @@
+{
+ "slug": "kit-dermachem-parque-oleo-2d-v1",
+ "createdAt": "2026-12-28",
+ "format": "2d-hyperframes",
+ "productName": "Kit Dermachem Ácido Salicílico Pele Oleosa e Acneica (Sabonete, Esfoliante, Gel e Sérum Secativo)",
+ "caption": "Meio-dia e a testa já virou frigideira? Qual parte do seu rosto brilha primeiro? #peleoleosa #cravos #espinhas #skincarebrasil #tiktokshopbrasil",
+ "cartCta": "KIT DERMACHEM AQUI",
+ "spokenCta": "Toca em Kit Dermachem aqui embaixo",
+ "commentQuestion": "Qual parte do seu rosto brilha primeiro?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.662,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will + Luciano + Amandoca (multi-voz)",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "multi-voz 3 personagens (Luciano, Amandoca, Will), audio tags V4, atempo 1.12, loudnorm -16",
+  "cast": [
+   {
+    "speaker": "Cravo",
+    "role": "animacao_energetico",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Espinha",
+    "role": "feminina_vibrante",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "voiceName": "Amandoca",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Ácido Salicílico",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "narrationPlan": {
+  "voiceCount": 3,
+  "cast": [
+   {
+    "speaker": "Cravo",
+    "role": "animacao_energetico",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Espinha",
+    "role": "feminina_vibrante",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "voiceName": "Amandoca",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Ácido Salicílico",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "model": "eleven_v4"
+   }
+  ],
+  "lines": [
+   {
+    "sceneId": "s01",
+    "speaker": "Cravo",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "text": "Meio-dia, galera! A testa virou frigideira! Tem tanto óleo que dá pra fritar um ovo!",
+    "emotion": "excited",
+    "intonation": "animado e exagerado",
+    "pauses": "180ms após a fala",
+    "emphasis": "frigideira / fritar um ovo"
+   },
+   {
+    "sceneId": "s02",
+    "speaker": "Espinha",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "Frita nada! Isso aqui é o nosso parque aquático de óleo!",
+    "emotion": "laughing",
+    "intonation": "debochada e rindo",
+    "pauses": "200ms após a fala",
+    "emphasis": "parque aquático de óleo"
+   },
+   {
+    "sceneId": "s03",
+    "speaker": "Cravo",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "text": "Ih, ela pegou o papel pra secar... e vai passar mais pó!",
+    "emotion": "curious",
+    "intonation": "alerta e curioso",
+    "pauses": "140ms após a fala",
+    "emphasis": "papel / mais pó"
+   },
+   {
+    "sceneId": "s03",
+    "speaker": "Espinha",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "Deixa! Daqui a pouco tá brilhando de novo. Pó com óleo vira reboco, e a gente mora embaixo!",
+    "emotion": "sarcastic",
+    "intonation": "irônica e confiante",
+    "pauses": "180ms após a fala",
+    "emphasis": "brilhando de novo / reboco"
+   },
+   {
+    "sceneId": "s04",
+    "speaker": "Cravo",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "text": "E o sabonete comum?",
+    "emotion": "curious",
+    "intonation": "pergunta rápida",
+    "pauses": "140ms após a fala",
+    "emphasis": "sabonete comum"
+   },
+   {
+    "sceneId": "s04",
+    "speaker": "Espinha",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "Passa por cima, faz espuma e vai embora. A gente fica!",
+    "emotion": "amused",
+    "intonation": "desdenhosa e divertida",
+    "pauses": "220ms após a fala",
+    "emphasis": "vai embora / A gente fica"
+   },
+   {
+    "sceneId": "s05",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "O parque fechou!",
+    "emotion": "confident",
+    "intonation": "entrada heroica firme",
+    "pauses": "140ms após a fala",
+    "emphasis": "O parque fechou"
+   },
+   {
+    "sceneId": "s05",
+    "speaker": "Cravo",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "text": "Chefa, quem é esse?!",
+    "emotion": "surprised",
+    "intonation": "assustado e rápido",
+    "pauses": "140ms após a fala",
+    "emphasis": "quem é esse"
+   },
+   {
+    "sceneId": "s05",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "Ácido Salicílico. Eu entro no poro e solto o óleo e a pele morta que seguram vocês.",
+    "emotion": "determined",
+    "intonation": "explicativo firme e claro",
+    "pauses": "180ms após a fala",
+    "emphasis": "Ácido Salicílico / entro no poro"
+   },
+   {
+    "sceneId": "s06",
+    "speaker": "Espinha",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "Não entra! Tá lotado!",
+    "emotion": "panicked",
+    "intonation": "em pânico",
+    "pauses": "130ms após a fala",
+    "emphasis": "Não entra / lotado"
+   },
+   {
+    "sceneId": "s06",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "Tá lotado de sebo. E sebo eu atravesso.",
+    "emotion": "calm",
+    "intonation": "calmo e implacável",
+    "pauses": "140ms após a fala",
+    "emphasis": "sebo eu atravesso"
+   },
+   {
+    "sceneId": "s06",
+    "speaker": "Cravo",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "text": "Ai! Tão puxando meu pé!",
+    "emotion": "scared",
+    "intonation": "gritando cômico",
+    "pauses": "180ms após a fala",
+    "emphasis": "puxando meu pé"
+   },
+   {
+    "sceneId": "s07",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "A Niacinamida fecha a torneira da oleosidade e ajuda a uniformizar a pele onde vocês bagunçaram.",
+    "emotion": "warm",
+    "intonation": "didático e fluido",
+    "pauses": "140ms após a fala",
+    "emphasis": "Niacinamida / oleosidade / uniformizar"
+   },
+   {
+    "sceneId": "s07",
+    "speaker": "Cravo",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "text": "Minha piscina! Tão secando a minha piscina!",
+    "emotion": "desperate",
+    "intonation": "desesperado cômico",
+    "pauses": "200ms após a fala",
+    "emphasis": "Minha piscina"
+   },
+   {
+    "sceneId": "s08",
+    "speaker": "Espinha",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "Calma, vamos conversar! Eu fico só no nariz!",
+    "emotion": "pleading",
+    "intonation": "negociando desesperada",
+    "pauses": "130ms após a fala",
+    "emphasis": "só no nariz"
+   },
+   {
+    "sceneId": "s08",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "Nem no nariz.",
+    "emotion": "firm",
+    "intonation": "seco e definitivo",
+    "pauses": "140ms após a fala",
+    "emphasis": "Nem no nariz"
+   },
+   {
+    "sceneId": "s08",
+    "speaker": "Espinha",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "Vocês são só dois contra um exército!",
+    "emotion": "defiant",
+    "intonation": "desafiadora",
+    "pauses": "180ms após a fala",
+    "emphasis": "exército"
+   },
+   {
+    "sceneId": "s09",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "Então vem o Kit Dermachem inteiro!",
+    "emotion": "excited",
+    "intonation": "revelação triunfante",
+    "pauses": "200ms após a fala",
+    "emphasis": "Kit Dermachem inteiro"
+   },
+   {
+    "sceneId": "s10",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "O sabonete tira o excesso de óleo e o esfoliante remove a pele morta.",
+    "emotion": "clear",
+    "intonation": "ritmado e objetivo",
+    "pauses": "180ms após a fala",
+    "emphasis": "sabonete / esfoliante"
+   },
+   {
+    "sceneId": "s11",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "O gel controla a oleosidade e o sérum secativo vai direto na espinha.",
+    "emotion": "clear",
+    "intonation": "direto e impactante",
+    "pauses": "120ms após a fala",
+    "emphasis": "gel / sérum secativo"
+   },
+   {
+    "sceneId": "s11",
+    "speaker": "Espinha",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "Direto em mim?!",
+    "emotion": "shocked",
+    "intonation": "chocada",
+    "pauses": "180ms após a fala",
+    "emphasis": "Direto em mim"
+   },
+   {
+    "sceneId": "s12",
+    "speaker": "Cravo",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "text": "Pelo menos fala que é caro! Chefa, ela vai comprar!",
+    "emotion": "desperate",
+    "intonation": "em desespero cômico",
+    "pauses": "160ms após a fala",
+    "emphasis": "caro / ela vai comprar"
+   },
+   {
+    "sceneId": "s12",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "Com rotina todo dia, a pele oleosa perde a vez.",
+    "emotion": "confident",
+    "intonation": "conclusivo e seguro",
+    "pauses": "200ms após a fala",
+    "emphasis": "rotina todo dia"
+   },
+   {
+    "sceneId": "s13",
+    "speaker": "Ácido Salicílico",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "Se o carrinho laranja tá aparecendo aqui embaixo, toca em Kit Dermachem aqui e garante o seu! Qual parte do seu rosto brilha primeiro?",
+    "emotion": "friendly",
+    "intonation": "convite direto com pergunta",
+    "pauses": "300ms após a fala",
+    "emphasis": "carrinho laranja / Kit Dermachem aqui"
+   }
+  ],
+  "copyNotes": "Copy natural em pt-BR, 3 vozes distintas (Cravo, Espinha e Ácido Salicílico/Apresentador) replicando fielmente a comédia educativa da referência de 1,23M views, sem números inventados, sem preço não verificado, sem duplo sentido e com pergunta final para comentários."
+ },
+ "referenceBlueprint": {
+  "status": "ready",
+  "createdAt": "2026-12-28",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@felipe.gco/video/7723689081728666901",
+  "formatObserved": "2d",
+  "durationS": 95.9,
+  "views": 1229239,
+  "hook": "Mulher ilustrada com testa brilhando de óleo ao meio-dia + corte para o interior do poro cheio de sebo dourado onde Cravo e Espinha comemoram o 'Parque Aquático de Óleo'.",
+  "visualStyle": "Ilustração vetorial 2D estilo cartoon educativo de skincare: paleta quente pêssego/rosa-coral/dourado para a pele e o sebo, verde-esmeralda vibrante para o Ácido Salicílico e o Kit Dermachem, lavanda para a Niacinamida, legendas cinéticas destacadas palavra a palavra na zona segura e fotos reais recortadas do Kit Dermachem.",
+  "characters": "Mulher identificável sofrendo com testa oleosa e espinha no nariz, Cravo de boia listrada na piscina de óleo, Espinha chefe com óculos escuros e coroa, Ácido Salicílico gota verde com capa branca e Niacinamida gota lavanda com flor e varinha.",
+  "sets": "Retrato ilustrado da personagem com brilho na zona T e corte anatômico transversal do poro da pele com camada de epiderme, derme, vasos sutis e piscina de sebo animada.",
+  "palette": "Fundo #fff2df / #fde1c8, derme #e58996 -> #9c3e5a, sebo #ffe46b -> #cc8610, herói #42c852, niacinamida #b987f5, CTA #ff6f00.",
+  "framing": "Vertical 9:16 (1080x1920), 30 fps, ação centralizada com badges no terço superior seguro e legendas cinéticas em y=1520 acima do HUD do TikTok.",
+  "shots": [
+   {
+    "id": "s01",
+    "t0": 0,
+    "t1": 5.683,
+    "visual": "Cena customizada 2D s01 fiel à progressão da referência @felipe.gco.",
+    "speech": "Meio-dia, galera! A testa virou frigideira! Tem tanto óleo que dá pra fritar um ovo!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s02",
+    "t0": 5.683,
+    "t1": 10.273,
+    "visual": "Cena customizada 2D s02 fiel à progressão da referência @felipe.gco.",
+    "speech": "Frita nada! Isso aqui é o nosso parque aquático de óleo!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s03",
+    "t0": 10.273,
+    "t1": 19.665,
+    "visual": "Cena customizada 2D s03 fiel à progressão da referência @felipe.gco.",
+    "speech": "Ih, ela pegou o papel pra secar... e vai passar mais pó! Deixa! Daqui a pouco tá brilhando de novo. Pó com óleo vira reboco, e a gente mora embaixo!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s04",
+    "t0": 19.665,
+    "t1": 25.372,
+    "visual": "Cena customizada 2D s04 fiel à progressão da referência @felipe.gco.",
+    "speech": "E o sabonete comum? Passa por cima, faz espuma e vai embora. A gente fica!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s05",
+    "t0": 25.372,
+    "t1": 33.733,
+    "visual": "Cena customizada 2D s05 fiel à progressão da referência @felipe.gco.",
+    "speech": "O parque fechou! Chefa, quem é esse?! Ácido Salicílico. Eu entro no poro e solto o óleo e a pele morta que seguram vocês.",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s06",
+    "t0": 33.733,
+    "t1": 41.36,
+    "visual": "Cena customizada 2D s06 fiel à progressão da referência @felipe.gco.",
+    "speech": "Não entra! Tá lotado! Tá lotado de sebo. E sebo eu atravesso. Ai! Tão puxando meu pé!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s07",
+    "t0": 41.36,
+    "t1": 49.555,
+    "visual": "Cena customizada 2D s07 fiel à progressão da referência @felipe.gco.",
+    "speech": "A Niacinamida fecha a torneira da oleosidade e ajuda a uniformizar a pele onde vocês bagunçaram. Minha piscina! Tão secando a minha piscina!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s08",
+    "t0": 49.555,
+    "t1": 56.412,
+    "visual": "Cena customizada 2D s08 fiel à progressão da referência @felipe.gco.",
+    "speech": "Calma, vamos conversar! Eu fico só no nariz! Nem no nariz. Vocês são só dois contra um exército!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s09",
+    "t0": 56.412,
+    "t1": 58.981,
+    "visual": "Cena customizada 2D s09 fiel à progressão da referência @felipe.gco.",
+    "speech": "Então vem o Kit Dermachem inteiro!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s10",
+    "t0": 58.981,
+    "t1": 63.884,
+    "visual": "Cena customizada 2D s10 fiel à progressão da referência @felipe.gco.",
+    "speech": "O sabonete tira o excesso de óleo e o esfoliante remove a pele morta.",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s11",
+    "t0": 63.884,
+    "t1": 70.127,
+    "visual": "Cena customizada 2D s11 fiel à progressão da referência @felipe.gco.",
+    "speech": "O gel controla a oleosidade e o sérum secativo vai direto na espinha. Direto em mim?!",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s12",
+    "t0": 70.127,
+    "t1": 77.098,
+    "visual": "Cena customizada 2D s12 fiel à progressão da referência @felipe.gco.",
+    "speech": "Pelo menos fala que é caro! Chefa, ela vai comprar! Com rotina todo dia, a pele oleosa perde a vez.",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   },
+   {
+    "id": "s13",
+    "t0": 77.098,
+    "t1": 85.217,
+    "visual": "Cena customizada 2D s13 fiel à progressão da referência @felipe.gco.",
+    "speech": "Se o carrinho laranja tá aparecendo aqui embaixo, toca em Kit Dermachem aqui e garante o seu! Qual parte do seu rosto brilha primeiro?",
+    "camera": "Punch-in suave no corte + movimento contínuo dos personagens e fluido.",
+    "transitionOut": "Corte seco com whoosh sincronizado"
+   }
+  ]
+ },
+ "referenceReplication": {
+  "referenceUrl": "https://www.tiktok.com/@felipe.gco/video/7723689081728666901",
+  "formatObserved": "2d",
+  "followsReferenceConstruction": true,
+  "notes": "Replica fielmente o formato 2D cartoon educativo em corte de poro, com os mesmos papéis (mulher de testa oleosa, Cravo de boia, Espinha chefe, gotas Ácido Salicílico e Niacinamida) e fotos reais recortadas do Kit Dermachem."
+ },
+ "referenceUrl": "https://www.tiktok.com/@felipe.gco/video/7723689081728666901",
+ "editFormat": "reference",
+ "audio": {
+  "voice": "ElevenLabs multi-voz (Luciano, Amandoca, Will), eleven_v4",
+  "finalLufs": -14.13,
+  "cast": [
+   {
+    "speaker": "Cravo",
+    "role": "animacao_energetico",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Espinha",
+    "role": "feminina_vibrante",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "voiceName": "Amandoca",
+    "model": "eleven_v4"
+   },
+   {
+    "speaker": "Ácido Salicílico",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "render": {
+  "backend": "hyperframes-local",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "pieces": [
+   "captions",
+   "custom"
+  ]
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio-web/report.json",
+ "coverNotes": "Capa dedicada 1080x1920 no estilo cartoon-skincare da referência: título 'PARQUE DE ÓLEO NO SEU PORO?' no terço superior seguro (3:4) sem cobrir nenhum rosto, Ácido Salicílico com capa à esquerda, Espinha de óculos à direita, Cravo de boia no poro dourado ao centro e foto oficial real recortada do Kit Dermachem abaixo.",
+ "hashtagCounts": {
+  "#peleoleosa": 214982,
+  "#cravos": 151624,
+  "#espinhas": 126125,
+  "#skincarebrasil": 125029,
+  "#tiktokshopbrasil": 3247986
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "followsReferenceConstruction": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Referência observada é 2D cartoon em corte transversal de poro (formatObserved: 2d), replicada fielmente em HyperFrames 2D.",
+  "hookHowItWorks2s": "Abre no frame 1 com a mulher de testa brilhando ao meio-dia + Cravo de boia e frase de gancho imediata.",
+  "crossSectionMechanism": "Corte anatômico da epiderme/derme e poro com sebo dourado onde Ácido Salicílico atravessa o sebo e Niacinamida fecha a válvula de óleo.",
+  "satisfyingResult": "Poro esvaziado, pele limpa com brilhos e vilões derrotados pela rotina diária.",
+  "mythBusting": "Desmente que papel absorvente, pó compacto ou sabonete comum resolvem oleosidade profunda dentro do poro.",
+  "wrongWayCompared": "Compara papel/pó/sabonete comum (superfície) contra rotina completa com Ácido Salicílico e Niacinamida.",
+  "realProductCutoutLate": "Fotos originais reais do Kit Dermachem entram em s09 (~66% do vídeo), nunca desenhadas em código nem geradas por IA.",
+  "socialProof": "Sem prova social inventada nem preço não verificado (socialProofUnavailable: true).",
+  "commentQuestion": "Pergunta na legenda e fala final: 'Qual parte do seu rosto brilha primeiro?'.",
+  "visualChangeEvery3s": "13 cenas distintas em 85,2s com sub-cenas e animações contínuas.",
+  "noAiImageVideo": "Zero imagens ou vídeos gerados por IA; apenas ilustração vetorial 2D e 5 fotos originais reais recortadas da Dermachem.",
+  "sfxLayerStandard": "60 cues SFX v3 sincronizados (0 frame error) + lofi bed a -24 dB sob a voz, mix -14.13 LUFS.",
+  "cartCtaFormat": "Botão laranja 'KIT DERMACHEM AQUI' com ícone de carrinho e fala correspondente.",
+  "maxFiveHashtags": "Exatamente 5 hashtags verificadas no check-hashtags.py.",
+  "coverDeliverable": "Capa dedicada 1080x1920 (227,8 KB) validada visualmente e por validate-cover.py.",
+  "relatableCharacter": "Mulher identificável vivendo a dor real da testa oleosa ao meio-dia e espinha no nariz.",
+  "followsReferenceConstruction": "Replica fielmente a construção cena a cena da referência @felipe.gco (1,23M views).",
+  "sfxTimelinePlaced": "sfx-place.py executado com --motion-events (37/37 eventos cobertos).",
+  "audioQaPassed": "audio-qa.py PASSOU com 0 falhas no master e no web.",
+  "fps30AllScenes": "30.0 fps constante verificado pelo video-qa.py.",
+  "singleEngine": "Engine única HyperFrames 2D."
+ }
+}

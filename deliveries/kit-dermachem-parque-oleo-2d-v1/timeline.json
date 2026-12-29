@@ -1,0 +1,581 @@
+{
+ "slug": "kit-dermachem-parque-oleo-2d-v1",
+ "totalDuration": 85.217,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 5.683,
+   "duration": 5.683,
+   "lines": [
+    "l01"
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 5.683,
+   "end": 10.273,
+   "duration": 4.59,
+   "lines": [
+    "l02"
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 10.273,
+   "end": 19.665,
+   "duration": 9.392,
+   "lines": [
+    "l03",
+    "l04"
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 19.665,
+   "end": 25.372,
+   "duration": 5.707,
+   "lines": [
+    "l05",
+    "l06"
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 25.372,
+   "end": 33.733,
+   "duration": 8.361,
+   "lines": [
+    "l07",
+    "l08",
+    "l09"
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 33.733,
+   "end": 41.36,
+   "duration": 7.627,
+   "lines": [
+    "l10",
+    "l11",
+    "l12"
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 41.36,
+   "end": 49.555,
+   "duration": 8.195,
+   "lines": [
+    "l13",
+    "l14"
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 49.555,
+   "end": 56.412,
+   "duration": 6.857,
+   "lines": [
+    "l15",
+    "l16",
+    "l17"
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 56.412,
+   "end": 58.981,
+   "duration": 2.569,
+   "lines": [
+    "l18"
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 58.981,
+   "end": 63.884,
+   "duration": 4.903,
+   "lines": [
+    "l19"
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 63.884,
+   "end": 70.127,
+   "duration": 6.243,
+   "lines": [
+    "l20",
+    "l21"
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 70.127,
+   "end": 77.098,
+   "duration": 6.971,
+   "lines": [
+    "l22",
+    "l23"
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 77.098,
+   "end": 85.217,
+   "duration": 8.119,
+   "lines": [
+    "l24"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "id": "l01",
+   "scene": "s01",
+   "speaker": "Cravo",
+   "role": "animacao_energetico",
+   "voiceId": "FOhTvAmqIK234DPck9zT",
+   "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+   "emotion": "excited",
+   "intonation": "animado e exagerado",
+   "emphasis": [
+    "frigideira",
+    "fritar um ovo"
+   ],
+   "pauseAfterMs": 180,
+   "text": "Meio-dia, galera! A testa virou frigideira! Tem tanto óleo que dá pra fritar um ovo!",
+   "start": 0.2,
+   "end": 5.593,
+   "duration": 5.393
+  },
+  {
+   "id": "l02",
+   "scene": "s02",
+   "speaker": "Espinha",
+   "role": "feminina_vibrante",
+   "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+   "voiceName": "Amandoca",
+   "emotion": "laughing",
+   "intonation": "debochada e rindo",
+   "emphasis": [
+    "parque aquático de óleo"
+   ],
+   "pauseAfterMs": 200,
+   "text": "Frita nada! Isso aqui é o nosso parque aquático de óleo!",
+   "start": 5.773,
+   "end": 10.173,
+   "duration": 4.4
+  },
+  {
+   "id": "l03",
+   "scene": "s03",
+   "speaker": "Cravo",
+   "role": "animacao_energetico",
+   "voiceId": "FOhTvAmqIK234DPck9zT",
+   "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+   "emotion": "curious",
+   "intonation": "alerta e curioso",
+   "emphasis": [
+    "papel",
+    "mais pó"
+   ],
+   "pauseAfterMs": 140,
+   "text": "Ih, ela pegou o papel pra secar... e vai passar mais pó!",
+   "start": 10.373,
+   "end": 13.915,
+   "duration": 3.542
+  },
+  {
+   "id": "l04",
+   "scene": "s03",
+   "speaker": "Espinha",
+   "role": "feminina_vibrante",
+   "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+   "voiceName": "Amandoca",
+   "emotion": "sarcastic",
+   "intonation": "irônica e confiante",
+   "emphasis": [
+    "brilhando de novo",
+    "reboco"
+   ],
+   "pauseAfterMs": 180,
+   "text": "Deixa! Daqui a pouco tá brilhando de novo. Pó com óleo vira reboco, e a gente mora embaixo!",
+   "start": 14.055,
+   "end": 19.575,
+   "duration": 5.52
+  },
+  {
+   "id": "l05",
+   "scene": "s04",
+   "speaker": "Cravo",
+   "role": "animacao_energetico",
+   "voiceId": "FOhTvAmqIK234DPck9zT",
+   "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+   "emotion": "curious",
+   "intonation": "pergunta rápida",
+   "emphasis": [
+    "sabonete comum"
+   ],
+   "pauseAfterMs": 140,
+   "text": "E o sabonete comum?",
+   "start": 19.755,
+   "end": 20.916,
+   "duration": 1.161
+  },
+  {
+   "id": "l06",
+   "scene": "s04",
+   "speaker": "Espinha",
+   "role": "feminina_vibrante",
+   "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+   "voiceName": "Amandoca",
+   "emotion": "amused",
+   "intonation": "desdenhosa e divertida",
+   "emphasis": [
+    "vai embora",
+    "A gente fica"
+   ],
+   "pauseAfterMs": 220,
+   "text": "Passa por cima, faz espuma e vai embora. A gente fica!",
+   "start": 21.056,
+   "end": 25.262,
+   "duration": 4.206
+  },
+  {
+   "id": "l07",
+   "scene": "s05",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "confident",
+   "intonation": "entrada heroica firme",
+   "emphasis": [
+    "O parque fechou"
+   ],
+   "pauseAfterMs": 140,
+   "text": "O parque fechou!",
+   "start": 25.482,
+   "end": 26.506,
+   "duration": 1.024
+  },
+  {
+   "id": "l08",
+   "scene": "s05",
+   "speaker": "Cravo",
+   "role": "animacao_energetico",
+   "voiceId": "FOhTvAmqIK234DPck9zT",
+   "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+   "emotion": "surprised",
+   "intonation": "assustado e rápido",
+   "emphasis": [
+    "quem é esse"
+   ],
+   "pauseAfterMs": 140,
+   "text": "Chefa, quem é esse?!",
+   "start": 26.646,
+   "end": 28.242,
+   "duration": 1.596
+  },
+  {
+   "id": "l09",
+   "scene": "s05",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "determined",
+   "intonation": "explicativo firme e claro",
+   "emphasis": [
+    "Ácido Salicílico",
+    "entro no poro"
+   ],
+   "pauseAfterMs": 180,
+   "text": "Ácido Salicílico. Eu entro no poro e solto o óleo e a pele morta que seguram vocês.",
+   "start": 28.382,
+   "end": 33.643,
+   "duration": 5.261
+  },
+  {
+   "id": "l10",
+   "scene": "s06",
+   "speaker": "Espinha",
+   "role": "feminina_vibrante",
+   "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+   "voiceName": "Amandoca",
+   "emotion": "panicked",
+   "intonation": "em pânico",
+   "emphasis": [
+    "Não entra",
+    "lotado"
+   ],
+   "pauseAfterMs": 130,
+   "text": "Não entra! Tá lotado!",
+   "start": 33.823,
+   "end": 35.598,
+   "duration": 1.775
+  },
+  {
+   "id": "l11",
+   "scene": "s06",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "calm",
+   "intonation": "calmo e implacável",
+   "emphasis": [
+    "sebo eu atravesso"
+   ],
+   "pauseAfterMs": 140,
+   "text": "Tá lotado de sebo. E sebo eu atravesso.",
+   "start": 35.728,
+   "end": 39.247,
+   "duration": 3.519
+  },
+  {
+   "id": "l12",
+   "scene": "s06",
+   "speaker": "Cravo",
+   "role": "animacao_energetico",
+   "voiceId": "FOhTvAmqIK234DPck9zT",
+   "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+   "emotion": "scared",
+   "intonation": "gritando cômico",
+   "emphasis": [
+    "puxando meu pé"
+   ],
+   "pauseAfterMs": 180,
+   "text": "Ai! Tão puxando meu pé!",
+   "start": 39.387,
+   "end": 41.27,
+   "duration": 1.883
+  },
+  {
+   "id": "l13",
+   "scene": "s07",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "warm",
+   "intonation": "didático e fluido",
+   "emphasis": [
+    "Niacinamida",
+    "oleosidade",
+    "uniformizar"
+   ],
+   "pauseAfterMs": 140,
+   "text": "A Niacinamida fecha a torneira da oleosidade e ajuda a uniformizar a pele onde vocês bagunçaram.",
+   "start": 41.45,
+   "end": 46.708,
+   "duration": 5.258
+  },
+  {
+   "id": "l14",
+   "scene": "s07",
+   "speaker": "Cravo",
+   "role": "animacao_energetico",
+   "voiceId": "FOhTvAmqIK234DPck9zT",
+   "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+   "emotion": "desperate",
+   "intonation": "desesperado cômico",
+   "emphasis": [
+    "Minha piscina"
+   ],
+   "pauseAfterMs": 200,
+   "text": "Minha piscina! Tão secando a minha piscina!",
+   "start": 46.848,
+   "end": 49.455,
+   "duration": 2.607
+  },
+  {
+   "id": "l15",
+   "scene": "s08",
+   "speaker": "Espinha",
+   "role": "feminina_vibrante",
+   "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+   "voiceName": "Amandoca",
+   "emotion": "pleading",
+   "intonation": "negociando desesperada",
+   "emphasis": [
+    "só no nariz"
+   ],
+   "pauseAfterMs": 130,
+   "text": "Calma, vamos conversar! Eu fico só no nariz!",
+   "start": 49.655,
+   "end": 52.845,
+   "duration": 3.19
+  },
+  {
+   "id": "l16",
+   "scene": "s08",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "firm",
+   "intonation": "seco e definitivo",
+   "emphasis": [
+    "Nem no nariz"
+   ],
+   "pauseAfterMs": 140,
+   "text": "Nem no nariz.",
+   "start": 52.975,
+   "end": 53.987,
+   "duration": 1.012
+  },
+  {
+   "id": "l17",
+   "scene": "s08",
+   "speaker": "Espinha",
+   "role": "feminina_vibrante",
+   "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+   "voiceName": "Amandoca",
+   "emotion": "defiant",
+   "intonation": "desafiadora",
+   "emphasis": [
+    "exército"
+   ],
+   "pauseAfterMs": 180,
+   "text": "Vocês são só dois contra um exército!",
+   "start": 54.127,
+   "end": 56.322,
+   "duration": 2.195
+  },
+  {
+   "id": "l18",
+   "scene": "s09",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "excited",
+   "intonation": "revelação triunfante",
+   "emphasis": [
+    "Kit Dermachem inteiro"
+   ],
+   "pauseAfterMs": 200,
+   "text": "Então vem o Kit Dermachem inteiro!",
+   "start": 56.502,
+   "end": 58.881,
+   "duration": 2.379
+  },
+  {
+   "id": "l19",
+   "scene": "s10",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "clear",
+   "intonation": "ritmado e objetivo",
+   "emphasis": [
+    "sabonete",
+    "esfoliante"
+   ],
+   "pauseAfterMs": 180,
+   "text": "O sabonete tira o excesso de óleo e o esfoliante remove a pele morta.",
+   "start": 59.081,
+   "end": 63.794,
+   "duration": 4.713
+  },
+  {
+   "id": "l20",
+   "scene": "s11",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "clear",
+   "intonation": "direto e impactante",
+   "emphasis": [
+    "gel",
+    "sérum secativo"
+   ],
+   "pauseAfterMs": 120,
+   "text": "O gel controla a oleosidade e o sérum secativo vai direto na espinha.",
+   "start": 63.974,
+   "end": 68.77,
+   "duration": 4.796
+  },
+  {
+   "id": "l21",
+   "scene": "s11",
+   "speaker": "Espinha",
+   "role": "feminina_vibrante",
+   "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+   "voiceName": "Amandoca",
+   "emotion": "shocked",
+   "intonation": "chocada",
+   "emphasis": [
+    "Direto em mim"
+   ],
+   "pauseAfterMs": 180,
+   "text": "Direto em mim?!",
+   "start": 68.89,
+   "end": 70.037,
+   "duration": 1.147
+  },
+  {
+   "id": "l22",
+   "scene": "s12",
+   "speaker": "Cravo",
+   "role": "animacao_energetico",
+   "voiceId": "FOhTvAmqIK234DPck9zT",
+   "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+   "emotion": "desperate",
+   "intonation": "em desespero cômico",
+   "emphasis": [
+    "caro",
+    "ela vai comprar"
+   ],
+   "pauseAfterMs": 160,
+   "text": "Pelo menos fala que é caro! Chefa, ela vai comprar!",
+   "start": 70.217,
+   "end": 73.693,
+   "duration": 3.476
+  },
+  {
+   "id": "l23",
+   "scene": "s12",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "confident",
+   "intonation": "conclusivo e seguro",
+   "emphasis": [
+    "rotina todo dia"
+   ],
+   "pauseAfterMs": 200,
+   "text": "Com rotina todo dia, a pele oleosa perde a vez.",
+   "start": 73.853,
+   "end": 76.998,
+   "duration": 3.145
+  },
+  {
+   "id": "l24",
+   "scene": "s13",
+   "speaker": "Ácido Salicílico",
+   "role": "narrator",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "voiceName": "Will",
+   "emotion": "friendly",
+   "intonation": "convite direto com pergunta",
+   "emphasis": [
+    "carrinho laranja",
+    "Kit Dermachem aqui"
+   ],
+   "pauseAfterMs": 300,
+   "text": "Se o carrinho laranja tá aparecendo aqui embaixo, toca em Kit Dermachem aqui e garante o seu! Qual parte do seu rosto brilha primeiro?",
+   "start": 77.198,
+   "end": 84.567,
+   "duration": 7.369
+  }
+ ]
+}
