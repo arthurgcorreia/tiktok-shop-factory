@@ -84,3 +84,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **ventilador-mondial-subzero-aura-v1** (2026-12-29, drop-aura Sub-Zero / Mortal Kombat): **Gancho:** "Calor que não te deixa em paz?" | **Legenda:** "Calor que não te deixa em paz? Veja o ventilador Mondial Super Power 30 cm. #tiktokshopbrasil #ventilador #mondial #calor #verao"
 
 - **tomi-mito-porta-cartoes-surpresa-preco-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Toda vez que chego no caixa, a fila inteira espera eu achar um cartão!" | **Legenda:** "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos"
+
+- **romantic-crown-mochila-termica-surpresa-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Eu cheguei na praia parecendo uma mudança, de tantas sacolas!" | **Legenda:** "Fui pra praia carregando uma mudança inteira… 😳 Você acerta o preço dessa mochila? #tiktokshopbrasil #mochila #praia #verao #achadinhos"

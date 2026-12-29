@@ -1,0 +1,596 @@
+{
+  "slug": "romantic-crown-mochila-termica-surpresa-v1",
+  "createdAt": "2026-12-29",
+  "format": "2d-hyperframes",
+  "productName": "Romantic Crown Mochila Térmica 23L Impermeável",
+  "caption": "Fui pra praia carregando uma mudança inteira… 😳 Você acerta o preço dessa mochila? #tiktokshopbrasil #mochila #praia #verao #achadinhos",
+  "cartCta": "MOCHILA TÉRMICA AQUI",
+  "spokenCta": "Toca em mochila térmica aqui embaixo.",
+  "commentQuestion": "Quantos reais você chutou?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3762,
+  "files": {
+    "video": "video-web.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Raquel e Talis",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo; atempo 1.06; loudnorm True",
+    "cast": [
+      {
+        "speaker": "clara",
+        "name": "Raquel - For Conversational",
+        "voiceName": "Raquel - For Conversational",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "role": "Amiga que sempre carrega várias sacolas e um cooler para a praia",
+        "why": "Protagonista feminina em situação cotidiana",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "rafa",
+        "name": "Talis - Natural, Descontraído, Real",
+        "voiceName": "Talis - Natural, Descontraído, Real",
+        "voiceId": "E9a8LlXPNWtyvvSoZzrb",
+        "role": "Amigo que provoca sobre o preço e revela a mochila",
+        "why": "Segundo personagem em conversa informal",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "satisfyingResult": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "followsReferenceConstruction": "Formato surprise-reveal solicitado: problema de levar muitas sacolas à praia e demonstração real da capacidade, impermeabilidade, bolsos e abridor, como na referência.",
+    "hookHowItWorks2s": "Primeiro frame já mostra Vince McMahon surpreso; Clara fala sobre chegar à praia carregando sacolas demais. A personagem aparece desde o primeiro segundo.",
+    "realProductCutoutLate": "Somente vídeos e fotos reais; revelação no drop em 10.13 s (37.6%).",
+    "socialProof": "Sem selo de vendas ou avaliação inventado.",
+    "commentQuestion": "Quantos reais você chutou?",
+    "visualChangeEvery3s": "Mudança visual a cada menos de 2,1 s, com 20 planos e nenhuma tela parada.",
+    "noAiImageVideo": "Nenhuma imagem de produto gerada por IA ou modelada.",
+    "sfxLayerStandard": "Efeitos da sound-library sincronizados aos eventos visuais.",
+    "cartCtaFormat": "MOCHILA TÉRMICA AQUI.",
+    "maxFiveHashtags": "Cinco hashtags verificadas no TikTok.",
+    "coverDeliverable": "Capa dedicada VOCÊ ACERTA O PREÇO?",
+    "relatableCharacter": "Clara fala sobre chegar à praia carregando muitas sacolas.",
+    "satisfyingResult": "Demonstrações reais da mochila térmica cheia, dos bolsos e do abridor."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Eu cheguei na praia parecendo uma mudança, de tantas sacolas! E quanto você pagaria pra levar tudo isso nas costas? Se couber bebida e lanche pra todo mundo... uns trezentos reais! Vinte e três litros, numa mochila só! Não acredito! Cabe tudo isso aí? É a mochila térmica da Romantic Crown, e ela é impermeável. Ainda tem bolsos separados pro lanche e abridor de garrafas! Confere o preço e comenta aqui: quantos reais você chutou? Toca em mochila térmica aqui embaixo.",
+  "research": {
+    "whyProduct": "Mochila térmica de grande capacidade para praia e passeios, com apelo de custo-benefício; referência com mais de 1,3 milhão de visualizações.",
+    "priceRange": "SoldTrack BR registrou R$ 69,99 em 26/12/2026; preço atual no TikTok Shop não confirmado em 29/12/2026. O vídeo não informa um preço atual e pede que o público confira o valor.",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+  "referenceReplication": {
+    "hook": "A referência abre apresentando a capacidade de 23 litros da mochila térmica. A adaptação abre com Vince McMahon surpreso e Clara contando que chegou à praia carregando sacolas demais.",
+    "visualStyle": "Referência em vídeo real dentro de casa; adaptação surpresa com reações famosas, alto contraste, sombras azul-esverdeadas, vinheta e tipografia condensada em maiúsculas com brilho.",
+    "characters": "Dois amigos em diálogo: Clara carrega várias sacolas para a praia e Rafa revela a mochila. Reações de Vince McMahon, John Travolta, Walter White, Felca e Homer Simpson.",
+    "sets": "Fundos com luz radial e anéis suaves em movimento; produto real gravado dentro de casa, em garagem e em fotos da galeria do anúncio.",
+    "palette": "Azul, amarelo, laranja e vermelho na construção da tensão; verde-água, amarelo, ciano e verde depois da revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Painéis com bordas iluminadas e fotos recortadas na região central; títulos na parte superior, sem cobrir rostos ou o produto.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+    "cuts": "A referência alterna demonstrações reais do produto. Esta edição tem 20 planos; produto revelado em 10.13 s.",
+    "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Títulos cinéticos independentes dos cortes, em maiúsculas, acompanham o diálogo e mudam de cor conforme a tensão.",
+    "narrative": "A referência demonstra a capacidade, a impermeabilidade, os bolsos e o abridor da mochila, e comenta uma estimativa de preço. Esta adaptação começa com o problema de levar várias sacolas à praia, cria expectativa sobre o preço, revela a mochila real e pede que o público confira o preço atual e comente seu palpite.",
+    "voices": "Duas vozes distintas: Clara (Raquel) e Rafa (Talis), em diálogo com entonações específicas.",
+    "sound": "AUTOMOTIVO GAME FUNK - PxycxZ; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados."
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "cast": [
+      {
+        "speaker": "clara",
+        "name": "Raquel - For Conversational",
+        "voiceName": "Raquel - For Conversational",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "role": "Amiga que sempre carrega várias sacolas e um cooler para a praia",
+        "why": "Protagonista feminina em situação cotidiana",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "rafa",
+        "name": "Talis - Natural, Descontraído, Real",
+        "voiceName": "Talis - Natural, Descontraído, Real",
+        "voiceId": "E9a8LlXPNWtyvvSoZzrb",
+        "role": "Amigo que provoca sobre o preço e revela a mochila",
+        "why": "Segundo personagem em conversa informal",
+        "model": "eleven_v4"
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "speaker": "clara",
+        "text": "Eu cheguei na praia parecendo uma mudança, de tantas sacolas!",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "emotion": "irritação engraçada",
+        "intonation": "Fala rápida e expressiva, com ênfase cômica no final",
+        "emphasis": [
+          "uma mudança"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 0.05,
+        "end": 3.536
+      },
+      {
+        "sceneId": "s02",
+        "speaker": "rafa",
+        "text": "E quanto você pagaria pra levar tudo isso nas costas?",
+        "voiceId": "E9a8LlXPNWtyvvSoZzrb",
+        "voiceName": "Talis - Natural, Descontraído, Real",
+        "emotion": "curiosidade",
+        "intonation": "Pergunta descontraída, entonação subindo no final",
+        "emphasis": [
+          "quanto"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 3.656,
+        "end": 6.486
+      },
+      {
+        "sceneId": "s03",
+        "speaker": "clara",
+        "text": "Se couber bebida e lanche pra todo mundo... uns trezentos reais!",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "emotion": "convicção",
+        "intonation": "Começa avaliando e crava o valor com certeza",
+        "emphasis": [
+          "trezentos reais"
+        ],
+        "pauses": "Pausa de 200 ms ao final",
+        "start": 6.606,
+        "end": 9.932
+      },
+      {
+        "sceneId": "s04",
+        "speaker": "rafa",
+        "text": "Vinte e três litros, numa mochila só!",
+        "voiceId": "E9a8LlXPNWtyvvSoZzrb",
+        "voiceName": "Talis - Natural, Descontraído, Real",
+        "emotion": "empolgação",
+        "intonation": "Anúncio explosivo e claro exatamente no drop",
+        "emphasis": [
+          "Vinte e três litros"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 10.173,
+        "end": 12.451
+      },
+      {
+        "sceneId": "s05",
+        "speaker": "clara",
+        "text": "Não acredito! Cabe tudo isso aí?",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "emotion": "incredulidade",
+        "intonation": "Surpresa imediata, subindo o tom na pergunta",
+        "emphasis": [
+          "Não acredito"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 12.571,
+        "end": 14.587
+      },
+      {
+        "sceneId": "s06",
+        "speaker": "rafa",
+        "text": "É a mochila térmica da Romantic Crown, e ela é impermeável.",
+        "voiceId": "E9a8LlXPNWtyvvSoZzrb",
+        "voiceName": "Talis - Natural, Descontraído, Real",
+        "emotion": "apresentação",
+        "intonation": "Tom claro e natural, destacando o nome da marca",
+        "emphasis": [
+          "impermeável"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 14.717,
+        "end": 17.873
+      },
+      {
+        "sceneId": "s07",
+        "speaker": "clara",
+        "text": "Ainda tem bolsos separados pro lanche e abridor de garrafas!",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "emotion": "descoberta",
+        "intonation": "Tom animado, descobrindo os detalhes",
+        "emphasis": [
+          "bolsos separados"
+        ],
+        "pauses": "Pausa de 140 ms ao final",
+        "start": 18.003,
+        "end": 21.167
+      },
+      {
+        "sceneId": "s08",
+        "speaker": "rafa",
+        "text": "Confere o preço e comenta aqui: quantos reais você chutou?",
+        "voiceId": "E9a8LlXPNWtyvvSoZzrb",
+        "voiceName": "Talis - Natural, Descontraído, Real",
+        "emotion": "pergunta",
+        "intonation": "Convite direto e descontraído ao espectador",
+        "emphasis": [
+          "comenta aqui"
+        ],
+        "pauses": "Pausa de 120 ms ao final",
+        "start": 21.297,
+        "end": 23.91
+      },
+      {
+        "sceneId": "s09",
+        "speaker": "clara",
+        "text": "Toca em mochila térmica aqui embaixo.",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "emotion": "chamada",
+        "intonation": "Final claro, natural e sorridente",
+        "emphasis": [
+          "aqui embaixo"
+        ],
+        "pauses": "Pausa de 0 ms ao final",
+        "start": 24.04,
+        "end": 25.654
+      }
+    ],
+    "copyNotes": "O gancho entra no primeiro frame com uma reação famosa e a situação reconhecível de chegar à praia carregando sacolas demais; a personagem fala desde o primeiro segundo. A pergunta sobre quanto pagar e a estimativa de trezentos reais criam expectativa antes do drop. Cortes curtos alternam vídeos reais de criadores diferentes e fotos reais da própria cesta amarela, sem depender de uma única fonte. O fechamento convida o espectador a conferir o preço e contar nos comentários quanto chutou. Nenhum preço específico foi anunciado porque o preço atual da cesta não pôde ser confirmado hoje."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+    "referenceViews": 1345125,
+    "formatObserved": "live",
+    "editFormat": "surprise-reveal",
+    "durationS": 26.933333333333334,
+    "hook": "A referência abre apresentando a capacidade de 23 litros da mochila térmica. A adaptação abre com Vince McMahon surpreso e Clara contando que chegou à praia carregando sacolas demais.",
+    "visualStyle": "Referência em vídeo real dentro de casa; adaptação surpresa com reações famosas, alto contraste, sombras azul-esverdeadas, vinheta e tipografia condensada em maiúsculas com brilho.",
+    "characters": "Dois amigos em diálogo: Clara carrega várias sacolas para a praia e Rafa revela a mochila. Reações de Vince McMahon, John Travolta, Walter White, Felca e Homer Simpson.",
+    "sets": "Fundos com luz radial e anéis suaves em movimento; produto real gravado dentro de casa, em garagem e em fotos da galeria do anúncio.",
+    "palette": "Azul, amarelo, laranja e vermelho na construção da tensão; verde-água, amarelo, ciano e verde depois da revelação.",
+    "framing": "Vertical 1080x1920, 30 fps. Painéis com bordas iluminadas e fotos recortadas na região central; títulos na parte superior, sem cobrir rostos ou o produto.",
+    "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+    "cuts": "A referência alterna demonstrações reais do produto. Esta edição tem 20 planos; produto revelado em 10.13 s.",
+    "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Títulos cinéticos independentes dos cortes, em maiúsculas, acompanham o diálogo e mudam de cor conforme a tensão.",
+    "narrative": "A referência demonstra a capacidade, a impermeabilidade, os bolsos e o abridor da mochila, e comenta uma estimativa de preço. Esta adaptação começa com o problema de levar várias sacolas à praia, cria expectativa sobre o preço, revela a mochila real e pede que o público confira o preço atual e comente seu palpite.",
+    "voices": "Duas vozes distintas: Clara (Raquel) e Rafa (Talis), em diálogo com entonações específicas.",
+    "sound": "AUTOMOTIVO GAME FUNK - PxycxZ; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados.",
+    "productMedia": "Sete vídeos reais de três criadores do TikTok, todos vinculados ao mesmo produto, e três fotos da galeria original do anúncio, alternados após a revelação.",
+    "productSources": [
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+        "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/08abe7b6fb8347a08fd7871a57e4b0bc.jpg?v=1798396273",
+        "tiktokImageId": "08abe7b6fb8347a08fd7871a57e4b0bc",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "video",
+        "creator": "luisasoaress11",
+        "url": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "video",
+        "creator": "ted.recomenda",
+        "url": "https://www.tiktok.com/@ted.recomenda/video/7720481023062019348",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "video",
+        "creator": "lidiagomes.shop",
+        "url": "https://www.tiktok.com/@lidiagomes.shop/video/7722936892341128469",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+        "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/17f6ca94bd484bbbbfaa7ac44ad7be16.jpg?v=1798396273",
+        "tiktokImageId": "17f6ca94bd484bbbbfaa7ac44ad7be16",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "video",
+        "creator": "lidiagomes.shop",
+        "url": "https://www.tiktok.com/@lidiagomes.shop/video/7722940048840068372",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "video",
+        "creator": "luisasoaress11",
+        "url": "https://www.tiktok.com/@luisasoaress11/video/7723987151746043137",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "video",
+        "creator": "ted.recomenda",
+        "url": "https://www.tiktok.com/@ted.recomenda/video/7723804546425703701",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "video",
+        "creator": "luisasoaress11",
+        "url": "https://www.tiktok.com/@luisasoaress11/video/7723636369360293140",
+        "productId": "1737746856811268007"
+      },
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+        "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+        "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/0e99610a9cb744aea4dcf859779a9f0f.jpg?v=1798396273",
+        "tiktokImageId": "0e99610a9cb744aea4dcf859779a9f0f",
+        "productId": "1737746856811268007"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "r01",
+        "t0": 0,
+        "t1": 5.42,
+        "visual": "A criadora apresenta a mochila térmica e explica que cabem 23 litros e que ela é impermeável.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r02",
+        "t0": 5.42,
+        "t1": 19.86,
+        "visual": "Várias bebidas e outros itens são colocados dentro da mochila aberta.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r03",
+        "t0": 19.86,
+        "t1": 29.84,
+        "visual": "A criadora continua enchendo a mochila e fala do isolamento térmico.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r04",
+        "t0": 29.84,
+        "t1": 41.34,
+        "visual": "Demonstração do revestimento interno e dos bolsos adicionais.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r05",
+        "t0": 41.34,
+        "t1": 49.84,
+        "visual": "A criadora mostra o abridor de garrafas e os detalhes externos.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r06",
+        "t0": 49.84,
+        "t1": 62.0,
+        "visual": "A mochila é usada nas costas e são mostrados outros compartimentos.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r07",
+        "t0": 62.0,
+        "t1": 75.0,
+        "visual": "Os participantes comentam uma estimativa de preço e indicam o produto.",
+        "speech": "",
+        "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+        "transitionOut": "fim"
+      }
+    ]
+  },
+  "referenceUrl": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+  "editFormat": "surprise-reveal",
+  "audio": {
+    "voice": "ElevenLabs Raquel e Talis, eleven_v4",
+    "finalLufs": -14,
+    "cast": [
+      {
+        "speaker": "clara",
+        "name": "Raquel - For Conversational",
+        "voiceName": "Raquel - For Conversational",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "role": "Amiga que sempre carrega várias sacolas e um cooler para a praia",
+        "why": "Protagonista feminina em situação cotidiana",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "rafa",
+        "name": "Talis - Natural, Descontraído, Real",
+        "voiceName": "Talis - Natural, Descontraído, Real",
+        "voiceId": "E9a8LlXPNWtyvvSoZzrb",
+        "role": "Amigo que provoca sobre o preço e revela a mochila",
+        "why": "Segundo personagem em conversa informal",
+        "model": "eleven_v4"
+      }
+    ],
+    "audioUrl": "https://www.tiktok.com/music/audio-7388176812696930320",
+    "audioLabel": "AUTOMOTIVO GAME FUNK - PxycxZ"
+  },
+  "render": {
+    "engine": "OpenCV + FFmpeg",
+    "backend": "local",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 26.933333333333334,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920",
+    "pieces": [
+      "custom"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada com fundo azul-esverdeado, título \"VOCÊ ACERTA O PREÇO?\" no topo e recorte da foto real da mochila térmica aberta ao centro. Sem rostos.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3250995,
+    "#mochila": 671262,
+    "#praia": 5293488,
+    "#verao": 1917321,
+    "#achadinhos": 7387997
+  },
+  "audioUrl": "https://www.tiktok.com/music/audio-7388176812696930320",
+  "audioLabel": "AUTOMOTIVO GAME FUNK - PxycxZ",
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+  "referenceViews": 1345230,
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+      "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/08abe7b6fb8347a08fd7871a57e4b0bc.jpg?v=1798396273",
+      "tiktokImageId": "08abe7b6fb8347a08fd7871a57e4b0bc",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "luisasoaress11",
+      "url": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "ted.recomenda",
+      "url": "https://www.tiktok.com/@ted.recomenda/video/7720481023062019348",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "lidiagomes.shop",
+      "url": "https://www.tiktok.com/@lidiagomes.shop/video/7722936892341128469",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+      "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/17f6ca94bd484bbbbfaa7ac44ad7be16.jpg?v=1798396273",
+      "tiktokImageId": "17f6ca94bd484bbbbfaa7ac44ad7be16",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "lidiagomes.shop",
+      "url": "https://www.tiktok.com/@lidiagomes.shop/video/7722940048840068372",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "luisasoaress11",
+      "url": "https://www.tiktok.com/@luisasoaress11/video/7723987151746043137",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "ted.recomenda",
+      "url": "https://www.tiktok.com/@ted.recomenda/video/7723804546425703701",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "luisasoaress11",
+      "url": "https://www.tiktok.com/@luisasoaress11/video/7723636369360293140",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+      "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/0e99610a9cb744aea4dcf859779a9f0f.jpg?v=1798396273",
+      "tiktokImageId": "0e99610a9cb744aea4dcf859779a9f0f",
+      "productId": "1737746856811268007"
+    }
+  ],
+  "reactionSources": [
+    {
+      "clip": "vince",
+      "title": "4K/Meme Origin | WF - Vince McMahon Surprised Reaction",
+      "url": "https://www.youtube.com/watch?v=L0Kh02VAogM"
+    },
+    {
+      "clip": "travolta",
+      "title": "Original Confused Travolta",
+      "url": "https://www.youtube.com/watch?v=RqJVa0fl01w"
+    },
+    {
+      "clip": "walter",
+      "title": "walter white holy mother of god",
+      "url": "https://www.youtube.com/watch?v=sZuEN18S38A"
+    },
+    {
+      "clip": "rapaz",
+      "title": "MEME RAPAZ TÁ CERTO ISSO (FELCA)",
+      "url": "https://www.youtube.com/watch?v=efF1zJEpozM"
+    },
+    {
+      "clip": "homer",
+      "title": "The Simpsons Homer scream",
+      "url": "https://www.youtube.com/watch?v=5vEwO-orfG8"
+    }
+  ],
+  "dropSeconds": 10.133333333333333,
+  "priceSource": "SoldTrack BR, registro de 26/12/2026; valor atual não confirmado e não anunciado no vídeo.",
+  "price": null,
+  "published": false,
+  "musicSource": {
+    "track": "AUTOMOTIVO GAME FUNK",
+    "artist": "PxycxZ",
+    "sourceVideoUrl": "https://www.tiktok.com/@pxycxz_/video/7390393703015255302",
+    "sourceViews": 10300000
+  },
+  "productPhotoNote": "Fotos da galeria original da cesta amarela do TikTok Shop, com os mesmos identificadores das imagens hospedadas pela Briselo Shop.",
+  "retentionFixes": [
+    "Primeiro frame já mostra Vince McMahon surpreso; Clara fala sobre chegar à praia carregando sacolas demais. A personagem aparece desde o primeiro segundo.",
+    "A pergunta sobre quanto o espectador pagaria e a estimativa de trezentos reais aumentam a expectativa antes da revelação.",
+    "Mudança visual a cada menos de 2,1 s, com 20 planos e nenhuma tela parada.",
+    "Produto real revelado aos 10.13 s; depois, vídeos de três criadores e fotos do anúncio alternam a mochila aberta, fechada e cheia.",
+    "Pergunta final convida o público a conferir o preço atual e comentar seu palpite. Nenhum preço atual é afirmado porque não foi possível confirmar o valor do dia no TikTok Shop.",
+    "Final curto após a última fala, encerrando com a foto real do produto."
+  ],
+  "visualReview": "Revisão visual dos 20 planos no video-web.mp4: sheet_01.jpg, cuts_sheet.jpg, início, meio e fim de cada plano, flash branco do drop e capa dedicada. Corrigidos enquadramentos das reações, tamanho do produto na tela e reconstrução da alça no recorte da foto real. Textos legíveis, sem cobrir rostos. Produto mostrado somente com sete vídeos reais de três criadores do TikTok e três fotos reais do mesmo anúncio.",
+  "productId": "1737746856811268007"
+}

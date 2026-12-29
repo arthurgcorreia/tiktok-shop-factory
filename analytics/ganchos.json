@@ -643,6 +643,14 @@
       "hook": "Toda vez que chego no caixa, a fila inteira espera eu achar um cartão!",
       "caption": "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos",
       "source": "deliveries/tomi-mito-porta-cartoes-surpresa-preco-v1/deliverable.json"
+    },
+    {
+      "slug": "romantic-crown-mochila-termica-surpresa-v1",
+      "date": "2026-12-29",
+      "format": "surprise-reveal",
+      "hook": "Eu cheguei na praia parecendo uma mudança, de tantas sacolas!",
+      "caption": "Fui pra praia carregando uma mudança inteira… 😳 Você acerta o preço dessa mochila? #tiktokshopbrasil #mochila #praia #verao #achadinhos",
+      "source": "deliveries/romantic-crown-mochila-termica-surpresa-v1/deliverable.json"
     }
   ]
 }

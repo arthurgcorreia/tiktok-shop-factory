@@ -1,0 +1,273 @@
+{
+  "fps": 30,
+  "duration": 26.933333333333334,
+  "cuts": [
+    2.033333333333333,
+    3.6666666666666665,
+    5.066666666666666,
+    6.6,
+    8.266666666666667,
+    10.133333333333333,
+    11.3,
+    12.566666666666666,
+    13.633333333333333,
+    14.733333333333333,
+    15.666666666666666,
+    16.666666666666668,
+    18.0,
+    19.0,
+    19.966666666666665,
+    21.3,
+    22.633333333333333,
+    24.033333333333335,
+    25.433333333333334
+  ],
+  "visualEvents": [
+    {
+      "t": 0.0,
+      "type": "hook"
+    },
+    {
+      "t": 2.033333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 3.6666666666666665,
+      "type": "transition"
+    },
+    {
+      "t": 5.066666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 6.6,
+      "type": "transition"
+    },
+    {
+      "t": 8.266666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 8.6,
+      "type": "appear"
+    },
+    {
+      "t": 10.133333333333333,
+      "type": "reveal"
+    },
+    {
+      "t": 11.3,
+      "type": "transition"
+    },
+    {
+      "t": 12.566666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 13.633333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 14.733333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 15.666666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 16.666666666666668,
+      "type": "transition"
+    },
+    {
+      "t": 18.0,
+      "type": "transition"
+    },
+    {
+      "t": 19.0,
+      "type": "transition"
+    },
+    {
+      "t": 19.966666666666665,
+      "type": "transition"
+    },
+    {
+      "t": 21.3,
+      "type": "transition"
+    },
+    {
+      "t": 22.633333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 24.033333333333335,
+      "type": "cta"
+    },
+    {
+      "t": 25.433333333333334,
+      "type": "transition"
+    }
+  ],
+  "shots": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 2.033333333333333,
+      "source": "vince",
+      "sourceStart": 9.15,
+      "text": "PARECIA UMA MUDANÇA!"
+    },
+    {
+      "index": 1,
+      "start": 2.033333333333333,
+      "end": 3.6666666666666665,
+      "source": "travolta",
+      "sourceStart": 1.8,
+      "text": "TANTAS SACOLAS..."
+    },
+    {
+      "index": 2,
+      "start": 3.6666666666666665,
+      "end": 5.066666666666666,
+      "source": "walter",
+      "sourceStart": 1.6,
+      "text": "QUANTO VOCÊ PAGARIA?"
+    },
+    {
+      "index": 3,
+      "start": 5.066666666666666,
+      "end": 6.6,
+      "source": "rapaz",
+      "sourceStart": 0.35,
+      "text": "QUANTO VOCÊ PAGARIA?"
+    },
+    {
+      "index": 4,
+      "start": 6.6,
+      "end": 8.266666666666667,
+      "source": "homer",
+      "sourceStart": 1.0,
+      "text": "BEBIDA E LANCHE PRA TODO MUNDO?"
+    },
+    {
+      "index": 5,
+      "start": 8.266666666666667,
+      "end": 10.133333333333333,
+      "source": "vince",
+      "sourceStart": 4.7,
+      "text": "BEBIDA E LANCHE PRA TODO MUNDO?"
+    },
+    {
+      "index": 6,
+      "start": 10.133333333333333,
+      "end": 11.3,
+      "source": "ph_side",
+      "sourceStart": 0.0,
+      "text": "23 LITROS!"
+    },
+    {
+      "index": 7,
+      "start": 11.3,
+      "end": 12.566666666666666,
+      "source": "baghq",
+      "sourceStart": 21.8,
+      "text": "NUMA MOCHILA SÓ!"
+    },
+    {
+      "index": 8,
+      "start": 12.566666666666666,
+      "end": 13.633333333333333,
+      "source": "homer",
+      "sourceStart": 1.75,
+      "text": "NÃO ACREDITO!"
+    },
+    {
+      "index": 9,
+      "start": 13.633333333333333,
+      "end": 14.733333333333333,
+      "source": "bag8hq",
+      "sourceStart": 10.0,
+      "text": "CABE TUDO ISSO AÍ?"
+    },
+    {
+      "index": 10,
+      "start": 14.733333333333333,
+      "end": 15.666666666666666,
+      "source": "lidia1hq",
+      "sourceStart": 28.0,
+      "text": "MOCHILA TÉRMICA ROMANTIC CROWN"
+    },
+    {
+      "index": 11,
+      "start": 15.666666666666666,
+      "end": 16.666666666666668,
+      "source": "ph_open",
+      "sourceStart": 0.0,
+      "text": "MOCHILA TÉRMICA ROMANTIC CROWN"
+    },
+    {
+      "index": 12,
+      "start": 16.666666666666668,
+      "end": 18.0,
+      "source": "lidia2hq",
+      "sourceStart": 26.0,
+      "text": "E ELA É IMPERMEÁVEL!"
+    },
+    {
+      "index": 13,
+      "start": 18.0,
+      "end": 19.0,
+      "source": "bag2hq",
+      "sourceStart": 9.0,
+      "text": "BOLSOS SEPARADOS PRO LANCHE"
+    },
+    {
+      "index": 14,
+      "start": 19.0,
+      "end": 19.966666666666665,
+      "source": "bag7hq",
+      "sourceStart": 8.5,
+      "text": "BOLSOS SEPARADOS PRO LANCHE"
+    },
+    {
+      "index": 15,
+      "start": 19.966666666666665,
+      "end": 21.3,
+      "source": "bag3hq",
+      "sourceStart": 15.95,
+      "text": "ABRIDOR DE GARRAFAS"
+    },
+    {
+      "index": 16,
+      "start": 21.3,
+      "end": 22.633333333333333,
+      "source": "ph_closed",
+      "sourceStart": 0.0,
+      "text": "CONFERE O PREÇO!"
+    },
+    {
+      "index": 17,
+      "start": 22.633333333333333,
+      "end": 24.033333333333335,
+      "source": "bag8hq",
+      "sourceStart": 1.0,
+      "text": "QUANTO VOCÊ CHUTOU?"
+    },
+    {
+      "index": 18,
+      "start": 24.033333333333335,
+      "end": 25.433333333333334,
+      "source": "bag7hq",
+      "sourceStart": 30.0,
+      "text": "MOCHILA TÉRMICA AQUI"
+    },
+    {
+      "index": 19,
+      "start": 25.433333333333334,
+      "end": 26.933333333333334,
+      "source": "ph_side",
+      "sourceStart": 0.0,
+      "text": "MOCHILA TÉRMICA AQUI"
+    }
+  ]
+}

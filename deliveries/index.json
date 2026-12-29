@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "romantic-crown-mochila-termica-surpresa-v1",
+      "productName": "Romantic Crown Mochila Térmica 23L Impermeável",
+      "caption": "Fui pra praia carregando uma mudança inteira… 😳 Você acerta o preço dessa mochila? #tiktokshopbrasil #mochila #praia #verao #achadinhos",
+      "cartCta": "MOCHILA TÉRMICA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6538725,
+      "videoSha1": "8191224436bd85c8b8e0d330dd88379e90610162",
+      "coverBytes": 267837,
+      "coverSha1": "ae634afb54c294e8b9a7f993ac60fe501b752b66",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+      "audioUrl": "https://www.tiktok.com/music/audio-7388176812696930320",
+      "audioLabel": "AUTOMOTIVO GAME FUNK - PxycxZ"
+    },
+    {
       "id": "tomi-mito-porta-cartoes-surpresa-preco-v1",
       "productName": "TOMI MITO Porta Cartões de Aço Inoxidável Compacto com Fecho Seguro para Bolsa ou Bolso B769",
       "caption": "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos",

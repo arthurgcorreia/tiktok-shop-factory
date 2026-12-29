@@ -1,0 +1,157 @@
+{
+  "status": "ready",
+  "createdAt": "2026-12-29",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+  "referenceViews": 1345125,
+  "formatObserved": "live",
+  "editFormat": "surprise-reveal",
+  "durationS": 26.933333333333334,
+  "hook": "A referência abre apresentando a capacidade de 23 litros da mochila térmica. A adaptação abre com Vince McMahon surpreso e Clara contando que chegou à praia carregando sacolas demais.",
+  "visualStyle": "Referência em vídeo real dentro de casa; adaptação surpresa com reações famosas, alto contraste, sombras azul-esverdeadas, vinheta e tipografia condensada em maiúsculas com brilho.",
+  "characters": "Dois amigos em diálogo: Clara carrega várias sacolas para a praia e Rafa revela a mochila. Reações de Vince McMahon, John Travolta, Walter White, Felca e Homer Simpson.",
+  "sets": "Fundos com luz radial e anéis suaves em movimento; produto real gravado dentro de casa, em garagem e em fotos da galeria do anúncio.",
+  "palette": "Azul, amarelo, laranja e vermelho na construção da tensão; verde-água, amarelo, ciano e verde depois da revelação.",
+  "framing": "Vertical 1080x1920, 30 fps. Painéis com bordas iluminadas e fotos recortadas na região central; títulos na parte superior, sem cobrir rostos ou o produto.",
+  "camera": "Flutuação e aproximação na introdução; rampas de velocidade, zoom de impacto e tremor diagonal nas batidas depois do drop.",
+  "cuts": "A referência alterna demonstrações reais do produto. Esta edição tem 20 planos; produto revelado em 10.13 s.",
+  "transitions": "Entradas laterais e verticais, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+  "captions": "Títulos cinéticos independentes dos cortes, em maiúsculas, acompanham o diálogo e mudam de cor conforme a tensão.",
+  "narrative": "A referência demonstra a capacidade, a impermeabilidade, os bolsos e o abridor da mochila, e comenta uma estimativa de preço. Esta adaptação começa com o problema de levar várias sacolas à praia, cria expectativa sobre o preço, revela a mochila real e pede que o público confira o preço atual e comente seu palpite.",
+  "voices": "Duas vozes distintas: Clara (Raquel) e Rafa (Talis), em diálogo com entonações específicas.",
+  "sound": "AUTOMOTIVO GAME FUNK - PxycxZ; música filtrada na introdução, breve redução antes do drop e graves completos na revelação; efeitos sonoros sincronizados.",
+  "productMedia": "Sete vídeos reais de três criadores do TikTok, todos vinculados ao mesmo produto, e três fotos da galeria original do anúncio, alternados após a revelação.",
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+      "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/08abe7b6fb8347a08fd7871a57e4b0bc.jpg?v=1798396273",
+      "tiktokImageId": "08abe7b6fb8347a08fd7871a57e4b0bc",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "luisasoaress11",
+      "url": "https://www.tiktok.com/@luisasoaress11/video/7721523407975714068",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "ted.recomenda",
+      "url": "https://www.tiktok.com/@ted.recomenda/video/7720481023062019348",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "lidiagomes.shop",
+      "url": "https://www.tiktok.com/@lidiagomes.shop/video/7722936892341128469",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+      "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/17f6ca94bd484bbbbfaa7ac44ad7be16.jpg?v=1798396273",
+      "tiktokImageId": "17f6ca94bd484bbbbfaa7ac44ad7be16",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "lidiagomes.shop",
+      "url": "https://www.tiktok.com/@lidiagomes.shop/video/7722940048840068372",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "luisasoaress11",
+      "url": "https://www.tiktok.com/@luisasoaress11/video/7723987151746043137",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "ted.recomenda",
+      "url": "https://www.tiktok.com/@ted.recomenda/video/7723804546425703701",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "video",
+      "creator": "luisasoaress11",
+      "url": "https://www.tiktok.com/@luisasoaress11/video/7723636369360293140",
+      "productId": "1737746856811268007"
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop (mesma imagem na Briselo Shop)",
+      "url": "https://shop.tiktok.com/br/pdp/mochila-termica-23l-romantic-crown-isolamento-termico-impermeavel/1737746856811268007",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0806/0190/7337/files/0e99610a9cb744aea4dcf859779a9f0f.jpg?v=1798396273",
+      "tiktokImageId": "0e99610a9cb744aea4dcf859779a9f0f",
+      "productId": "1737746856811268007"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "r01",
+      "t0": 0,
+      "t1": 5.42,
+      "visual": "A criadora apresenta a mochila térmica e explica que cabem 23 litros e que ela é impermeável.",
+      "speech": "",
+      "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r02",
+      "t0": 5.42,
+      "t1": 19.86,
+      "visual": "Várias bebidas e outros itens são colocados dentro da mochila aberta.",
+      "speech": "",
+      "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r03",
+      "t0": 19.86,
+      "t1": 29.84,
+      "visual": "A criadora continua enchendo a mochila e fala do isolamento térmico.",
+      "speech": "",
+      "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r04",
+      "t0": 29.84,
+      "t1": 41.34,
+      "visual": "Demonstração do revestimento interno e dos bolsos adicionais.",
+      "speech": "",
+      "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r05",
+      "t0": 41.34,
+      "t1": 49.84,
+      "visual": "A criadora mostra o abridor de garrafas e os detalhes externos.",
+      "speech": "",
+      "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r06",
+      "t0": 49.84,
+      "t1": 62.0,
+      "visual": "A mochila é usada nas costas e são mostrados outros compartimentos.",
+      "speech": "",
+      "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r07",
+      "t0": 62.0,
+      "t1": 75.0,
+      "visual": "Os participantes comentam uma estimativa de preço e indicam o produto.",
+      "speech": "",
+      "camera": "Vídeo vertical real, câmera na mão ou apoiada.",
+      "transitionOut": "fim"
+    }
+  ]
+}
