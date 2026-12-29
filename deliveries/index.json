@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "sea-salt-better-3d-v1",
+      "productName": "Spray Texturizador Sea Salt Better 200ml",
+      "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",
+      "cartCta": "SEA SALT AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-29T09:52:36Z",
+      "commitSha": "5fba8c846e8014689e1276adf2b433b5e13e8671",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7194115,
+      "videoSha1": "1c447b690573497bd3ccbe69ed406455d80a6cf6",
+      "coverBytes": 255772,
+      "coverSha1": "84738b8c2396e8b56c0b1ad56f87fd2d1e9fa0c2",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7710014783654841620"
+    },
+    {
       "id": "adesivo-hidrocoloide-espinhas-3d-v1",
       "productName": "Adesivos transparentes de hidrocoloide para espinhas, vários tamanhos, 36 unidades",
       "caption": "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne",
