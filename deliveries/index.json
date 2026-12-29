@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "body-splash-goat-rengoku-aura-v1",
+      "productName": "Body Splash Intense GOAT by Matheus Ueta 200ml Barbours",
+      "caption": "Seu perfume some antes do almoço? Conheça o GOAT, cítrico e amadeirado. #tiktokshopbrasil #perfume #bodysplash #perfumaria #perfumes",
+      "cartCta": "GOAT AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T03:11:37Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7280352,
+      "videoSha1": "6325bbd80640e72c954dad5ad04f647578761468",
+      "coverBytes": 285509,
+      "coverSha1": "0f89ff019800b8138808f6638d8810798e15fec7",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@matheusueta/video/7722242499271691527",
+      "audioUrl": "https://www.tiktok.com/@icedmane247/video/7432370065233759494",
+      "audioLabel": "FUNK OSCURO - Super Slowed - h6itam, ICEDMANE, DYSMANE"
+    },
+    {
       "id": "creme-depilatorio-aloe-vera-3d-v1",
       "productName": "Creme Depilatório Corporal Aloe Vera Botica Brasil 250g",
       "caption": "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare",

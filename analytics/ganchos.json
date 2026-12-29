@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "purpose": "Registrar os ganchos já usados, para o próximo vídeo variar e não repetir.",
   "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
   "entries": [
@@ -611,6 +611,14 @@
       "hook": "Esses dois tiraram o pelo da perna hoje. Um usou lâmina, o outro passou creme.",
       "caption": "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare",
       "source": "deliveries/creme-depilatorio-aloe-vera-3d-v1/deliverable.json"
+    },
+    {
+      "slug": "body-splash-goat-rengoku-aura-v1",
+      "date": "2026-12-29",
+      "format": "drop-aura",
+      "hook": "Entrou na sala e passou batido?",
+      "caption": "Seu perfume some antes do almoço? Conheça o GOAT, cítrico e amadeirado. #tiktokshopbrasil #perfume #bodysplash #perfumaria #perfumes",
+      "source": "deliveries/body-splash-goat-rengoku-aura-v1/deliverable.json"
     }
   ]
 }

@@ -76,3 +76,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **escova-eletrica-pegadas-3d-v1** (2026-12-28, 3D explainer): **Gancho:** "Eu escovo os dentes andando pela casa inteira. Você também faz isso?" | **Legenda:** "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos"
 
 - **creme-depilatorio-aloe-vera-3d-v1** (2026-12-28, 3D explainer "Lâmina × Creme"): **Gancho:** "Esses dois tiraram o pelo da perna hoje. Um usou lâmina, o outro passou creme." | **Legenda:** "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare"
+
+- **body-splash-goat-rengoku-aura-v1** (2026-12-29, drop-aura Rengoku / Demon Slayer): **Gancho:** "Entrou na sala e passou batido?" | **Legenda:** "Seu perfume some antes do almoço? Conheça o GOAT, cítrico e amadeirado. #tiktokshopbrasil #perfume #bodysplash #perfumaria #perfumes"

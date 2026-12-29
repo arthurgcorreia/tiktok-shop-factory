@@ -1,0 +1,274 @@
+{
+  "slug": "body-splash-goat-rengoku-aura-v1",
+  "createdAt": "2026-12-29T00:11:37-03:00",
+  "format": "2d-hyperframes",
+  "editFormat": "drop-aura",
+  "productName": "Body Splash Intense GOAT by Matheus Ueta 200ml Barbours",
+  "caption": "Seu perfume some antes do almoço? Conheça o GOAT, cítrico e amadeirado. #tiktokshopbrasil #perfume #bodysplash #perfumaria #perfumes",
+  "cartCta": "GOAT AQUI",
+  "spokenCta": "Sem CTA falado; texto final na tela: GOAT AQUI.",
+  "commentQuestion": "Você prefere perfume cítrico ou amadeirado?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.4156,
+  "dropSeconds": 12.4667,
+  "files": {
+    "video": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Sem narração (edit musical)",
+    "voiceId": null,
+    "model": null,
+    "narration": false
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "voicesCount": 0,
+    "cast": [],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "scene": "0.00–3.13 s",
+        "speaker": "texto em tela",
+        "text": "ENTROU NA SALA E PASSOU BATIDO?",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s02",
+        "scene": "3.13–6.47 s",
+        "speaker": "texto em tela",
+        "text": "SEU CHEIRO SOME ANTES DO ALMOÇO?",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s03",
+        "scene": "6.47–9.07 s",
+        "speaker": "texto em tela",
+        "text": "HOJE VOCÊ VAI DEIXAR MARCA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s04",
+        "scene": "9.07–12.47 s",
+        "speaker": "texto em tela",
+        "text": "PREPARE-SE PARA O DROP",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s05",
+        "scene": "12.47–13.70 s",
+        "speaker": "texto em tela",
+        "text": "GOAT",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s06",
+        "scene": "15.90–18.07 s",
+        "speaker": "texto em tela",
+        "text": "TORANJA + GENGIBRE",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s07",
+        "scene": "19.33–21.67 s",
+        "speaker": "texto em tela",
+        "text": "FUNDO AMADEIRADO",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s08",
+        "scene": "23.90–26.20 s",
+        "speaker": "texto em tela",
+        "text": "200 ML DE PRESENÇA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s09",
+        "scene": "27.33–30.00 s",
+        "speaker": "texto em tela",
+        "text": "GOAT AQUI",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      }
+    ],
+    "voiceSegments": [],
+    "copyNotes": "Gancho no primeiro frame e primeiro segundo com Rengoku e uma pergunta direta sobre passar despercebido. Personagem presente desde a abertura; cortes a cada menos de 2 s evitam trechos parados. Legenda fixa durante todo o vídeo convida a descobrir o cheiro do produto, atendendo ao feedback de Arthur sobre a entrega anterior.",
+    "qaNote": "Edição musical drop-aura sem narração, como nas entregas Aura anteriores; a música manda no corte."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@matheusueta/video/7722242499271691527",
+    "referenceViews": 1900000,
+    "formatObserved": "edit",
+    "editFormat": "drop-aura",
+    "durationS": 30,
+    "hook": "Primeiro frame com Rengoku, de Demon Slayer, e a pergunta \"ENTROU NA SALA E PASSOU BATIDO?\", seguida pela percepção de que o perfume some antes do almoço.",
+    "visualStyle": "Build-up de anime em laranja e vermelho; no drop, mudança para o verde-esmeralda e dourado do frasco real. Contraste alto, bloom, nitidez e vinheta.",
+    "characters": "Rengoku (Demon Slayer) como personagem de presença e determinação no build-up; depois, Matheus Ueta e outros criadores reais mostrando o mesmo body splash.",
+    "sets": "Cenas noturnas e de combate em chamas de Demon Slayer; revelação com fotos e vídeos reais do GOAT em estúdio escuro, madeira, veludo e demonstrações em ambientes internos.",
+    "palette": "Laranja, vermelho e azul-escuro no build-up; verde-esmeralda, preto e dourado após o drop.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes, com imagens centralizadas sobre fundos desfocados da própria mídia.",
+    "camera": "Flutuação suave e aproximação durante o build-up; rampas de velocidade, zoom de impacto e tremor direcional nas batidas após o drop.",
+    "cuts": "24 planos; revelação em 12.467 s; cortes pós-drop sincronizados aos graves.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e microflashes em batidas selecionadas.",
+    "captions": "Legenda fixa no topo durante todo o vídeo: \"DESCUBRA O CHEIRO DO BODY SPLASH GOAT\". Tipografia cinética Anton em caixa alta, com glow violeta, azul, dourado, vermelho e verde.",
+    "narrative": "Referência apresenta o GOAT e sua composição cítrica e amadeirada; adaptação solicitada para Aura Drop, com tensão inicial e demonstração real do produto.",
+    "voices": "Sem narração; edição musical solicitada no formato Aura Drop, com texto em tela.",
+    "sound": "FUNK OSCURO - Super Slowed - h6itam, ICEDMANE, DYSMANE; áudio do TikTok com graves filtrados durante o build-up e retorno completo no drop.",
+    "productMedia": "Vídeos reais de TikTok e YouTube de quatro criadores diferentes, intercalados com fotos reais da marca Barbour’s Beauty, Moda para Homens e Manual do Homem Moderno."
+  },
+  "referenceReplication": {
+    "hook": "Primeiro frame com Rengoku, de Demon Slayer, e a pergunta \"ENTROU NA SALA E PASSOU BATIDO?\", seguida pela percepção de que o perfume some antes do almoço.",
+    "visualStyle": "Build-up de anime em laranja e vermelho; no drop, mudança para o verde-esmeralda e dourado do frasco real. Contraste alto, bloom, nitidez e vinheta.",
+    "characters": "Rengoku (Demon Slayer) como personagem de presença e determinação no build-up; depois, Matheus Ueta e outros criadores reais mostrando o mesmo body splash.",
+    "sets": "Cenas noturnas e de combate em chamas de Demon Slayer; revelação com fotos e vídeos reais do GOAT em estúdio escuro, madeira, veludo e demonstrações em ambientes internos.",
+    "palette": "Laranja, vermelho e azul-escuro no build-up; verde-esmeralda, preto e dourado após o drop.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes, com imagens centralizadas sobre fundos desfocados da própria mídia.",
+    "camera": "Flutuação suave e aproximação durante o build-up; rampas de velocidade, zoom de impacto e tremor direcional nas batidas após o drop.",
+    "cuts": "24 planos; revelação em 12.467 s; cortes pós-drop sincronizados aos graves.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e microflashes em batidas selecionadas.",
+    "captions": "Legenda fixa no topo durante todo o vídeo: \"DESCUBRA O CHEIRO DO BODY SPLASH GOAT\". Tipografia cinética Anton em caixa alta, com glow violeta, azul, dourado, vermelho e verde.",
+    "narrative": "Referência apresenta o GOAT e sua composição cítrica e amadeirada; adaptação solicitada para Aura Drop, com tensão inicial e demonstração real do produto.",
+    "voices": "Sem narração; edição musical solicitada no formato Aura Drop, com texto em tela.",
+    "sound": "FUNK OSCURO - Super Slowed - h6itam, ICEDMANE, DYSMANE; áudio do TikTok com graves filtrados durante o build-up e retorno completo no drop."
+  },
+  "render": {
+    "pieces": [
+      "custom"
+    ],
+    "engine": "OpenCV + FFmpeg",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 30,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920"
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "audioQaPassed": true
+  },
+  "prerenderNotes": "Gancho no primeiro frame e primeiro segundo com Rengoku e uma pergunta direta sobre passar despercebido. Personagem presente desde a abertura; cortes a cada menos de 2 s evitam trechos parados. Legenda fixa durante todo o vídeo convida a descobrir o cheiro do produto, atendendo ao feedback de Arthur sobre a entrega anterior.",
+  "retentionFixes": "Gancho no primeiro frame e primeiro segundo com Rengoku e uma pergunta direta sobre passar despercebido. Personagem presente desde a abertura; cortes a cada menos de 2 s evitam trechos parados. Legenda fixa durante todo o vídeo convida a descobrir o cheiro do produto, atendendo ao feedback de Arthur sobre a entrega anterior.",
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "sfxPlan": "sfx-plan.json",
+  "audioQaReport": "qa/audio/report.json",
+  "reference": "https://www.tiktok.com/@matheusueta/video/7722242499271691527",
+  "referenceUrl": "https://www.tiktok.com/@matheusueta/video/7722242499271691527",
+  "referenceViews": 1900000,
+  "audioUrl": "https://www.tiktok.com/@icedmane247/video/7432370065233759494",
+  "audioLabel": "FUNK OSCURO - Super Slowed - h6itam, ICEDMANE, DYSMANE",
+  "audio": {
+    "track": "FUNK OSCURO - Super Slowed",
+    "artist": "h6itam, ICEDMANE, DYSMANE",
+    "audioUrl": "https://www.tiktok.com/@icedmane247/video/7432370065233759494",
+    "audioLabel": "FUNK OSCURO - Super Slowed - h6itam, ICEDMANE, DYSMANE",
+    "sourceVideoUrl": "https://www.tiktok.com/@icedmane247/video/7432370065233759494",
+    "sourceViews": 29600000,
+    "segmentStartS": 0.017333,
+    "segmentEndS": 30.017333,
+    "dropAtS": 12.4667,
+    "sourceDropS": 12.484,
+    "loudnessLufs": -14
+  },
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Moda para Homens",
+      "url": "https://modaparahomens.com.br/goat-by-matheus-ueta-aposta-em-toranja-gengibre-e-madeiras-em-body-splash-de-r-5990/",
+      "imageUrl": "https://modaparahomens.com.br/wp-content/uploads/goat-ueta.jpeg"
+    },
+    {
+      "type": "video",
+      "creator": "barboursbeauty",
+      "url": "https://www.tiktok.com/@barboursbeauty/video/7717365464300621063",
+      "views": 135200
+    },
+    {
+      "type": "video",
+      "creator": "matheusueta",
+      "url": "https://www.tiktok.com/@matheusueta/video/7717360070958288146",
+      "views": 8700000
+    },
+    {
+      "type": "video",
+      "creator": "Perfumaria Sincera",
+      "url": "https://www.youtube.com/watch?v=HoxtCH8wBrg",
+      "views": 921
+    },
+    {
+      "type": "photo",
+      "creator": "Barbours Beauty",
+      "url": "https://www.thebarboursbeauty.com.br/pages/crm-goat-by-matheus-ueta-grupo",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0830/3135/9779/files/body-splash-intense-goat-by-matheus-ueta-200-ml-01-arte-1.png?v=1796752287"
+    },
+    {
+      "type": "video",
+      "creator": "barboursbeauty",
+      "url": "https://www.tiktok.com/@barboursbeauty/video/7717350588937178386",
+      "views": 286000
+    },
+    {
+      "type": "video",
+      "creator": "Higor Rabelo  Perfumes",
+      "url": "https://www.youtube.com/watch?v=33cA8uceggs",
+      "views": 15351
+    },
+    {
+      "type": "photo",
+      "creator": "Manual do Homem Moderno",
+      "url": "https://manualdohomemmoderno.com.br/perfume/goat-by-matheus-ueta-body-splash-citrico-amadeirado-chega-a-barbours-beauty",
+      "imageUrl": "https://manualdohomemmoderno.com.br/files/2026/12/goat-by-matheus-ueta-body-splash-citrico-amadeirado-chega-a-barbours-beauty-goat-by-matheus-ueta-body-splash-citrico-amadeirado-chega-a-barbours-beauty-1-scaled.jpg"
+    },
+    {
+      "type": "video",
+      "creator": "matheusueta",
+      "url": "https://www.tiktok.com/@matheusueta/video/7722242499271691527",
+      "views": 1900000
+    },
+    {
+      "type": "photo",
+      "creator": "Barbours Beauty",
+      "url": "https://www.thebarboursbeauty.com.br/pages/crm-goat-by-matheus-ueta-grupo",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0830/3135/9779/files/barbour-s-beauty-body-splash-intense-goat-by-matheus-ueta-200-ml-01-frasco-com-tampa.png?v=1796675748"
+    },
+    {
+      "type": "photo",
+      "creator": "Barbours Beauty",
+      "url": "https://www.thebarboursbeauty.com.br/pages/crm-goat-by-matheus-ueta-grupo",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0830/3135/9779/files/goat-veludo.webp?v=1796763468"
+    }
+  ],
+  "introSource": {
+    "url": "https://www.youtube.com/watch?v=0bBp7PZV9yc",
+    "character": "Rengoku — Demon Slayer"
+  },
+  "coverNotes": "Capa dedicada com título \"QUEM MANDA NA ENTRADA?\" no topo, Rengoku à esquerda e recorte da foto original do frasco GOAT da Barbour’s Beauty à direita; o texto e o frasco não cobrem o rosto.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3250587,
+    "#perfume": 17627756,
+    "#bodysplash": 1267939,
+    "#perfumaria": 376378,
+    "#perfumes": 5226005
+  },
+  "published": false,
+  "visualQaReview": "Revisão do vídeo final renderizado novamente: quadros iniciais, intermediários e finais dos 24 planos, quadros imediatamente antes e depois dos 23 cortes, e capa dedicada. Corrigidos texto cortado na entrada das animações, permanência do título anterior entre cortes e bordas espelhadas. Texto legível, produto real de várias fontes e flash branco de impacto no drop em 12,467 s."
+}
