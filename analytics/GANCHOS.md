@@ -86,3 +86,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **tomi-mito-porta-cartoes-surpresa-preco-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Toda vez que chego no caixa, a fila inteira espera eu achar um cartão!" | **Legenda:** "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos"
 
 - **romantic-crown-mochila-termica-surpresa-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Eu cheguei na praia parecendo uma mudança, de tantas sacolas!" | **Legenda:** "Fui pra praia carregando uma mudança inteira… 😳 Você acerta o preço dessa mochila? #tiktokshopbrasil #mochila #praia #verao #achadinhos"
+
+- **principia-antiacne-doutor-estranho-aura-v1** (2026-12-29, drop-aura Doutor Estranho / Marvel): **Gancho:** "Pele brilhando antes de sair?" | **Legenda:** "Pele brilhando antes de sair? Veja a rotina Principia em 4 passos. #tiktokshopbrasil #skincare #principia #peleoleosa #cuidadoscomapele"

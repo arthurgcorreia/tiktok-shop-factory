@@ -1,0 +1,298 @@
+{
+  "slug": "principia-antiacne-doutor-estranho-aura-v1",
+  "createdAt": "2026-12-29T03:10:20-03:00",
+  "format": "2d-hyperframes",
+  "editFormat": "drop-aura",
+  "productName": "Principia Kit Anti-acne Essencial - GH-01 50g + MIX-01 30ml + GL-01 350g + PS-01 FPS 60 40ml",
+  "productId": "1735133888274400916",
+  "caption": "Pele brilhando antes de sair? Veja a rotina Principia em 4 passos. #tiktokshopbrasil #skincare #principia #peleoleosa #cuidadoscomapele",
+  "cartCta": "KIT PRINCIPIA AQUI",
+  "spokenCta": "toca em kit principia aqui embaixo",
+  "commentQuestion": "E você, já cumpre os 4 passos?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3473,
+  "dropSeconds": 9.1,
+  "files": {
+    "video": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Sem narração (edit musical)",
+    "voiceId": null,
+    "model": null,
+    "narration": false
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "voicesCount": 0,
+    "cast": [],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "scene": "0.00–2.87 s",
+        "speaker": "texto em tela",
+        "text": "PELE BRILHANDO ANTES DE SAIR?",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s02",
+        "scene": "2.87–5.67 s",
+        "speaker": "texto em tela",
+        "text": "VOCÊ SÓ QUERIA SAIR TRANQUILO",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s03",
+        "scene": "5.67–6.97 s",
+        "speaker": "texto em tela",
+        "text": "E O BRILHO VOLTA NO MEIO DO DIA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s04",
+        "scene": "6.97–9.10 s",
+        "speaker": "texto em tela",
+        "text": "PREPARE SUA GRANDE ENTRADA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s05",
+        "scene": "9.10–11.27 s",
+        "speaker": "texto em tela",
+        "text": "PRINCIPIA ANTIACNE ESSENCIAL",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s06",
+        "scene": "11.27–13.20 s",
+        "speaker": "texto em tela",
+        "text": "1. GL-01 LIMPEZA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s07",
+        "scene": "13.20–15.97 s",
+        "speaker": "texto em tela",
+        "text": "2. MIX-01 PARA OLEOSIDADE",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s08",
+        "scene": "15.97–18.53 s",
+        "speaker": "texto em tela",
+        "text": "3. GH-01 HIDRATAÇÃO",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s09",
+        "scene": "18.53–20.27 s",
+        "speaker": "texto em tela",
+        "text": "4. PS-01 FPS 60 PROTEÇÃO SOLAR",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s10",
+        "scene": "20.27–22.80 s",
+        "speaker": "texto em tela",
+        "text": "4 PRODUTOS NA MESMA ROTINA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s11",
+        "scene": "22.80–26.20 s",
+        "speaker": "texto em tela",
+        "text": "E VOCÊ, JÁ CUMPRE OS 4 PASSOS?",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      }
+    ],
+    "voiceSegments": [],
+    "copyNotes": "Gancho no primeiro frame e no primeiro segundo; o personagem Doutor Estranho aparece desde o primeiro frame junto de uma pergunta sobre a pele brilhando antes de sair. Todos os planos duram menos de 2 segundos.",
+    "qaNote": "Edição musical drop-aura sem narração; a música conduz os cortes."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@bigmarinnho_/video/7721494718625877256",
+    "referenceViews": 639300,
+    "formatObserved": "edit",
+    "editFormat": "drop-aura",
+    "durationS": 26.2,
+    "hook": "Primeiro frame com Doutor Estranho diante de um portal e a pergunta \"PELE BRILHANDO ANTES DE SAIR?\".",
+    "visualStyle": "Abertura cinematográfica com Doutor Estranho; no drop, revelação do kit real em fundo com anéis luminosos. Alto contraste, bloom, nitidez e vinheta.",
+    "characters": "Doutor Estranho (Marvel); depois, criadores reais apresentando os quatro itens do kit Principia Anti-acne Essencial.",
+    "sets": "Portais, ruas e cenários mágicos de Doutor Estranho; revelação com fundos luminosos e ambientes reais dos criadores.",
+    "palette": "Violeta, magenta, laranja e vermelho antes do drop; verde-esmeralda, dourado, roxo e preto depois.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; títulos no topo e produto centralizado.",
+    "camera": "Flutuação e aproximação no build-up; rampas de velocidade; zoom e tremor direcional nos graves após o drop.",
+    "cuts": "25 planos; revelação em 9.100 s; cortes sincronizados à música.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e flashes curtos em batidas selecionadas.",
+    "captions": "Tipografia cinética Russo One em caixa alta, com glow mudando de cor conforme a tensão.",
+    "narrative": "A referência apresenta o Kit Anti-acne Essencial Principia, com limpeza GL-01, sérum MIX-01, hidratação GH-01 e proteção solar PS-01 FPS 60. Adaptação Aura Drop com build-up e revelação dos quatro passos reais.",
+    "voices": "Sem narração; edição musical Aura Drop com texto na tela.",
+    "sound": "Odeyowa - Liquex, Mairex (suono originale - Onlybassheremf); build-up, drop original aos 9,1 s e continuação alinhada à batida.",
+    "productMedia": "Seis vídeos reais do TikTok e do YouTube, alternados com fotos da Principia, do anúncio TikTok Shop, da Beleza na Web e da Época Cosméticos."
+  },
+  "referenceReplication": {
+    "hook": "Primeiro frame com Doutor Estranho diante de um portal e a pergunta \"PELE BRILHANDO ANTES DE SAIR?\".",
+    "visualStyle": "Abertura cinematográfica com Doutor Estranho; no drop, revelação do kit real em fundo com anéis luminosos. Alto contraste, bloom, nitidez e vinheta.",
+    "characters": "Doutor Estranho (Marvel); depois, criadores reais apresentando os quatro itens do kit Principia Anti-acne Essencial.",
+    "sets": "Portais, ruas e cenários mágicos de Doutor Estranho; revelação com fundos luminosos e ambientes reais dos criadores.",
+    "palette": "Violeta, magenta, laranja e vermelho antes do drop; verde-esmeralda, dourado, roxo e preto depois.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; títulos no topo e produto centralizado.",
+    "camera": "Flutuação e aproximação no build-up; rampas de velocidade; zoom e tremor direcional nos graves após o drop.",
+    "cuts": "25 planos; revelação em 9.100 s; cortes sincronizados à música.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e flashes curtos em batidas selecionadas.",
+    "captions": "Tipografia cinética Russo One em caixa alta, com glow mudando de cor conforme a tensão.",
+    "narrative": "A referência apresenta o Kit Anti-acne Essencial Principia, com limpeza GL-01, sérum MIX-01, hidratação GH-01 e proteção solar PS-01 FPS 60. Adaptação Aura Drop com build-up e revelação dos quatro passos reais.",
+    "voices": "Sem narração; edição musical Aura Drop com texto na tela.",
+    "sound": "Odeyowa - Liquex, Mairex (suono originale - Onlybassheremf); build-up, drop original aos 9,1 s e continuação alinhada à batida."
+  },
+  "render": {
+    "pieces": [
+      "custom"
+    ],
+    "engine": "OpenCV + FFmpeg",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 26.2,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920"
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true
+  },
+  "prerenderNotes": "Gancho no primeiro frame e no primeiro segundo; o personagem Doutor Estranho aparece desde o primeiro frame junto de uma pergunta sobre a pele brilhando antes de sair. Todos os planos duram menos de 2 segundos.",
+  "retentionFixes": "Gancho no primeiro frame e no primeiro segundo; o personagem Doutor Estranho aparece desde o primeiro frame junto de uma pergunta sobre a pele brilhando antes de sair. Todos os planos duram menos de 2 segundos.",
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "sfxPlan": "sfx-plan.json",
+  "audioQaReport": "qa/audio/report.json",
+  "reference": "https://www.tiktok.com/@bigmarinnho_/video/7721494718625877256",
+  "referenceUrl": "https://www.tiktok.com/@bigmarinnho_/video/7721494718625877256",
+  "referenceViews": 639300,
+  "audioUrl": "https://www.tiktok.com/music/audio-7211160957371534085",
+  "audioLabel": "Odeyowa - Liquex, Mairex (suono originale - Onlybassheremf)",
+  "audio": {
+    "track": "Odeyowa",
+    "artist": "Liquex, Mairex",
+    "audioUrl": "https://www.tiktok.com/music/audio-7211160957371534085",
+    "audioLabel": "Odeyowa - Liquex, Mairex (suono originale - Onlybassheremf)",
+    "sourceVideoUrl": "https://www.tiktok.com/@onlybassreal/video/7211160942149684486",
+    "sourceViews": 81600000,
+    "segmentStartS": 4.677,
+    "dropAtS": 9.1,
+    "sourceDropS": 13.777,
+    "loudnessLufs": -14,
+    "continuation": {
+      "atS": 19.389,
+      "fromSourceS": 24.066,
+      "toSourceS": 17.211
+    }
+  },
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "TikTok Shop — anúncio Principia",
+      "url": "https://shop.tiktok.com/br/pdp/kit-anti-acne-essencial-principioa-hidrata-protege/1735133888274400916",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b006afdceecf4e02b68bbd0c4b1ab579~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my3&from=1633393732"
+    },
+    {
+      "type": "photo",
+      "creator": "Principia (site oficial)",
+      "url": "https://www.principiaskin.com/gel-de-limpeza-acido-salicilico-glicerina-gl-01.html",
+      "imageUrl": "https://cdn.principiaskin.com/media/catalog/product/p/r/principia-skincare-cosmeticos-gl-01-gel-limpeza-acido-salicilico-glicerina-1_3.jpg"
+    },
+    {
+      "type": "photo",
+      "creator": "Principia (site oficial)",
+      "url": "https://www.principiaskin.com/protetor-solar-facial-ps-01-filtros-uv-niacinamida.html",
+      "imageUrl": "https://cdn.principiaskin.com/media/catalog/product/p/r/principia-skincare-protetor-solar-facial-ps-01-filtros-uv-niacinamida-1_1__1.jpg"
+    },
+    {
+      "type": "photo",
+      "creator": "Principia (site oficial)",
+      "url": "https://www.principiaskin.com/gel-hidratante-gh-01-acidos-hialuronicos-glicerina.html",
+      "imageUrl": "https://cdn.principiaskin.com/media/catalog/product/p/r/principia-skincare-gel-hidratante-gh-01-acidos-hialuronicos-glicerina-1.jpg"
+    },
+    {
+      "type": "video",
+      "creator": "Felipe Scarabeli",
+      "url": "https://www.youtube.com/watch?v=LGl-3GoSA1M",
+      "views": 19536299
+    },
+    {
+      "type": "photo",
+      "creator": "Época Cosméticos",
+      "url": "https://www.epocacosmeticos.com.br/serum-facial-anti-acne-principia-mix-01/p",
+      "imageUrl": "https://epocacosmeticos.vteximg.com.br/arquivos/ids/1006031/Kit-84-03.png?v=638932146846500000"
+    },
+    {
+      "type": "video",
+      "creator": "Dra. Greice Moraes",
+      "url": "https://www.youtube.com/watch?v=WyVFIj9QlRU",
+      "views": 93903
+    },
+    {
+      "type": "video",
+      "creator": "Felipe Scarabeli",
+      "url": "https://www.youtube.com/watch?v=HfVGfUA3AzA",
+      "views": 399287
+    },
+    {
+      "type": "photo",
+      "creator": "Principia (site oficial)",
+      "url": "https://www.principiaskin.com/gel-hidratante-gh-01-acidos-hialuronicos-glicerina.html",
+      "imageUrl": "https://cdn.principiaskin.com/media/catalog/product/p/r/principia-skincare-gel-hidratante-gh-01-acidos-hialuronicos-glicerina-3.jpg"
+    },
+    {
+      "type": "video",
+      "creator": "bigmarinnho_",
+      "url": "https://www.tiktok.com/@bigmarinnho_/video/7721494718625877256",
+      "views": 639300
+    },
+    {
+      "type": "video",
+      "creator": "SAINDO DO COMUM OFICIAL",
+      "url": "https://www.youtube.com/watch?v=7KKNZHvHGIg",
+      "views": 817
+    },
+    {
+      "type": "photo",
+      "creator": "Beleza na Web",
+      "url": "https://www.belezanaweb.com.br/principia-mix01-serum-facial-30ml/",
+      "imageUrl": "https://res.cloudinary.com/beleza-na-web/image/upload/w_1500,f_auto,fl_progressive,q_auto:eco,w_800/v1/imagens/product/MP79306/c92cce0c-23ae-4fa9-b6ee-a78daeca8988-principia-mix01-serum-facial-30ml.png"
+    }
+  ],
+  "introSource": {
+    "url": "https://www.youtube.com/watch?v=vJgiJ6Rcpdk",
+    "character": "Doutor Estranho — Marvel"
+  },
+  "coverNotes": "Capa dedicada com título \"SUA ROTINA ANTIACNE\" no topo, Doutor Estranho dentro de um portal no centro e as quatro fotos reais do kit Principia alinhadas embaixo. O título e os produtos não cobrem o rosto.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3251015,
+    "#skincare": 66779548,
+    "#principia": 316459,
+    "#peleoleosa": 215095,
+    "#cuidadoscomapele": 1130764
+  },
+  "published": false,
+  "visualQaReview": "Revisão do vídeo final: quadros iniciais, intermediários e de todos os cortes dos 25 planos, mudanças internas detectadas e capa dedicada. Antes da renderização foram corrigidos o enquadramento do Doutor Estranho, cenas escuras ou sem o personagem, o recorte do kit no vídeo de referência e resíduos brancos no recorte do hidratante. Tipografia legível, sem cobrir rostos; produtos reais da Principia alternados entre vários vídeos e fotos; flash branco no drop em 9,1 s."
+}

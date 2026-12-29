@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "principia-antiacne-doutor-estranho-aura-v1",
+      "productName": "Principia Kit Anti-acne Essencial - GH-01 50g + MIX-01 30ml + GL-01 350g + PS-01 FPS 60 40ml",
+      "caption": "Pele brilhando antes de sair? Veja a rotina Principia em 4 passos. #tiktokshopbrasil #skincare #principia #peleoleosa #cuidadoscomapele",
+      "cartCta": "KIT PRINCIPIA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T06:10:20Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6132805,
+      "videoSha1": "708bff2d9617193b17624cc8fcf2c7bf25fd605d",
+      "coverBytes": 260357,
+      "coverSha1": "77d0487a8c91f9b063680f2117421cbb9a417486",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@bigmarinnho_/video/7721494718625877256",
+      "audioUrl": "https://www.tiktok.com/music/audio-7211160957371534085",
+      "audioLabel": "Odeyowa - Liquex, Mairex (suono originale - Onlybassheremf)"
+    },
+    {
       "id": "romantic-crown-mochila-termica-surpresa-v1",
       "productName": "Romantic Crown Mochila Térmica 23L Impermeável",
       "caption": "Fui pra praia carregando uma mudança inteira… 😳 Você acerta o preço dessa mochila? #tiktokshopbrasil #mochila #praia #verao #achadinhos",

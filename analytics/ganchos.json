@@ -651,6 +651,14 @@
       "hook": "Eu cheguei na praia parecendo uma mudança, de tantas sacolas!",
       "caption": "Fui pra praia carregando uma mudança inteira… 😳 Você acerta o preço dessa mochila? #tiktokshopbrasil #mochila #praia #verao #achadinhos",
       "source": "deliveries/romantic-crown-mochila-termica-surpresa-v1/deliverable.json"
+    },
+    {
+      "slug": "principia-antiacne-doutor-estranho-aura-v1",
+      "date": "2026-12-29",
+      "format": "drop-aura",
+      "hook": "Pele brilhando antes de sair?",
+      "caption": "Pele brilhando antes de sair? Veja a rotina Principia em 4 passos. #tiktokshopbrasil #skincare #principia #peleoleosa #cuidadoscomapele",
+      "source": "deliveries/principia-antiacne-doutor-estranho-aura-v1/deliverable.json"
     }
   ]
 }
