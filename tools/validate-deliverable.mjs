@@ -61,6 +61,8 @@ const ftValid = !!ft && typeof ft === "object" && Number.isFinite(ft.durationS) 
       && Math.abs(Number(d.referenceBlueprint.productRevealPct) - ft.productRevealPct) <= 0.02));
 if (ft != null) chk(ftValid, "followReferenceTiming corresponde à decupagem da referência");
 const dropFormat = editFormat === "drop-aura" || editFormat === "surprise-reveal" || editFormat === "drop" || editFormat === "surprise" || editFormat === "phonk" || editFormat === "surpresa";
+const isAuraDrop = editFormat === "drop-aura" || editFormat === "drop" || editFormat === "aura" || editFormat === "phonk";
+const auraStrict = isAuraDrop && (String(d.createdAt || "") >= "2026-12-29" || !!d.auraOverlay);
 if (d.editFormat !== undefined && d.editFormat !== null && String(d.editFormat).trim() !== "") {
   chk(["reference", "drop-aura", "surprise-reveal", "drop", "surprise", "phonk", "surpresa", "explainer"].includes(editFormat), `editFormat conhecido (tem ${d.editFormat})`);
 }
@@ -127,10 +129,34 @@ if (isNew) {
   // Sem número real de vendas NÃO se inventa selo (AGENTS.md): aceita socialProofUnavailable = true sem socialProofText
   chk(/vendid/i.test(d.socialProofText || "") || (d.socialProofUnavailable === true && !d.socialProofText), "socialProofText com '+X mil vendidos' (ou socialProofUnavailable sem selo inventado)");
   chk(/\?\s*$/.test(d.commentQuestion || ""), "commentQuestion termina com '?'");
-  chk(!/laranja|carrinho/i.test(d.spokenCta || ""), "CTA falado sem 'carrinho laranja'/cor");
-  chk(new RegExp(cta.replace(/ AQUI$/, ""), "i").test(d.spokenCta || ""), "CTA falado usa o nome do produto do cartCta");
+  if (!isAuraDrop) {
+    chk(!/laranja|carrinho/i.test(d.spokenCta || ""), "CTA falado sem 'carrinho laranja'/cor");
+    chk(new RegExp(cta.replace(/ AQUI$/, ""), "i").test(d.spokenCta || ""), "CTA falado usa o nome do produto do cartCta");
+  }
 }
-if (isNew) {
+if (isNew && isAuraDrop) {
+  // Padrão Aura Drop Phonk (29/12/2026): sem narração, som TikTok obrigatório, texto único centralizado branco com contorno preto (TikTok Sans)
+  const vo = d.voice || {};
+  chk(vo.narration === false || (!vo.voiceId && !vo.model), "Aura Drop sem narração (voice.narration = false)");
+  chk(s(d.audioUrl), "Aura Drop exige audioUrl do phonk no TikTok");
+  if (auraStrict) {
+    const ao = d.auraOverlay && typeof d.auraOverlay === "object" ? d.auraOverlay : null;
+    chk(!!ao, "Aura Drop exige auraOverlay no deliverable.json (texto fixo centralizado estilo TikTok Classic)");
+    if (ao) {
+      const ct = String(ao.centeredText || "").trim();
+      chk(ct.length >= 6 && [...ct].length <= 55, `auraOverlay.centeredText curto e presente (6–55 caracteres; tem ${[...ct].length})`);
+      chk(ao.fixedCenter === true, "auraOverlay.fixedCenter = true (texto fixo no centro da tela)");
+      chk(ao.singleOverlay === true, "auraOverlay.singleOverlay = true (apenas um texto fixo, sem múltiplas legendas)");
+      chk(ao.noProductExplanation === true, "auraOverlay.noProductExplanation = true (sem explicar o produto)");
+      const tc = String(ao.textColor || "").trim().toLowerCase();
+      chk(tc === "#ffffff" || tc === "#fff" || tc === "white", `auraOverlay.textColor branco #FFFFFF (tem ${ao.textColor})`);
+      const sc = String(ao.strokeColor || "").trim().toLowerCase();
+      chk(sc === "#000000" || sc === "#000" || sc === "black", `auraOverlay.strokeColor contorno preto #000000 (tem ${ao.strokeColor})`);
+      chk(Number(ao.strokeWidth) >= 2, `auraOverlay.strokeWidth >= 2 px (tem ${ao.strokeWidth})`);
+      chk(/tiktok\s*sans/i.test(String(ao.fontFamily || "")), `auraOverlay.fontFamily usa TikTok Sans (tem ${ao.fontFamily})`);
+    }
+  }
+} else if (isNew) {
   // Voz padrão permanente desde 14/12/2026: Will no eleven_v4 (FORMATO_3D_PADRAO.md › Áudio)
   const vo = d.voice || {};
   if (!replicate) chk(vo.voiceId === "CstacWqMhJQlnfLPxRG4", `voz Will (voiceId CstacWqMhJQlnfLPxRG4; tem ${vo.voiceId})`);
@@ -168,9 +194,11 @@ if (is2d) {
   else { const idx = JSON.parse(fs.readFileSync(path.join(rootDir, "library", "index.json"), "utf8")).pieces || {}; for (const pc of pcs) { if (pc === "custom" && replicate) continue; chk(idx[pc]?.passed === true, "peça 2D " + pc + " validada no library/index.json"); } }
 }
 if (replicate) {
-  const plan = d.narrationPlan || {};
-  chk(plan && typeof plan === "object" && [1, 2, 3].includes(Number(plan.voiceCount)), "narrationPlan.voiceCount = 1, 2 ou 3");
-  chk(Array.isArray(plan.lines) && plan.lines.length >= 4, "narrationPlan.lines divide as falas por cena");
+  if (!isAuraDrop) {
+    const plan = d.narrationPlan || {};
+    chk(plan && typeof plan === "object" && [1, 2, 3].includes(Number(plan.voiceCount)), "narrationPlan.voiceCount = 1, 2 ou 3");
+    chk(Array.isArray(plan.lines) && plan.lines.length >= 4, "narrationPlan.lines divide as falas por cena");
+  }
   const rep = d.referenceReplication || {};
   for (const k of ["hook", "visualStyle", "characters", "sets", "palette", "framing", "camera", "cuts", "transitions", "captions", "narrative", "voices", "sound"]) {
     chk(s(rep[k]), `referenceReplication.${k} preenchido`);
@@ -278,6 +306,7 @@ for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-w
   const dur = durRaw !== null ? parseFloat(durRaw) : NaN;
   const durTxt = Number.isFinite(dur) ? `${dur.toFixed(1)} s` : "ffprobe ausente ou falhou";
   if (isNew && ftValid) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90 && Math.abs(dur - ft.durationS) <= 1.0, f + " duração da referência " + ft.durationS + " s (" + durTxt + ")");
+  else if (isNew && isAuraDrop) chk(Number.isFinite(dur) && dur >= 15 && dur <= 90, `${f} 15–90 s no formato Aura Drop (${durTxt})`);
   else if (isNew && dropFormat) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90, `${f} 25–90 s no formato drop/surpresa (${durTxt})`);
   else if (isNew) chk(Number.isFinite(dur) && dur >= 45 && dur <= 60.5, `${f} 45–60 s (${durTxt})`); else chk(Number.isFinite(dur) && dur >= 30 && dur <= 45.5, `${f} 30–45 s (${durTxt})`);
   const head = fs.readFileSync(p).subarray(0, 4096).toString("latin1"); const mo = head.indexOf("moov"), md = head.indexOf("mdat");
