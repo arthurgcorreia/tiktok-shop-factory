@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "climatizador-elgin-smart-aang-aura-v1",
+      "productName": "Climatizador Elgin Smart Frio 3,5L - Umidificação - 3 Velocidades",
+      "caption": "Sua casa parece um forno? Conheça o climatizador Elgin Smart Frio. #tiktokshopbrasil #verao #calor #dicasdecasa #elgin",
+      "cartCta": "CLIMATIZADOR ELGIN AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T09:06:17Z",
+      "commitSha": "1bd896f21cb7bbeb5cde55c026142d6eccf1e39c",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6270884,
+      "videoSha1": "7c795a4eddcf653a330a65f9a4aa60c56f1e4693",
+      "coverBytes": 273218,
+      "coverSha1": "0876931bddb392c478df5aaa63dfa43fc432dfd5",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@luanafernades6/video/7721491942445518100",
+      "audioUrl": "https://www.tiktok.com/music/audio-7381297275933444112",
+      "audioLabel": "Apocalypse - Cigarettes After Sex"
+    },
+    {
       "id": "mondial-l99-turbo-power-surpresa-v1",
       "productName": "Liquidificador Mondial L-99 Turbo Power 550W 3 Velocidades",
       "caption": "Somei o que gasto com suco pronto e levei um susto! 😳 Quanto você chutou? #tiktokshopbrasil #liquidificador #cozinha #receitas #achadinhos",
