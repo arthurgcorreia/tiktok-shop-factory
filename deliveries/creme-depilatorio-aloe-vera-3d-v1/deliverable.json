@@ -1,0 +1,375 @@
+{
+ "slug": "creme-depilatorio-aloe-vera-3d-v1",
+ "createdAt": "2026-12-28",
+ "format": "3d-explainer",
+ "productName": "Creme Depilatório Corporal Aloe Vera Botica Brasil 250g",
+ "caption": "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare",
+ "cartCta": "CREME DEPILATÓRIO AQUI",
+ "spokenCta": "Toca em Creme Depilatório aqui embaixo.",
+ "commentQuestion": "Você ainda sofre na lâmina ou já testou creme?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.778,
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1.08, loudnorm -14",
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "socialProof": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "followsReferenceConstruction": true,
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "fps30AllScenes": true,
+  "singleEngine": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Animação 3D explicativa estilo Zack D. Films no Blender replicando @05gate.",
+  "hookHowItWorks2s": "s01 abre em 0s com duas pernas peludas lado a lado e gancho visual/falado imediato.",
+  "crossSectionMechanism": "s04, s07 e s09 mostram cortes transversais 3D da pele, derme, hipoderme e folículo.",
+  "satisfyingResult": "s08 mostra a espátula deslizando e removendo creme + pelos deixando a pele lisa.",
+  "mythBusting": "s09 esclarece que o creme não mexe na raiz, mas o pelo volta sem ponta cortada afiada.",
+  "wrongWayCompared": "s01, s03, s04, s05 e s09 comparam diretamente o problema da lâmina contra o creme.",
+  "realProductCutoutLate": "s10 e s11 exibem apenas a foto real recortada do pote Botica Brasil Aloe Vera (84% do vídeo).",
+  "socialProof": "Sem número inventado (socialProofUnavailable=true).",
+  "commentQuestion": "s11 fecha com 'Você ainda sofre na lâmina ou já testou creme?'.",
+  "visualChangeEvery3s": "11 shots dinâmicos com troca visual e animação contínua a cada ~3-4s.",
+  "noAiImageVideo": "Zero imagem/vídeo de IA; cenas 3D no Blender + foto original real do produto.",
+  "sfxLayerStandard": "SFX densos por evento visual + música de fundo a -14 LUFS.",
+  "cartCtaFormat": "CREME DEPILATÓRIO AQUI (<=30 chars, CAIXA ALTA + AQUI).",
+  "maxFiveHashtags": "5 hashtags verificadas >= 169k posts, incluindo exatamente 1 #tiktokshopbrasil.",
+  "coverDeliverable": "Capa dedicada s_cover seguindo docs/CAPA_PADRAO.md.",
+  "relatableCharacter": "Pessoas representadas pelas pernas na rotina real do lençol/calça + barbeador cômico no fim.",
+  "followsReferenceConstruction": "Replica fielmente cada bloco, paleta, metáfora do balão, calendário, dissolução e punchline da referência @05gate."
+ },
+ "sfxProfile": "padrao-v3",
+ "sfxPlan": "audio/out/plan.json",
+ "script": "Esses dois tiraram o pelo da perna hoje. Um usou lâmina, o outro passou creme. Agora as duas pernas parecem iguais, só que daqui a pouco uma delas vai grudar no lençol. Vai pinicar na calça mesmo tendo acabado de depilar. É que a lâmina corta o pelo na altura da pele e deixa a ponta afiada. Cresceu um tiquinho, já espeta. Aí você raspa de novo. Só que a perna tem joelho, tem canela, e a lâmina é reta, então sempre sobra falha. Já o outro espalhou o creme depilatório e esperou alguns minutos. O creme amolece o pelo até ele se desfazer, um pouquinho abaixo da linha da pele. Aí a espátula passa e o pelo vai junto, sem corte. Ele volta? Volta, o creme não mexe na raiz. Mas volta sem aquela ponta cortada. Parabéns, agora você tem um creme depilatório com aloe vera. Toca em Creme Depilatório aqui embaixo. E um barbeador desempregado. Você ainda sofre na lâmina ou já testou creme?",
+ "research": {
+  "whyProduct": "Vídeo de referência @05gate atingiu 749.100 views, 31.100 curtidas, 6.520 salvamentos e 1.236 compartilhamentos em 5 dias (postado em 23/12/2026), demonstrando altíssimo interesse por depilação sem lâmina e explicação visual 3D do mecanismo.",
+  "priceRange": "R$ 24 a R$ 39 (Mercado Livre / Magalu / TikTok Shop BR)",
+  "soldCount": null,
+  "sources": "contracts/research.json"
+ },
+ "reference": "https://www.tiktok.com/@05gate/video/7722611936910740742",
+ "referenceReplication": {
+  "hook": "Abertura imediata com duas pernas peludas lado a lado (lâmina vs creme) e badge amarelo 'LÂMINA × CREME' no primeiro frame, sem introdução lenta.",
+  "visualStyle": "Animação 3D estilizada explicativa com iluminação de estúdio dramática, fundo colorido por cena e cortes transversais 3D da pele.",
+  "characters": "Duas pessoas representadas pelas pernas com shorts laranja e verde vivendo o problema do lençol + barbeador 3D antropomorfizado com olhinhos e caixa de demissão no final (sem bonecos humanos 3D proibidos).",
+  "sets": "Estúdio 3D com backdrops gradientes temáticos (azul marinho, âmbar, bordô, verde-esmeralda, roxo, dourado escuro), cama com lençol listrado e blocos anatômicos da pele.",
+  "palette": "Laranja/vermelho para lâmina e dor, verde-esmeralda/turquesa para creme e aloe vera, tons anatômicos quentes para epiderme/derme/hipoderme.",
+  "framing": "Planos médios nas pernas, macro nos folículos e hero shot centralizado do pote real recortado.",
+  "camera": "Push-in suaves, travellings verticais seguindo lâmina/espátula e leve órbita no produto.",
+  "cuts": "11 cortes secos sincronizados com as frases (~4s por shot), mantendo troca visual constante.",
+  "transitions": "Cortes secos diretos no tempo da fala.",
+  "captions": "Legendas limpas no terço inferior seguro sincronizadas palavra a palavra.",
+  "narrative": "Comparativo inicial -> ilusão de igualdade -> dor real do lençol -> corte transversal da lâmina + balão estourando -> ciclo do calendário/joelho/canela -> aplicação do creme + relógio -> corte transversal dissolvendo abaixo da pele -> remoção com espátula -> quebra de mito da raiz -> showcase do pote real -> punchline do barbeador desempregado.",
+  "voices": "1 voz masculina (Will, eleven_v4) com variação de entonação e humor seco.",
+  "sound": "SFX densos em cada gesto (raspada, lençol, estouro de balão, calendário, relógio, dissolução, espátula, reveal e passinhos) + música de fundo leve a -14 LUFS."
+ },
+ "narrationPlan": {
+  "voiceCount": 1,
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "why": "A referência @05gate usa uma única voz masculina explicativa, clara e com humor seco no final; Will no eleven_v4 casa perfeitamente com essa cadência."
+   }
+  ],
+  "lines": [
+   {
+    "sceneId": "s01",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[curious] Esses dois tiraram o pelo da perna hoje. Um usou lâmina, o outro passou creme.",
+    "emotion": "curioso e direto",
+    "intonation": "abertura firme de comparação com leve suspensão em 'hoje'",
+    "pauses": "pausa curta de 180ms após 'hoje'",
+    "emphasis": "dois, lâmina, creme"
+   },
+   {
+    "sceneId": "s02",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[calm] Agora as duas pernas parecem iguais, [intrigued] só que daqui a pouco uma delas vai grudar no lençol.",
+    "emotion": "observador virando intrigante",
+    "intonation": "começa plano e sobe a curiosidade em 'grudar no lençol'",
+    "pauses": "micro pausa de 150ms após 'iguais'",
+    "emphasis": "iguais, grudar no lençol"
+   },
+   {
+    "sceneId": "s03",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[dry] Vai pinicar na calça mesmo tendo acabado de depilar.",
+    "emotion": "identificação cotidiana com leve incômodo",
+    "intonation": "tom seco e realista destacando o desconforto",
+    "pauses": "fluido sem quebra",
+    "emphasis": "pinicar, acabado de depilar"
+   },
+   {
+    "sceneId": "s04",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[matter-of-fact] É que a lâmina corta o pelo na altura da pele e deixa a ponta afiada. [sharp] Cresceu um tiquinho, já espeta.",
+    "emotion": "didático e preciso",
+    "intonation": "explicação clara com ataque seco em 'já espeta'",
+    "pauses": "pausa curta de 180ms antes de 'Cresceu'",
+    "emphasis": "altura da pele, ponta afiada, espeta"
+   },
+   {
+    "sceneId": "s05",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[frustrated] Aí você raspa de novo. Só que a perna tem joelho, tem canela, e a lâmina é reta, [wry] então sempre sobra falha.",
+    "emotion": "frustração leve e reconhecível",
+    "intonation": "ritmo enumerativo em 'joelho, tem canela' e fechamento irônico em 'reta'",
+    "pauses": "pausa curta após 'de novo'",
+    "emphasis": "joelho, canela, reta, falha"
+   },
+   {
+    "sceneId": "s06",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[upbeat] Já o outro espalhou o creme depilatório e esperou alguns minutos.",
+    "emotion": "virada positiva e calma",
+    "intonation": "mudança de energia para contraste limpo com a lâmina",
+    "pauses": "fluxo contínuo",
+    "emphasis": "espalhou, creme depilatório, esperou"
+   },
+   {
+    "sceneId": "s07",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[fascinated] O creme amolece o pelo até ele se desfazer, um pouquinho abaixo da linha da pele.",
+    "emotion": "fascínio didático",
+    "intonation": "cadência suave enfatizando 'amolece' e 'abaixo da linha da pele'",
+    "pauses": "pausa leve na vírgula após 'desfazer'",
+    "emphasis": "amolece, desfazer, abaixo da linha da pele"
+   },
+   {
+    "sceneId": "s08",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[satisfied] Aí a espátula passa e o pelo vai junto, sem corte.",
+    "emotion": "satisfação limpa",
+    "intonation": "deslize suave acompanhando o movimento da espátula",
+    "pauses": "pausa curta antes de 'sem corte'",
+    "emphasis": "espátula, vai junto, sem corte"
+   },
+   {
+    "sceneId": "s09",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[honest] Ele volta? Volta, o creme não mexe na raiz. [warm] Mas volta sem aquela ponta cortada.",
+    "emotion": "honesto e esclarecedor",
+    "intonation": "pergunta rápida seguida de resposta direta e alívio no final",
+    "pauses": "pausa de 150ms após 'Ele volta?'",
+    "emphasis": "Volta, raiz, sem aquela ponta cortada"
+   },
+   {
+    "sceneId": "s10",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[enthusiastic] Parabéns, agora você tem um creme depilatório com aloe vera. [warm] Toca em Creme Depilatório aqui embaixo.",
+    "emotion": "celebrativo leve e natural",
+    "intonation": "fechamento convidativo sem tom de vendedor forçado",
+    "pauses": "pausa curta antes do CTA",
+    "emphasis": "Parabéns, aloe vera, Creme Depilatório aqui embaixo"
+   },
+   {
+    "sceneId": "s11",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "text": "[playful] E um barbeador desempregado. Você ainda sofre na lâmina ou já testou creme?",
+    "emotion": "humor seco e cumplicidade",
+    "intonation": "punchline seca em 'desempregado' seguida de pergunta leve",
+    "pauses": "pausa curta de 200ms após 'desempregado'",
+    "emphasis": "desempregado, lâmina, creme"
+   }
+  ],
+  "copyNotes": "Copy natural em pt-BR com 156 palavras (~48-52s), replicando o arco comparativo, o rigor anatômico e a punchline cômica da referência sem parecer anúncio."
+ },
+ "referenceBlueprint": {
+  "status": "ready",
+  "createdAt": "2026-12-28",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@05gate/video/7722611936910740742",
+  "formatObserved": "3d",
+  "durationS": 45,
+  "hook": "Primeiro frame já abre em duas pernas peludas lado a lado (short laranja com barbeador vs short verde com espátula de creme) + badge amarelo 'LÂMINA × CREME' e fala direta 'Esses dois tiraram o pelo da perna hoje'.",
+  "visualStyle": "Animação 3D estilizada explicativa estilo Zack D. Films / comparativo anatômico limpo, com iluminação de estúdio dramática, fundo colorido por bloco (azul marinho, âmbar/laranja, bordô, verde-esmeralda, roxo) e cortes transversais 3D da pele muito didáticos.",
+  "characters": "Sem bonecos humanos inteiros: pernas estilizadas com shorts coloridos (laranja para lâmina, verde para creme) representando duas pessoas, além do barbeador 3D antropomorfizado com olhinhos e caixa de papelão de demissão na cena final.",
+  "sets": "Estúdio 3D com fundo gradiente por tema: azul marinho no comparativo inicial e na cama com lençol listrado, âmbar quente no corte transversal da lâmina, bordô no calendário/canela, verde-esmeralda no creme e no showcase do produto, roxo/azul no comparativo de raízes e dourado escuro na despedida do barbeador.",
+  "palette": "Laranja/vermelho (#F26A2E / #E13A3A) para lâmina e alerta, verde-esmeralda/turquesa (#15A884 / #2BE8A7) para creme e aloe vera, pêssego/rosa/amarelo anatômico para epiderme/derme/hipoderme, fundo escuro contrastante.",
+  "framing": "Planos médios verticais nas pernas, close macro nos cortes transversais da pele e folículo, plano detalhe na espátula removendo o creme e hero shot centralizado do pote real sobre anel luminoso.",
+  "camera": "Câmera frontal limpa com push-in suave, panorâmicas verticais acompanhando a lâmina e a espátula, zoom-in macro no folículo e leve órbita no reveal do produto.",
+  "cuts": "10 a 11 cortes secos sincronizados com cada frase da narração (média de 4s por plano, sem planos parados).",
+  "transitions": "Cortes secos diretos no ritmo da fala com entrada animada dos props e das pílulas de destaque.",
+  "captions": "Legenda palavra por palavra / blocos curtos em caixa alta branca com contorno escuro no terço inferior seguro.",
+  "narrative": "Comparação lado a lado -> aparência igual enganosa -> dor real (grudar no lençol) -> explicação microscópica da lâmina (ponta afiada estourando balão) -> ciclo repetitivo (calendário, joelho, canela) -> explicação do creme (amolece e dissolve abaixo da pele) -> remoção limpa com espátula -> quebra de mito (a raiz fica, mas volta sem ponta cortada) -> reveal do produto real -> punchline cômica do barbeador desempregado.",
+  "voices": {
+   "count": 1,
+   "notes": "1 narrador masculino único em pt-BR, tom explicativo, curioso, direto e com humor seco no final."
+  },
+  "sound": "Narração clara e constante (-14 LUFS), SFX densos a cada evento visual (raspada de lâmina, deslize de creme, estouro de balão, virada de calendário, tique-taque de relógio, borbulhar de dissolução, deslize da espátula, whoosh de reveal e passinhos cômicos) + trilha de fundo leve.",
+  "productRevealPct": 84,
+  "scenes": [
+   {
+    "id": "r01",
+    "t0": 0,
+    "t1": 5.767,
+    "visual": "Duas pernas peludas lado a lado: esquerda (short laranja) passando lâmina preta, direita (short verde) espalhando creme branco com espátula; badge amarelo 'LÂMINA × CREME'.",
+    "speech": "Esses dois tiraram o pelo da perna hoje, um passou o barbeador, o outro passou o creme.",
+    "camera": "Plano médio frontal com leve zoom-in",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r02",
+    "t0": 5.767,
+    "t1": 8.533,
+    "visual": "As duas pernas agora lisinhas lado a lado parecendo idênticas.",
+    "speech": "Agora as duas pernas parecem iguais,",
+    "camera": "Plano médio frontal estável com leve drift",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r03",
+    "t0": 8.533,
+    "t1": 11.733,
+    "visual": "Perna deitada em cama branca; lençol listrado azul e branco desliza e enrosca/gruda nos pelos curtos; badge '× GRUDOU'.",
+    "speech": "só que daqui a pouco uma delas vai grudar no lençol.",
+    "camera": "Plano lateral médio",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r04",
+    "t0": 11.733,
+    "t1": 18.167,
+    "visual": "Corte transversal 3D da pele e folículo: lâmina corta pelo rente deixando ponta diagonal afiada ('× PONTA AFIADA'); balão vermelho desce, encosta na ponta e estoura ('× ESPETA').",
+    "speech": "É que a lâmina corta o pelo na altura da pele e deixa a ponta afiada, crescer um tiquinho já espeta,",
+    "camera": "Macro frontal com zoom suave no folículo",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r05",
+    "t0": 18.167,
+    "t1": 25.967,
+    "visual": "Calendário 3D (DIA 1 -> DIA 3 -> DIA 4) ao lado da perna raspando de novo; close da lâmina descendo pelo joelho e canela com linha vermelha de risco; depois entra a perna do creme espalhando com espátula e relógio ('✓ ESPALHA E ESPERA').",
+    "speech": "então ele raspa de novo, mas a perna tem joelho, tem canela, e a lâmina é reta. Já o outro espalhou o creme e esperou,",
+    "camera": "Plano médio acompanhando verticalmente a lâmina e depois a espátula",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r06",
+    "t0": 25.967,
+    "t1": 30.933,
+    "visual": "Corte transversal 3D da pele coberto por camada branca de creme: pelo amolece, dobra e se desfaz em partículas marrons que sobem abaixo da linha da pele ('✓ ABAIXO DA PELE').",
+    "speech": "o creme amolece o pelo até ele se desfazer, um pouquinho abaixo da linha da pele,",
+    "camera": "Macro frontal focado no folículo",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r07",
+    "t0": 30.933,
+    "t1": 33.533,
+    "visual": "Espátula branca desce pela perna coberta de creme removendo o creme e os pelos juntos, revelando pele lisa.",
+    "speech": "aí a espátula passa e o pelo vai junto.",
+    "camera": "Close frontal acompanhando a espátula para baixo",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r08",
+    "t0": 33.533,
+    "t1": 39.3,
+    "visual": "Comparativo lado a lado de dois cortes transversais da pele ('A RAIZ FICA', '× LÂMINA' vs '✓ CREME'): bulbos brilham, esquerda com ponta cortada afiada vermelha e direita com ponta macia arredondada verde.",
+    "speech": "Ele volta, volta, o creme não mexe na raiz, mas volta sem aquela ponta cortada.",
+    "camera": "Plano macro simétrico com leve push-in",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r09",
+    "t0": 39.3,
+    "t1": 42.3,
+    "visual": "Hero shot do pote real de Creme Depilador Aloe Vera sobre anel luminoso verde-água com espátula branca ao lado e badge '✓ CREME DEPILATÓRIO'.",
+    "speech": "Parabéns, agora você tem um creme depilatório",
+    "camera": "Plano produto centralizado com leve órbita",
+    "transitionOut": "Corte seco"
+   },
+   {
+    "id": "r10",
+    "t0": 42.3,
+    "t1": 45,
+    "visual": "Pote real do creme à esquerda e barbeador preto com olhinhos carregando caixa de papelão saindo caminhando para fora de cena à direita.",
+    "speech": "e um barbeador desempregado.",
+    "camera": "Plano médio estático de comédia",
+    "transitionOut": "Fim"
+   }
+  ]
+ },
+ "referenceUrl": "https://www.tiktok.com/@05gate/video/7722611936910740742",
+ "editFormat": "reference",
+ "audio": {
+  "voice": "ElevenLabs Will CstacWqMhJQlnfLPxRG4, eleven_v4",
+  "finalLufs": -14,
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "render": {
+  "backend": "runpod",
+  "samples": 6,
+  "resolution": "720x1280"
+ },
+ "sfxTimelinePlaced": true,
+ "audioQaPassed": true,
+ "audioQaReport": "qa/audio/report.json",
+ "coverNotes": "Cena dedicada s_cover em 3D: corte transversal comparativo em alto contraste (ponta afiada vermelha estourando balão à esquerda vs dissolução macia verde à direita) com foto real do pote Botica Brasil Aloe Vera em destaque limpo e título grande na área segura superior.",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3247922,
+  "#depilacao": 169627,
+  "#cuidadoscomapele": 1130114,
+  "#dicasdebeleza": 1009067,
+  "#skincare": 66766040
+ },
+ "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto."
+}

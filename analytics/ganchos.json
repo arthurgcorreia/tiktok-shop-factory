@@ -603,6 +603,14 @@
       "hook": "Eu escovo os dentes andando pela casa inteira. Você também faz isso?",
       "caption": "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos",
       "source": "deliveries/escova-eletrica-pegadas-3d-v1/deliverable.json"
+    },
+    {
+      "slug": "creme-depilatorio-aloe-vera-3d-v1",
+      "date": "2026-12-28",
+      "format": "3d",
+      "hook": "Esses dois tiraram o pelo da perna hoje. Um usou lâmina, o outro passou creme.",
+      "caption": "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare",
+      "source": "deliveries/creme-depilatorio-aloe-vera-3d-v1/deliverable.json"
     }
   ]
 }
