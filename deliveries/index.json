@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "serum-cilios-3d-v1",
+      "productName": "Sérum para Crescimento de Sobrancelhas e Cílios Senhor Saboeiro Roll-on 10ml - Óleo de Rícino, Alecrim e Cedro Virgínia",
+      "caption": "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza",
+      "cartCta": "SÉRUM AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-29T10:34:18Z",
+      "commitSha": "31429b90af8d4f14ed607bbecc85ab4170d3fdf5",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6979616,
+      "videoSha1": "67f7a6c3bfc65e20561759b1b0852c5e0067e307",
+      "coverBytes": 225083,
+      "coverSha1": "e2bcbca131d5219de755740b0c3150e81737d3ad",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7723737049601166613"
+    },
+    {
       "id": "kitop-fatiador-couve-surpresa-preco-v1",
       "productName": "Fatiador Legumes Kitop Corta Couve Fininho Fácil Prático",
       "caption": "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos",
