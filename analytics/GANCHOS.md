@@ -102,3 +102,4 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **kitop-fatiador-couve-surpresa-preco-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Minha couve vive esquecida na geladeira... só de preguiça de fatiar!" | **Legenda:** "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos"
 
 - **serum-cilios-3d-v1** (2026-12-29, 3D): **Gancho:** "Seu rímel deixa os cílios maiores de verdade?" | **Legenda:** "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza"
+| 2026-12-29 | `capacete-peels-urb2-mandaloriano-aura-v2` | Aura Drop Phonk (sem narração) | Texto fixo centralizado (sem narração): NÃO CLICA NO CARRINHO LARANJA SE NÃO AGUENTA + Ghost Rider em chamas no build-up de METAMORPHOSIS | Quem entendeu já clicou no carrinho laranja. #tiktokshopbrasil #moto #capacete #motociclista #motovlog |

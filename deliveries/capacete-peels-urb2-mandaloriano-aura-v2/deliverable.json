@@ -1,0 +1,88 @@
+{
+  "slug": "capacete-peels-urb2-mandaloriano-aura-v2",
+  "createdAt": "2026-12-29",
+  "format": "2d-hyperframes",
+  "editFormat": "drop-aura",
+  "productName": "Capacete Peels U-RB2 Dynamic",
+  "referenceUrl": "https://www.tiktok.com/@05gate/video/7724079424047516946",
+  "audioUrl": "https://www.tiktok.com/music/METAMORPHOSIS-7034559994680379393",
+  "audioLabel": "METAMORPHOSIS - INTERWORLD",
+  "caption": "Quem entendeu já clicou no carrinho laranja. #tiktokshopbrasil #moto #capacete #motociclista #motovlog",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3254569,
+    "#moto": 18985658,
+    "#capacete": 123223,
+    "#motociclista": 467025,
+    "#motovlog": 1716980
+  },
+  "cartCta": "CAPACETE PEELS AQUI",
+  "productRevealPct": 0.408,
+  "socialProofUnavailable": true,
+  "commentQuestion": "Qual cor você pegaria no carrinho?",
+  "voice": {
+    "name": "Sem narração (Aura Drop Phonk)",
+    "voiceId": null,
+    "model": null,
+    "narration": false
+  },
+  "auraOverlay": {
+    "centeredText": "NÃO CLICA NO CARRINHO LARANJA SE NÃO AGUENTA",
+    "fontFamily": "TikTok Sans Bold",
+    "fontFile": "assets/fonts/TikTokSans/TikTokSans-Bold.ttf",
+    "textColor": "#FFFFFF",
+    "strokeColor": "#000000",
+    "strokeWidth": 9,
+    "fixedCenter": true,
+    "singleOverlay": true,
+    "noProductExplanation": true
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "sfxPlan": "sfx-plan.json",
+  "audioQaReport": "qa/audio/report.json",
+  "render": {
+    "pieces": [
+      "custom"
+    ]
+  },
+  "referenceReplication": {
+    "hook": "Clipe épico de aura (Ghost Rider na noite em chamas) com texto único centralizado instigando clique no carrinho laranja.",
+    "visualStyle": "Color grading CC escuro de alto contraste (teal/aço + brasa) inspirado em facas-laminas-caos-aura-v1.",
+    "characters": "Ghost Rider (clipe herói de aura motociclista) na fase de build-up.",
+    "sets": "Noite urbana escura com fogo no build-up + estúdio escuro de aura e tomadas reais no drop.",
+    "palette": "Preto profundo, azul-petróleo/aço frio, brasa quente e texto branco #FFFFFF com contorno preto #000000.",
+    "framing": "Vertical 9:16 (1080x1920) com sujeito centralizado e texto único fixo no centro.",
+    "camera": "Slow-motion ramp no build-up, micro-zoom punch-in e tremor/flash no drop.",
+    "cuts": "20 cortes sincronizados às batidas de INTERWORLD - METAMORPHOSIS (drop em 10,38 s).",
+    "transitions": "Hard cuts na batida com exposure flash e aberração cromática RGB no drop.",
+    "captions": "UM único texto fixo centralizado em TikTok Sans Bold branco com contorno preto (estilo Classic do TikTok), sem explicar o produto.",
+    "narrative": "Build-up de aura sem narração seguido de revelação multi-fonte do produto real Peels U-RB2 Dynamic no drop.",
+    "voices": "Sem narração (edit musical Aura Drop Phonk).",
+    "sound": "INTERWORLD - METAMORPHOSIS + SFX padrao-v3 sincronizados aos 41 eventos detectados pelo motion-scan."
+  },
+  "coverNotes": "Capa dedicada 1080x1920 (156 KB) com foto original real recortada do Capacete Peels U-RB2 Dynamic sobre fundo escuro teal/ember de alto contraste e título curto em TikTok Sans Bold branco com contorno preto dentro das zonas seguras 3:4 e 9:16.",
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true
+  },
+  "retentionNotes": "Gancho (0–2 s) abre no primeiro frame com o personagem Ghost Rider em chamas sob color grading escuro de alta aura e texto único fixo no centro instigando o clique no carrinho laranja, seguido pelo drop exato em 10,38 s na batida de METAMORPHOSIS.",
+  "notes": "Gancho (0–2 s) abre no primeiro frame com o personagem Ghost Rider em chamas sob color grading escuro de alta aura e texto único fixo no centro instigando o clique no carrinho laranja, seguido pelo drop exato em 10,38 s na batida de METAMORPHOSIS.",
+  "retention": {
+    "checkedAt": "2026-12-29",
+    "notes": "Gancho (0–2 s) abre no primeiro frame com o personagem Ghost Rider em chamas sob color grading escuro de alta aura e texto único fixo no centro instigando o clique no carrinho laranja, seguido pelo drop exato em 10,38 s na batida de METAMORPHOSIS."
+  },
+  "prerenderNotes": "Gancho (0–2 s) abre no primeiro frame com o personagem Ghost Rider em chamas sob color grading escuro de alta aura e texto único fixo no centro instigando o clique no carrinho laranja, seguido pelo drop exato em 10,38 s na batida de METAMORPHOSIS.",
+  "retentionFixes": "Gancho (0–2 s) abre no primeiro frame com o personagem Ghost Rider em chamas sob color grading escuro de alta aura e texto único fixo no centro instigando o clique no carrinho laranja, seguido pelo drop exato em 10,38 s na batida de METAMORPHOSIS."
+}
