@@ -699,6 +699,14 @@
       "hook": "Já reparou que seu cabelo fica melhor depois de um dia na praia?",
       "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",
       "source": "deliveries/sea-salt-better-3d-v1/deliverable.json"
+    },
+    {
+      "slug": "kitop-fatiador-couve-surpresa-preco-v1",
+      "date": "2026-12-29",
+      "format": "surprise-reveal",
+      "hook": "Minha couve vive esquecida na geladeira... só de preguiça de fatiar!",
+      "caption": "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos",
+      "source": "deliveries/kitop-fatiador-couve-surpresa-preco-v1/deliverable.json"
     }
   ]
 }

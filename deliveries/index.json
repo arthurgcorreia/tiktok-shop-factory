@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "kitop-fatiador-couve-surpresa-preco-v1",
+      "productName": "Fatiador Legumes Kitop Corta Couve Fininho Fácil Prático",
+      "caption": "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos",
+      "cartCta": "FATIADOR KITOP AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7748015,
+      "videoSha1": "919e792c81deeb33ec79010909d1be2ec4f19d1d",
+      "coverBytes": 272311,
+      "coverSha1": "8ec5c6b28e5eb12f995d74545bed01269d71691f",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@melhores.achaadinhos/video/7588646586566085895",
+      "audioUrl": "https://www.tiktok.com/music/audio-7136534752585108230",
+      "audioLabel": "original sound - that one lyric ✱"
+    },
+    {
       "id": "sea-salt-better-3d-v1",
       "productName": "Spray Texturizador Sea Salt Better 200ml",
       "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",

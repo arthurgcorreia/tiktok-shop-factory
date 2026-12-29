@@ -1,0 +1,607 @@
+{
+  "slug": "kitop-fatiador-couve-surpresa-preco-v1",
+  "createdAt": "2026-12-29",
+  "format": "2d-hyperframes",
+  "productName": "Fatiador Legumes Kitop Corta Couve Fininho Fácil Prático",
+  "caption": "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos",
+  "cartCta": "FATIADOR KITOP AQUI",
+  "spokenCta": "Toca em fatiador Kitop aqui embaixo.",
+  "commentQuestion": "Você também chutaria mais caro?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3659,
+  "files": {
+    "video": "video-web.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Roberta (Gudi) e Will",
+    "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo; atempo 1.05; loudnorm True",
+    "cast": [
+      {
+        "speaker": "carla",
+        "name": "Roberta (Gudi)",
+        "voiceName": "Roberta (Gudi)",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "role": "Mulher que deixa de preparar verduras pela demora de cortar",
+        "why": "Personagem cotidiana que se surpreende com o preço",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "leo",
+        "name": "Will",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "role": "Irmão que mostra o fatiador Kitop",
+        "why": "Conduz a revelação em conversa natural",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "satisfyingResult": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "followsReferenceConstruction": "Formato surprise-reveal solicitado: parte do problema de fatiar verduras e chega ao custo-benefício, como a referência, com demonstrações reais.",
+    "hookHowItWorks2s": "Primeiro frame já mostra Star-Lord incrédulo; Carla fala desde o início da couve esquecida na geladeira.",
+    "realProductCutoutLate": "Somente vídeos e fotos reais; revelação no drop em 11.50 s (36.6%).",
+    "socialProof": "Sem selo de vendas ou avaliação inventado.",
+    "commentQuestion": "Você também chutaria mais caro?",
+    "visualChangeEvery3s": "Mudança visual a cada 2.5 s ou menos, com 21 planos.",
+    "noAiImageVideo": "Nenhuma imagem de produto gerada por IA ou modelada na edição.",
+    "sfxLayerStandard": "Efeitos da sound-library sincronizados aos eventos visuais.",
+    "cartCtaFormat": "FATIADOR KITOP AQUI.",
+    "maxFiveHashtags": "Cinco hashtags verificadas no TikTok.",
+    "coverDeliverable": "Capa dedicada: PAGARIA 60 REAIS? CUSTOU R$ 18,90!",
+    "relatableCharacter": "Carla deixa a couve esquecida na geladeira por preguiça de fatiar.",
+    "satisfyingResult": "Demonstrações reais do fatiador cortando verduras e legumes em tirinhas."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Minha couve vive esquecida na geladeira... só de preguiça de fatiar! Quanto você pagaria pra cortar tudo isso rapidinho? Ah, um fatiador bom desses... uns sessenta reais, no mínimo! Fatiador Kitop, por dezoito reais e noventa! Sério?! Eu chutaria bem mais caro! Olha a couve e o repolho saindo em tirinhas fininhas. E serve pra outros legumes também? Serve, sim! É manual, cabe na gaveta e tem várias cores. Confere o preço de hoje: você também chutaria mais caro? Toca em fatiador Kitop aqui embaixo.",
+  "research": {
+    "whyProduct": "Fatiador manual de cozinha com forte apelo de preço e 273,7 mil vendas no ranking de cozinha do TikTok Shop BR no SoldTrack em 28/12/2026; referência com 82.800 visualizações.",
+    "priceRange": "SoldTrack BR registrou R$ 18,90 em 28/12/2026 para o mesmo produto. O final do vídeo convida a conferir o preço de hoje.",
+    "soldCount": 273700,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://www.tiktok.com/@melhores.achaadinhos/video/7588646586566085895",
+  "referenceReplication": {
+    "hook": "A referência abre com o corte rápido e pergunta se fatiar repolho sempre vira bagunça. A adaptação abre com Star-Lord incrédulo e Carla reclamando da couve esquecida na geladeira por preguiça de fatiar.",
+    "visualStyle": "A referência usa closes de cozinha; nenhum trecho dela entra nesta edição porque contém imagens geradas. A adaptação usa reações famosas e somente vídeos e fotos reais do produto, com alto contraste, vinheta e tipografia em maiúsculas com brilho.",
+    "characters": "Diálogo entre irmãos: Carla deixa de preparar verduras pela demora, e Léo revela o fatiador. Reações de Star-Lord, Confused Math Lady, The Rock, LeBron James, Lula Molusco, Hashirama e Mind blown.",
+    "sets": "Fundos animados nas reações; cozinhas reais nos vídeos do produto e fotos do anúncio, da Distribuidora Kitop e da Shop Uruará.",
+    "palette": "Cores que mudam com a tensão antes da revelação e novas cores após o drop.",
+    "framing": "Vertical 1080x1920, 30 fps. Painéis amplos na região central e título na parte superior, separado dos rostos e do produto.",
+    "camera": "Aproximações, rampas de velocidade, zoom de impacto e tremor direcional nas batidas.",
+    "cuts": "A referência alterna cortes de repolho e resultados. Esta edição tem 21 planos; produto revelado em 11.50 s.",
+    "transitions": "Cortes rápidos, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Títulos cinéticos em maiúsculas acompanham o diálogo e mudam de cor conforme a tensão.",
+    "narrative": "A referência parte do problema de fatiar e termina destacando o preço. Esta adaptação parte da preguiça de fatiar couve, constrói expectativa com um palpite de sessenta reais, revela o Fatiador Kitop por R$ 18,90 e mostra o uso real.",
+    "voices": "Duas vozes distintas: Carla (Roberta (Gudi)) e Léo (Will), em diálogo com entonações específicas.",
+    "sound": "original sound - that one lyric ✱; música reduzida antes do drop e completa na revelação; efeitos sonoros sincronizados."
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "cast": [
+      {
+        "speaker": "carla",
+        "name": "Roberta (Gudi)",
+        "voiceName": "Roberta (Gudi)",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "role": "Mulher que deixa de preparar verduras pela demora de cortar",
+        "why": "Personagem cotidiana que se surpreende com o preço",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "leo",
+        "name": "Will",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "role": "Irmão que mostra o fatiador Kitop",
+        "why": "Conduz a revelação em conversa natural",
+        "model": "eleven_v4"
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "speaker": "carla",
+        "text": "Minha couve vive esquecida na geladeira... só de preguiça de fatiar!",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "voiceName": "Roberta (Gudi)",
+        "emotion": "frustração divertida",
+        "intonation": "Entrada imediata e exagerada, com pequena pausa cômica",
+        "emphasis": [
+          "esquecida na geladeira"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 0.04,
+        "end": 4.162
+      },
+      {
+        "sceneId": "s02",
+        "speaker": "leo",
+        "text": "Quanto você pagaria pra cortar tudo isso rapidinho?",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "emotion": "curiosidade",
+        "intonation": "Pergunta descontraída com subida no final",
+        "emphasis": [
+          "Quanto"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 4.262,
+        "end": 7.17
+      },
+      {
+        "sceneId": "s03",
+        "speaker": "carla",
+        "text": "Ah, um fatiador bom desses... uns sessenta reais, no mínimo!",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "voiceName": "Roberta (Gudi)",
+        "emotion": "certeza",
+        "intonation": "Pequena hesitação e afirmação convicta",
+        "emphasis": [
+          "sessenta reais"
+        ],
+        "pauses": "Pausa de 150 ms ao final",
+        "start": 7.27,
+        "end": 11.344
+      },
+      {
+        "sceneId": "s04",
+        "speaker": "leo",
+        "text": "Fatiador Kitop, por dezoito reais e noventa!",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "emotion": "empolgação",
+        "intonation": "Anúncio enérgico no começo do drop",
+        "emphasis": [
+          "dezoito reais e noventa"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 11.54,
+        "end": 14.427
+      },
+      {
+        "sceneId": "s05",
+        "speaker": "carla",
+        "text": "Sério?! Eu chutaria bem mais caro!",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "voiceName": "Roberta (Gudi)",
+        "emotion": "incredulidade",
+        "intonation": "Exclamação alta e surpresa imediata",
+        "emphasis": [
+          "Sério"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 14.527,
+        "end": 16.905
+      },
+      {
+        "sceneId": "s06",
+        "speaker": "leo",
+        "text": "Olha a couve e o repolho saindo em tirinhas fininhas.",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "emotion": "apresentação",
+        "intonation": "Tom animado e claro",
+        "emphasis": [
+          "tirinhas fininhas"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 17.005,
+        "end": 19.916
+      },
+      {
+        "sceneId": "s07",
+        "speaker": "carla",
+        "text": "E serve pra outros legumes também?",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "voiceName": "Roberta (Gudi)",
+        "emotion": "curiosidade",
+        "intonation": "Pergunta rápida e ascendente",
+        "emphasis": [
+          "outros legumes"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 20.016,
+        "end": 21.864
+      },
+      {
+        "sceneId": "s08",
+        "speaker": "leo",
+        "text": "Serve, sim! É manual, cabe na gaveta e tem várias cores.",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "emotion": "confirmação",
+        "intonation": "Enumeração leve e natural",
+        "emphasis": [
+          "manual"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 21.964,
+        "end": 25.749
+      },
+      {
+        "sceneId": "s09",
+        "speaker": "carla",
+        "text": "Confere o preço de hoje: você também chutaria mais caro?",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "voiceName": "Roberta (Gudi)",
+        "emotion": "convite",
+        "intonation": "Pergunta amigável ao público",
+        "emphasis": [
+          "preço de hoje"
+        ],
+        "pauses": "Pausa de 100 ms ao final",
+        "start": 25.849,
+        "end": 28.551
+      },
+      {
+        "sceneId": "s10",
+        "speaker": "leo",
+        "text": "Toca em fatiador Kitop aqui embaixo.",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "emotion": "chamada",
+        "intonation": "Final claro e sorridente",
+        "emphasis": [
+          "aqui embaixo"
+        ],
+        "pauses": "Pausa de 0 ms ao final",
+        "start": 28.651,
+        "end": 30.536
+      }
+    ],
+    "copyNotes": "O gancho já no primeiro segundo fala da couve esquecida na geladeira, com uma reação de incredulidade no primeiro frame. O personagem cotidiano aparece em situações reais de cozinha e reações famosas, antes e depois da revelação. O palpite de preço cria suspense até o drop, e cortes curtos alternam vídeos e fotos reais do mesmo fatiador. O fechamento convida o público a conferir o preço atual e responder a uma pergunta. Preço de R$ 18,90 registrado pelo SoldTrack BR em 28/12/2026; o final pede para conferir o preço de hoje."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@melhores.achaadinhos/video/7588646586566085895",
+    "referenceViews": 82800,
+    "formatObserved": "ai",
+    "editFormat": "surprise-reveal",
+    "durationS": 31.433333333333334,
+    "hook": "A referência abre com o corte rápido e pergunta se fatiar repolho sempre vira bagunça. A adaptação abre com Star-Lord incrédulo e Carla reclamando da couve esquecida na geladeira por preguiça de fatiar.",
+    "visualStyle": "A referência usa closes de cozinha; nenhum trecho dela entra nesta edição porque contém imagens geradas. A adaptação usa reações famosas e somente vídeos e fotos reais do produto, com alto contraste, vinheta e tipografia em maiúsculas com brilho.",
+    "characters": "Diálogo entre irmãos: Carla deixa de preparar verduras pela demora, e Léo revela o fatiador. Reações de Star-Lord, Confused Math Lady, The Rock, LeBron James, Lula Molusco, Hashirama e Mind blown.",
+    "sets": "Fundos animados nas reações; cozinhas reais nos vídeos do produto e fotos do anúncio, da Distribuidora Kitop e da Shop Uruará.",
+    "palette": "Cores que mudam com a tensão antes da revelação e novas cores após o drop.",
+    "framing": "Vertical 1080x1920, 30 fps. Painéis amplos na região central e título na parte superior, separado dos rostos e do produto.",
+    "camera": "Aproximações, rampas de velocidade, zoom de impacto e tremor direcional nas batidas.",
+    "cuts": "A referência alterna cortes de repolho e resultados. Esta edição tem 21 planos; produto revelado em 11.50 s.",
+    "transitions": "Cortes rápidos, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+    "captions": "Títulos cinéticos em maiúsculas acompanham o diálogo e mudam de cor conforme a tensão.",
+    "narrative": "A referência parte do problema de fatiar e termina destacando o preço. Esta adaptação parte da preguiça de fatiar couve, constrói expectativa com um palpite de sessenta reais, revela o Fatiador Kitop por R$ 18,90 e mostra o uso real.",
+    "voices": "Duas vozes distintas: Carla (Roberta (Gudi)) e Léo (Will), em diálogo com entonações específicas.",
+    "sound": "original sound - that one lyric ✱; música reduzida antes do drop e completa na revelação; efeitos sonoros sincronizados.",
+    "productSources": [
+      {
+        "type": "photo",
+        "creator": "Distribuidora Kitop",
+        "url": "https://distribuidorakitop.com.br/produtos/fatiador-de-legumes-kitop-corta-couve-repolho-fino-pratico/",
+        "imageUrl": "https://dcdn-us.mitiendanube.com/stores/007/165/858/products/2148a492309aaef6bcacf4f7158d642a-89ae101553aa3abd1217685930699094-1024-1024-9f7f602281580bb7fe17689174905041-640-0.webp",
+        "productId": "1731979629535528736",
+        "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+      },
+      {
+        "type": "video",
+        "creator": "priscilagregolin",
+        "url": "https://www.tiktok.com/@priscilagregolin/video/7621163304752516373",
+        "productId": "1731979629535528736",
+        "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+      },
+      {
+        "type": "video",
+        "creator": "darkachados7",
+        "url": "https://www.tiktok.com/@darkachados7/video/7659562103333834004",
+        "productId": "1731979629535528736",
+        "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+      },
+      {
+        "type": "video",
+        "creator": "shoppingtime_0ficial",
+        "url": "https://www.tiktok.com/@shoppingtime_0ficial/video/7600519299945467143",
+        "productId": "1731979629535528736",
+        "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+      },
+      {
+        "type": "video",
+        "creator": "rosemary.moraes6",
+        "url": "https://www.tiktok.com/@rosemary.moraes6/video/7594247601654942996",
+        "productId": "1731979629535528736",
+        "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+      },
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop",
+        "url": "https://shop.tiktok.com/br/pdp/1731979629535528736",
+        "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a90a45d4a4c84998a2faa5de733edbf8~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my&from=1633393732",
+        "productId": "1731979629535528736",
+        "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+      },
+      {
+        "type": "photo",
+        "creator": "Shop Uruará",
+        "url": "https://shopuruara.com.br/produto.php?id=13032030234",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3si3ribqvvf92",
+        "productId": "1731979629535528736",
+        "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+      },
+      {
+        "type": "photo",
+        "creator": "Galeria original da cesta amarela do TikTok Shop",
+        "url": "https://shop.tiktok.com/br/pdp/1731979629535528736",
+        "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0f87deea3c7847c9846ff8f4d86816ee~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my&from=1633393732",
+        "productId": "1731979629535528736",
+        "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+      }
+    ],
+    "scenes": [
+      {
+        "id": "r01",
+        "t0": 0,
+        "t1": 3.83,
+        "visual": "Fatiador com várias lâminas corta repolho sobre uma tábua.",
+        "speech": "",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r02",
+        "t0": 3.83,
+        "t1": 7.67,
+        "visual": "Mãos mostram o repolho cortado; texto pergunta se cortar repolho sempre vira bagunça.",
+        "speech": "",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r03",
+        "t0": 7.67,
+        "t1": 11.5,
+        "visual": "Close do fatiador cortando tiras finas.",
+        "speech": "",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r04",
+        "t0": 11.5,
+        "t1": 15.33,
+        "visual": "O produto é usado sobre uma tigela para cortar mais repolho.",
+        "speech": "",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r05",
+        "t0": 15.33,
+        "t1": 19.17,
+        "visual": "Fatiador apoiado sobre uma metade de repolho; texto destaca o custo-benefício.",
+        "speech": "",
+        "camera": "Close vertical.",
+        "transitionOut": "corte"
+      },
+      {
+        "id": "r06",
+        "t0": 19.17,
+        "t1": 23.0,
+        "visual": "Tiras de repolho roxo servidas em um prato; o texto sobre o preço continua.",
+        "speech": "",
+        "camera": "Close vertical.",
+        "transitionOut": "fim"
+      }
+    ],
+    "productMedia": "4 vídeos reais de 4 criadores diferentes do TikTok e 4 fotos reais do anúncio do TikTok Shop, da Distribuidora Kitop e da Shop Uruará."
+  },
+  "referenceUrl": "https://www.tiktok.com/@melhores.achaadinhos/video/7588646586566085895",
+  "editFormat": "surprise-reveal",
+  "audio": {
+    "voice": "ElevenLabs Roberta (Gudi) e Will, eleven_v4",
+    "finalLufs": -14,
+    "cast": [
+      {
+        "speaker": "carla",
+        "name": "Roberta (Gudi)",
+        "voiceName": "Roberta (Gudi)",
+        "voiceId": "ohZOfA9iwlZ5nOsoY7LB",
+        "role": "Mulher que deixa de preparar verduras pela demora de cortar",
+        "why": "Personagem cotidiana que se surpreende com o preço",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "leo",
+        "name": "Will",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "role": "Irmão que mostra o fatiador Kitop",
+        "why": "Conduz a revelação em conversa natural",
+        "model": "eleven_v4"
+      }
+    ],
+    "audioUrl": "https://www.tiktok.com/music/audio-7136534752585108230",
+    "audioLabel": "original sound - that one lyric ✱"
+  },
+  "render": {
+    "engine": "OpenCV + FFmpeg",
+    "backend": "local",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 31.433333333333334,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920",
+    "pieces": [
+      "custom"
+    ]
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Capa dedicada com fundo verde e círculo amarelo, título PAGARIA 60 REAIS? CUSTOU R$ 18,90! no topo, recorte de foto real do Fatiador Kitop ao centro e nome do produto abaixo. Sem rostos.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3251953,
+    "#cozinha": 2497851,
+    "#dicasdecozinha": 99844,
+    "#receitas": 1508111,
+    "#achadinhos": 7389127
+  },
+  "audioUrl": "https://www.tiktok.com/music/audio-7136534752585108230",
+  "audioLabel": "original sound - that one lyric ✱",
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+  "referenceViews": 82800,
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Distribuidora Kitop",
+      "url": "https://distribuidorakitop.com.br/produtos/fatiador-de-legumes-kitop-corta-couve-repolho-fino-pratico/",
+      "imageUrl": "https://dcdn-us.mitiendanube.com/stores/007/165/858/products/2148a492309aaef6bcacf4f7158d642a-89ae101553aa3abd1217685930699094-1024-1024-9f7f602281580bb7fe17689174905041-640-0.webp",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    },
+    {
+      "type": "video",
+      "creator": "priscilagregolin",
+      "url": "https://www.tiktok.com/@priscilagregolin/video/7621163304752516373",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "video",
+      "creator": "darkachados7",
+      "url": "https://www.tiktok.com/@darkachados7/video/7659562103333834004",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "video",
+      "creator": "shoppingtime_0ficial",
+      "url": "https://www.tiktok.com/@shoppingtime_0ficial/video/7600519299945467143",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "video",
+      "creator": "rosemary.moraes6",
+      "url": "https://www.tiktok.com/@rosemary.moraes6/video/7594247601654942996",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop",
+      "url": "https://shop.tiktok.com/br/pdp/1731979629535528736",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a90a45d4a4c84998a2faa5de733edbf8~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my&from=1633393732",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    },
+    {
+      "type": "photo",
+      "creator": "Shop Uruará",
+      "url": "https://shopuruara.com.br/produto.php?id=13032030234",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3si3ribqvvf92",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop",
+      "url": "https://shop.tiktok.com/br/pdp/1731979629535528736",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0f87deea3c7847c9846ff8f4d86816ee~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my&from=1633393732",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    }
+  ],
+  "reactionSources": [
+    {
+      "clip": "r_starlord",
+      "name": "Star-Lord incrédulo (Guardiões da Galáxia)",
+      "title": "Star lord what meme",
+      "url": "https://www.youtube.com/watch?v=bOuc02gPmBw"
+    },
+    {
+      "clip": "r_math",
+      "name": "Confused Math Lady",
+      "title": "Confused Math Lady woman Meme (WITH SOUND)",
+      "url": "https://www.youtube.com/watch?v=hlLzgUn5tPI"
+    },
+    {
+      "clip": "r_rock",
+      "name": "The Rock levantando a sobrancelha",
+      "title": "The rock meme template || Rock eyebrow meme template",
+      "url": "https://www.youtube.com/watch?v=0mWGFNZxgko"
+    },
+    {
+      "clip": "r_lebron",
+      "name": "LeBron James surpreso",
+      "title": "That one Lebron meme",
+      "url": "https://www.youtube.com/watch?v=-fgL_rNwa5Y"
+    },
+    {
+      "clip": "r_squidward",
+      "name": "Lula Molusco chocado (Bob Esponja)",
+      "title": "SQUIDWARD SHOCKED MEME TEMPLATE ( REMASTERED )",
+      "url": "https://www.youtube.com/watch?v=LbkKV7GfmJo"
+    },
+    {
+      "clip": "r_naruto",
+      "name": "Hashirama surpreso (Naruto Shippuden)",
+      "title": "Hashirama finds out Tsunade is the fifth hokage Naruto shippuden 366",
+      "url": "https://www.youtube.com/watch?v=1Z7sucAVfws"
+    },
+    {
+      "clip": "r_mind",
+      "name": "Mind blown",
+      "title": "Mind blown / Mind explosion",
+      "url": "https://www.youtube.com/watch?v=9CS7j5I6aOc"
+    }
+  ],
+  "dropSeconds": 11.5,
+  "priceSource": "SoldTrack BR, ranking de cozinha, 28/12/2026.",
+  "price": 18.9,
+  "published": false,
+  "musicSource": {
+    "track": "original sound",
+    "artist": "that one lyric ✱",
+    "sourceVideoUrl": "https://www.tiktok.com/@rudeus.q/video/7265431661372804385",
+    "sourceViews": 73700000
+  },
+  "productPhotoNote": "Fotos reais da galeria original da cesta amarela do TikTok Shop, da Distribuidora Kitop e da Shop Uruará, todas do mesmo fatiador manual Kitop corta-couve.",
+  "retentionFixes": [
+    "Primeiro frame já mostra Star-Lord incrédulo; Carla fala desde o início da couve esquecida na geladeira.",
+    "A pergunta sobre quanto pagar e o palpite de sessenta reais aumentam a expectativa antes da revelação.",
+    "Mudança visual a cada 2.5 s ou menos, com 21 planos.",
+    "Produto real revelado aos 11.50 s; depois, alternância entre vídeos de quatro criadores e fotos de três fontes.",
+    "Pergunta final convida o público a conferir o preço atual e comentar se chutaria mais caro.",
+    "Final curto após a última fala, com o fatiador real em vídeo."
+  ],
+  "visualReview": "Revisão visual dos 21 planos no video-web.mp4: início, meio e fim de cada plano, cortes, flash branco do drop e capa dedicada. Painéis centralizados para não cortar as bordas e trecho de LeBron James ajustado para mostrar o rosto. Textos legíveis, sem cobrir rostos. Produto mostrado somente com quatro vídeos reais de quatro criadores do TikTok e quatro fotos reais do anúncio do TikTok Shop, da Distribuidora Kitop e da Shop Uruará.",
+  "productId": "1731979629535528736"
+}

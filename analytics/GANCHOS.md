@@ -98,3 +98,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **adesivo-hidrocoloide-espinhas-3d-v1** (2026-12-29, 3D): **Gancho:** "Que mágica esse adesivo faz na espinha?" | **Legenda:** "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne"
 
 - **sea-salt-better-3d-v1** (2026-12-29, 3D): **Gancho:** "Já reparou que seu cabelo fica melhor depois de um dia na praia?" | **Legenda:** "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados"
+
+- **kitop-fatiador-couve-surpresa-preco-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Minha couve vive esquecida na geladeira... só de preguiça de fatiar!" | **Legenda:** "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos"

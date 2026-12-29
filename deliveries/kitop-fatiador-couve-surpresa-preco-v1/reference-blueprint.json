@@ -1,0 +1,142 @@
+{
+  "status": "ready",
+  "createdAt": "2026-12-29",
+  "original": false,
+  "referenceUrl": "https://www.tiktok.com/@melhores.achaadinhos/video/7588646586566085895",
+  "referenceViews": 82800,
+  "formatObserved": "ai",
+  "editFormat": "surprise-reveal",
+  "durationS": 31.433333333333334,
+  "hook": "A referência abre com o corte rápido e pergunta se fatiar repolho sempre vira bagunça. A adaptação abre com Star-Lord incrédulo e Carla reclamando da couve esquecida na geladeira por preguiça de fatiar.",
+  "visualStyle": "A referência usa closes de cozinha; nenhum trecho dela entra nesta edição porque contém imagens geradas. A adaptação usa reações famosas e somente vídeos e fotos reais do produto, com alto contraste, vinheta e tipografia em maiúsculas com brilho.",
+  "characters": "Diálogo entre irmãos: Carla deixa de preparar verduras pela demora, e Léo revela o fatiador. Reações de Star-Lord, Confused Math Lady, The Rock, LeBron James, Lula Molusco, Hashirama e Mind blown.",
+  "sets": "Fundos animados nas reações; cozinhas reais nos vídeos do produto e fotos do anúncio, da Distribuidora Kitop e da Shop Uruará.",
+  "palette": "Cores que mudam com a tensão antes da revelação e novas cores após o drop.",
+  "framing": "Vertical 1080x1920, 30 fps. Painéis amplos na região central e título na parte superior, separado dos rostos e do produto.",
+  "camera": "Aproximações, rampas de velocidade, zoom de impacto e tremor direcional nas batidas.",
+  "cuts": "A referência alterna cortes de repolho e resultados. Esta edição tem 21 planos; produto revelado em 11.50 s.",
+  "transitions": "Cortes rápidos, flash branco no drop e flashes curtos com tremor em batidas selecionadas.",
+  "captions": "Títulos cinéticos em maiúsculas acompanham o diálogo e mudam de cor conforme a tensão.",
+  "narrative": "A referência parte do problema de fatiar e termina destacando o preço. Esta adaptação parte da preguiça de fatiar couve, constrói expectativa com um palpite de sessenta reais, revela o Fatiador Kitop por R$ 18,90 e mostra o uso real.",
+  "voices": "Duas vozes distintas: Carla (Roberta (Gudi)) e Léo (Will), em diálogo com entonações específicas.",
+  "sound": "original sound - that one lyric ✱; música reduzida antes do drop e completa na revelação; efeitos sonoros sincronizados.",
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Distribuidora Kitop",
+      "url": "https://distribuidorakitop.com.br/produtos/fatiador-de-legumes-kitop-corta-couve-repolho-fino-pratico/",
+      "imageUrl": "https://dcdn-us.mitiendanube.com/stores/007/165/858/products/2148a492309aaef6bcacf4f7158d642a-89ae101553aa3abd1217685930699094-1024-1024-9f7f602281580bb7fe17689174905041-640-0.webp",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    },
+    {
+      "type": "video",
+      "creator": "priscilagregolin",
+      "url": "https://www.tiktok.com/@priscilagregolin/video/7621163304752516373",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "video",
+      "creator": "darkachados7",
+      "url": "https://www.tiktok.com/@darkachados7/video/7659562103333834004",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "video",
+      "creator": "shoppingtime_0ficial",
+      "url": "https://www.tiktok.com/@shoppingtime_0ficial/video/7600519299945467143",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "video",
+      "creator": "rosemary.moraes6",
+      "url": "https://www.tiktok.com/@rosemary.moraes6/video/7594247601654942996",
+      "productId": "1731979629535528736",
+      "match": "Mesmo identificador de produto na cesta amarela do TikTok Shop."
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop",
+      "url": "https://shop.tiktok.com/br/pdp/1731979629535528736",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a90a45d4a4c84998a2faa5de733edbf8~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my&from=1633393732",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    },
+    {
+      "type": "photo",
+      "creator": "Shop Uruará",
+      "url": "https://shopuruara.com.br/produto.php?id=13032030234",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3si3ribqvvf92",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    },
+    {
+      "type": "photo",
+      "creator": "Galeria original da cesta amarela do TikTok Shop",
+      "url": "https://shop.tiktok.com/br/pdp/1731979629535528736",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0f87deea3c7847c9846ff8f4d86816ee~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my&from=1633393732",
+      "productId": "1731979629535528736",
+      "match": "Fatiador manual Kitop corta-couve, mesmo modelo da cesta amarela."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "r01",
+      "t0": 0,
+      "t1": 3.83,
+      "visual": "Fatiador com várias lâminas corta repolho sobre uma tábua.",
+      "speech": "",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r02",
+      "t0": 3.83,
+      "t1": 7.67,
+      "visual": "Mãos mostram o repolho cortado; texto pergunta se cortar repolho sempre vira bagunça.",
+      "speech": "",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r03",
+      "t0": 7.67,
+      "t1": 11.5,
+      "visual": "Close do fatiador cortando tiras finas.",
+      "speech": "",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r04",
+      "t0": 11.5,
+      "t1": 15.33,
+      "visual": "O produto é usado sobre uma tigela para cortar mais repolho.",
+      "speech": "",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r05",
+      "t0": 15.33,
+      "t1": 19.17,
+      "visual": "Fatiador apoiado sobre uma metade de repolho; texto destaca o custo-benefício.",
+      "speech": "",
+      "camera": "Close vertical.",
+      "transitionOut": "corte"
+    },
+    {
+      "id": "r06",
+      "t0": 19.17,
+      "t1": 23.0,
+      "visual": "Tiras de repolho roxo servidas em um prato; o texto sobre o preço continua.",
+      "speech": "",
+      "camera": "Close vertical.",
+      "transitionOut": "fim"
+    }
+  ],
+  "productMedia": "4 vídeos reais de 4 criadores diferentes do TikTok e 4 fotos reais do anúncio do TikTok Shop, da Distribuidora Kitop e da Shop Uruará."
+}

@@ -1,0 +1,378 @@
+{
+  "fps": 30,
+  "duration": 31.433333333333334,
+  "cuts": [
+    2.4,
+    4.266666666666667,
+    5.8,
+    7.266666666666667,
+    9.033333333333333,
+    11.5,
+    12.7,
+    14.566666666666666,
+    15.6,
+    17.133333333333333,
+    18.133333333333333,
+    20.166666666666668,
+    21.2,
+    21.966666666666665,
+    23.233333333333334,
+    24.266666666666666,
+    25.8,
+    26.833333333333332,
+    28.666666666666668,
+    29.7
+  ],
+  "visualEvents": [
+    {
+      "t": 0.0,
+      "type": "hook"
+    },
+    {
+      "t": 2.4,
+      "type": "transition"
+    },
+    {
+      "t": 4.266666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 4.966666666666667,
+      "type": "appear"
+    },
+    {
+      "t": 5.233333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 5.4,
+      "type": "appear"
+    },
+    {
+      "t": 5.8,
+      "type": "transition"
+    },
+    {
+      "t": 7.266666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 7.666666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 7.966666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 8.033333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 9.033333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 10.233333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 11.5,
+      "type": "reveal"
+    },
+    {
+      "t": 12.7,
+      "type": "transition"
+    },
+    {
+      "t": 13.033333333333333,
+      "type": "zoom_out"
+    },
+    {
+      "t": 13.733333333333333,
+      "type": "appear"
+    },
+    {
+      "t": 13.933333333333334,
+      "type": "appear"
+    },
+    {
+      "t": 14.566666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 14.833333333333334,
+      "type": "appear"
+    },
+    {
+      "t": 15.6,
+      "type": "transition"
+    },
+    {
+      "t": 15.766666666666667,
+      "type": "transition"
+    },
+    {
+      "t": 15.9,
+      "type": "transition"
+    },
+    {
+      "t": 16.066666666666666,
+      "type": "appear"
+    },
+    {
+      "t": 16.466666666666665,
+      "type": "appear"
+    },
+    {
+      "t": 17.133333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 17.4,
+      "type": "zoom_in"
+    },
+    {
+      "t": 18.133333333333333,
+      "type": "transition"
+    },
+    {
+      "t": 18.266666666666666,
+      "type": "zoom_in"
+    },
+    {
+      "t": 19.033333333333335,
+      "type": "appear"
+    },
+    {
+      "t": 19.533333333333335,
+      "type": "appear"
+    },
+    {
+      "t": 20.166666666666668,
+      "type": "transition"
+    },
+    {
+      "t": 20.3,
+      "type": "zoom_out"
+    },
+    {
+      "t": 21.2,
+      "type": "transition"
+    },
+    {
+      "t": 21.966666666666665,
+      "type": "transition"
+    },
+    {
+      "t": 22.533333333333335,
+      "type": "appear"
+    },
+    {
+      "t": 23.033333333333335,
+      "type": "appear"
+    },
+    {
+      "t": 23.233333333333334,
+      "type": "transition"
+    },
+    {
+      "t": 24.266666666666666,
+      "type": "transition"
+    },
+    {
+      "t": 25.166666666666668,
+      "type": "appear"
+    },
+    {
+      "t": 25.8,
+      "type": "transition"
+    },
+    {
+      "t": 26.833333333333332,
+      "type": "transition"
+    },
+    {
+      "t": 28.666666666666668,
+      "type": "cta"
+    },
+    {
+      "t": 29.7,
+      "type": "transition"
+    },
+    {
+      "t": 29.8,
+      "type": "zoom_out"
+    }
+  ],
+  "shots": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 2.4,
+      "source": "r_starlord",
+      "sourceStart": 0.15,
+      "text": "COUVE ESQUECIDA NA GELADEIRA?!"
+    },
+    {
+      "index": 1,
+      "start": 2.4,
+      "end": 4.266666666666667,
+      "source": "r_math",
+      "sourceStart": 4.1,
+      "text": "PREGUIÇA DE FATIAR!"
+    },
+    {
+      "index": 2,
+      "start": 4.266666666666667,
+      "end": 5.8,
+      "source": "r_rock",
+      "sourceStart": 0.05,
+      "text": "QUANTO VOCÊ PAGARIA?"
+    },
+    {
+      "index": 3,
+      "start": 5.8,
+      "end": 7.266666666666667,
+      "source": "r_lebron",
+      "sourceStart": 4.6,
+      "text": "PRA CORTAR RAPIDINHO?"
+    },
+    {
+      "index": 4,
+      "start": 7.266666666666667,
+      "end": 9.033333333333333,
+      "source": "r_squidward",
+      "sourceStart": 0.0,
+      "text": "UM FATIADOR BOM DESSES..."
+    },
+    {
+      "index": 5,
+      "start": 9.033333333333333,
+      "end": 11.5,
+      "source": "r_naruto",
+      "sourceStart": 5.1,
+      "text": "UNS 60 REAIS!"
+    },
+    {
+      "index": 6,
+      "start": 11.5,
+      "end": 12.7,
+      "source": "ph_cut",
+      "sourceStart": 0.0,
+      "text": "FATIADOR KITOP"
+    },
+    {
+      "index": 7,
+      "start": 12.7,
+      "end": 14.566666666666666,
+      "source": "k3",
+      "sourceStart": 6.6,
+      "text": "R$ 18,90!"
+    },
+    {
+      "index": 8,
+      "start": 14.566666666666666,
+      "end": 15.6,
+      "source": "r_mind",
+      "sourceStart": 9.3,
+      "text": "SÉRIO?!"
+    },
+    {
+      "index": 9,
+      "start": 15.6,
+      "end": 17.133333333333333,
+      "source": "k5",
+      "sourceStart": 11.5,
+      "text": "EU CHUTARIA BEM MAIS!"
+    },
+    {
+      "index": 10,
+      "start": 17.133333333333333,
+      "end": 18.133333333333333,
+      "source": "k8",
+      "sourceStart": 24.0,
+      "text": "COUVE FININHA!"
+    },
+    {
+      "index": 11,
+      "start": 18.133333333333333,
+      "end": 20.166666666666668,
+      "source": "k3",
+      "sourceStart": 5.0,
+      "text": "TUDO EM TIRINHAS"
+    },
+    {
+      "index": 12,
+      "start": 20.166666666666668,
+      "end": 21.2,
+      "source": "k4",
+      "sourceStart": 18.5,
+      "text": "E OUTROS LEGUMES?"
+    },
+    {
+      "index": 13,
+      "start": 21.2,
+      "end": 21.966666666666665,
+      "source": "ph_green",
+      "sourceStart": 0.0,
+      "text": "SERVE TAMBÉM!"
+    },
+    {
+      "index": 14,
+      "start": 21.966666666666665,
+      "end": 23.233333333333334,
+      "source": "k8",
+      "sourceStart": 6.0,
+      "text": "MANUAL!"
+    },
+    {
+      "index": 15,
+      "start": 23.233333333333334,
+      "end": 24.266666666666666,
+      "source": "ph_store",
+      "sourceStart": 0.0,
+      "text": "CABE NA GAVETA"
+    },
+    {
+      "index": 16,
+      "start": 24.266666666666666,
+      "end": 25.8,
+      "source": "k5",
+      "sourceStart": 2.7,
+      "text": "VÁRIAS CORES!"
+    },
+    {
+      "index": 17,
+      "start": 25.8,
+      "end": 26.833333333333332,
+      "source": "ph_red",
+      "sourceStart": 0.0,
+      "text": "CONFERE O PREÇO DE HOJE!"
+    },
+    {
+      "index": 18,
+      "start": 26.833333333333332,
+      "end": 28.666666666666668,
+      "source": "k3",
+      "sourceStart": 8.0,
+      "text": "VOCÊ CHUTARIA MAIS CARO?"
+    },
+    {
+      "index": 19,
+      "start": 28.666666666666668,
+      "end": 29.7,
+      "source": "ph_cut",
+      "sourceStart": 0.0,
+      "text": "TOCA EM FATIADOR KITOP AQUI EMBAIXO"
+    },
+    {
+      "index": 20,
+      "start": 29.7,
+      "end": 31.433333333333334,
+      "source": "k5",
+      "sourceStart": 1.5,
+      "text": "TOCA EM FATIADOR KITOP AQUI EMBAIXO"
+    }
+  ]
+}
