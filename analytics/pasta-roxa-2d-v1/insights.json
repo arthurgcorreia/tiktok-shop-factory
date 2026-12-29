@@ -1,9 +1,9 @@
 {
   "slug": "pasta-roxa-2d-v1",
   "caption": "Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 #tiktokshopbrasil #dentesbrancos #higienebucal #clareamentodental #sorriso",
-  "views": 333,
-  "avgWatch": 5.32,
-  "fullWatch": 0.011000000000000001,
+  "views": 335,
+  "avgWatch": 5.39,
+  "fullWatch": 0.01,
   "publishedAt": "2026-12-22T10:30:00-03:00",
   "postId": "7722013566265560341",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722013566265560341",
@@ -11,13 +11,13 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 143.32,
+  "ageHours": 167.0,
   "firstScene": "s01: Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores",
   "hasTimeline": true,
   "duration": 55.05,
   "at1": 0.57,
-  "at2": 0.39,
-  "at3": 0.3,
+  "at2": 0.4,
+  "at3": 0.31,
   "dropAt1": 0.43000000000000005,
   "moments": [
     {
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.39,
-      "drop": 0.61,
+      "atEnd": 0.4,
+      "drop": 0.6,
       "sceneId": "s01",
       "sceneDesc": "Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.3,
+      "atStart": 0.31,
       "atEnd": 0.17,
-      "drop": 0.12999999999999998,
+      "drop": 0.13999999999999999,
       "sceneId": "s01",
       "sceneDesc": "Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 38.149649999999994,
       "end": 41.149649999999994,
-      "atStart": 0.029812937500000008,
-      "atEnd": 0.026062937500000008,
-      "drop": 0.00375,
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0,
       "sceneId": "s13",
       "sceneDesc": "Revelação do produto real: celular sobre fundo coral mostrando recorte real Toyadent, botão Comprar e dedo clicando"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 47.9,
       "end": 52.18,
-      "atStart": 0.01366666666666667,
+      "atStart": 0.02,
       "atEnd": 0.009999999999999998,
-      "drop": 0.0036666666666666722,
+      "drop": 0.010000000000000002,
       "sceneId": "s19",
       "sceneDesc": "Fachada da escola ensolarada: Beto radiante ao lado do pedestal roxo com recorte real gigante Toyadent, oferta relâmpago, botão PASTA ROXA AQUI e seta pro carrinho"
     }
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.17999999999999994,
-      "perSecond": 0.17999999999999994,
+      "drop": 0.16999999999999993,
+      "perSecond": 0.16999999999999993,
       "fromPct": 0.57,
-      "toPct": 0.39,
+      "toPct": 0.4,
       "sceneId": "s01",
       "sceneDesc": "Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores",
       "moment": "hook",
@@ -95,8 +95,8 @@
       "toS": 3.0,
       "drop": 0.09000000000000002,
       "perSecond": 0.09000000000000002,
-      "fromPct": 0.39,
-      "toPct": 0.3,
+      "fromPct": 0.4,
+      "toPct": 0.31,
       "sceneId": "s01",
       "sceneDesc": "Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.42,
       "atStart": 1.0,
-      "atEnd": 0.2832,
-      "drop": 0.7168
+      "atEnd": 0.28900000000000003,
+      "drop": 0.711
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "wrong",
       "start": 3.42,
       "end": 6.47,
-      "atStart": 0.2832,
+      "atStart": 0.28900000000000003,
       "atEnd": 0.15590000000000004,
-      "drop": 0.12729999999999997
+      "drop": 0.1331
     },
     {
       "id": "s03",
@@ -131,8 +131,8 @@
       "start": 6.47,
       "end": 11.23,
       "atStart": 0.15590000000000004,
-      "atEnd": 0.0959,
-      "drop": 0.06000000000000004
+      "atEnd": 0.1,
+      "drop": 0.05590000000000003
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 11.23,
       "end": 13.54,
-      "atStart": 0.0959,
-      "atEnd": 0.0873,
-      "drop": 0.008599999999999997
+      "atStart": 0.1,
+      "atEnd": 0.09,
+      "drop": 0.010000000000000009
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem",
       "start": 13.54,
       "end": 16.08,
-      "atStart": 0.0873,
-      "atEnd": 0.07640000000000001,
-      "drop": 0.010899999999999993
+      "atStart": 0.09,
+      "atEnd": 0.08,
+      "drop": 0.009999999999999995
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "problem",
       "start": 16.08,
       "end": 19.61,
-      "atStart": 0.07640000000000001,
-      "atEnd": 0.065975,
-      "drop": 0.010425000000000004
+      "atStart": 0.08,
+      "atEnd": 0.07,
+      "drop": 0.009999999999999995
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "tip",
       "start": 19.61,
       "end": 20.96,
-      "atStart": 0.065975,
-      "atEnd": 0.06259999999999999,
-      "drop": 0.003375000000000017
+      "atStart": 0.07,
+      "atEnd": 0.07,
+      "drop": 0.0
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "mechanism",
       "start": 20.96,
       "end": 24.18,
-      "atStart": 0.06259999999999999,
-      "atEnd": 0.05455,
-      "drop": 0.008049999999999988
+      "atStart": 0.07,
+      "atEnd": 0.07,
+      "drop": 0.0
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "mechanism",
       "start": 24.18,
       "end": 27.13,
-      "atStart": 0.05455,
-      "atEnd": 0.039881818181818185,
-      "drop": 0.014668181818181816
+      "atStart": 0.07,
+      "atEnd": 0.04,
+      "drop": 0.030000000000000006
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "satisfying",
       "start": 27.13,
       "end": 31.32,
-      "atStart": 0.039881818181818185,
-      "atEnd": 0.03607272727272727,
-      "drop": 0.0038090909090909147
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "mechanism",
       "start": 31.32,
       "end": 34.72,
-      "atStart": 0.03607272727272727,
-      "atEnd": 0.03298181818181818,
-      "drop": 0.0030909090909090886
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "myth",
       "start": 34.72,
       "end": 38.14,
-      "atStart": 0.03298181818181818,
-      "atEnd": 0.029825,
-      "drop": 0.0031568181818181808
+      "atStart": 0.04,
+      "atEnd": 0.03,
+      "drop": 0.010000000000000002
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "product",
       "start": 38.14,
       "end": 39.5,
-      "atStart": 0.029825,
-      "atEnd": 0.028125,
-      "drop": 0.0017000000000000001
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "product",
       "start": 39.5,
       "end": 40.49,
-      "atStart": 0.028125,
-      "atEnd": 0.026887499999999998,
-      "drop": 0.0012375000000000025
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s15",
@@ -250,9 +250,9 @@
       "kind": "howto",
       "start": 40.49,
       "end": 41.84,
-      "atStart": 0.026887499999999998,
-      "atEnd": 0.025199999999999997,
-      "drop": 0.0016875000000000015
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "other",
       "start": 41.84,
       "end": 42.69,
-      "atStart": 0.025199999999999997,
-      "atEnd": 0.024137500000000003,
-      "drop": 0.001062499999999994
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s17",
@@ -270,9 +270,9 @@
       "kind": "satisfying",
       "start": 42.69,
       "end": 45.12,
-      "atStart": 0.024137500000000003,
-      "atEnd": 0.0211,
-      "drop": 0.003037500000000002
+      "atStart": 0.03,
+      "atEnd": 0.028800000000000027,
+      "drop": 0.001199999999999972
     },
     {
       "id": "s18",
@@ -280,9 +280,9 @@
       "kind": "satisfying",
       "start": 45.12,
       "end": 47.9,
-      "atStart": 0.0211,
-      "atEnd": 0.01366666666666667,
-      "drop": 0.00743333333333333
+      "atStart": 0.028800000000000027,
+      "atEnd": 0.02,
+      "drop": 0.008800000000000027
     },
     {
       "id": "s19",
@@ -290,9 +290,9 @@
       "kind": "cta",
       "start": 47.9,
       "end": 52.18,
-      "atStart": 0.01366666666666667,
+      "atStart": 0.02,
       "atEnd": 0.009999999999999998,
-      "drop": 0.0036666666666666722
+      "drop": 0.010000000000000002
     },
     {
       "id": "s20",

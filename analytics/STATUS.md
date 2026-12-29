@@ -1,9 +1,9 @@
 # Insights de retenção
 
-Estado: aguardando credenciais/aprovação da API
+Estado: baseline importado; API ainda opcional
 
-Faltam as variáveis: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN, TIKTOK_BUSINESS_ID.
+Curvas gravadas: 46. Pendentes: 28.
 
-O baseline já importado (analytics/BASELINE.md e analytics/LEARNINGS.md) continua valendo. Esta rodada não chama a API e não apaga snapshot. Quando o app da Accounts API for aprovado e os secrets existirem, o mesmo comando casa os posts que faltam e grava o snapshot de 7 dias.
+O job diário preenche o snapshot de 7 dias e casa o que ainda não tem post. Sem TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN e TIKTOK_BUSINESS_ID ele só registra que está aguardando credenciais/aprovação da API e não apaga estas curvas.
 
-Última checagem: 2026-12-28T21:56:20+00:00
+Última checagem: 2026-12-29T12:28:59+00:00

@@ -1,0 +1,228 @@
+{
+  "slug": "fone-gamer-qkz-enzo-2d-v1",
+  "caption": "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer",
+  "views": 134,
+  "avgWatch": 3.79,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-28T20:20:00-03:00",
+  "postId": "7724498683668008212",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724498683668008212",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 13.17,
+  "firstScene": "s01: Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
+  "hasTimeline": true,
+  "duration": 57.69,
+  "at1": 0.51,
+  "at2": 0.31,
+  "at3": 0.23,
+  "dropAt1": 0.49,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.31,
+      "drop": 0.69,
+      "sceneId": "s01",
+      "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.23,
+      "atEnd": 0.13,
+      "drop": 0.1,
+      "sceneId": "s01",
+      "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 47.132729999999995,
+      "end": 50.132729999999995,
+      "atStart": 0.010000000000000002,
+      "atEnd": 0.01,
+      "drop": 1.734723475976807e-18,
+      "sceneId": "s11",
+      "sceneDesc": "Foto real do QKZ Enzo + foto real do microfone do cabo com callouts MICROFONE, Gancho atrás da orelha e + CASE: MIC, GANCHO E CASE."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 0.0,
+      "end": 3.98,
+      "atStart": 1.0,
+      "atEnd": 0.1908,
+      "drop": 0.8092,
+      "sceneId": "s01",
+      "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.49,
+      "perSecond": 0.49,
+      "fromPct": 1.0,
+      "toPct": 0.51,
+      "sceneId": "s01",
+      "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.2,
+      "perSecond": 0.2,
+      "fromPct": 0.51,
+      "toPct": 0.31,
+      "sceneId": "s01",
+      "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.07999999999999999,
+      "perSecond": 0.07999999999999999,
+      "fromPct": 0.31,
+      "toPct": 0.23,
+      "sceneId": "s01",
+      "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
+      "moment": "cta",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.98,
+      "atStart": 1.0,
+      "atEnd": 0.1908,
+      "drop": 0.8092
+    },
+    {
+      "id": "s02",
+      "desc": "Radar varrendo com anéis acústicos saindo do ponto vermelho: ELE NÃO APARECEU DO NADA. / ELE FEZ BARULHO.",
+      "kind": "problem",
+      "start": 3.98,
+      "end": 8.38,
+      "atStart": 0.1908,
+      "atEnd": 0.08859999999999998,
+      "drop": 0.10220000000000001
+    },
+    {
+      "id": "s03",
+      "desc": "4 ondas coloridas (TIRO, PASSO, MÚSICA, CALL) colapsando num nó caótico no centro: TUDO EMBOLADO NA CABEÇA.",
+      "kind": "problem",
+      "start": 8.38,
+      "end": 15.38,
+      "atStart": 0.08859999999999998,
+      "atEnd": 0.04000000000000001,
+      "drop": 0.04859999999999998
+    },
+    {
+      "id": "s04",
+      "desc": "Ondas caóticas pulsando com vários ícones (?) flutuando: DE ONDE VEM?",
+      "kind": "problem",
+      "start": 15.38,
+      "end": 18.64,
+      "atStart": 0.04000000000000001,
+      "atEnd": 0.04000000000000001,
+      "drop": 0.0
+    },
+    {
+      "id": "s05",
+      "desc": "Foto real recortada do QKZ Enzo transparente entrando em destaque + callout no driver dinâmico dourado visível na carcaça cristal: QKZ ENZO. / DRIVER DINÂMICO.",
+      "kind": "product",
+      "start": 18.64,
+      "end": 25.98,
+      "atStart": 0.04000000000000001,
+      "atEnd": 0.04,
+      "drop": 6.938893903907228e-18
+    },
+    {
+      "id": "s06",
+      "desc": "Dois fones reais QKZ Enzo lado a lado (L · ESQUERDA e R · DIREITA) acendendo ondas verdes separadas: CADA LADO SEPARADO.",
+      "kind": "mechanism",
+      "start": 25.98,
+      "end": 31.92,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s07",
+      "desc": "Mira reticular verde tática travando no ponto vermelho entre os dois fones: VIRA ANTES DELE APARECER.",
+      "kind": "result",
+      "start": 31.92,
+      "end": 34.5,
+      "atStart": 0.04,
+      "atEnd": 0.035,
+      "drop": 0.0049999999999999975
+    },
+    {
+      "id": "s08",
+      "desc": "Foto real destacando a ponteira de silicone + ondas externas TV, CACHORRO e PANELA barradas antes do fone: BARULHO DA CASA FICA FORA.",
+      "kind": "mechanism",
+      "start": 34.5,
+      "end": 40.36,
+      "atStart": 0.035,
+      "atEnd": 0.01,
+      "drop": 0.025
+    },
+    {
+      "id": "s09",
+      "desc": "Onda âmbar espessa de sub-bass + brilho quente + callout Explosão que treme: GRAVE FORTE.",
+      "kind": "mechanism",
+      "start": 40.36,
+      "end": 43.64,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s10",
+      "desc": "Onda senoidal fina verde-limão de alta frequência + callout Recarga atrás da parede: AGUDO LIMPO.",
+      "kind": "mechanism",
+      "start": 43.64,
+      "end": 47.16,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s11",
+      "desc": "Foto real do QKZ Enzo + foto real do microfone do cabo com callouts MICROFONE, Gancho atrás da orelha e + CASE: MIC, GANCHO E CASE.",
+      "kind": "product",
+      "start": 47.16,
+      "end": 51.9,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "Radar tático virando e travando X laranja no inimigo (ESCUTOU PRIMEIRO. ATIROU PRIMEIRO.) -> foto real QKZ Enzo + CTA laranja CARRINHO LARANJA + seta.",
+      "kind": "cta",
+      "start": 51.9,
+      "end": 57.69,
+      "atStart": 0.01,
+      "atEnd": 0.0,
+      "drop": 0.01
+    }
+  ]
+}

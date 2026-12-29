@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T12:49:00+00:00",
-  "source": "studio-curves-2026-12-28-import-full.json",
+  "generatedAt": "2026-12-29T12:30:00+00:00",
+  "source": "studio-curves-2026-12-29-import-full.json",
   "videos": [
     {
       "slug": "camiseta-canelada-2d-v1",
@@ -25,14 +25,36 @@
       }
     },
     {
+      "slug": "cera-cabelo-fixacao-2d-v1",
+      "postId": "7724334425940446484",
+      "at1": 0.72,
+      "at2": 0.56,
+      "at3": 0.46,
+      "dropAt1": 0.28,
+      "avgWatch": 7.03,
+      "views": 161,
+      "topDrop": {
+        "fromS": 0.0,
+        "toS": 1.0,
+        "drop": 0.28,
+        "perSecond": 0.28,
+        "fromPct": 1.0,
+        "toPct": 0.72,
+        "sceneId": "s01",
+        "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
+        "moment": "hook",
+        "events": []
+      }
+    },
+    {
       "slug": "corda-de-pular-esteira-2d-v1",
       "postId": "7723451707694337286",
       "at1": 0.7,
       "at2": 0.5,
       "at3": 0.29,
       "dropAt1": 0.30000000000000004,
-      "avgWatch": 4.79,
-      "views": 2212,
+      "avgWatch": 4.84,
+      "views": 2300,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
@@ -115,21 +137,43 @@
     {
       "slug": "creatina-darklab-3d-v1",
       "postId": "7722694831478443284",
-      "at1": 0.7,
-      "at2": 0.47,
+      "at1": 0.69,
+      "at2": 0.48,
       "at3": 0.37,
-      "dropAt1": 0.30000000000000004,
-      "avgWatch": 5.44,
-      "views": 619,
+      "dropAt1": 0.31000000000000005,
+      "avgWatch": 5.42,
+      "views": 710,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
-        "drop": 0.30000000000000004,
-        "perSecond": 0.30000000000000004,
+        "drop": 0.31000000000000005,
+        "perSecond": 0.31000000000000005,
         "fromPct": 1.0,
-        "toPct": 0.7,
+        "toPct": 0.69,
         "sceneId": "s01",
         "sceneDesc": "Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
+        "moment": "hook",
+        "events": []
+      }
+    },
+    {
+      "slug": "depilador-4em1-3d-v1",
+      "postId": "7724439688463191316",
+      "at1": 0.61,
+      "at2": 0.41,
+      "at3": 0.34,
+      "dropAt1": 0.39,
+      "avgWatch": 5.99,
+      "views": 90,
+      "topDrop": {
+        "fromS": 0.0,
+        "toS": 1.0,
+        "drop": 0.39,
+        "perSecond": 0.39,
+        "fromPct": 1.0,
+        "toPct": 0.61,
+        "sceneId": null,
+        "sceneDesc": "",
         "moment": "hook",
         "events": []
       }
@@ -141,8 +185,8 @@
       "at2": 0.36,
       "at3": 0.26,
       "dropAt1": 0.4,
-      "avgWatch": 5.28,
-      "views": 294,
+      "avgWatch": 5.41,
+      "views": 307,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
@@ -181,21 +225,43 @@
     {
       "slug": "escova-eletrica-6modos-3d-v1",
       "postId": "7723272622741409025",
-      "at1": 0.49,
-      "at2": 0.16,
-      "at3": 0.09,
-      "dropAt1": 0.51,
-      "avgWatch": 2.58,
-      "views": 117,
+      "at1": 0.51,
+      "at2": 0.18,
+      "at3": 0.11,
+      "dropAt1": 0.49,
+      "avgWatch": 2.63,
+      "views": 152,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
-        "drop": 0.51,
-        "perSecond": 0.51,
+        "drop": 0.49,
+        "perSecond": 0.49,
         "fromPct": 1.0,
-        "toPct": 0.49,
+        "toPct": 0.51,
         "sceneId": "s01",
         "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
+        "moment": "hook",
+        "events": []
+      }
+    },
+    {
+      "slug": "escova-eletrica-pegadas-3d-v1",
+      "postId": "7724535053727976725",
+      "at1": 0.53,
+      "at2": 0.36,
+      "at3": 0.29,
+      "dropAt1": 0.47,
+      "avgWatch": 3.95,
+      "views": 67,
+      "topDrop": {
+        "fromS": 0.0,
+        "toS": 1.0,
+        "drop": 0.47,
+        "perSecond": 0.47,
+        "fromPct": 1.0,
+        "toPct": 0.53,
+        "sceneId": "s01",
+        "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
         "moment": "hook",
         "events": []
       }
@@ -266,21 +332,65 @@
       }
     },
     {
-      "slug": "fronha-cetim-3d-v1",
-      "postId": "7722138426581126420",
-      "at1": 0.63,
-      "at2": 0.41,
-      "at3": 0.25,
-      "dropAt1": 0.37,
-      "avgWatch": 3.97,
-      "views": 227,
+      "slug": "fone-gamer-qkz-enzo-2d-v1",
+      "postId": "7724498683668008212",
+      "at1": 0.51,
+      "at2": 0.31,
+      "at3": 0.23,
+      "dropAt1": 0.49,
+      "avgWatch": 3.79,
+      "views": 134,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
-        "drop": 0.37,
-        "perSecond": 0.37,
+        "drop": 0.49,
+        "perSecond": 0.49,
         "fromPct": 1.0,
-        "toPct": 0.63,
+        "toPct": 0.51,
+        "sceneId": "s01",
+        "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
+        "moment": "hook",
+        "events": []
+      }
+    },
+    {
+      "slug": "fone-qkz-enzo-2d-v1",
+      "postId": "7724389421293833493",
+      "at1": 0.69,
+      "at2": 0.48,
+      "at3": 0.39,
+      "dropAt1": 0.31000000000000005,
+      "avgWatch": 6.83,
+      "views": 1008,
+      "topDrop": {
+        "fromS": 0.0,
+        "toS": 1.0,
+        "drop": 0.31000000000000005,
+        "perSecond": 0.31000000000000005,
+        "fromPct": 1.0,
+        "toPct": 0.69,
+        "sceneId": null,
+        "sceneDesc": "",
+        "moment": "hook",
+        "events": []
+      }
+    },
+    {
+      "slug": "fronha-cetim-3d-v1",
+      "postId": "7722138426581126420",
+      "at1": 0.64,
+      "at2": 0.43,
+      "at3": 0.27,
+      "dropAt1": 0.36,
+      "avgWatch": 3.91,
+      "views": 264,
+      "topDrop": {
+        "fromS": 0.0,
+        "toS": 1.0,
+        "drop": 0.36,
+        "perSecond": 0.36,
+        "fromPct": 1.0,
+        "toPct": 0.64,
         "sceneId": null,
         "sceneDesc": "",
         "moment": "hook",
@@ -404,7 +514,7 @@
       "at3": 0.28,
       "dropAt1": 0.4,
       "avgWatch": 4.88,
-      "views": 3867,
+      "views": 3873,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
@@ -613,19 +723,19 @@
     {
       "slug": "kit-shakan-bodysplash-3d-v1",
       "postId": "7721980243543739668",
-      "at1": 0.67,
-      "at2": 0.49,
-      "at3": 0.42,
-      "dropAt1": 0.32999999999999996,
-      "avgWatch": 8.2,
-      "views": 4384,
+      "at1": 0.66,
+      "at2": 0.48,
+      "at3": 0.41,
+      "dropAt1": 0.33999999999999997,
+      "avgWatch": 7.94,
+      "views": 5354,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
-        "drop": 0.32999999999999996,
-        "perSecond": 0.32999999999999996,
+        "drop": 0.33999999999999997,
+        "perSecond": 0.33999999999999997,
         "fromPct": 1.0,
-        "toPct": 0.67,
+        "toPct": 0.66,
         "sceneId": null,
         "sceneDesc": "",
         "moment": "hook",
@@ -658,11 +768,11 @@
       "slug": "pasta-roxa-2d-v1",
       "postId": "7722013566265560341",
       "at1": 0.57,
-      "at2": 0.39,
-      "at3": 0.3,
+      "at2": 0.4,
+      "at3": 0.31,
       "dropAt1": 0.43000000000000005,
-      "avgWatch": 5.32,
-      "views": 333,
+      "avgWatch": 5.39,
+      "views": 335,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
@@ -706,7 +816,7 @@
       "at3": 0.13,
       "dropAt1": 0.5900000000000001,
       "avgWatch": 1.74,
-      "views": 271,
+      "views": 272,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
@@ -899,19 +1009,19 @@
     {
       "slug": "tapete-gelado-cachorro-3d-v1",
       "postId": "7723837261984435457",
-      "at1": 0.54,
-      "at2": 0.39,
+      "at1": 0.57,
+      "at2": 0.38,
       "at3": 0.27,
-      "dropAt1": 0.45999999999999996,
-      "avgWatch": 3.56,
-      "views": 77,
+      "dropAt1": 0.43000000000000005,
+      "avgWatch": 3.52,
+      "views": 87,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
-        "drop": 0.45999999999999996,
-        "perSecond": 0.45999999999999996,
+        "drop": 0.43000000000000005,
+        "perSecond": 0.43000000000000005,
         "fromPct": 1.0,
-        "toPct": 0.54,
+        "toPct": 0.57,
         "sceneId": null,
         "sceneDesc": "",
         "moment": "hook",
@@ -921,19 +1031,19 @@
     {
       "slug": "tapete-gelado-pet-2d-v1",
       "postId": "7723595428188425493",
-      "at1": 0.58,
+      "at1": 0.59,
       "at2": 0.49,
-      "at3": 0.41,
-      "dropAt1": 0.42000000000000004,
-      "avgWatch": 4.22,
-      "views": 154,
+      "at3": 0.4,
+      "dropAt1": 0.41000000000000003,
+      "avgWatch": 4.64,
+      "views": 168,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
-        "drop": 0.42000000000000004,
-        "perSecond": 0.42000000000000004,
+        "drop": 0.41000000000000003,
+        "perSecond": 0.41000000000000003,
         "fromPct": 1.0,
-        "toPct": 0.58,
+        "toPct": 0.59,
         "sceneId": null,
         "sceneDesc": "",
         "moment": "hook",
@@ -944,11 +1054,11 @@
       "slug": "travesseiro-cervical-borboleta-3d-v1",
       "postId": "7722994437206347028",
       "at1": 0.4,
-      "at2": 0.21,
+      "at2": 0.22,
       "at3": 0.15,
       "dropAt1": 0.6,
-      "avgWatch": 2.4,
-      "views": 669,
+      "avgWatch": 2.45,
+      "views": 686,
       "topDrop": {
         "fromS": 0.0,
         "toS": 1.0,
@@ -965,6 +1075,11 @@
   ],
   "pending": [
     {
+      "slug": "adesivo-hidrocoloide-espinhas-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "barbeador-3em1-3d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
@@ -975,14 +1090,34 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "body-splash-goat-rengoku-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "calca-wideleg-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "cera-cabelo-fixacao-2d-v1",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+      "slug": "capacete-peels-urb2-mandaloriano-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "carregador-magsafe-inducao-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "climatizador-elgin-smart-aang-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "creme-depilatorio-aloe-vera-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
       "slug": "desodorante-cristal-2d-v1",
@@ -1000,9 +1135,9 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "fone-qkz-enzo-2d-v1",
-      "status": "sem_post",
-      "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+      "slug": "facas-laminas-caos-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
       "slug": "garrafa-termica-calor-2d-v1",
@@ -1015,6 +1150,31 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "kit-dermachem-parque-oleo-2d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "kitop-fatiador-couve-surpresa-preco-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "lanbena-cravos-surpresa-preco-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "mondial-l99-turbo-power-surpresa-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "principia-antiacne-doutor-estranho-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "projetor-hy320-3d-v2",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
@@ -1023,6 +1183,36 @@
       "slug": "roda-abdominal-100-dias-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "romantic-crown-mochila-termica-surpresa-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "sea-salt-better-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "serum-cilios-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "tapete-agua-refrescante-pet-2d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "tomi-mito-porta-cartoes-surpresa-preco-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "ventilador-mondial-subzero-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     }
   ]
 }

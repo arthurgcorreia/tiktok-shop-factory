@@ -5,7 +5,7 @@
 - Post: `7723451707694337286`
 - Legenda que foi ao ar: 10 min pulando corda vs 30 min na esteira: por que quase todo mundo para no 3º dia? #tiktokshopbrasil #pularcorda #treinoemcasa #cardio #emagrecimento
 - Publicado em: 2026-12-26T07:00:00-03:00
-- Views: 2212 · tempo médio: 4,8 s · viram até o fim: 0,8%
+- Views: 2300 · tempo médio: 4,8 s · viram até o fim: 0,9%
 - No segundo 1 ainda estão 70% (saíram 30%). No segundo 2: 50%. No segundo 3: 29%.
 - Snapshot: `48h`
 - Primeira cena: Gancho forte no primeiro frame e primeiro segundo (0–2 s): duelo visual 10 MIN CORDA vs 30 MIN ESTEIRA já abre em movimento com personagem expressivo e pergunta curiosa, corrigindo o momento fraco do gancho (0–2 s).

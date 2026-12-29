@@ -1,0 +1,258 @@
+{
+  "slug": "escova-eletrica-pegadas-3d-v1",
+  "caption": "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos",
+  "views": 67,
+  "avgWatch": 3.95,
+  "fullWatch": 0.01,
+  "publishedAt": "2026-12-28T22:41:00-03:00",
+  "postId": "7724535053727976725",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724535053727976725",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 10.82,
+  "firstScene": "s01: Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
+  "hasTimeline": true,
+  "duration": 45.38,
+  "at1": 0.53,
+  "at2": 0.36,
+  "at3": 0.29,
+  "dropAt1": 0.47,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.36,
+      "drop": 0.64,
+      "sceneId": "s01",
+      "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'"
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.29,
+      "atEnd": 0.14,
+      "drop": 0.14999999999999997,
+      "sceneId": "s02",
+      "sceneDesc": "Maquete da casa vista de cima com trilha de pegadas de espuma cruzando os cômodos e o menino em miniatura"
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 30.676880000000004,
+      "end": 33.676880000000004,
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0,
+      "sceneId": "s11",
+      "sceneDesc": "Revelação: foto real da escova preta (noon) em pedestal com brilho, menino surge ao lado"
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 39.85,
+      "end": 45.38,
+      "atStart": 0.011499999999999986,
+      "atEnd": 0.01,
+      "drop": 0.0014999999999999857,
+      "sceneId": "s15",
+      "sceneDesc": "Menino com carrinho de compras ao lado do kit real (escova + refis), pegadas levando ao carrinho, seta para baixo"
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.47,
+      "perSecond": 0.47,
+      "fromPct": 1.0,
+      "toPct": 0.53,
+      "sceneId": "s01",
+      "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.17000000000000004,
+      "perSecond": 0.17000000000000004,
+      "fromPct": 0.53,
+      "toPct": 0.36,
+      "sceneId": "s01",
+      "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 4.0,
+      "toS": 5.0,
+      "drop": 0.09,
+      "perSecond": 0.09,
+      "fromPct": 0.25,
+      "toPct": 0.16,
+      "sceneId": "s02",
+      "sceneDesc": "Maquete da casa vista de cima com trilha de pegadas de espuma cruzando os cômodos e o menino em miniatura",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.82,
+      "atStart": 1.0,
+      "atEnd": 0.3026,
+      "drop": 0.6974
+    },
+    {
+      "id": "s02",
+      "desc": "Maquete da casa vista de cima com trilha de pegadas de espuma cruzando os cômodos e o menino em miniatura",
+      "kind": "problem",
+      "start": 2.82,
+      "end": 4.86,
+      "atStart": 0.3026,
+      "atEnd": 0.17259999999999998,
+      "drop": 0.13
+    },
+    {
+      "id": "s03",
+      "desc": "Quarto: menino agachado espiando debaixo da cama atrás do chinelo",
+      "kind": "problem",
+      "start": 4.86,
+      "end": 7.88,
+      "atStart": 0.17259999999999998,
+      "atEnd": 0.09,
+      "drop": 0.08259999999999998
+    },
+    {
+      "id": "s04",
+      "desc": "Geladeira aberta iluminando o menino que ainda escova; celular na outra mão",
+      "kind": "problem",
+      "start": 7.88,
+      "end": 10.76,
+      "atStart": 0.09,
+      "atEnd": 0.06,
+      "drop": 0.03
+    },
+    {
+      "id": "s05",
+      "desc": "Tapete redondo com rostinho recebe gotas de espuma e faz cara de nojo",
+      "kind": "problem",
+      "start": 10.76,
+      "end": 15.18,
+      "atStart": 0.06,
+      "atEnd": 0.05,
+      "drop": 0.009999999999999995
+    },
+    {
+      "id": "s06",
+      "desc": "Duas barras 3D: ANDAR enche, ESCOVAR fica vazia, menino ao lado encolhendo os ombros",
+      "kind": "problem",
+      "start": 15.18,
+      "end": 18.56,
+      "atStart": 0.05,
+      "atEnd": 0.05,
+      "drop": 0.0
+    },
+    {
+      "id": "s07",
+      "desc": "Cronômetro 3D de 2 minutos girando",
+      "kind": "problem",
+      "start": 18.56,
+      "end": 21.65,
+      "atStart": 0.05,
+      "atEnd": 0.05,
+      "drop": 0.0
+    },
+    {
+      "id": "s08",
+      "desc": "Relógio de parede e mão segurando escova manual comum parada, teia de aranha surgindo",
+      "kind": "problem",
+      "start": 21.65,
+      "end": 23.85,
+      "atStart": 0.05,
+      "atEnd": 0.05,
+      "drop": 0.0
+    },
+    {
+      "id": "s09",
+      "desc": "Lupa sobre dentes 3D com pontinhos de sujeira que ficaram",
+      "kind": "problem",
+      "start": 23.85,
+      "end": 27.19,
+      "atStart": 0.05,
+      "atEnd": 0.029999999999999995,
+      "drop": 0.020000000000000007
+    },
+    {
+      "id": "s10",
+      "desc": "Banheiro: espelho, pia e chão salpicados de manchinhas de espuma; menino com cara de culpado",
+      "kind": "problem",
+      "start": 27.19,
+      "end": 30.67,
+      "atStart": 0.029999999999999995,
+      "atEnd": 0.03,
+      "drop": -3.469446951953614e-18
+    },
+    {
+      "id": "s11",
+      "desc": "Revelação: foto real da escova preta (noon) em pedestal com brilho, menino surge ao lado",
+      "kind": "product",
+      "start": 30.67,
+      "end": 32.85,
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
+    },
+    {
+      "id": "s12",
+      "desc": "Foto real da escova preta (ML) com ondas de vibração e objetos da rotina nas prateleiras",
+      "kind": "benefit",
+      "start": 32.85,
+      "end": 35.25,
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Foto real (shopino) com 6 fichas de modo surgindo + regador jogando gotas",
+      "kind": "benefit",
+      "start": 35.25,
+      "end": 37.77,
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "Varal com 3 fotos reais (rosa, branca, preta) presas por prendedores; a preta ganha destaque",
+      "kind": "benefit",
+      "start": 37.77,
+      "end": 39.85,
+      "atStart": 0.03,
+      "atEnd": 0.011499999999999986,
+      "drop": 0.018500000000000013
+    },
+    {
+      "id": "s15",
+      "desc": "Menino com carrinho de compras ao lado do kit real (escova + refis), pegadas levando ao carrinho, seta para baixo",
+      "kind": "cta",
+      "start": 39.85,
+      "end": 45.38,
+      "atStart": 0.011499999999999986,
+      "atEnd": 0.01,
+      "drop": 0.0014999999999999857
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 - Post: `7723271839404805396`
 - Legenda que foi ao ar: Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 #tiktokshopbrasil #sorriso #higienebucal #dentes #dentesbrancos
 - Publicado em: 2026-12-25T12:59:00-03:00
-- Views: 271 · tempo médio: 1,7 s · viram até o fim: 0,0%
+- Views: 272 · tempo médio: 1,7 s · viram até o fim: 0,0%
 - No segundo 1 ainda estão 41% (saíram 59%). No segundo 2: 20%. No segundo 3: 13%.
 - Snapshot: `48h`
 - Primeira cena: s01: Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.
@@ -13,7 +13,7 @@
 ### Momentos-chave
 
 - **gancho (0–2 s)** (0 s–2 s): 100% → 20%, queda 80% — `s01` Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.
-- **entrada do personagem** (7,5 s–12,6 s): 1,9% → 0,9%, queda 1% — `s03` Personagem adulto 3D (Leo, character_v2) no banheiro diante do espelho com braço cansado e dente amarelado.
+- **entrada do personagem** (7,5 s–12,6 s): 2% → 1%, queda 1% — `s03` Personagem adulto 3D (Leo, character_v2) no banheiro diante do espelho com braço cansado e dente amarelado.
 - **revelação do produto** (42,3 s–45,3 s): 0% → 0%, queda 0% — `s13` Entrada em ~75% da FOTO REAL RECORTADA oficial da Pasta Roxa Toyadent (caixa + tubo) sobre palco luminoso 3D.
 - **CTA / final** (48,4 s–51,8 s): 0% → 0%, queda 0% — `s15` Foto real oficial da Pasta Roxa Toyadent em destaque com seta animada para o canto inferior esquerdo.
 
@@ -28,10 +28,10 @@
 | Cena | Intervalo | Queda |
 |---|---|---|
 | `s01` Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando. | 0 s–3,4 s | 88,9% |
-| `s02` Bateria 3D descarregando + escova de dente azul entortando de tanta pressão. | 3,4 s–7,5 s | 9,2% |
+| `s02` Bateria 3D descarregando + escova de dente azul entortando de tanta pressão. | 3,4 s–7,5 s | 9,1% |
 | `s03` Personagem adulto 3D (Leo, character_v2) no banheiro diante do espelho com braço cansado e dente amarelado. | 7,5 s–12,6 s | 1% |
-| `s04` Haltere 3D pesado com X vermelho gigante derrubando o mito de que força clareia o dente. | 12,6 s–13,9 s | 0,2% |
-| `s05` Xícara de café quente e copo de refrigerante 3D soltando gotas de pigmento sobre corte transversal do esmalte. | 13,9 s–18 s | 0,7% |
+| `s04` Haltere 3D pesado com X vermelho gigante derrubando o mito de que força clareia o dente. | 12,6 s–13,9 s | 0% |
+| `s05` Xícara de café quente e copo de refrigerante 3D soltando gotas de pigmento sobre corte transversal do esmalte. | 13,9 s–18 s | 1% |
 | `s06` Escova com pasta comum limpando sujeira superficial enquanto camada amarela no esmalte segue intacta. | 18 s–20,4 s | 0% |
 | `s07` Tom vermelho de alerta: corte transversal do esmalte mostrando desgaste mecânico por força excessiva. | 20,4 s–22,9 s | 0% |
 | `s08` Roda de cores 3D girando no estúdio destacando o roxo exatamente oposto ao amarelo com arco luminoso. | 22,9 s–26,1 s | 0% |

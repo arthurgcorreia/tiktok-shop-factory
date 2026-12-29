@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T12:49:00+00:00",
-  "videosWithCurve": 41,
+  "generatedAt": "2026-12-29T12:30:00+00:00",
+  "videosWithCurve": 46,
   "rules": [
     "Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.",
-    "Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.",
+    "Aos 2 s, 37 de 46 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.",
     "Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".",
     "Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..",
     "O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". ",
@@ -20,8 +20,8 @@
     {
       "id": "hook",
       "label": "gancho (0–2 s)",
-      "videos": 41,
-      "avgDrop": 0.39975609756097563,
+      "videos": 46,
+      "avgDrop": 0.3973913043478261,
       "needles": [
         "gancho",
         "primeiro frame",
@@ -31,8 +31,8 @@
     {
       "id": "character",
       "label": "entrada do personagem",
-      "videos": 7,
-      "avgDrop": 0.1142857142857143,
+      "videos": 9,
+      "avgDrop": 0.10555555555555557,
       "needles": [
         "personagem",
         "boneco"
@@ -40,17 +40,33 @@
     }
   ],
   "pending": [
+    "adesivo-hidrocoloide-espinhas-3d-v1",
     "barbeador-3em1-3d-v1",
     "barra-fixa-100-dias-2d-v1",
+    "body-splash-goat-rengoku-aura-v1",
     "calca-wideleg-2d-v1",
-    "cera-cabelo-fixacao-2d-v1",
+    "capacete-peels-urb2-mandaloriano-aura-v1",
+    "carregador-magsafe-inducao-aura-v1",
+    "climatizador-elgin-smart-aang-aura-v1",
+    "creme-depilatorio-aloe-vera-3d-v1",
     "desodorante-cristal-2d-v1",
     "desodorante-cristal-2d-v2",
     "ent_papa_bolinhas_v1",
-    "fone-qkz-enzo-2d-v1",
+    "facas-laminas-caos-aura-v1",
     "garrafa-termica-calor-2d-v1",
     "irrigador-bucal-3d-v1",
+    "kit-dermachem-parque-oleo-2d-v1",
+    "kitop-fatiador-couve-surpresa-preco-v1",
+    "lanbena-cravos-surpresa-preco-v1",
+    "mondial-l99-turbo-power-surpresa-v1",
+    "principia-antiacne-doutor-estranho-aura-v1",
     "projetor-hy320-3d-v2",
-    "roda-abdominal-100-dias-2d-v1"
+    "roda-abdominal-100-dias-2d-v1",
+    "romantic-crown-mochila-termica-surpresa-v1",
+    "sea-salt-better-3d-v1",
+    "serum-cilios-3d-v1",
+    "tapete-agua-refrescante-pet-2d-v1",
+    "tomi-mito-porta-cartoes-surpresa-preco-v1",
+    "ventilador-mondial-subzero-aura-v1"
   ]
 }

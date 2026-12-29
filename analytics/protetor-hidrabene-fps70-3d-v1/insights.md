@@ -30,14 +30,14 @@
 | `s01` Macro 3D bochecha com creme branco espesso escorrendo no calor | 0 s–3,5 s | 63,3% |
 | `s02` Close sol intenso + gotas derretendo e escorrendo com humor | 3,5 s–5,2 s | 12,2% |
 | `s03` Personagem adulta Mariana (character_v2) entra em ~5s no banheiro segurando tubo genérico com expressão irônica | 5,2 s–7,4 s | 7,9% |
-| `s04` env_bathroom: Mariana frustrada no espelho com rosto oleoso brilhando e gotinhas de suor | 7,4 s–10,7 s | 8,3% |
-| `s05` Mariana perto da janela em dia nublado com raios UVA roxos/laranjas atravessando nuvem até o rosto | 10,7 s–14,1 s | 5,3% |
-| `s06` cutaway_slab_3d camadas da pele (epiderme, derme, hipoderme) + magnifier_ring_3d abrindo visão interna | 14,1 s–16 s | 0,2% |
-| `s07` Raios UVA descendo na derme e quebrando fibras douradas de colágeno | 16 s–18 s | 0,2% |
-| `s08` Células disparando grânulos escuros de melanina formando mancha na superfície + gauge_3d no vermelho | 18 s–21,4 s | 0,3% |
-| `s09` Camada rosa-pérola FPS 70 cobrindo a pele em corte transversal formando escudo luminoso | 21,4 s–24,2 s | 0,4% |
-| `s10` Barreira invisível bloqueando feixes UVA sem deixar camada branca na pele | 24,2 s–26,4 s | 1,1% |
-| `s11` Raios UVB e luz azul ricocheteando no escudo com faíscas limpas e toque seco | 26,4 s–28,8 s | 0,8% |
+| `s04` env_bathroom: Mariana frustrada no espelho com rosto oleoso brilhando e gotinhas de suor | 7,4 s–10,7 s | 6,6% |
+| `s05` Mariana perto da janela em dia nublado com raios UVA roxos/laranjas atravessando nuvem até o rosto | 10,7 s–14,1 s | 7% |
+| `s06` cutaway_slab_3d camadas da pele (epiderme, derme, hipoderme) + magnifier_ring_3d abrindo visão interna | 14,1 s–16 s | 0% |
+| `s07` Raios UVA descendo na derme e quebrando fibras douradas de colágeno | 16 s–18 s | 0% |
+| `s08` Células disparando grânulos escuros de melanina formando mancha na superfície + gauge_3d no vermelho | 18 s–21,4 s | 0% |
+| `s09` Camada rosa-pérola FPS 70 cobrindo a pele em corte transversal formando escudo luminoso | 21,4 s–24,2 s | 1% |
+| `s10` Barreira invisível bloqueando feixes UVA sem deixar camada branca na pele | 24,2 s–26,4 s | 0% |
+| `s11` Raios UVB e luz azul ricocheteando no escudo com faíscas limpas e toque seco | 26,4 s–28,8 s | 2% |
 | `s12` Microesferas de niacinamida dissolvendo manchas + argila absorvendo óleo + progress_bar_3d | 28,8 s–32 s | 0% |
 | `s13` Superfície da pele lisinha, seca e uniforme + particle_burst_3d sparkle + badge_check_3d | 32 s–35,1 s | 0% |
 | `s14` split_divider_3d comparando mito de dia nublado sem protetor (badge_x_3d) vs escudo ativo | 35,1 s–37,8 s | 0% |

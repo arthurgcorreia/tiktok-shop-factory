@@ -1,0 +1,107 @@
+{
+  "slug": "fone-qkz-enzo-2d-v1",
+  "caption": "O microfone ficou bom até demais 😭 Qual amigo fala de dentro do liquidificador? #tiktokshopbrasil #setupgamer #fonedeouvido #gamer #games",
+  "views": 1008,
+  "avgWatch": 6.83,
+  "fullWatch": 0.011000000000000001,
+  "publishedAt": "2026-12-28T13:16:00-03:00",
+  "postId": "7724389421293833493",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724389421293833493",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.23,
+  "firstScene": "Gancho cômico instantâneo no frame 1: Juninho gritando na call com mic abafado de 2005 e Dedé entendendo 'arroz na marmita'",
+  "hasTimeline": false,
+  "duration": 57.0,
+  "at1": 0.69,
+  "at2": 0.48,
+  "at3": 0.39,
+  "dropAt1": 0.31000000000000005,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.48,
+      "drop": 0.52,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.39,
+      "atEnd": 0.24,
+      "drop": 0.15000000000000002,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 39.102000000000004,
+      "end": 42.102000000000004,
+      "atStart": 0.03,
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 51.0,
+      "end": 57.0,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.31000000000000005,
+      "perSecond": 0.31000000000000005,
+      "fromPct": 1.0,
+      "toPct": 0.69,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.20999999999999996,
+      "perSecond": 0.20999999999999996,
+      "fromPct": 0.69,
+      "toPct": 0.48,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.08999999999999997,
+      "perSecond": 0.08999999999999997,
+      "fromPct": 0.48,
+      "toPct": 0.39,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

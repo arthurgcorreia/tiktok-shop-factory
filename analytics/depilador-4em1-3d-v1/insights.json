@@ -1,0 +1,107 @@
+{
+  "slug": "depilador-4em1-3d-v1",
+  "caption": "Cera dói, pinça demora e gilete irrita? Olha esse 4 em 1 ✨ #tiktokshopbrasil #depilacao #autocuidado #beleza #dicasdebeleza",
+  "views": 90,
+  "avgWatch": 5.99,
+  "fullWatch": 0.009000000000000001,
+  "publishedAt": "2026-12-28T16:31:00-03:00",
+  "postId": "7724439688463191316",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724439688463191316",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 16.98,
+  "firstScene": "s01 abre direto na puxada de cera na boneca 3D + 'AAAI!'",
+  "hasTimeline": false,
+  "duration": 59.0,
+  "at1": 0.61,
+  "at2": 0.41,
+  "at3": 0.34,
+  "dropAt1": 0.39,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.41,
+      "drop": 0.5900000000000001,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.34,
+      "atEnd": 0.17,
+      "drop": 0.17,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 39.825,
+      "end": 42.825,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 53.0,
+      "end": 59.0,
+      "atStart": 0.009999999999999998,
+      "atEnd": 0.01,
+      "drop": -1.734723475976807e-18,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.39,
+      "perSecond": 0.39,
+      "fromPct": 1.0,
+      "toPct": 0.61,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.2,
+      "perSecond": 0.2,
+      "fromPct": 0.61,
+      "toPct": 0.41,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 4.0,
+      "toS": 5.0,
+      "drop": 0.07,
+      "perSecond": 0.07,
+      "fromPct": 0.31,
+      "toPct": 0.24,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "character",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

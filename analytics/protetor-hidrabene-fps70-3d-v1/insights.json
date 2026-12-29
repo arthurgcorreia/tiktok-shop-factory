@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 121.1,
+  "ageHours": 144.78,
   "firstScene": "s01: Macro 3D bochecha com creme branco espesso escorrendo no calor",
   "hasTimeline": true,
   "duration": 56.95,
@@ -141,8 +141,8 @@
       "start": 7.4,
       "end": 10.7,
       "atStart": 0.16599999999999998,
-      "atEnd": 0.08250000000000003,
-      "drop": 0.08349999999999995
+      "atEnd": 0.1,
+      "drop": 0.06599999999999998
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem",
       "start": 10.7,
       "end": 14.06,
-      "atStart": 0.08250000000000003,
-      "atEnd": 0.029036363636363634,
-      "drop": 0.053463636363636394
+      "atStart": 0.1,
+      "atEnd": 0.03,
+      "drop": 0.07
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "problem",
       "start": 14.06,
       "end": 16.02,
-      "atStart": 0.029036363636363634,
-      "atEnd": 0.027254545454545455,
-      "drop": 0.0017818181818181796
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "problem",
       "start": 16.02,
       "end": 18.02,
-      "atStart": 0.027254545454545455,
-      "atEnd": 0.02543636363636364,
-      "drop": 0.001818181818181816
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "problem",
       "start": 18.02,
       "end": 21.42,
-      "atStart": 0.02543636363636364,
-      "atEnd": 0.022345454545454543,
-      "drop": 0.0030909090909090955
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "mechanism",
       "start": 21.42,
       "end": 24.24,
-      "atStart": 0.022345454545454543,
-      "atEnd": 0.018800000000000008,
-      "drop": 0.0035454545454545357
+      "atStart": 0.03,
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 24.24,
       "end": 26.38,
-      "atStart": 0.018800000000000008,
-      "atEnd": 0.008100000000000005,
-      "drop": 0.010700000000000003
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "mechanism",
       "start": 26.38,
       "end": 28.76,
-      "atStart": 0.008100000000000005,
+      "atStart": 0.02,
       "atEnd": 0.0,
-      "drop": 0.008100000000000005
+      "drop": 0.02
     },
     {
       "id": "s12",

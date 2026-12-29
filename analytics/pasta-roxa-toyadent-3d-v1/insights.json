@@ -1,7 +1,7 @@
 {
   "slug": "pasta-roxa-toyadent-3d-v1",
   "caption": "Para de botar tanta força nesse vai e vem... calma, tô falando do dente 👀 #tiktokshopbrasil #sorriso #higienebucal #dentes #dentesbrancos",
-  "views": 271,
+  "views": 272,
   "avgWatch": 1.74,
   "fullWatch": 0.0,
   "publishedAt": "2026-12-25T12:59:00-03:00",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 68.83,
+  "ageHours": 92.52,
   "firstScene": "s01: Placa vermelha PARA + close 3D do dente amarelado sendo esfregado com força excessiva e espuma voando.",
   "hasTimeline": true,
   "duration": 55.87,
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 7.52,
       "end": 12.62,
-      "atStart": 0.01896,
-      "atEnd": 0.008966666666666668,
-      "drop": 0.009993333333333333,
+      "atStart": 0.02,
+      "atEnd": 0.01,
+      "drop": 0.01,
       "sceneId": "s03",
       "sceneDesc": "Personagem adulto 3D (Leo, character_v2) no banheiro diante do espelho com braço cansado e dente amarelado."
     },
@@ -121,8 +121,8 @@
       "start": 3.38,
       "end": 7.52,
       "atStart": 0.11100000000000002,
-      "atEnd": 0.01896,
-      "drop": 0.09204000000000001
+      "atEnd": 0.02,
+      "drop": 0.09100000000000001
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "character",
       "start": 7.52,
       "end": 12.62,
-      "atStart": 0.01896,
-      "atEnd": 0.008966666666666668,
-      "drop": 0.009993333333333333
+      "atStart": 0.02,
+      "atEnd": 0.01,
+      "drop": 0.01
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "myth",
       "start": 12.62,
       "end": 13.9,
-      "atStart": 0.008966666666666668,
-      "atEnd": 0.006833333333333334,
-      "drop": 0.0021333333333333343
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem",
       "start": 13.9,
       "end": 18.04,
-      "atStart": 0.006833333333333334,
+      "atStart": 0.01,
       "atEnd": 0.0,
-      "drop": 0.006833333333333334
+      "drop": 0.01
     },
     {
       "id": "s06",

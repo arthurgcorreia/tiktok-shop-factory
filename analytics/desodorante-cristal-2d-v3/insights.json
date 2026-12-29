@@ -1,8 +1,8 @@
 {
   "slug": "desodorante-cristal-2d-v3",
   "caption": "Quanto mais desodorante, pior o cheiro? Olha o que acontece na pele 👀 #tiktokshopbrasil #desodorante #desodorantenatural #academia #treino",
-  "views": 294,
-  "avgWatch": 5.28,
+  "views": 307,
+  "avgWatch": 5.41,
   "fullWatch": 0.013999999999999999,
   "publishedAt": "2026-12-22T09:38:00-03:00",
   "postId": "7722106864103591189",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 144.18,
+  "ageHours": 167.87,
   "firstScene": "s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor",
   "hasTimeline": true,
   "duration": 57.51,
@@ -37,8 +37,8 @@
       "start": 7.28,
       "end": 9.98,
       "atStart": 0.1272,
-      "atEnd": 0.0804,
-      "drop": 0.04680000000000001,
+      "atEnd": 0.09019999999999999,
+      "drop": 0.03700000000000002,
       "sceneId": "s03",
       "sceneDesc": "Personagem passando spray de manhã com relógio meio-dia e medidor de odor"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 44.39772,
       "end": 47.39772,
-      "atStart": 0.01153075294117647,
+      "atStart": 0.02,
       "atEnd": 0.01,
-      "drop": 0.00153075294117647,
+      "drop": 0.01,
       "sceneId": "s20",
       "sceneDesc": "Produto real recortado (par completo) + régua vertical 60 G"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 9.98,
       "end": 12.64,
-      "atStart": 0.0804,
-      "atEnd": 0.0712,
-      "drop": 0.0092,
+      "atStart": 0.09019999999999999,
+      "atEnd": 0.08,
+      "drop": 0.010199999999999987,
       "sceneId": "s04",
       "sceneDesc": "Personagem repetindo o erro diário com camiseta manchada e spray"
     }
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 4.12,
       "atStart": 1.0,
-      "atEnd": 0.214,
-      "drop": 0.786
+      "atEnd": 0.224,
+      "drop": 0.776
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook",
       "start": 4.12,
       "end": 7.28,
-      "atStart": 0.214,
+      "atStart": 0.224,
       "atEnd": 0.1272,
-      "drop": 0.08679999999999999
+      "drop": 0.0968
     },
     {
       "id": "s03",
@@ -131,8 +131,8 @@
       "start": 7.28,
       "end": 9.98,
       "atStart": 0.1272,
-      "atEnd": 0.0804,
-      "drop": 0.04680000000000001
+      "atEnd": 0.09019999999999999,
+      "drop": 0.03700000000000002
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 9.98,
       "end": 12.64,
-      "atStart": 0.0804,
-      "atEnd": 0.0712,
-      "drop": 0.0092
+      "atStart": 0.09019999999999999,
+      "atEnd": 0.08,
+      "drop": 0.010199999999999987
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "myth",
       "start": 12.64,
       "end": 15.0,
-      "atStart": 0.0712,
-      "atEnd": 0.057499999999999996,
-      "drop": 0.013700000000000004
+      "atStart": 0.08,
+      "atEnd": 0.07,
+      "drop": 0.009999999999999995
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 15.0,
       "end": 17.02,
-      "atStart": 0.057499999999999996,
-      "atEnd": 0.052450000000000004,
-      "drop": 0.005049999999999992
+      "atStart": 0.07,
+      "atEnd": 0.06980000000000001,
+      "drop": 0.00019999999999999185
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 17.02,
       "end": 19.8,
-      "atStart": 0.052450000000000004,
-      "atEnd": 0.041,
-      "drop": 0.011450000000000002
+      "atStart": 0.06980000000000001,
+      "atEnd": 0.05199999999999999,
+      "drop": 0.017800000000000024
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "wrong",
       "start": 19.8,
       "end": 21.52,
-      "atStart": 0.041,
-      "atEnd": 0.037828571428571434,
-      "drop": 0.003171428571428568
+      "atStart": 0.05199999999999999,
+      "atEnd": 0.05,
+      "drop": 0.001999999999999988
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "wrong",
       "start": 21.52,
       "end": 23.64,
-      "atStart": 0.037828571428571434,
-      "atEnd": 0.0348,
-      "drop": 0.003028571428571436
+      "atStart": 0.05,
+      "atEnd": 0.04359999999999999,
+      "drop": 0.00640000000000001
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 23.64,
       "end": 26.28,
-      "atStart": 0.0348,
-      "atEnd": 0.031028571428571426,
-      "drop": 0.0037714285714285714
+      "atStart": 0.04359999999999999,
+      "atEnd": 0.03719999999999999,
+      "drop": 0.006400000000000003
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "mechanism",
       "start": 26.28,
       "end": 28.32,
-      "atStart": 0.031028571428571426,
-      "atEnd": 0.025599999999999998,
-      "drop": 0.0054285714285714284
+      "atStart": 0.03719999999999999,
+      "atEnd": 0.03,
+      "drop": 0.007199999999999991
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "mechanism",
       "start": 28.32,
       "end": 30.98,
-      "atStart": 0.025599999999999998,
-      "atEnd": 0.019423529411764704,
-      "drop": 0.006176470588235294
+      "atStart": 0.03,
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "mechanism",
       "start": 30.98,
       "end": 32.48,
-      "atStart": 0.019423529411764704,
-      "atEnd": 0.018541176470588235,
-      "drop": 0.0008823529411764695
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "satisfying",
       "start": 32.48,
       "end": 34.76,
-      "atStart": 0.018541176470588235,
-      "atEnd": 0.017200000000000003,
-      "drop": 0.001341176470588231
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s15",
@@ -250,9 +250,9 @@
       "kind": "satisfying",
       "start": 34.76,
       "end": 36.9,
-      "atStart": 0.017200000000000003,
-      "atEnd": 0.015941176470588236,
-      "drop": 0.001258823529411767
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "satisfying",
       "start": 36.9,
       "end": 38.42,
-      "atStart": 0.015941176470588236,
-      "atEnd": 0.015047058823529413,
-      "drop": 0.000894117647058823
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s17",
@@ -270,9 +270,9 @@
       "kind": "satisfying",
       "start": 38.42,
       "end": 40.68,
-      "atStart": 0.015047058823529413,
-      "atEnd": 0.013717647058823529,
-      "drop": 0.0013294117647058845
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s18",
@@ -280,9 +280,9 @@
       "kind": "satisfying",
       "start": 40.68,
       "end": 42.38,
-      "atStart": 0.013717647058823529,
-      "atEnd": 0.012717647058823528,
-      "drop": 0.0010000000000000009
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s19",
@@ -290,9 +290,9 @@
       "kind": "satisfying",
       "start": 42.38,
       "end": 44.4,
-      "atStart": 0.012717647058823528,
-      "atEnd": 0.011529411764705884,
-      "drop": 0.0011882352941176445
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s20",
@@ -300,9 +300,9 @@
       "kind": "product",
       "start": 44.4,
       "end": 46.48,
-      "atStart": 0.011529411764705884,
-      "atEnd": 0.010305882352941179,
-      "drop": 0.001223529411764705
+      "atStart": 0.02,
+      "atEnd": 0.015200000000000031,
+      "drop": 0.004799999999999969
     },
     {
       "id": "s21",
@@ -310,9 +310,9 @@
       "kind": "product",
       "start": 46.48,
       "end": 49.16,
-      "atStart": 0.010305882352941179,
+      "atStart": 0.015200000000000031,
       "atEnd": 0.01,
-      "drop": 0.0003058823529411784
+      "drop": 0.005200000000000031
     },
     {
       "id": "s22",

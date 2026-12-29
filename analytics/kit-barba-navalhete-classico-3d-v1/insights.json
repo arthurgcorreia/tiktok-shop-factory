@@ -1,7 +1,7 @@
 {
   "slug": "kit-barba-navalhete-classico-3d-v1",
   "caption": "A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro",
-  "views": 3867,
+  "views": 3873,
   "avgWatch": 4.88,
   "fullWatch": 0.003,
   "publishedAt": "2026-12-25T11:57:00-03:00",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 69.87,
+  "ageHours": 93.55,
   "firstScene": "s01: Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
   "hasTimeline": true,
   "duration": 58.79,
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 41.21178999999999,
       "end": 44.21178999999999,
-      "atStart": 0.016313683333333343,
-      "atEnd": 0.011313683333333343,
-      "drop": 0.004999999999999999,
+      "atStart": 0.02,
+      "atEnd": 0.017882100000000067,
+      "drop": 0.002117899999999933,
       "sceneId": "s12",
       "sceneDesc": "Revelação triunfal do kit completo em foto original real recortada em estúdio dourado quente"
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 49.82,
       "end": 54.34,
-      "atStart": 0.003114285714285714,
+      "atStart": 0.01,
       "atEnd": 0.0,
-      "drop": 0.003114285714285714,
+      "drop": 0.01,
       "sceneId": "s14",
       "sceneDesc": "Personagem 3D confiante + foto original real do kit completo + seta animada apontando para o canto inferior esquerdo"
     }
@@ -141,8 +141,8 @@
       "start": 9.86,
       "end": 14.52,
       "atStart": 0.1114,
-      "atEnd": 0.07493333333333335,
-      "drop": 0.03646666666666665
+      "atEnd": 0.08,
+      "drop": 0.0314
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem",
       "start": 14.52,
       "end": 18.36,
-      "atStart": 0.07493333333333335,
-      "atEnd": 0.0641,
-      "drop": 0.010833333333333348
+      "atStart": 0.08,
+      "atEnd": 0.07,
+      "drop": 0.009999999999999995
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "myth",
       "start": 18.36,
       "end": 19.24,
-      "atStart": 0.0641,
-      "atEnd": 0.061900000000000004,
-      "drop": 0.0022000000000000006
+      "atStart": 0.07,
+      "atEnd": 0.06760000000000002,
+      "drop": 0.0023999999999999855
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 19.24,
       "end": 24.82,
-      "atStart": 0.061900000000000004,
-      "atEnd": 0.035449999999999995,
-      "drop": 0.026450000000000008
+      "atStart": 0.06760000000000002,
+      "atEnd": 0.04,
+      "drop": 0.02760000000000002
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "satisfying",
       "start": 24.82,
       "end": 28.22,
-      "atStart": 0.035449999999999995,
-      "atEnd": 0.028983333333333333,
-      "drop": 0.006466666666666662
+      "atStart": 0.04,
+      "atEnd": 0.03,
+      "drop": 0.010000000000000002
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "problem",
       "start": 28.22,
       "end": 30.62,
-      "atStart": 0.028983333333333333,
-      "atEnd": 0.02698333333333333,
-      "drop": 0.0020000000000000018
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 30.62,
       "end": 35.32,
-      "atStart": 0.02698333333333333,
-      "atEnd": 0.023066666666666666,
-      "drop": 0.0039166666666666655
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "tip",
       "start": 35.32,
       "end": 41.2,
-      "atStart": 0.023066666666666666,
-      "atEnd": 0.016333333333333328,
-      "drop": 0.006733333333333338
+      "atStart": 0.03,
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "product",
       "start": 41.2,
       "end": 45.74,
-      "atStart": 0.016333333333333328,
-      "atEnd": 0.00894285714285714,
-      "drop": 0.007390476190476189
+      "atStart": 0.02,
+      "atEnd": 0.01,
+      "drop": 0.01
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "satisfying",
       "start": 45.74,
       "end": 49.82,
-      "atStart": 0.00894285714285714,
-      "atEnd": 0.003114285714285714,
-      "drop": 0.005828571428571426
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "cta",
       "start": 49.82,
       "end": 54.34,
-      "atStart": 0.003114285714285714,
+      "atStart": 0.01,
       "atEnd": 0.0,
-      "drop": 0.003114285714285714
+      "drop": 0.01
     },
     {
       "id": "s15",

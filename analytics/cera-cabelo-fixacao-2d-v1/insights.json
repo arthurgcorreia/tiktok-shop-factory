@@ -1,0 +1,318 @@
+{
+  "slug": "cera-cabelo-fixacao-2d-v1",
+  "caption": "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀 #tiktokshopbrasil #cabelo #penteado #frizz #curiosidades",
+  "views": 161,
+  "avgWatch": 7.03,
+  "fullWatch": 0.006999999999999999,
+  "publishedAt": "2026-12-28T09:42:00-03:00",
+  "postId": "7724334425940446484",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724334425940446484",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 23.8,
+  "firstScene": "s01: Duelo entre o cabelo recém-penteado e os fios levantados.",
+  "hasTimeline": true,
+  "duration": 53.47,
+  "at1": 0.72,
+  "at2": 0.56,
+  "at3": 0.46,
+  "dropAt1": 0.28,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.56,
+      "drop": 0.43999999999999995,
+      "sceneId": "s01",
+      "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados."
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.08,
+      "end": 5.12,
+      "atStart": 0.4512,
+      "atEnd": 0.264,
+      "drop": 0.18719999999999998,
+      "sceneId": "s02",
+      "sceneDesc": "Rafael penteia o cabelo antes de sair."
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 37.589409999999994,
+      "end": 40.589409999999994,
+      "atStart": 0.04,
+      "atEnd": 0.02,
+      "drop": 0.02,
+      "sceneId": "s16",
+      "sceneDesc": "Foto original real da Cera Caramelito."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 47.02,
+      "end": 49.58,
+      "atStart": 0.019999999999999997,
+      "atEnd": 0.01,
+      "drop": 0.009999999999999997,
+      "sceneId": "s20",
+      "sceneDesc": "Pedestal com foto real, botão e seta."
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.28,
+      "perSecond": 0.28,
+      "fromPct": 1.0,
+      "toPct": 0.72,
+      "sceneId": "s01",
+      "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.15999999999999992,
+      "perSecond": 0.15999999999999992,
+      "fromPct": 0.72,
+      "toPct": 0.56,
+      "sceneId": "s01",
+      "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 3.0,
+      "toS": 4.0,
+      "drop": 0.11000000000000004,
+      "perSecond": 0.11000000000000004,
+      "fromPct": 0.46,
+      "toPct": 0.35,
+      "sceneId": "s01",
+      "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.08,
+      "atStart": 1.0,
+      "atEnd": 0.4512,
+      "drop": 0.5488
+    },
+    {
+      "id": "s02",
+      "desc": "Rafael penteia o cabelo antes de sair.",
+      "kind": "character",
+      "start": 3.08,
+      "end": 5.12,
+      "atStart": 0.4512,
+      "atEnd": 0.264,
+      "drop": 0.18719999999999998
+    },
+    {
+      "id": "s03",
+      "desc": "Linha do tempo da saída até a entrevista.",
+      "kind": "problem",
+      "start": 5.12,
+      "end": 7.64,
+      "atStart": 0.264,
+      "atEnd": 0.2,
+      "drop": 0.064
+    },
+    {
+      "id": "s04",
+      "desc": "Rafael preocupado com os fios desarrumados.",
+      "kind": "problem",
+      "start": 7.64,
+      "end": 9.94,
+      "atStart": 0.2,
+      "atEnd": 0.19,
+      "drop": 0.010000000000000009
+    },
+    {
+      "id": "s05",
+      "desc": "Corte ilustrativo do couro cabeludo e dos fios.",
+      "kind": "mechanism",
+      "start": 9.94,
+      "end": 11.94,
+      "atStart": 0.19,
+      "atEnd": 0.15120000000000003,
+      "drop": 0.03879999999999997
+    },
+    {
+      "id": "s06",
+      "desc": "Gotas de umidade chegam aos fios.",
+      "kind": "mechanism",
+      "start": 11.94,
+      "end": 14.48,
+      "atStart": 0.15120000000000003,
+      "atEnd": 0.1104,
+      "drop": 0.04080000000000003
+    },
+    {
+      "id": "s07",
+      "desc": "Fios curvando com a umidade.",
+      "kind": "mechanism",
+      "start": 14.48,
+      "end": 16.5,
+      "atStart": 0.1104,
+      "atEnd": 0.09,
+      "drop": 0.0204
+    },
+    {
+      "id": "s08",
+      "desc": "Comparação entre fios soltos e mechas reunidas.",
+      "kind": "mechanism",
+      "start": 16.5,
+      "end": 18.96,
+      "atStart": 0.09,
+      "atEnd": 0.09,
+      "drop": 0.0
+    },
+    {
+      "id": "s09",
+      "desc": "Rafael tenta resolver de forma errada.",
+      "kind": "wrong",
+      "start": 18.96,
+      "end": 20.96,
+      "atStart": 0.09,
+      "atEnd": 0.09,
+      "drop": 0.0
+    },
+    {
+      "id": "s10",
+      "desc": "Comparação entre excesso concentrado e distribuição uniforme.",
+      "kind": "wrong",
+      "start": 20.96,
+      "end": 23.1,
+      "atStart": 0.09,
+      "atEnd": 0.07899999999999999,
+      "drop": 0.01100000000000001
+    },
+    {
+      "id": "s11",
+      "desc": "Mechas sobrecarregadas por excesso de finalizador.",
+      "kind": "wrong",
+      "start": 23.1,
+      "end": 25.84,
+      "atStart": 0.07899999999999999,
+      "atEnd": 0.06,
+      "drop": 0.01899999999999999
+    },
+    {
+      "id": "s12",
+      "desc": "Medidor qualitativo: quantidade não é fixação.",
+      "kind": "myth",
+      "start": 25.84,
+      "end": 28.6,
+      "atStart": 0.06,
+      "atEnd": 0.06,
+      "drop": 0.0
+    },
+    {
+      "id": "s13",
+      "desc": "Rafael aprende a começar com pouca quantidade.",
+      "kind": "tip",
+      "start": 28.6,
+      "end": 31.44,
+      "atStart": 0.06,
+      "atEnd": 0.05,
+      "drop": 0.009999999999999995
+    },
+    {
+      "id": "s14",
+      "desc": "Etapas de aplicação: pouca quantidade e mãos.",
+      "kind": "tip",
+      "start": 31.44,
+      "end": 34.28,
+      "atStart": 0.05,
+      "atEnd": 0.05,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "Fios alinhados e unidos pela película.",
+      "kind": "satisfying",
+      "start": 34.28,
+      "end": 37.5,
+      "atStart": 0.05,
+      "atEnd": 0.04,
+      "drop": 0.010000000000000002
+    },
+    {
+      "id": "s16",
+      "desc": "Foto original real da Cera Caramelito.",
+      "kind": "product",
+      "start": 37.5,
+      "end": 39.98,
+      "atStart": 0.04,
+      "atEnd": 0.02020000000000003,
+      "drop": 0.01979999999999997
+    },
+    {
+      "id": "s17",
+      "desc": "Foto real e quantidade por pote.",
+      "kind": "product",
+      "start": 39.98,
+      "end": 42.16,
+      "atStart": 0.02020000000000003,
+      "atEnd": 0.02,
+      "drop": 0.00020000000000003001
+    },
+    {
+      "id": "s18",
+      "desc": "Foto real e fórmula à base de água.",
+      "kind": "product",
+      "start": 42.16,
+      "end": 44.22,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
+    },
+    {
+      "id": "s19",
+      "desc": "Foto real, fixação e aspecto natural.",
+      "kind": "product",
+      "start": 44.22,
+      "end": 47.02,
+      "atStart": 0.02,
+      "atEnd": 0.019999999999999997,
+      "drop": 3.469446951953614e-18
+    },
+    {
+      "id": "s20",
+      "desc": "Pedestal com foto real, botão e seta.",
+      "kind": "cta",
+      "start": 47.02,
+      "end": 49.58,
+      "atStart": 0.019999999999999997,
+      "atEnd": 0.01,
+      "drop": 0.009999999999999997
+    },
+    {
+      "id": "s21",
+      "desc": "Pergunta final com a foto real e Rafael satisfeito.",
+      "kind": "cta",
+      "start": 49.58,
+      "end": 53.47,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    }
+  ]
+}
