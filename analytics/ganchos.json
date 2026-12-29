@@ -659,6 +659,14 @@
       "hook": "Pele brilhando antes de sair?",
       "caption": "Pele brilhando antes de sair? Veja a rotina Principia em 4 passos. #tiktokshopbrasil #skincare #principia #peleoleosa #cuidadoscomapele",
       "source": "deliveries/principia-antiacne-doutor-estranho-aura-v1/deliverable.json"
+    },
+    {
+      "slug": "capacete-peels-urb2-mandaloriano-aura-v1",
+      "date": "2026-12-29",
+      "format": "drop-aura",
+      "hook": "Segunda-feira, e o trânsito não anda",
+      "caption": "Tirar o capacete a cada parada? Conheça o Peels U-RB2 Dynamic. #tiktokshopbrasil #moto #capacete #motociclista #motovlog",
+      "source": "deliveries/capacete-peels-urb2-mandaloriano-aura-v1/deliverable.json"
     }
   ]
 }

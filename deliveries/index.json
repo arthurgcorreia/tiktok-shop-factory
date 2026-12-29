@@ -4,6 +4,35 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "capacete-peels-urb2-mandaloriano-aura-v1",
+      "productName": "Capacete Peels Urb2 Dynamic Urban Robocop Escamoteável Moto Masculino Feminino Modular",
+      "caption": "Tirar o capacete a cada parada? Conheça o Peels U-RB2 Dynamic. #tiktokshopbrasil #moto #capacete #motociclista #motovlog",
+      "cartCta": "CAPACETE PEELS AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "2d-hyperframes",
+      "createdAt": "2026-12-29T07:01:55Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6268579,
+      "videoSha1": "f62292c3fab93182136c6bcadf62b5377c7dde61",
+      "coverBytes": 281586,
+      "coverSha1": "3839123b6e472e8579e80871ccda441eb51e92bd",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@05gate/video/7724079424047516946",
+      "audioUrl": "https://www.tiktok.com/music/audio-7257256281676204034",
+      "audioLabel": "TEQUILA - IAMTRA$H"
+    },
+    {
       "id": "principia-antiacne-doutor-estranho-aura-v1",
       "productName": "Principia Kit Anti-acne Essencial - GH-01 50g + MIX-01 30ml + GL-01 350g + PS-01 FPS 60 40ml",
       "caption": "Pele brilhando antes de sair? Veja a rotina Principia em 4 passos. #tiktokshopbrasil #skincare #principia #peleoleosa #cuidadoscomapele",

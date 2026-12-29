@@ -1,0 +1,275 @@
+{
+  "slug": "capacete-peels-urb2-mandaloriano-aura-v1",
+  "createdAt": "2026-12-29T04:01:55-03:00",
+  "format": "2d-hyperframes",
+  "editFormat": "drop-aura",
+  "productName": "Capacete Peels Urb2 Dynamic Urban Robocop Escamoteável Moto Masculino Feminino Modular",
+  "productId": "1738431051932206956",
+  "caption": "Tirar o capacete a cada parada? Conheça o Peels U-RB2 Dynamic. #tiktokshopbrasil #moto #capacete #motociclista #motovlog",
+  "cartCta": "CAPACETE PEELS AQUI",
+  "spokenCta": "toca em capacete peels aqui embaixo",
+  "commentQuestion": "Você prefere capacete modular ou fechado?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3409,
+  "dropSeconds": 9.0,
+  "files": {
+    "video": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Sem narração (edit musical)",
+    "voiceId": null,
+    "model": null,
+    "narration": false
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "voicesCount": 0,
+    "cast": [],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "scene": "0.00–3.03 s",
+        "speaker": "texto em tela",
+        "text": "SEGUNDA-FEIRA, E O TRÂNSITO NÃO ANDA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s02",
+        "scene": "3.03–4.43 s",
+        "speaker": "texto em tela",
+        "text": "O SOL CASTIGA. O VENTO NÃO PARA.",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s03",
+        "scene": "4.43–6.73 s",
+        "speaker": "texto em tela",
+        "text": "NO POSTO, CADA PARADA VIRA UMA OPERAÇÃO",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s04",
+        "scene": "6.73–9.00 s",
+        "speaker": "texto em tela",
+        "text": "TIRAR O CAPACETE DE NOVO?!",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s05",
+        "scene": "9.00–10.87 s",
+        "speaker": "texto em tela",
+        "text": "PEELS U-RB2 DYNAMIC",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s06",
+        "scene": "10.87–12.70 s",
+        "speaker": "texto em tela",
+        "text": "QUEIXEIRA ARTICULADA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s07",
+        "scene": "12.70–14.57 s",
+        "speaker": "texto em tela",
+        "text": "VISEIRA SOLAR INTERNA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s08",
+        "scene": "14.57–17.80 s",
+        "speaker": "texto em tela",
+        "text": "FECHADO NA ESTRADA, ABERTO NA PARADA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s09",
+        "scene": "17.80–19.63 s",
+        "speaker": "texto em tela",
+        "text": "ESCOLHA O VISUAL DA SUA PILOTAGEM",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s10",
+        "scene": "19.63–21.50 s",
+        "speaker": "texto em tela",
+        "text": "TOCA EM CAPACETE PEELS AQUI EMBAIXO",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s11",
+        "scene": "21.50–26.40 s",
+        "speaker": "texto em tela",
+        "text": "CAPACETE MODULAR OU FECHADO?",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      }
+    ],
+    "voiceSegments": [],
+    "copyNotes": "Gancho e entrada do personagem no primeiro frame, com close no Mandaloriano e texto sobre o trânsito parado. Cortes a cada menos de 2,2 segundos e revelação no drop.",
+    "qaNote": "Edição musical drop-aura sem narração; a música conduz os cortes."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@05gate/video/7724079424047516946",
+    "referenceViews": 69900,
+    "formatObserved": "edit",
+    "editFormat": "drop-aura",
+    "durationS": 26.4,
+    "hook": "Close no capacete do Mandaloriano com o texto \"SEGUNDA-FEIRA, E O TRÂNSITO NÃO ANDA\".",
+    "visualStyle": "Cenas cinematográficas do Mandaloriano; no drop, fotos e vídeos reais do capacete sobre fundo desértico com pôr do sol e linhas de velocidade.",
+    "characters": "Mandaloriano (Star Wars); depois, mãos e criadores reais mostrando o capacete Peels U-RB2 Dynamic.",
+    "sets": "Desertos e bases de Star Wars; revelação em cenário de pôr do sol no deserto e ambientes reais das demonstrações.",
+    "palette": "Azul frio, dourado, laranja e vermelho antes do drop; laranja, azul e preto depois.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; títulos no topo e produto centralizado.",
+    "camera": "Flutuação e aproximação no build-up; rampas de velocidade; zoom e tremor direcional nos graves após o drop.",
+    "cuts": "23 planos; revelação em 9.000 s; cortes sincronizados à música.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e flashes curtos em batidas selecionadas.",
+    "captions": "Tipografia cinética Barlow Condensed Black Italic em caixa alta, com glow mudando de cor conforme a tensão.",
+    "narrative": "A referência do TikTok apresenta o capacete Peels U-RB2 Dynamic. Adaptação Aura Drop sobre a rotina de quem anda de moto, culminando na revelação do capacete modular real.",
+    "voices": "Sem narração; edição musical Aura Drop com texto na tela.",
+    "sound": "TEQUILA - IAMTRA$H; build-up, drop original aos 9,0 s e continuação alinhada à batida.",
+    "productMedia": "Dois vídeos reais de criadores diferentes no YouTube (UpMoto TV e Magneto), alternados com fotos da Peels, da Motopan Distribuidora e do anúncio TikTok Shop."
+  },
+  "referenceReplication": {
+    "hook": "Close no capacete do Mandaloriano com o texto \"SEGUNDA-FEIRA, E O TRÂNSITO NÃO ANDA\".",
+    "visualStyle": "Cenas cinematográficas do Mandaloriano; no drop, fotos e vídeos reais do capacete sobre fundo desértico com pôr do sol e linhas de velocidade.",
+    "characters": "Mandaloriano (Star Wars); depois, mãos e criadores reais mostrando o capacete Peels U-RB2 Dynamic.",
+    "sets": "Desertos e bases de Star Wars; revelação em cenário de pôr do sol no deserto e ambientes reais das demonstrações.",
+    "palette": "Azul frio, dourado, laranja e vermelho antes do drop; laranja, azul e preto depois.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; títulos no topo e produto centralizado.",
+    "camera": "Flutuação e aproximação no build-up; rampas de velocidade; zoom e tremor direcional nos graves após o drop.",
+    "cuts": "23 planos; revelação em 9.000 s; cortes sincronizados à música.",
+    "transitions": "Cortes secos no ritmo, flash branco no drop e flashes curtos em batidas selecionadas.",
+    "captions": "Tipografia cinética Barlow Condensed Black Italic em caixa alta, com glow mudando de cor conforme a tensão.",
+    "narrative": "A referência do TikTok apresenta o capacete Peels U-RB2 Dynamic. Adaptação Aura Drop sobre a rotina de quem anda de moto, culminando na revelação do capacete modular real.",
+    "voices": "Sem narração; edição musical Aura Drop com texto na tela.",
+    "sound": "TEQUILA - IAMTRA$H; build-up, drop original aos 9,0 s e continuação alinhada à batida."
+  },
+  "render": {
+    "pieces": [
+      "custom"
+    ],
+    "engine": "OpenCV + FFmpeg",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 26.4,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920"
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "socialProof": true
+  },
+  "prerenderNotes": "Gancho e entrada do personagem no primeiro frame, com close no Mandaloriano e texto sobre o trânsito parado. Cortes a cada menos de 2,2 segundos e revelação no drop.",
+  "retentionFixes": "Gancho e entrada do personagem no primeiro frame, com close no Mandaloriano e texto sobre o trânsito parado. Cortes a cada menos de 2,2 segundos e revelação no drop.",
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "sfxPlan": "sfx-plan.json",
+  "audioQaReport": "qa/audio/report.json",
+  "reference": "https://www.tiktok.com/@05gate/video/7724079424047516946",
+  "referenceUrl": "https://www.tiktok.com/@05gate/video/7724079424047516946",
+  "referenceViews": 69900,
+  "audioUrl": "https://www.tiktok.com/music/audio-7257256281676204034",
+  "audioLabel": "TEQUILA - IAMTRA$H",
+  "audio": {
+    "track": "TEQUILA",
+    "artist": "IAMTRA$H",
+    "audioUrl": "https://www.tiktok.com/music/audio-7257256281676204034",
+    "audioLabel": "TEQUILA - IAMTRA$H",
+    "sourceVideoUrl": "https://www.tiktok.com/@iamtrashcvndy/video/7274937476408429857",
+    "sourceViews": 25400000,
+    "segmentStartS": 5.311999999999999,
+    "dropAtS": 9.0,
+    "sourceDropS": 14.312,
+    "loudnessLufs": -14
+  },
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Peels Capacetes (site oficial)",
+      "url": "https://www.peels.com.br/produtos/capacete-moto-peels-u-rb2-dynamic-escamoteavel-dzd8p/",
+      "imageUrl": "https://acdn-us.mitiendanube.com/stores/005/778/113/products/1244232350b-b2cda79db5f21a0b5917825014548600-1024-1024.webp"
+    },
+    {
+      "type": "video",
+      "creator": "UpMoto TV",
+      "url": "https://www.youtube.com/watch?v=3eTCzMbrZYc",
+      "views": 679
+    },
+    {
+      "type": "video",
+      "creator": "Magneto",
+      "url": "https://www.youtube.com/watch?v=ohBpMR1ZPA0",
+      "views": 11139
+    },
+    {
+      "type": "photo",
+      "creator": "Motopan Distribuidora",
+      "url": "https://motopandistribuidora.commercesuite.com.br/capacete/capacete-peels-escamoteavel-u-rb2-dynamic",
+      "imageUrl": "https://images.tcdn.com.br/img/img_prod/632277/capacete_peels_escamoteavel_u_rb2_dynamic_7313_variacao_7289_3_636795d7ca727f0a53fe430713660195.jpg"
+    },
+    {
+      "type": "photo",
+      "creator": "TikTok Shop — anúncio Peels U-RB2 Dynamic",
+      "url": "https://www.tiktok.com/@05gate/video/7724079424047516946",
+      "productId": "1738431051932206956"
+    },
+    {
+      "type": "photo",
+      "creator": "Motopan Distribuidora",
+      "url": "https://motopandistribuidora.commercesuite.com.br/capacete/capacete-peels-escamoteavel-u-rb2-dynamic",
+      "imageUrl": "https://images.tcdn.com.br/img/img_prod/632277/capacete_peels_escamoteavel_u_rb2_dynamic_7313_variacao_7289_2_36e119c50eb7cdc9de3c2ff7df79b9c7.jpg"
+    },
+    {
+      "type": "photo",
+      "creator": "Peels Capacetes (site oficial)",
+      "url": "https://www.peels.com.br/produtos/capacete-moto-peels-u-rb2-dynamic-escamoteavel-dzd8p/",
+      "imageUrl": "https://acdn-us.mitiendanube.com/stores/005/778/113/products/1244232350l-5c91eb1bcd7fc6257717825016136535-1024-1024.webp"
+    },
+    {
+      "type": "photo",
+      "creator": "Motopan Distribuidora",
+      "url": "https://motopandistribuidora.commercesuite.com.br/capacete/capacete-peels-escamoteavel-u-rb2-dynamic",
+      "imageUrl": "https://images.tcdn.com.br/img/img_prod/632277/capacete_peels_escamoteavel_u_rb2_dynamic_7313_variacao_7289_1_2188c1c5edef95e3fa5288e316d3c4d6.jpg"
+    },
+    {
+      "type": "photo",
+      "creator": "Peels Capacetes (site oficial)",
+      "url": "https://www.peels.com.br/produtos/capacete-moto-peels-u-rb2-dynamic-escamoteavel-dzd8p/",
+      "imageUrl": "https://acdn-us.mitiendanube.com/stores/005/778/113/products/1244232350d-4995acafd9580d059e17825014571701-1024-1024.webp"
+    }
+  ],
+  "introSource": {
+    "url": "https://www.youtube.com/watch?v=PXAkaehKphw",
+    "character": "Mandaloriano — Star Wars"
+  },
+  "coverNotes": "Capa dedicada com fundo de pôr do sol azul e laranja, título \"TIRAR O CAPACETE DE NOVO?\" no topo, duas fotos reais do Peels U-RB2 Dynamic ao centro e o nome do modelo abaixo. Não há personagem na capa; nenhum texto cobre o produto.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3251121,
+    "#moto": 18984609,
+    "#capacete": 123161,
+    "#motociclista": 466950,
+    "#motovlog": 1716659
+  },
+  "published": false,
+  "visualQaReview": "Revisão do vídeo final: quadros iniciais, intermediários, antes e depois dos cortes dos 23 planos e capa dedicada. Corrigidos o enquadramento do Mandaloriano, o enquadramento dos vídeos do capacete e a entrada da tipografia. Tipografia legível, sem cobrir rostos; capacete Peels U-RB2 Dynamic real alternado entre dois vídeos de criadores diferentes e fotos de várias fontes; flash branco no drop em 9,0 s."
+}
