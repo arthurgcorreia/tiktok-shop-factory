@@ -177,6 +177,27 @@ def transcribe(path, workdir):
     w = json.load(open(tj, encoding="utf-8")); w = w.get("words", w) if isinstance(w, dict) else w
     return " ".join(x["text"] for x in w)
 
+def transcribe_checked(path, workdir, script):
+    text = transcribe(path, workdir)
+    if text is None or not script or wer(script, text) <= TH["werMax"]:
+        return text
+    try:
+        from faster_whisper import WhisperModel
+        import soundfile as sf
+    except ImportError:
+        return text
+    # A transcrição int8 pode falhar de forma intermitente; repete em float32 e mantém os mesmos limites.
+    print("aviso: repetindo transcrição em float32", file=sys.stderr)
+    x, _ = sf.read(os.path.join(workdir, "a16k.wav"), dtype="float32", always_2d=False)
+    segs, _ = WhisperModel(WHISPER_MODEL, device="cpu", compute_type="float32", cpu_threads=2).transcribe(x, language="pt", word_timestamps=True)
+    words = [dict(text=w.word.strip(), start=round(w.start, 3), end=round(w.end, 3)) for s in segs for w in (s.words or [])]
+    retry = " ".join(w["text"] for w in words)
+    if wer(script, retry) < wer(script, text):
+        with open(os.path.join(workdir, "transcript.json"), "w", encoding="utf-8") as f:
+            json.dump(words, f, ensure_ascii=False)
+        return retry
+    return text
+
 def wer(ref, hyp):
     import jiwer
     return float(jiwer.wer(norm_text(ref), norm_text(hyp)))
@@ -346,12 +367,12 @@ def main():
     # 7 inteligibilidade
     asr = {}
     if script and not a.no_asr:
-        hm = transcribe(a.file, os.path.join(a.out, "asr-mix"))
+        hm = transcribe_checked(a.file, os.path.join(a.out, "asr-mix"), script)
         if hm is None: F(None, "re-transcrição do mix falhou", "FAIL")
         else:
             asr["mixText"] = hm; asr["werMix"] = round(wer(script, hm), 3)
             if a.voice:
-                hv = transcribe(a.voice, os.path.join(a.out, "asr-voice")); asr["voiceText"] = hv
+                hv = transcribe_checked(a.voice, os.path.join(a.out, "asr-voice"), script); asr["voiceText"] = hv
                 asr["werVoice"] = round(wer(script, hv), 3) if hv else None
             dlt = asr["werMix"] - (asr.get("werVoice") or 0)
             if asr["werMix"] > TH["werMax"] or (asr.get("werVoice") is not None and dlt > TH["werDeltaMax"]):

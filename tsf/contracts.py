@@ -231,11 +231,18 @@ def validate_script(s, research=None):
             errs.append("cover.notes descreve a capa dedicada (docs/CAPA_PADRAO.md)")
     n = len(vt.split())
     fmt = edit_format_of(s)
+    from tsf.edit_format import faithful_timing
+    if s.get("followReferenceTiming") is not None and not faithful_timing(s):
+        errs.append("followReferenceTiming inválido")
     if s.get("editFormat") not in (None, "") and fmt not in ("reference", "drop-aura", "surprise-reveal"):
         errs.append("editFormat inválido (use reference, drop-aura ou surprise-reveal)")
     if is_drop_format(fmt):
         if not 40 <= n <= 175:
             errs.append("voiceText com %d palavras (formato %s: 40–175; a música carrega o drop)" % (n, fmt))
+    elif faithful_timing(s):
+        target_words = faithful_timing(s)[0] * 2.8
+        if not max(60, int(target_words * 0.65)) <= n <= min(290, int(target_words * 1.3)):
+            errs.append("voiceText com %d palavras fora da faixa para a duração da referência" % n)
     elif not 120 <= n <= 175:
         errs.append("voiceText com %d palavras (alvo 140–170 para 45–60 s)" % n)
     errs.extend(validate_optional_audio(s.get("audioUrl"), s.get("audioLabel"), where="script.json"))

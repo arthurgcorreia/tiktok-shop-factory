@@ -417,6 +417,28 @@ def main():
         m = decode(mp)
         if a.keep_levels and tl.get("musicVolume") is not None: m *= tl["musicVolume"]
         else: m *= 10 ** ((VOICE_LUFS + MUSIC_UNDER_VOICE - lufs(m)) / 20)
+        # Repete a trilha com transição suave quando o vídeo é mais longo que a música.
+        if 0 < len(m) < N:
+            # Remove o final silencioso da própria faixa antes de repetir.
+            end = len(m)
+            rms_all = float(np.sqrt(np.mean(m ** 2)))
+            while end > len(m) // 2:
+                chunk = m[max(0, end - SR // 4):end]
+                if float(np.sqrt(np.mean(chunk ** 2))) >= rms_all * 0.45:
+                    break
+                end -= SR // 4
+            m = m[:end]
+            repeat = m[SR:] if len(m) > 4 * SR else m
+            xf = min(int(1.0 * SR), len(m) // 4)
+            looped = m.copy()
+            while len(looped) < N:
+                if xf:
+                    u = np.linspace(0.0, 1.0, xf, dtype=np.float32)[:, None]
+                    blend = looped[-xf:] * (1.0 - u) + repeat[:xf] * u
+                    looped = np.concatenate([looped[:-xf], blend, repeat[xf:]], axis=0)
+                else:
+                    looped = np.concatenate([looped, m], axis=0)
+            m = looped
         m = np.pad(m, ((0, max(0, N - len(m))), (0, 0)))[:N]
         fi, fo = int(1.2 * SR), int(1.8 * SR); m[:fi] *= np.linspace(0, 1, fi)[:, None]; m[-fo:] *= np.linspace(1, 0, fo)[:, None]
         music, gm = sidechain(m, venv_db, active_db, DUCK_MUSIC_DB)

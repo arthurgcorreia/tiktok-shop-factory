@@ -53,6 +53,13 @@ if (d.audioLabel !== undefined && d.audioLabel !== null) {
   chk(String(d.audioUrl || "").trim().length > 0, "audioLabel exige audioUrl");
 }
 const editFormat = String(d.editFormat || "reference").trim().toLowerCase().replace(/_/g, "-");
+const ft = d.followReferenceTiming;
+const ftValid = !!ft && typeof ft === "object" && Number.isFinite(ft.durationS) && ft.durationS >= 25 && ft.durationS <= 90
+  && Number.isFinite(ft.productRevealPct) && ft.productRevealPct >= 0 && ft.productRevealPct <= 1
+  && typeof ft.referenceUrl === "string" && ft.referenceUrl === refCandidate
+  && (!d.referenceBlueprint || (Math.abs(Number(d.referenceBlueprint.durationS) - ft.durationS) <= 0.5
+      && Math.abs(Number(d.referenceBlueprint.productRevealPct) - ft.productRevealPct) <= 0.02));
+if (ft != null) chk(ftValid, "followReferenceTiming corresponde à decupagem da referência");
 const dropFormat = editFormat === "drop-aura" || editFormat === "surprise-reveal" || editFormat === "drop" || editFormat === "surprise" || editFormat === "phonk" || editFormat === "surpresa";
 if (d.editFormat !== undefined && d.editFormat !== null && String(d.editFormat).trim() !== "") {
   chk(["reference", "drop-aura", "surprise-reveal", "drop", "surprise", "phonk", "surpresa", "explainer"].includes(editFormat), `editFormat conhecido (tem ${d.editFormat})`);
@@ -110,7 +117,9 @@ const req = isNew
   : ["hookRealPain2s", "beforeAfterInUse", "friendStoryVoice", "sfxLayerStandard"];
 for (const k of req) chk(pc[k] === true, `prerenderChecks.${k} = true`);
 if (isNew) {
-  if (dropFormat) {
+  if (ftValid) {
+    chk(typeof d.productRevealPct === "number" && Math.abs(d.productRevealPct - ft.productRevealPct) <= 0.10, "produto real entra no momento da referência (" + ft.productRevealPct + "; tem " + d.productRevealPct + ")");
+  } else if (dropFormat) {
     chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.28 && d.productRevealPct <= 0.88, `produto real entra no drop/virada, 28–88% (${d.productRevealPct})`);
   } else {
     chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.65 && d.productRevealPct <= 0.85, `produto real entra entre 65–85% (${d.productRevealPct})`);
@@ -268,7 +277,8 @@ for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-w
   const durRaw = probe(p, ["-show_entries", "format=duration", "-of", "csv=p=0"]);
   const dur = durRaw !== null ? parseFloat(durRaw) : NaN;
   const durTxt = Number.isFinite(dur) ? `${dur.toFixed(1)} s` : "ffprobe ausente ou falhou";
-  if (isNew && dropFormat) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90, `${f} 25–90 s no formato drop/surpresa (${durTxt})`);
+  if (isNew && ftValid) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90 && Math.abs(dur - ft.durationS) <= 1.0, f + " duração da referência " + ft.durationS + " s (" + durTxt + ")");
+  else if (isNew && dropFormat) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90, `${f} 25–90 s no formato drop/surpresa (${durTxt})`);
   else if (isNew) chk(Number.isFinite(dur) && dur >= 45 && dur <= 60.5, `${f} 45–60 s (${durTxt})`); else chk(Number.isFinite(dur) && dur >= 30 && dur <= 45.5, `${f} 30–45 s (${durTxt})`);
   const head = fs.readFileSync(p).subarray(0, 4096).toString("latin1"); const mo = head.indexOf("moov"), md = head.indexOf("mdat");
   chk(mo >= 0 && (md < 0 || mo < md), `${f} faststart (moov antes de mdat)`);

@@ -94,3 +94,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **mondial-l99-turbo-power-surpresa-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Eu parei pra somar quanto gasto com suco pronto... levei um susto!" | **Legenda:** "Somei o que gasto com suco pronto e levei um susto! 😳 Quanto você chutou? #tiktokshopbrasil #liquidificador #cozinha #receitas #achadinhos"
 
 - **climatizador-elgin-smart-aang-aura-v1** (2026-12-29, drop-aura Aang / Avatar: A Lenda de Aang): **Gancho:** "Falta um vento nessa casa" | **Legenda:** "Sua casa parece um forno? Conheça o climatizador Elgin Smart Frio. #tiktokshopbrasil #verao #calor #dicasdecasa #elgin"
+
+- **adesivo-hidrocoloide-espinhas-3d-v1** (2026-12-29, 3D): **Gancho:** "Que mágica esse adesivo faz na espinha?" | **Legenda:** "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne"

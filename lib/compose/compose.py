@@ -6,11 +6,11 @@ pílulas do overlay, selo do cartCta e seta para o carrinho. A capa prefere o re
 frames/s_cover/ se existir (não é um frame cru do vídeo).
 Uso: python compose.py <pasta-do-projeto> video | still T [T...] | cover [T]
 """
-import json, os, subprocess, sys
+import json, os, subprocess, sys, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "blender"))
-from PIL import Image, ImageFilter  # noqa: E402
+from PIL import Image, ImageFilter, ImageDraw  # noqa: E402
 import overlay_lib as O  # noqa: E402
 
 ROOT = os.path.abspath(sys.argv[1])
@@ -39,7 +39,7 @@ for k, w in enumerate(words):
     norm_words.append({"word": t, "start": start, "end": end})
 for c in caps:
     c[1] = min(c[1], c[3] + 0.35)
-caption_start = OV.get("captionStart", 0.0 if CAPTION_STYLE == "karaoke" else 2.75)
+caption_start = 0.0 if CAPTION_STYLE == "single-white" else OV.get("captionStart", 0.0 if CAPTION_STYLE == "karaoke" else 2.75)
 caps = [c for c in caps if c[0] >= caption_start]
 karaoke = O.karaoke_chunks([w for w in norm_words if w["start"] >= caption_start])
 PILLS = [tuple(p) for p in OV.get("pills", [])]
@@ -82,8 +82,53 @@ def cover_base():
     return base_frame(g)
 
 
+REAL_CLIPS = OV.get("realClips", [])
+CLIP_FILES = {c["frames"]: sorted(glob.glob(os.path.join(ROOT, c["frames"], "f_*.jpg"))) for c in REAL_CLIPS}
+
 def overlay(im, t):
-    if TITLE["t0"] <= t < TITLE["t1"]:
+    for c in REAL_CLIPS:
+        if c["t0"] <= t < c["t1"]:
+            fs = CLIP_FILES[c["frames"]]
+            if not fs:
+                raise SystemExit("frames do vídeo real ausentes: " + c["frames"])
+            i = min(len(fs) - 1, int((t - c["t0"]) * c.get("fps", FPS)))
+            clip = Image.open(fs[i]).convert("RGBA")
+            # Gravação real dentro de uma moldura arredondada, mantendo a praia ao redor.
+            if c.get("crop"):
+                x0,y0,x1,y1=c["crop"]
+                clip=clip.crop((round(x0*clip.width),round(y0*clip.height),round(x1*clip.width),round(y1*clip.height)))
+            cw, ch = 900, 1500
+            # Mostra a gravação inteira; o fundo preenchido evita cortar o produto.
+            bg_ratio=max(cw/clip.width,ch/clip.height)
+            bg=clip.resize((round(clip.width*bg_ratio),round(clip.height*bg_ratio)),Image.BILINEAR)
+            bl=(bg.width-cw)//2;bt=(bg.height-ch)//2
+            bg=bg.crop((bl,bt,bl+cw,bt+ch)).filter(ImageFilter.GaussianBlur(28))
+            fg_ratio=min(cw/clip.width,ch/clip.height)
+            fg=clip.resize((round(clip.width*fg_ratio),round(clip.height*fg_ratio)),Image.LANCZOS)
+            bg.paste(fg,((cw-fg.width)//2,(ch-fg.height)//2))
+            clip=bg
+            u = min(1.0, (t - c["t0"]) / .16)
+            scale = .88 + .12 * u
+            nw, nh = round(cw * scale), round(ch * scale)
+            clip = clip.resize((nw, nh), Image.LANCZOS)
+            mask = Image.new("L", (nw, nh), 0)
+            ImageDraw.Draw(mask).rounded_rectangle((0, 0, nw-1, nh-1), radius=48, fill=255)
+            x, y = (W-nw)//2, 215+(ch-nh)//2
+            border = Image.new("RGBA", (W, H), (0,0,0,0))
+            ImageDraw.Draw(border).rounded_rectangle((x-10,y-10,x+nw+9,y+nh+9), radius=58, fill=(255,255,255,255))
+            im.alpha_composite(border)
+            clip.putalpha(mask)
+            im.alpha_composite(clip,(x,y))
+    if OV.get("endTitle"):
+        et = OV["endTitle"]
+        if t >= et["t0"]:
+            d = ImageDraw.Draw(im)
+            size = 118
+            while d.textlength(et["text"],font=O.font(size)) > 960: size -= 2
+            d.text((540,360),et["text"],font=O.font(size),anchor="mm",fill="white",stroke_width=11,stroke_fill=(25,25,25,255))
+            d.text((540,465),et["subtitle"],font=O.font(48),anchor="mm",fill="white",stroke_width=7,stroke_fill=(25,25,25,255))
+
+    if TITLE["lines"] and TITLE["t0"] <= t < TITLE["t1"]:
         O._paste_scaled(im, O.title_layer(TITLE["lines"], 100), 540, 520, O.pop_scale(t - TITLE["t0"] + 0.05, 0.2))
     for (t0, t1, e, kw, pos) in ICONS:
         if t0 <= t < t1: O.draw_icon(im, e, t - t0, pos[0], pos[1], **kw)
@@ -91,12 +136,38 @@ def overlay(im, t):
         if t0 <= t < t1: O.draw_pill(im, txt, st, em, t - t0, pos[0], pos[1], t_out=t1 - t)
     if t >= ARROW_T0:
         if CART:
-            O.draw_cart_badge(im, CART, t - ARROW_T0)
+            O.draw_cart_badge(im, CART, t - ARROW_T0, *OV.get("cartPosition", []))
         _ak = {}
         if OV.get("arrowStart"): _ak["start"] = tuple(OV["arrowStart"])
         if OV.get("arrowEnd"): _ak["end"] = tuple(OV["arrowEnd"])
-        O.draw_arrow(im, t - ARROW_T0, **_ak)
-    if CAPTION_STYLE == "karaoke":
+        if OV.get("simpleArrow"):
+            d=ImageDraw.Draw(im)
+            bob=int(__import__("math").sin((t-ARROW_T0)*7)*10)
+            x=930; y=1370+bob
+            pts=[(x,y),(x,y+115)]
+            d.line(pts,fill=(15,15,15,255),width=42)
+            d.polygon([(x-53,y+100),(x+53,y+100),(x,y+174)],fill=(15,15,15,255))
+            d.line(pts,fill=(255,198,32,255),width=25)
+            d.polygon([(x-35,y+107),(x+35,y+107),(x,y+151)],fill=(255,198,32,255))
+        else:
+            O.draw_arrow(im, t - ARROW_T0, **_ak)
+    if CAPTION_STYLE == "single-white":
+        active = next((c for c in caps if c[0] <= t < c[1]), None)
+        if active is None and caps and t < caps[0][0]:
+            active = caps[0]
+        if active:
+            txt = active[2]
+            size = 112
+            d = ImageDraw.Draw(im)
+            while size > 48 and d.textlength(txt, font=O.font(size)) > 940:
+                size -= 4
+            y = OV.get("captionY", 960)
+            for clip_info in REAL_CLIPS:
+                if clip_info["t0"] <= t < clip_info["t1"]:
+                    y = clip_info.get("captionY", y)
+            d.text((540,y+6),txt,font=O.font(size),anchor="mm",fill=(0,0,0,100),stroke_width=10,stroke_fill=(0,0,0,100))
+            d.text((540,y),txt,font=O.font(size),anchor="mm",fill=(255,255,255,255),stroke_width=10,stroke_fill=(15,15,15,255))
+    elif CAPTION_STYLE == "karaoke":
         O.draw_karaoke(im, karaoke, t, y=OV.get("captionY", 1365))
     else:
         for (t0, t1, txt, _) in caps:

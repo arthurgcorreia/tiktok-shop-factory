@@ -130,8 +130,11 @@ def mix(P, dry=False):
             if not os.path.isfile(f): raise StageError("ausente: %s" % os.path.relpath(f, C.REPO))
     run([ffmpeg(), "-loglevel", "error", "-y", "-i", v, "-i", m, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
          "-shortest", "-movflags", "+faststart", P.p("video.mp4")], dry=dry)
-    run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "950k",
-         "-bufsize", "1900k", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", P.p("video-web.mp4")], dry=dry)
+    video_dur = float((read_json(P.p("timeline.json"), {}) or {}).get("duration") or 0)
+    rate = min(950, int(61000 / video_dur) - 112) if video_dur > 60 else 950
+    web_rate, web_buf = f"{rate}k", f"{rate * 2}k"
+    run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", web_rate,
+         "-bufsize", web_buf, "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", P.p("video-web.mp4")], dry=dry)
     if (read_json(P.p("overlay.json"), {}) or {}).get("format") == "2d":
         if not dry:
             from tsf.twod import cover2d
@@ -140,7 +143,7 @@ def mix(P, dry=False):
         run([_py(), os.path.join(C.REPO, "lib", "compose", "compose.py"), P.root, "cover"], dry=dry)
     if not dry:
         os.makedirs(P.p("qa"), exist_ok=True)
-        run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-vf", "fps=1/2,scale=180:-1,tile=6x5", P.p("qa", "our_sheet.png")])
+        run([ffmpeg(), "-loglevel", "error", "-y", "-i", P.p("video.mp4"), "-vf", "fps=1/2,scale=180:-1,tile=6x5", "-frames:v", "1", P.p("qa", "our_sheet.png")])
 
 
 # ------------------------------------------------------------------ qa: deliverable + audio-qa + validador
@@ -180,6 +183,8 @@ def build_deliverable(P, qa_passed=None, dry=False):
         sfxTimelinePlaced=checks["sfxTimelinePlaced"], audioQaPassed=checks["audioQaPassed"], audioQaReport="qa/audio/report.json",
         coverNotes=((s.get("cover") or {}).get("notes") or old.get("coverNotes") or ""),
     )
+    if s.get("followReferenceTiming"):
+        d["followReferenceTiming"] = s["followReferenceTiming"]
     if vo.get("cast"):
         d["voice"]["cast"] = vo["cast"]
         d["audio"]["cast"] = vo["cast"]

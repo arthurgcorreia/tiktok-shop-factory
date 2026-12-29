@@ -683,6 +683,14 @@
       "hook": "Falta um vento nessa casa",
       "caption": "Sua casa parece um forno? Conheça o climatizador Elgin Smart Frio. #tiktokshopbrasil #verao #calor #dicasdecasa #elgin",
       "source": "deliveries/climatizador-elgin-smart-aang-aura-v1/deliverable.json"
+    },
+    {
+      "slug": "adesivo-hidrocoloide-espinhas-3d-v1",
+      "date": "2026-12-29",
+      "format": "3d-explainer",
+      "hook": "Que mágica esse adesivo faz na espinha?",
+      "caption": "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne",
+      "source": "deliveries/adesivo-hidrocoloide-espinhas-3d-v1/deliverable.json"
     }
   ]
 }

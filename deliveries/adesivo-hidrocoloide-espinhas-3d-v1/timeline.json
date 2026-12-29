@@ -1,0 +1,171 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 60.18,
+ "cuts": [
+  2.46,
+  5.29,
+  8.2,
+  12.32,
+  16.45,
+  20.05,
+  21.12,
+  23.72,
+  29.6,
+  33.52,
+  36.62,
+  39.73,
+  43.98,
+  46.95,
+  49.98,
+  52.47,
+  54.24
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.46,
+   "frames": 74,
+   "kind": "hook",
+   "desc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha."
+  },
+  {
+   "id": "s02",
+   "start": 2.46,
+   "end": 5.29,
+   "frames": 85,
+   "kind": "mechanism",
+   "desc": "Macro oblíquo da superfície da pele bege com espinha rosa e pontinha branca. O adesivo redondo transparente desce e se espalha ao redor da espinha."
+  },
+  {
+   "id": "s03",
+   "start": 5.29,
+   "end": 8.2,
+   "frames": 87,
+   "kind": "mechanism",
+   "desc": "Pedrinhas marrons poliédricas de sujeira caem e quicam sobre o adesivo sem alcançar a espinha. Etiquetas '1 - fecha a área' e 'sujeira'."
+  },
+  {
+   "id": "s04",
+   "start": 8.2,
+   "end": 12.32,
+   "frames": 124,
+   "kind": "mechanism",
+   "desc": "Corte transversal da pele em camadas, com folículo vertical vermelho, glândulas sebáceas amarelas de cada lado e adesivo transparente por cima. Etiqueta '2 - HIDROCOLOIDE'."
+  },
+  {
+   "id": "s05",
+   "start": 12.32,
+   "end": 16.45,
+   "frames": 124,
+   "kind": "mechanism",
+   "desc": "Gotas amarelas sobem pelo folículo em direção ao adesivo, representando a absorção de pus e oleosidade."
+  },
+  {
+   "id": "s06",
+   "start": 16.45,
+   "end": 20.05,
+   "frames": 108,
+   "kind": "mechanism",
+   "desc": "Um relógio pequeno marca a passagem de 1h para 7h enquanto o adesivo incha e fica branco e opaco. Etiqueta '3 - branquinho'."
+  },
+  {
+   "id": "s07",
+   "start": 20.05,
+   "end": 21.12,
+   "frames": 32,
+   "kind": "mechanism",
+   "desc": "Uma pinça preta entra pela direita e levanta a borda do adesivo branco, removendo-o da pele."
+  },
+  {
+   "id": "s08",
+   "start": 21.12,
+   "end": 23.72,
+   "frames": 78,
+   "kind": "mechanism",
+   "desc": "Adesivo branco suspenso no alto à direita; abaixo, a espinha já reduzida. Surge ícone circular com desenho de raiz e etiqueta amarela 'arrancou com raiz?'."
+  },
+  {
+   "id": "s09",
+   "start": 23.72,
+   "end": 29.6,
+   "frames": 176,
+   "kind": "mechanism",
+   "desc": "Um X vermelho risca o ícone de raiz ('não existe raiz'); a espinha continua diminuindo até quase sumir."
+  },
+  {
+   "id": "s10",
+   "start": 29.6,
+   "end": 33.52,
+   "frames": 118,
+   "kind": "mechanism",
+   "desc": "Dois dedos grossos e arredondados comprimem a espinha no corte transversal; a inflamação aumenta e parte do conteúdo desce."
+  },
+  {
+   "id": "s11",
+   "start": 33.52,
+   "end": 36.62,
+   "frames": 93,
+   "kind": "mechanism",
+   "desc": "A superfície abre uma fenda vermelha; etiquetas 'espremer', 'ferida' e 'marca'; tudo em tom vermelho mais intenso."
+  },
+  {
+   "id": "s12",
+   "start": 36.62,
+   "end": 39.73,
+   "frames": 93,
+   "kind": "mechanism",
+   "desc": "Retorno à superfície calma azul: espinha com cabecinha branca nítida recebe o adesivo; etiqueta verde 'melhor com cabecinha' e brilhos."
+  },
+  {
+   "id": "s13",
+   "start": 39.73,
+   "end": 43.98,
+   "frames": 127,
+   "kind": "product",
+   "desc": "Foto/vídeo real de uma mão segurando a cartela transparente de adesivos, sobre pedestal branco e fundo azul muito claro; partículas. Etiquetas 'transparente', 'vários tamanhos', '36 adesivos'."
+  },
+  {
+   "id": "s14",
+   "start": 43.98,
+   "end": 46.95,
+   "frames": 89,
+   "kind": "mechanism",
+   "desc": "Retorno ao rosto com iluminação escura azulada de noite; gotas de água aparecem e o adesivo é aplicado. Etiquetas 'lava o rosto' e 'cola e dorme'."
+  },
+  {
+   "id": "s15",
+   "start": 46.95,
+   "end": 49.98,
+   "frames": 91,
+   "kind": "mechanism",
+   "desc": "Manhã: pele clara em close; adesivo com centro branco é retirado. Etiqueta amarela 'tira e vê o branquinho'."
+  },
+  {
+   "id": "s16",
+   "start": 49.98,
+   "end": 52.47,
+   "frames": 75,
+   "kind": "mechanism",
+   "desc": "Adesivo transparente quase invisível sobre a pele durante o dia."
+  },
+  {
+   "id": "s17",
+   "start": 52.47,
+   "end": 54.24,
+   "frames": 53,
+   "kind": "mechanism",
+   "desc": "Rosto inteiro novamente, tranquilo, com adesivo discreto e etiqueta amarela de vendidos."
+  },
+  {
+   "id": "s18",
+   "start": 54.24,
+   "end": 60.18,
+   "frames": 178,
+   "kind": "cta",
+   "desc": "Foto real do produto sobre base cilíndrica cinza, fundo azul; seta laranja curva aponta para baixo à esquerda."
+  }
+ ]
+}

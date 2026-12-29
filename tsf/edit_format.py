@@ -87,3 +87,19 @@ def reveal_error(pct, edit_format):
             % (shown, normalize_edit_format(edit_format), lo * 100, hi * 100)
         )
     return "produto real entra em %s (precisa 65–85%%, alvo 75%%): mude productShotId/startWord" % shown
+
+
+def faithful_timing(source):
+    """Tempo fiel à referência: duração e entrada do produto registradas na decupagem."""
+    t = (source or {}).get("followReferenceTiming")
+    if not isinstance(t, dict):
+        return None
+    try:
+        d = float(t["durationS"])
+        r = float(t["productRevealPct"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    ref = str(t.get("referenceUrl") or "")
+    if 25.0 <= d <= 90.0 and 0.0 <= r <= 1.0 and "tiktok.com/" in ref:
+        return d, r
+    return None

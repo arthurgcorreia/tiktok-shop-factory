@@ -375,6 +375,12 @@ def find_word(words, phrase, start_idx=0):
 def build_timeline(P, s, words):
     fps = int(C.get("video.fps") or 30); off = float(C.get("video.vo_offset") or 0.15)
     dur = round(words[-1]["end"] + off + float(C.get("video.tail_seconds") or 1.6), 2)
+    from tsf.edit_format import faithful_timing
+    faithful = faithful_timing(s)
+    if faithful:
+        if words[-1]["end"] + off > faithful[0]:
+            raise StageWaiting("a narração ultrapassa a duração da referência (%.2f s)" % faithful[0])
+        dur = round(round(faithful[0] * fps) / fps, 4)
     starts, idx, errs = [0.0], 0, []
     for sh in s["shots"][1:]:
         i = find_word(words, sh["startWord"], idx)
@@ -395,6 +401,17 @@ def build_timeline(P, s, words):
             if i is not None: inner.append(round(words[i]["start"] + off - 0.05, 2))
     long_ = [x["id"] for x in shots if x["end"] - x["start"] > 3.5]
     if long_: log("shots com mais de 3,5 s (use innerCuts ou divida): " + ", ".join(long_), kind="warn")
+    final = s.get("finalSilentShot")
+    if final:
+        cut = round(round(float(final["start"]) * fps) / fps, 4)
+        if words[-1]["end"] + off <= cut < dur and cut > shots[-1]["start"]:
+            last = shots[-1]
+            last["end"] = cut
+            last["frames"] = int(round(cut * fps)) - int(round(last["start"] * fps))
+            shots.append(dict(id=final["id"], start=cut, end=dur, frames=int(round(dur * fps)) - int(round(cut * fps)), kind=final.get("kind", "cta"), desc=final.get("desc", "")))
+            cuts.append(cut)
+        else:
+            raise StageWaiting("finalSilentShot precisa começar depois da última fala")
     tl = dict(fps=fps, voOffset=off, duration=dur, cuts=cuts, innerCuts=sorted(inner), shots=shots)
     return tl
 
@@ -483,13 +500,38 @@ def blender(P, dry=False):
     from tsf.edit_format import duration_window, edit_format_of, reveal_error, reveal_ok
     fmt = edit_format_of(s)
     mn, mx = duration_window(fmt, C.get("video.min_seconds") or 45, C.get("video.max_seconds") or 60)
+    from tsf.edit_format import faithful_timing
+    faithful = faithful_timing(s)
+    if faithful:
+        bp = read_json(P.contract("reference-blueprint.json"), {}) or {}
+        if s["followReferenceTiming"].get("referenceUrl") != bp.get("referenceUrl") or abs(float(bp.get("durationS") or 0) - faithful[0]) > 0.5 or abs(float(bp.get("productRevealPct") or 0) - faithful[1]) > 0.02:
+            raise StageWaiting("followReferenceTiming diverge da decupagem da referência")
+        mn, mx = faithful[0] - 1.0, min(90.0, faithful[0] + 1.0)
     if not (mn <= tl["duration"] <= mx):
         msg = "duração %.1f s fora de %s–%s s: ajuste o voiceText" % (tl["duration"], mn, mx)
         if dry: log(msg + " (dry-run segue)", kind="warn")
         else: raise StageWaiting(msg)
     write_json(P.p("timeline.json"), tl)
     ov = build_overlay(P, s, words, tl)
-    if not reveal_ok(ov["productRevealPct"], fmt):
+    if s.get("composition"):
+        comp = dict(s["composition"])
+        clips = []
+        by_id = {x["id"]: x for x in tl["shots"]}
+        for c in comp.pop("realClips", []):
+            c = dict(c)
+            if "shot" in c:
+                sh = by_id[c["shot"]]
+                length = sh["end"] - sh["start"]
+                c["t0"] = round(sh["start"] + length * c["from"], 3)
+                c["t1"] = round(sh["start"] + length * c["to"], 3)
+            clips.append(c)
+        ov.update(comp)
+        if clips:
+            ov["realClips"] = clips
+    if s.get("endTitle"):
+        ov["endTitle"] = dict(s["endTitle"], t0=tl["shots"][-1]["start"])
+    reveal_matches = bool(faithful) and abs(ov["productRevealPct"] - faithful[1]) <= 0.10
+    if not (reveal_matches if faithful else reveal_ok(ov["productRevealPct"], fmt)):
         msg = reveal_error(ov["productRevealPct"], fmt)
         if dry: log(msg + " (dry-run segue)", kind="warn")
         else: raise StageWaiting(msg)
