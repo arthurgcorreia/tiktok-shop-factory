@@ -1,0 +1,275 @@
+{
+  "slug": "climatizador-elgin-smart-aang-aura-v1",
+  "createdAt": "2026-12-29T06:06:17-03:00",
+  "format": "2d-hyperframes",
+  "editFormat": "drop-aura",
+  "productName": "Climatizador Elgin Smart Frio 3,5L - Umidificação - 3 Velocidades",
+  "productId": "1738293835897604011",
+  "caption": "Sua casa parece um forno? Conheça o climatizador Elgin Smart Frio. #tiktokshopbrasil #verao #calor #dicasdecasa #elgin",
+  "cartCta": "CLIMATIZADOR ELGIN AQUI",
+  "spokenCta": "toca em climatizador elgin aqui embaixo",
+  "commentQuestion": "Qual cômodo é o mais quente?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.3409,
+  "dropSeconds": 9.0,
+  "files": {
+    "video": "video-web.mp4",
+    "cover": "cover.jpg",
+    "card": "card.json",
+    "blueprint": "reference-blueprint.json"
+  },
+  "voice": {
+    "name": "Sem narração (edit musical)",
+    "voiceId": null,
+    "model": null,
+    "narration": false
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "voicesCount": 0,
+    "cast": [],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "scene": "0.00–1.53 s",
+        "speaker": "texto em tela",
+        "text": "FALTA UM VENTO NESSA CASA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s02",
+        "scene": "1.53–3.10 s",
+        "speaker": "texto em tela",
+        "text": "O SOL NÃO DÁ TRÉGUA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s03",
+        "scene": "3.10–6.27 s",
+        "speaker": "texto em tela",
+        "text": "SEM ENERGIA PRA NADA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s04",
+        "scene": "6.27–9.00 s",
+        "speaker": "texto em tela",
+        "text": "ATÉ A BRISA CHEGAR...",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s05",
+        "scene": "9.00–11.43 s",
+        "speaker": "texto em tela",
+        "text": "ELGIN SMART FRIO 3,5 L",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s06",
+        "scene": "11.43–14.20 s",
+        "speaker": "texto em tela",
+        "text": "VENTILA E REFRESCA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s07",
+        "scene": "14.20–16.93 s",
+        "speaker": "texto em tela",
+        "text": "3 VELOCIDADES PRA ESCOLHER",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s08",
+        "scene": "16.93–19.20 s",
+        "speaker": "texto em tela",
+        "text": "COMPACTO E COM RODINHAS",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s09",
+        "scene": "19.20–20.77 s",
+        "speaker": "texto em tela",
+        "text": "UM RESPIRO PRA SUA CASA",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s10",
+        "scene": "20.77–23.10 s",
+        "speaker": "texto em tela",
+        "text": "CLIMATIZADOR ELGIN AQUI",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      },
+      {
+        "sceneId": "s11",
+        "scene": "23.10–26.40 s",
+        "speaker": "texto em tela",
+        "text": "QUAL CÔMODO É O MAIS QUENTE?",
+        "intonation": "Sem fala; entrada cinética com glow conforme a tensão."
+      }
+    ],
+    "voiceSegments": [],
+    "copyNotes": "Aang aparece desde o primeiro frame junto do gancho sobre a falta de vento em casa. Cortes a cada 1,8 segundo no máximo e revelação do produto real no drop.",
+    "qaNote": "Edição musical drop-aura sem narração; a música conduz os cortes."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-29",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@luanafernades6/video/7721491942445518100",
+    "referenceViews": 417000,
+    "formatObserved": "edit",
+    "editFormat": "drop-aura",
+    "durationS": 26.4,
+    "hook": "Aang, de Avatar: A Lenda de Aang, com seu cajado e o texto \"FALTA UM VENTO NESSA CASA\".",
+    "visualStyle": "Animação de Aang em tons quentes no build-up; no drop, fotos e vídeos reais do climatizador Elgin Smart Frio sobre fundo verde-azulado com anéis e linhas de vento.",
+    "characters": "Aang (Avatar: A Lenda de Aang), dominador de ar; depois, criadores reais demonstrando o climatizador Elgin Smart Frio 3,5 L.",
+    "sets": "Arena, templo e cenas de domínio de ar de Avatar; revelação em fundo etéreo com anéis de vento e ambientes domésticos reais.",
+    "palette": "Âmbar, laranja, vermelho e magenta antes do drop; verde-água, azul e violeta sobre preto depois.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; títulos na faixa superior e personagem ou produto abaixo.",
+    "camera": "Flutuação e aproximação no build-up; rampas de velocidade; zoom e tremor direcional nos graves após o drop.",
+    "cuts": "20 planos; revelação em 9.000 s; cortes sincronizados à música após o drop.",
+    "transitions": "Cortes secos, flash branco no drop e flashes curtos em batidas selecionadas.",
+    "captions": "Tipografia cinética Anton em caixa alta, com glow mudando de cor conforme a tensão.",
+    "narrative": "A referência do TikTok mostra o climatizador Elgin Smart Frio como mais do que um ventilador. Adaptação Aura Drop sobre a falta de vento em um dia quente, com Aang e revelação do climatizador real no drop.",
+    "voices": "Sem narração; edição musical Aura Drop com texto na tela.",
+    "sound": "Apocalypse - Cigarettes After Sex; introdução etérea, entrada forte da música aos 9,0 s e continuação alinhada à batida.",
+    "productMedia": "Três vídeos reais de criadores diferentes no YouTube (Canal do Azeitona, Studio Pamela e Joyce Cosméticos), alternados com fotos da Elgin, da Wanderson Materiais e do anúncio TikTok Shop."
+  },
+  "referenceReplication": {
+    "hook": "Aang, de Avatar: A Lenda de Aang, com seu cajado e o texto \"FALTA UM VENTO NESSA CASA\".",
+    "visualStyle": "Animação de Aang em tons quentes no build-up; no drop, fotos e vídeos reais do climatizador Elgin Smart Frio sobre fundo verde-azulado com anéis e linhas de vento.",
+    "characters": "Aang (Avatar: A Lenda de Aang), dominador de ar; depois, criadores reais demonstrando o climatizador Elgin Smart Frio 3,5 L.",
+    "sets": "Arena, templo e cenas de domínio de ar de Avatar; revelação em fundo etéreo com anéis de vento e ambientes domésticos reais.",
+    "palette": "Âmbar, laranja, vermelho e magenta antes do drop; verde-água, azul e violeta sobre preto depois.",
+    "framing": "Vertical 9:16, 1080x1920, 30 fps constantes; títulos na faixa superior e personagem ou produto abaixo.",
+    "camera": "Flutuação e aproximação no build-up; rampas de velocidade; zoom e tremor direcional nos graves após o drop.",
+    "cuts": "20 planos; revelação em 9.000 s; cortes sincronizados à música após o drop.",
+    "transitions": "Cortes secos, flash branco no drop e flashes curtos em batidas selecionadas.",
+    "captions": "Tipografia cinética Anton em caixa alta, com glow mudando de cor conforme a tensão.",
+    "narrative": "A referência do TikTok mostra o climatizador Elgin Smart Frio como mais do que um ventilador. Adaptação Aura Drop sobre a falta de vento em um dia quente, com Aang e revelação do climatizador real no drop.",
+    "voices": "Sem narração; edição musical Aura Drop com texto na tela.",
+    "sound": "Apocalypse - Cigarettes After Sex; introdução etérea, entrada forte da música aos 9,0 s e continuação alinhada à batida."
+  },
+  "render": {
+    "pieces": [
+      "custom"
+    ],
+    "engine": "OpenCV + FFmpeg",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationS": 26.4,
+    "pixFmt": "yuv420p",
+    "resolution": "1080x1920"
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "socialProof": true
+  },
+  "prerenderNotes": "Aang aparece desde o primeiro frame junto do gancho sobre a falta de vento em casa. Cortes a cada 1,8 segundo no máximo e revelação do produto real no drop. Entrada do personagem corrigida: o personagem Aang aparece desde o primeiro frame.",
+  "retentionFixes": "Aang aparece desde o primeiro frame junto do gancho sobre a falta de vento em casa. Cortes a cada 1,8 segundo no máximo e revelação do produto real no drop.",
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "sfxPlan": "sfx-plan.json",
+  "audioQaReport": "qa/audio/report.json",
+  "reference": "https://www.tiktok.com/@luanafernades6/video/7721491942445518100",
+  "referenceUrl": "https://www.tiktok.com/@luanafernades6/video/7721491942445518100",
+  "referenceViews": 417000,
+  "audioUrl": "https://www.tiktok.com/music/audio-7381297275933444112",
+  "audioLabel": "Apocalypse - Cigarettes After Sex",
+  "audio": {
+    "track": "Apocalypse",
+    "artist": "Cigarettes After Sex",
+    "audioUrl": "https://www.tiktok.com/music/audio-7381297275933444112",
+    "audioLabel": "Apocalypse - Cigarettes After Sex",
+    "sourceVideoUrl": "https://www.tiktok.com/@lmusic_edits/video/7524778800299691280",
+    "sourceViews": 496500,
+    "segmentStartS": 6.93,
+    "dropAtS": 9.0,
+    "sourceDropS": 15.93,
+    "loudnessLufs": -14
+  },
+  "productSources": [
+    {
+      "type": "photo",
+      "creator": "Elgin (site oficial)",
+      "url": "https://www.elgin.com.br/climatizador-smart-4-em-1-resfria-ventila-umidifica-e-purifica-o-ar-35l-220v/p",
+      "imageUrl": "https://elgin.vteximg.com.br/arquivos/ids/169851/460.jpg.jpg?v=639128924341930000"
+    },
+    {
+      "type": "video",
+      "creator": "Canal do Azeitona (Dicas e Experiências)",
+      "url": "https://www.youtube.com/watch?v=uDZaBdSjIxI",
+      "views": 104511
+    },
+    {
+      "type": "video",
+      "creator": "Studio Pamela 💅",
+      "url": "https://www.youtube.com/watch?v=8NDAR3ogM4I",
+      "views": 43473
+    },
+    {
+      "type": "photo",
+      "creator": "Wanderson Materiais",
+      "url": "https://wandersonmateriais.com.br/produto/60843-climatizador-de-ar-elgin-smart-frio-35l-127v",
+      "imageUrl": "https://d3f94gyninw2hm.cloudfront.net/wanderson/image/catalog/product/fit-in/1000x1000/60843-1-1794497614.jpg"
+    },
+    {
+      "type": "video",
+      "creator": "Joyce Cosméticos",
+      "url": "https://www.youtube.com/watch?v=iEfMQil0R8c",
+      "views": 1136
+    },
+    {
+      "type": "photo",
+      "creator": "TikTok Shop — anúncio Elgin Smart Frio 3,5 L",
+      "url": "https://shop.tiktok.com/br/pdp/climatizador-elgin-smart-frio-35l-umidificacao-3-velocidades/1738293835897604011?source=anchor",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bac87edf3c0744c8b907b927d8345feb~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my3&from=1633393732"
+    },
+    {
+      "type": "photo",
+      "creator": "TikTok Shop — anúncio Elgin Smart Frio 3,5 L",
+      "url": "https://shop.tiktok.com/br/pdp/climatizador-elgin-smart-frio-35l-umidificacao-3-velocidades/1738293835897604011?source=anchor",
+      "imageUrl": "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bf3816fd166c46e1b997881935ab4346~tplv-aphluv4xwc-resize-jpeg:800:800.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=615b9c44&shcp=57d7afb6&idc=my3&from=1633393732"
+    },
+    {
+      "type": "photo",
+      "creator": "Elgin (site oficial)",
+      "url": "https://www.elgin.com.br/climatizador-smart-4-em-1-resfria-ventila-umidifica-e-purifica-o-ar-35l-220v/p",
+      "imageUrl": "https://elgin.vteximg.com.br/arquivos/ids/169854/7897013579219_3.jpg.jpg?v=639217201460330000"
+    },
+    {
+      "type": "photo",
+      "creator": "Elgin (site oficial)",
+      "url": "https://www.elgin.com.br/climatizador-smart-4-em-1-resfria-ventila-umidifica-e-purifica-o-ar-35l-220v/p",
+      "imageUrl": "https://elgin.vteximg.com.br/arquivos/ids/169853/7897013579219_2.jpg.jpg?v=639217201460300000"
+    }
+  ],
+  "introSource": {
+    "url": "https://www.youtube.com/watch?v=1OPURPTfi2I",
+    "character": "Aang — Avatar: A Lenda de Aang"
+  },
+  "coverNotes": "Capa dedicada com fundo verde-azulado e anéis de vento, título \"FALTA UM VENTO AÍ?\" no topo, uma foto real ampliada do Elgin Smart Frio ao centro e o nome do modelo abaixo. Não há personagem na capa; nenhum texto cobre o produto.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3251577,
+    "#verao": 1917452,
+    "#calor": 2509190,
+    "#dicasdecasa": 391540,
+    "#elgin": 70105
+  },
+  "published": false,
+  "visualQaReview": "Revisão do vídeo final: quadros iniciais, intermediários, antes e depois dos cortes dos 23 planos e capa dedicada. Corrigidos o enquadramento do Mandaloriano, o enquadramento dos vídeos do capacete e a entrada da tipografia. Tipografia legível, sem cobrir rostos; capacete Peels U-RB2 Dynamic real alternado entre dois vídeos de criadores diferentes e fotos de várias fontes; flash branco no drop em 9,0 s."
+}

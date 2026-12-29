@@ -92,3 +92,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **capacete-peels-urb2-mandaloriano-aura-v1** (2026-12-29, drop-aura Mandaloriano / Star Wars): **Gancho:** "Segunda-feira, e o trânsito não anda" | **Legenda:** "Tirar o capacete a cada parada? Conheça o Peels U-RB2 Dynamic. #tiktokshopbrasil #moto #capacete #motociclista #motovlog"
 
 - **mondial-l99-turbo-power-surpresa-v1** (2026-12-29, surprise-reveal preço): **Gancho:** "Eu parei pra somar quanto gasto com suco pronto... levei um susto!" | **Legenda:** "Somei o que gasto com suco pronto e levei um susto! 😳 Quanto você chutou? #tiktokshopbrasil #liquidificador #cozinha #receitas #achadinhos"
+
+- **climatizador-elgin-smart-aang-aura-v1** (2026-12-29, drop-aura Aang / Avatar: A Lenda de Aang): **Gancho:** "Falta um vento nessa casa" | **Legenda:** "Sua casa parece um forno? Conheça o climatizador Elgin Smart Frio. #tiktokshopbrasil #verao #calor #dicasdecasa #elgin"
