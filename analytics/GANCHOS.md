@@ -72,3 +72,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **fone-gamer-qkz-enzo-2d-v1** (2026-12-28, 2D motion graphics tático): **Gancho:** "Sabe aquele inimigo que surge do nada e te elimina pelas costas?" | **Legenda:** "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer"
 
 - **tapete-agua-refrescante-pet-2d-v1** (2026-12-28, 2D HyperFrames cartoon): **Gancho:** "Nunca faça isso com seu cachorro no calor." | **Legenda:** "Nunca faça isso com seu cachorro no calor! Qual o nome do seu pet? #tiktokshopbrasil #cachorros #pet #cachorro #pets"
+
+- **escova-eletrica-pegadas-3d-v1** (2026-12-28, 3D explainer): **Gancho:** "Eu escovo os dentes andando pela casa inteira. Você também faz isso?" | **Legenda:** "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos"

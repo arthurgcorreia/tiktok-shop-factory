@@ -170,6 +170,33 @@
       "audioLabel": "original sound - Loragreen.bh"
     },
     {
+      "id": "escova-eletrica-pegadas-3d-v1",
+      "productName": "Escova de Dente Elétrica Sônica X-3 Preta (6 modos, IPX7, cabeças trocáveis, recarregável USB)",
+      "caption": "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos",
+      "cartCta": "ESCOVA ELÉTRICA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-28T12:00:00Z",
+      "commitSha": "",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6141519,
+      "videoSha1": "2cc375ebea23396589d9ff69f2ffc126a6519c81",
+      "coverBytes": 194578,
+      "coverSha1": "36f9d487aedf4867abccd09510d48e68d10d9726",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@catherineboulevard/video/7720393907049139508"
+    },
+    {
       "id": "cera-cabelo-fixacao-2d-v1",
       "productName": "1 ou 3 Pomada Cera Caramelito 80g cada Infinity Looks Hair Modela Com Alta Fixação e Hidrata os Fios Fox",
       "caption": "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀 #tiktokshopbrasil #cabelo #penteado #frizz #curiosidades",

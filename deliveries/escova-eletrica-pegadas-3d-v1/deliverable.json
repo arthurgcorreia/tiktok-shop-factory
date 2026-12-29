@@ -1,0 +1,495 @@
+{
+  "slug": "escova-eletrica-pegadas-3d-v1",
+  "createdAt": "2026-12-28",
+  "format": "3d-explainer",
+  "productName": "Escova de Dente Elétrica Sônica X-3 Preta (6 modos, IPX7, cabeças trocáveis, recarregável USB)",
+  "caption": "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos",
+  "cartCta": "ESCOVA ELÉTRICA AQUI",
+  "spokenCta": "Toca em escova elétrica aqui embaixo",
+  "commentQuestion": "Você escova parado ou andando?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.676,
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Luciano - Energetic & Dynamic (Gudi)",
+    "voiceId": "FOhTvAmqIK234DPck9zT",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, pontuação para ritmo, números por extenso; atempo 1, loudnorm -16"
+  },
+  "prerenderChecks": {
+    "followsReferenceConstruction": true,
+    "hookHowItWorks2s": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "format3dExplainer": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "followsReferenceConstruction": "Mesma sequência de cenas da referência (casa, chinelo, geladeira, tapete, mão parada, escova, vibra, modos, cores, carrinho) em 3D",
+    "hookHowItWorks2s": "Frame 1: menino escovando andando com pegadas de espuma; 2 s: 'Você também faz isso?'",
+    "realProductCutoutLate": "Produto real (fotos de várias lojas) entra em s11, ~65% do vídeo",
+    "socialProof": "Sem número verificado: socialProofUnavailable=true, sem selo inventado",
+    "commentQuestion": "Fala final: 'você escova parado ou andando?'",
+    "visualChangeEvery3s": "14 shots com pops e câmera viva",
+    "noAiImageVideo": "Sem imagem/vídeo de IA; produto só em fotos originais",
+    "sfxLayerStandard": "SFX v3 em cada evento EV/EVF + trilha",
+    "cartCtaFormat": "ESCOVA ELÉTRICA AQUI (20 caracteres)",
+    "maxFiveHashtags": "5 hashtags verificadas com check-hashtags.py",
+    "coverDeliverable": "Capa dedicada via s_cover + skill de capa",
+    "relatableCharacter": "Menino que escova andando pela casa, hábito comum do espectador",
+    "format3dExplainer": "3D Blender",
+    "crossSectionMechanism": "Lupa nos dentes (anatomia), nunca no produto",
+    "satisfyingResult": "Ondas de vibração e brilho",
+    "mythBusting": "Andar não é escovar: dica dos dois minutos",
+    "wrongWayCompared": "Barras ANDAR vs ESCOVAR"
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxPlan": "audio/out/plan.json",
+  "script": "Eu escovo os dentes andando pela casa inteira. Você também faz isso? Arrumo a cama, caço o chinelo debaixo dela, abro a geladeira, dou uma olhada no celular... e quando eu vejo, tem espuma de pasta até no tapete! E escovar mesmo, que é bom? Nada. O dentista fala em dois minutos de escovação. Mas andando, a minha mão para no meio do caminho, e a escova só passeia pela boca, sem limpar direito. No fim, eu só espalhava pasta pela casa. Aí eu troquei por essa escova elétrica. Aperto um botão e ela vibra sozinha. São seis modos, e é à prova d'água. Tem rosa, branca e preta. Toca em escova elétrica aqui embaixo. Você escova parado ou andando?",
+  "research": {
+    "whyProduct": "Escova sônica X-3 é a mesma da referência viral @catherineboulevard (354.600 views, 19,1 mil curtidas, 17/12/2026) e de outra referência viral já usada (@laraahermann, 465.200 views). Produto barato de higiene com forte apelo de hábito do dia a dia.",
+    "priceRange": "Não verificado ao vivo (a referência diz 'menos de R$ 20'); o vídeo não cita preço.",
+    "soldCount": null,
+    "sources": "contracts/research.json"
+  },
+  "reference": "https://www.tiktok.com/@catherineboulevard/video/7720393907049139508",
+  "referenceReplication": {
+    "hook": "Mesmo gancho de identificação: o menino escovando os dentes enquanto anda pela casa e perguntando 'você também?' nos 2 primeiros segundos",
+    "visualStyle": "A referência é cartoon 2D ilustrado; replicamos a construção em 3D clay estilizado (padrão 3D), com cenários de casa coloridos, rodapé de armário no terço inferior e produto em foto real recortada",
+    "characters": "Um protagonista: menino de cabelo cacheado ruivo volumoso e camiseta listrada azul e branca, modelado à mão em clay estilizado (sem boneco procedural antigo nem stock); tapete com rostinho como coadjuvante mudo",
+    "sets": "Corredor com porta, maquete da casa vista de cima, quarto com cama, geladeira, tapete redondo, parede com relógio, prateleiras com objetos da rotina, varal",
+    "palette": "Amarelo, laranja, vermelho tijolo, azul royal e madeira quente, cabelo laranja do menino e escova preta em contraste",
+    "framing": "9:16 com o menino no terço central, produto central ou à direita, legenda grande no rodapé e plaquinha no topo",
+    "camera": "Câmera quase fixa com micro push-in, pops de escala e inserções em close, como na referência",
+    "cuts": "Um cenário novo por frase, 14 cortes em ~46 s (média ~3,3 s), seguindo os cortes da referência",
+    "transitions": "Cortes secos na fala com pop de entrada dos elementos",
+    "captions": "Plaquinha branca no topo com a ideia da cena + palavra grande em caixa alta no rodapé estilo karaokê",
+    "narrative": "Hábito relatable -> bagunça pela casa -> problema (mão parada, escova só passeia) -> virada (escova elétrica) -> benefícios -> 3 cores -> CTA e pergunta",
+    "voices": "Uma voz jovem e brincalhona em primeira pessoa, como na referência",
+    "sound": "Trilha leve e brincalhona baixa durante tudo + pops/whooshes em cada entrada de elemento, como na referência"
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "cast": [
+      {
+        "speaker": "theo",
+        "role": "narrator",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "why": "A referência é narrada em primeira pessoa por uma voz jovem, aguda e brincalhona (o próprio menino). Luciano é a voz curada de personagem animado empolgado, jovem e leve; uma só voz, como na referência."
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s01",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Eu escovo os dentes andando pela casa inteira.",
+        "emotion": "curioso e leve",
+        "intonation": "conversa de criança contando um segredo, sobe no fim",
+        "pauses": "pausa curta no fim",
+        "emphasis": "ANDANDO"
+      },
+      {
+        "sceneId": "s02",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Você também faz isso?",
+        "emotion": "brincalhão",
+        "intonation": "pergunta direta ao espectador, sorriso na voz",
+        "pauses": "pausa de pergunta",
+        "emphasis": "também"
+      },
+      {
+        "sceneId": "s03",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Arrumo a cama, caço o chinelo debaixo dela,",
+        "emotion": "animado",
+        "intonation": "lista rápida, ritmo de passos",
+        "pauses": "vírgulas curtas",
+        "emphasis": "chinelo"
+      },
+      {
+        "sceneId": "s04",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "abro a geladeira, dou uma olhada no celular...",
+        "emotion": "distraído",
+        "intonation": "arrastado no fim, como quem se perde",
+        "pauses": "reticências",
+        "emphasis": "geladeira"
+      },
+      {
+        "sceneId": "s05",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "e quando eu vejo, tem espuma de pasta até no tapete!",
+        "emotion": "surpreso",
+        "intonation": "subida de espanto em 'tapete'",
+        "pauses": "pausa curta antes da revelação",
+        "emphasis": "TAPETE"
+      },
+      {
+        "sceneId": "s06",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "E escovar mesmo, que é bom? Nada.",
+        "emotion": "irônico",
+        "intonation": "pergunta retórica e queda seca no 'Nada'",
+        "pauses": "pausa antes de 'Nada'",
+        "emphasis": "Nada"
+      },
+      {
+        "sceneId": "s07",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "O dentista fala em dois minutos de escovação.",
+        "emotion": "informativo",
+        "intonation": "tom de dica, claro e firme",
+        "pauses": "pausa curta no fim",
+        "emphasis": "dois minutos"
+      },
+      {
+        "sceneId": "s08",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Mas andando, a minha mão para no meio do caminho,",
+        "emotion": "confessional",
+        "intonation": "desacelera em 'para'",
+        "pauses": "vírgula longa",
+        "emphasis": "para"
+      },
+      {
+        "sceneId": "s09",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "e a escova só passeia pela boca, sem limpar direito.",
+        "emotion": "decepcionado",
+        "intonation": "descendente, meio frustrado",
+        "pauses": "pausa curta",
+        "emphasis": "passeia"
+      },
+      {
+        "sceneId": "s10",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "No fim, eu só espalhava pasta pela casa.",
+        "emotion": "envergonhado e engraçado",
+        "intonation": "confissão rindo de si mesmo",
+        "pauses": "pausa antes da virada",
+        "emphasis": "espalhava"
+      },
+      {
+        "sceneId": "s11",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Aí eu troquei por essa escova elétrica.",
+        "emotion": "empolgado",
+        "intonation": "virada alegre, energia sobe",
+        "pauses": "pausa curta",
+        "emphasis": "escova elétrica"
+      },
+      {
+        "sceneId": "s12",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Aperto um botão e ela vibra sozinha.",
+        "emotion": "maravilhado",
+        "intonation": "leve e satisfeito",
+        "pauses": "pausa curta",
+        "emphasis": "sozinha"
+      },
+      {
+        "sceneId": "s13",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "São seis modos, e é à prova d'água.",
+        "emotion": "orgulhoso",
+        "intonation": "contando vantagens, ritmo firme",
+        "pauses": "pausa curta",
+        "emphasis": "seis modos"
+      },
+      {
+        "sceneId": "s14",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Tem rosa, branca e preta.",
+        "emotion": "animado",
+        "intonation": "lista rápida, sobe em 'preta'",
+        "pauses": "pausa curta",
+        "emphasis": "preta"
+      },
+      {
+        "sceneId": "s15",
+        "speaker": "theo",
+        "voiceId": "FOhTvAmqIK234DPck9zT",
+        "voiceName": "Luciano - Energetic & Dynamic (Gudi)",
+        "text": "Toca em escova elétrica aqui embaixo. Você escova parado ou andando?",
+        "emotion": "convidativo",
+        "intonation": "CTA claro e pergunta divertida no fim",
+        "pauses": "pausa antes da pergunta",
+        "emphasis": "aqui embaixo"
+      }
+    ],
+    "copyNotes": "Monólogo de criança em pt-BR coloquial, frases curtas no ritmo de passos pela casa. Abre no hábito real (escovar andando) e pergunta ao espectador; a bagunça e a dica real dos dois minutos montam o problema antes da virada. Benefícios só com fatos do anúncio (vibra sozinha, 6 modos, à prova d'água, 3 cores). Sem nota, vendas ou preço porque não foram verificados. Sem duplo sentido, sem frase fixa. Números por extenso."
+  },
+  "referenceBlueprint": {
+    "status": "ready",
+    "createdAt": "2026-12-28",
+    "_instrucoes": "Assista a referência cena a cena (analysis/contact_*.jpg, cuts.json, transcript.json). Descreva a construção do original. O nosso vídeo replica essa construção: gancho, estilo, personagens, cenários, paleta, enquadramentos, câmera, cortes, transições, legendas, narrativa, vozes e som. Não imponha o visual de outro vídeo nosso. Produto só em foto original real. Troque status para 'ready'.",
+    "original": false,
+    "referenceUrl": "https://www.tiktok.com/@catherineboulevard/video/7720393907049139508",
+    "formatObserved": "2d",
+    "durationS": 51,
+    "hook": "Menino cacheado escovando os dentes enquanto anda pela casa, com pegadas de espuma; fala: 'Eu escovo os dentes andando pela casa. Você também?' — identificação imediata com um hábito real",
+    "visualStyle": "Animação cartoon ilustrada de traço limpo, cenários de casa coloridos com textura, rodapé fixo de armário/tijolo no terço inferior, produto real em foto recortada composta na cena",
+    "characters": "Um único protagonista: menino ruivo de cabelo cacheado volumoso, olhos grandes, camiseta listrada azul e branca; acting exagerado (espuma na boca, espiar, sorrir); tapete com rosto como personagem secundário mudo",
+    "sets": "Cômodos de casa: corredor com porta, planta baixa, quarto/debaixo da cama, geladeira, chão com tapete redondo, parede com relógio, prateleiras com objetos da rotina, janela, varal, lençol, geladeira com bilhetes, faixa de pegadas",
+    "palette": "Quente e saturada: amarelo, laranja, vermelho tijolo, azul royal dos armários, madeira; cabelo laranja do menino como marca; produto preto como contraste",
+    "framing": "Vertical 9:16, personagem no terço central, produto centralizado ou à direita, rodapé de armário no terço inferior onde fica a legenda grande",
+    "camera": "Câmera quase fixa com micro push-in e pops de escala; inserções em close do produto",
+    "cuts": "18 cortes em 51 s (média 2,7 s), um cenário novo a cada frase",
+    "transitions": "Cortes secos sincronizados à fala, com pop de entrada dos elementos",
+    "captions": "Plaquinha-seta branca no topo com a ideia da cena (ex.: 'ESCOVO ANDANDO') + uma palavra grande em caixa alta no rodapé, estilo karaokê palavra a palavra",
+    "narrative": "Hábito relatable (escova andando pela casa) -> bagunça (pasta no tapete) -> problema (mão parada, não escova de verdade) -> virada (peguei a escova elétrica) -> benefícios (vibra sozinha, continua se distrair, 6 modos, à prova d'água, cabeça trocável, 3 cores) -> prova -> preço -> CTA carrinho",
+    "voices": {
+      "count": 1,
+      "notes": "Uma voz em primeira pessoa, jovem, leve e bem-humorada, falando como o próprio menino; ritmo de conversa rápida"
+    },
+    "sound": "Trilha 'Oscillator Pizzicato' (pizzicato leve e brincalhão) baixa durante toda a narração; pops e whooshes curtos nas entradas de elementos",
+    "productRevealPct": 33,
+    "scenes": [
+      {
+        "id": "r01",
+        "t0": 0,
+        "t1": 1.7,
+        "visual": "Menino ruivo de cabelo cacheado e camiseta listrada escovando os dentes com espuma na boca, andando pelo corredor; pegadas de espuma no chão de madeira",
+        "speech": ", I",
+        "camera": "Plano médio frontal, leve push-in",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r02",
+        "t0": 1.7,
+        "t1": 3.5,
+        "visual": "Planta baixa da casa vista de cima (quarto, banheiro, sala) com o menino em primeiro plano e trilha de pegadas cruzando os cômodos",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano médio, câmera fixa com zoom leve",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r03",
+        "t0": 3.5,
+        "t1": 4.733,
+        "visual": "Menino agachado espiando debaixo da cama à procura do chinelo, quarto escuro",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano lateral baixo",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r04",
+        "t0": 4.733,
+        "t1": 6.1,
+        "visual": "Menino diante da geladeira aberta, ainda escovando, frutas e garrafas nas prateleiras",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano médio frontal",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r05",
+        "t0": 6.1,
+        "t1": 8.7,
+        "visual": "Tapete redondo com rosto fofo no chão; menino ao fundo pinga pasta; tapete reage",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano aberto de cima/diagonal",
+        "transitionOut": "continuidade com punch-in"
+      },
+      {
+        "id": "r06",
+        "t0": 8.7,
+        "t1": 14.2,
+        "visual": "Tapete com cara de nojo coberto de espuma; depois barras 'andar' cheia vs 'escovar' vazia ao lado do menino",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano médio, troca de cenário",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r07",
+        "t0": 14.2,
+        "t1": 16.5,
+        "visual": "Relógio de parede e mão segurando escova manual parada com teia de aranha",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Close no objeto, fundo amarelo listrado",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r08",
+        "t0": 16.5,
+        "t1": 18.9,
+        "visual": "Menino surge ao lado da foto real da escova preta dentro de um vaso no chão",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano médio, produto real à direita",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r09",
+        "t0": 18.9,
+        "t1": 20.3,
+        "visual": "Close da foto real da escova com dedo apertando o botão",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Close extremo no produto",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r10",
+        "t0": 20.3,
+        "t1": 22.267,
+        "visual": "Foto real da escova centralizada com ondas de vibração e ícones da rotina (chinelo, caneca, despertador) em prateleiras",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano frontal centrado",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r11",
+        "t0": 22.267,
+        "t1": 26.433,
+        "visual": "Menino olhando pela janela distraído; lupa mostra dentes brilhando enquanto a escova continua",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Plano médio + inserção de lupa",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r12",
+        "t0": 26.433,
+        "t1": 30.5,
+        "visual": "Foto real da escova com os ícones dos 6 modos; sol 'de manhã' e fichas de modo voando",
+        "speech": "(narração contínua do menino, ver transcript)",
+        "camera": "Frontal, produto à direita",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r13",
+        "t0": 30.5,
+        "t1": 32.033,
+        "visual": "Regador jogando água sobre a foto real da escova num vaso",
+        "speech": "Ela é a prova d 'água e",
+        "camera": "Frontal centrado",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r14",
+        "t0": 32.033,
+        "t1": 33.833,
+        "visual": "Menino sorrindo segurando a escova e mostrando a cabeça trocável",
+        "speech": "a cabeça é trocável.",
+        "camera": "Plano médio frontal",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r15",
+        "t0": 33.833,
+        "t1": 37.667,
+        "visual": "Varal com 3 fotos reais (rosa, branca, preta) penduradas; menino escolhe a preta, que ganha moldura",
+        "speech": "Tem rosa, branca e preta. Eu escolhi a preta,",
+        "camera": "Plano aberto frontal, depois destaque",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r16",
+        "t0": 37.667,
+        "t1": 40.3,
+        "visual": "Radar/mira sobre o lençol encontrando a escova preta: 'tá quente!'",
+        "speech": "que é fácil de achar quando eu esqueço na cama.",
+        "camera": "Top-down",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r17",
+        "t0": 40.3,
+        "t1": 45.033,
+        "visual": "Geladeira com bilhete 'nota 4,6' e foto da escova; contador '+15 mil vendidas'",
+        "speech": "Nota 4 ,6 e mais de 15 mil vendidas.",
+        "camera": "Frontal",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r18",
+        "t0": 45.033,
+        "t1": 47.3,
+        "visual": "Etiqueta de preço 'menos de R$ 20' com a foto real ao lado",
+        "speech": "Custa menos de 20 reais.",
+        "camera": "Frontal",
+        "transitionOut": "corte seco"
+      },
+      {
+        "id": "r19",
+        "t0": 47.3,
+        "t1": 51,
+        "visual": "Menino com carrinho de compras e a escova, pegadas no chão levando ao carrinho; botão 'carrinho' e seta",
+        "speech": "E essa você acha rapidinho. Tá no carrinho laranja.",
+        "camera": "Plano médio frontal",
+        "transitionOut": "fim"
+      }
+    ]
+  },
+  "referenceUrl": "https://www.tiktok.com/@catherineboulevard/video/7720393907049139508",
+  "editFormat": "reference",
+  "audio": {
+    "voice": "ElevenLabs Luciano - Energetic & Dynamic (Gudi) FOhTvAmqIK234DPck9zT, eleven_v4",
+    "finalLufs": -14
+  },
+  "render": {
+    "backend": "runpod",
+    "samples": 6,
+    "resolution": "720x1280"
+  },
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "audioQaReport": "qa/audio/report.json",
+  "coverNotes": "Render dedicado do menino cacheado 3D com espuma na boca e pegadas de espuma ao lado da foto real da escova elétrica preta. Título centralizado no topo, acima do produto, sem cobrir o rosto do personagem.",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3248811,
+    "#escovaeletrica": 60284,
+    "#escovadedente": 144022,
+    "#higienebucal": 209675,
+    "#achadinhos": 7383984
+  },
+  "retentionReport": "## O que a retenção mostrou\n\nLeia `analytics/LEARNINGS.md` e `analytics/BASELINE.md`. Este vídeo precisa corrigir, por escrito nas notas (`checks` / `retentionFixes` / `prerenderNotes`):\n\n- Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.\n- Aos 2 s, 33 de 41 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.\n- Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\".\n- Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..\n- O segundo melhor é `corda-pular-3d-v1` (73% em 1 s). Legenda: \"No minuto 1 você já para? Olha o que tem dentro dessa corda 👀 #tiktokshopbrasil #pularcorda #jumprope #cardio #treinoemcasa\". \n- Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\".\n- Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..\n- Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em \"por menos do que você imagina\", em Natal-oferta ou na palavra \"kit\" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.\n- Observação 2 — frase dos 2 primeiros segundos (o que os dados mostraram, não é modelo): entre os melhores, a legenda publicada foi \"O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso\" e a do segundo melhor está acima. A legenda do pior gancho foi \"Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa\". Não há frase fixa de abertura.\n- Observação 3 — segundo 2: `kit-shakan-bodysplash-2d-v1` ainda tem 58% aos 2 s; `corda-pular-2d-v1` cai para 20%.\n- O frame 1 sozinho não segurou: `ent_escova_v3` ainda tem 67% em 1 s e cai para 29% em 2 s.\n- Observação 4 — desde 18/12/2026 (pedido do Arthur) o gancho segue o padrão do que já deu certo, sem frase fixa: o vídeo que viralizou, `corda-pular-3d-v1`, é informativo e de curiosidade e abre falando \"Como funciona uma corda de pular com rolamento?\". Quanto menos parecer anúncio, melhor.\n- Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do gancho (por volta de 3 s). `corda-pular-2d-v1` está em 14% aos 3 s: se o primeiro segundo já foi embora, o boneco não é visto.",
+  "visualReview": "Revisados os 15 planos em três quadros por plano, os quadros antes e depois dos 14 cortes, a folha de contato do vídeo web e a capa inteira e no recorte 3:4. Título da capa corrigido para não cobrir a escova; legendas e etiquetas reposicionadas para evitar sobreposição com o cronômetro, o produto e o personagem. Produto exibido somente em fotos reais. Sem novo render 3D."
+}

@@ -1,0 +1,199 @@
+{
+ "status": "ready",
+ "createdAt": "2026-12-28",
+ "_instrucoes": "Assista a referência cena a cena (analysis/contact_*.jpg, cuts.json, transcript.json). Descreva a construção do original. O nosso vídeo replica essa construção: gancho, estilo, personagens, cenários, paleta, enquadramentos, câmera, cortes, transições, legendas, narrativa, vozes e som. Não imponha o visual de outro vídeo nosso. Produto só em foto original real. Troque status para 'ready'.",
+ "original": false,
+ "referenceUrl": "https://www.tiktok.com/@catherineboulevard/video/7720393907049139508",
+ "formatObserved": "2d",
+ "durationS": 51,
+ "hook": "Menino cacheado escovando os dentes enquanto anda pela casa, com pegadas de espuma; fala: 'Eu escovo os dentes andando pela casa. Você também?' — identificação imediata com um hábito real",
+ "visualStyle": "Animação cartoon ilustrada de traço limpo, cenários de casa coloridos com textura, rodapé fixo de armário/tijolo no terço inferior, produto real em foto recortada composta na cena",
+ "characters": "Um único protagonista: menino ruivo de cabelo cacheado volumoso, olhos grandes, camiseta listrada azul e branca; acting exagerado (espuma na boca, espiar, sorrir); tapete com rosto como personagem secundário mudo",
+ "sets": "Cômodos de casa: corredor com porta, planta baixa, quarto/debaixo da cama, geladeira, chão com tapete redondo, parede com relógio, prateleiras com objetos da rotina, janela, varal, lençol, geladeira com bilhetes, faixa de pegadas",
+ "palette": "Quente e saturada: amarelo, laranja, vermelho tijolo, azul royal dos armários, madeira; cabelo laranja do menino como marca; produto preto como contraste",
+ "framing": "Vertical 9:16, personagem no terço central, produto centralizado ou à direita, rodapé de armário no terço inferior onde fica a legenda grande",
+ "camera": "Câmera quase fixa com micro push-in e pops de escala; inserções em close do produto",
+ "cuts": "18 cortes em 51 s (média 2,7 s), um cenário novo a cada frase",
+ "transitions": "Cortes secos sincronizados à fala, com pop de entrada dos elementos",
+ "captions": "Plaquinha-seta branca no topo com a ideia da cena (ex.: 'ESCOVO ANDANDO') + uma palavra grande em caixa alta no rodapé, estilo karaokê palavra a palavra",
+ "narrative": "Hábito relatable (escova andando pela casa) -> bagunça (pasta no tapete) -> problema (mão parada, não escova de verdade) -> virada (peguei a escova elétrica) -> benefícios (vibra sozinha, continua se distrair, 6 modos, à prova d'água, cabeça trocável, 3 cores) -> prova -> preço -> CTA carrinho",
+ "voices": {
+  "count": 1,
+  "notes": "Uma voz em primeira pessoa, jovem, leve e bem-humorada, falando como o próprio menino; ritmo de conversa rápida"
+ },
+ "sound": "Trilha 'Oscillator Pizzicato' (pizzicato leve e brincalhão) baixa durante toda a narração; pops e whooshes curtos nas entradas de elementos",
+ "productRevealPct": 33,
+ "scenes": [
+  {
+   "id": "r01",
+   "t0": 0,
+   "t1": 1.7,
+   "visual": "Menino ruivo de cabelo cacheado e camiseta listrada escovando os dentes com espuma na boca, andando pelo corredor; pegadas de espuma no chão de madeira",
+   "speech": ", I",
+   "camera": "Plano médio frontal, leve push-in",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r02",
+   "t0": 1.7,
+   "t1": 3.5,
+   "visual": "Planta baixa da casa vista de cima (quarto, banheiro, sala) com o menino em primeiro plano e trilha de pegadas cruzando os cômodos",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano médio, câmera fixa com zoom leve",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r03",
+   "t0": 3.5,
+   "t1": 4.733,
+   "visual": "Menino agachado espiando debaixo da cama à procura do chinelo, quarto escuro",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano lateral baixo",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r04",
+   "t0": 4.733,
+   "t1": 6.1,
+   "visual": "Menino diante da geladeira aberta, ainda escovando, frutas e garrafas nas prateleiras",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano médio frontal",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r05",
+   "t0": 6.1,
+   "t1": 8.7,
+   "visual": "Tapete redondo com rosto fofo no chão; menino ao fundo pinga pasta; tapete reage",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano aberto de cima/diagonal",
+   "transitionOut": "continuidade com punch-in"
+  },
+  {
+   "id": "r06",
+   "t0": 8.7,
+   "t1": 14.2,
+   "visual": "Tapete com cara de nojo coberto de espuma; depois barras 'andar' cheia vs 'escovar' vazia ao lado do menino",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano médio, troca de cenário",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r07",
+   "t0": 14.2,
+   "t1": 16.5,
+   "visual": "Relógio de parede e mão segurando escova manual parada com teia de aranha",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Close no objeto, fundo amarelo listrado",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r08",
+   "t0": 16.5,
+   "t1": 18.9,
+   "visual": "Menino surge ao lado da foto real da escova preta dentro de um vaso no chão",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano médio, produto real à direita",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r09",
+   "t0": 18.9,
+   "t1": 20.3,
+   "visual": "Close da foto real da escova com dedo apertando o botão",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Close extremo no produto",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r10",
+   "t0": 20.3,
+   "t1": 22.267,
+   "visual": "Foto real da escova centralizada com ondas de vibração e ícones da rotina (chinelo, caneca, despertador) em prateleiras",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano frontal centrado",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r11",
+   "t0": 22.267,
+   "t1": 26.433,
+   "visual": "Menino olhando pela janela distraído; lupa mostra dentes brilhando enquanto a escova continua",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Plano médio + inserção de lupa",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r12",
+   "t0": 26.433,
+   "t1": 30.5,
+   "visual": "Foto real da escova com os ícones dos 6 modos; sol 'de manhã' e fichas de modo voando",
+   "speech": "(narração contínua do menino, ver transcript)",
+   "camera": "Frontal, produto à direita",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r13",
+   "t0": 30.5,
+   "t1": 32.033,
+   "visual": "Regador jogando água sobre a foto real da escova num vaso",
+   "speech": "Ela é a prova d 'água e",
+   "camera": "Frontal centrado",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r14",
+   "t0": 32.033,
+   "t1": 33.833,
+   "visual": "Menino sorrindo segurando a escova e mostrando a cabeça trocável",
+   "speech": "a cabeça é trocável.",
+   "camera": "Plano médio frontal",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r15",
+   "t0": 33.833,
+   "t1": 37.667,
+   "visual": "Varal com 3 fotos reais (rosa, branca, preta) penduradas; menino escolhe a preta, que ganha moldura",
+   "speech": "Tem rosa, branca e preta. Eu escolhi a preta,",
+   "camera": "Plano aberto frontal, depois destaque",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r16",
+   "t0": 37.667,
+   "t1": 40.3,
+   "visual": "Radar/mira sobre o lençol encontrando a escova preta: 'tá quente!'",
+   "speech": "que é fácil de achar quando eu esqueço na cama.",
+   "camera": "Top-down",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r17",
+   "t0": 40.3,
+   "t1": 45.033,
+   "visual": "Geladeira com bilhete 'nota 4,6' e foto da escova; contador '+15 mil vendidas'",
+   "speech": "Nota 4 ,6 e mais de 15 mil vendidas.",
+   "camera": "Frontal",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r18",
+   "t0": 45.033,
+   "t1": 47.3,
+   "visual": "Etiqueta de preço 'menos de R$ 20' com a foto real ao lado",
+   "speech": "Custa menos de 20 reais.",
+   "camera": "Frontal",
+   "transitionOut": "corte seco"
+  },
+  {
+   "id": "r19",
+   "t0": 47.3,
+   "t1": 51,
+   "visual": "Menino com carrinho de compras e a escova, pegadas no chão levando ao carrinho; botão 'carrinho' e seta",
+   "speech": "E essa você acha rapidinho. Tá no carrinho laranja.",
+   "camera": "Plano médio frontal",
+   "transitionOut": "fim"
+  }
+ ]
+}

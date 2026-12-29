@@ -595,6 +595,14 @@
       "hook": "Nunca faça isso com seu cachorro no calor.",
       "caption": "Nunca faça isso com seu cachorro no calor! Qual o nome do seu pet? #tiktokshopbrasil #cachorros #pet #cachorro #pets",
       "source": "deliveries/tapete-agua-refrescante-pet-2d-v1"
+    },
+    {
+      "slug": "escova-eletrica-pegadas-3d-v1",
+      "date": "2026-12-28",
+      "format": "3d",
+      "hook": "Eu escovo os dentes andando pela casa inteira. Você também faz isso?",
+      "caption": "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos",
+      "source": "deliveries/escova-eletrica-pegadas-3d-v1/deliverable.json"
     }
   ]
 }

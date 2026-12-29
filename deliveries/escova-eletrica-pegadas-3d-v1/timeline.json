@@ -1,0 +1,144 @@
+{
+ "fps": 30,
+ "voOffset": 0.15,
+ "duration": 45.38,
+ "cuts": [
+  2.82,
+  4.86,
+  7.88,
+  10.76,
+  15.18,
+  18.56,
+  21.65,
+  23.85,
+  27.19,
+  30.67,
+  32.85,
+  35.25,
+  37.77,
+  39.85
+ ],
+ "innerCuts": [],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.82,
+   "frames": 85,
+   "kind": "hook",
+   "desc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'"
+  },
+  {
+   "id": "s02",
+   "start": 2.82,
+   "end": 4.86,
+   "frames": 61,
+   "kind": "problem",
+   "desc": "Maquete da casa vista de cima com trilha de pegadas de espuma cruzando os cômodos e o menino em miniatura"
+  },
+  {
+   "id": "s03",
+   "start": 4.86,
+   "end": 7.88,
+   "frames": 90,
+   "kind": "problem",
+   "desc": "Quarto: menino agachado espiando debaixo da cama atrás do chinelo"
+  },
+  {
+   "id": "s04",
+   "start": 7.88,
+   "end": 10.76,
+   "frames": 87,
+   "kind": "problem",
+   "desc": "Geladeira aberta iluminando o menino que ainda escova; celular na outra mão"
+  },
+  {
+   "id": "s05",
+   "start": 10.76,
+   "end": 15.18,
+   "frames": 132,
+   "kind": "problem",
+   "desc": "Tapete redondo com rostinho recebe gotas de espuma e faz cara de nojo"
+  },
+  {
+   "id": "s06",
+   "start": 15.18,
+   "end": 18.56,
+   "frames": 102,
+   "kind": "problem",
+   "desc": "Duas barras 3D: ANDAR enche, ESCOVAR fica vazia, menino ao lado encolhendo os ombros"
+  },
+  {
+   "id": "s07",
+   "start": 18.56,
+   "end": 21.65,
+   "frames": 93,
+   "kind": "problem",
+   "desc": "Cronômetro 3D de 2 minutos girando"
+  },
+  {
+   "id": "s08",
+   "start": 21.65,
+   "end": 23.85,
+   "frames": 66,
+   "kind": "problem",
+   "desc": "Relógio de parede e mão segurando escova manual comum parada, teia de aranha surgindo"
+  },
+  {
+   "id": "s09",
+   "start": 23.85,
+   "end": 27.19,
+   "frames": 100,
+   "kind": "problem",
+   "desc": "Lupa sobre dentes 3D com pontinhos de sujeira que ficaram"
+  },
+  {
+   "id": "s10",
+   "start": 27.19,
+   "end": 30.67,
+   "frames": 104,
+   "kind": "problem",
+   "desc": "Banheiro: espelho, pia e chão salpicados de manchinhas de espuma; menino com cara de culpado"
+  },
+  {
+   "id": "s11",
+   "start": 30.67,
+   "end": 32.85,
+   "frames": 66,
+   "kind": "product",
+   "desc": "Revelação: foto real da escova preta (noon) em pedestal com brilho, menino surge ao lado"
+  },
+  {
+   "id": "s12",
+   "start": 32.85,
+   "end": 35.25,
+   "frames": 72,
+   "kind": "benefit",
+   "desc": "Foto real da escova preta (ML) com ondas de vibração e objetos da rotina nas prateleiras"
+  },
+  {
+   "id": "s13",
+   "start": 35.25,
+   "end": 37.77,
+   "frames": 75,
+   "kind": "benefit",
+   "desc": "Foto real (shopino) com 6 fichas de modo surgindo + regador jogando gotas"
+  },
+  {
+   "id": "s14",
+   "start": 37.77,
+   "end": 39.85,
+   "frames": 63,
+   "kind": "benefit",
+   "desc": "Varal com 3 fotos reais (rosa, branca, preta) presas por prendedores; a preta ganha destaque"
+  },
+  {
+   "id": "s15",
+   "start": 39.85,
+   "end": 45.38,
+   "frames": 165,
+   "kind": "cta",
+   "desc": "Menino com carrinho de compras ao lado do kit real (escova + refis), pegadas levando ao carrinho, seta para baixo"
+  }
+ ]
+}
