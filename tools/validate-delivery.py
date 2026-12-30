@@ -231,6 +231,9 @@ def main(argv=None):
         folders = list(iter_deliveries())
     errors = []
     for folder in folders:
+        # Pasta removida do git (ex.: v1 substituída por v2) não é uma entrega a conferir.
+        if not os.path.isdir(folder) and argv == ["--changed"]:
+            continue
         errors.extend(check_delivery(folder))
     for err in errors:
         print("FALHA " + err)

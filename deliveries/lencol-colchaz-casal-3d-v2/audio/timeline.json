@@ -1,0 +1,177 @@
+{
+  "fps": 30,
+  "totalDuration": 56.288,
+  "segments": [
+    {
+      "id": "seg_01",
+      "sceneId": "s1_hook_clima",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "text": "Vem cá, gato... hoje eu não vou deixar você dormir cedo... PERAÍ! Mano, para tudo! Que lixa é essa na sua cama?!",
+      "tStart": 0.25,
+      "tEnd": 6.317,
+      "duration": 6.067,
+      "pauseAfter": 0.18,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_01.wav"
+    },
+    {
+      "id": "seg_02",
+      "sceneId": "s2_lencol_velho",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Calma, amor, é só meu lençol... vem cá, esquece isso!",
+      "tStart": 6.497,
+      "tEnd": 10.448,
+      "duration": 3.951,
+      "pauseAfter": 0.16,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_02.wav"
+    },
+    {
+      "id": "seg_03",
+      "sceneId": "s2_lencol_velho",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "text": "Esquecer?! Léo, isso tá cheio de bolinha e desbotado! Se eu rolar aqui eu saio esfoliada! Parece que cê roubou da casa da sua vó!",
+      "tStart": 10.608,
+      "tEnd": 17.737,
+      "duration": 7.128,
+      "pauseAfter": 0.2,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_03.wav"
+    },
+    {
+      "id": "seg_04",
+      "sceneId": "s3_apego_redflag",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Pô, mas tem história! Eu tenho apego emocional...",
+      "tStart": 17.937,
+      "tEnd": 20.901,
+      "duration": 2.964,
+      "pauseAfter": 0.16,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_04.wav"
+    },
+    {
+      "id": "seg_05",
+      "sceneId": "s3_apego_redflag",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "text": "Apego emocional é o maior seca-clima do Brasil! Nesse lençol aí hoje cê dorme sozinho, tchau!",
+      "tStart": 21.061,
+      "tEnd": 26.0,
+      "duration": 4.939,
+      "pauseAfter": 0.22,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_05.wav"
+    },
+    {
+      "id": "seg_06",
+      "sceneId": "s4_plano_b",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Ei, ei, volta aqui! Calma que eu tenho o plano B... olha o que chegou hoje da Colchaz!",
+      "tStart": 26.22,
+      "tEnd": 31.075,
+      "duration": 4.854,
+      "pauseAfter": 0.22,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_06.wav"
+    },
+    {
+      "id": "seg_07",
+      "sceneId": "s5_produto_oficial",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Jogo de lençol e duas fronhas Micropercal quatrocentos fios! Olha esse acabamento ponto palito, não dá bolinha e tem toque de hotel cinco estrelas!",
+      "tStart": 31.295,
+      "tEnd": 39.826,
+      "duration": 8.532,
+      "pauseAfter": 0.2,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_07.wav"
+    },
+    {
+      "id": "seg_08",
+      "sceneId": "s5_produto_oficial",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "text": "Nossa, Léo... geladinho, macio... tá, agora sim cê sabe jogar o jogo!",
+      "tStart": 40.026,
+      "tEnd": 45.918,
+      "duration": 5.892,
+      "pauseAfter": 0.22,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_08.wav"
+    },
+    {
+      "id": "seg_09",
+      "sceneId": "s6_payoff_cta",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "text": "Apaga essa luz logo que daqui eu não saio mais!",
+      "tStart": 46.138,
+      "tEnd": 48.92,
+      "duration": 2.781,
+      "pauseAfter": 0.18,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_09.wav"
+    },
+    {
+      "id": "seg_10",
+      "sceneId": "s6_payoff_cta",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Aí sim, farmei aura! E o seu lençol, tá passando vergonha ou tá no padrão? Garante o seu no carrinho laranja!",
+      "tStart": 49.1,
+      "tEnd": 55.688,
+      "duration": 6.588,
+      "pauseAfter": 0.45,
+      "wav": "/var/tmp/tts106/work/lencol-colchaz-casal-3d-v2/audio/clean/seg_10.wav"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1_hook_clima",
+      "tStart": 0.0,
+      "tEnd": 6.417,
+      "duration": 6.417,
+      "frames": 193,
+      "is3D": true
+    },
+    {
+      "id": "s2_lencol_velho",
+      "tStart": 6.417,
+      "tEnd": 17.857,
+      "duration": 11.44,
+      "frames": 343,
+      "is3D": true
+    },
+    {
+      "id": "s3_apego_redflag",
+      "tStart": 17.857,
+      "tEnd": 26.14,
+      "duration": 8.283,
+      "frames": 248,
+      "is3D": true
+    },
+    {
+      "id": "s4_plano_b",
+      "tStart": 26.14,
+      "tEnd": 31.215,
+      "duration": 5.075,
+      "frames": 152,
+      "is3D": true
+    },
+    {
+      "id": "s5_produto_oficial",
+      "tStart": 31.215,
+      "tEnd": 46.058,
+      "duration": 14.843,
+      "frames": 445,
+      "is3D": false
+    },
+    {
+      "id": "s6_payoff_cta",
+      "tStart": 46.058,
+      "tEnd": 56.288,
+      "duration": 10.23,
+      "frames": 307,
+      "is3D": true
+    }
+  ],
+  "duration": 56.288
+}

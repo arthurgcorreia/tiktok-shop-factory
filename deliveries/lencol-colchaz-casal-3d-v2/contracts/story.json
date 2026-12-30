@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "slug": "lencol-colchaz-casal-3d-v2",
+  "status": "ready",
+  "product": {
+    "name": "Jogo de Lençol + 2 Fronhas Colchaz Home 400 Fios Micropercal Ponto Palito",
+    "referenceUrl": "https://www.tiktok.com/@colchaz.home/video/7646156750726499602",
+    "referenceViews": 172700,
+    "painPoint": "Lençol velho cheio de bolinha e desbotado acaba com o clima do casal na hora H",
+    "solutionRole": "Jogo de lençol 400 fios Micropercal Colchaz com ponto palito e toque geladinho de hotel salva a noite",
+    "realMediaSources": [
+      "assets/cutout/colchaz_folded_real.png",
+      "assets/cutout/colchaz_bed_real.png",
+      "assets/cutout/colchaz_ponto_palito_real.png",
+      "assets/cutout/colchaz_touch_real.png",
+      "assets/cutout/colchaz_bed_wide_real.png"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Bia e Léo estão no maior clima romântico na cama até ela sentir o lençol velho cheio de bolinha dele e cortar o clima na hora com zoeira afiada.",
+    "relatabilityHook": "Todo mundo já perdeu ou quase perdeu o clima por causa de um lençol velho cheio de bolinha.",
+    "universalAudience": "Casais jovens e adultos que querem cama bonita, macia e com cara de hotel",
+    "setting": "Quarto aconchegante noturno com luz baixa de abajur, pisca-pisca quente e cama de casal",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "bia",
+      "name": "Bia",
+      "personality": "Estilosa, provocante, direta e com humor afiado — vai do clima quente pra zoeira mortal em 1 segundo",
+      "role": "partner",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "components": [
+        {
+          "id": "char_studio_human_v1",
+          "variant": "bia_estilosa_pijama",
+          "isNew": true
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "spine_and_head_acting",
+          "animation": "inclinação sedutora, recuo brusco de choque, olhada pro colchão e virada dramática"
+        },
+        {
+          "part": "arms_hands_gestures",
+          "animation": "aponta pro colchão, mãos na cintura/braços cruzados, puxa Léo pelo ombro no final"
+        },
+        {
+          "part": "eyes_brows_mouth",
+          "animation": "olhar malicioso com pálpebra semicerrada, piscadas naturais, sobrancelhas arqueadas e visemas"
+        }
+      ]
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "personality": "Carismático, meio teimoso com o lençol velho, fica sem graça quando zoado mas vira o jogo com charme",
+      "role": "protagonist",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "components": [
+        {
+          "id": "char_studio_human_v1",
+          "variant": "leo_charme_pijama",
+          "isNew": true
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "spine_and_head_acting",
+          "animation": "aproxima no clima, encolhe os ombros sem graça, estufa o peito no plano B e vira pra câmera"
+        },
+        {
+          "part": "arms_hands_gestures",
+          "animation": "gesto de calma com as duas mãos, mão no peito no apego emocional, estende o braço segurando ela e punho comemorando"
+        },
+        {
+          "part": "eyes_brows_mouth",
+          "animation": "olhar apaixonado, olhos arregalados de pânico, piscadinha malandra pra câmera e visemas"
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "b1",
+      "phase": "hook",
+      "tStart": 0,
+      "tEnd": 5.5,
+      "shot": "s1_hook_clima",
+      "cameraMove": "push-in íntimo no casal se aproximando, seguido de snap-zoom no choque da Bia",
+      "action": "Bia sussurra provocante bem perto do Léo e trava em choque ao tocar o lençol velho áspero",
+      "sfx": [
+        "whoosh_clima",
+        "record_scratch",
+        "pop_choque"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_studio_human_v1"
+      ],
+      "animatedSubComponents": [
+        "spine_and_head_acting",
+        "arms_hands_gestures",
+        "eyes_brows_mouth"
+      ]
+    },
+    {
+      "id": "b2",
+      "phase": "setup",
+      "tStart": 5.5,
+      "tEnd": 13.5,
+      "shot": "s2_lencol_velho",
+      "cameraMove": "corte médio alternando entre Léo tentando salvar o clima e Bia apontando pro lençol cheio de bolinha",
+      "action": "Léo tenta contornar sem graça e Bia detona o lençol cheio de bolinha dizendo que sai esfoliada",
+      "sfx": [
+        "whoosh_gesto",
+        "vine_boom_leve",
+        "cloth_scratch"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_studio_human_v1"
+      ],
+      "animatedSubComponents": [
+        "spine_and_head_acting",
+        "arms_hands_gestures",
+        "eyes_brows_mouth"
+      ]
+    },
+    {
+      "id": "b3",
+      "phase": "escalation",
+      "tStart": 13.5,
+      "tEnd": 20.5,
+      "shot": "s3_apego_redflag",
+      "cameraMove": "dolly lateral acompanhando Bia cruzando os braços e virando para ir embora",
+      "action": "Léo defende o apego emocional e Bia decreta que hoje ele dorme sozinho",
+      "sfx": [
+        "whoosh_bracos",
+        "sad_thud"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_studio_human_v1"
+      ],
+      "animatedSubComponents": [
+        "spine_and_head_acting",
+        "arms_hands_gestures",
+        "eyes_brows_mouth"
+      ]
+    },
+    {
+      "id": "b4",
+      "phase": "turning_point",
+      "tStart": 20.5,
+      "tEnd": 25.5,
+      "shot": "s4_plano_b",
+      "cameraMove": "push-in rápido no Léo reagindo e revelando o card oficial dobrado da Colchaz",
+      "action": "Léo pede pra ela voltar e revela o plano B com a foto oficial do lençol Colchaz",
+      "sfx": [
+        "whoosh_reveal",
+        "sparkle_magic"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_studio_human_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "spine_and_head_acting",
+        "arms_hands_gestures",
+        "eyes_brows_mouth"
+      ]
+    },
+    {
+      "id": "b5",
+      "phase": "product_solution",
+      "tStart": 25.5,
+      "tEnd": 36,
+      "shot": "s5_produto_oficial",
+      "cameraMove": "galeria dinâmica com Ken Burns suave sobre as 5 fotos oficiais originais da Colchaz (ponto palito, toque acetinado, cama montada)",
+      "action": "Apresentação 100% em fotos oficiais originais do jogo de lençol 400 fios Micropercal Colchaz",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh_card",
+        "sparkle_shimmer",
+        "soft_chime"
+      ],
+      "componentsUsed": [
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "photo_ken_burns",
+        "card_tilt",
+        "sparkle_stars"
+      ]
+    },
+    {
+      "id": "b6",
+      "phase": "cta",
+      "tStart": 36,
+      "tEnd": 44,
+      "shot": "s6_payoff_cta",
+      "cameraMove": "pull-back suave revelando quarto com cama nova, Bia puxando Léo e caneca FARMANDO AURA",
+      "action": "Bia manda apagar a luz e Léo pisca pra câmera comemorando e chamando pro carrinho laranja",
+      "sfx": [
+        "light_click",
+        "pop_aura",
+        "cta_ding"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_studio_human_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "spine_and_head_acting",
+        "arms_hands_gestures",
+        "eyes_brows_mouth"
+      ]
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 / farmando aura",
+      "placement": "Estampa '67' no pijama do Léo e caneca 'FARMANDO AURA' no criado-mudo",
+      "shot": "s6_payoff_cta",
+      "subtletyNote": "Clima de casal com malícia leve TikTok-safe, ambos adultos vestidos de pijama; easter egg discreto no fundo"
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "set_cozy_bedroom_v1",
+        "variant": "quarto_clima_noturno"
+      },
+      {
+        "id": "mat_real_product_card_v1"
+      }
+    ],
+    "created": [
+      {
+        "id": "char_studio_human_v1",
+        "category": "characters",
+        "variantsPlanned": [
+          "leo_charme_pijama",
+          "bia_estilosa_pijama",
+          "amigo_descolado"
+        ],
+        "description": "Personagem humano adulto estilizado v2 com armature completa (espinha, pescoço, cabeça, ombros, braços, mãos, olhos/pálpebras/sobrancelhas/boca), proporções Pixar/Illumination, subsurface skin e trava de grounding anti-flutuação"
+      }
+    ]
+  },
+  "texturesAndLighting": {
+    "lightingMood": "Luz baixa romântica de abajur âmbar + rim light violeta suave virando iluminação quente de hotel 5 estrelas no final",
+    "setTextures": [
+      "mat_tile_floor_v1",
+      "knit_clay",
+      "wood_grain"
+    ],
+    "characterTextures": [
+      "subsurface_skin_pbr",
+      "satin_pajama_pbr",
+      "cotton_henley_pbr"
+    ],
+    "noFlatPlastic": true
+  }
+}

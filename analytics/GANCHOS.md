@@ -103,3 +103,4 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 
 - **serum-cilios-3d-v1** (2026-12-29, 3D): **Gancho:** "Seu rímel deixa os cílios maiores de verdade?" | **Legenda:** "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza"
 | 2026-12-29 | `capacete-peels-urb2-mandaloriano-aura-v2` | Aura Drop Phonk (sem narração) | Texto fixo centralizado (sem narração): NÃO CLICA NO CARRINHO LARANJA SE NÃO AGUENTA + Ghost Rider em chamas no build-up de METAMORPHOSIS | Quem entendeu já clicou no carrinho laranja. #tiktokshopbrasil #moto #capacete #motociclista #motovlog |
+| 2026-12-30 | `lencol-colchaz-casal-3d-v2` | Historinha 3D casal | "Vem cá, gato... hoje eu não vou deixar você dormir cedo... PERAÍ! Mano, para tudo! Que lixa é essa na sua cama?!" | O lençol antigo quase acabou com a noite dele 😂🛏️ #tiktokshopbrasil #casal #camaposta #lencol #achadinhos |

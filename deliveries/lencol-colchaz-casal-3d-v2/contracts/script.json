@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "lencol-colchaz-casal-3d-v2",
+  "language": "pt-BR",
+  "narrationPlan": {
+    "voiceCount": 2,
+    "model": "eleven_v4",
+    "voices": [
+      {
+        "name": "Bia",
+        "role": "partner",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "style": "Jovem brasileira expressiva, provocante/maliciosa no clima, afiada e engraçada na zoeira"
+      },
+      {
+        "name": "Léo",
+        "role": "protagonist",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "style": "Jovem brasileiro carismático, sem graça quando zoado, malandro e orgulhoso na virada"
+      }
+    ],
+    "copyNotes": "Diálogo natural em pt-BR com gírias reais e malícia leve TikTok-safe (adultos de pijama, humor sugestivo sem conteúdo explícito). Sem preço inventado; foco total nas fotos oficiais originais do lençol Colchaz 400 fios ponto palito."
+  },
+  "voiceSegments": [
+    {
+      "id": "seg_01",
+      "sceneId": "s1_hook_clima",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "emotion": "flirty_whisper_then_shock",
+      "intonation": "Começa sussurrando perto do ouvido com malícia e corta seco em choque engraçado",
+      "text": "Vem cá, gato... hoje eu não vou deixar você dormir cedo... PERAÍ! Mano, para tudo! Que lixa é essa na sua cama?!"
+    },
+    {
+      "id": "seg_02",
+      "sceneId": "s2_lencol_velho",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "awkward_defensive",
+      "intonation": "Rindo sem graça, tentando puxar ela de volta pro clima",
+      "text": "Calma, amor, é só meu lençol... vem cá, esquece isso!"
+    },
+    {
+      "id": "seg_03",
+      "sceneId": "s2_lencol_velho",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "emotion": "disgusted_funny_roast",
+      "intonation": "Indignada, apontando pro colchão, ritmo rápido e irônico",
+      "text": "Esquecer?! Léo, isso tá cheio de bolinha e desbotado! Se eu rolar aqui eu saio esfoliada! Parece que cê roubou da casa da sua vó!"
+    },
+    {
+      "id": "seg_04",
+      "sceneId": "s3_apego_redflag",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "stubborn_cute",
+      "intonation": "Mão no peito, se defendendo com orgulho bobo",
+      "text": "Pô, mas tem história! Eu tenho apego emocional..."
+    },
+    {
+      "id": "seg_05",
+      "sceneId": "s3_apego_redflag",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "emotion": "savage_teasing",
+      "intonation": "Cruza os braços, olhar mortal e deboche afiado",
+      "text": "Apego emocional é o maior seca-clima do Brasil! Nesse lençol aí hoje cê dorme sozinho, tchau!"
+    },
+    {
+      "id": "seg_06",
+      "sceneId": "s4_plano_b",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "panicked_then_slick",
+      "intonation": "Segura ela correndo, depois sorri malandro revelando o trunfo",
+      "text": "Ei, ei, volta aqui! Calma que eu tenho o plano B... olha o que chegou hoje da Colchaz!"
+    },
+    {
+      "id": "seg_07",
+      "sceneId": "s5_produto_oficial",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "proud_enthusiastic",
+      "intonation": "Apresentação empolgada e clara sobre as fotos oficiais do lençol",
+      "text": "Jogo de lençol e duas fronhas Micropercal quatrocentos fios! Olha esse acabamento ponto palito, não dá bolinha e tem toque de hotel cinco estrelas!"
+    },
+    {
+      "id": "seg_08",
+      "sceneId": "s5_produto_oficial",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "emotion": "melting_flirty",
+      "intonation": "Voz derretida, impressionada e voltando pra malícia",
+      "text": "Nossa, Léo... geladinho, macio... tá, agora sim cê sabe jogar o jogo!"
+    },
+    {
+      "id": "seg_09",
+      "sceneId": "s6_payoff_cta",
+      "speaker": "Bia",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "emotion": "playful_spicy",
+      "intonation": "Puxando ele pelo ombro com risinho provocante",
+      "text": "Apaga essa luz logo que daqui eu não saio mais!"
+    },
+    {
+      "id": "seg_10",
+      "sceneId": "s6_payoff_cta",
+      "speaker": "Léo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "smug_charismatic_cta",
+      "intonation": "Olhando pra câmera, piscando e comemorando",
+      "text": "Aí sim, farmei aura! E o seu lençol, tá passando vergonha ou tá no padrão? Garante o seu no carrinho laranja!"
+    }
+  ],
+  "hashtags": [
+    "#tiktokshopbrasil",
+    "#casal",
+    "#camaposta",
+    "#lencol",
+    "#achadinhos"
+  ]
+}

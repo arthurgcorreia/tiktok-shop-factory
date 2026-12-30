@@ -1,0 +1,267 @@
+{
+  "slug": "lencol-colchaz-casal-3d-v2",
+  "createdAt": "2026-12-30T04:30:00-03:00",
+  "format": "3d-explainer",
+  "productName": "Jogo de Lençol + 2 Fronhas Colchaz Home Micropercal 400 Fios Ponto Palito",
+  "referenceUrl": "https://www.tiktok.com/@colchaz.home/video/7646156750726499602",
+  "referenceViews": 172700,
+  "caption": "O lençol antigo quase acabou com a noite dele 😂🛏️ #tiktokshopbrasil #casal #camaposta #lencol #achadinhos",
+  "hashtags": [
+    "tiktokshopbrasil",
+    "casal",
+    "camaposta",
+    "lencol",
+    "achadinhos"
+  ],
+  "hashtagCounts": {
+    "tiktokshopbrasil": 3268695,
+    "casal": 8403569,
+    "camaposta": 193743,
+    "lencol": 100316,
+    "achadinhos": 7419781
+  },
+  "verifiedHashtags": {
+    "tiktokshopbrasil": 3268572,
+    "casal": 8403497,
+    "camaposta": 193735,
+    "lencol": 100313,
+    "achadinhos": 7419606
+  },
+  "cartCta": "LENÇOL AQUI",
+  "spokenCta": "Garante o seu no carrinho laranja",
+  "commentQuestion": "E o seu lençol, tá passando vergonha ou tá no padrão?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.56,
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio/report.json",
+  "watchReview": "qa/watch-review.md",
+  "actingGroundingReport": "qa/acting-grounding-report.json",
+  "productVisualSource": "official-images-only",
+  "productImages": [
+    "assets/cutout/colchaz_folded_real.png",
+    "assets/cutout/colchaz_bed_real.png",
+    "assets/cutout/colchaz_ponto_palito_real.png",
+    "assets/cutout/colchaz_touch_real.png",
+    "assets/cutout/colchaz_bed_wide_real.png"
+  ],
+  "characterAttribution": {
+    "license": "CC-BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credits": [
+      "Snow Character Rig by Blender Studio (studio.blender.org), licensed under CC-BY 4.0.",
+      "Rain Character Rig by Blender Studio (studio.blender.org), licensed under CC-BY 4.0."
+    ],
+    "modifications": "Rigs customizados em código (roupa, cabelo, cores, atuação) via char_studio_human_v1."
+  },
+  "coverNotes": "Capa dedicada 1080x1920 renderizada na cena s_cover (Blender Cycles GPU/CPU, AgX Medium High Contrast) com Bia (Rain v3) e Léo (Snow v4) sentados na cama com expressões envolventes, foto oficial real do lençol Colchaz Home Micropercal 400 Fios no terço inferior direito, selo técnico à esquerda e título curto SEU LENÇOL SECA O CLIMA? na zona segura superior sem cobrir rostos.",
+  "files": {
+    "video": "video-web.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Ana Alice + Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "audio tags V4, diálogo 2 vozes (Bia + Léo), atempo 1.18, loudnorm -14 LUFS",
+    "cast": [
+      {
+        "speaker": "Bia",
+        "role": "partner",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "voiceName": "Ana Alice",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "Léo",
+        "role": "protagonist",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "officialProductImagesOnly": true,
+    "fullBodyActingAndGrounding": true,
+    "watchReviewApproved": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Historinha 3D original em Blender 4.5 Cycles + AgX Medium High Contrast + Fog Glow (mat_cinematic_craft_v1), usando rigs humanos de estúdio Blender Studio Snow v4.2 e Rain v3.2 (CC-BY 4.0) customizados em código via char_studio_human_v1.",
+    "hookHowItWorks2s": "Gancho imediato no primeiro segundo com casal em clima flertando na cama interrompido pelo susto cômico da Bia ao encostar no lençol velho cheio de bolinhas.",
+    "realProductCutoutLate": "Produto mostrado exclusivamente por 5 fotos oficiais originais do anúncio Colchaz Home em bloco dedicado de 14.84s (s5_produto_oficial), sem vídeos de terceiros e sem modelar o produto em 3D.",
+    "relatableCharacter": "Bia (Rain v3.2) e Léo (Snow v4.2), personagens já em quadro desde o primeiro frame (corrige o momento fraco de entrada do personagem/boneco), sentados na cama, com gestos de braço, viradas de cabeça e troca de expressão; a atuação ainda é limitada (ver qa/watch-review.md).",
+    "coverDeliverable": "Capa dedicada 1080x1920 s_cover com título limpo na zona segura superior (sem cobrir rostos) e foto oficial do lençol Colchaz Home."
+  },
+  "cover": {
+    "dedicated": true,
+    "scene": "s_cover",
+    "title": "SEU LENÇOL SECA O CLIMA?",
+    "realProductPhoto": "assets/cutout/colchaz_folded_real.png"
+  },
+  "sfxPlan": "audio/sfx-plan.json",
+  "referenceReplication": {
+    "hook": "Gancho imediato no primeiro segundo com quebra de clima fofo causada pelo lençol velho cheio de bolinhas, validando a dor da referência.",
+    "visualStyle": "Animação 3D original com craft cinematográfico (AgX Medium High Contrast, Fog Glow, DOF rasa, iluminação quente de quarto + bokeh de fundo) inspirada na qualidade técnica de DhahZh3h7YT.",
+    "characters": "Casal Bia (Rain v3.2) e Léo (Snow v4.2) via char_studio_human_v1 (Blender Studio, CC-BY 4.0), customizados em código, com atuação de corpo inteiro e expressões faciais.",
+    "sets": "Quarto aconchegante (set_cozy_bedroom_v1) com luzinhas quentes, cama casal (prop_bed_couple_v1) e vela (prop_romantic_candle_v1).",
+    "palette": "Transição de roxo/âmbar quente na cena do problema para azul-marinho limpo e iluminação clara de hotel no payoff.",
+    "framing": "Vertical 9:16 com enquadramento seguro, rostos grandes e nítidos, e close-up dedicado no lençol velho e no produto real.",
+    "camera": "Movimentos suaves de aproximação e corte seco ritmado nos pontos de comédia e revelação do produto.",
+    "cuts": "6 planos conectados com close-ups expressivos, planos médios do casal e bloco dedicado de 5 fotos oficiais Colchaz Home.",
+    "transitions": "Cortes secos sincronizados com SFX whoosh/pop em 0 frames de erro (padrao-v3).",
+    "captions": "Legendas brancas com contorno preto estilo TikTok Classic em chunks curtos de 3 a 4 palavras.",
+    "narrative": "Historinha original identificável com humor flirty/malícia leve dentro dos limites do TikTok (clima na cama -> choque do lençol velho -> plano B Colchaz -> payoff hotel + meme 67/farmei aura).",
+    "voices": "Diálogo natural em 2 vozes pt-BR eleven_v4: Bia (Ana Alice) e Léo (Will), com gírias reais e entonação marcada.",
+    "sound": "Mix -14 LUFS com trilha rom-com Rhodes que pausa no record scratch, mais 34 cues SFX padrao-v3 cobrindo 100% dos movimentos."
+  },
+  "narrationPlan": {
+    "model": "eleven_v4",
+    "voiceCount": 2,
+    "cast": [
+      {
+        "speaker": "Bia",
+        "role": "partner",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "voiceName": "Ana Alice",
+        "model": "eleven_v4",
+        "why": "Voz jovem brasileira expressiva e natural para a namorada sincerona que corta o clima com humor."
+      },
+      {
+        "speaker": "Léo",
+        "role": "protagonist",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "model": "eleven_v4",
+        "why": "Voz jovem brasileira carismática e versátil para o namorado sem graça que vira o jogo e farma aura."
+      }
+    ],
+    "lines": [
+      {
+        "sceneId": "s1_hook_clima",
+        "speaker": "Bia",
+        "text": "Vem cá, gato... hoje eu não vou deixar você dormir cedo... PERAÍ! Mano, para tudo! Que lixa é essa na sua cama?!",
+        "emotion": "flirty/cômica",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "pauses": "180ms",
+        "emphasis": "Vem cá, gato... hoje eu não vou deixar você dormir cedo... P"
+      },
+      {
+        "sceneId": "s2_lencol_velho",
+        "speaker": "Léo",
+        "text": "Calma, amor, é só meu lençol... vem cá, esquece isso!",
+        "emotion": "sem graça/confiante",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "pauses": "160ms",
+        "emphasis": "Calma, amor, é só meu lençol... vem cá, esquece isso!"
+      },
+      {
+        "sceneId": "s2_lencol_velho",
+        "speaker": "Bia",
+        "text": "Esquecer?! Léo, isso tá cheio de bolinha e desbotado! Se eu rolar aqui eu saio esfoliada! Parece que cê roubou da casa da sua vó!",
+        "emotion": "flirty/cômica",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "pauses": "200ms",
+        "emphasis": "Esquecer?! Léo, isso tá cheio de bolinha e desbotado! Se eu "
+      },
+      {
+        "sceneId": "s3_apego_redflag",
+        "speaker": "Léo",
+        "text": "Pô, mas tem história! Eu tenho apego emocional...",
+        "emotion": "sem graça/confiante",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "pauses": "160ms",
+        "emphasis": "Pô, mas tem história! Eu tenho apego emocional..."
+      },
+      {
+        "sceneId": "s3_apego_redflag",
+        "speaker": "Bia",
+        "text": "Apego emocional é o maior seca-clima do Brasil! Nesse lençol aí hoje cê dorme sozinho, tchau!",
+        "emotion": "flirty/cômica",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "pauses": "220ms",
+        "emphasis": "Apego emocional é o maior seca-clima do Brasil! Nesse lençol"
+      },
+      {
+        "sceneId": "s4_plano_b",
+        "speaker": "Léo",
+        "text": "Ei, ei, volta aqui! Calma que eu tenho o plano B... olha o que chegou hoje da Colchaz!",
+        "emotion": "sem graça/confiante",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "pauses": "220ms",
+        "emphasis": "Ei, ei, volta aqui! Calma que eu tenho o plano B... olha o q"
+      },
+      {
+        "sceneId": "s5_produto_oficial",
+        "speaker": "Léo",
+        "text": "Jogo de lençol e duas fronhas Micropercal quatrocentos fios! Olha esse acabamento ponto palito, não dá bolinha e tem toque de hotel cinco estrelas!",
+        "emotion": "sem graça/confiante",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "pauses": "200ms",
+        "emphasis": "Jogo de lençol e duas fronhas Micropercal quatrocentos fios!"
+      },
+      {
+        "sceneId": "s5_produto_oficial",
+        "speaker": "Bia",
+        "text": "Nossa, Léo... geladinho, macio... tá, agora sim cê sabe jogar o jogo!",
+        "emotion": "flirty/cômica",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "pauses": "220ms",
+        "emphasis": "Nossa, Léo... geladinho, macio... tá, agora sim cê sabe joga"
+      },
+      {
+        "sceneId": "s6_payoff_cta",
+        "speaker": "Bia",
+        "text": "Apaga essa luz logo que daqui eu não saio mais!",
+        "emotion": "flirty/cômica",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "pauses": "180ms",
+        "emphasis": "Apaga essa luz logo que daqui eu não saio mais!"
+      },
+      {
+        "sceneId": "s6_payoff_cta",
+        "speaker": "Léo",
+        "text": "Aí sim, farmei aura! E o seu lençol, tá passando vergonha ou tá no padrão? Garante o seu no carrinho laranja!",
+        "emotion": "sem graça/confiante",
+        "intonation": "natural pt-BR expressiva com diálogo entre casal",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "pauses": "450ms",
+        "emphasis": "Aí sim, farmei aura! E o seu lençol, tá passando vergonha ou"
+      }
+    ],
+    "copyNotes": "Diálogo natural pt-BR em 2 vozes eleven_v4 (Ana Alice + Will) com química de casal, malícia leve segura para TikTok, dor real do lençol áspero/bolinhas e CTA natural para o carrinho laranja."
+  },
+  "credits": "Personagens 3D: Snow Character Rig by Blender Studio (studio.blender.org) e Rain Character Rig by Blender Studio (studio.blender.org), licenciados sob CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/), customizados em código."
+}

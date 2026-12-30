@@ -1,0 +1,240 @@
+{
+  "ok": true,
+  "shots": [
+    {
+      "shot": "s1_hook_clima",
+      "frames": [
+        1,
+        193
+      ],
+      "characters": {
+        "Leo_Root": {
+          "nonMouthMotionEnergy": 0.5364,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 17
+        },
+        "RIG-Snow": {
+          "nonMouthMotionEnergy": 1724.0236,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 17
+        },
+        "Bia_Root": {
+          "nonMouthMotionEnergy": 0.8265,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 17
+        },
+        "RIG-rain": {
+          "nonMouthMotionEnergy": 2637.194,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 17
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s2_lencol_velho",
+      "frames": [
+        1,
+        343
+      ],
+      "characters": {
+        "Leo_Root": {
+          "nonMouthMotionEnergy": 0.4326,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 30
+        },
+        "RIG-Snow": {
+          "nonMouthMotionEnergy": 1889.8907,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 30
+        },
+        "Bia_Root": {
+          "nonMouthMotionEnergy": 0.4763,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 30
+        },
+        "RIG-rain": {
+          "nonMouthMotionEnergy": 2003.8987,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 30
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s3_apego_redflag",
+      "frames": [
+        1,
+        248
+      ],
+      "characters": {
+        "Leo_Root": {
+          "nonMouthMotionEnergy": 0.2275,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 22
+        },
+        "RIG-Snow": {
+          "nonMouthMotionEnergy": 1033.767,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 22
+        },
+        "Bia_Root": {
+          "nonMouthMotionEnergy": 0.3669,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 22
+        },
+        "RIG-rain": {
+          "nonMouthMotionEnergy": 1811.0488,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 22
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s4_plano_b",
+      "frames": [
+        1,
+        152
+      ],
+      "characters": {
+        "Leo_Root": {
+          "nonMouthMotionEnergy": 0.2941,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 14
+        },
+        "RIG-Snow": {
+          "nonMouthMotionEnergy": 945.363,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 14
+        },
+        "Bia_Root": {
+          "nonMouthMotionEnergy": 0.1526,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 14
+        },
+        "RIG-rain": {
+          "nonMouthMotionEnergy": 572.1707,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 14
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s6_payoff_cta",
+      "frames": [
+        1,
+        307
+      ],
+      "characters": {
+        "Leo_Root": {
+          "nonMouthMotionEnergy": 0.3376,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 27
+        },
+        "RIG-Snow": {
+          "nonMouthMotionEnergy": 1930.4925,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 27
+        },
+        "Bia_Root": {
+          "nonMouthMotionEnergy": 0.623,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 27
+        },
+        "RIG-rain": {
+          "nonMouthMotionEnergy": 1880.8367,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 27
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s_cover",
+      "frames": [
+        1,
+        1
+      ],
+      "characters": {
+        "Leo_Root": {
+          "nonMouthMotionEnergy": 0.0,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 1
+        },
+        "RIG-Snow": {
+          "nonMouthMotionEnergy": 0.0,
+          "zMinBase": 0.5291,
+          "zMinMax": 0.5291,
+          "zDrift": 0.0,
+          "framesSampled": 1
+        },
+        "Bia_Root": {
+          "nonMouthMotionEnergy": 0.0,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 1
+        },
+        "RIG-rain": {
+          "nonMouthMotionEnergy": 0.0,
+          "zMinBase": 0.5032,
+          "zMinMax": 0.5032,
+          "zDrift": 0.0,
+          "framesSampled": 1
+        }
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "errors": []
+}
