@@ -109,6 +109,16 @@ Detalhes técnicos em `docs/FORMATO_3D_PADRAO.md`, `library/3d/README.md` e `doc
 - **Passo final obrigatório `/watch` (revisão crítica assistindo o vídeo inteiro):** antes de entregar qualquer vídeo (`/3d` ou `/2d`), rode a skill vendored `skills/watch/scripts/watch_local.py` (baseada em `bradautomates/claude-video`, licença MIT), assista o vídeo completo (frames + transcrição alinhados na linha do tempo), inspecione criticamente história, grounding/flutuação, atuação de corpo inteiro, beleza dos personagens, fidelidade do produto e sincronia, e salve o veredito em `deliveries/<slug>/qa/watch-review.md` com `VEREDITO: APROVADO`. Se reprovar, corrija e re-renderize antes de entregar.
 - **Processo ágil e econômico em tokens:** reaproveite componentes de `library/3d/` e scripts base existentes em vez de reescrever boilerplate do zero; valide frames de teste leves (`360x640`, 16 samples) e rode `check-3d-acting-and-grounding.py` antes de subir GPU no RunPod.
 
+
+### 2.0.2 Benchmark de Qualidade Visual e Acabamento 3D (`DhahZh3h7YT` — somente qualidade técnica, nunca copiar conteúdo)
+Adotamos o nível de craft visual do reel de referência técnica (`https://www.instagram.com/reel/DhahZh3h7YT/`, 720×1280 @ 30fps — prova de que qualidade vem de craft, não de resolução):
+1. **Micro-textura PBR e Ambient Occlusion em tudo (zero plástico liso):** use `library/3d/materials/cinematic_craft_v1.py` (`mat_cinematic_craft_v1`): toda pele, tecido, cabelo e mobília deve ter micro-bump procedural (Noise/Wave), variação de roughness e AO escurecendo vincos/juntas.
+2. **Anatomia orgânica conectada e rostos legíveis:** proibido corpo de tubo/salsicha, braços desconectados, mãos de bolinha, cabelo tampando o rosto ou olhos esbugalhados. Cabelo sempre fora dos olhos, proporções coesas, silhuetas distintas e expressões legíveis em close-up.
+3. **Iluminação luminosa de alto contraste + profundidade de campo rasa (DOF f/2.0–2.8):** key/fill/rim bem separados, fundo com bokeh cremoso, `AgX - Medium High Contrast` e compositor Fog Glow sutil.
+4. **Enquadramento e variedade de planos:** alterne plano médio, close-up no rosto e planos de detalhe sem nunca cortar personagens pela metade nas bordas; cenários com detalhes reais (quadros com arte, nunca moldura vazia).
+5. **Micro-partículas sutis e apresentação limpa do produto:** substitua brilhos ovais gigantes por micro-partículas atmosféricas (`add_atmospheric_bokeh_motes`); nunca cole retângulos planos de foto do produto por cima do corpo dos personagens — exiba fotos oficiais originais em planos dedicados ou cards integrados sem tampar rostos/corpos.
+6. **Legendas punchy de alta legibilidade:** 1 a 4 palavras por batida, fonte bold branca com destaque e contorno preto grosso.
+
 ### 2.1 Produto real: PROIBIDO recriar ou modelar o produto em código (obrigatório desde 24/12/2026, 08:42 BRT, pedido do Arthur)
 Vale para **2D e 3D**, para a capa e para qualquer IA (Grok Bot, Antigravity/Gemini, Claude, Cursor...).
 - **PROIBIDO recriar ou modelar o produto em código**: nem em **2D** (SVG, HTML, CSS, Canvas, peças da `library/`, HyperFrames) nem em **3D** (Blender, malhas procedurais, props 3D). Isso inclui desenhar, esculpir ou montar uma "versão" do produto, mesmo parecida.

@@ -48,3 +48,7 @@ Leia sob demanda:
 ## Atuação de corpo inteiro e zero flutuação
 - Personagens devem ser atraentes, claramente distintos e atuar com o corpo inteiro (cabeça, tronco, ombros, braços, mãos, olhar, reações do ouvinte — nunca só lip-sync).
 - Valide todas as cenas com `tools/check-3d-acting-and-grounding.py` antes do render final e passe pelo `/watch` (`skills/watch/scripts/watch_local.py`) ao final.
+
+## Benchmark de Craft Visual (`DhahZh3h7YT`)
+- Sempre aplique `mat_cinematic_craft_v1` (micro-bump + AO + variação de roughness + AgX + Fog Glow + micro-partículas sutis + DOF f/2.0-2.8).
+- Enquadramento limpo sem cortar personagens nas bordas, cabelo fora do rosto, anatomia coesa e zero retângulos de produto colados sobre corpos.

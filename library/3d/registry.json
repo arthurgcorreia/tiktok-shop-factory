@@ -1494,6 +1494,137 @@
       "usedInVideos": [
         "lencol-colchaz-casal-3d-v1"
       ]
+    },
+    {
+      "id": "char_stylized_human_v2",
+      "name": "Personagem Humano Estilizado v2 (Armature Completa Pixar)",
+      "category": "characters",
+      "module": "library/3d/characters/stylized_human_v2.py",
+      "entrypoint": "build_stylized_human_v2",
+      "status": "ready",
+      "description": "Personagem humano adulto estilizado com Armature completa (espinha, pescoço, cabeça, clavículas, braços, mãos, pernas), rosto esculpido com subsurface skin, olhos expressivos, silhuetas distintas e trava de grounding anti-flutuação.",
+      "tags": [
+        "humano",
+        "personagem",
+        "armature",
+        "atuacao-corpo-inteiro",
+        "pixar",
+        "anti-flutuacao"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "leo_charme_pijama",
+          "enum": [
+            "bia_estilosa_pijama",
+            "leo_charme_pijama",
+            "amigo_descolado"
+          ]
+        },
+        "loc": {
+          "type": "array",
+          "default": [
+            0,
+            0,
+            0.56
+          ]
+        },
+        "rot": {
+          "type": "array",
+          "default": [
+            0,
+            0,
+            0
+          ]
+        },
+        "seated": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "variants": {
+        "bia_estilosa_pijama": {
+          "variant": "bia_estilosa_pijama",
+          "label": "Bia pijama cetim coral + cabelo ondulado"
+        },
+        "leo_charme_pijama": {
+          "variant": "leo_charme_pijama",
+          "label": "Léo pijama henley azul-escuro + topete e barba curta"
+        },
+        "amigo_descolado": {
+          "variant": "amigo_descolado",
+          "label": "Amigo descolado camiseta verde-petróleo"
+        }
+      },
+      "subComponents": [
+        {
+          "part": "spine_and_head_acting",
+          "animated": true,
+          "description": "Armature spine_lower, spine_upper, neck e head com inclinação, virada e respiração"
+        },
+        {
+          "part": "arms_hands_gestures",
+          "animated": true,
+          "description": "Armature clavicle, upper_arm, forearm e hand com gestos completos por fala"
+        },
+        {
+          "part": "eyes_brows_mouth",
+          "animated": true,
+          "description": "Olhar direcional, piscadas/pálpebra semicerrada, sobrancelhas articuladas e visemas"
+        }
+      ],
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v2"
+      ]
+    },
+    {
+      "id": "mat_cinematic_craft_v1",
+      "name": "Acabamento Visual Cinematográfico 3D (Benchmark DhahZh3h7YT)",
+      "category": "materials",
+      "module": "library/3d/materials/cinematic_craft_v1.py",
+      "entrypoint": "apply_cinematic_color_management",
+      "status": "ready",
+      "description": "Micro-texturas PBR procedurais (AO + Noise/Wave Bump + variação de roughness para pele, tecido e cabelo), AgX Medium High Contrast, compositor Glare e micro-partículas atmosféricas.",
+      "tags": [
+        "pbr",
+        "micro-textura",
+        "ao",
+        "agx",
+        "bokeh",
+        "craft",
+        "benchmark"
+      ],
+      "params": {
+        "exposure": {
+          "type": "number",
+          "default": 0.25
+        }
+      },
+      "variants": {
+        "cinematic_warm": {
+          "exposure": 0.25,
+          "label": "Quente cinematográfico AgX com micro-poros e trama"
+        },
+        "studio_bright": {
+          "exposure": 0.35,
+          "label": "Brilho alto estilo explicador 3D com bokeh luminoso"
+        }
+      },
+      "subComponents": [
+        {
+          "part": "micro_textured_pbr_shaders",
+          "animated": false,
+          "description": "Pele SSS+AO, tecido com trama procedural e cabelo com fios direcionais"
+        },
+        {
+          "part": "atmospheric_bokeh_motes",
+          "animated": true,
+          "description": "Micro-partículas de poeira/luz sutis em flutuação contínua"
+        }
+      ],
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v2"
+      ]
     }
   ]
 }
