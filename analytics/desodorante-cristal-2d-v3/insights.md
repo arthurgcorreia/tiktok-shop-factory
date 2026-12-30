@@ -7,7 +7,7 @@
 - Publicado em: 2026-12-22T09:38:00-03:00
 - Views: 307 · tempo médio: 5,4 s · viram até o fim: 1,4%
 - No segundo 1 ainda estão 60% (saíram 40%). No segundo 2: 36%. No segundo 3: 26%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: Gancho de curiosidade: close macro full-bleed da axila na camisa explicando por que mais desodorante piora o odor
 
 ### Momentos-chave

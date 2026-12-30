@@ -1,9 +1,9 @@
 {
   "slug": "fone-gamer-qkz-enzo-2d-v1",
   "caption": "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer",
-  "views": 134,
-  "avgWatch": 3.79,
-  "fullWatch": 0.0,
+  "views": 1333,
+  "avgWatch": 5.09,
+  "fullWatch": 0.004,
   "publishedAt": "2026-12-28T20:20:00-03:00",
   "postId": "7724498683668008212",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724498683668008212",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": true,
-  "ageHours": 13.17,
+  "ageHours": 37.33,
   "firstScene": "s01: Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
   "hasTimeline": true,
   "duration": 57.69,
-  "at1": 0.51,
-  "at2": 0.31,
-  "at3": 0.23,
-  "dropAt1": 0.49,
+  "at1": 0.63,
+  "at2": 0.44,
+  "at3": 0.31,
+  "dropAt1": 0.37,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.31,
-      "drop": 0.69,
+      "atEnd": 0.44,
+      "drop": 0.56,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.23,
-      "atEnd": 0.13,
-      "drop": 0.1,
+      "atStart": 0.31,
+      "atEnd": 0.15,
+      "drop": 0.16,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 47.132729999999995,
       "end": 50.132729999999995,
-      "atStart": 0.010000000000000002,
-      "atEnd": 0.01,
-      "drop": 1.734723475976807e-18,
+      "atStart": 0.019999999999999997,
+      "atEnd": 0.010000000000000002,
+      "drop": 0.009999999999999995,
       "sceneId": "s11",
       "sceneDesc": "Foto real do QKZ Enzo + foto real do microfone do cabo com callouts MICROFONE, Gancho atrás da orelha e + CASE: MIC, GANCHO E CASE."
     },
@@ -59,8 +59,8 @@
       "start": 0.0,
       "end": 3.98,
       "atStart": 1.0,
-      "atEnd": 0.1908,
-      "drop": 0.8092,
+      "atEnd": 0.2218,
+      "drop": 0.7782,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
     }
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.49,
-      "perSecond": 0.49,
+      "drop": 0.37,
+      "perSecond": 0.37,
       "fromPct": 1.0,
-      "toPct": 0.51,
+      "toPct": 0.63,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.2,
-      "perSecond": 0.2,
-      "fromPct": 0.51,
-      "toPct": 0.31,
+      "drop": 0.19,
+      "perSecond": 0.19,
+      "fromPct": 0.63,
+      "toPct": 0.44,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.07999999999999999,
-      "perSecond": 0.07999999999999999,
-      "fromPct": 0.31,
-      "toPct": 0.23,
+      "drop": 0.13,
+      "perSecond": 0.13,
+      "fromPct": 0.44,
+      "toPct": 0.31,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
       "moment": "cta",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.98,
       "atStart": 1.0,
-      "atEnd": 0.1908,
-      "drop": 0.8092
+      "atEnd": 0.2218,
+      "drop": 0.7782
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "problem",
       "start": 3.98,
       "end": 8.38,
-      "atStart": 0.1908,
-      "atEnd": 0.08859999999999998,
-      "drop": 0.10220000000000001
+      "atStart": 0.2218,
+      "atEnd": 0.11239999999999997,
+      "drop": 0.10940000000000003
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "problem",
       "start": 8.38,
       "end": 15.38,
-      "atStart": 0.08859999999999998,
-      "atEnd": 0.04000000000000001,
-      "drop": 0.04859999999999998
+      "atStart": 0.11239999999999997,
+      "atEnd": 0.06,
+      "drop": 0.052399999999999974
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 15.38,
       "end": 18.64,
-      "atStart": 0.04000000000000001,
-      "atEnd": 0.04000000000000001,
-      "drop": 0.0
+      "atStart": 0.06,
+      "atEnd": 0.053599999999999995,
+      "drop": 0.006400000000000003
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "product",
       "start": 18.64,
       "end": 25.98,
-      "atStart": 0.04000000000000001,
-      "atEnd": 0.04,
-      "drop": 6.938893903907228e-18
+      "atStart": 0.053599999999999995,
+      "atEnd": 0.03,
+      "drop": 0.023599999999999996
     },
     {
       "id": "s06",
@@ -160,8 +160,8 @@
       "kind": "mechanism",
       "start": 25.98,
       "end": 31.92,
-      "atStart": 0.04,
-      "atEnd": 0.04,
+      "atStart": 0.03,
+      "atEnd": 0.03,
       "drop": 0.0
     },
     {
@@ -170,9 +170,9 @@
       "kind": "result",
       "start": 31.92,
       "end": 34.5,
-      "atStart": 0.04,
-      "atEnd": 0.035,
-      "drop": 0.0049999999999999975
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "mechanism",
       "start": 34.5,
       "end": 40.36,
-      "atStart": 0.035,
-      "atEnd": 0.01,
-      "drop": 0.025
+      "atStart": 0.03,
+      "atEnd": 0.019999999999999997,
+      "drop": 0.010000000000000002
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "mechanism",
       "start": 40.36,
       "end": 43.64,
-      "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0
+      "atStart": 0.019999999999999997,
+      "atEnd": 0.02,
+      "drop": -3.469446951953614e-18
     },
     {
       "id": "s10",
@@ -200,8 +200,8 @@
       "kind": "mechanism",
       "start": 43.64,
       "end": 47.16,
-      "atStart": 0.01,
-      "atEnd": 0.01,
+      "atStart": 0.02,
+      "atEnd": 0.02,
       "drop": 0.0
     },
     {
@@ -210,9 +210,9 @@
       "kind": "product",
       "start": 47.16,
       "end": 51.9,
-      "atStart": 0.01,
+      "atStart": 0.02,
       "atEnd": 0.01,
-      "drop": 0.0
+      "drop": 0.01
     },
     {
       "id": "s12",

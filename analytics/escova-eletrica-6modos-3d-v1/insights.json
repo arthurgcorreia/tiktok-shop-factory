@@ -1,9 +1,9 @@
 {
   "slug": "escova-eletrica-6modos-3d-v1",
   "caption": "Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos",
-  "views": 152,
-  "avgWatch": 2.63,
-  "fullWatch": 0.0,
+  "views": 161,
+  "avgWatch": 3.2,
+  "fullWatch": 0.005,
   "publishedAt": "2026-12-25T13:32:00-03:00",
   "postId": "7723272622741409025",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723272622741409025",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 91.97,
+  "ageHours": 116.13,
   "firstScene": "s01: Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
   "hasTimeline": true,
   "duration": 55.31,
-  "at1": 0.51,
-  "at2": 0.18,
+  "at1": 0.53,
+  "at2": 0.19,
   "at3": 0.11,
-  "dropAt1": 0.49,
+  "dropAt1": 0.47,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.18,
-      "drop": 0.8200000000000001,
+      "atEnd": 0.19,
+      "drop": 0.81,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)."
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 5.14,
       "end": 6.86,
-      "atStart": 0.06,
-      "atEnd": 0.06,
-      "drop": 0.0,
+      "atStart": 0.07,
+      "atEnd": 0.061399999999999996,
+      "drop": 0.00860000000000001,
       "sceneId": "s02",
       "sceneDesc": "Ventilador de mesa 3D massinha com cara brava (3 botões) ao lado do personagem adulto Bruno rindo."
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.49,
-      "perSecond": 0.49,
+      "drop": 0.47,
+      "perSecond": 0.47,
       "fromPct": 1.0,
-      "toPct": 0.51,
+      "toPct": 0.53,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.33,
-      "perSecond": 0.33,
-      "fromPct": 0.51,
-      "toPct": 0.18,
+      "drop": 0.34,
+      "perSecond": 0.34,
+      "fromPct": 0.53,
+      "toPct": 0.19,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.06999999999999999,
-      "perSecond": 0.06999999999999999,
-      "fromPct": 0.18,
+      "drop": 0.08,
+      "perSecond": 0.08,
+      "fromPct": 0.19,
       "toPct": 0.11,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 5.14,
       "atStart": 1.0,
-      "atEnd": 0.06,
-      "drop": 0.94
+      "atEnd": 0.07,
+      "drop": 0.9299999999999999
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "character",
       "start": 5.14,
       "end": 6.86,
-      "atStart": 0.06,
-      "atEnd": 0.06,
-      "drop": 0.0
+      "atStart": 0.07,
+      "atEnd": 0.061399999999999996,
+      "drop": 0.00860000000000001
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "character",
       "start": 6.86,
       "end": 10.64,
-      "atStart": 0.06,
-      "atEnd": 0.04,
-      "drop": 0.019999999999999997
+      "atStart": 0.061399999999999996,
+      "atEnd": 0.05,
+      "drop": 0.011399999999999993
     },
     {
       "id": "s04",
@@ -140,8 +140,8 @@
       "kind": "other",
       "start": 10.64,
       "end": 14.52,
-      "atStart": 0.04,
-      "atEnd": 0.04,
+      "atStart": 0.05,
+      "atEnd": 0.05,
       "drop": 0.0
     },
     {
@@ -150,9 +150,9 @@
       "kind": "other",
       "start": 14.52,
       "end": 18.06,
-      "atStart": 0.04,
-      "atEnd": 0.030000000000000002,
-      "drop": 0.009999999999999998
+      "atStart": 0.05,
+      "atEnd": 0.04,
+      "drop": 0.010000000000000002
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "other",
       "start": 18.06,
       "end": 21.16,
-      "atStart": 0.030000000000000002,
-      "atEnd": 0.03,
-      "drop": 3.469446951953614e-18
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "satisfying",
       "start": 21.16,
       "end": 25.86,
-      "atStart": 0.03,
-      "atEnd": 0.02,
-      "drop": 0.009999999999999998
+      "atStart": 0.04,
+      "atEnd": 0.03,
+      "drop": 0.010000000000000002
     },
     {
       "id": "s08",
@@ -180,8 +180,8 @@
       "kind": "other",
       "start": 25.86,
       "end": 28.22,
-      "atStart": 0.02,
-      "atEnd": 0.02,
+      "atStart": 0.03,
+      "atEnd": 0.03,
       "drop": 0.0
     },
     {
@@ -190,8 +190,8 @@
       "kind": "myth",
       "start": 28.22,
       "end": 30.7,
-      "atStart": 0.02,
-      "atEnd": 0.013000000000000008,
+      "atStart": 0.03,
+      "atEnd": 0.023000000000000007,
       "drop": 0.006999999999999992
     },
     {
@@ -200,9 +200,9 @@
       "kind": "wrong",
       "start": 30.7,
       "end": 33.38,
-      "atStart": 0.013000000000000008,
+      "atStart": 0.023000000000000007,
       "atEnd": 0.01,
-      "drop": 0.003000000000000008
+      "drop": 0.013000000000000006
     },
     {
       "id": "s11",

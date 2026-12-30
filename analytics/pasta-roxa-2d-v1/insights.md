@@ -5,9 +5,9 @@
 - Post: `7722013566265560341`
 - Legenda que foi ao ar: Ele foi zoado na escola pelo dente amarelo... até descobrir isso 💜 #tiktokshopbrasil #dentesbrancos #higienebucal #clareamentodental #sorriso
 - Publicado em: 2026-12-22T10:30:00-03:00
-- Views: 335 · tempo médio: 5,4 s · viram até o fim: 1,0%
+- Views: 339 · tempo médio: 5,4 s · viram até o fim: 1,0%
 - No segundo 1 ainda estão 57% (saíram 43%). No segundo 2: 40%. No segundo 3: 31%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: Banheiro: Beto de moletom azul escovando os dentes sob o quadro da roda das cores
 
 ### Momentos-chave

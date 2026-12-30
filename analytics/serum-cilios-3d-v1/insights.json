@@ -1,0 +1,448 @@
+{
+  "slug": "serum-cilios-3d-v1",
+  "caption": "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza",
+  "views": 393,
+  "avgWatch": 9.61,
+  "fullWatch": 0.005,
+  "publishedAt": "2026-12-29T14:29:00-03:00",
+  "postId": "7724757412653124885",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757412653124885",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 19.18,
+  "firstScene": "s01: Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
+  "hasTimeline": true,
+  "duration": 82.03,
+  "at1": 0.75,
+  "at2": 0.59,
+  "at3": 0.47,
+  "dropAt1": 0.25,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.59,
+      "drop": 0.41000000000000003,
+      "sceneId": "s01",
+      "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo."
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.47,
+      "atEnd": 0.35,
+      "drop": 0.12,
+      "sceneId": "s02",
+      "sceneDesc": "Olho âmbar frontal com cílios pretos bem carregados; etiqueta vermelha 'não crescem ✗'."
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 50.61251,
+      "end": 53.61251,
+      "atStart": 0.023874899999999998,
+      "atEnd": 0.013874899999999996,
+      "drop": 0.010000000000000002,
+      "sceneId": "s20",
+      "sceneDesc": "Produto real: frasco âmbar Senhor Saboeiro, tampa preta ao lado, disco amarelo com borda branca."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 72.05,
+      "end": 73.57,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s30",
+      "sceneDesc": "Produto real completo com escovinha e tampa em disco amarelo; seta curva abaixo. No fim, corte para água descendo na pia."
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.25,
+      "perSecond": 0.25,
+      "fromPct": 1.0,
+      "toPct": 0.75,
+      "sceneId": "s01",
+      "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.16000000000000003,
+      "perSecond": 0.16000000000000003,
+      "fromPct": 0.75,
+      "toPct": 0.59,
+      "sceneId": "s01",
+      "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.12,
+      "perSecond": 0.12,
+      "fromPct": 0.59,
+      "toPct": 0.47,
+      "sceneId": "s01",
+      "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.89,
+      "atStart": 1.0,
+      "atEnd": 0.48319999999999996,
+      "drop": 0.5168
+    },
+    {
+      "id": "s02",
+      "desc": "Olho âmbar frontal com cílios pretos bem carregados; etiqueta vermelha 'não crescem ✗'.",
+      "kind": "mechanism",
+      "start": 2.89,
+      "end": 5.49,
+      "atStart": 0.48319999999999996,
+      "atEnd": 0.36529999999999996,
+      "drop": 0.1179
+    },
+    {
+      "id": "s03",
+      "desc": "Cilindro transparente vertical mistura cera amarela, água azul e pigmento; círculo rosa com borda branca atrás; etiquetas laranja e azul.",
+      "kind": "mechanism",
+      "start": 5.49,
+      "end": 8.53,
+      "atStart": 0.36529999999999996,
+      "atEnd": 0.23290000000000005,
+      "drop": 0.1323999999999999
+    },
+    {
+      "id": "s04",
+      "desc": "Cílio marrom isolado: escovinha preta sobe cobrindo o fio de rímel; etiqueta pequena.",
+      "kind": "mechanism",
+      "start": 8.53,
+      "end": 11.14,
+      "atStart": 0.23290000000000005,
+      "atEnd": 0.1986,
+      "drop": 0.03430000000000005
+    },
+    {
+      "id": "s05",
+      "desc": "Morangos cobertos de chocolate escuro pingando, círculo amarelo com borda branca; etiqueta 'tipo chocolate'.",
+      "kind": "mechanism",
+      "start": 11.14,
+      "end": 15.07,
+      "atStart": 0.1986,
+      "atEnd": 0.1593,
+      "drop": 0.0393
+    },
+    {
+      "id": "s06",
+      "desc": "Cílio preto isolado perdendo gotas azuis de água para os lados.",
+      "kind": "mechanism",
+      "start": 15.07,
+      "end": 17.52,
+      "atStart": 0.1593,
+      "atEnd": 0.14,
+      "drop": 0.019299999999999984
+    },
+    {
+      "id": "s07",
+      "desc": "Olho com cílios curvados para cima e brilhantes.",
+      "kind": "mechanism",
+      "start": 17.52,
+      "end": 19.05,
+      "atStart": 0.14,
+      "atEnd": 0.13,
+      "drop": 0.010000000000000009
+    },
+    {
+      "id": "s08",
+      "desc": "Close do olho inclinado, etiqueta vermelha 'DURO!'.",
+      "kind": "mechanism",
+      "start": 19.05,
+      "end": 20.17,
+      "atStart": 0.13,
+      "atEnd": 0.13,
+      "drop": 0.0
+    },
+    {
+      "id": "s09",
+      "desc": "Dedo bege de unha rosa pressiona o cílio duro; etiqueta 'não dobra ✗'.",
+      "kind": "mechanism",
+      "start": 20.17,
+      "end": 22.38,
+      "atStart": 0.13,
+      "atEnd": 0.1262,
+      "drop": 0.003799999999999998
+    },
+    {
+      "id": "s10",
+      "desc": "Rosto feminino estilizado dormindo de lado, faixa rosa no cabelo escuro, máscara de cílios; lua amarela e etiqueta azul escura.",
+      "kind": "mechanism",
+      "start": 22.38,
+      "end": 24.46,
+      "atStart": 0.1262,
+      "atEnd": 0.12,
+      "drop": 0.006200000000000011
+    },
+    {
+      "id": "s11",
+      "desc": "Dois dedos de unha rosa esfregam disco de algodão manchado de preto sobre o olho; etiqueta vermelha.",
+      "kind": "mechanism",
+      "start": 24.46,
+      "end": 26.6,
+      "atStart": 0.12,
+      "atEnd": 0.11399999999999999,
+      "drop": 0.006000000000000005
+    },
+    {
+      "id": "s12",
+      "desc": "Corte transversal da pele em camadas bege, rosa e amarela: cílios presos em folículos; um fio parte, outro sai com a raiz; outros brotam; um fio quebra no meio. Câmera permanece no mesmo cenário com pequenos movimentos.",
+      "kind": "mechanism",
+      "start": 26.6,
+      "end": 29.08,
+      "atStart": 0.11399999999999999,
+      "atEnd": 0.09920000000000002,
+      "drop": 0.014799999999999966
+    },
+    {
+      "id": "s13",
+      "desc": "Corte transversal da pele em camadas bege, rosa e amarela: cílios presos em folículos; um fio parte, outro sai com a raiz; outros brotam; um fio quebra no meio. Câmera permanece no mesmo cenário com pequenos movimentos.",
+      "kind": "mechanism",
+      "start": 29.08,
+      "end": 33.62,
+      "atStart": 0.09920000000000002,
+      "atEnd": 0.08,
+      "drop": 0.019200000000000023
+    },
+    {
+      "id": "s14",
+      "desc": "Corte transversal da pele em camadas bege, rosa e amarela: cílios presos em folículos; um fio parte, outro sai com a raiz; outros brotam; um fio quebra no meio. Câmera permanece no mesmo cenário com pequenos movimentos.",
+      "kind": "mechanism",
+      "start": 33.62,
+      "end": 36.38,
+      "atStart": 0.08,
+      "atEnd": 0.08,
+      "drop": 0.0
+    },
+    {
+      "id": "s15",
+      "desc": "Espelho de mão oval com moldura rosa reflete um olho com cílios curtos.",
+      "kind": "mechanism",
+      "start": 36.38,
+      "end": 38.15,
+      "atStart": 0.08,
+      "atEnd": 0.07,
+      "drop": 0.009999999999999995
+    },
+    {
+      "id": "s16",
+      "desc": "Close do olho com cílios naturais curtos antes da maquiagem.",
+      "kind": "mechanism",
+      "start": 38.15,
+      "end": 39.79,
+      "atStart": 0.07,
+      "atEnd": 0.07,
+      "drop": 0.0
+    },
+    {
+      "id": "s17",
+      "desc": "Escovinha volta a aplicar rímel no olho; etiqueta 'e mais rímel'.",
+      "kind": "mechanism",
+      "start": 39.79,
+      "end": 41.77,
+      "atStart": 0.07,
+      "atEnd": 0.06,
+      "drop": 0.010000000000000009
+    },
+    {
+      "id": "s18",
+      "desc": "Dedos encostam algodão branco no olho fechado; sequência de etiquetas verdes numeradas e relógio; algodão desliza.",
+      "kind": "mechanism",
+      "start": 41.77,
+      "end": 47.14,
+      "atStart": 0.06,
+      "atEnd": 0.0486,
+      "drop": 0.0114
+    },
+    {
+      "id": "s19",
+      "desc": "Corte da pele com cílios naturais brilhantes e etiqueta verde 'fortalece o seu'.",
+      "kind": "mechanism",
+      "start": 47.14,
+      "end": 50.61,
+      "atStart": 0.0486,
+      "atEnd": 0.023900000000000005,
+      "drop": 0.024699999999999993
+    },
+    {
+      "id": "s20",
+      "desc": "Produto real: frasco âmbar Senhor Saboeiro, tampa preta ao lado, disco amarelo com borda branca.",
+      "kind": "product",
+      "start": 50.61,
+      "end": 53.09,
+      "atStart": 0.023900000000000005,
+      "atEnd": 0.019099999999999964,
+      "drop": 0.00480000000000004
+    },
+    {
+      "id": "s21",
+      "desc": "Três sementes de mamona estampadas e gota dourada sobre disco laranja; etiqueta 'RÍCINO'.",
+      "kind": "mechanism",
+      "start": 53.09,
+      "end": 54.36,
+      "atStart": 0.019099999999999964,
+      "atEnd": 0.01,
+      "drop": 0.009099999999999964
+    },
+    {
+      "id": "s22",
+      "desc": "Ramo de alecrim sobre disco amarelo; etiqueta 'ALECRIM'.",
+      "kind": "mechanism",
+      "start": 54.36,
+      "end": 54.77,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s23",
+      "desc": "Fatia de madeira com anéis sobre disco verde; etiqueta 'CEDRO'.",
+      "kind": "mechanism",
+      "start": 54.77,
+      "end": 55.64,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s24",
+      "desc": "Cílio brilhante com brilhos brancos e etiquetas verdes '+ forte' e 'RESISTENTE'.",
+      "kind": "mechanism",
+      "start": 55.64,
+      "end": 59.75,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s25",
+      "desc": "Frasco real inclinado diante de disco roxo com lua amarela; etiqueta azul 'à noite'.",
+      "kind": "product",
+      "start": 59.75,
+      "end": 61.57,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s26",
+      "desc": "Foto real do aplicador roll-on junto a pequena escovinha; etiqueta laranja 'só um pouquinho'.",
+      "kind": "product",
+      "start": 61.57,
+      "end": 62.84,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s27",
+      "desc": "Close do olho fechado/meio fechado; escovinha passa pelas pontas dos cílios; etiqueta verde.",
+      "kind": "product",
+      "start": 62.84,
+      "end": 65.52,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s28",
+      "desc": "Aplicador real desliza ao longo da sobrancelha, acima do olho.",
+      "kind": "product",
+      "start": 65.52,
+      "end": 68.83,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s29",
+      "desc": "Produto real alterna círculos verde e rosa; etiquetas verdes 'vegano', 'natural', 'sem parabenos'; depois círculos rosa/vermelho com indicação de preço.",
+      "kind": "product",
+      "start": 68.83,
+      "end": 72.05,
+      "atStart": 0.01,
+      "atEnd": 0.0,
+      "drop": 0.01
+    },
+    {
+      "id": "s30",
+      "desc": "Produto real completo com escovinha e tampa em disco amarelo; seta curva abaixo. No fim, corte para água descendo na pia.",
+      "kind": "cta",
+      "start": 72.05,
+      "end": 73.57,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s31",
+      "desc": "Pia estilizada com rímel preto descendo em espiral com a água; depois olho natural brilhante.",
+      "kind": "mechanism",
+      "start": 73.57,
+      "end": 75.23,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s32",
+      "desc": "Close do olho com cílios naturais e brilhos sutis.",
+      "kind": "mechanism",
+      "start": 75.23,
+      "end": 77.43,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s33",
+      "desc": "Rosto adormecido com faixa rosa e lua; etiqueta rosa convidando a marcar uma amiga.",
+      "kind": "mechanism",
+      "start": 77.43,
+      "end": 79.64,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s34",
+      "desc": "Retorno ao olho inicial com a escovinha se aproximando, fechando o loop.",
+      "kind": "hook",
+      "start": 79.64,
+      "end": 82.03,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

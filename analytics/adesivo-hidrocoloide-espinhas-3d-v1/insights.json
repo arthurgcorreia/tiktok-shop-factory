@@ -1,0 +1,288 @@
+{
+  "slug": "adesivo-hidrocoloide-espinhas-3d-v1",
+  "caption": "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne",
+  "views": 365,
+  "avgWatch": 6.42,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-29T13:04:00-03:00",
+  "postId": "7724757378586922261",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757378586922261",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.6,
+  "firstScene": "s01: Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
+  "hasTimeline": true,
+  "duration": 60.18,
+  "at1": 0.73,
+  "at2": 0.49,
+  "at3": 0.36,
+  "dropAt1": 0.27,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.49,
+      "drop": 0.51,
+      "sceneId": "s01",
+      "sceneDesc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha."
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.36,
+      "atEnd": 0.21,
+      "drop": 0.15,
+      "sceneId": "s02",
+      "sceneDesc": "Macro oblíquo da superfície da pele bege com espinha rosa e pontinha branca. O adesivo redondo transparente desce e se espalha ao redor da espinha."
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 39.7188,
+      "end": 42.7188,
+      "atStart": 0.03,
+      "atEnd": 0.012811999999999983,
+      "drop": 0.017188000000000016,
+      "sceneId": "s13",
+      "sceneDesc": "Foto/vídeo real de uma mão segurando a cartela transparente de adesivos, sobre pedestal branco e fundo azul muito claro; partículas. Etiquetas 'transparente', 'vários tamanhos', '36 adesivos'."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 54.24,
+      "end": 60.18,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s18",
+      "sceneDesc": "Foto real do produto sobre base cilíndrica cinza, fundo azul; seta laranja curva aponta para baixo à esquerda."
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.27,
+      "perSecond": 0.27,
+      "fromPct": 1.0,
+      "toPct": 0.73,
+      "sceneId": "s01",
+      "sceneDesc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.24,
+      "perSecond": 0.24,
+      "fromPct": 0.73,
+      "toPct": 0.49,
+      "sceneId": "s01",
+      "sceneDesc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.13,
+      "perSecond": 0.13,
+      "fromPct": 0.49,
+      "toPct": 0.36,
+      "sceneId": "s01",
+      "sceneDesc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.46,
+      "atStart": 1.0,
+      "atEnd": 0.43019999999999997,
+      "drop": 0.5698000000000001
+    },
+    {
+      "id": "s02",
+      "desc": "Macro oblíquo da superfície da pele bege com espinha rosa e pontinha branca. O adesivo redondo transparente desce e se espalha ao redor da espinha.",
+      "kind": "mechanism",
+      "start": 2.46,
+      "end": 5.29,
+      "atStart": 0.43019999999999997,
+      "atEnd": 0.2384,
+      "drop": 0.19179999999999997
+    },
+    {
+      "id": "s03",
+      "desc": "Pedrinhas marrons poliédricas de sujeira caem e quicam sobre o adesivo sem alcançar a espinha. Etiquetas '1 - fecha a área' e 'sujeira'.",
+      "kind": "mechanism",
+      "start": 5.29,
+      "end": 8.2,
+      "atStart": 0.2384,
+      "atEnd": 0.17800000000000002,
+      "drop": 0.06039999999999998
+    },
+    {
+      "id": "s04",
+      "desc": "Corte transversal da pele em camadas, com folículo vertical vermelho, glândulas sebáceas amarelas de cada lado e adesivo transparente por cima. Etiqueta '2 - HIDROCOLOIDE'.",
+      "kind": "mechanism",
+      "start": 8.2,
+      "end": 12.32,
+      "atStart": 0.17800000000000002,
+      "atEnd": 0.1536,
+      "drop": 0.024400000000000033
+    },
+    {
+      "id": "s05",
+      "desc": "Gotas amarelas sobem pelo folículo em direção ao adesivo, representando a absorção de pus e oleosidade.",
+      "kind": "mechanism",
+      "start": 12.32,
+      "end": 16.45,
+      "atStart": 0.1536,
+      "atEnd": 0.1155,
+      "drop": 0.03809999999999998
+    },
+    {
+      "id": "s06",
+      "desc": "Um relógio pequeno marca a passagem de 1h para 7h enquanto o adesivo incha e fica branco e opaco. Etiqueta '3 - branquinho'.",
+      "kind": "mechanism",
+      "start": 16.45,
+      "end": 20.05,
+      "atStart": 0.1155,
+      "atEnd": 0.1,
+      "drop": 0.0155
+    },
+    {
+      "id": "s07",
+      "desc": "Uma pinça preta entra pela direita e levanta a borda do adesivo branco, removendo-o da pele.",
+      "kind": "mechanism",
+      "start": 20.05,
+      "end": 21.12,
+      "atStart": 0.1,
+      "atEnd": 0.1,
+      "drop": 0.0
+    },
+    {
+      "id": "s08",
+      "desc": "Adesivo branco suspenso no alto à direita; abaixo, a espinha já reduzida. Surge ícone circular com desenho de raiz e etiqueta amarela 'arrancou com raiz?'.",
+      "kind": "mechanism",
+      "start": 21.12,
+      "end": 23.72,
+      "atStart": 0.1,
+      "atEnd": 0.09280000000000002,
+      "drop": 0.007199999999999984
+    },
+    {
+      "id": "s09",
+      "desc": "Um X vermelho risca o ícone de raiz ('não existe raiz'); a espinha continua diminuindo até quase sumir.",
+      "kind": "mechanism",
+      "start": 23.72,
+      "end": 29.6,
+      "atStart": 0.09280000000000002,
+      "atEnd": 0.06399999999999999,
+      "drop": 0.028800000000000034
+    },
+    {
+      "id": "s10",
+      "desc": "Dois dedos grossos e arredondados comprimem a espinha no corte transversal; a inflamação aumenta e parte do conteúdo desce.",
+      "kind": "mechanism",
+      "start": 29.6,
+      "end": 33.52,
+      "atStart": 0.06399999999999999,
+      "atEnd": 0.06,
+      "drop": 0.00399999999999999
+    },
+    {
+      "id": "s11",
+      "desc": "A superfície abre uma fenda vermelha; etiquetas 'espremer', 'ferida' e 'marca'; tudo em tom vermelho mais intenso.",
+      "kind": "mechanism",
+      "start": 33.52,
+      "end": 36.62,
+      "atStart": 0.06,
+      "atEnd": 0.04,
+      "drop": 0.019999999999999997
+    },
+    {
+      "id": "s12",
+      "desc": "Retorno à superfície calma azul: espinha com cabecinha branca nítida recebe o adesivo; etiqueta verde 'melhor com cabecinha' e brilhos.",
+      "kind": "mechanism",
+      "start": 36.62,
+      "end": 39.73,
+      "atStart": 0.04,
+      "atEnd": 0.03,
+      "drop": 0.010000000000000002
+    },
+    {
+      "id": "s13",
+      "desc": "Foto/vídeo real de uma mão segurando a cartela transparente de adesivos, sobre pedestal branco e fundo azul muito claro; partículas. Etiquetas 'transparente', 'vários tamanhos', '36 adesivos'.",
+      "kind": "product",
+      "start": 39.73,
+      "end": 43.98,
+      "atStart": 0.03,
+      "atEnd": 0.010000000000000002,
+      "drop": 0.019999999999999997
+    },
+    {
+      "id": "s14",
+      "desc": "Retorno ao rosto com iluminação escura azulada de noite; gotas de água aparecem e o adesivo é aplicado. Etiquetas 'lava o rosto' e 'cola e dorme'.",
+      "kind": "mechanism",
+      "start": 43.98,
+      "end": 46.95,
+      "atStart": 0.010000000000000002,
+      "atEnd": 0.01,
+      "drop": 1.734723475976807e-18
+    },
+    {
+      "id": "s15",
+      "desc": "Manhã: pele clara em close; adesivo com centro branco é retirado. Etiqueta amarela 'tira e vê o branquinho'.",
+      "kind": "mechanism",
+      "start": 46.95,
+      "end": 49.98,
+      "atStart": 0.01,
+      "atEnd": 0.00020000000000003126,
+      "drop": 0.009799999999999968
+    },
+    {
+      "id": "s16",
+      "desc": "Adesivo transparente quase invisível sobre a pele durante o dia.",
+      "kind": "mechanism",
+      "start": 49.98,
+      "end": 52.47,
+      "atStart": 0.00020000000000003126,
+      "atEnd": 0.0,
+      "drop": 0.00020000000000003126
+    },
+    {
+      "id": "s17",
+      "desc": "Rosto inteiro novamente, tranquilo, com adesivo discreto e etiqueta amarela de vendidos.",
+      "kind": "mechanism",
+      "start": 52.47,
+      "end": 54.24,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": "s18",
+      "desc": "Foto real do produto sobre base cilíndrica cinza, fundo azul; seta laranja curva aponta para baixo à esquerda.",
+      "kind": "cta",
+      "start": 54.24,
+      "end": 60.18,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

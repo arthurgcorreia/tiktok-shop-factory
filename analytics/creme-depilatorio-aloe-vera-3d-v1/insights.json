@@ -1,0 +1,288 @@
+{
+  "slug": "creme-depilatorio-aloe-vera-3d-v1",
+  "caption": "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare",
+  "views": 189,
+  "avgWatch": 10.3,
+  "fullWatch": 0.004,
+  "publishedAt": "2026-12-29T12:57:00-03:00",
+  "postId": "7724755765151583508",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724755765151583508",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.72,
+  "firstScene": "s01: Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
+  "hasTimeline": true,
+  "duration": 56.54,
+  "at1": 0.73,
+  "at2": 0.59,
+  "at3": 0.49,
+  "dropAt1": 0.27,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.59,
+      "drop": 0.41000000000000003,
+      "sceneId": "s01",
+      "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME."
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.49,
+      "atEnd": 0.33,
+      "drop": 0.15999999999999998,
+      "sceneId": "s02",
+      "sceneDesc": "Close alternado na lâmina raspando a perna esquerda e na espátula subindo com creme na perna direita."
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 43.98812,
+      "end": 46.98812,
+      "atStart": 0.0701188,
+      "atEnd": 0.020237599999999956,
+      "drop": 0.04988120000000004,
+      "sceneId": "s17",
+      "sceneDesc": "Hero shot com foto real recortada do pote Botica Brasil Creme Depilador Aloe Vera 250g sobre anel neon verde-água com espátula branca ao lado."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 50.73,
+      "end": 56.54,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": "s18",
+      "sceneDesc": "Cena cômica final: pote real do creme firme à esquerda e barbeador preto 3D com olhinhos carregando caixa de papelão saindo caminhando para fora de cena."
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.27,
+      "perSecond": 0.27,
+      "fromPct": 1.0,
+      "toPct": 0.73,
+      "sceneId": "s01",
+      "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.14,
+      "perSecond": 0.14,
+      "fromPct": 0.73,
+      "toPct": 0.59,
+      "sceneId": "s01",
+      "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.09999999999999998,
+      "perSecond": 0.09999999999999998,
+      "fromPct": 0.59,
+      "toPct": 0.49,
+      "sceneId": "s01",
+      "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.94,
+      "atStart": 1.0,
+      "atEnd": 0.496,
+      "drop": 0.504
+    },
+    {
+      "id": "s02",
+      "desc": "Close alternado na lâmina raspando a perna esquerda e na espátula subindo com creme na perna direita.",
+      "kind": "hook_close",
+      "start": 2.94,
+      "end": 5.32,
+      "atStart": 0.496,
+      "atEnd": 0.33680000000000004,
+      "drop": 0.15919999999999995
+    },
+    {
+      "id": "s03",
+      "desc": "As duas pernas agora lisinhas lado a lado sob luz limpa de estúdio, parecendo idênticas.",
+      "kind": "comparison",
+      "start": 5.32,
+      "end": 9.46,
+      "atStart": 0.33680000000000004,
+      "atEnd": 0.2808,
+      "drop": 0.05600000000000005
+    },
+    {
+      "id": "s04",
+      "desc": "Perna deitada na cama branca enquanto o lençol listrado azul e branco se aproxima e desliza sobre a pele.",
+      "kind": "problem",
+      "start": 9.46,
+      "end": 11.0,
+      "atStart": 0.2808,
+      "atEnd": 0.26,
+      "drop": 0.020799999999999985
+    },
+    {
+      "id": "s05",
+      "desc": "Close do lençol enroscando e grudando nas pontinhas escuras da perna na cama; pílula GRUDOU.",
+      "kind": "problem_close",
+      "start": 11.0,
+      "end": 14.34,
+      "atStart": 0.26,
+      "atEnd": 0.21999999999999997,
+      "drop": 0.040000000000000036
+    },
+    {
+      "id": "s06",
+      "desc": "Corte transversal 3D da pele (epiderme, derme, hipoderme amarela, folículo): lâmina passa rente e decepa o pelo deixando ponta diagonal afiada.",
+      "kind": "mechanism_wrong",
+      "start": 14.34,
+      "end": 18.04,
+      "atStart": 0.21999999999999997,
+      "atEnd": 0.19,
+      "drop": 0.02999999999999997
+    },
+    {
+      "id": "s07",
+      "desc": "Close macro na ponta afiada do pelo: balão vermelho brilhante desce, encosta na ponta cortada e estoura em fragmentos.",
+      "kind": "mechanism_balloon",
+      "start": 18.04,
+      "end": 20.48,
+      "atStart": 0.19,
+      "atEnd": 0.19,
+      "drop": 0.0
+    },
+    {
+      "id": "s08",
+      "desc": "Calendário 3D ao lado da perna virando DIA 1 -> DIA 3 -> DIA 4 enquanto pelos curtos voltam e a lâmina raspa de novo.",
+      "kind": "problem_calendar",
+      "start": 20.48,
+      "end": 22.46,
+      "atStart": 0.19,
+      "atEnd": 0.1754,
+      "drop": 0.014600000000000002
+    },
+    {
+      "id": "s09",
+      "desc": "Close da lâmina reta descendo pelo contorno curvo do joelho e da canela com linha vermelha de risco.",
+      "kind": "problem_knee",
+      "start": 22.46,
+      "end": 27.5,
+      "atStart": 0.1754,
+      "atEnd": 0.135,
+      "drop": 0.04039999999999999
+    },
+    {
+      "id": "s10",
+      "desc": "Perna peluda do outro lado recebendo camada cremosa branca uniforme com espátula.",
+      "kind": "solution_apply",
+      "start": 27.5,
+      "end": 29.22,
+      "atStart": 0.135,
+      "atEnd": 0.1178,
+      "drop": 0.017200000000000007
+    },
+    {
+      "id": "s11",
+      "desc": "Perna coberta de creme branco com cronômetro 3D ao lado girando o ponteiro; pílula ESPALHA E ESPERA.",
+      "kind": "solution_wait",
+      "start": 29.22,
+      "end": 31.06,
+      "atStart": 0.1178,
+      "atEnd": 0.10940000000000001,
+      "drop": 0.00839999999999999
+    },
+    {
+      "id": "s12",
+      "desc": "Corte transversal 3D da pele sob camada ondulada de creme branco: o pelo dentro do folículo amolece e dobra.",
+      "kind": "mechanism_right",
+      "start": 31.06,
+      "end": 33.8,
+      "atStart": 0.10940000000000001,
+      "atEnd": 0.1,
+      "drop": 0.009400000000000006
+    },
+    {
+      "id": "s13",
+      "desc": "Macro do folículo: o pelo se desfaz em micro-partículas marrons que sobem, deixando a ponta arredondada abaixo da linha da pele.",
+      "kind": "mechanism_dissolve",
+      "start": 33.8,
+      "end": 35.7,
+      "atStart": 0.1,
+      "atEnd": 0.1,
+      "drop": 0.0
+    },
+    {
+      "id": "s14",
+      "desc": "Close frontal da espátula branca deslizando para baixo pela perna, levando creme e pelos juntos e revelando pele lisa.",
+      "kind": "result",
+      "start": 35.7,
+      "end": 38.82,
+      "atStart": 0.1,
+      "atEnd": 0.0818,
+      "drop": 0.018200000000000008
+    },
+    {
+      "id": "s15",
+      "desc": "Comparativo simétrico lado a lado de dois cortes transversais da pele: ambos os bulbos brilham mostrando que a raiz fica.",
+      "kind": "myth_busting",
+      "start": 38.82,
+      "end": 42.12,
+      "atStart": 0.0818,
+      "atEnd": 0.08,
+      "drop": 0.001799999999999996
+    },
+    {
+      "id": "s16",
+      "desc": "Close nos dois folículos lado a lado: esquerda (LÂMINA) cresce com ponta cortada vermelha afiada; direita (CREME) cresce com ponta arredondada verde macia.",
+      "kind": "myth_compare",
+      "start": 42.12,
+      "end": 44.0,
+      "atStart": 0.08,
+      "atEnd": 0.07,
+      "drop": 0.009999999999999995
+    },
+    {
+      "id": "s17",
+      "desc": "Hero shot com foto real recortada do pote Botica Brasil Creme Depilador Aloe Vera 250g sobre anel neon verde-água com espátula branca ao lado.",
+      "kind": "product",
+      "start": 44.0,
+      "end": 50.73,
+      "atStart": 0.07,
+      "atEnd": 0.0,
+      "drop": 0.07
+    },
+    {
+      "id": "s18",
+      "desc": "Cena cômica final: pote real do creme firme à esquerda e barbeador preto 3D com olhinhos carregando caixa de papelão saindo caminhando para fora de cena.",
+      "kind": "cta",
+      "start": 50.73,
+      "end": 56.54,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

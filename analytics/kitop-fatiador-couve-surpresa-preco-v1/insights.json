@@ -1,0 +1,318 @@
+{
+  "slug": "kitop-fatiador-couve-surpresa-preco-v1",
+  "caption": "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos",
+  "views": 149,
+  "avgWatch": 3.24,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-29T13:20:00-03:00",
+  "postId": "7724757425168928020",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757425168928020",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.33,
+  "firstScene": "Primeiro frame já mostra Star-Lord incrédulo; Carla fala desde o início da couve esquecida na geladeira.",
+  "hasTimeline": true,
+  "duration": 31.433333333333334,
+  "at1": 0.75,
+  "at2": 0.47,
+  "at3": 0.3,
+  "dropAt1": 0.25,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.47,
+      "drop": 0.53,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.3,
+      "atEnd": 0.11,
+      "drop": 0.19,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 11.501456666666666,
+      "end": 14.501456666666666,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 25.433333333333334,
+      "end": 31.433333333333334,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.28,
+      "perSecond": 0.28,
+      "fromPct": 0.75,
+      "toPct": 0.47,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.25,
+      "perSecond": 0.25,
+      "fromPct": 1.0,
+      "toPct": 0.75,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.16999999999999998,
+      "perSecond": 0.16999999999999998,
+      "fromPct": 0.47,
+      "toPct": 0.3,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 0.0,
+      "end": 2.4,
+      "atStart": 1.0,
+      "atEnd": 0.402,
+      "drop": 0.598
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 2.4,
+      "end": 4.266666666666667,
+      "atStart": 0.402,
+      "atEnd": 0.182,
+      "drop": 0.22000000000000003
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 4.266666666666667,
+      "end": 5.8,
+      "atStart": 0.182,
+      "atEnd": 0.12000000000000001,
+      "drop": 0.061999999999999986
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 5.8,
+      "end": 7.266666666666667,
+      "atStart": 0.12000000000000001,
+      "atEnd": 0.09733333333333334,
+      "drop": 0.02266666666666667
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 7.266666666666667,
+      "end": 9.033333333333333,
+      "atStart": 0.09733333333333334,
+      "atEnd": 0.059666666666666666,
+      "drop": 0.037666666666666675
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 9.033333333333333,
+      "end": 11.5,
+      "atStart": 0.059666666666666666,
+      "atEnd": 0.04000000000000001,
+      "drop": 0.01966666666666666
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 11.5,
+      "end": 12.7,
+      "atStart": 0.04000000000000001,
+      "atEnd": 0.04,
+      "drop": 6.938893903907228e-18
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 12.7,
+      "end": 14.566666666666666,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 14.566666666666666,
+      "end": 15.6,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 15.6,
+      "end": 17.133333333333333,
+      "atStart": 0.04,
+      "atEnd": 0.03,
+      "drop": 0.010000000000000002
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 17.133333333333333,
+      "end": 18.133333333333333,
+      "atStart": 0.03,
+      "atEnd": 0.02866666666666667,
+      "drop": 0.0013333333333333287
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 18.133333333333333,
+      "end": 20.166666666666668,
+      "atStart": 0.02866666666666667,
+      "atEnd": 0.01,
+      "drop": 0.01866666666666667
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 20.166666666666668,
+      "end": 21.2,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 21.2,
+      "end": 21.966666666666665,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 21.966666666666665,
+      "end": 23.233333333333334,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 23.233333333333334,
+      "end": 24.266666666666666,
+      "atStart": 0.01,
+      "atEnd": 0.007333333333333343,
+      "drop": 0.0026666666666666575
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 24.266666666666666,
+      "end": 25.8,
+      "atStart": 0.007333333333333343,
+      "atEnd": 0.0,
+      "drop": 0.007333333333333343
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 25.8,
+      "end": 26.833333333333332,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 26.833333333333332,
+      "end": 28.666666666666668,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 28.666666666666668,
+      "end": 29.7,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    },
+    {
+      "id": null,
+      "desc": "",
+      "kind": null,
+      "start": 29.7,
+      "end": 31.433333333333334,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0
+    }
+  ]
+}

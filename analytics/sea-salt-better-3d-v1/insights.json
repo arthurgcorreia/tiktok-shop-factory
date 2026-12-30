@@ -1,0 +1,288 @@
+{
+  "slug": "sea-salt-better-3d-v1",
+  "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",
+  "views": 622,
+  "avgWatch": 5.22,
+  "fullWatch": 0.009000000000000001,
+  "publishedAt": "2026-12-29T13:26:00-03:00",
+  "postId": "7724757384618380596",
+  "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757384618380596",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 20.23,
+  "firstScene": "s01: Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
+  "hasTimeline": true,
+  "duration": 73.1,
+  "at1": 0.46,
+  "at2": 0.29,
+  "at3": 0.22,
+  "dropAt1": 0.54,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.29,
+      "drop": 0.71,
+      "sceneId": "s01",
+      "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado."
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.22,
+      "atEnd": 0.12,
+      "drop": 0.1,
+      "sceneId": "s01",
+      "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado."
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 34.0646,
+      "end": 37.0646,
+      "atStart": 0.03,
+      "atEnd": 0.029354000000000012,
+      "drop": 0.0006459999999999869,
+      "sceneId": "s09",
+      "sceneDesc": "A câmera volta ao cabelo e a foto do frasco preto Better Sea Salt Spray surge em primeiro plano."
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 65.46,
+      "end": 70.5,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": "s17",
+      "sceneDesc": "Frasco centralizado sobre o piso branco, com fundo de cabelo e praia."
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.54,
+      "perSecond": 0.54,
+      "fromPct": 1.0,
+      "toPct": 0.46,
+      "sceneId": "s01",
+      "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.17000000000000004,
+      "perSecond": 0.17000000000000004,
+      "fromPct": 0.46,
+      "toPct": 0.29,
+      "sceneId": "s01",
+      "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.06999999999999998,
+      "perSecond": 0.06999999999999998,
+      "fromPct": 0.29,
+      "toPct": 0.22,
+      "sceneId": "s01",
+      "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.52,
+      "atStart": 1.0,
+      "atEnd": 0.1992,
+      "drop": 0.8008
+    },
+    {
+      "id": "s02",
+      "desc": "Macro dos fios ondulados cobertos por gotas azuis de água do mar, que diminuem à medida que secam.",
+      "kind": "mechanism",
+      "start": 3.52,
+      "end": 6.34,
+      "atStart": 0.1992,
+      "atEnd": 0.12,
+      "drop": 0.07919999999999999
+    },
+    {
+      "id": "s03",
+      "desc": "Cristais brancos e rosados de sal e minerais ficam presos nos fios, que se separam uns dos outros.",
+      "kind": "mechanism",
+      "start": 6.34,
+      "end": 10.84,
+      "atStart": 0.12,
+      "atEnd": 0.09,
+      "drop": 0.03
+    },
+    {
+      "id": "s04",
+      "desc": "Os fios ondulados e texturizados balançam; a câmera recua mostrando a base rosada do bloco e as nuvens.",
+      "kind": "satisfying",
+      "start": 10.84,
+      "end": 14.18,
+      "atStart": 0.09,
+      "atEnd": 0.07,
+      "drop": 0.01999999999999999
+    },
+    {
+      "id": "s05",
+      "desc": "Uma massa verde translúcida de gel desce em bolhas sobre outro bloco de cabelo e o deixa escuro, brilhante e rígido.",
+      "kind": "wrong",
+      "start": 14.18,
+      "end": 20.12,
+      "atStart": 0.07,
+      "atEnd": 0.05,
+      "drop": 0.020000000000000004
+    },
+    {
+      "id": "s06",
+      "desc": "Uma bolota branca de pomada fica entre os fios; outro pedaço cinza aparece depois na estrada. Os fios ficam oleosos e murcham.",
+      "kind": "wrong",
+      "start": 20.12,
+      "end": 27.12,
+      "atStart": 0.05,
+      "atEnd": 0.04,
+      "drop": 0.010000000000000002
+    },
+    {
+      "id": "s07",
+      "desc": "Relógio grande ao fundo; blocos de cabelo alinhados junto a uma estrada de areia, com guarda-sóis.",
+      "kind": "mechanism",
+      "start": 27.12,
+      "end": 29.0,
+      "atStart": 0.04,
+      "atEnd": 0.04,
+      "drop": 0.0
+    },
+    {
+      "id": "s08",
+      "desc": "Carros de brinquedo vermelho e branco e azul passam pela estrada de areia; o bloco de cabelo fica atrás, próximo à faixa do mar.",
+      "kind": "problem",
+      "start": 29.0,
+      "end": 34.06,
+      "atStart": 0.04,
+      "atEnd": 0.03,
+      "drop": 0.010000000000000002
+    },
+    {
+      "id": "s09",
+      "desc": "A câmera volta ao cabelo e a foto do frasco preto Better Sea Salt Spray surge em primeiro plano.",
+      "kind": "product",
+      "start": 34.06,
+      "end": 38.4,
+      "atStart": 0.03,
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998
+    },
+    {
+      "id": "s10",
+      "desc": "Corte do oceano em azul e camadas de areia, ilha verde com mastro rosa; gota azul sobe por uma coluna até a superfície.",
+      "kind": "mechanism",
+      "start": 38.4,
+      "end": 43.32,
+      "atStart": 0.02,
+      "atEnd": 0.02,
+      "drop": 0.0
+    },
+    {
+      "id": "s11",
+      "desc": "Frasco em primeiro plano; pequenos cristais coloridos flutuam acima do cabelo.",
+      "kind": "product",
+      "start": 43.32,
+      "end": 47.5,
+      "atStart": 0.02,
+      "atEnd": 0.019999999999999997,
+      "drop": 3.469446951953614e-18
+    },
+    {
+      "id": "s12",
+      "desc": "O frasco permanece diante do cabelo enquanto gotas de hidratação aparecem.",
+      "kind": "product",
+      "start": 47.5,
+      "end": 50.74,
+      "atStart": 0.019999999999999997,
+      "atEnd": 0.012599999999999981,
+      "drop": 0.007400000000000016
+    },
+    {
+      "id": "s13",
+      "desc": "Macro dos fios com gotas azuis claras e um sol amarelo enorme ao fundo.",
+      "kind": "mechanism",
+      "start": 50.74,
+      "end": 54.9,
+      "atStart": 0.012599999999999981,
+      "atEnd": 0.009999999999999998,
+      "drop": 0.0025999999999999825
+    },
+    {
+      "id": "s14",
+      "desc": "Sol amarelo parcialmente visível no alto; os fios ondulados ganham volume e balançam.",
+      "kind": "satisfying",
+      "start": 54.9,
+      "end": 57.32,
+      "atStart": 0.009999999999999998,
+      "atEnd": 0.01,
+      "drop": -1.734723475976807e-18
+    },
+    {
+      "id": "s15",
+      "desc": "Cabelo com acabamento fosco; estrela amarela surge ao lado dos fios, com o mar ao fundo.",
+      "kind": "satisfying",
+      "start": 57.32,
+      "end": 62.1,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s16",
+      "desc": "Confetes coloridos caem; o frasco está sobre a areia, com o cabelo e a praia atrás.",
+      "kind": "product",
+      "start": 62.1,
+      "end": 65.46,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s17",
+      "desc": "Frasco centralizado sobre o piso branco, com fundo de cabelo e praia.",
+      "kind": "cta",
+      "start": 65.46,
+      "end": 70.5,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    },
+    {
+      "id": "s18",
+      "desc": "Tela final com o frasco real e o título SEA SALT SPRAY no alto.",
+      "kind": "cta",
+      "start": 70.5,
+      "end": 73.1,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
+    }
+  ]
+}

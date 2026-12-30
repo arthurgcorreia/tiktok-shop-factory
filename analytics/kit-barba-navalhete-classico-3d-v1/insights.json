@@ -1,7 +1,7 @@
 {
   "slug": "kit-barba-navalhete-classico-3d-v1",
   "caption": "A barba é a mesma, só mudou a borda 💈✂️ #tiktokshopbrasil #barba #barbearia #estilomasculino #barbeiro",
-  "views": 3873,
+  "views": 3875,
   "avgWatch": 4.88,
   "fullWatch": 0.003,
   "publishedAt": "2026-12-25T11:57:00-03:00",
@@ -11,12 +11,12 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 93.55,
+  "ageHours": 117.72,
   "firstScene": "s01: Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
   "hasTimeline": true,
   "duration": 58.79,
   "at1": 0.6,
-  "at2": 0.36,
+  "at2": 0.37,
   "at3": 0.28,
   "dropAt1": 0.4,
   "moments": [
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.36,
-      "drop": 0.64,
+      "atEnd": 0.37,
+      "drop": 0.63,
       "sceneId": "s01",
       "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 2.9,
       "end": 7.38,
-      "atStart": 0.28800000000000003,
-      "atEnd": 0.1548,
-      "drop": 0.13320000000000004,
+      "atStart": 0.28900000000000003,
+      "atEnd": 0.15860000000000002,
+      "drop": 0.13040000000000002,
       "sceneId": "s02",
       "sceneDesc": "Close alternado expressivo nos dois rostos 3D comparando acabamento da borda"
     },
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.24,
-      "perSecond": 0.24,
+      "drop": 0.22999999999999998,
+      "perSecond": 0.22999999999999998,
       "fromPct": 0.6,
-      "toPct": 0.36,
+      "toPct": 0.37,
       "sceneId": "s01",
       "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.07999999999999996,
-      "perSecond": 0.07999999999999996,
-      "fromPct": 0.36,
+      "drop": 0.08999999999999997,
+      "perSecond": 0.08999999999999997,
+      "fromPct": 0.37,
       "toPct": 0.28,
       "sceneId": "s01",
       "sceneDesc": "Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.9,
       "atStart": 1.0,
-      "atEnd": 0.28800000000000003,
-      "drop": 0.712
+      "atEnd": 0.28900000000000003,
+      "drop": 0.711
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "character",
       "start": 2.9,
       "end": 7.38,
-      "atStart": 0.28800000000000003,
-      "atEnd": 0.1548,
-      "drop": 0.13320000000000004
+      "atStart": 0.28900000000000003,
+      "atEnd": 0.15860000000000002,
+      "drop": 0.13040000000000002
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "problem",
       "start": 7.38,
       "end": 9.86,
-      "atStart": 0.1548,
+      "atStart": 0.15860000000000002,
       "atEnd": 0.1114,
-      "drop": 0.043399999999999994
+      "drop": 0.04720000000000002
     },
     {
       "id": "s04",

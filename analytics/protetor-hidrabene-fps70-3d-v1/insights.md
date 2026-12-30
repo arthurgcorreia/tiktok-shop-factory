@@ -7,7 +7,7 @@
 - Publicado em: 2026-12-23T08:43:00-03:00
 - Views: 54 · tempo médio: 4,1 s · viram até o fim: 0,0%
 - No segundo 1 ainda estão 63% (saíram 37%). No segundo 2: 49%. No segundo 3: 41%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: Macro 3D bochecha com creme branco espesso escorrendo no calor
 
 ### Momentos-chave

@@ -1,9 +1,9 @@
 {
   "slug": "creatina-darklab-3d-v1",
   "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",
-  "views": 710,
-  "avgWatch": 5.42,
-  "fullWatch": 0.006999999999999999,
+  "views": 746,
+  "avgWatch": 5.5,
+  "fullWatch": 0.009000000000000001,
   "publishedAt": "2026-12-24T07:00:00-03:00",
   "postId": "7722694831478443284",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722694831478443284",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 122.5,
+  "ageHours": 146.67,
   "firstScene": "s01: Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
   "hasTimeline": true,
   "duration": 55.35,
@@ -37,8 +37,8 @@
       "start": 5.08,
       "end": 7.4,
       "atStart": 0.2576,
-      "atEnd": 0.174,
-      "drop": 0.08360000000000001,
+      "atEnd": 0.18,
+      "drop": 0.0776,
       "sceneId": "s02",
       "sceneDesc": "Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho"
     },
@@ -59,8 +59,8 @@
       "start": 48.72,
       "end": 55.35,
       "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.01,
       "sceneId": "s16",
       "sceneDesc": "Bruno adulto resolvido 30 dias depois, braço firme e sorriso + Creatina Dark Lab no palco + seta pro carrinho"
     }
@@ -121,8 +121,8 @@
       "start": 5.08,
       "end": 7.4,
       "atStart": 0.2576,
-      "atEnd": 0.174,
-      "drop": 0.08360000000000001
+      "atEnd": 0.18,
+      "drop": 0.0776
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "character",
       "start": 7.4,
       "end": 12.26,
-      "atStart": 0.174,
+      "atStart": 0.18,
       "atEnd": 0.0874,
-      "drop": 0.08659999999999998
+      "drop": 0.09259999999999999
     },
     {
       "id": "s04",
@@ -151,8 +151,8 @@
       "start": 14.4,
       "end": 17.46,
       "atStart": 0.076,
-      "atEnd": 0.06,
-      "drop": 0.016
+      "atEnd": 0.0654,
+      "drop": 0.010599999999999998
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 17.46,
       "end": 19.88,
-      "atStart": 0.06,
+      "atStart": 0.0654,
       "atEnd": 0.051200000000000016,
-      "drop": 0.008799999999999981
+      "drop": 0.014199999999999983
     },
     {
       "id": "s07",
@@ -171,8 +171,8 @@
       "start": 19.88,
       "end": 23.06,
       "atStart": 0.051200000000000016,
-      "atEnd": 0.04,
-      "drop": 0.011200000000000015
+      "atEnd": 0.039999999999999994,
+      "drop": 0.011200000000000022
     },
     {
       "id": "s08",
@@ -180,8 +180,8 @@
       "kind": "mechanism",
       "start": 23.06,
       "end": 25.46,
-      "atStart": 0.04,
-      "atEnd": 0.04,
+      "atStart": 0.039999999999999994,
+      "atEnd": 0.039999999999999994,
       "drop": 0.0
     },
     {
@@ -190,9 +190,9 @@
       "kind": "satisfying",
       "start": 25.46,
       "end": 29.16,
-      "atStart": 0.04,
+      "atStart": 0.039999999999999994,
       "atEnd": 0.03,
-      "drop": 0.010000000000000002
+      "drop": 0.009999999999999995
     },
     {
       "id": "s10",
@@ -211,8 +211,8 @@
       "start": 30.2,
       "end": 34.24,
       "atStart": 0.03,
-      "atEnd": 0.02,
-      "drop": 0.009999999999999998
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "wrong",
       "start": 34.24,
       "end": 38.22,
-      "atStart": 0.02,
+      "atStart": 0.03,
       "atEnd": 0.02,
-      "drop": 0.0
+      "drop": 0.009999999999999998
     },
     {
       "id": "s13",
@@ -261,8 +261,8 @@
       "start": 48.72,
       "end": 55.35,
       "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0
+      "atEnd": 0.0,
+      "drop": 0.01
     }
   ]
 }

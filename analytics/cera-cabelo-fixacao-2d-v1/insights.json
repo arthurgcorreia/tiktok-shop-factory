@@ -1,9 +1,9 @@
 {
   "slug": "cera-cabelo-fixacao-2d-v1",
   "caption": "Penteou e o cabelo levantou de novo? Olha o que acontece nos fios 👀 #tiktokshopbrasil #cabelo #penteado #frizz #curiosidades",
-  "views": 161,
-  "avgWatch": 7.03,
-  "fullWatch": 0.006999999999999999,
+  "views": 239,
+  "avgWatch": 6.91,
+  "fullWatch": 0.005,
   "publishedAt": "2026-12-28T09:42:00-03:00",
   "postId": "7724334425940446484",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724334425940446484",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": true,
-  "ageHours": 23.8,
+  "ageHours": 47.97,
   "firstScene": "s01: Duelo entre o cabelo recém-penteado e os fios levantados.",
   "hasTimeline": true,
   "duration": 53.47,
-  "at1": 0.72,
-  "at2": 0.56,
-  "at3": 0.46,
-  "dropAt1": 0.28,
+  "at1": 0.73,
+  "at2": 0.54,
+  "at3": 0.43,
+  "dropAt1": 0.27,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.56,
-      "drop": 0.43999999999999995,
+      "atEnd": 0.54,
+      "drop": 0.45999999999999996,
       "sceneId": "s01",
       "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados."
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.08,
       "end": 5.12,
-      "atStart": 0.4512,
-      "atEnd": 0.264,
-      "drop": 0.18719999999999998,
+      "atStart": 0.42119999999999996,
+      "atEnd": 0.2464,
+      "drop": 0.17479999999999996,
       "sceneId": "s02",
       "sceneDesc": "Rafael penteia o cabelo antes de sair."
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 37.589409999999994,
       "end": 40.589409999999994,
-      "atStart": 0.04,
-      "atEnd": 0.02,
-      "drop": 0.02,
+      "atStart": 0.04410590000000006,
+      "atEnd": 0.020000000000000004,
+      "drop": 0.024105900000000055,
       "sceneId": "s16",
       "sceneDesc": "Foto original real da Cera Caramelito."
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 47.02,
       "end": 49.58,
-      "atStart": 0.019999999999999997,
-      "atEnd": 0.01,
-      "drop": 0.009999999999999997,
+      "atStart": 0.01,
+      "atEnd": 0.004200000000000017,
+      "drop": 0.005799999999999983,
       "sceneId": "s20",
       "sceneDesc": "Pedestal com foto real, botão e seta."
     }
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.28,
-      "perSecond": 0.28,
+      "drop": 0.27,
+      "perSecond": 0.27,
       "fromPct": 1.0,
-      "toPct": 0.72,
+      "toPct": 0.73,
       "sceneId": "s01",
       "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
       "moment": "hook",
@@ -81,22 +81,22 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.15999999999999992,
-      "perSecond": 0.15999999999999992,
-      "fromPct": 0.72,
-      "toPct": 0.56,
+      "drop": 0.18999999999999995,
+      "perSecond": 0.18999999999999995,
+      "fromPct": 0.73,
+      "toPct": 0.54,
       "sceneId": "s01",
       "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
       "moment": "hook",
       "events": []
     },
     {
-      "fromS": 3.0,
-      "toS": 4.0,
+      "fromS": 2.0,
+      "toS": 3.0,
       "drop": 0.11000000000000004,
       "perSecond": 0.11000000000000004,
-      "fromPct": 0.46,
-      "toPct": 0.35,
+      "fromPct": 0.54,
+      "toPct": 0.43,
       "sceneId": "s01",
       "sceneDesc": "Duelo entre o cabelo recém-penteado e os fios levantados.",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.08,
       "atStart": 1.0,
-      "atEnd": 0.4512,
-      "drop": 0.5488
+      "atEnd": 0.42119999999999996,
+      "drop": 0.5788
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "character",
       "start": 3.08,
       "end": 5.12,
-      "atStart": 0.4512,
-      "atEnd": 0.264,
-      "drop": 0.18719999999999998
+      "atStart": 0.42119999999999996,
+      "atEnd": 0.2464,
+      "drop": 0.17479999999999996
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "problem",
       "start": 5.12,
       "end": 7.64,
-      "atStart": 0.264,
-      "atEnd": 0.2,
-      "drop": 0.064
+      "atStart": 0.2464,
+      "atEnd": 0.1936,
+      "drop": 0.052800000000000014
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 7.64,
       "end": 9.94,
-      "atStart": 0.2,
-      "atEnd": 0.19,
-      "drop": 0.010000000000000009
+      "atStart": 0.1936,
+      "atEnd": 0.1806,
+      "drop": 0.012999999999999984
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "mechanism",
       "start": 9.94,
       "end": 11.94,
-      "atStart": 0.19,
-      "atEnd": 0.15120000000000003,
-      "drop": 0.03879999999999997
+      "atStart": 0.1806,
+      "atEnd": 0.16060000000000002,
+      "drop": 0.01999999999999999
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 11.94,
       "end": 14.48,
-      "atStart": 0.15120000000000003,
-      "atEnd": 0.1104,
-      "drop": 0.04080000000000003
+      "atStart": 0.16060000000000002,
+      "atEnd": 0.10519999999999999,
+      "drop": 0.05540000000000003
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 14.48,
       "end": 16.5,
-      "atStart": 0.1104,
+      "atStart": 0.10519999999999999,
       "atEnd": 0.09,
-      "drop": 0.0204
+      "drop": 0.015199999999999991
     },
     {
       "id": "s08",
@@ -211,8 +211,8 @@
       "start": 23.1,
       "end": 25.84,
       "atStart": 0.07899999999999999,
-      "atEnd": 0.06,
-      "drop": 0.01899999999999999
+      "atEnd": 0.061599999999999995,
+      "drop": 0.017399999999999992
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "myth",
       "start": 25.84,
       "end": 28.6,
-      "atStart": 0.06,
+      "atStart": 0.061599999999999995,
       "atEnd": 0.06,
-      "drop": 0.0
+      "drop": 0.0015999999999999973
     },
     {
       "id": "s13",
@@ -231,8 +231,8 @@
       "start": 28.6,
       "end": 31.44,
       "atStart": 0.06,
-      "atEnd": 0.05,
-      "drop": 0.009999999999999995
+      "atEnd": 0.06,
+      "drop": 0.0
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "tip",
       "start": 31.44,
       "end": 34.28,
-      "atStart": 0.05,
+      "atStart": 0.06,
       "atEnd": 0.05,
-      "drop": 0.0
+      "drop": 0.009999999999999995
     },
     {
       "id": "s15",
@@ -251,8 +251,8 @@
       "start": 34.28,
       "end": 37.5,
       "atStart": 0.05,
-      "atEnd": 0.04,
-      "drop": 0.010000000000000002
+      "atEnd": 0.045,
+      "drop": 0.0050000000000000044
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "product",
       "start": 37.5,
       "end": 39.98,
-      "atStart": 0.04,
+      "atStart": 0.045,
       "atEnd": 0.02020000000000003,
-      "drop": 0.01979999999999997
+      "drop": 0.024799999999999968
     },
     {
       "id": "s17",
@@ -291,8 +291,8 @@
       "start": 44.22,
       "end": 47.02,
       "atStart": 0.02,
-      "atEnd": 0.019999999999999997,
-      "drop": 3.469446951953614e-18
+      "atEnd": 0.01,
+      "drop": 0.01
     },
     {
       "id": "s20",
@@ -300,9 +300,9 @@
       "kind": "cta",
       "start": 47.02,
       "end": 49.58,
-      "atStart": 0.019999999999999997,
-      "atEnd": 0.01,
-      "drop": 0.009999999999999997
+      "atStart": 0.01,
+      "atEnd": 0.004200000000000017,
+      "drop": 0.005799999999999983
     },
     {
       "id": "s21",
@@ -310,9 +310,9 @@
       "kind": "cta",
       "start": 49.58,
       "end": 53.47,
-      "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0
+      "atStart": 0.004200000000000017,
+      "atEnd": 0.0,
+      "drop": 0.004200000000000017
     }
   ]
 }
