@@ -56,7 +56,7 @@ VISEMES: Dict[str, Tuple[float, float, float, float, float]] = {
     "BMP":  (0.000, -0.007,  0.007, -0.004,  0.000),  # M/B/P firm bilabial closure
     "FV":   (0.032,  0.004,  0.011,  0.004,  0.001),  # F/V clear lower-lip tuck
     "OU":   (0.110,  0.008, -0.006, -0.022, -0.003),  # O/U strong rounded pucker
-    "AA":   (0.175,  0.007, -0.009,  0.005, -0.002),  # A/Á/Ã clear open vowel (no extreme jaw drop)
+    "AA":   (0.215,  0.007, -0.009,  0.005, -0.002),  # A/Á/Ã clear open vowel (no extreme jaw drop)
     "EE":   (0.078,  0.004, -0.004,  0.020,  0.008),  # E/É/I clear wide spread
     "MID":  (0.062,  0.002, -0.003,  0.003,  0.000),  # L/T/D/N/R/S/Z/K/G neutral consonant
 }
@@ -349,7 +349,9 @@ def apply_phoneme_lipsync(
             v = "REST"
             gain = 0.0
         else:
-            gain = min(1.05, 0.48 + 0.57 * e)
+            # Stronger, readable articulation (proof-v3): higher floor so quiet
+            # syllables still move the mouth, capped to avoid extreme jaw drops.
+            gain = min(1.45, 0.80 + 0.65 * e)
             if v == "REST":
                 v = "MID"
         jaw_rx, lt_y, lb_y, cx, cy = VISEMES[v]
@@ -412,17 +414,22 @@ def apply_expression_and_blinks(
         _key_loc(arm, fb["lid_upper_r"], (0.0, lr, 0.0), f)
 
     # Crisp 5-frame natural blinks every ~2.8-3.6 seconds
-    seed = sum(ord(c) for c in char["name"]) % 25
-    f = f_start + 32 + seed
+    # Visible natural blinks (~7 frames) every ~2.2-3.0 s, closing fully so the blink
+    # reads even in medium shots.
+    lid_close = -0.027 if char["rig_key"] == "snow" else -0.034
+    seed = sum(ord(c) for c in char["name"]) % 17
+    f = f_start + 26 + seed
     while f < f_end - 8:
         _, _, ll, lr, _, _ = _expr_at(f)
         _key_loc(arm, fb["lid_upper_l"], (0.0, ll, 0.0), f - 2)
         _key_loc(arm, fb["lid_upper_r"], (0.0, lr, 0.0), f - 2)
-        _key_loc(arm, fb["lid_upper_l"], (0.0, -0.016, 0.0), f)
-        _key_loc(arm, fb["lid_upper_r"], (0.0, -0.016, 0.0), f)
-        _key_loc(arm, fb["lid_upper_l"], (0.0, ll, 0.0), f + 3)
-        _key_loc(arm, fb["lid_upper_r"], (0.0, lr, 0.0), f + 3)
-        f += 86 + (f % 23)
+        _key_loc(arm, fb["lid_upper_l"], (0.0, lid_close, 0.0), f)
+        _key_loc(arm, fb["lid_upper_r"], (0.0, lid_close, 0.0), f)
+        _key_loc(arm, fb["lid_upper_l"], (0.0, lid_close, 0.0), f + 1)
+        _key_loc(arm, fb["lid_upper_r"], (0.0, lid_close, 0.0), f + 1)
+        _key_loc(arm, fb["lid_upper_l"], (0.0, ll, 0.0), f + 4)
+        _key_loc(arm, fb["lid_upper_r"], (0.0, lr, 0.0), f + 4)
+        f += int(round(2.3 * fps)) + (f % max(1, int(round(0.7 * fps))))
 
 
 def apply_acting_map_face(
@@ -488,9 +495,35 @@ def apply_acting_map_face(
         lipsync_reports.append(rep)
 
     apply_expression_and_blinks(char, expr_kfs, f_start, f_end, fps=fps, speech_wavs=speech_wavs)
+    # Listener brow reaction: one visible brow change timed with the body reaction
+    # (~0.3 s after the other person starts talking), eased in, held, partially released.
+    arm = char["armature"]
+    fb = FACIAL_BONES[char["rig_key"]]
+    brow_reactions = 0
+    for b in beats:
+        entry = (b.get("acting") or {}).get(char_name)
+        if not entry or entry.get("role") != "listener":
+            continue
+        t0 = float(b["tStart"]); t1 = float(b["tEnd"])
+        emo = str((entry.get("face") or {}).get("expression") or "neutral")
+        inten = float((entry.get("face") or {}).get("intensity", 0.9))
+        base = EXPRESSION_PRESETS.get(emo, EXPRESSION_PRESETS["neutral"])
+        bl, br = base[0] * inten, base[1] * inten
+        sign = 1.0 if (bl + br) >= 0 else -1.0
+        rs = t0 + 0.30
+        ra = min(t1 - 0.5, rs + 0.7)
+        rr = min(t1, ra + 1.4)
+        if ra <= rs:
+            continue
+        for t, k in ((rs, 0.0), (ra, 1.0), (rr, 0.6)):
+            f = max(f_start, int(round(t * fps)) + 1)
+            _key_loc(arm, fb["brow_l"], (0.0, bl + sign * 0.007 * k + (0.003 * k if emo == "skeptical" else 0.0), 0.0), f)
+            _key_loc(arm, fb["brow_r"], (0.0, br + sign * 0.007 * k - (0.003 * k if emo == "skeptical" else 0.0), 0.0), f)
+        brow_reactions += 1
     return {
         "character": char_name,
         "gazeKeyframes": len(gaze_kfs),
         "expressionKeyframes": len(expr_kfs),
         "spokenSegments": len(lipsync_reports),
+        "listenerBrowReactions": brow_reactions,
     }

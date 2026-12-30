@@ -107,108 +107,112 @@ ACTING_POSE_PRESETS: Dict[str, Dict[str, Tuple[float, float, float]]] = {
     # T-pose: Left arm +X, Right arm -X, Character faces -Y, Up +Z.
     # +ry (L) / -ry (R) drops arm down toward -Z; -rx swings arm FORWARD toward -Y (lap/chest)!
     "rest_lap": {
-        "shoulder_l": ( 0.00,  0.08,  0.00),
-        "upperarm_l": (-0.34,  1.26, -0.32),
-        "forearm_l":  (-1.18,  0.58, -0.78),
-        "hand_l":     (-0.20,  0.12, -0.10),
-        "shoulder_r": ( 0.00, -0.08,  0.00),
-        "upperarm_r": (-0.34, -1.26,  0.32),
-        "forearm_r":  (-1.18, -0.58,  0.78),
-        "hand_r":     (-0.20, -0.12,  0.10),
+        # Relaxed seated rest: upper arms hang close to the torso, forearms come forward,
+        # hands rest loosely on/near the thighs (NOT splayed out to the sides).
+        "shoulder_l": ( 0.00,  0.04,  0.00),
+        "upperarm_l": (-0.50,  1.15, -0.90),
+        "forearm_l":  (-0.20,  0.50, -1.25),
+        "hand_l": ( 0.00,  0.00,  0.00),
+        "shoulder_r": ( 0.00, -0.04,  0.00),
+        "upperarm_r": (-0.50, -1.15,  0.90),
+        "forearm_r":  (-0.20, -0.50,  1.25),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "rest_relaxed": {
         "shoulder_l": ( 0.00,  0.10,  0.00),
         "upperarm_l": (-0.20,  1.34, -0.12),
         "forearm_l":  (-0.85,  0.88, -0.32),
-        "hand_l":     (-0.14,  0.08, -0.06),
+        "hand_l": ( 0.00,  0.00,  0.00),
         "shoulder_r": ( 0.00, -0.10,  0.00),
         "upperarm_r": (-0.20, -1.34,  0.12),
         "forearm_r":  (-0.85, -0.88,  0.32),
-        "hand_r":     (-0.14, -0.08,  0.06),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "rest_crossed": {
         "shoulder_l": ( 0.00,  0.06, -0.06),
         "upperarm_l": (-0.42,  1.15, -0.34),
         "forearm_l":  (-1.25,  0.42, -0.78),
-        "hand_l":     (-0.18,  0.06, -0.12),
+        "hand_l": ( 0.00,  0.00,  0.00),
         "shoulder_r": ( 0.00, -0.06,  0.06),
         "upperarm_r": (-0.42, -1.15,  0.34),
         "forearm_r":  (-1.25, -0.42,  0.78),
-        "hand_r":     (-0.18, -0.06,  0.12),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "rest_lean_back": {
         "shoulder_l": ( 0.00,  0.10,  0.02),
         "upperarm_l": (-0.18,  1.32, -0.10),
         "forearm_l":  (-0.78,  0.92, -0.28),
-        "hand_l":     (-0.12,  0.06, -0.05),
+        "hand_l": ( 0.00,  0.00,  0.00),
         "shoulder_r": ( 0.00, -0.10, -0.02),
         "upperarm_r": (-0.18, -1.32,  0.10),
         "forearm_r":  (-0.78, -0.92,  0.28),
-        "hand_r":     (-0.12, -0.06,  0.05),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
-    # --- PURPOSEFUL SPEAKER EMPHASIS GESTURES (clear forward gestures, eased in/out) ---
+    # --- PURPOSEFUL SPEAKER EMPHASIS GESTURES (start from rest_lap; elbow bent, hand rises
+    # forward in front of the torso, eased in/out, then back to rest) ---
     "gesture_calm_open": {
-        "shoulder_l": ( 0.00,  0.04, -0.06),
-        "upperarm_l": (-0.52,  1.06, -0.24),
-        "forearm_l":  (-1.35,  0.32, -0.28),
-        "hand_l":     (-0.28,  0.14, -0.10),
-        "shoulder_r": ( 0.00, -0.04,  0.06),
-        "upperarm_r": (-0.52, -1.06,  0.24),
-        "forearm_r":  (-1.35, -0.32,  0.28),
-        "hand_r":     (-0.28, -0.14,  0.10),
+        # Both hands lift moderately forward, palms opening ("calma, amor")
+        "shoulder_l": ( 0.00,  0.03, -0.02),
+        "upperarm_l": (-0.50,  1.15, -1.00),
+        "forearm_l":  (-0.20,  0.15, -1.05),
+        "hand_l": ( 0.00,  0.00,  0.00),
+        "shoulder_r": ( 0.00, -0.03,  0.02),
+        "upperarm_r": (-0.50, -1.15,  1.00),
+        "forearm_r":  (-0.20, -0.15,  1.05),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "gesture_point_down": {
-        # Right hand extends forward/down toward the bedsheet; left arm stays calm on lap
-        "shoulder_l": ( 0.00,  0.08,  0.00),
-        "upperarm_l": (-0.28,  1.28, -0.18),
-        "forearm_l":  (-1.05,  0.72, -0.45),
-        "hand_l":     (-0.18,  0.10, -0.08),
-        "shoulder_r": ( 0.00, -0.04,  0.08),
-        "upperarm_r": (-0.68, -0.98,  0.34),
-        "forearm_r":  (-1.10, -0.62,  0.38),
-        "hand_r":     (-0.25, -0.08,  0.08),
+        # Right hand lifts and turns toward the bedsheet; left arm stays at rest
+        "shoulder_l": ( 0.00,  0.04,  0.00),
+        "upperarm_l": (-0.50,  1.15, -0.90),
+        "forearm_l":  (-0.20,  0.50, -1.25),
+        "hand_l": ( 0.00,  0.00,  0.00),
+        "shoulder_r": ( 0.00, -0.02,  0.04),
+        "upperarm_r": (-0.65, -1.05,  1.00),
+        "forearm_r":  (-0.20,  0.05,  0.80),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "gesture_palm_up_shrug": {
-        "shoulder_l": ( 0.00, -0.06, -0.04),
-        "upperarm_l": (-0.48,  0.98, -0.18),
-        "forearm_l":  (-1.38,  0.26, -0.18),
-        "hand_l":     (-0.30,  0.16, -0.10),
-        "shoulder_r": ( 0.00,  0.06,  0.04),
-        "upperarm_r": (-0.48, -0.98,  0.18),
-        "forearm_r":  (-1.38, -0.26,  0.18),
-        "hand_r":     (-0.30, -0.16,  0.10),
+        "shoulder_l": ( 0.00,  0.02, -0.04),
+        "upperarm_l": (-0.50,  1.15, -1.10),
+        "forearm_l":  (-0.20, -0.20, -0.90),
+        "hand_l": ( 0.00,  0.00,  0.00),
+        "shoulder_r": ( 0.00, -0.02,  0.04),
+        "upperarm_r": (-0.50, -1.15,  1.10),
+        "forearm_r":  (-0.20,  0.20,  0.90),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "gesture_disbelief_one_hand": {
-        # Left hand lifts clearly forward palm-up in disbelief; right arm stays relaxed on lap
-        "shoulder_l": ( 0.00,  0.02, -0.06),
-        "upperarm_l": (-0.62,  0.94, -0.28),
-        "forearm_l":  (-1.45,  0.20, -0.24),
-        "hand_l":     (-0.28,  0.14, -0.08),
-        "shoulder_r": ( 0.00, -0.08,  0.00),
-        "upperarm_r": (-0.28, -1.28,  0.18),
-        "forearm_r":  (-1.05, -0.72,  0.45),
-        "hand_r":     (-0.18, -0.10,  0.08),
+        # Left hand lifts forward in disbelief ("Esquecer?!"); right arm stays at rest
+        "shoulder_l": ( 0.00,  0.02, -0.04),
+        "upperarm_l": (-0.50,  1.15, -1.10),
+        "forearm_l":  (-0.20, -0.20, -0.90),
+        "hand_l": ( 0.00,  0.00,  0.00),
+        "shoulder_r": ( 0.00, -0.04,  0.00),
+        "upperarm_r": (-0.50, -1.15,  0.90),
+        "forearm_r":  (-0.20, -0.50,  1.25),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "gesture_plead_both_hands": {
-        "shoulder_l": ( 0.00,  0.02, -0.06),
-        "upperarm_l": (-0.58,  1.00, -0.32),
-        "forearm_l":  (-1.42,  0.26, -0.42),
-        "hand_l":     (-0.26,  0.12, -0.10),
-        "shoulder_r": ( 0.00, -0.02,  0.06),
-        "upperarm_r": (-0.58, -1.00,  0.32),
-        "forearm_r":  (-1.42, -0.26,  0.42),
-        "hand_r":     (-0.26, -0.12,  0.10),
+        "shoulder_l": ( 0.00,  0.02, -0.04),
+        "upperarm_l": (-0.50,  1.15, -1.10),
+        "forearm_l":  (-0.20, -0.20, -0.90),
+        "hand_l": ( 0.00,  0.00,  0.00),
+        "shoulder_r": ( 0.00, -0.02,  0.04),
+        "upperarm_r": (-0.50, -1.15,  1.10),
+        "forearm_r":  (-0.20,  0.20,  0.90),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
     "gesture_dismiss_wave": {
-        # Gentle forward open-hand dismissive gesture on right arm; left arm stays on lap
-        "shoulder_l": ( 0.00,  0.08,  0.00),
-        "upperarm_l": (-0.28,  1.28, -0.18),
-        "forearm_l":  (-1.05,  0.72, -0.45),
-        "hand_l":     (-0.18,  0.10, -0.08),
-        "shoulder_r": ( 0.00, -0.04,  0.06),
-        "upperarm_r": (-0.60, -0.94,  0.24),
-        "forearm_r":  (-1.42, -0.22,  0.22),
-        "hand_r":     (-0.24, -0.14,  0.10),
+        # Right hand lifts forward in a light dismissive gesture; left arm stays at rest
+        "shoulder_l": ( 0.00,  0.04,  0.00),
+        "upperarm_l": (-0.50,  1.15, -0.90),
+        "forearm_l":  (-0.20,  0.50, -1.25),
+        "hand_l": ( 0.00,  0.00,  0.00),
+        "shoulder_r": ( 0.00, -0.02,  0.04),
+        "upperarm_r": (-0.50, -1.15,  1.10),
+        "forearm_r":  (-0.20,  0.20,  0.90),
+        "hand_r": ( 0.00,  0.00,  0.00),
     },
 }
 
@@ -546,8 +550,8 @@ def apply_acting_map_body(
     seated: bool = True,
     legs_extended: bool = False,
     floor_z: Optional[float] = None,
-    sample_step: int = 3,
-    breathing_amp: float = 0.012,
+    sample_step: int = 2,
+    breathing_amp: float = 0.030,
 ) -> Dict[str, Any]:
     """Execute contracts/acting-map.json directly with smooth eased studio poses and strict joint limits.
 
@@ -603,12 +607,30 @@ def apply_acting_map_body(
                 p = str(eb.get("preset") or rest_name)
                 if p in ACTING_POSE_PRESETS:
                     emph.append((float(eb["tStart"]), float(eb["tApex"]), float(eb["tEnd"]), p))
+        # Listener reactions: explicit "reactions" from the map, otherwise ONE motivated
+        # reaction derived from the mapped head/torso/face change of this beat.
+        reactions = []
+        if role == "listener":
+            explicit = entry.get("reactions") or (entry.get("head") or {}).get("reactions") or []
+            for rc in explicit:
+                try:
+                    reactions.append((float(rc["tStart"]), float(rc["tApex"]), float(rc["tEnd"]), str(rc.get("type") or "head")))
+                except Exception:
+                    pass
+            if not reactions:
+                bs0 = float(b["tStart"]); be0 = float(b["tEnd"])
+                rs = bs0 + 0.30
+                ra = min(be0 - 0.6, rs + 0.75)
+                re_ = min(be0 + 0.2, ra + 1.3)
+                if ra > rs and re_ > ra:
+                    reactions.append((rs, ra, re_, "mapped"))
         beat_specs.append({
             "t_start": float(b["tStart"]),
             "t_end": float(b["tEnd"]),
             "role": role,
             "rest_pose": rest_name,
             "emphasis": emph,
+            "reactions": reactions,
             "head_yaw": math.radians(float(head.get("yawDeg", 0.0))),
             "head_pitch": math.radians(float(head.get("pitchDeg", 0.0))),
             "head_roll": math.radians(float(head.get("rollDeg", 0.0))),
@@ -642,8 +664,51 @@ def apply_acting_map_body(
             prev_rest = ACTING_POSE_PRESETS[prev["rest_pose"]]
             rest_euler = {k: _lerp_tuple3(prev_rest[k], rest_euler[k], alpha) for k in rest_euler}
 
+        # Listener: arrive from the previous beat, then perform ONE visible reaction
+        # (toward the mapped head/torso attitude), hold briefly, and settle ~35% back.
+        if cur["role"] == "listener" and cur["reactions"]:
+            base_hy, base_hp, base_hr, base_ty, base_tl = 0.0, 0.0, 0.0, 0.0, 0.0
+            if idx > 0:
+                prev = beat_specs[idx - 1]
+                base_hy, base_hp, base_hr = prev["head_yaw"], prev["head_pitch"], prev["head_roll"]
+                base_ty, base_tl = prev["torso_yaw"], prev["torso_lean"]
+            # ensure the mapped reaction is big enough to read on screen (>= ~9 deg head)
+            tgt_hy, tgt_hp, tgt_hr = cur["head_yaw"], cur["head_pitch"], cur["head_roll"]
+            if abs(tgt_hy - base_hy) < math.radians(9.0) and abs(tgt_hr - base_hr) < math.radians(6.0):
+                tgt_hr = base_hr + math.radians(7.0) * (1.0 if tgt_hr >= base_hr else -1.0)
+                tgt_hp = base_hp + math.radians(-5.0)
+            tgt_tl = cur["torso_lean"]
+            if abs(tgt_tl - base_tl) < math.radians(3.0):
+                tgt_tl = base_tl + math.radians(-3.0)
+            rw = 0.0
+            for rs, ra, re_, _rtype in cur["reactions"]:
+                if t_sec < rs:
+                    continue
+                if t_sec <= ra:
+                    rw = max(rw, _smoothstep((t_sec - rs) / max(0.05, ra - rs)))
+                elif t_sec <= re_:
+                    rw = max(rw, 1.0 - 0.35 * _smoothstep((t_sec - ra) / max(0.05, re_ - ra)))
+                else:
+                    rw = max(rw, 0.65)
+            # before the reaction starts, keep the pose carried from the previous beat,
+            # blended over the beat transition
+            pre = 0.0
+            if idx > 0 and (t_sec - cur["t_start"]) < trans_sec:
+                pre = 1.0 - _smoothstep((t_sec - cur["t_start"]) / trans_sec)
+            w_react = max(rw, 0.0)
+            hy = base_hy + (tgt_hy - base_hy) * w_react
+            hp = base_hp + (tgt_hp - base_hp) * w_react
+            hr = base_hr + (tgt_hr - base_hr) * w_react
+            ty = base_ty + (cur["torso_yaw"] - base_ty) * w_react
+            tl = base_tl + (tgt_tl - base_tl) * w_react
+            if pre > 0.0 and idx > 0:
+                hy = hy + (prev["head_yaw"] - hy) * pre
+                hp = hp + (prev["head_pitch"] - hp) * pre
+                hr = hr + (prev["head_roll"] - hr) * pre
+
         # Apply speaker emphasis beat envelope if active (ease-in -> brief apex hold -> ease-out)
         arm_euler = dict(rest_euler)
+        gesture_w = 0.0
         for es, ea, ee, pname in cur["emphasis"]:
             if es <= t_sec <= ee:
                 target = ACTING_POSE_PRESETS[pname]
@@ -657,7 +722,14 @@ def apply_acting_map_body(
                     else:
                         w = 1.0 - _smoothstep((t_sec - hold_end) / max(0.08, ee - hold_end))
                 arm_euler = {k: _lerp_tuple3(arm_euler[k], target[k], w) for k in arm_euler}
+                gesture_w = max(gesture_w, w)
                 break
+
+        # Speaker: head and torso join the gesture (small nod + lean at the apex), then relax
+        if gesture_w > 0.0:
+            hp += math.radians(5.5) * gesture_w
+            tl += math.radians(3.0) * gesture_w
+            hr += math.radians(2.5) * gesture_w * (1.0 if hy >= 0 else -1.0)
 
         # Subtle slow physiological breathing (0.22 Hz, zero jitter, zero sway)
         breath = breathing_amp * math.sin(2.0 * math.pi * 0.22 * t_sec)

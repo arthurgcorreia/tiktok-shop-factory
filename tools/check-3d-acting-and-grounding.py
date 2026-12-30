@@ -406,6 +406,86 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
     }
 
 
+
+def _hand_bone(arm, side):
+    for n in (f"DEF-Hand.{side}", f"DEF-hand.{side}", f"DEF-Wrist.{side}", f"DEF-Wrist_{side}"):
+        if arm.pose.bones.get(n):
+            return n
+    return None
+
+
+def check_mapped_gestures(acting_map: dict, fps: float, min_disp: float = 0.06) -> list:
+    """Every mapped speaker emphasis gesture must produce measurable hand motion in its window,
+    and every listener beat must show a visible head reaction. Returns (errors, details)."""
+    import bpy
+    scene = bpy.context.scene
+    errors, details = [], []
+    arms = {}
+    for o in scene.objects:
+        if o.type != "ARMATURE":
+            continue
+        mc = _match_acting_map_char(o.name, acting_map)
+        if mc:
+            arms[mc] = o
+    def hand_pos(arm, f):
+        scene.frame_set(f)
+        dg = bpy.context.evaluated_depsgraph_get()
+        ev = arm.evaluated_get(dg)
+        out = []
+        for side in ("L", "R"):
+            n = _hand_bone(arm, side)
+            if n:
+                out.append((ev.matrix_world @ ev.pose.bones[n].head).copy())
+        return out
+    def head_rot(arm, f):
+        scene.frame_set(f)
+        dg = bpy.context.evaluated_depsgraph_get()
+        ev = arm.evaluated_get(dg)
+        pb = ev.pose.bones.get("DEF-Head") or ev.pose.bones.get("DEF-head")
+        if not pb:
+            return None
+        return (ev.matrix_world @ pb.matrix).to_quaternion()
+    for beat in acting_map.get("beats", []):
+        for cname, entry in (beat.get("acting") or {}).items():
+            arm = arms.get(cname)
+            if arm is None:
+                continue
+            role = entry.get("role")
+            if role == "speaker":
+                for i, eb in enumerate((entry.get("arms") or {}).get("emphasisBeats") or []):
+                    f0 = max(scene.frame_start, int(round(float(eb["tStart"]) * fps)) + 1)
+                    f1 = min(scene.frame_end, int(round(float(eb["tEnd"]) * fps)) + 1)
+                    base = hand_pos(arm, f0)
+                    best = 0.0
+                    for f in range(f0, f1 + 1, 2):
+                        cur = hand_pos(arm, f)
+                        for a_, b_ in zip(base, cur):
+                            best = max(best, (a_ - b_).length)
+                    end = hand_pos(arm, f1)
+                    back = max(((a_ - b_).length for a_, b_ in zip(base, end)), default=0.0)
+                    ok = best >= min_disp
+                    details.append({"character": cname, "beat": beat.get("id"), "gesture": i, "preset": eb.get("preset"),
+                                    "maxHandDispM": round(best, 3), "returnDistM": round(back, 3), "ok": ok})
+                    if not ok:
+                        errors.append(f"{cname}/{beat.get('id')}: gesto mapeado #{i} ({eb.get('preset')}) não foi executado/visível (deslocamento máx. da mão {best:.3f}m < {min_disp}m)")
+            elif role == "listener":
+                f0 = max(scene.frame_start, int(round(float(beat["tStart"]) * fps)) + 1)
+                f1 = min(scene.frame_end, int(round(float(beat["tEnd"]) * fps)) + 1)
+                q0 = head_rot(arm, f0)
+                best = 0.0
+                if q0 is not None:
+                    for f in range(f0, f1 + 1, 2):
+                        q = head_rot(arm, f)
+                        ang = q0.rotation_difference(q).angle
+                        import math as _m
+                        ang = min(ang, 2 * _m.pi - ang)
+                        best = max(best, _m.degrees(ang))
+                ok = best >= 5.0
+                details.append({"character": cname, "beat": beat.get("id"), "listenerHeadReactionDeg": round(best, 1), "ok": ok})
+                if not ok:
+                    errors.append(f"{cname}/{beat.get('id')}: ouvinte sem reação visível de cabeça ({best:.1f} deg < 5 deg)")
+    return errors, details
+
 def analyze_rendered_frames(renders_dir: str, fps: int = 30) -> dict:
     """Verifica movimento real diretamente nos frames PNG renderizados para pegar congelamentos pós-render."""
     import numpy as np
@@ -498,6 +578,16 @@ def main():
         res = analyze_blend(bp, step=args.step, acting_map=acting_map)
         report["shots"].append(res)
         report["errors"].extend(res["errors"])
+
+    if acting_map and blends:
+        import bpy
+        for bp in blends:
+            if os.path.basename(bp).startswith("s_cover"):
+                continue
+            bpy.ops.wm.open_mainfile(filepath=bp)
+            g_err, g_det = check_mapped_gestures(acting_map, float(bpy.context.scene.render.fps or args.fps))
+            report.setdefault("mappedGestures", {})[os.path.basename(bp)] = g_det
+            report["errors"].extend(g_err)
 
     if args.renders_dir:
         rrep = analyze_rendered_frames(args.renders_dir, fps=args.fps)
