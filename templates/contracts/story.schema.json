@@ -1,0 +1,430 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tiktok-shop-factory.local/schemas/story.schema.json",
+  "title": "Contrato de Planejamento de Historinha 3D Original (contracts/story.json)",
+  "type": "object",
+  "required": [
+    "version",
+    "slug",
+    "status",
+    "product",
+    "situation",
+    "characters",
+    "beats",
+    "memeEasterEggs",
+    "componentMap",
+    "texturesAndLighting"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "ready"
+      ]
+    },
+    "product": {
+      "type": "object",
+      "required": [
+        "name",
+        "referenceUrl",
+        "referenceViews",
+        "painPoint",
+        "solutionRole",
+        "realMediaSources"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "referenceUrl": {
+          "type": "string",
+          "pattern": "^https://(www\\.|vt\\.|vm\\.)?tiktok\\.com/"
+        },
+        "referenceViews": {
+          "type": "integer",
+          "minimum": 50000
+        },
+        "painPoint": {
+          "type": "string",
+          "minLength": 10
+        },
+        "solutionRole": {
+          "type": "string",
+          "minLength": 10
+        },
+        "realMediaSources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5
+          },
+          "minItems": 2,
+          "description": "Pelo menos 2 fontes/fotos/vídeos reais do produto exato (nunca modelar em 3D)"
+        },
+        "modeledIn3D": {
+          "type": "boolean",
+          "const": false
+        }
+      }
+    },
+    "situation": {
+      "type": "object",
+      "required": [
+        "premise",
+        "relatabilityHook",
+        "universalAudience",
+        "setting"
+      ],
+      "properties": {
+        "premise": {
+          "type": "string",
+          "minLength": 15
+        },
+        "relatabilityHook": {
+          "type": "string",
+          "minLength": 10
+        },
+        "universalAudience": {
+          "type": "string",
+          "minLength": 10
+        },
+        "setting": {
+          "type": "string",
+          "minLength": 5
+        },
+        "originalStory": {
+          "type": "boolean",
+          "const": true
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "personality",
+          "role",
+          "components",
+          "subComponents"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 2
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "personality": {
+            "type": "string",
+            "minLength": 10
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "protagonist",
+              "friend",
+              "partner",
+              "pet",
+              "narrator",
+              "antagonist",
+              "other"
+            ]
+          },
+          "voiceId": {
+            "type": "string"
+          },
+          "components": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "variant": {
+                  "type": "string"
+                },
+                "params": {
+                  "type": "object"
+                },
+                "isNew": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "subComponents": {
+            "type": "array",
+            "minItems": 3,
+            "description": "Todos os sub-componentes do personagem e como cada um é animado (olhos, boca, sobrancelhas, mãos, respiração, etc.)",
+            "items": {
+              "type": "object",
+              "required": [
+                "part",
+                "animation"
+              ],
+              "properties": {
+                "part": {
+                  "type": "string",
+                  "minLength": 2
+                },
+                "animation": {
+                  "type": "string",
+                  "minLength": 5
+                },
+                "sfx": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "phase",
+          "tStart",
+          "tEnd",
+          "shot",
+          "cameraMove",
+          "action",
+          "sfx",
+          "componentsUsed",
+          "animatedSubComponents"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "phase": {
+            "type": "string",
+            "enum": [
+              "hook",
+              "setup",
+              "escalation",
+              "turning_point",
+              "product_solution",
+              "payoff",
+              "cta"
+            ]
+          },
+          "tStart": {
+            "type": "number",
+            "minimum": 0
+          },
+          "tEnd": {
+            "type": "number",
+            "minimum": 0.5
+          },
+          "shot": {
+            "type": "string",
+            "minLength": 2
+          },
+          "cameraMove": {
+            "type": "string",
+            "minLength": 5
+          },
+          "action": {
+            "type": "string",
+            "minLength": 10
+          },
+          "productRealMedia": {
+            "type": "boolean"
+          },
+          "sfx": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 2
+            },
+            "minItems": 1
+          },
+          "componentsUsed": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "animatedSubComponents": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "memeEasterEggs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "meme",
+          "placement",
+          "shot",
+          "subtletyNote",
+          "noDoubleEntendre"
+        ],
+        "properties": {
+          "meme": {
+            "type": "string",
+            "minLength": 2
+          },
+          "placement": {
+            "type": "string",
+            "minLength": 5
+          },
+          "shot": {
+            "type": "string",
+            "minLength": 2
+          },
+          "subtletyNote": {
+            "type": "string",
+            "minLength": 5
+          },
+          "noDoubleEntendre": {
+            "type": "boolean",
+            "const": true
+          }
+        }
+      }
+    },
+    "componentMap": {
+      "type": "object",
+      "required": [
+        "reused",
+        "created"
+      ],
+      "properties": {
+        "reused": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "variant": {
+                "type": "string"
+              },
+              "params": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "created": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "category",
+              "variantsPlanned",
+              "description"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9_-]*$"
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "characters",
+                  "hair",
+                  "beards",
+                  "eyebrows",
+                  "clothes",
+                  "accessories",
+                  "props",
+                  "sets",
+                  "materials",
+                  "expressions",
+                  "animations"
+                ]
+              },
+              "variantsPlanned": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 2
+              },
+              "description": {
+                "type": "string",
+                "minLength": 5
+              }
+            }
+          }
+        }
+      }
+    },
+    "texturesAndLighting": {
+      "type": "object",
+      "required": [
+        "lightingMood",
+        "setTextures",
+        "characterTextures",
+        "noFlatPlastic"
+      ],
+      "properties": {
+        "lightingMood": {
+          "type": "string",
+          "minLength": 5
+        },
+        "setTextures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "characterTextures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "noFlatPlastic": {
+          "type": "boolean",
+          "const": true
+        }
+      }
+    }
+  }
+}

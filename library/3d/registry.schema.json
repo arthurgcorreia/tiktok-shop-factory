@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tiktok-shop-factory.local/schemas/library-3d-registry.schema.json",
+  "title": "Registro da Biblioteca de Componentes 3D (tiktok-shop-factory)",
+  "type": "object",
+  "required": [
+    "version",
+    "updatedAt",
+    "categories",
+    "components"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "updatedAt": {
+      "type": "string",
+      "minLength": 10
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "characters",
+          "hair",
+          "beards",
+          "eyebrows",
+          "clothes",
+          "accessories",
+          "props",
+          "sets",
+          "materials",
+          "expressions",
+          "animations"
+        ]
+      }
+    },
+    "bannedPatterns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "category",
+          "module",
+          "entrypoint",
+          "tags",
+          "params",
+          "variants",
+          "subComponents",
+          "previewThumbnail",
+          "usedInVideos",
+          "status"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "characters",
+              "hair",
+              "beards",
+              "eyebrows",
+              "clothes",
+              "accessories",
+              "props",
+              "sets",
+              "materials",
+              "expressions",
+              "animations"
+            ]
+          },
+          "module": {
+            "type": "string",
+            "minLength": 3
+          },
+          "entrypoint": {
+            "type": "string",
+            "pattern": "^[A-Za-z_][A-Za-z0-9_]*$"
+          },
+          "description": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "params": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "type",
+                "default"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "string",
+                    "number",
+                    "integer",
+                    "boolean",
+                    "color",
+                    "vec3",
+                    "object",
+                    "array",
+                    "path"
+                  ]
+                },
+                "default": {},
+                "enum": {
+                  "type": "array"
+                },
+                "min": {
+                  "type": "number"
+                },
+                "max": {
+                  "type": "number"
+                },
+                "description": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "variants": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "description": "Overrides de parâmetros nomeados para variações reutilizáveis"
+            }
+          },
+          "subComponents": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Sub-componentes animáveis (ex.: olhos, pálpebras, boca, sobrancelhas, orelhas, cauda, mãos, hélice)"
+          },
+          "previewThumbnail": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Caminho relativo em library/3d/previews/<id>.png (ou null enquanto pendente de render)"
+          },
+          "usedInVideos": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ready",
+              "planned",
+              "deprecated"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

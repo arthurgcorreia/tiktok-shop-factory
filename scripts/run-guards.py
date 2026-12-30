@@ -26,6 +26,7 @@ def main():
         [py, os.path.join("scripts", "sync_agent_docs.py"), "--check"],
         [py, os.path.join("tools", "check-instruction-parity.py")],
         [py, os.path.join("tools", "check-orchestrator.py")],
+        [py, os.path.join("tools", "validate-3d-library.py")],
         [py, os.path.join("tools", "validate-delivery.py")] + (["--changed"] if changed else []),
     ]
     failed = 0

@@ -81,15 +81,22 @@ def check(folder):
         return []
     if created and created < RULE_FROM:
         return []
+    story = (
+        _read_json(os.path.join(folder, "contracts", "story.json"))
+        or _read_json(os.path.join(folder, "story.json"))
+        or deliverable.get("story")
+    )
+    story_ready = isinstance(story, dict) and story.get("status") == "ready"
     blueprint = (
         _read_json(os.path.join(folder, "contracts", "reference-blueprint.json"))
         or _read_json(os.path.join(folder, "reference-blueprint.json"))
         or deliverable.get("referenceBlueprint")
     )
-    if not isinstance(blueprint, dict) or blueprint.get("status") != "ready":
-        errors.append("reference-blueprint.json pronto é obrigatório antes de entregar")
+    blueprint_ready = isinstance(blueprint, dict) and blueprint.get("status") == "ready"
+    if not story_ready and not blueprint_ready:
+        errors.append("contracts/story.json (3D padrão) ou reference-blueprint.json pronto é obrigatório antes de entregar")
     replication = deliverable.get("referenceReplication") or {}
-    if created >= RULE_FROM and not replication:
+    if created >= RULE_FROM and not story_ready and not replication:
         errors.append("deliverable.referenceReplication ausente")
     pieces = ((deliverable.get("render") or {}).get("pieces")) or []
     family = {

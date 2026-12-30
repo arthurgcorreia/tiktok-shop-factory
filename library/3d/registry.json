@@ -1,0 +1,1262 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "categories": [
+    "characters",
+    "hair",
+    "beards",
+    "eyebrows",
+    "clothes",
+    "accessories",
+    "props",
+    "sets",
+    "materials",
+    "expressions",
+    "animations"
+  ],
+  "components": [
+    {
+      "id": "char_quadruped_dog_v1",
+      "name": "Cachorro/Mascote Clay Quadrúpede v1",
+      "category": "characters",
+      "module": "lib/blender/clay_actor3d.py",
+      "entrypoint": "build_quadruped",
+      "description": "Quadrúpede estilizado de alta qualidade (origem: tapete-gelado-cachorro-3d-v1), com olhos catchlight, respiração, orelhas, língua e cauda animáveis.",
+      "tags": [
+        "personagem",
+        "cachorro",
+        "pet",
+        "mascote",
+        "estilizado",
+        "clay"
+      ],
+      "params": {
+        "pose": {
+          "type": "string",
+          "default": "sit",
+          "enum": [
+            "sit",
+            "lie_flat",
+            "stand",
+            "sleep",
+            "curious"
+          ],
+          "description": "Postura base com patas em z=0"
+        },
+        "mood": {
+          "type": "string",
+          "default": "studio",
+          "enum": [
+            "studio",
+            "hot",
+            "cool",
+            "happy"
+          ],
+          "description": "Humor visual e queda de orelha/olho"
+        },
+        "panting": {
+          "type": "boolean",
+          "default": false,
+          "description": "Ativa língua ofegante animada"
+        },
+        "wag": {
+          "type": "boolean",
+          "default": false,
+          "description": "Ativa abano de cauda"
+        },
+        "eyes_closed": {
+          "type": "boolean",
+          "default": false,
+          "description": "Fecha os olhos (ex.: dormindo/alívio)"
+        },
+        "frames": {
+          "type": "integer",
+          "default": 30,
+          "min": 1,
+          "max": 600
+        },
+        "colors": {
+          "type": "object",
+          "default": {
+            "fur": [
+              0.94,
+              0.4,
+              0.1
+            ],
+            "fur_dark": [
+              0.78,
+              0.28,
+              0.06
+            ],
+            "cream": [
+              0.98,
+              0.74,
+              0.44
+            ],
+            "collar": [
+              0.9,
+              0.14,
+              0.16
+            ]
+          }
+        }
+      },
+      "variants": {
+        "caramelo_calor": {
+          "pose": "lie_flat",
+          "mood": "hot",
+          "panting": true,
+          "wag": false
+        },
+        "caramelo_aliviado": {
+          "pose": "sit",
+          "mood": "cool",
+          "panting": false,
+          "wag": true
+        },
+        "golden_curioso": {
+          "pose": "curious",
+          "mood": "studio",
+          "wag": true,
+          "colors": {
+            "fur": [
+              0.92,
+              0.72,
+              0.36
+            ],
+            "fur_dark": [
+              0.76,
+              0.54,
+              0.22
+            ],
+            "cream": [
+              0.98,
+              0.88,
+              0.66
+            ],
+            "collar": [
+              0.16,
+              0.52,
+              0.88
+            ]
+          }
+        }
+      },
+      "subComponents": [
+        "torso_breathe",
+        "head_idle",
+        "eyes_catchlight",
+        "ears_floppy",
+        "tongue_pant",
+        "tail_wag"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready",
+      "notes": "Referência de qualidade técnica da biblioteca. Semeado de lib/blender/clay_actor3d.py."
+    },
+    {
+      "id": "set_living_room_diorama_v1",
+      "name": "Sala de Estar Diorama Mobiliada v1",
+      "category": "sets",
+      "module": "lib/blender/diorama3d.py",
+      "entrypoint": "build_furnished_diorama",
+      "description": "Ambiente interno de sala com janela, mancha de sol, tapete, poltrona, rack, planta, ventilador e termômetro.",
+      "tags": [
+        "cenario",
+        "sala",
+        "casa",
+        "interior",
+        "diorama"
+      ],
+      "params": {
+        "mood": {
+          "type": "string",
+          "default": "studio",
+          "enum": [
+            "studio",
+            "hot",
+            "cool",
+            "night"
+          ]
+        },
+        "frames": {
+          "type": "integer",
+          "default": 30,
+          "min": 1,
+          "max": 600
+        },
+        "fan_spin": {
+          "type": "boolean",
+          "default": true
+        },
+        "mercury_high": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "variants": {
+        "sala_calor": {
+          "mood": "hot",
+          "fan_spin": true,
+          "mercury_high": true
+        },
+        "sala_fresca": {
+          "mood": "cool",
+          "fan_spin": true,
+          "mercury_high": false
+        },
+        "sala_noite": {
+          "mood": "night",
+          "fan_spin": false,
+          "mercury_high": false
+        }
+      },
+      "subComponents": [
+        "standing_fan_blades",
+        "thermometer_mercury",
+        "window_sun_patch"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "set_bathroom_v1",
+      "name": "Banheiro Estilizado v1",
+      "category": "sets",
+      "module": "lib/blender/scene_kit3d.py",
+      "entrypoint": "env_bathroom",
+      "description": "Cenário de banheiro com azulejo texturizado, bancada, espelho e iluminação de rotina matinal/noturna.",
+      "tags": [
+        "cenario",
+        "banheiro",
+        "higiene",
+        "rotina",
+        "interior"
+      ],
+      "params": {
+        "accent": {
+          "type": "color",
+          "default": [
+            0.18,
+            0.72,
+            0.9
+          ]
+        },
+        "floor_z": {
+          "type": "number",
+          "default": 0
+        }
+      },
+      "variants": {
+        "banheiro_azul_fresco": {
+          "accent": [
+            0.18,
+            0.72,
+            0.9
+          ]
+        },
+        "banheiro_verde_spa": {
+          "accent": [
+            0.22,
+            0.68,
+            0.56
+          ]
+        },
+        "banheiro_terracota": {
+          "accent": [
+            0.82,
+            0.44,
+            0.3
+          ]
+        }
+      },
+      "subComponents": [
+        "mirror_led",
+        "tile_floor"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "set_cafe_date_v1",
+      "name": "Mesa de Café / Encontro v1",
+      "category": "sets",
+      "module": "lib/blender/scene_kit3d.py",
+      "entrypoint": "env_cafe_date",
+      "description": "Cenário social de cafeteria/encontro para situações cotidianas em público.",
+      "tags": [
+        "cenario",
+        "cafe",
+        "encontro",
+        "social",
+        "restaurante"
+      ],
+      "params": {
+        "floor_z": {
+          "type": "number",
+          "default": 0
+        }
+      },
+      "variants": {
+        "padrao": {
+          "floor_z": 0
+        }
+      },
+      "subComponents": [
+        "cafe_table",
+        "ambient_props"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "prop_armchair_v1",
+      "name": "Poltrona Estofada v1",
+      "category": "props",
+      "module": "lib/blender/diorama3d.py",
+      "entrypoint": "prop_armchair",
+      "description": "Poltrona de tecido configurável por cor e rotação.",
+      "tags": [
+        "prop",
+        "movel",
+        "sala",
+        "poltrona"
+      ],
+      "params": {
+        "rot_z": {
+          "type": "number",
+          "default": -22
+        },
+        "fabric": {
+          "type": "color",
+          "default": [
+            0.09,
+            0.25,
+            0.52
+          ]
+        }
+      },
+      "variants": {
+        "azul_marinho": {
+          "fabric": [
+            0.09,
+            0.25,
+            0.52
+          ]
+        },
+        "mostarda": {
+          "fabric": [
+            0.82,
+            0.58,
+            0.14
+          ]
+        },
+        "verde_musgo": {
+          "fabric": [
+            0.16,
+            0.38,
+            0.26
+          ]
+        }
+      },
+      "subComponents": [
+        "seat_cushion"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_standing_fan_v1",
+      "name": "Ventilador de Pé Animado v1",
+      "category": "props",
+      "module": "lib/blender/diorama3d.py",
+      "entrypoint": "prop_standing_fan",
+      "description": "Ventilador com hélices girando ao longo dos frames.",
+      "tags": [
+        "prop",
+        "calor",
+        "ventilador",
+        "animado"
+      ],
+      "params": {
+        "rot_z": {
+          "type": "number",
+          "default": -120
+        },
+        "spin": {
+          "type": "boolean",
+          "default": true
+        },
+        "frames": {
+          "type": "integer",
+          "default": 30,
+          "min": 1,
+          "max": 600
+        }
+      },
+      "variants": {
+        "ligado": {
+          "spin": true
+        },
+        "desligado": {
+          "spin": false
+        }
+      },
+      "subComponents": [
+        "fan_blades_spin"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_thermometer_v1",
+      "name": "Termômetro de Parede v1",
+      "category": "props",
+      "module": "lib/blender/diorama3d.py",
+      "entrypoint": "prop_thermometer",
+      "description": "Termômetro visual para cenas de calor ou conforto térmico.",
+      "tags": [
+        "prop",
+        "temperatura",
+        "calor",
+        "termometro"
+      ],
+      "params": {
+        "high": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "variants": {
+        "quente": {
+          "high": true
+        },
+        "fresco": {
+          "high": false
+        }
+      },
+      "subComponents": [
+        "mercury_column"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_mug_v1",
+      "name": "Caneca de Café/Chá v1",
+      "category": "props",
+      "module": "lib/blender/scene_kit3d.py",
+      "entrypoint": "prop_mug",
+      "description": "Caneca de mesa ideal para rotinas matinais e easter eggs sutis (ex.: adesivo/estampa 67 ou farmando aura).",
+      "tags": [
+        "prop",
+        "caneca",
+        "rotina",
+        "mesa",
+        "easter-egg-ready"
+      ],
+      "params": {
+        "color": {
+          "type": "color",
+          "default": [
+            0.96,
+            0.94,
+            0.9
+          ]
+        },
+        "liquid_color": {
+          "type": "color",
+          "default": [
+            0.3,
+            0.17,
+            0.1
+          ]
+        },
+        "s": {
+          "type": "number",
+          "default": 1,
+          "min": 0.2,
+          "max": 4
+        }
+      },
+      "variants": {
+        "cafe_creme": {
+          "color": [
+            0.96,
+            0.94,
+            0.9
+          ],
+          "liquid_color": [
+            0.3,
+            0.17,
+            0.1
+          ]
+        },
+        "preta_fosca": {
+          "color": [
+            0.12,
+            0.13,
+            0.15
+          ],
+          "liquid_color": [
+            0.24,
+            0.14,
+            0.08
+          ]
+        }
+      },
+      "subComponents": [
+        "mug_body",
+        "liquid_surface"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "prop_mirror_v1",
+      "name": "Espelho Redondo com LED v1",
+      "category": "props",
+      "module": "lib/blender/scene_kit3d.py",
+      "entrypoint": "prop_mirror",
+      "description": "Espelho de banheiro/quarto com anel LED configurável.",
+      "tags": [
+        "prop",
+        "espelho",
+        "banheiro",
+        "quarto",
+        "rotina"
+      ],
+      "params": {
+        "radius": {
+          "type": "number",
+          "default": 1.05,
+          "min": 0.3,
+          "max": 3
+        },
+        "frame_color": {
+          "type": "color",
+          "default": [
+            0.86,
+            0.89,
+            0.94
+          ]
+        },
+        "led_color": {
+          "type": "color",
+          "default": [
+            0.76,
+            0.94,
+            1
+          ]
+        }
+      },
+      "variants": {
+        "led_frio": {
+          "led_color": [
+            0.76,
+            0.94,
+            1
+          ]
+        },
+        "led_quente": {
+          "led_color": [
+            1,
+            0.88,
+            0.68
+          ]
+        }
+      },
+      "subComponents": [
+        "led_ring"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "prop_plant_v1",
+      "name": "Planta em Vaso Estilizada v1",
+      "category": "props",
+      "module": "lib/blender/scene_kit3d.py",
+      "entrypoint": "prop_plant",
+      "description": "Planta decorativa para dar vida e profundidade a salas, quartos e escritórios.",
+      "tags": [
+        "prop",
+        "planta",
+        "decoracao",
+        "casa"
+      ],
+      "params": {
+        "s": {
+          "type": "number",
+          "default": 1,
+          "min": 0.3,
+          "max": 3
+        },
+        "pot_color": {
+          "type": "color",
+          "default": [
+            0.84,
+            0.56,
+            0.4
+          ]
+        },
+        "leaf_color": {
+          "type": "color",
+          "default": [
+            0.24,
+            0.66,
+            0.34
+          ]
+        }
+      },
+      "variants": {
+        "terracota": {
+          "pot_color": [
+            0.84,
+            0.56,
+            0.4
+          ],
+          "leaf_color": [
+            0.24,
+            0.66,
+            0.34
+          ]
+        },
+        "ceramica_branca": {
+          "pot_color": [
+            0.94,
+            0.94,
+            0.92
+          ],
+          "leaf_color": [
+            0.18,
+            0.56,
+            0.28
+          ]
+        }
+      },
+      "subComponents": [
+        "leaves_sway"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "prop_stink_waves_v1",
+      "name": "Ondas de Odor/Calor Animadas v1",
+      "category": "props",
+      "module": "lib/blender/scene_kit3d.py",
+      "entrypoint": "prop_stink_waves",
+      "description": "Ondas orgânicas animadas para representar mau cheiro, bafo, suor ou calor.",
+      "tags": [
+        "prop",
+        "efeito",
+        "odor",
+        "calor",
+        "animado"
+      ],
+      "params": {
+        "f0": {
+          "type": "integer",
+          "default": 1
+        },
+        "f1": {
+          "type": "integer",
+          "default": 60
+        },
+        "color": {
+          "type": "color",
+          "default": [
+            0.56,
+            0.78,
+            0.24
+          ]
+        },
+        "count": {
+          "type": "integer",
+          "default": 3,
+          "min": 1,
+          "max": 8
+        }
+      },
+      "variants": {
+        "mau_cheiro": {
+          "color": [
+            0.56,
+            0.78,
+            0.24
+          ],
+          "count": 3
+        },
+        "calor_intenso": {
+          "color": [
+            0.98,
+            0.42,
+            0.16
+          ],
+          "count": 4
+        }
+      },
+      "subComponents": [
+        "wave_ribbons"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "prop_sparkles_v1",
+      "name": "Brilhos / Sparkles Animados v1",
+      "category": "props",
+      "module": "lib/blender/scene_kit3d.py",
+      "entrypoint": "prop_sparkles",
+      "description": "Partículas de brilho animadas para momentos de solução, limpeza ou 'aura'.",
+      "tags": [
+        "prop",
+        "efeito",
+        "brilho",
+        "solucao",
+        "aura",
+        "animado"
+      ],
+      "params": {
+        "count": {
+          "type": "integer",
+          "default": 5,
+          "min": 1,
+          "max": 20
+        },
+        "spread": {
+          "type": "number",
+          "default": 0.85
+        },
+        "color": {
+          "type": "color",
+          "default": [
+            1,
+            0.9,
+            0.3
+          ]
+        },
+        "f0": {
+          "type": "integer",
+          "default": 1
+        },
+        "f1": {
+          "type": "integer",
+          "default": 45
+        }
+      },
+      "variants": {
+        "dourado_aura": {
+          "color": [
+            1,
+            0.88,
+            0.28
+          ],
+          "count": 7
+        },
+        "limpeza_azul": {
+          "color": [
+            0.35,
+            0.9,
+            1
+          ],
+          "count": 6
+        }
+      },
+      "subComponents": [
+        "sparkle_stars"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "mat_pbr_textured_v1",
+      "name": "Material PBR com Subsurface e Coat v1",
+      "category": "materials",
+      "module": "lib/blender/clay_studio3d.py",
+      "entrypoint": "mat_pbr",
+      "description": "Material PBR configurável (roughness, metallic, coat, subsurface) para evitar aparência de plástico liso.",
+      "tags": [
+        "material",
+        "pbr",
+        "textura",
+        "pele",
+        "tecido"
+      ],
+      "params": {
+        "name": {
+          "type": "string",
+          "default": "MatPBR"
+        },
+        "color": {
+          "type": "color",
+          "default": [
+            0.8,
+            0.62,
+            0.5
+          ]
+        },
+        "rough": {
+          "type": "number",
+          "default": 0.45,
+          "min": 0,
+          "max": 1
+        },
+        "metal": {
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1
+        },
+        "coat": {
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1
+        },
+        "subsurf": {
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1
+        }
+      },
+      "variants": {
+        "pele_estilizada": {
+          "rough": 0.48,
+          "subsurf": 0.25,
+          "coat": 0.05
+        },
+        "tecido_fosco": {
+          "rough": 0.84,
+          "subsurf": 0.04,
+          "coat": 0
+        },
+        "ceramica_acetinada": {
+          "rough": 0.22,
+          "coat": 0.35
+        }
+      },
+      "subComponents": [],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "mat_tile_floor_v1",
+      "name": "Material Piso de Azulejo/Porcelanato v1",
+      "category": "materials",
+      "module": "lib/blender/clay_studio3d.py",
+      "entrypoint": "mat_tile_floor",
+      "description": "Shader procedural de piso com rejunte e variação sutil entre peças.",
+      "tags": [
+        "material",
+        "piso",
+        "azulejo",
+        "textura",
+        "cenario"
+      ],
+      "params": {
+        "name": {
+          "type": "string",
+          "default": "TileFloor"
+        },
+        "tile_col": {
+          "type": "color",
+          "default": [
+            0.86,
+            0.82,
+            0.76
+          ]
+        },
+        "grout_col": {
+          "type": "color",
+          "default": [
+            0.68,
+            0.64,
+            0.58
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "default": 2.2,
+          "min": 0.5,
+          "max": 12
+        }
+      },
+      "variants": {
+        "porcelanato_areia": {
+          "tile_col": [
+            0.86,
+            0.82,
+            0.76
+          ],
+          "grout_col": [
+            0.68,
+            0.64,
+            0.58
+          ],
+          "scale": 2.2
+        },
+        "banheiro_claro": {
+          "tile_col": [
+            0.9,
+            0.94,
+            0.96
+          ],
+          "grout_col": [
+            0.72,
+            0.78,
+            0.82
+          ],
+          "scale": 3.4
+        }
+      },
+      "subComponents": [],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "mat_knit_fabric_v1",
+      "name": "Material Malha / Tecido Texturizado v1",
+      "category": "materials",
+      "module": "lib/blender/clay3d.py",
+      "entrypoint": "knit_clay",
+      "description": "Shader procedural de tecido/malha com relevo para roupas, almofadas e tapetes.",
+      "tags": [
+        "material",
+        "tecido",
+        "malha",
+        "roupa",
+        "textura"
+      ],
+      "params": {
+        "name": {
+          "type": "string",
+          "default": "KnitFabric"
+        },
+        "color": {
+          "type": "color",
+          "default": [
+            0.18,
+            0.36,
+            0.62
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "default": 6,
+          "min": 1,
+          "max": 24
+        },
+        "strength": {
+          "type": "number",
+          "default": 0.5,
+          "min": 0,
+          "max": 2
+        },
+        "rough": {
+          "type": "number",
+          "default": 0.85,
+          "min": 0.2,
+          "max": 1
+        }
+      },
+      "variants": {
+        "moletom_azul": {
+          "color": [
+            0.18,
+            0.36,
+            0.62
+          ],
+          "scale": 8,
+          "rough": 0.88
+        },
+        "camiseta_preta": {
+          "color": [
+            0.1,
+            0.11,
+            0.13
+          ],
+          "scale": 12,
+          "rough": 0.85
+        }
+      },
+      "subComponents": [],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    },
+    {
+      "id": "mat_real_product_card_v1",
+      "name": "Material Foto Original Real do Produto v1",
+      "category": "materials",
+      "module": "lib/blender/clay_studio3d.py",
+      "entrypoint": "mat_image_card",
+      "description": "Material obrigatório para compor foto real recortada do produto na cena 3D (produto nunca é modelado).",
+      "tags": [
+        "material",
+        "produto-real",
+        "foto",
+        "obrigatorio"
+      ],
+      "params": {
+        "name": {
+          "type": "string",
+          "default": "RealProductCard"
+        },
+        "img_path": {
+          "type": "path",
+          "default": ""
+        },
+        "emit_strength": {
+          "type": "number",
+          "default": 0.35,
+          "min": 0,
+          "max": 1.5
+        },
+        "rough": {
+          "type": "number",
+          "default": 0.35,
+          "min": 0,
+          "max": 1
+        },
+        "alpha_blend": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "variants": {
+        "padrao": {
+          "emit_strength": 0.35,
+          "rough": 0.35,
+          "alpha_blend": true
+        }
+      },
+      "subComponents": [],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "expr_catchlight_eyes_v1",
+      "name": "Olhos Estilizados com Catchlight v1",
+      "category": "expressions",
+      "module": "lib/blender/clay_actor3d.py",
+      "entrypoint": "add_catchlight_eyes",
+      "description": "Olhos brilhantes com ponto de luz vivo e suporte a pálpebra fechada/humor.",
+      "tags": [
+        "expressao",
+        "olhos",
+        "catchlight",
+        "sub-componente"
+      ],
+      "params": {
+        "closed": {
+          "type": "boolean",
+          "default": false
+        },
+        "mood": {
+          "type": "string",
+          "default": "studio",
+          "enum": [
+            "studio",
+            "hot",
+            "cool",
+            "happy"
+          ]
+        }
+      },
+      "variants": {
+        "aberto_vivo": {
+          "closed": false,
+          "mood": "studio"
+        },
+        "fechado_alivio": {
+          "closed": true,
+          "mood": "cool"
+        }
+      },
+      "subComponents": [
+        "eyeballs",
+        "catchlights",
+        "eyelids"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "anim_breathe_v1",
+      "name": "Animação de Respiração Orgânica v1",
+      "category": "animations",
+      "module": "lib/blender/clay_actor3d.py",
+      "entrypoint": "animate_breathe",
+      "description": "Loop suave de respiração no torso (normal ou ofegante).",
+      "tags": [
+        "animacao",
+        "respiracao",
+        "idle",
+        "sub-componente"
+      ],
+      "params": {
+        "frames": {
+          "type": "integer",
+          "default": 30,
+          "min": 1,
+          "max": 600
+        },
+        "panting": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "variants": {
+        "calma": {
+          "panting": false
+        },
+        "ofegante": {
+          "panting": true
+        }
+      },
+      "subComponents": [
+        "torso"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "anim_idle_head_v1",
+      "name": "Animação de Cabeça Viva (Idle/Curioso) v1",
+      "category": "animations",
+      "module": "lib/blender/clay_actor3d.py",
+      "entrypoint": "animate_idle_head",
+      "description": "Micro-movimento orgânico de cabeça e inclinação curiosa para nunca ficar estático.",
+      "tags": [
+        "animacao",
+        "cabeca",
+        "idle",
+        "sub-componente"
+      ],
+      "params": {
+        "frames": {
+          "type": "integer",
+          "default": 30,
+          "min": 1,
+          "max": 600
+        },
+        "head_pitch": {
+          "type": "number",
+          "default": 0
+        },
+        "curious": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "variants": {
+        "idle_suave": {
+          "curious": false
+        },
+        "curioso": {
+          "curious": true
+        }
+      },
+      "subComponents": [
+        "head"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "tapete-gelado-cachorro-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "anim_camera_orbit_v1",
+      "name": "Movimento de Câmera em Órbita v1",
+      "category": "animations",
+      "module": "lib/blender/clay3d.py",
+      "entrypoint": "orbit",
+      "description": "Órbita fluida de câmera ao redor do herói/cena para dinamismo cinematográfico.",
+      "tags": [
+        "animacao",
+        "camera",
+        "orbita",
+        "movimento"
+      ],
+      "params": {
+        "radius": {
+          "type": "number",
+          "default": 3.5,
+          "min": 0.5,
+          "max": 20
+        },
+        "height": {
+          "type": "number",
+          "default": 1.6,
+          "min": 0.1,
+          "max": 10
+        },
+        "steps": {
+          "type": "integer",
+          "default": 12,
+          "min": 4,
+          "max": 60
+        }
+      },
+      "variants": {
+        "close_dramatico": {
+          "radius": 2.2,
+          "height": 1.4,
+          "steps": 16
+        },
+        "aberta_cenario": {
+          "radius": 4.2,
+          "height": 2,
+          "steps": 16
+        }
+      },
+      "subComponents": [
+        "camera"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready"
+    }
+  ]
+}

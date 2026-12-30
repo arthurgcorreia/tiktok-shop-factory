@@ -1,37 +1,46 @@
 ---
 name: blender-3d-director
 description: >-
-  Use this skill whenever designing, writing, reviewing, or upgrading Blender 3D explainer
-  scenes (tiktok-shop-factory, FORMATO_3D_PADRAO, scenes_template.py, blender/*_3d.py).
-  Enforces technical 3D quality and replication of the viral reference: lighting, depth,
-  living characters matching the reference, real product photos, and pre-render audits.
+  Dirige, escreve e revisa cenas 3D no Blender para historinhas originais do tiktok-shop-factory.
+  Garante reuso da biblioteca paramétrica library/3d/, texturas PBR reais (zero plástico liso),
+  todos os sub-componentes animados (olhos, boca, sobrancelhas, mãos, respiração), câmera viva,
+  easter eggs sutis de meme BR, produto apenas em fotos/vídeos reais e auditoria pré-render.
 ---
 
-> **Desde 28/12/2026:** o padrão de produção é o **3D**, replicando a referência (`AGENTS.md` › 2.0). `tapete-gelado-cachorro-3d-v1` é qualidade técnica, não molde visual. **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`), nada do boneco procedural Python antigo (`lib/blender/character3d.py`) e nada de humano de blocos (`AGENTS.md` › 2.2). Referências: garimpo `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20 --prefer-format 3d`.
+> **Desde 29/12/2026 (22:46 BRT):** toda produção padrão é **100% 3D** contando **historinhas originais** (`contracts/story.json`) montadas com `library/3d/` (`tsf/library3d.py`). `tapete-gelado-cachorro-3d-v1` é a régua mínima de qualidade técnica.
+> **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (`man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D), nada do boneco procedural antigo (`lib/blender/character3d.py`) e nada de humano de blocos (`AGENTS.md` › 2.2).
 
-# Diretor de Cenas 3D
+# Diretor de Cenas 3D — Historinhas + Biblioteca
 
-Esta skill garante qualidade técnica de estúdio e fidelidade à referência: leia `contracts/reference-blueprint.json` antes de modelar. Personagem, cenário, paleta e câmera seguem o original. Foto original do produto, câmera viva e capa dedicada.
+Antes de escrever qualquer cena no Blender, leia `work/<slug>/contracts/story.json` e consulte `library/3d/registry.json` via `tsf/library3d.py`.
 
-Leia os detalhes sob demanda:
-- Catálogo: [component_catalog.md](./references/component_catalog.md)
-- Rubrica: [shot_craft_rubric.md](./references/shot_craft_rubric.md)
+Leia sob demanda:
+- Catálogo e API: [component_catalog.md](./references/component_catalog.md)
+- Rubrica de acabamento: [shot_craft_rubric.md](./references/shot_craft_rubric.md)
 
-## Regra das 3 Camadas (quando a referência pedir profundidade / diorama)
+## 1. Montagem pela Biblioteca (`library/3d/`)
+- Use `compose_spec` e `build_in_blender` de `tsf/library3d.py` para carregar cenários, props, materiais, personagens e animações já existentes.
+- Varie combinações de cabelo, barba, sobrancelhas, roupas, acessórios, cores e iluminação para cada personagem ter **identidade própria** e nunca parecer clone do vídeo anterior.
+- Se uma peça não existe, crie-a de forma modular e parametrizada na categoria certa de `library/3d/` (use a skill `blender-component-library`).
 
-1. **Camada 1 — Herói / Ação:** personagem clay (`clay_actor3d`) atuando, corte da anatomia/efeito/fenômeno, ou foto original real do produto.
-2. **Camada 2 — Diorama em profundidade:** `diorama3d` ou ambiente rico com ≥ 4–6 elementos. Paleta e props variam por vídeo.
-3. **Camada 3 — Efeito vivo:** ondas, brilhos, setas, ventilador, termômetro ou infográfico `scene_kit3d`.
+## 2. Sub-componentes 100% animados (zero elementos estáticos)
+- Todo personagem em cena é uma **união de sub-componentes animáveis**: olhos com catchlight + piscada a cada 2,5–4 s, pálpebras, sobrancelhas reagindo às falas, boca/visemas sincronizados com o áudio, cabeça com micro-movimento (`idle`), respiração no torso e gestos de mãos/braços.
+- Props de cena também precisam ter vida quando relevantes (ventilador girando, vapor/ondas subindo, brilho pulsando, reflexo de luz).
+- Todo movimento relevante emite marcação `EV`/`EVF` para sincronizar o SFX.
 
-## Produto real: PROIBIDO recriar ou modelar o produto em código (desde 24/12/2026, 08:42 BRT)
-- Nunca modele o produto no Blender e nunca mostre peças internas inexistentes.
-- Sempre que o produto aparecer (vídeo, cena 3D ou `s_cover`), use só a foto ou o vídeo original real.
-- Edição de alto nível (`AGENTS.md` › 2.4): tipografia cinética, grade CC, float, speed ramp, flash e tremor no ritmo da música, adaptados a cada vídeo. Nunca crave clipe ou template fixo.
-- Ver `AGENTS.md` › 2.1.
+## 3. Texturas PBR em tudo (proibido plástico liso)
+- Aplique materiais texturizados de `library/3d/materials/` (`mat_pbr` com `subsurface` na pele, `knit_clay` em roupas/estofados, `mat_tile_floor` em pisos, madeira/metal com variação de `roughness` e bump).
+- Iluminação de estúdio em 3 pontos com `AgX Punchy`, profundidade de campo sutil e cenário preenchido (zero céu/fundo morto).
 
-## Ofício técnico
-- `studio_shot` / `clay_studio3d`: AgX Punchy, PBR com subsurface, câmera TRACK_TO, luz de 3 pontos.
-- Personagem aterrado em z=0, olhos com catchlight, respiração e idle. Sem humano de blocos.
-- Câmera sempre em movimento a 30 fps. Todo evento com `EV`/`EVF`.
-- Reveal: `hero_photo` / `real_product` + diorama preenchido, sem céu morto.
-- Capa: `s_cover()` própria, título fora do rosto.
+## 4. Easter eggs sutis de meme BR
+- Integre o(s) detalhe(s) planejado(s) em `story.json > memeEasterEggs` de forma orgânica na cena (ex.: estampa discreta `67` na camiseta, adesivo `farmando aura` na caneca ou pôster ao fundo).
+- O detalhe nunca rouba o foco do produto nem da narração e **nunca** usa duplo sentido ou insinuação sexual.
+
+## 5. Produto real: PROIBIDO recriar ou modelar em código (AGENTS.md › 2.1)
+- Nunca modele o produto no Blender e nunca invente peças internas dele.
+- Em toda cena 3D e na capa `s_cover()`, o produto entra exclusivamente via foto/vídeo original real (`mat_real_product_card_v1` / `assets/cutout/` de múltiplas fontes reais).
+
+## 6. Câmera, ritmo e pré-render
+- Câmera sempre em movimento suave ou dinâmico a 30 fps (TRACK_TO, órbita, push-in, whip-pan rítmico nos cortes a cada 2–3 s).
+- Capa dedicada em `s_cover()`: título fora do rosto, foto real do produto em destaque.
+- Rode `python3 tools/audit-3d-scene.py` e inspecione frames `--test` antes do render no RunPod.

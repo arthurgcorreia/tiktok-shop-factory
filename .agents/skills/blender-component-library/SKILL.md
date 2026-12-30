@@ -1,0 +1,39 @@
+---
+name: blender-component-library
+description: >-
+  Gerencia, reutiliza e expande a biblioteca paramétrica de componentes 3D (library/3d/) do
+  tiktok-shop-factory. Garante mapeamento completo antes da modelagem, reuso inteligente com
+  variações, criação de peças novas parametrizadas com múltiplas variantes, registro em
+  library/3d/registry.json, miniaturas em library/3d/previews/ e bloqueio de assets banidos.
+---
+
+# Curador da Biblioteca de Componentes 3D (`blender-component-library`)
+
+Use esta skill em **todo vídeo 3D** logo após aprovar `contracts/story.json`, para que nossa produção fique cada vez mais rápida, barata e consistente sem nunca repetir a mesma cara de vídeo.
+
+## 1. Sempre consultar antes de modelar
+Use a API `tsf/library3d.py`:
+```python
+from tsf.library3d import list_components, resolve_params, compose_spec
+```
+- Verifique o que já existe em `library/3d/registry.json` nas 11 categorias: `characters`, `hair`, `beards`, `eyebrows`, `clothes`, `accessories`, `props`, `sets`, `materials`, `expressions`, `animations`.
+- Reutilize componentes existentes trocando `variant` e `params` (cores, proporções, roupa, cabelo, barba, iluminação) para compor personagens e ambientes únicos.
+
+## 2. Como criar um componente novo (quando faltar na biblioteca)
+Quando `story.json > componentMap.created` pedir uma peça nova:
+1. Crie um arquivo Python limpo e autossuficiente em `library/3d/<categoria>/<nome_v1>.py`.
+2. Exponha uma função entrypoint clara com **parâmetros editáveis** (cor, escala, estilo, frames, mood, texto de estampa quando aplicável).
+3. Separe **sub-componentes animáveis** com pivots próprios (ex.: olhos, pálpebras, sobrancelhas, boca/visemas, mãos, peças móveis de props) e aterre personagens em `z=0`.
+4. Aplique **materiais PBR texturizados** (`library/3d/materials/`) — proibido plástico liso.
+5. Registre o componente em `library/3d/registry.json` com:
+   - `id` único (`<cat>_<nome>_v1`), `category`, `module`, `entrypoint`, `tags`
+   - `params` com tipos, defaults e enums/limites
+   - **mínimo 2 `variants` nomeadas** para reuso imediato em vídeos futuros
+   - `subComponents` listando cada parte animável
+   - `previewThumbnail`: renderize um frame quadrado/limpo em `library/3d/previews/<id>.png`
+   - `usedInVideos`: adicione o slug do vídeo atual (ou use `register_usage(id, slug, save=True)`).
+
+## 3. Regras invioláveis
+- **Banimentos permanentes (`AGENTS.md` › 2.2):** nunca importe nem registre `character3d.py`, `character_v2`, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D ou humano de blocos.
+- **Produto real (`AGENTS.md` › 2.1):** nunca crie um componente 3D que modele o produto anunciado. O produto entra só por foto/vídeo real (`mat_real_product_card_v1`).
+- **Validação obrigatória:** rode `python3 tools/validate-3d-library.py` antes de commitar qualquer mudança na biblioteca.

@@ -1,6 +1,6 @@
 ---
 name: 3d
-description: Produz vídeo 3D TikTok Shop (Blender + RunPod) a partir de um link do TikTok replicando a referência, com produto só em foto original real, roteiro multi-voz eleven_v4, capa dedicada e QA completo.
+description: Produz vídeo 3D TikTok Shop (Blender + RunPod) no padrão único 100% 3D (5 vídeos/dia): historinha original identificável com personagens com personalidade (contracts/story.json), reuso e evolução da biblioteca paramétrica library/3d/, sub-componentes 100% animados, texturas PBR, easter eggs sutis de meme BR, SFX em todo movimento, produto só em foto/vídeo original real e QA completo.
 argument-hint: <link-do-tiktok>
 ---
 

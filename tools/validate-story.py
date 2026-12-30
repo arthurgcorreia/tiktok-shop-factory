@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""Valida o contrato de historinha 3D original (contracts/story.json).
+
+Uso:
+  python3 tools/validate-story.py work/<slug>/contracts/story.json
+"""
+import json
+import os
+import re
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REG_PATH = os.path.join(REPO, "library", "3d", "registry.json")
+
+VALID_CATEGORIES = {
+    "characters", "hair", "beards", "eyebrows", "clothes",
+    "accessories", "props", "sets", "materials", "expressions", "animations",
+}
+REQUIRED_PHASES = {"hook", "product_solution", "cta"}
+BANNED_RE = re.compile(
+    r"character3d|character_v2\b|man-rigged|human-muscles-rigged|grab3d|"
+    r"add_stylized_diorama_human|DioramaHuman",
+    re.IGNORECASE,
+)
+DOUBLE_ENTENDRE_RE = re.compile(
+    r"\b(safadeza|duplo sentido|insinua[cç][aã]o sexual|putaria|sexy)\b",
+    re.IGNORECASE,
+)
+FIXED_OPENING_RE = re.compile(r"eu sei que voc[eê]", re.IGNORECASE)
+
+
+def _load_registry_ids():
+    if not os.path.isfile(REG_PATH):
+        return set()
+    with open(REG_PATH, encoding="utf-8") as fh:
+        data = json.load(fh)
+    return {c.get("id") for c in (data.get("components") or []) if c.get("id")}
+
+
+def validate_story_data(data, registry_ids=None):
+    errors = []
+    if registry_ids is None:
+        registry_ids = _load_registry_ids()
+
+    if not isinstance(data, dict):
+        return ["story.json precisa ser um objeto JSON"]
+
+    if data.get("version") != 1:
+        errors.append(f"version precisa ser 1 (recebido: {data.get('version')!r})")
+    if not str(data.get("slug") or "").strip():
+        errors.append("slug ausente")
+    if data.get("status") != "ready":
+        errors.append(f"status precisa ser 'ready' antes de produzir (atual: {data.get('status')!r})")
+
+    # 1. Produto e referência viral >= 50k
+    prod = data.get("product") or {}
+    ref_url = str(prod.get("referenceUrl") or "")
+    if not re.match(r"^https://(www\.|vt\.|vm\.)?tiktok\.com/", ref_url):
+        errors.append("product.referenceUrl precisa ser link válido do TikTok")
+    views = prod.get("referenceViews")
+    if not isinstance(views, int) or views < 50000:
+        errors.append(f"product.referenceViews precisa ser >= 50000 (atual: {views!r})")
+    if prod.get("modeledIn3D") is True:
+        errors.append("PROIBIDO modelar o produto em 3D (product.modeledIn3D deve ser false)")
+    sources = prod.get("realMediaSources") or []
+    if not isinstance(sources, list) or len(sources) < 2:
+        errors.append("product.realMediaSources precisa ter pelo menos 2 fontes reais do produto exato")
+    if len(str(prod.get("painPoint") or "").strip()) < 10:
+        errors.append("product.painPoint muito curto ou ausente")
+    if len(str(prod.get("solutionRole") or "").strip()) < 10:
+        errors.append("product.solutionRole muito curto ou ausente")
+
+    # 2. Situação original identificável
+    sit = data.get("situation") or {}
+    if sit.get("originalStory") is False:
+        errors.append("situation.originalStory não pode ser false no padrão de historinha original")
+    for k in ("premise", "relatabilityHook", "universalAudience", "setting"):
+        if len(str(sit.get(k) or "").strip()) < 5:
+            errors.append(f"situation.{k} ausente ou muito curto")
+    if FIXED_OPENING_RE.search(str(sit.get("relatabilityHook") or "")):
+        errors.append("situation.relatabilityHook usa abertura fixa proibida ('Eu sei que você...')")
+
+    # 3. Personagens com personalidade e sub-componentes animados
+    chars = data.get("characters") or []
+    if not isinstance(chars, list) or not chars:
+        errors.append("characters precisa ter ao menos 1 personagem")
+    for idx, ch in enumerate(chars):
+        cname = ch.get("name") or f"characters[{idx}]"
+        if len(str(ch.get("personality") or "").strip()) < 10:
+            errors.append(f"personagem '{cname}': personality precisa descrever personalidade real (>= 10 chars)")
+        comps = ch.get("components") or []
+        if not comps:
+            errors.append(f"personagem '{cname}': precisa mapear ao menos 1 componente em 'components'")
+        for c in comps:
+            cid = str(c.get("id") or "")
+            if BANNED_RE.search(cid):
+                errors.append(f"personagem '{cname}': componente banido ({cid})")
+        subs = ch.get("subComponents") or []
+        if len(subs) < 3:
+            errors.append(
+                f"personagem '{cname}': subComponents precisa mapear e animar ao menos 3 partes "
+                "(ex.: olhos, boca, mãos/corpo)"
+            )
+        for sub in subs:
+            if not str(sub.get("part") or "").strip() or len(str(sub.get("animation") or "").strip()) < 5:
+                errors.append(f"personagem '{cname}': subComponent com 'part' ou 'animation' vazio/estático")
+
+    # 4. Beats da história
+    beats = data.get("beats") or []
+    if not isinstance(beats, list) or len(beats) < 5:
+        errors.append("beats precisa ter ao menos 5 beats de história")
+    phases_seen = set()
+    product_beat_ok = False
+    for idx, b in enumerate(beats):
+        bid = b.get("id") or f"beats[{idx}]"
+        phase = b.get("phase")
+        phases_seen.add(phase)
+        if phase == "product_solution" and b.get("productRealMedia") is True:
+            product_beat_ok = True
+        if len(str(b.get("cameraMove") or "").strip()) < 5:
+            errors.append(f"beat '{bid}': cameraMove ausente (câmera sempre viva)")
+        if not (b.get("sfx") or []):
+            errors.append(f"beat '{bid}': sfx vazio (toda animação/movimento precisa de efeito sonoro)")
+        if not (b.get("animatedSubComponents") or []):
+            errors.append(f"beat '{bid}': animatedSubComponents vazio (zero elementos estáticos)")
+    missing_phases = REQUIRED_PHASES - phases_seen
+    if missing_phases:
+        errors.append(f"beats sem fase(s) obrigatória(s): {', '.join(sorted(missing_phases))}")
+    if "product_solution" in phases_seen and not product_beat_ok:
+        errors.append("beat de 'product_solution' precisa declarar productRealMedia: true")
+
+    # 5. Meme easter eggs (pequenos, criativos, zero duplo sentido)
+    eggs = data.get("memeEasterEggs") or []
+    if not isinstance(eggs, list) or not eggs:
+        errors.append("memeEasterEggs precisa ter ao menos 1 detalhe/easter egg sutil (ex.: 67, farmando aura)")
+    for idx, egg in enumerate(eggs):
+        if egg.get("noDoubleEntendre") is not True:
+            errors.append(f"memeEasterEggs[{idx}]: noDoubleEntendre precisa ser true")
+        joined = " ".join(str(egg.get(k) or "") for k in ("meme", "placement", "subtletyNote"))
+        if DOUBLE_ENTENDRE_RE.search(joined):
+            errors.append(f"memeEasterEggs[{idx}]: texto sugere duplo sentido/insinuação (proibido)")
+
+    # 6. Mapa de componentes (reuso + criação parametrizada)
+    cmap = data.get("componentMap") or {}
+    reused = cmap.get("reused")
+    created = cmap.get("created")
+    if not isinstance(reused, list) or not isinstance(created, list):
+        errors.append("componentMap precisa ter listas 'reused' e 'created'")
+    else:
+        if not reused and not created:
+            errors.append("componentMap não pode ter 'reused' e 'created' ambos vazios")
+        for item in reused:
+            cid = str(item.get("id") or "")
+            if BANNED_RE.search(cid):
+                errors.append(f"componentMap.reused usa item banido: {cid}")
+            elif registry_ids and cid not in registry_ids:
+                errors.append(f"componentMap.reused referencia id inexistente em library/3d/registry.json: {cid}")
+        for item in created:
+            cid = str(item.get("id") or "")
+            if BANNED_RE.search(cid):
+                errors.append(f"componentMap.created usa nome banido: {cid}")
+            if item.get("category") not in VALID_CATEGORIES:
+                errors.append(f"componentMap.created '{cid}': categoria inválida ({item.get('category')!r})")
+            vp = item.get("variantsPlanned") or []
+            if not isinstance(vp, list) or len(vp) < 2:
+                errors.append(f"componentMap.created '{cid}': precisa planejar >= 2 variantes reutilizáveis")
+
+    # 7. Texturas e iluminação (sem plástico liso)
+    tl = data.get("texturesAndLighting") or {}
+    if tl.get("noFlatPlastic") is not True:
+        errors.append("texturesAndLighting.noFlatPlastic precisa ser true")
+    if not (tl.get("setTextures") or []) or not (tl.get("characterTextures") or []):
+        errors.append("texturesAndLighting precisa listar setTextures e characterTextures")
+
+    return errors
+
+
+def check_file(path):
+    if not os.path.isfile(path):
+        return [f"arquivo story.json não encontrado: {path}"]
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except ValueError as exc:
+        return [f"story.json inválido: {exc}"]
+    return validate_story_data(data)
+
+
+def main(argv=None):
+    argv = argv if argv is not None else sys.argv[1:]
+    if not argv:
+        print("uso: python3 tools/validate-story.py <caminho/para/story.json>", file=sys.stderr)
+        return 2
+    errors = check_file(argv[0])
+    for err in errors:
+        print("FALHA " + err)
+    if errors:
+        print(f"{len(errors)} falha(s) no contrato story.json")
+        return 1
+    print(f"ok: {argv[0]} válido")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

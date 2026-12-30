@@ -22,6 +22,16 @@ REQUIRED_FILES = [
     os.path.join(".githooks", "pre-push"),
     os.path.join("scripts", "install-hooks.sh"),
     os.path.join(".github", "workflows", "factory-guards.yml"),
+    os.path.join("library", "3d", "registry.json"),
+    os.path.join("library", "3d", "registry.schema.json"),
+    os.path.join("library", "3d", "api.py"),
+    os.path.join("tsf", "library3d.py"),
+    os.path.join("templates", "contracts", "story.schema.json"),
+    os.path.join("templates", "contracts", "BRIEF_story.md"),
+    os.path.join("tools", "validate-3d-library.py"),
+    os.path.join("tools", "validate-story.py"),
+    os.path.join(".agents", "skills", "tiktok-3d-storyteller", "SKILL.md"),
+    os.path.join(".agents", "skills", "blender-component-library", "SKILL.md"),
 ]
 
 INSTRUCTION_GLOBS_ROOTS = [
@@ -235,7 +245,13 @@ def check():
         if needle not in agents:
             errors.append("AGENTS.md sem trecho obrigatório: %s" % needle)
     for needle in (
-        "replica a construção da referência viral",
+        "historinha original",
+        "contracts/story.json",
+        "library/3d/registry.json",
+        "5 vídeos por dia",
+        "farmando aura",
+        "validate-3d-library.py",
+        "validate-story.py",
         "factory blueprint",
         "narrationPlan",
         "--prefer-format 3d",
