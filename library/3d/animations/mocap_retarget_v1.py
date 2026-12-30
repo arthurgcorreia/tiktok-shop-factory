@@ -103,113 +103,114 @@ TARGET_BONE_MAP = {
 # For Left arm: +ry drops arm down toward -Z; -rz brings arm forward toward -Y.
 # For Right arm (mirrored across YZ): -ry drops arm down toward -Z; +rz brings arm forward toward -Y.
 ACTING_POSE_PRESETS: Dict[str, Dict[str, Tuple[float, float, float]]] = {
-    # --- CALM REST POSES (listeners and speakers between emphasis beats) ---
+    # --- CALM REST POSES (arms forward over lap, NEVER backward into bed/chair) ---
+    # T-pose: Left arm +X, Right arm -X, Character faces -Y, Up +Z.
+    # +ry (L) / -ry (R) drops arm down toward -Z; -rx swings arm FORWARD toward -Y (lap/chest)!
     "rest_lap": {
-        "shoulder_l": (0.00,  0.08,  0.00),
-        "upperarm_l": (0.08,  1.22, -0.22),
-        "forearm_l":  (0.32,  0.70, -0.82),
-        "hand_l":     (0.10,  0.08, -0.10),
-        "shoulder_r": (0.00, -0.08,  0.00),
-        "upperarm_r": (0.08, -1.22,  0.22),
-        "forearm_r":  (0.32, -0.70,  0.82),
-        "hand_r":     (0.10, -0.08,  0.10),
+        "shoulder_l": ( 0.00,  0.08,  0.00),
+        "upperarm_l": (-0.34,  1.26, -0.32),
+        "forearm_l":  (-1.18,  0.58, -0.78),
+        "hand_l":     (-0.20,  0.12, -0.10),
+        "shoulder_r": ( 0.00, -0.08,  0.00),
+        "upperarm_r": (-0.34, -1.26,  0.32),
+        "forearm_r":  (-1.18, -0.58,  0.78),
+        "hand_r":     (-0.20, -0.12,  0.10),
     },
     "rest_relaxed": {
-        "shoulder_l": (0.00,  0.10,  0.00),
-        "upperarm_l": (0.05,  1.30, -0.12),
-        "forearm_l":  (0.18,  0.95, -0.55),
-        "hand_l":     (0.05,  0.05, -0.06),
-        "shoulder_r": (0.00, -0.10,  0.00),
-        "upperarm_r": (0.05, -1.30,  0.12),
-        "forearm_r":  (0.18, -0.95,  0.55),
-        "hand_r":     (0.05, -0.05,  0.06),
+        "shoulder_l": ( 0.00,  0.10,  0.00),
+        "upperarm_l": (-0.20,  1.34, -0.12),
+        "forearm_l":  (-0.85,  0.88, -0.32),
+        "hand_l":     (-0.14,  0.08, -0.06),
+        "shoulder_r": ( 0.00, -0.10,  0.00),
+        "upperarm_r": (-0.20, -1.34,  0.12),
+        "forearm_r":  (-0.85, -0.88,  0.32),
+        "hand_r":     (-0.14, -0.08,  0.06),
     },
     "rest_crossed": {
-        "shoulder_l": (0.00,  0.06, -0.05),
-        "upperarm_l": (0.12,  1.10, -0.38),
-        "forearm_l":  (0.45,  0.42, -1.05),
-        "hand_l":     (0.08,  0.04, -0.12),
-        "shoulder_r": (0.00, -0.06,  0.05),
-        "upperarm_r": (0.12, -1.10,  0.38),
-        "forearm_r":  (0.45, -0.42,  1.05),
-        "hand_r":     (0.08, -0.04,  0.12),
+        "shoulder_l": ( 0.00,  0.06, -0.06),
+        "upperarm_l": (-0.42,  1.15, -0.34),
+        "forearm_l":  (-1.25,  0.42, -0.78),
+        "hand_l":     (-0.18,  0.06, -0.12),
+        "shoulder_r": ( 0.00, -0.06,  0.06),
+        "upperarm_r": (-0.42, -1.15,  0.34),
+        "forearm_r":  (-1.25, -0.42,  0.78),
+        "hand_r":     (-0.18, -0.06,  0.12),
     },
     "rest_lean_back": {
-        "shoulder_l": (0.00,  0.12,  0.04),
-        "upperarm_l": (0.04,  1.32, -0.08),
-        "forearm_l":  (0.15,  1.02, -0.42),
-        "hand_l":     (0.06,  0.04, -0.05),
-        "shoulder_r": (0.00, -0.12, -0.04),
-        "upperarm_r": (0.04, -1.32,  0.08),
-        "forearm_r":  (0.15, -1.02,  0.42),
-        "hand_r":     (0.06, -0.04,  0.05),
+        "shoulder_l": ( 0.00,  0.10,  0.02),
+        "upperarm_l": (-0.18,  1.32, -0.10),
+        "forearm_l":  (-0.78,  0.92, -0.28),
+        "hand_l":     (-0.12,  0.06, -0.05),
+        "shoulder_r": ( 0.00, -0.10, -0.02),
+        "upperarm_r": (-0.18, -1.32,  0.10),
+        "forearm_r":  (-0.78, -0.92,  0.28),
+        "hand_r":     (-0.12, -0.06,  0.05),
     },
-    # --- PURPOSEFUL SPEAKER EMPHASIS GESTURES (eased in, held briefly, eased back to rest) ---
+    # --- PURPOSEFUL SPEAKER EMPHASIS GESTURES (clear forward gestures, eased in/out) ---
     "gesture_calm_open": {
-        "shoulder_l": (0.00,  0.05, -0.04),
-        "upperarm_l": (0.10,  1.02, -0.34),
-        "forearm_l":  (0.24,  0.38, -0.78),
-        "hand_l":     (0.18,  0.06, -0.12),
-        "shoulder_r": (0.00, -0.05,  0.04),
-        "upperarm_r": (0.10, -1.02,  0.34),
-        "forearm_r":  (0.24, -0.38,  0.78),
-        "hand_r":     (0.18, -0.06,  0.12),
+        "shoulder_l": ( 0.00,  0.04, -0.06),
+        "upperarm_l": (-0.52,  1.06, -0.24),
+        "forearm_l":  (-1.35,  0.32, -0.28),
+        "hand_l":     (-0.28,  0.14, -0.10),
+        "shoulder_r": ( 0.00, -0.04,  0.06),
+        "upperarm_r": (-0.52, -1.06,  0.24),
+        "forearm_r":  (-1.35, -0.32,  0.28),
+        "hand_r":     (-0.28, -0.14,  0.10),
     },
     "gesture_point_down": {
-        # Right hand gestures down toward bedsheet; left arm stays calm on lap
-        "shoulder_l": (0.00,  0.08,  0.00),
-        "upperarm_l": (0.08,  1.22, -0.22),
-        "forearm_l":  (0.32,  0.70, -0.82),
-        "hand_l":     (0.10,  0.06, -0.08),
-        "shoulder_r": (0.00, -0.04,  0.06),
-        "upperarm_r": (0.14, -0.92,  0.45),
-        "forearm_r":  (0.20, -0.58,  0.65),
-        "hand_r":     (-0.18, -0.06, 0.08),
+        # Right hand extends forward/down toward the bedsheet; left arm stays calm on lap
+        "shoulder_l": ( 0.00,  0.08,  0.00),
+        "upperarm_l": (-0.28,  1.28, -0.18),
+        "forearm_l":  (-1.05,  0.72, -0.45),
+        "hand_l":     (-0.18,  0.10, -0.08),
+        "shoulder_r": ( 0.00, -0.04,  0.08),
+        "upperarm_r": (-0.68, -0.98,  0.34),
+        "forearm_r":  (-1.10, -0.62,  0.38),
+        "hand_r":     (-0.25, -0.08,  0.08),
     },
     "gesture_palm_up_shrug": {
-        "shoulder_l": (0.00, -0.06, -0.04),
-        "upperarm_l": (0.08,  0.96, -0.22),
-        "forearm_l":  (0.28,  0.34, -0.64),
-        "hand_l":     (0.22,  0.10, -0.14),
-        "shoulder_r": (0.00,  0.06,  0.04),
-        "upperarm_r": (0.08, -0.96,  0.22),
-        "forearm_r":  (0.28, -0.34,  0.64),
-        "hand_r":     (0.22, -0.10,  0.14),
+        "shoulder_l": ( 0.00, -0.06, -0.04),
+        "upperarm_l": (-0.48,  0.98, -0.18),
+        "forearm_l":  (-1.38,  0.26, -0.18),
+        "hand_l":     (-0.30,  0.16, -0.10),
+        "shoulder_r": ( 0.00,  0.06,  0.04),
+        "upperarm_r": (-0.48, -0.98,  0.18),
+        "forearm_r":  (-1.38, -0.26,  0.18),
+        "hand_r":     (-0.30, -0.16,  0.10),
     },
     "gesture_disbelief_one_hand": {
-        # Left hand lifts gently palm-up in disbelief; right arm stays relaxed
-        "shoulder_l": (0.00,  0.02, -0.06),
-        "upperarm_l": (0.12,  0.88, -0.38),
-        "forearm_l":  (0.32,  0.24, -0.82),
-        "hand_l":     (0.20,  0.08, -0.10),
-        "shoulder_r": (0.00, -0.08,  0.00),
-        "upperarm_r": (0.08, -1.22,  0.22),
-        "forearm_r":  (0.32, -0.70,  0.82),
-        "hand_r":     (0.10, -0.06,  0.08),
+        # Left hand lifts clearly forward palm-up in disbelief; right arm stays relaxed on lap
+        "shoulder_l": ( 0.00,  0.02, -0.06),
+        "upperarm_l": (-0.62,  0.94, -0.28),
+        "forearm_l":  (-1.45,  0.20, -0.24),
+        "hand_l":     (-0.28,  0.14, -0.08),
+        "shoulder_r": ( 0.00, -0.08,  0.00),
+        "upperarm_r": (-0.28, -1.28,  0.18),
+        "forearm_r":  (-1.05, -0.72,  0.45),
+        "hand_r":     (-0.18, -0.10,  0.08),
     },
     "gesture_plead_both_hands": {
-        "shoulder_l": (0.00,  0.02, -0.05),
-        "upperarm_l": (0.12,  0.98, -0.38),
-        "forearm_l":  (0.34,  0.32, -0.92),
-        "hand_l":     (0.16,  0.08, -0.10),
-        "shoulder_r": (0.00, -0.02,  0.05),
-        "upperarm_r": (0.12, -0.98,  0.38),
-        "forearm_r":  (0.34, -0.32,  0.92),
-        "hand_r":     (0.16, -0.08,  0.10),
+        "shoulder_l": ( 0.00,  0.02, -0.06),
+        "upperarm_l": (-0.58,  1.00, -0.32),
+        "forearm_l":  (-1.42,  0.26, -0.42),
+        "hand_l":     (-0.26,  0.12, -0.10),
+        "shoulder_r": ( 0.00, -0.02,  0.06),
+        "upperarm_r": (-0.58, -1.00,  0.32),
+        "forearm_r":  (-1.42, -0.26,  0.42),
+        "hand_r":     (-0.26, -0.12,  0.10),
     },
     "gesture_dismiss_wave": {
-        # Gentle dismissive open-hand tilt on right arm, left arm stays at rest
-        "shoulder_l": (0.00,  0.08,  0.00),
-        "upperarm_l": (0.08,  1.22, -0.22),
-        "forearm_l":  (0.32,  0.70, -0.82),
-        "hand_l":     (0.08,  0.05, -0.08),
-        "shoulder_r": (0.00, -0.04,  0.05),
-        "upperarm_r": (0.10, -0.90,  0.36),
-        "forearm_r":  (0.26, -0.26,  0.74),
-        "hand_r":     (0.16, -0.10,  0.12),
+        # Gentle forward open-hand dismissive gesture on right arm; left arm stays on lap
+        "shoulder_l": ( 0.00,  0.08,  0.00),
+        "upperarm_l": (-0.28,  1.28, -0.18),
+        "forearm_l":  (-1.05,  0.72, -0.45),
+        "hand_l":     (-0.18,  0.10, -0.08),
+        "shoulder_r": ( 0.00, -0.04,  0.06),
+        "upperarm_r": (-0.60, -0.94,  0.24),
+        "forearm_r":  (-1.42, -0.22,  0.22),
+        "hand_r":     (-0.24, -0.14,  0.10),
     },
 }
-
 
 def _clamp_delta_quat(role: str, q_delta):
     """Enforce strict anatomical joint limits on armature-space delta quaternion."""
@@ -435,7 +436,10 @@ def _apply_armature_deltas_exact(arm, rig_key: str, deltas: Dict[str, Any], fram
         R_des = (q_scaled.to_matrix() @ B0).normalized()
         R_basis = (parent_carry.inverted() @ R_des).normalized()
         pb.rotation_mode = "QUATERNION"
-        pb.rotation_quaternion = R_basis.to_quaternion().normalized()
+        q_new = R_basis.to_quaternion().normalized()
+        if pb.rotation_quaternion.dot(q_new) < 0.0:
+            q_new = -q_new
+        pb.rotation_quaternion = q_new
         pb.keyframe_insert(data_path="rotation_quaternion", frame=frame)
         arm_rots[bname] = R_des
 

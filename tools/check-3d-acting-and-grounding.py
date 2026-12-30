@@ -32,11 +32,11 @@ import sys
 MIN_NON_MOUTH_MOTION = 0.04          # energia mínima total de ossos DEF-* (não-boca) no plano
 
 # Upper limits (prevent seizure/convulsion, hyperactive listener, broken wrists, rolled eyes)
-MAX_NON_MOUTH_ENERGY_PER_SEC = 0.80  # teto de energia média/s de corpo inteiro
-MAX_ARM_ENERGY_PER_SEC = 0.85        # teto de energia média/s de braços (speaker)
-MAX_LISTENER_ARM_ENERGY_PER_SEC = 0.22  # teto rígido de braços quando personagem está OUVINDO
-MAX_ARM_JITTER = 0.040               # teto de aceleração/tremor médio (|delta[t] - delta[t-1]|) nos braços
-MAX_EYE_ENERGY_PER_SEC = 0.45        # teto de energia média/s nos olhos (evita tremor ocular)
+MAX_NON_MOUTH_ENERGY_PER_SEC = 0.25  # teto de energia média/s de corpo inteiro
+MAX_ARM_ENERGY_PER_SEC = 0.25        # teto de energia média/s de braços (speaker)
+MAX_LISTENER_ARM_ENERGY_PER_SEC = 0.06  # teto rígido de braços quando personagem está OUVINDO
+MAX_ARM_JITTER = 0.020               # teto de aceleração/tremor médio (|delta[t] - delta[t-1]|) nos braços
+MAX_EYE_ENERGY_PER_SEC = 0.15        # teto de energia média/s nos olhos (evita tremor ocular)
 MAX_WRIST_ANGLE_DEG = 65.0           # ângulo máximo local mão vs antebraço (evita pulso torcido/dobrado para trás)
 MAX_EYE_ANGLE_DEG = 32.0             # ângulo máximo local olho vs cabeça (evita olho virado mostrando só o branco)
 
@@ -224,8 +224,8 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
                         continue
                     wmat = eval_r.matrix_world @ pb.matrix
                     loc = wmat.translation
-                    rot = wmat.to_euler()
-                    val = (loc.x, loc.y, loc.z, rot.x, rot.y, rot.z)
+                    q = wmat.to_quaternion().normalized()
+                    val = (loc.x, loc.y, loc.z, q.w, q.x, q.y, q.z)
                     cur_poses[pb.name] = val
                     if _is_arm_deform_bone(pb.name):
                         cur_arm[pb.name] = val
@@ -237,8 +237,8 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
                         continue
                     ev = ch.evaluated_get(depsgraph)
                     loc = ev.matrix_world.translation
-                    rot = ev.matrix_world.to_euler()
-                    cur_poses[f"obj:{ch.name}"] = (loc.x, loc.y, loc.z, rot.x, rot.y, rot.z)
+                    q = ev.matrix_world.to_quaternion().normalized()
+                    cur_poses[f"obj:{ch.name}"] = (loc.x, loc.y, loc.z, q.w, q.x, q.y, q.z)
 
             def _delta(cur_d, prev_d):
                 if prev_d is None or not cur_d:
@@ -250,7 +250,8 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
                     if pv is None:
                         continue
                     d_pos = math.sqrt((v[0]-pv[0])**2 + (v[1]-pv[1])**2 + (v[2]-pv[2])**2)
-                    d_rot = math.sqrt((v[3]-pv[3])**2 + (v[4]-pv[4])**2 + (v[5]-pv[5])**2)
+                    dot = max(-1.0, min(1.0, abs(v[3]*pv[3] + v[4]*pv[4] + v[5]*pv[5] + v[6]*pv[6])))
+                    d_rot = 2.0 * math.acos(dot)
                     tot += d_pos + 0.25 * d_rot
                     cnt += 1
                 return tot / max(1, cnt) if cnt else 0.0
