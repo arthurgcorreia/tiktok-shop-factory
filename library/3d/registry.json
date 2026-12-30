@@ -1261,8 +1261,8 @@
     {
       "id": "char_stylized_human_v1",
       "category": "characters",
-      "status": "ready",
-      "description": "Personagem humano adulto estilizado Pixar/clay paramétrico com cabeça suave, olhos com catchlight e piscada, sobrancelhas expressivas, boca com lip-sync, torso com respiração e braços/mãos articulados.",
+      "status": "deprecated",
+      "description": "[RETIRADO em 30/12/2026 para humanos protagonistas — use char_studio_human_v1 (rigs de estúdio Blender Studio Snow/Rain)] Personagem humano adulto estilizado Pixar/clay paramétrico com cabeça suave, olhos com catchlight e piscada, sobrancelhas expressivas, boca com lip-sync, torso com respiração e braços/mãos articulados.",
       "module": "library/3d/characters/stylized_human.py",
       "entrypoint": "build_stylized_human",
       "variants": {
@@ -1501,8 +1501,8 @@
       "category": "characters",
       "module": "library/3d/characters/stylized_human_v2.py",
       "entrypoint": "build_stylized_human_v2",
-      "status": "ready",
-      "description": "Personagem humano adulto estilizado com Armature completa (espinha, pescoço, cabeça, clavículas, braços, mãos, pernas), rosto esculpido com subsurface skin, olhos expressivos, silhuetas distintas e trava de grounding anti-flutuação.",
+      "status": "deprecated",
+      "description": "[RETIRADO em 30/12/2026 para humanos protagonistas — use char_studio_human_v1 (rigs de estúdio Blender Studio Snow/Rain)] Personagem humano adulto estilizado com Armature completa (espinha, pescoço, cabeça, clavículas, braços, mãos, pernas), rosto esculpido com subsurface skin, olhos expressivos, silhuetas distintas e trava de grounding anti-flutuação.",
       "tags": [
         "humano",
         "personagem",
@@ -1620,6 +1620,84 @@
           "part": "atmospheric_bokeh_motes",
           "animated": true,
           "description": "Micro-partículas de poeira/luz sutis em flutuação contínua"
+        }
+      ],
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v2"
+      ]
+    },
+    {
+      "id": "char_studio_human_v1",
+      "name": "Personagem Humano de Estúdio Rigado (Blender Studio Snow v4 & Rain v3 — CC-BY 4.0)",
+      "category": "characters",
+      "module": "library/3d/characters/studio_human_rig_v1.py",
+      "entrypoint": "load_studio_character",
+      "status": "ready",
+      "description": "Rigs humanos profissionais de estúdio (Blender Studio Snow v4 masculino e Rain v3 feminino, licença CC-BY 4.0 com atribuição em STUDIO_RIGS_ATTRIBUTION.md), baixados sob demanda via fetch_studio_rigs.py (sem binários no git), customizáveis por código em roupa/cabelo/pele e com helpers de pose, expressões faciais e lip-sync.",
+      "tags": [
+        "humano",
+        "studio-rig",
+        "blender-studio",
+        "snow",
+        "rain",
+        "cc-by-4.0",
+        "facial-rig"
+      ],
+      "params": {
+        "rig_key": {
+          "type": "string",
+          "default": "snow",
+          "enum": [
+            "snow",
+            "rain"
+          ]
+        },
+        "loc": {
+          "type": "array",
+          "default": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rot_deg": {
+          "type": "array",
+          "default": [
+            0,
+            0,
+            0
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "default": 1
+        }
+      },
+      "variants": {
+        "snow_v4_male": {
+          "rig_key": "snow",
+          "label": "Snow v4 masculino (Blender Studio, CC-BY 4.0)"
+        },
+        "rain_v3_female": {
+          "rig_key": "rain",
+          "label": "Rain v3 feminino (Blender Studio, CC-BY 4.0)"
+        }
+      },
+      "subComponents": [
+        {
+          "part": "body_armature_fk_ik",
+          "animated": true,
+          "description": "Pose corporal completa (tronco, cabeça, ombros, braços, mãos, pernas) com grounding"
+        },
+        {
+          "part": "facial_rig_expressions",
+          "animated": true,
+          "description": "Sobrancelhas, pálpebras/piscadas, olhar direcional e sorriso/choque"
+        },
+        {
+          "part": "jaw_lipsync",
+          "animated": true,
+          "description": "Lip-sync na mandíbula e boca sincronizado com áudio ElevenLabs"
         }
       ],
       "usedInVideos": [

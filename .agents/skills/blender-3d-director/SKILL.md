@@ -52,3 +52,6 @@ Leia sob demanda:
 ## Benchmark de Craft Visual (`DhahZh3h7YT`)
 - Sempre aplique `mat_cinematic_craft_v1` (micro-bump + AO + variação de roughness + AgX + Fog Glow + micro-partículas sutis + DOF f/2.0-2.8).
 - Enquadramento limpo sem cortar personagens nas bordas, cabelo fora do rosto, anatomia coesa e zero retângulos de produto colados sobre corpos.
+
+## Humanos de estúdio (`char_studio_human_v1`)
+- Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.

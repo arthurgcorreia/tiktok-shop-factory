@@ -1,7 +1,7 @@
 # FORMATO 3D PADRÃO — Historinhas Originais + Biblioteca de Componentes (desde 29/12/2026)
 
 > **Desde 29/12/2026 (22:46 BRT, decisão do Arthur):** toda produção padrão é **100% 3D no Blender**, na cadência de **5 vídeos por dia** no app. Paramos de copiar a referência viral cena a cena: cada vídeo conta uma **historinha original** com personagens com personalidade vivendo uma situação cotidiana que todo mundo reconhece, montada sobre a biblioteca paramétrica `library/3d/`.
-> **Banimento permanente (25/12/2026):** proibido usar bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`), proibido o boneco procedural Python antigo (`lib/blender/character3d.py`, `person`/`character_v2`) e proibido humano de blocos. Ver `AGENTS.md` › 2.2.
+> **Banimento permanente (25/12/2026):** rigs humanos profissionais de estúdio com expressões faciais (Blender Studio Snow/Rain CC-BY 4.0 via `char_studio_human_v1`) são autorizados e preferidos; continuam banidos apenas os ativos rejeitados (`man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, `character3d.py`, `character_v2.py`), proibido o boneco procedural Python antigo (`lib/blender/character3d.py`, `person`/`character_v2`) e proibido humano de blocos. Ver `AGENTS.md` › 2.2.
 > **Produto real (24/12/2026):** PROIBIDO recriar ou modelar o produto em código (Blender) e PROIBIDO inventar peças internas do produto. Sempre que o produto aparecer (cena 3D ou capa), use APENAS imagens oficiais originais do produto exato (PROIBIDO vídeo de terceiro/vendedor no 3D) dele (de múltiplas fontes). Ver `AGENTS.md` › 2.1.
 
 ## 1. Papel da referência viral (≥ 50.000 views reais)

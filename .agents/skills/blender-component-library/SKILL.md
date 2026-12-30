@@ -37,3 +37,6 @@ Quando `story.json > componentMap.created` pedir uma peça nova:
 - **Banimentos permanentes (`AGENTS.md` › 2.2):** nunca importe nem registre `character3d.py`, `character_v2`, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D ou humano de blocos.
 - **Produto real (`AGENTS.md` › 2.1):** nunca crie um componente 3D que modele o produto anunciado. O produto entra só por foto/vídeo real (`mat_real_product_card_v1`).
 - **Validação obrigatória:** rode `python3 tools/validate-3d-library.py` antes de commitar qualquer mudança na biblioteca.
+
+## Humanos de estúdio (`char_studio_human_v1`)
+- Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.

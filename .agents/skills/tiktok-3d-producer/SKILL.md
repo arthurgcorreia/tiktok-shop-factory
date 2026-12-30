@@ -68,3 +68,6 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 
 ## Portão final obrigatório: `/watch`
 - Rode `python3 skills/watch/scripts/watch_local.py work/<slug>/app/video-web.mp4 --out-dir work/<slug>/qa/watch --fps 0.6 --lang pt`, assista todos os frames + transcrição e grave `deliveries/<slug>/qa/watch-review.md` com `VEREDITO: APROVADO`.
+
+## Humanos de estúdio (`char_studio_human_v1`)
+- Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.
