@@ -42,7 +42,10 @@ class TestMocapAudioAndLipsync(unittest.TestCase):
         src = open(os.path.join(REPO, "tools", "check-3d-acting-and-grounding.py"), encoding="utf-8").read()
         self.assertIn("def-", src)
         self.assertIn("armDeformMotionEnergy", src)
-        self.assertIn("maxStaticArmWindowSec", src)
+        self.assertIn("MAX_ARM_ENERGY_PER_SEC", src)
+        self.assertIn("MAX_LISTENER_ARM_ENERGY_PER_SEC", src)
+        self.assertIn("MAX_WRIST_ANGLE_DEG", src)
+        self.assertIn("MAX_EYE_ANGLE_DEG", src)
         self.assertIn("--renders-dir", src)
 
 if __name__ == "__main__":

@@ -72,9 +72,9 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 ## Humanos de estúdio (`char_studio_human_v1`)
 - Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.
 
-## Padrão de Animação Mocap, Lip-Sync por Fonemas e Áudio Limpo (30/12/2026)
-- **Corpo/braços:** use `library/3d/animations/mocap_retarget_v1.py` (Quaternius UAL CC0-1.0 + CMU Mocap conversacional; zero clipes de combate para diálogo, zero A-pose ou braços congelados >= 2s).
-- **Rosto/boca/olhar:** use `library/3d/animations/facial_acting_v1.py` (visemas pt-BR guiados por áudio + timestamps por palavra, eye look-at em espaço de mundo com sacadas, pálpebras abertas/alertas e sobrancelhas animadas).
-- **Áudio:** proibido risadas ElevenLabs (`[laughs]`, `haha`/`kkk`, "rindo"/"risinho"); valide com `tools/clean-narration-audio.py --check-script` e limpe silêncios somente com `tools/clean-narration-audio.py` (análise espectral + Whisper).
-- **Cenário:** proibido partículas brancas caindo/flutuando em ambientes internos sem justificativa narrativa.
-- **QA:** `tools/check-3d-acting-and-grounding.py` mede ossos `DEF-*` avaliados (braços + janela estática < 2.0s) e aceita `--renders-dir` para checar movimento nos frames renderizados.
+## Padrão de Atuação Natural, Etapa Isolada (`acting-map.json`), Lip-Sync e Áudio Limpo (30/12/2026)
+- **Etapa isolada obrigatória antes de animar:** rode uma passada isolada (contexto limpo com apenas roteiro, personagens e staging) para gerar `work/<slug>/contracts/acting-map.json` e valide com `python3 tools/validate-acting-map.py`. Sem `acting-map.json` válido, a produção 3D é bloqueada.
+- **Corpo/braços (`library/3d/animations/mocap_retarget_v1.py`):** execute `apply_acting_map_body()` a partir do mapa — atuação natural, contida e com propósito (falante gesticula só nas ênfases e volta ao repouso; ouvinte fica calmo com braços em repouso e reações sutis motivadas; holds permitidos; limites articulares de pulso).
+- **Rosto/boca/olhar (`library/3d/animations/facial_acting_v1.py`):** execute `apply_acting_map_face()` — visemas pt-BR distintos, `LIMIT_ROTATION` local nos olhos (zero olho virado), olhar no cone frontal e sobrancelhas/pálpebras naturais.
+- **Áudio:** proibido risadas ElevenLabs (`[laughs]`, `haha`/`kkk`, "rindo"/"risinho"); valide com `tools/clean-narration-audio.py --check-script` e limpe silêncios somente com `tools/clean-narration-audio.py`.
+- **QA:** `tools/check-3d-acting-and-grounding.py --acting-map ...` bloqueia tanto estátua morta quanto convulsão/jitter, ouvinte agitado, pulso torcido (`> 65°`), olho virado (`> 32°`) e pés afundados.

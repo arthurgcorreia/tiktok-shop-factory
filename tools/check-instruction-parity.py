@@ -36,6 +36,7 @@ REQUIRED_FILES = [
     os.path.join("skills", "watch", "SKILL.md"),
     os.path.join("skills", "watch", "scripts", "watch_local.py"),
     os.path.join("tools", "check-3d-acting-and-grounding.py"),
+    os.path.join("tools", "validate-acting-map.py"),
 ]
 
 INSTRUCTION_GLOBS_ROOTS = [

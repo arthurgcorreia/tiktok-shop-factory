@@ -23,7 +23,7 @@ Leia sob demanda:
 - Varie combinações de cabelo, barba, sobrancelhas, roupas, acessórios, cores e iluminação para cada personagem ter **identidade própria** e nunca parecer clone do vídeo anterior.
 - Se uma peça não existe, crie-a de forma modular e parametrizada na categoria certa de `library/3d/` (use a skill `blender-component-library`).
 
-## 2. Sub-componentes 100% animados (zero elementos estáticos)
+## 2. Atuação natural, contida e planejada (`contracts/acting-map.json`)
 - Todo personagem em cena é uma **união de sub-componentes animáveis**: olhos com catchlight + piscada a cada 2,5–4 s, pálpebras, sobrancelhas reagindo às falas, boca/visemas sincronizados com o áudio, cabeça com micro-movimento (`idle`), respiração no torso e gestos de mãos/braços.
 - Props de cena também precisam ter vida quando relevantes (ventilador girando, vapor/ondas subindo, brilho pulsando, reflexo de luz).
 - Todo movimento relevante emite marcação `EV`/`EVF` para sincronizar o SFX.
@@ -56,9 +56,10 @@ Leia sob demanda:
 ## Humanos de estúdio (`char_studio_human_v1`)
 - Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.
 
-## Padrão de Animação Mocap, Lip-Sync por Fonemas e Áudio Limpo (30/12/2026)
-- **Corpo/braços:** use `library/3d/animations/mocap_retarget_v1.py` (Quaternius UAL CC0-1.0 + CMU Mocap conversacional; zero clipes de combate para diálogo, zero A-pose ou braços congelados >= 2s).
-- **Rosto/boca/olhar:** use `library/3d/animations/facial_acting_v1.py` (visemas pt-BR guiados por áudio + timestamps por palavra, eye look-at em espaço de mundo com sacadas, pálpebras abertas/alertas e sobrancelhas animadas).
-- **Áudio:** proibido risadas ElevenLabs (`[laughs]`, `haha`/`kkk`, "rindo"/"risinho"); valide com `tools/clean-narration-audio.py --check-script` e limpe silêncios somente com `tools/clean-narration-audio.py` (análise espectral + Whisper).
-- **Cenário:** proibido partículas brancas caindo/flutuando em ambientes internos sem justificativa narrativa.
-- **QA:** `tools/check-3d-acting-and-grounding.py` mede ossos `DEF-*` avaliados (braços + janela estática < 2.0s) e aceita `--renders-dir` para checar movimento nos frames renderizados.
+## Padrão de Atuação Natural, Etapa Isolada (`acting-map.json`), Lip-Sync e Áudio Limpo (30/12/2026)
+- **Etapa isolada obrigatória antes do Blender:** gere e valide `work/<slug>/contracts/acting-map.json` (`tools/validate-acting-map.py`) em contexto limpo recebendo apenas roteiro, personagens e staging. Mapeie emoção, intenção, olhar, rosto, cabeça, torso, braços, mãos, timing e motivação de **todos** os personagens (falante e ouvintes).
+- **Corpo/braços (`library/3d/animations/mocap_retarget_v1.py`):** execute `apply_acting_map_body()`. Falante faz 1–2 gestos claros nas ênfases com *ease-in/out* e volta ao repouso; ouvinte fica calmo (braços em repouso, respiração sutil e reações motivadas de rosto/cabeça). Holds são permitidos. Limites articulares rígidos (pulsos `±0.42 rad`), zero *finger-wave*, zero clipes de briga em loop.
+- **Rosto/boca/olhar (`library/3d/animations/facial_acting_v1.py`):** execute `apply_acting_map_face()`. Visemas pt-BR distintos (menos abertura excessiva de queixo, RMS suavizado), `LIMIT_ROTATION` local obrigatório em `DEF-Eye.L/R` (zero olho virado mostrando só o branco), alvo de olhar no cone frontal e piscadas naturais.
+- **Áudio:** proibido risadas ElevenLabs (`[laughs]`, `haha`/`kkk`, "rindo"/"risinho"); valide com `tools/clean-narration-audio.py --check-script` e limpe silêncios somente com `tools/clean-narration-audio.py`.
+- **Cenário e Grounding:** proibido partículas brancas sem contexto em interiores; espaçamento `>= 0.85m` entre personagens e `ground_character_feet()` para pés sempre apoiados no chão.
+- **QA:** `tools/check-3d-acting-and-grounding.py --acting-map ...` permite *holds* e impõe tetos superiores contra convulsão/jitter, ouvinte agitado, pulso torcido (`> 65°`), olho virado (`> 32°`) e pés afundados (`z < -0.025m`).

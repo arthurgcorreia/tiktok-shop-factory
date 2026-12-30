@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""Validador automático de atuação de corpo inteiro (ossos DEF-* avaliados), grounding (anti-flutuação)
-e movimento em frames renderizados em cenas Blender 3D.
+"""Validador automático de atuação natural/contida (ossos DEF-* avaliados), limites articulares
+(pulsos e olhos), grounding (anti-flutuação e anti-afundamento) e movimento em frames renderizados.
+
+Princípio (30/12/2026):
+  - Holds e repouso são PERMITIDOS (removida a regra antiga de braço obrigado a mexer a cada 2s).
+  - Bloqueia TANTO boneco estático/morto QUANTO convulsão/tremor (excesso de energia, jitter,
+    ouvinte agitado, pulso torcido > 65 deg, olho virado > 32 deg, pés afundados no chão).
 
 Uso dentro do Blender:
   blender --background --python tools/check-3d-acting-and-grounding.py -- \
-    --scenes-dir work/<slug>/blender/scenes --out work/<slug>/qa/acting-grounding.json
+    --scenes-dir work/<slug>/blender/scenes --out work/<slug>/qa/acting-grounding.json \
+    [--acting-map work/<slug>/contracts/acting-map.json]
 
 Uso com checagem de frames renderizados (sem precisar de Blender):
   python3 tools/check-3d-acting-and-grounding.py --renders-dir work/<slug>/renders --out work/<slug>/qa/render-motion.json
@@ -22,12 +28,25 @@ import os
 import subprocess
 import sys
 
-MIN_NON_MOUTH_MOTION = 0.08     # energia mínima de ossos DEF-* (não-boca) no plano
-MIN_ARM_DEFORM_MOTION = 0.06    # energia mínima nos ossos DEF-* de braços/antebraços/mãos
-MAX_STATIC_WINDOW_SEC = 2.0     # janela máxima aceitável com braços/corpo congelados (s)
-STEP_STATIC_THRESH = 0.006      # delta mínimo por passo para não ser considerado congelado
-MAX_FLOAT_DRIFT_Z = 0.10        # elevação máxima aceitável (em metros) acima do Z de contato inicial
-MIN_RENDER_WINDOW_MAD = 0.75    # diferença média mínima de pixels em janela de 2.5s nos frames renderizados
+# Floors (prevent completely dead/frozen statue)
+MIN_NON_MOUTH_MOTION = 0.04          # energia mínima total de ossos DEF-* (não-boca) no plano
+
+# Upper limits (prevent seizure/convulsion, hyperactive listener, broken wrists, rolled eyes)
+MAX_NON_MOUTH_ENERGY_PER_SEC = 0.80  # teto de energia média/s de corpo inteiro
+MAX_ARM_ENERGY_PER_SEC = 0.85        # teto de energia média/s de braços (speaker)
+MAX_LISTENER_ARM_ENERGY_PER_SEC = 0.22  # teto rígido de braços quando personagem está OUVINDO
+MAX_ARM_JITTER = 0.040               # teto de aceleração/tremor médio (|delta[t] - delta[t-1]|) nos braços
+MAX_EYE_ENERGY_PER_SEC = 0.45        # teto de energia média/s nos olhos (evita tremor ocular)
+MAX_WRIST_ANGLE_DEG = 65.0           # ângulo máximo local mão vs antebraço (evita pulso torcido/dobrado para trás)
+MAX_EYE_ANGLE_DEG = 32.0             # ângulo máximo local olho vs cabeça (evita olho virado mostrando só o branco)
+
+# Grounding (anti-float and anti-sink)
+MAX_FLOAT_DRIFT_Z = 0.10             # elevação máxima aceitável (m) acima do Z de contato inicial
+MIN_GROUND_Z = -0.025                # profundidade mínima aceitável (m) abaixo do chão Z=0
+
+# Rendered frames freeze check
+MIN_RENDER_WINDOW_MAD = 0.65         # diferença média mínima de pixels em janela de 3.0s nos frames renderizados
+STEP_STATIC_THRESH = 0.006           # usado apenas como métrica informativa de holds
 
 MOUTH_TOKENS = ("mouth", "jaw", "lip", "boca", "queixo", "viseme", "tongue", "teeth")
 ARM_TOKENS = ("upperarm", "upper_arm", "forearm", "hand", "clavicle", "shoulder")
@@ -72,7 +91,27 @@ def _has_ancestor(obj, root) -> bool:
     return False
 
 
-def analyze_blend(blend_path: str, step: int = 4) -> dict:
+def _rot_angle_deg(mat_a, mat_b) -> float:
+    """Angular difference in degrees between two 3x3 rotation matrices."""
+    rel = mat_a.inverted() @ mat_b
+    q = rel.to_quaternion().normalized()
+    w = max(-1.0, min(1.0, abs(q.w)))
+    return math.degrees(2.0 * math.acos(w))
+
+
+def _match_acting_map_char(rig_name: str, acting_map: dict | None) -> str | None:
+    if not acting_map:
+        return None
+    low = rig_name.lower()
+    for c in acting_map.get("characters", []):
+        cname = str(c.get("name") or "")
+        crig = str(c.get("rig") or "").lower()
+        if cname.lower() in low or (crig and crig in low):
+            return cname
+    return None
+
+
+def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None) -> dict:
     import bpy
     from mathutils import Vector
 
@@ -81,6 +120,7 @@ def analyze_blend(blend_path: str, step: int = 4) -> dict:
     f_start = scene.frame_start
     f_end = scene.frame_end
     fps = float(scene.render.fps or 30)
+    duration_sec = max(0.5, (f_end - f_start + 1) / fps)
     shot_id = os.path.splitext(os.path.basename(blend_path))[0]
 
     frames = list(range(f_start, f_end + 1, max(1, step)))
@@ -92,16 +132,41 @@ def analyze_blend(blend_path: str, step: int = 4) -> dict:
     for r in roots:
         children = [o for o in scene.objects if o == r or _has_ancestor(o, r)]
         has_def = r.type == "ARMATURE" and any(pb.name.lower().startswith("def-") for pb in r.pose.bones)
+        # Precompute rest relative rotations for wrists and eyes so angle checks measure true anatomical bend
+        rest_wrist_rel = {}
+        rest_eye_rel = {}
+        if r.type == "ARMATURE":
+            for side in (".L", ".R"):
+                hb = r.data.bones.get(f"DEF-Hand{side}") or r.data.bones.get(f"DEF-hand{side}") or r.data.bones.get(f"DEF-Wrist{side}")
+                fb = (
+                    r.data.bones.get(f"DEF-Forearm2{side}")
+                    or r.data.bones.get(f"DEF-Forearm_2{side}")
+                    or r.data.bones.get(f"DEF-Forearm1{side}")
+                    or r.data.bones.get(f"DEF-Forearm_1{side}")
+                    or r.data.bones.get(f"DEF-forearm{side}")
+                )
+                if hb and fb:
+                    rest_wrist_rel[side] = (hb.name, fb.name, (fb.matrix_local.to_3x3().inverted() @ hb.matrix_local.to_3x3()).normalized())
+                eb = r.data.bones.get(f"DEF-Eye{side}") or r.data.bones.get(f"DEF-eye{side}")
+                hdb = r.data.bones.get("DEF-Head") or r.data.bones.get("DEF-head") or (eb.parent if eb else None)
+                if eb and hdb:
+                    rest_eye_rel[side] = (eb.name, hdb.name, (hdb.matrix_local.to_3x3().inverted() @ eb.matrix_local.to_3x3()).normalized())
+
         char_data[r.name] = {
             "root": r,
             "children": children,
             "is_armature": r.type == "ARMATURE",
             "has_def_bones": has_def,
+            "map_char": _match_acting_map_char(r.name, acting_map),
+            "rest_wrist_rel": rest_wrist_rel,
+            "rest_eye_rel": rest_eye_rel,
             "z_min_series": [],
             "root_z_series": [],
             "motion_energy": 0.0,
             "arm_motion_energy": 0.0,
             "eye_motion_energy": 0.0,
+            "max_wrist_deg": 0.0,
+            "max_eye_deg": 0.0,
             "prev_poses": None,
             "prev_arm": None,
             "prev_eye": None,
@@ -134,10 +199,27 @@ def analyze_blend(blend_path: str, step: int = 4) -> dict:
             cur_arm = {}
             cur_eye = {}
             if info["is_armature"]:
+                # Check anatomical wrist & eye angles relative to rest
+                for side, (hname, fname, r_rest) in info["rest_wrist_rel"].items():
+                    hpb = eval_r.pose.bones.get(hname)
+                    fpb = eval_r.pose.bones.get(fname)
+                    if hpb and fpb:
+                        cur_rel = (fpb.matrix.to_3x3().inverted() @ hpb.matrix.to_3x3()).normalized()
+                        ang = _rot_angle_deg(r_rest, cur_rel)
+                        if ang > info["max_wrist_deg"]:
+                            info["max_wrist_deg"] = ang
+                for side, (ename, hdname, r_rest) in info["rest_eye_rel"].items():
+                    epb = eval_r.pose.bones.get(ename)
+                    hdpb = eval_r.pose.bones.get(hdname)
+                    if epb and hdpb:
+                        cur_rel = (hdpb.matrix.to_3x3().inverted() @ epb.matrix.to_3x3()).normalized()
+                        ang = _rot_angle_deg(r_rest, cur_rel)
+                        if ang > info["max_eye_deg"]:
+                            info["max_eye_deg"] = ang
+
                 for pb in eval_r.pose.bones:
                     if _is_mouth_name(pb.name):
                         continue
-                    # Measure EVALUATED DEFORM BONES (DEF-*) when present so broken IK/FK drivers cannot fake motion!
                     if info["has_def_bones"] and not pb.name.lower().startswith("def-"):
                         continue
                     wmat = eval_r.matrix_world @ pb.matrix
@@ -202,8 +284,21 @@ def analyze_blend(blend_path: str, step: int = 4) -> dict:
         energy = round(info["motion_energy"], 4)
         arm_energy = round(info["arm_motion_energy"], 4)
         eye_energy = round(info["eye_motion_energy"], 4)
+        energy_per_sec = round(energy / duration_sec, 4)
+        arm_per_sec = round(arm_energy / duration_sec, 4)
+        eye_per_sec = round(eye_energy / duration_sec, 4)
+        max_wrist_deg = round(info["max_wrist_deg"], 1)
+        max_eye_deg = round(info["max_eye_deg"], 1)
 
-        # Compute longest consecutive static arm/body window in seconds
+        # Jitter metric: mean absolute 2nd difference of arm motion delta
+        arm_traj = info["arm_trajectory"]
+        if len(arm_traj) >= 3:
+            jitter = sum(abs(arm_traj[i] - arm_traj[i - 1]) for i in range(1, len(arm_traj))) / float(len(arm_traj) - 1)
+        else:
+            jitter = 0.0
+        jitter = round(jitter, 5)
+
+        # Informational hold metric (holds are ALLOWED, no longer an error!)
         max_static_sec = 0.0
         cur_static = 0.0
         for _, ad in info["frame_deltas"]:
@@ -215,11 +310,36 @@ def analyze_blend(blend_path: str, step: int = 4) -> dict:
                 cur_static = 0.0
         max_static_sec = round(max_static_sec, 2)
 
+        # Listener arm energy per second when acting_map is provided
+        listener_arm_per_sec = None
+        if acting_map and info["map_char"]:
+            l_energy = 0.0
+            l_sec = 0.0
+            mname = info["map_char"]
+            for f_val, ad in info["frame_deltas"]:
+                t_s = (f_val - 1) / fps
+                for b in acting_map.get("beats", []):
+                    if float(b["tStart"]) <= t_s <= float(b["tEnd"]):
+                        ent = (b.get("acting") or {}).get(mname) or {}
+                        if ent.get("role") == "listener":
+                            l_energy += ad
+                            l_sec += dt_step
+                        break
+            if l_sec >= 0.4:
+                listener_arm_per_sec = round(l_energy / l_sec, 4)
+
         characters_report[cname] = {
             "measuredDeformBones": info["has_def_bones"],
             "nonMouthMotionEnergy": energy,
+            "nonMouthEnergyPerSec": energy_per_sec,
             "armDeformMotionEnergy": arm_energy,
+            "armEnergyPerSec": arm_per_sec,
+            "listenerArmEnergyPerSec": listener_arm_per_sec,
+            "armJitter": jitter,
             "eyeDeformMotionEnergy": eye_energy,
+            "eyeEnergyPerSec": eye_per_sec,
+            "maxWristAngleDeg": max_wrist_deg,
+            "maxEyeAngleDeg": max_eye_deg,
             "maxStaticArmWindowSec": max_static_sec,
             "zMinBase": round(z_base, 4),
             "zMinMax": round(z_max, 4),
@@ -229,21 +349,43 @@ def analyze_blend(blend_path: str, step: int = 4) -> dict:
 
         if is_multi_frame and energy < MIN_NON_MOUTH_MOTION:
             errors.append(
-                f"{shot_id}/{cname}: atuação insuficiente em ossos DEF-* (energia={energy:.4f} < {MIN_NON_MOUTH_MOTION}; "
-                "personagem estático / só lip-sync)"
+                f"{shot_id}/{cname}: personagem completamente estático em ossos DEF-* (energia={energy:.4f} < {MIN_NON_MOUTH_MOTION})"
             )
-        if is_multi_frame and info["has_def_bones"] and arm_energy < MIN_ARM_DEFORM_MOTION:
+        if is_multi_frame and energy_per_sec > MAX_NON_MOUTH_ENERGY_PER_SEC:
             errors.append(
-                f"{shot_id}/{cname}: braços congelados/robóticos em ossos DEF-* (armEnergy={arm_energy:.4f} < {MIN_ARM_DEFORM_MOTION})"
+                f"{shot_id}/{cname}: agitação excessiva no corpo (energy/s={energy_per_sec:.3f} > {MAX_NON_MOUTH_ENERGY_PER_SEC}; risco de convulsão)"
             )
-        if is_multi_frame and max_static_sec >= MAX_STATIC_WINDOW_SEC:
+        if is_multi_frame and info["has_def_bones"] and arm_per_sec > MAX_ARM_ENERGY_PER_SEC:
             errors.append(
-                f"{shot_id}/{cname}: braços/corpo congelados por {max_static_sec:.2f}s seguidos (>= {MAX_STATIC_WINDOW_SEC:.1f}s)"
+                f"{shot_id}/{cname}: braços agitados/convulsivos (armEnergy/s={arm_per_sec:.3f} > {MAX_ARM_ENERGY_PER_SEC})"
+            )
+        if is_multi_frame and listener_arm_per_sec is not None and listener_arm_per_sec > MAX_LISTENER_ARM_ENERGY_PER_SEC:
+            errors.append(
+                f"{shot_id}/{cname}: ouvinte mexendo braços demais enquanto o outro fala (listenerArmEnergy/s={listener_arm_per_sec:.3f} > {MAX_LISTENER_ARM_ENERGY_PER_SEC})"
+            )
+        if is_multi_frame and jitter > MAX_ARM_JITTER:
+            errors.append(
+                f"{shot_id}/{cname}: tremor/jitter excessivo nos braços (armJitter={jitter:.4f} > {MAX_ARM_JITTER})"
+            )
+        if is_multi_frame and eye_per_sec > MAX_EYE_ENERGY_PER_SEC:
+            errors.append(
+                f"{shot_id}/{cname}: olhos agitados/tremendo (eyeEnergy/s={eye_per_sec:.3f} > {MAX_EYE_ENERGY_PER_SEC})"
+            )
+        if is_multi_frame and max_wrist_deg > MAX_WRIST_ANGLE_DEG:
+            errors.append(
+                f"{shot_id}/{cname}: pulso torcido/dobrado além do limite anatômico (maxWristAngle={max_wrist_deg:.1f} deg > {MAX_WRIST_ANGLE_DEG} deg)"
+            )
+        if is_multi_frame and max_eye_deg > MAX_EYE_ANGLE_DEG:
+            errors.append(
+                f"{shot_id}/{cname}: rotação ocular extrema / olho virado (maxEyeAngle={max_eye_deg:.1f} deg > {MAX_EYE_ANGLE_DEG} deg)"
             )
         if is_multi_frame and z_drift > MAX_FLOAT_DRIFT_Z:
             errors.append(
-                f"{shot_id}/{cname}: possível flutuação detectada (zDrift={z_drift:.3f}m > {MAX_FLOAT_DRIFT_Z}m; "
-                f"zBase={z_base:.3f}m, zMax={z_max:.3f}m)"
+                f"{shot_id}/{cname}: possível flutuação detectada (zDrift={z_drift:.3f}m > {MAX_FLOAT_DRIFT_Z}m; zBase={z_base:.3f}m, zMax={z_max:.3f}m)"
+            )
+        if is_multi_frame and z_base < MIN_GROUND_Z:
+            errors.append(
+                f"{shot_id}/{cname}: pés/corpo afundados abaixo do chão (zBase={z_base:.3f}m < {MIN_GROUND_Z}m)"
             )
 
     names = list(char_data.keys())
@@ -256,6 +398,7 @@ def analyze_blend(blend_path: str, step: int = 4) -> dict:
     return {
         "shot": shot_id,
         "frames": [f_start, f_end],
+        "durationSec": round(duration_sec, 2),
         "characters": characters_report,
         "errors": errors,
         "warnings": warnings,
@@ -269,126 +412,116 @@ def analyze_rendered_frames(renders_dir: str, fps: int = 30) -> dict:
     shot_dirs = []
     if glob.glob(os.path.join(renders_dir, "*.png")):
         shot_dirs.append(renders_dir)
-    for sub in sorted(os.listdir(renders_dir)):
-        sp = os.path.join(renders_dir, sub)
-        if os.path.isdir(sp) and glob.glob(os.path.join(sp, "*.png")):
-            shot_dirs.append(sp)
+    else:
+        for d in sorted(glob.glob(os.path.join(renders_dir, "*"))):
+            if os.path.isdir(d) and glob.glob(os.path.join(d, "*.png")):
+                shot_dirs.append(d)
 
     errors = []
     shots = []
-    step = max(1, int(round(fps * 0.5)))  # amostra a cada 0.5 s
-
     for sdir in shot_dirs:
         pngs = sorted(glob.glob(os.path.join(sdir, "*.png")))
-        if len(pngs) < step * 3:
+        sname = os.path.basename(sdir.rstrip("/"))
+        if len(pngs) < 10:
             continue
-        sampled = pngs[::step]
-        mads = []
-        prev = None
-        for p in sampled:
-            raw = subprocess.check_output(
-                ["ffmpeg", "-nostdin", "-v", "error", "-i", p, "-vf", "scale=160:284", "-f", "rawvideo", "-pix_fmt", "gray", "-"]
-            )
-            arr = np.frombuffer(raw, dtype=np.uint8).astype(np.float32)
-            if prev is not None and len(arr) == len(prev):
-                mads.append(float(np.mean(np.abs(arr - prev))))
-            prev = arr
-
+        step = max(1, int(round(fps * 0.5)))
+        idxs = list(range(0, len(pngs), step))
+        imgs = []
+        for idx in idxs:
+            raw = subprocess.run(
+                ["ffmpeg", "-nostdin", "-v", "error", "-i", pngs[idx], "-vf", "scale=160:284,format=gray", "-f", "rawvideo", "-"],
+                capture_output=True, check=True,
+            ).stdout
+            if len(raw) == 160 * 284:
+                imgs.append(np.frombuffer(raw, dtype=np.uint8).astype(np.float32))
+        mads = [float(np.mean(np.abs(imgs[i] - imgs[i - 1]))) for i in range(1, len(imgs))]
+        mean_mad = round(sum(mads) / max(1, len(mads)), 3)
         max_freeze_sec = 0.0
-        cur = 0.0
+        cur_f = 0.0
         for m in mads:
             if m < MIN_RENDER_WINDOW_MAD:
-                cur += 0.5
-                max_freeze_sec = max(max_freeze_sec, cur)
+                cur_f += 0.5
+                max_freeze_sec = max(max_freeze_sec, cur_f)
             else:
-                cur = 0.0
-
-        sname = os.path.basename(os.path.normpath(sdir))
-        mean_mad = round(sum(mads) / max(1, len(mads)), 3)
-        shots.append({
-            "shot": sname,
-            "frames": len(pngs),
-            "meanHalfSecMAD": mean_mad,
-            "maxFrozenWindowSec": round(max_freeze_sec, 2),
-        })
-        if max_freeze_sec >= 2.5:
-            errors.append(
-                f"render/{sname}: frames renderizados congelados por {max_freeze_sec:.1f}s (MAD < {MIN_RENDER_WINDOW_MAD})"
-            )
-
-    return {"ok": len(errors) == 0, "renderedShots": shots, "errors": errors}
+                cur_f = 0.0
+        shots.append({"shot": sname, "frames": len(pngs), "meanMAD": mean_mad, "maxFreezeSec": round(max_freeze_sec, 1)})
+        if max_freeze_sec >= 3.0:
+            errors.append(f"render/{sname}: frames renderizados congelados por {max_freeze_sec:.1f}s (MAD < {MIN_RENDER_WINDOW_MAD})")
+    return {"ok": len(errors) == 0, "shots": shots, "errors": errors}
 
 
-def verify_report(path: str) -> int:
-    data = json.load(open(path, encoding="utf-8"))
-    errs = data.get("errors") or []
-    if errs:
-        for e in errs:
-            print("FALHA:", e)
-        return 1
-    print(f"OK: atuação (DEF-*), grounding e movimento aprovados ({len(data.get('shots') or [])} planos)")
-    return 0
-
-
-def main() -> int:
-    argv = sys.argv
+def main():
+    argv = sys.argv[1:]
     if "--" in argv:
         argv = argv[argv.index("--") + 1:]
-    else:
-        argv = argv[1:]
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--scenes-dir", help="Directory containing *.blend shot files")
-    ap.add_argument("--blend", help="Single .blend file")
-    ap.add_argument("--renders-dir", help="Directory with rendered PNG frame folders to verify pixel motion")
-    ap.add_argument("--out", help="Output JSON report path")
-    ap.add_argument("--step", type=int, default=4, help="Frame sampling step (default: 4)")
-    ap.add_argument("--fps", type=int, default=30, help="FPS for rendered-frames motion check")
-    ap.add_argument("--verify", help="Verify an existing JSON report without Blender")
+
+    ap = argparse.ArgumentParser(description="QA automático de atuação natural/contida, limites articulares e grounding 3D")
+    ap.add_argument("--scenes-dir", help="Diretório com .blend das cenas")
+    ap.add_argument("--blend", help="Arquivo .blend único")
+    ap.add_argument("--acting-map", help="Caminho para contracts/acting-map.json (habilita checagem rígida de ouvinte)")
+    ap.add_argument("--renders-dir", help="Diretório com frames PNG renderizados para checar movimento real")
+    ap.add_argument("--fps", type=int, default=30)
+    ap.add_argument("--out", help="Caminho do relatório JSON de saída")
+    ap.add_argument("--step", type=int, default=4, help="Passo de amostragem de frames")
+    ap.add_argument("--verify", help="Valida relatório JSON já existente")
     args = ap.parse_args(argv)
 
     if args.verify:
-        return verify_report(args.verify)
+        if not os.path.isfile(args.verify):
+            print(f"FAIL: relatório inexistente: {args.verify}")
+            sys.exit(1)
+        data = json.load(open(args.verify, encoding="utf-8"))
+        errs = data.get("errors", [])
+        if not data.get("ok") or errs or not data.get("shots"):
+            print("FAIL acting-grounding:")
+            for e in errs:
+                print(f"  - {e}")
+            sys.exit(1)
+        print(f"OK acting-grounding: {len(data['shots'])} cenas aprovadas")
+        sys.exit(0)
+
+    acting_map = None
+    if args.acting_map:
+        acting_map = json.load(open(args.acting_map, encoding="utf-8"))
 
     blends = []
     if args.blend:
-        blends.append(args.blend)
-    if args.scenes_dir:
-        blends.extend(sorted(glob.glob(os.path.join(args.scenes_dir, "*.blend"))))
+        blends = [args.blend]
+    elif args.scenes_dir:
+        blends = sorted(glob.glob(os.path.join(args.scenes_dir, "*.blend")))
 
-    shots = []
-    all_errors = []
-    for b in blends:
-        res = analyze_blend(b, step=args.step)
-        shots.append(res)
-        all_errors.extend(res["errors"])
+    report = {"ok": True, "shots": [], "renderedFrames": None, "errors": []}
+    for bp in blends:
+        if os.path.basename(bp).startswith("s_cover"):
+            continue
+        res = analyze_blend(bp, step=args.step, acting_map=acting_map)
+        report["shots"].append(res)
+        report["errors"].extend(res["errors"])
 
-    render_rep = None
     if args.renders_dir:
-        render_rep = analyze_rendered_frames(args.renders_dir, fps=args.fps)
-        all_errors.extend(render_rep["errors"])
+        rrep = analyze_rendered_frames(args.renders_dir, fps=args.fps)
+        report["renderedFrames"] = rrep
+        report["errors"].extend(rrep["errors"])
 
     if not blends and not args.renders_dir:
-        print("Nenhum .blend ou --renders-dir informado.", file=sys.stderr)
-        return 2
+        print("ERRO: informe --scenes-dir, --blend, --renders-dir ou --verify", file=sys.stderr)
+        sys.exit(2)
 
-    report = {
-        "ok": len(all_errors) == 0,
-        "shots": shots,
-        "renderedFrames": render_rep,
-        "errors": all_errors,
-    }
+    report["ok"] = len(report["errors"]) == 0
     if args.out:
         os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
         with open(args.out, "w", encoding="utf-8") as fh:
             json.dump(report, fh, ensure_ascii=False, indent=2)
 
-    if all_errors:
-        for e in all_errors:
-            print("FALHA:", e)
-        return 1
-    print(f"OK: atuação (DEF-*), grounding e movimento aprovados ({len(shots)} planos)")
-    return 0
+    if report["ok"]:
+        print(f"OK acting-grounding: {len(report['shots'])} cenas .blend aprovadas")
+        sys.exit(0)
+    else:
+        print(f"FAIL acting-grounding ({len(report['errors'])} erros):")
+        for e in report["errors"]:
+            print(f"  - {e}")
+        sys.exit(1)
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    main()

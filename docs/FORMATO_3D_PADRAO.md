@@ -27,7 +27,7 @@ Em vez de começar do zero a cada vídeo, toda cena 3D usa a biblioteca em códi
 3. **Criar para o futuro:** faltou uma peça? Crie em Python paramétrico com **≥ 2 variantes nomeadas**, registre em `library/3d/registry.json`, salve miniatura em `library/3d/previews/<id>.png` e rode `python3 tools/validate-3d-library.py`.
 
 ## 4. Padrão de Qualidade Técnica (régua mínima: `tapete-gelado-cachorro-3d-v1`)
-- **Zero elementos estáticos:** todo personagem e prop em foco precisa ter seus sub-componentes animados (olhos com catchlight + piscada, boca/visemas sincronizados com a voz, sobrancelhas, gestos de mãos, respiração, movimento secundário).
+- **Atuação natural, contida e planejada (`contracts/acting-map.json`):** antes de animar, rode a etapa isolada de planejamento (`tools/validate-acting-map.py`). Personagens têm vida natural (respiração sutil, piscadas, olhar travado sem virar, visemas distintos), nunca estáticos e **nunca em movimento constante/convulsivo** — quem fala faz 1–2 gestos claros nas ênfases e volta ao repouso; quem escuta fica calmo com reações sutis motivadas.
 - **Texturas PBR em tudo:** proibido plástico liso. Use `mat_pbr` (com subsurface na pele), `mat_tile_floor`, `knit_clay`, madeira, metal escovado e mapas de rugosidade/bump.
 - **Câmera viva e edição dinâmica:** câmera sempre em movimento (30 fps), ângulos variados, cortes a cada 2–3 s, `AgX Punchy`, luz de 3 pontos.
 - **Áudio impecável:** roteiro multi-voz (1–3 vozes, `narrationPlan` + `voiceSegments` com emoção e entonação linha a linha, ElevenLabs `eleven_v4`), **SFX em toda animação/movimento** e música no mix.

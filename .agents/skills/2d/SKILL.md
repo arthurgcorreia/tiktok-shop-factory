@@ -1,6 +1,6 @@
 ---
 name: 2d
-description: Produz vídeo 2D TikTok Shop (HyperFrames) a partir de um link do TikTok replicando a referência, com mapa obrigatório de elementos (element-map.json), 100% dos elementos animados (zero estáticos), SFX em toda animação, produto só em foto original real e QA completo.
+description: Produz vídeo 2D TikTok Shop (HyperFrames) a partir de um link do TikTok replicando a referência, com mapa obrigatório de elementos (element-map.json), 100% dos elementos animados com propósito (zero estáticos e sem tremor constante), SFX em toda animação, produto só em foto original real e QA completo.
 argument-hint: <link-do-tiktok>
 ---
 
