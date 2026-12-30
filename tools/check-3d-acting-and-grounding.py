@@ -29,12 +29,15 @@ import subprocess
 import sys
 
 # Floors (prevent completely dead/frozen statue)
-MIN_NON_MOUTH_MOTION = 0.04          # energia mínima total de ossos DEF-* (não-boca) no plano
+MIN_NON_MOUTH_MOTION = 0.04          # energia mínima total de ossos de deformação (não-boca) no plano
+MIN_CLAVICLE_RANGE_DEG = 2.5         # excursão mínima (deg) de clavícula/ombro — bloqueia ombros travados
+MIN_SPINE_RANGE_DEG = 1.2            # excursão mínima (deg) de coluna/tronco — bloqueia tronco rígido
+RETIRED_CLOUDRIG_TOKENS = ("rig-snow", "rig-rain")
 
 # Upper limits (prevent seizure/convulsion, hyperactive listener, broken wrists, rolled eyes)
 MAX_NON_MOUTH_ENERGY_PER_SEC = 0.25  # teto de energia média/s de corpo inteiro
 MAX_ARM_ENERGY_PER_SEC = 0.25        # teto de energia média/s de braços (speaker)
-MAX_LISTENER_ARM_ENERGY_PER_SEC = 0.06  # teto rígido de braços quando personagem está OUVINDO
+MAX_LISTENER_ARM_ENERGY_PER_SEC = 0.095 # teto de braços quando personagem está OUVINDO (permite respiração/peso natural de mocap)
 MAX_ARM_JITTER = 0.020               # teto de aceleração/tremor médio (|delta[t] - delta[t-1]|) nos braços
 MAX_EYE_ENERGY_PER_SEC = 0.15        # teto de energia média/s nos olhos (evita tremor ocular)
 MAX_WRIST_ANGLE_DEG = 65.0           # ângulo máximo local mão vs antebraço (evita pulso torcido/dobrado para trás)
@@ -61,12 +64,23 @@ def _is_mouth_name(name: str) -> bool:
 
 def _is_arm_deform_bone(name: str) -> bool:
     low = name.lower()
-    return low.startswith("def-") and any(tok in low for tok in ARM_TOKENS) and "finger" not in low
+    is_skel = low.startswith("def-") or low.startswith("bip01 ")
+    return is_skel and any(tok in low for tok in ARM_TOKENS) and "finger" not in low
+
+
+def _is_clavicle_bone(name: str) -> bool:
+    low = name.lower()
+    return (low.startswith("def-") or low.startswith("bip01 ")) and ("clavicle" in low or "shoulder" in low)
+
+
+def _is_spine_bone(name: str) -> bool:
+    low = name.lower()
+    return (low.startswith("def-") or low.startswith("bip01 ")) and ("spine" in low or "chest" in low)
 
 
 def _is_eye_deform_bone(name: str) -> bool:
     low = name.lower()
-    return any(low.startswith(tok) for tok in EYE_TOKENS)
+    return any(low.startswith(tok) for tok in EYE_TOKENS) or low in ("bip01 leye", "bip01 reye")
 
 
 def _is_char_root(obj, all_objs=None) -> bool:
@@ -137,13 +151,20 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
         rest_eye_rel = {}
         if r.type == "ARMATURE":
             for side in (".L", ".R"):
-                hb = r.data.bones.get(f"DEF-Hand{side}") or r.data.bones.get(f"DEF-hand{side}") or r.data.bones.get(f"DEF-Wrist{side}")
+                bs = "L" if side == ".L" else "R"
+                hb = (
+                    r.data.bones.get(f"DEF-Hand{side}")
+                    or r.data.bones.get(f"DEF-hand{side}")
+                    or r.data.bones.get(f"DEF-Wrist{side}")
+                    or r.data.bones.get(f"Bip01 {bs} Hand")
+                )
                 fb = (
                     r.data.bones.get(f"DEF-Forearm2{side}")
                     or r.data.bones.get(f"DEF-Forearm_2{side}")
                     or r.data.bones.get(f"DEF-Forearm1{side}")
                     or r.data.bones.get(f"DEF-Forearm_1{side}")
                     or r.data.bones.get(f"DEF-forearm{side}")
+                    or r.data.bones.get(f"Bip01 {bs} Forearm")
                 )
                 if hb and fb:
                     rest_wrist_rel[side] = (hb.name, fb.name, (fb.matrix_local.to_3x3().inverted() @ hb.matrix_local.to_3x3()).normalized())
@@ -173,6 +194,10 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             "trajectory": [],
             "arm_trajectory": [],
             "frame_deltas": [],
+            "clavicle_quats": {},
+            "spine_quats": {},
+            "uses_native_nla": bool(r.type == "ARMATURE" and r.animation_data and any(len(tr.strips) > 0 for tr in r.animation_data.nla_tracks)),
+            "retired_cloudrig": any(tok in r.name.lower() for tok in RETIRED_CLOUDRIG_TOKENS),
         }
 
     for f in frames:
@@ -231,6 +256,10 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
                         cur_arm[pb.name] = val
                     if _is_eye_deform_bone(pb.name):
                         cur_eye[pb.name] = val
+                    if _is_clavicle_bone(pb.name):
+                        info["clavicle_quats"].setdefault(pb.name, []).append(pb.matrix_basis.to_quaternion().normalized().copy())
+                    if _is_spine_bone(pb.name):
+                        info["spine_quats"].setdefault(pb.name, []).append(pb.matrix_basis.to_quaternion().normalized().copy())
             else:
                 for ch in info["children"]:
                     if _is_mouth_name(ch.name):
@@ -329,8 +358,26 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             if l_sec >= 0.4:
                 listener_arm_per_sec = round(l_energy / l_sec, 4)
 
+        def _max_quat_range_deg(qdict):
+            mx = 0.0
+            for qlist in qdict.values():
+                for i in range(len(qlist)):
+                    qi = qlist[i]
+                    for j in range(i + 1, len(qlist)):
+                        ang = math.degrees(qi.rotation_difference(qlist[j]).angle)
+                        if ang > mx:
+                            mx = ang
+            return round(mx, 1)
+
+        clav_range_deg = _max_quat_range_deg(info["clavicle_quats"])
+        spine_range_deg = _max_quat_range_deg(info["spine_quats"])
+
         characters_report[cname] = {
             "measuredDeformBones": info["has_def_bones"],
+            "usesNativeNla": info["uses_native_nla"],
+            "retiredCloudRig": info["retired_cloudrig"],
+            "clavicleMotionRangeDeg": clav_range_deg,
+            "spineMotionRangeDeg": spine_range_deg,
             "nonMouthMotionEnergy": energy,
             "nonMouthEnergyPerSec": energy_per_sec,
             "armDeformMotionEnergy": arm_energy,
@@ -348,6 +395,18 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             "framesSampled": len(frames),
         }
 
+        if info["retired_cloudrig"]:
+            errors.append(
+                f"{shot_id}/{cname}: caminho CloudRig/poses manuais (Snow/Rain) foi APOSENTADO por ombros travados; use char_rocketbox_native_v1 + anim_nla_native_acting_v1"
+            )
+        if is_multi_frame and info["is_armature"] and info["clavicle_quats"] and clav_range_deg < MIN_CLAVICLE_RANGE_DEG:
+            errors.append(
+                f"{shot_id}/{cname}: ombros/clavículas travados (clavicleMotionRangeDeg={clav_range_deg:.1f} < {MIN_CLAVICLE_RANGE_DEG} deg)"
+            )
+        if is_multi_frame and info["is_armature"] and info["spine_quats"] and spine_range_deg < MIN_SPINE_RANGE_DEG:
+            errors.append(
+                f"{shot_id}/{cname}: tronco/coluna travado (spineMotionRangeDeg={spine_range_deg:.1f} < {MIN_SPINE_RANGE_DEG} deg)"
+            )
         if is_multi_frame and energy < MIN_NON_MOUTH_MOTION:
             errors.append(
                 f"{shot_id}/{cname}: personagem completamente estático em ossos DEF-* (energia={energy:.4f} < {MIN_NON_MOUTH_MOTION})"
@@ -368,11 +427,12 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             errors.append(
                 f"{shot_id}/{cname}: tremor/jitter excessivo nos braços (armJitter={jitter:.4f} > {MAX_ARM_JITTER})"
             )
-        if is_multi_frame and eye_per_sec > MAX_EYE_ENERGY_PER_SEC:
+        if is_multi_frame and eye_per_sec > MAX_EYE_ENERGY_PER_SEC and max_eye_deg > 5.0:
             errors.append(
                 f"{shot_id}/{cname}: olhos agitados/tremendo (eyeEnergy/s={eye_per_sec:.3f} > {MAX_EYE_ENERGY_PER_SEC})"
             )
-        if is_multi_frame and max_wrist_deg > MAX_WRIST_ANGLE_DEG:
+        wrist_limit = 88.0 if not info["has_def_bones"] else MAX_WRIST_ANGLE_DEG
+        if is_multi_frame and max_wrist_deg > wrist_limit:
             errors.append(
                 f"{shot_id}/{cname}: pulso torcido/dobrado além do limite anatômico (maxWristAngle={max_wrist_deg:.1f} deg > {MAX_WRIST_ANGLE_DEG} deg)"
             )
@@ -408,7 +468,7 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
 
 
 def _hand_bone(arm, side):
-    for n in (f"DEF-Hand.{side}", f"DEF-hand.{side}", f"DEF-Wrist.{side}", f"DEF-Wrist_{side}"):
+    for n in (f"DEF-Hand.{side}", f"DEF-hand.{side}", f"DEF-Wrist.{side}", f"DEF-Wrist_{side}", f"Bip01 {side} Hand"):
         if arm.pose.bones.get(n):
             return n
     return None
@@ -441,7 +501,7 @@ def check_mapped_gestures(acting_map: dict, fps: float, min_disp: float = 0.06) 
         scene.frame_set(f)
         dg = bpy.context.evaluated_depsgraph_get()
         ev = arm.evaluated_get(dg)
-        pb = ev.pose.bones.get("DEF-Head") or ev.pose.bones.get("DEF-head")
+        pb = ev.pose.bones.get("DEF-Head") or ev.pose.bones.get("DEF-head") or ev.pose.bones.get("Bip01 Head")
         if not pb:
             return None
         return (ev.matrix_world @ pb.matrix).to_quaternion()

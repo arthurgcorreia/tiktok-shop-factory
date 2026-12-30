@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "categories": [
     "characters",
     "hair",
@@ -1633,7 +1633,7 @@
       "module": "library/3d/characters/studio_human_rig_v1.py",
       "entrypoint": "load_studio_character",
       "status": "ready",
-      "description": "Rigs humanos profissionais de estúdio (Blender Studio Snow v4 masculino e Rain v3 feminino, licença CC-BY 4.0 com atribuição em STUDIO_RIGS_ATTRIBUTION.md), baixados sob demanda via fetch_studio_rigs.py (sem binários no git), customizáveis por código em roupa/cabelo/pele e com helpers de pose, expressões faciais e lip-sync.",
+      "description": "[APOSENTADO para poses FK manuais / CloudRig — use char_rocketbox_native_v1 + anim_nla_native_acting_v1] Rigs humanos profissionais de estúdio (Blender Studio Snow v4 masculino e Rain v3 feminino, licença CC-BY 4.0 com atribuição em STUDIO_RIGS_ATTRIBUTION.md), baixados sob demanda via fetch_studio_rigs.py (sem binários no git), customizáveis por código em roupa/cabelo/pele e com helpers de pose, expressões faciais e lip-sync.",
       "tags": [
         "humano",
         "studio-rig",
@@ -1710,7 +1710,7 @@
       "category": "animations",
       "module": "library/3d/animations/mocap_retarget_v1.py",
       "entrypoint": "apply_mocap_sequence",
-      "description": "Biblioteca de retargeting de mocap conversacional real (Quaternius UAL CC0-1.0 + CMU Mocap BVH comercial) para rigs Snow v4.2 e Rain v3.2 com crossfade smoothstep, respiração contínua, curvatura natural dos dedos e baking seguro sem autoexec.",
+      "description": "[APOSENTADO para poses FK manuais / CloudRig — use char_rocketbox_native_v1 + anim_nla_native_acting_v1] Biblioteca de retargeting de mocap conversacional real (Quaternius UAL CC0-1.0 + CMU Mocap BVH comercial) para rigs Snow v4.2 e Rain v3.2 com crossfade smoothstep, respiração contínua, curvatura natural dos dedos e baking seguro sem autoexec.",
       "tags": [
         "mocap",
         "animacao",
@@ -1854,6 +1854,170 @@
       "previewThumbnail": null,
       "usedInVideos": [
         "lencol-colchaz-casal-3d-v2"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "char_rocketbox_native_v1",
+      "name": "Personagem Humano Nativo Rocketbox (MIT) v1",
+      "category": "characters",
+      "module": "library/3d/characters/rocketbox_native_v1.py",
+      "entrypoint": "build",
+      "description": "Avatares humanos Microsoft Rocketbox (licença MIT, 115 modelos distintos) com 25 clipes nativos de captura de movimento embutidos no esqueleto Bip01 (zero retargeting) e 68 blendshapes faciais (15 visemas Oculus + 52 ARKit). Substitui o caminho CloudRig aposentado.",
+      "tags": [
+        "humano",
+        "rocketbox",
+        "mit",
+        "nla",
+        "mocap",
+        "visemes",
+        "arkit",
+        "protagonista"
+      ],
+      "params": {
+        "name": {
+          "type": "string",
+          "default": "Char"
+        },
+        "variant": {
+          "type": "string",
+          "default": "bia_casual"
+        },
+        "rotation_z_deg": {
+          "type": "number",
+          "default": 0
+        }
+      },
+      "variants": {
+        "bia_casual": {
+          "avatar": "Female_Adult_08",
+          "gender": "female"
+        },
+        "bia_pink": {
+          "avatar": "Female_Adult_01",
+          "gender": "female"
+        },
+        "bia_party": {
+          "avatar": "Female_Party_02",
+          "gender": "female"
+        },
+        "leo_polo": {
+          "avatar": "Male_Adult_01",
+          "gender": "male"
+        },
+        "leo_casual_dark": {
+          "avatar": "Male_Adult_09",
+          "gender": "male"
+        },
+        "leo_casual_blue": {
+          "avatar": "Male_Adult_16",
+          "gender": "male"
+        }
+      },
+      "subComponents": [
+        "bip01_skeleton",
+        "oculus_visemes_15",
+        "arkit_blendshapes_52",
+        "native_nla_25_clips"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "lencol-colchaz-proof-v4"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "anim_nla_native_acting_v1",
+      "name": "Atuação Nativa por Blender NLA v1",
+      "category": "animations",
+      "module": "library/3d/animations/nla_native_acting_v1.py",
+      "entrypoint": "apply_acting_map_nla",
+      "description": "Reproduz clipes nativos de captura de movimento profissional (talk, listen, idle, wave, sit_chair_idle) via faixas Blender NLA com crossfades suaves a partir de contracts/acting-map.json, garantindo movimento real de clavículas, ombros, coluna, cabeça e braços.",
+      "tags": [
+        "animacao",
+        "nla",
+        "mocap",
+        "nativo",
+        "fluido",
+        "acting-map"
+      ],
+      "params": {
+        "fps": {
+          "type": "number",
+          "default": 24
+        },
+        "blend_frames": {
+          "type": "number",
+          "default": 10
+        }
+      },
+      "variants": {
+        "conversa_em_pe": {
+          "clips": [
+            "talk",
+            "listen",
+            "idle"
+          ],
+          "blend_frames": 10
+        },
+        "conversa_sentada": {
+          "clips": [
+            "sit_chair_idle",
+            "talk",
+            "listen"
+          ],
+          "blend_frames": 12
+        }
+      },
+      "subComponents": [
+        "nla_crossfade_tracks",
+        "acting_map_scheduler"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "lencol-colchaz-proof-v4"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "anim_rhubarb_viseme_v1",
+      "name": "Lip-Sync Rhubarb + Expressões ARKit v1",
+      "category": "animations",
+      "module": "library/3d/animations/rhubarb_viseme_v1.py",
+      "entrypoint": "apply_rhubarb_visemes",
+      "description": "Anima visemas Oculus (AA_VI_00_Sil..AA_VI_14_U) a partir de áudio WAV usando Rhubarb Lip Sync v1.14.0 (MIT) mais piscadas naturais e expressões faciais ARKit (AK_01..AK_52) guiadas por contracts/acting-map.json.",
+      "tags": [
+        "lipsync",
+        "rhubarb",
+        "visemes",
+        "arkit",
+        "facial",
+        "mit"
+      ],
+      "params": {
+        "fps": {
+          "type": "number",
+          "default": 24
+        },
+        "intensity": {
+          "type": "number",
+          "default": 0.95
+        }
+      },
+      "variants": {
+        "dialogo_natural": {
+          "intensity": 0.95,
+          "blink_interval_sec": 3.1
+        }
+      },
+      "subComponents": [
+        "rhubarb_phonetic_cues",
+        "oculus_viseme_driver",
+        "arkit_expression_driver"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "lencol-colchaz-proof-v4"
       ],
       "status": "ready"
     }

@@ -78,3 +78,8 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 - **Rosto/boca/olhar (`library/3d/animations/facial_acting_v1.py`):** execute `apply_acting_map_face()` — visemas pt-BR distintos, `LIMIT_ROTATION` local nos olhos (zero olho virado), olhar no cone frontal e sobrancelhas/pálpebras naturais.
 - **Áudio:** proibido risadas ElevenLabs (`[laughs]`, `haha`/`kkk`, "rindo"/"risinho"); valide com `tools/clean-narration-audio.py --check-script` e limpe silêncios somente com `tools/clean-narration-audio.py`.
 - **QA:** `tools/check-3d-acting-and-grounding.py --acting-map ...` bloqueia tanto estátua morta quanto convulsão/jitter, ouvinte agitado, pulso torcido (`> 65°`), olho virado (`> 32°`) e pés afundados.
+
+## Atuação fluida nativa via Blender NLA (regra permanente — 30/12/2026)
+- **CloudRig (Snow/Rain) com poses FK manuais está APOSENTADO** (gerava ombros travados e tronco rígido).
+- Use personagens com esqueleto nativo de biblioteca profissional de mocap (**`char_rocketbox_native_v1`**, licença MIT) + **`anim_nla_native_acting_v1`** (Blender NLA com blends suaves) + **`anim_rhubarb_viseme_v1`** (Rhubarb Lip Sync -> visemas Oculus + ARKit), mantendo a etapa isolada de `contracts/acting-map.json`.
+- Gate obrigatório: `tools/check-3d-acting-and-grounding.py` exige movimento real de clavículas (`>= 2.5°`) e coluna (`>= 1.2°`), suavidade sem jitter, e **prévia curta em movimento (~5–8 s)** antes do render completo na GPU.

@@ -63,3 +63,8 @@ Leia sob demanda:
 - **Áudio:** proibido risadas ElevenLabs (`[laughs]`, `haha`/`kkk`, "rindo"/"risinho"); valide com `tools/clean-narration-audio.py --check-script` e limpe silêncios somente com `tools/clean-narration-audio.py`.
 - **Cenário e Grounding:** proibido partículas brancas sem contexto em interiores; espaçamento `>= 0.85m` entre personagens e `ground_character_feet()` para pés sempre apoiados no chão.
 - **QA:** `tools/check-3d-acting-and-grounding.py --acting-map ...` permite *holds* e impõe tetos superiores contra convulsão/jitter, ouvinte agitado, pulso torcido (`> 65°`), olho virado (`> 32°`) e pés afundados (`z < -0.025m`).
+
+## Atuação fluida nativa via Blender NLA (regra permanente — 30/12/2026)
+- **CloudRig (Snow/Rain) com poses FK manuais está APOSENTADO** (gerava ombros travados e tronco rígido).
+- Use personagens com esqueleto nativo de biblioteca profissional de mocap (**`char_rocketbox_native_v1`**, licença MIT) + **`anim_nla_native_acting_v1`** (Blender NLA com blends suaves) + **`anim_rhubarb_viseme_v1`** (Rhubarb Lip Sync -> visemas Oculus + ARKit), mantendo a etapa isolada de `contracts/acting-map.json`.
+- Gate obrigatório: `tools/check-3d-acting-and-grounding.py` exige movimento real de clavículas (`>= 2.5°`) e coluna (`>= 1.2°`), suavidade sem jitter, e **prévia curta em movimento (~5–8 s)** antes do render completo na GPU.
