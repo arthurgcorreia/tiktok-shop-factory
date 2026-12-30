@@ -348,3 +348,50 @@ def apply_mocap_sequence(
             "shoulder_l": (0.0, -breath * 0.6, 0.0),
             "shoulder_r": (0.0, breath * 0.6, 0.0),
         }
+        weights = {
+            "spine": 0.45 * inten, "chest": 0.60 * inten, "neck": 0.55 * inten, "head": 0.65 * inten,
+            "shoulder_l": 0.80 * inten, "shoulder_r": 0.80 * inten,
+            "upperarm_l": 0.95 * inten, "upperarm_r": 0.95 * inten,
+            "forearm_l": 1.00 * inten, "forearm_r": 1.00 * inten,
+            "hand_l": 0.85 * inten, "hand_r": 0.85 * inten,
+        }
+        return deltas, offsets, weights
+    ordered = sorted(segments, key=lambda s: int(s["f_start"]))
+    sample_frames = list(range(f_start, f_end + 1, max(1, sample_step)))
+    if f_end not in sample_frames:
+        sample_frames.append(f_end)
+    ident = Quaternion((1.0, 0.0, 0.0, 0.0))
+    for f in sample_frames:
+        active_idx = 0
+        for i, seg in enumerate(ordered):
+            if f >= int(seg["f_start"]):
+                active_idx = i
+        seg_a = ordered[active_idx]
+        d_a, o_a, w_a = _sample_seg(seg_a, f)
+        if active_idx > 0 and blend_frames > 0:
+            dist = f - int(seg_a["f_start"])
+            if 0 <= dist < blend_frames:
+                seg_prev = ordered[active_idx - 1]
+                d_p, o_p, w_p = _sample_seg(seg_prev, f)
+                u = dist / float(blend_frames)
+                alpha = u * u * (3.0 - 2.0 * u)
+                merged_d = {}
+                for role in TARGET_BONE_ORDER:
+                    qp = _slerp_delta(d_p.get(role, ident), w_p.get(role, 1.0))
+                    qa = _slerp_delta(d_a.get(role, ident), w_a.get(role, 1.0))
+                    merged_d[role] = qp.slerp(qa, alpha)
+                merged_o = {}
+                for role in set(o_p) | set(o_a):
+                    vp = o_p.get(role, (0.0, 0.0, 0.0))
+                    va = o_a.get(role, (0.0, 0.0, 0.0))
+                    merged_o[role] = tuple(vp[k] * (1.0 - alpha) + va[k] * alpha for k in range(3))
+                _apply_armature_deltas_exact(arm, rig_key, merged_d, f, base_euler_offsets=merged_o, role_weights=None)
+                continue
+        _apply_armature_deltas_exact(arm, rig_key, d_a, f, base_euler_offsets=o_a, role_weights=w_a)
+    return {
+        "character": char["name"],
+        "rig_key": rig_key,
+        "clipsUsed": [s["clip"] for s in ordered],
+        "licenses": sorted({CLIP_CATALOG[s["clip"]]["license"] for s in ordered}),
+        "framesKeyed": len(sample_frames),
+    }

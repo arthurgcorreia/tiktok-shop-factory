@@ -347,3 +347,54 @@ def apply_seated_bed_base_pose(
     # Neck & head
     key_bone_rot(char, "neck", (head_pitch * 0.35, head_yaw * 0.35, head_roll * 0.3), frame)
     key_bone_rot(char, "head", (head_pitch * 0.65, head_yaw * 0.65, head_roll * 0.7), frame)
+
+    # Arms relaxed & expressive (never T-pose)
+    key_bone_rot(char, "upperarm_l", left_arm, frame)
+    key_bone_rot(char, "upperarm_r", right_arm, frame)
+    key_bone_rot(char, "forearm_l", left_forearm, frame)
+    key_bone_rot(char, "forearm_r", right_forearm, frame)
+
+
+def set_expression(char: Dict[str, object], emotion: str, frame: int, intensity: float = 1.0) -> None:
+    """Set high-level facial expression (brows, eyelids, mouth corners, subtle jaw) on Snow or Rain."""
+    s = float(intensity)
+    presets = {
+        "neutral":     (0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.00),
+        "flirty":      (0.007, 0.004,  0.001,  0.001, 0.013, 0.010, 0.02),
+        "happy":       (0.007, 0.007, -0.002, -0.002, 0.016, 0.016, 0.05),
+        "smug":        (0.009, -0.003,  0.001,  0.002, 0.014, 0.005, 0.02),
+        "shock":       (0.014, 0.014, 0.006, 0.006, -0.004, -0.004, 0.24),
+        "disgust":     (-0.009, -0.007,  0.003,  0.003, -0.011, -0.009, 0.04),
+        "awkward":     (0.008, -0.004, -0.002, -0.002, 0.005, -0.005, 0.04),
+        "indignant":   (-0.010, -0.010, 0.003, 0.003, -0.008, -0.008, 0.06),
+    }
+    bl, br, ll, lr, ml, mr, jaw = presets.get(emotion, presets["neutral"])
+    key_bone_loc(char, "brow_l", (0.0, bl * s, 0.0), frame)
+    key_bone_loc(char, "brow_r", (0.0, br * s, 0.0), frame)
+    key_bone_loc(char, "lid_upper_l", (0.0, ll * s, 0.0), frame)
+    key_bone_loc(char, "lid_upper_r", (0.0, lr * s, 0.0), frame)
+    key_bone_loc(char, "lip_corner_l", (0.0, ml * s, 0.0), frame)
+    key_bone_loc(char, "lip_corner_r", (0.0, mr * s, 0.0), frame)
+    if jaw > 0.0:
+        key_bone_rot(char, "jaw", (jaw * s, 0.0, 0.0), frame)
+
+
+def animate_speech_lipsync(
+    char: Dict[str, object],
+    f_start: int,
+    f_end: int,
+    energy: float = 1.0,
+) -> None:
+    """Animate natural syllable-cadence jaw opening & head micro-nods during spoken dialogue."""
+    if f_end <= f_start + 2:
+        return
+    step = 4
+    key_bone_rot(char, "jaw", (0.0, 0.0, 0.0), max(1, f_start - 1))
+    for i, f in enumerate(range(f_start, f_end, step)):
+        amp = (0.14 + 0.16 * abs(math.sin(i * 1.37 + 0.4))) * energy if (i % 2 == 0) else 0.03
+        key_bone_rot(char, "jaw", (amp, 0.0, 0.0), f)
+    key_bone_rot(char, "jaw", (0.0, 0.0, 0.0), f_end)
+
+
+def add_natural_blinks(char: Dict[str, object], f_start: int, f_end: int, period: int = 75, offset: int = 18) -> None:
+    """Insert crisp 5-frame natural blinks on upper eyelids."""
