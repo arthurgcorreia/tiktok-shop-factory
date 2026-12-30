@@ -28,8 +28,8 @@ Em vez de começar do zero a cada vídeo, toda cena 3D usa a biblioteca em códi
 
 ## 4. Padrão de Qualidade Técnica (régua mínima: `tapete-gelado-cachorro-3d-v1`)
 - **Atuação natural, contida e planejada (`contracts/acting-map.json`):** antes de animar, rode a etapa isolada de planejamento (`tools/validate-acting-map.py`). Personagens têm vida natural (respiração sutil, piscadas, olhar travado sem virar, visemas distintos), nunca estáticos e **nunca em movimento constante/convulsivo** — quem fala faz 1–2 gestos claros nas ênfases e volta ao repouso; quem escuta fica calmo com reações sutis motivadas.
-- **Texturas PBR em tudo:** proibido plástico liso. Use `mat_pbr` (com subsurface na pele), `mat_tile_floor`, `knit_clay`, madeira, metal escovado e mapas de rugosidade/bump.
-- **Câmera viva e edição dinâmica:** câmera sempre em movimento (30 fps), ângulos variados, cortes a cada 2–3 s, `AgX Punchy`, luz de 3 pontos.
+- **Visual dos bonequinhos (prioridade):** Massinha original, limpa, colorida, fosca e macia (`clay3d.clay`), como em `corda-pular-3d-v1` e no Kokeshi. Preserve os materiais do componente: não aplique texturas realistas, micro-relevo ou `cinematic_craft_v1` nos bonequinhos. Use `setup_bonequinho_scene()` de `clay_bonequinho_v1` (Cycles, cor `Standard`, luz de estúdio macia original e cenário colorido), variando as cores e os objetos do cenário. Outros cenários e objetos podem ter texturas discretas, sem mudar esse visual.
+- **Câmera viva e edição dinâmica:** câmera sempre em movimento (30 fps), ângulos variados, cortes a cada 2–3 s, cor `Standard`, luz de estúdio original e macia nas cenas com bonequinhos.
 - **Áudio impecável:** roteiro multi-voz (1–3 vozes, `narrationPlan` + `voiceSegments` com emoção e entonação linha a linha, ElevenLabs `eleven_v4`), **SFX em toda animação/movimento** e música no mix.
 - **Render econômico:** RunPod GPU econômica (RTX 3070 primeiro, Community Cloud primeiro, encerrar pod após uso), `720x1280`, `6` amostras, `OIDN`, `--existing skip`.
 - **Capa dedicada:** `s_cover()` + `docs/CAPA_PADRAO.md`, produto em foto original real, título legível fora do rosto, `cover.jpg` ≤ 300 KB.

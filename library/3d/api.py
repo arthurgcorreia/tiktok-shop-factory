@@ -116,6 +116,12 @@ def resolve_params(
                 f"(disponíveis: {', '.join(sorted(variants)) or 'nenhuma'})"
             )
         resolved.update(deepcopy(variants[variant]))
+        if component_id == "char_clay_bonequinho_v1":
+            resolved["variant"] = variant
+    elif component_id == "char_clay_bonequinho_v1" and overrides and overrides.get("variant"):
+        selected = overrides["variant"]
+        if selected in (comp.get("variants") or {}):
+            resolved.update(deepcopy(comp["variants"][selected]))
     if overrides:
         for k, v in overrides.items():
             if k in params_schema:

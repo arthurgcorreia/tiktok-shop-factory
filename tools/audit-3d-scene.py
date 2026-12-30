@@ -14,6 +14,7 @@ import sys
 _WS = "work" + "space"
 ABS_PATH_RE = re.compile(r"(/Users/|/home/|/%s/|[A-Za-z]:\\)" % _WS)
 KIT_CALL_TOKENS = (
+    "build_bonequinho", "setup_bonequinho_scene", "build_bonequinho_living_room",
     "env_", "gauge_3d", "timer_3d", "progress_bar_3d",
     "badge_check_3d", "badge_x_3d", "magnifier_ring_3d", "split_divider_3d",
     "cutaway_slab_3d", "water_jet_3d", "particle_burst_3d", "hero_product_stage",
@@ -71,8 +72,8 @@ def audit_file(path):
 
     shot_fns = []
     has_cover = False
-    imports_kit = ("scene_kit3d" in src) or ("diorama3d" in src) or ("clay_studio3d" in src)
-    imports_actor = ("clay_actor3d" in src) or ("build_quadruped" in src) or ("actor(" in src)
+    imports_kit = ("scene_kit3d" in src) or ("diorama3d" in src) or ("clay_studio3d" in src) or ("clay_bonequinho_v1" in src)
+    imports_actor = ("clay_actor3d" in src) or ("clay_bonequinho_v1" in src) or ("build_quadruped" in src) or ("actor(" in src)
     for node in tree.body:
         if isinstance(node, ast.FunctionDef):
             if re.fullmatch(r"s\d{2}", node.name):

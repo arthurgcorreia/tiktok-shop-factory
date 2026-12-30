@@ -24,7 +24,7 @@ Quando `story.json > componentMap.created` pedir uma peça nova:
 1. Crie um arquivo Python limpo e autossuficiente em `library/3d/<categoria>/<nome_v1>.py`.
 2. Exponha uma função entrypoint clara com **parâmetros editáveis** (cor, escala, estilo, frames, mood, texto de estampa quando aplicável).
 3. Separe **sub-componentes animáveis** com pivots próprios (ex.: olhos, pálpebras, sobrancelhas, boca/visemas, mãos, peças móveis de props) e aterre personagens em `z=0`.
-4. Aplique **materiais PBR texturizados** (`library/3d/materials/`) — proibido plástico liso.
+4. **Visual dos bonequinhos (prioridade):** Massinha original, limpa, colorida, fosca e macia (`clay3d.clay`), como em `corda-pular-3d-v1` e no Kokeshi. Preserve os materiais do componente: não aplique texturas realistas, micro-relevo ou `cinematic_craft_v1` nos bonequinhos. Use `setup_bonequinho_scene()` de `clay_bonequinho_v1` (Cycles, cor `Standard`, luz de estúdio macia original e cenário colorido), variando as cores e os objetos do cenário. Outros cenários e objetos podem ter texturas discretas, sem mudar esse visual.
 5. Registre o componente em `library/3d/registry.json` com:
    - `id` único (`<cat>_<nome>_v1`), `category`, `module`, `entrypoint`, `tags`
    - `params` com tipos, defaults e enums/limites

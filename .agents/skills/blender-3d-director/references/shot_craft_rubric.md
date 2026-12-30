@@ -8,8 +8,8 @@ Antes de disparar o render completo, confira CADA frame de teste com esta lista:
 | Cenário | Personagem solto no chão chapado | Diorama completo (`diorama3d`) com profundidade, móveis, luz e props |
 | Personagem | Olho chapado, pose morta, peça solta | Clay com catchlight, respiração/idle, patas ou pés no chão |
 | Mecanismo | Caixa simples colorida | Corte da anatomia/efeito/fenômeno, nunca do produto |
-| Materiais | Plástico liso uniforme | PBR clay com subsurface/coat (`mat_pbr`) |
-| Iluminação | Tudo plano e lavado | `set_world_and_lights` hot/cool/studio, AgX Punchy |
+| Materiais | Visual diferente dos bonequinhos originais ou textura realista sobre eles | Massinha original limpa, colorida e macia (`clay3d.clay`) |
+| Iluminação | Tudo cinza e apagado | `setup_bonequinho_scene()`, cor `Standard`, luz macia e cenário colorido |
 | Reveal do produto | Foto pequena perdida no espaço | `hero_photo` / foto original nítida no diorama preenchido |
 | Capa (`s_cover`) | Frame cru com texto em cima | Composição própria, alto contraste, rosto livre e título na área segura superior |
 | Cuidado legal/regras | Zero imagem IA; produto recriado/modelado em código ou com parte interna inexistente | 100% procedural no contexto + produto só pela foto original real recortada |

@@ -4,7 +4,7 @@ description: >-
   Produz de ponta a ponta um vídeo 3D TikTok Shop Brasil no padrão único 100% 3D (5 vídeos/dia):
   garimpo de produto viral (>=50k views), planejamento de historinha original identificável
   (contracts/story.json), reuso e evolução da biblioteca paramétrica library/3d/, roteiro
-  multi-voz ElevenLabs eleven_v4, direção 3D com texturas PBR e sub-componentes 100% animados,
+  multi-voz ElevenLabs eleven_v4, direção 3D com massinha original limpa e colorida e sub-componentes 100% animados,
   easter eggs sutis de meme BR, render econômico no RunPod, SFX em todo movimento, capa dedicada,
   QA completo e entrega no app PWA.
 ---
@@ -19,7 +19,7 @@ description: >-
 Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 - `tiktok-3d-storyteller` (para criar `contracts/story.json` e o roteiro multi-voz)
 - `blender-component-library` (para mapear, reutilizar e expandir `library/3d/`)
-- `blender-3d-director` (para direção de cena, texturas PBR, câmera e animação)
+- `blender-3d-director` (para direção de cena, massinha original, câmera e animação)
 
 ## 1. Preparar worktree e fila
 1. `git fetch origin` e crie um worktree isolado (`git worktree add .worktrees/producao-<slug> -b agente/producao/<slug> origin/main`).
@@ -53,7 +53,7 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 4. Valide `factory script <slug>` e gere áudio com `factory voice <slug>` (ElevenLabs `eleven_v4`).
 
 ## 6. Direção 3D, auditoria e render econômico
-1. Ative `blender-3d-director` para montar `sNN()` + `s_cover()` usando `tsf/library3d.py`, texturas PBR em tudo, câmera viva a 30 fps e todos os sub-componentes animados.
+1. Ative `blender-3d-director` para montar `sNN()` + `s_cover()` usando `tsf/library3d.py`, massinha original limpa, colorida e macia com a iluminação original (`setup_bonequinho_scene()`), câmera viva a 30 fps e todos os sub-componentes animados.
 2. Rode `factory blender <slug>` e `python3 tools/audit-3d-scene.py work/<slug>/blender/<slug_underscore>_3d.py`.
 3. Renderize frames `--test` nos shots-chave e `s_cover:1`, inspecione visualmente e corrija antes do render completo.
 4. Render completo: Grok Bot usa RunPod GPU econômica (`--backend runpod`, RTX 3070 primeiro, Community Cloud primeiro, **encerrar pod ao terminar**); Antigravity usa `--backend local-cpu`. Configuração fixa: `720x1280`, `6` amostras, `OIDN`, `--existing skip`.

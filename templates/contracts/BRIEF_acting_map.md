@@ -3,7 +3,7 @@
 > **Desde 30/12/2026 (15:21 BRT, decisão do Arthur): bonequinhos simples de massinha são o elenco padrão** (substitui a regra das 14:40). Produções 3D novas usam `schemaVersion: "2.0"` (abaixo), de forma leve. O formato `1.0` descrito mais adiante é legado e só vale como histórico.
 
 ## schemaVersion 2.0 — bonequinhos simples de massinha (e animais, objetos, mascotes, explicativos)
-Para bonequinhos (`subjectKind: "clay_bonequinho"`), o mapa é **leve**: poucas ações simples e suaves por plano (respirar, piscar, virar a cabeça, acenar, apontar, pular com squash leve, trocar expressão da boca), cada uma com tempo e motivo. Lip-sync e mocap não são exigidos.
+Para bonequinhos (`subjectKind: "clay_bonequinho"`), o mapa é **leve**: poucas ações simples e suaves por plano (respirar, piscar, virar a cabeça, acenar, apontar, pular suavemente, trocar expressão da boca), cada uma com tempo e motivo. Lip-sync e mocap não são exigidos.
 Rode a etapa em **contexto limpo e isolado**, recebendo apenas o roteiro com tempos, os sujeitos em cena (animal, objeto, mascote, elemento explicativo) e o staging. Não anime nada antes de validar o mapa.
 
 Para cada beat e **cada sujeito em cena, inclusive quem não está falando**, preencha `beats[].motion[Sujeito]`:

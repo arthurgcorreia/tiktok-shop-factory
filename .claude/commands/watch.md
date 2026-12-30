@@ -33,3 +33,4 @@ Nos vídeos 3D novos, o elenco padrão são os bonequinhos simples de massinha (
 10. **Movimento simples, suave e com propósito:** bonequinhos com movimentos suaves e com easing, sem tremor, sem rigidez estranha, sem movimento constante; ninguém congelado o plano inteiro. Lip-sync não é exigido; a boca simples pode mudar de expressão.
 11. **Ritmo e explicação:** narração conduzindo, planos curtos alternando o bonequinho com closes 3D explicativos, história original com gancho forte.
 12. **Fidelidade ao mapa de atuação v2.0** e qualidade técnica geral comparada ao benchmark https://www.instagram.com/reel/DhahZh3h7YT/.
+13. **Visual fiel aos originais:** bonequinhos com a mesma massinha limpa, colorida e macia, cenário colorido e luz macia dos vídeos `corda-pular-3d-v1` e Kokeshi. Não reprove esses bonequinhos por não terem textura realista. Confira frente e 3/4: braço acenando para fora, sem atravessar a cabeça; cabelo e barba sem cobrir os olhos ou a boca.

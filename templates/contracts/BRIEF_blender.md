@@ -13,7 +13,7 @@ Leia a seção "O que a retenção mostrou" (o CLI cola abaixo, a partir de `ana
 
 ## Checklist prático por shot
 1. Leia `desc`/`kind` no `timeline.json` e o que a voz diz naquele trecho.
-2. Abra com `studio_shot('hot'|'cool'|'studio')` (AgX Punchy + luz de 3 pontos) e monte o diorama. Varie paleta e props.
+2. Nas cenas com bonequinhos, importe `clay_bonequinho_v1` (`library/3d/characters`) e abra com `setup_bonequinho_scene()`: massinha original, limpa, colorida e macia, cor `Standard` e luz macia. A sala original pode ser desligada com `living_room=False` para montar outro cenário colorido. Varie paleta e props; não aplique texturas realistas nos bonequinhos. Para outras cenas, `studio_shot('hot'|'cool'|'studio')` continua disponível.
 3. Câmera sempre se movendo a 30 fps (`cam_look` + `CS.move_camera`). Registre todo movimento/aparição com `EV`/`EVF`.
 4. Personagem clay aterrado em z=0, olhos com brilho, respiração/idle. Sem humano de blocos.
 5. Corte transversal só da anatomia, do efeito ou do fenômeno — **nunca** do produto.

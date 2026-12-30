@@ -14,7 +14,7 @@ O objetivo é ficar **mais rápido, mais consistente e mais barato em tokens/tem
 - `accessories/` — óculos, bonés, relógios, fones, mochilas, correntes.
 - `props/` — objetos de cena e efeitos visuais (caneca, espelho, ventilador, planta, ondas de odor/calor, brilhos).
 - `sets/` — ambientes reutilizáveis (sala de estar, banheiro, cafeteria, quarto, escritório, academia).
-- `materials/` — materiais PBR texturizados (pele com subsurface, tecido/malha, madeira, azulejo, metal, vidro, cartão de foto real do produto). **Proibido plástico liso sem textura.**
+- `materials/` — materiais PBR texturizados (pele com subsurface, tecido/malha, madeira, azulejo, metal, vidro, cartão de foto real do produto). Para os bonequinhos e seus cenários, preserve a massinha original limpa, colorida e macia (`clay3d.clay`); não aplique texturas realistas neles.
 - `expressions/` — olhos com catchlight, pálpebras, bocas/visemas e presets de expressão facial.
 - `animations/` — loops e clipes reutilizáveis (respiração, piscada, fala/lip-sync, idle de cabeça, gestos de mão, movimentos de câmera).
 - `previews/` — miniaturas (`<id>.png`) renderizadas de cada componente.
@@ -64,7 +64,7 @@ O padrão de referência de acabamento e carisma é o cachorro de `tapete-gelado
    - Proporção estilizada carismática (cabeça ~1:4.5 da altura total, silhueta limpa em Subsurf nível 2, pés aterrados em `z=0`).
    - Parâmetros obrigatórios: `body_type` (`slim` | `average` | `athletic` | `stocky`), `skin_tone`, `height_scale`, `head_shape` (`round` | `oval` | `square`).
    - **Sub-componentes obrigatoriamente separados e animáveis:** `head_pivot`, `eye_l`, `eye_r`, `eyelid_l`, `eyelid_r`, `brow_l`, `brow_r`, `mouth_rig` (visemas `rest/A/E/I/O/U/smile/frown/shock`), `torso_breathe`, `arm_l`, `arm_r`, `hand_l`, `hand_r`, `leg_l`, `leg_r`.
-   - Material PBR com `subsurface` e micro-textura de pele (nunca plástico liso).
+   - Bonequinhos: use `char_clay_bonequinho_v1` e preserve sua massinha original, limpa e macia, com pele em `subsurface`; sem micro-textura realista.
 2. **Pacote inicial de variações combináveis (criar 2–3 variantes por categoria conforme a primeira história pedir):**
    - `hair/`: `hair_short_textured_v1`, `hair_curly_volume_v1`, `hair_ponytail_v1`.
    - `beards/`: `beard_stubble_v1`, `beard_mustache_v1`, `beard_full_short_v1`.

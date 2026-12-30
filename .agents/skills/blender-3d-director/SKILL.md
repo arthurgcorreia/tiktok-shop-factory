@@ -2,7 +2,7 @@
 name: blender-3d-director
 description: >-
   Dirige, escreve e revisa cenas 3D no Blender para historinhas originais do tiktok-shop-factory.
-  Garante reuso da biblioteca paramétrica library/3d/, texturas PBR reais (zero plástico liso),
+  Garante reuso da biblioteca paramétrica library/3d/, massinha original limpa, colorida e macia,
   todos os sub-componentes animados (olhos, boca, sobrancelhas, mãos, respiração), câmera viva,
   easter eggs sutis de meme BR, produto apenas em imagens oficiais originais do produto exato (nunca vídeo de terceiro/vendedor no 3D) e auditoria pré-render.
 ---
@@ -29,9 +29,9 @@ Leia sob demanda:
 - Props de cena também precisam ter vida quando relevantes (ventilador girando, vapor/ondas subindo, brilho pulsando, reflexo de luz).
 - Todo movimento relevante emite marcação `EV`/`EVF` para sincronizar o SFX.
 
-## 3. Texturas PBR em tudo (proibido plástico liso)
-- Aplique materiais texturizados de `library/3d/materials/` (`mat_pbr` com `subsurface` na pele, `knit_clay` em roupas/estofados, `mat_tile_floor` em pisos, madeira/metal com variação de `roughness` e bump).
-- Iluminação de estúdio em 3 pontos com `AgX Punchy`, profundidade de campo sutil e cenário preenchido (zero céu/fundo morto).
+## 3. Materiais e iluminação
+- **Visual dos bonequinhos (prioridade):** Massinha original, limpa, colorida, fosca e macia (`clay3d.clay`), como em `corda-pular-3d-v1` e no Kokeshi. Preserve os materiais do componente: não aplique texturas realistas, micro-relevo ou `cinematic_craft_v1` nos bonequinhos. Use `setup_bonequinho_scene()` de `clay_bonequinho_v1` (Cycles, cor `Standard`, luz de estúdio macia original e cenário colorido), variando as cores e os objetos do cenário. Outros cenários e objetos podem ter texturas discretas, sem mudar esse visual.
+- Mantenha o cenário preenchido e colorido (zero fundo vazio).
 
 ## 4. Easter eggs sutis de meme BR
 - Integre o(s) detalhe(s) planejado(s) em `story.json > memeEasterEggs` de forma orgânica na cena (ex.: estampa discreta `67` na camiseta, adesivo `farmando aura` na caneca ou pôster ao fundo).
@@ -51,7 +51,7 @@ Leia sob demanda:
 - Valide todas as cenas com `tools/check-3d-acting-and-grounding.py` antes do render final e passe pelo `/watch` (`skills/watch/scripts/watch_local.py`) ao final.
 
 ## Benchmark de Craft Visual (`DhahZh3h7YT`)
-- Sempre aplique `mat_cinematic_craft_v1` (micro-bump + AO + variação de roughness + AgX + Fog Glow + micro-partículas sutis + DOF f/2.0-2.8).
+- Nas cenas com bonequinhos, mantenha a massinha e a iluminação originais; não aplique `mat_cinematic_craft_v1` nem texturas realistas nos bonequinhos.
 - Enquadramento limpo sem cortar personagens nas bordas, cabelo fora do rosto, anatomia coesa e zero retângulos de produto colados sobre corpos.
 
 ## Humanos de estúdio (`char_studio_human_v1`)

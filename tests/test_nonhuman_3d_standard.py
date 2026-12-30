@@ -119,6 +119,19 @@ class TestBonequinhoStandard(unittest.TestCase):
         for fn in ("build_bonequinho", "animate_idle", "animate_blink", "animate_head_turn", "animate_wave", "animate_hop"):
             self.assertIn("def " + fn, src)
 
+    def test_library_api_preserves_selected_bonequinho_variant(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("bonequinho_library_api", REPO / "library/3d/api.py")
+        api = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(api)
+        comp = api.get_component("char_clay_bonequinho_v1")
+        for variant in comp["variants"]:
+            p = api.resolve_params("char_clay_bonequinho_v1", variant=variant)
+            self.assertEqual(p["variant"], variant)
+            self.assertIsNone(p["colors"])
+        p = api.resolve_params("char_clay_bonequinho_v1", variant="moca_cabelo_longo", overrides={"pose": "wave"})
+        self.assertEqual(p["pose"], "wave")
+
     def test_story_accepts_bonequinho_cast_and_still_blocks_retired_humans(self):
         vs = _load("validate-story.py")
         self.assertIn("clay_bonequinhos", vs.CAST_FORMATS)
