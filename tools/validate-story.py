@@ -22,8 +22,15 @@ BANNED_RE = re.compile(
     r"add_stylized_diorama_human|DioramaHuman",
     re.IGNORECASE,
 )
-DOUBLE_ENTENDRE_RE = re.compile(
-    r"\b(safadeza|duplo sentido|insinua[cç][aã]o sexual|putaria|sexy)\b",
+# Desde 30/12/2026 (02:37 BRT, pedido do Arthur): malícia / flerte / duplo sentido leve são permitidos
+# dentro do limite TikTok-safe (adultos vestidos, humor sugestivo). Proibido apenas conteúdo explícito/nudez.
+EXPLICIT_UNSAFE_RE = re.compile(
+    r"\b(nudez|pornografia|sexo expl[ií]cito|genit[aá]lia|menor de idade)\b",
+    re.IGNORECASE,
+)
+PRODUCT_VIDEO_EXT_RE = re.compile(r"\.(mp4|mov|webm|mkv|avi|m4v)(\?|$)", re.IGNORECASE)
+PRODUCT_VIDEO_WORD_RE = re.compile(
+    r"\b(v[ií]deo do vendedor|v[ií]deo de terceiro|product video|clipe do produto|b-roll do produto)\b",
     re.IGNORECASE,
 )
 FIXED_OPENING_RE = re.compile(r"eu sei que voc[eê]", re.IGNORECASE)
@@ -64,7 +71,15 @@ def validate_story_data(data, registry_ids=None):
         errors.append("PROIBIDO modelar o produto em 3D (product.modeledIn3D deve ser false)")
     sources = prod.get("realMediaSources") or []
     if not isinstance(sources, list) or len(sources) < 2:
-        errors.append("product.realMediaSources precisa ter pelo menos 2 fontes reais do produto exato")
+        errors.append("product.realMediaSources precisa ter pelo menos 2 imagens oficiais originais do produto exato")
+    else:
+        for s_idx, src_item in enumerate(sources):
+            s_txt = str(src_item or "").strip()
+            if PRODUCT_VIDEO_EXT_RE.search(s_txt) or PRODUCT_VIDEO_WORD_RE.search(s_txt):
+                errors.append(
+                    f"product.realMediaSources[{s_idx}]: PROIBIDO vídeo de produto no 3D ({s_txt}); "
+                    "use apenas imagens oficiais originais do produto exato"
+                )
     if len(str(prod.get("painPoint") or "").strip()) < 10:
         errors.append("product.painPoint muito curto ou ausente")
     if len(str(prod.get("solutionRole") or "").strip()) < 10:
@@ -129,16 +144,14 @@ def validate_story_data(data, registry_ids=None):
     if "product_solution" in phases_seen and not product_beat_ok:
         errors.append("beat de 'product_solution' precisa declarar productRealMedia: true")
 
-    # 5. Meme easter eggs (pequenos, criativos, zero duplo sentido)
+    # 5. Meme easter eggs (pequenos, criativos, TikTok-safe)
     eggs = data.get("memeEasterEggs") or []
     if not isinstance(eggs, list) or not eggs:
         errors.append("memeEasterEggs precisa ter ao menos 1 detalhe/easter egg sutil (ex.: 67, farmando aura)")
     for idx, egg in enumerate(eggs):
-        if egg.get("noDoubleEntendre") is not True:
-            errors.append(f"memeEasterEggs[{idx}]: noDoubleEntendre precisa ser true")
         joined = " ".join(str(egg.get(k) or "") for k in ("meme", "placement", "subtletyNote"))
-        if DOUBLE_ENTENDRE_RE.search(joined):
-            errors.append(f"memeEasterEggs[{idx}]: texto sugere duplo sentido/insinuação (proibido)")
+        if EXPLICIT_UNSAFE_RE.search(joined):
+            errors.append(f"memeEasterEggs[{idx}]: conteúdo explícito/inseguro para o TikTok (proibido)")
 
     # 6. Mapa de componentes (reuso + criação parametrizada)
     cmap = data.get("componentMap") or {}

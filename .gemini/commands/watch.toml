@@ -1,0 +1,8 @@
+# Wrapper portátil gerado por scripts/sync_agent_docs.py. Fonte única: docs/commands/watch.md + AGENTS.md.
+description = "Assiste um vídeo local (frames + transcrição alinhados na linha do tempo via ffmpeg + faster-whisper, vendored de bradautomates/claude-video MIT) e produz revisão crítica obrigatória em qa/watch-review.md."
+prompt = """
+Execute o fluxo /watch do repositório tiktok-shop-factory para o link/argumento: {{args}}
+
+1. Leia integralmente AGENTS.md e docs/commands/watch.md.
+2. Cumpra todas as regras obrigatórias, validações e portões de QA descritos em docs/commands/watch.md.
+"""

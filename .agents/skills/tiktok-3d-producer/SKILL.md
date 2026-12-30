@@ -36,7 +36,7 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
    - Situação cotidiana universal (*"caraca, isso acontece comigo"*).
    - Personagens com personalidade própria e **sub-componentes 100% animados** (olhos, piscada, boca/visemas, sobrancelhas, mãos, respiração).
    - Beats com câmera viva, SFX em cada movimento e entrada do **produto real** como solução.
-   - **1+ easter egg sutil de meme BR** (ex.: estampa `67` / `six seven`, caneca `farmando aura`), sempre discreto e com **zero duplo sentido**.
+   - **1+ easter egg sutil de meme BR** (ex.: estampa `67` / `six seven`, caneca `farmando aura`), sempre discreto e com **malícia leve e humor sugestivo permitidos dentro do limite TikTok-safe (adultos vestidos, zero nudez ou sexo explícito)**.
    - `componentMap` separando `reused` (IDs de `library/3d/registry.json`) e `created` (peças novas com ≥ 2 variantes).
    - `texturesAndLighting` com `noFlatPlastic: true`.
 2. Valide com `python3 tools/validate-story.py work/<slug>/contracts/story.json`.
@@ -65,3 +65,6 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 ## 8. Entrega (ou revisão no chat)
 1. Se o Arthur pediu revisão no chat antes do app, **não** dê push em `deliveries/<slug>/`.
 2. Caso contrário: `factory deliver <slug>`, copie `deliveries/<slug>/` (`video-web.mp4` ≤ 8 MB, `cover.jpg` ≤ 300 KB, `card.json` com `referenceUrl` e `audioUrl` se aplicável, `deliverable.json`), registre o gancho em `analytics/GANCHOS.md` e `analytics/ganchos.json`, atualize `usedInVideos` em `library/3d/registry.json`, rode `scripts/run-guards.py` + testes, faça merge/push na `main` e `factory queue done`.
+
+## Portão final obrigatório: `/watch`
+- Rode `python3 skills/watch/scripts/watch_local.py work/<slug>/app/video-web.mp4 --out-dir work/<slug>/qa/watch --fps 0.6 --lang pt`, assista todos os frames + transcrição e grave `deliveries/<slug>/qa/watch-review.md` com `VEREDITO: APROVADO`.

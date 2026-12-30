@@ -4,7 +4,7 @@ description: >-
   Dirige, escreve e revisa cenas 3D no Blender para historinhas originais do tiktok-shop-factory.
   Garante reuso da biblioteca paramétrica library/3d/, texturas PBR reais (zero plástico liso),
   todos os sub-componentes animados (olhos, boca, sobrancelhas, mãos, respiração), câmera viva,
-  easter eggs sutis de meme BR, produto apenas em fotos/vídeos reais e auditoria pré-render.
+  easter eggs sutis de meme BR, produto apenas em imagens oficiais originais do produto exato (nunca vídeo de terceiro/vendedor no 3D) e auditoria pré-render.
 ---
 
 > **Desde 29/12/2026 (22:46 BRT):** toda produção padrão é **100% 3D** contando **historinhas originais** (`contracts/story.json`) montadas com `library/3d/` (`tsf/library3d.py`). `tapete-gelado-cachorro-3d-v1` é a régua mínima de qualidade técnica.
@@ -44,3 +44,7 @@ Leia sob demanda:
 - Câmera sempre em movimento suave ou dinâmico a 30 fps (TRACK_TO, órbita, push-in, whip-pan rítmico nos cortes a cada 2–3 s).
 - Capa dedicada em `s_cover()`: título fora do rosto, foto real do produto em destaque.
 - Rode `python3 tools/audit-3d-scene.py` e inspecione frames `--test` antes do render no RunPod.
+
+## Atuação de corpo inteiro e zero flutuação
+- Personagens devem ser atraentes, claramente distintos e atuar com o corpo inteiro (cabeça, tronco, ombros, braços, mãos, olhar, reações do ouvinte — nunca só lip-sync).
+- Valide todas as cenas com `tools/check-3d-acting-and-grounding.py` antes do render final e passe pelo `/watch` (`skills/watch/scripts/watch_local.py`) ao final.

@@ -70,7 +70,7 @@
             "minLength": 5
           },
           "minItems": 2,
-          "description": "Pelo menos 2 fontes/fotos/vídeos reais do produto exato (nunca modelar em 3D)"
+          "description": "Pelo menos 2 imagens oficiais originais do produto exato (PROIBIDO vídeo de terceiro/vendedor no 3D e nunca modelar em 3D)"
         },
         "modeledIn3D": {
           "type": "boolean",
@@ -292,8 +292,7 @@
           "meme",
           "placement",
           "shot",
-          "subtletyNote",
-          "noDoubleEntendre"
+          "subtletyNote"
         ],
         "properties": {
           "meme": {

@@ -174,6 +174,37 @@ def check_delivery(folder):
             )
             if vproc.returncode != 0:
                 errors.append("%s: element-map.json inválido (%s)" % (slug, (vproc.stdout + vproc.stderr).strip()))
+    # Desde 30/12/2026 (02:37 BRT, pedido do Arthur):
+    # (1) /watch obrigatório com artefato qa/watch-review.md e VEREDITO: APROVADO
+    # (2) Em entregas 3D novas, produto SOMENTE por imagens oficiais originais (proibido vídeo de produto)
+    V4_CUTOFF = "2026-12-30T05:30"
+    is_new_v4 = (not legacy) and (created >= V4_CUTOFF)
+    watch_review = os.path.join(folder, "qa", "watch-review.md")
+    if is_new_v4:
+        if not os.path.isfile(watch_review):
+            errors.append("%s: falta qa/watch-review.md (revisão crítica obrigatória via /watch)" % slug)
+        else:
+            wr_txt = open(watch_review, encoding="utf-8").read()
+            if len(wr_txt.strip()) < 120:
+                errors.append("%s: qa/watch-review.md muito curto para revisão crítica real" % slug)
+            if "VEREDITO: APROVADO" not in wr_txt.upper():
+                errors.append("%s: qa/watch-review.md sem 'VEREDITO: APROVADO'" % slug)
+            if "VEREDITO: REPROVADO" in wr_txt.upper():
+                errors.append("%s: qa/watch-review.md reprovado (corrigir antes de entregar)" % slug)
+    is_3d = str(deliverable.get("format") or "").startswith("3d") or ("-3d-" in slug)
+    if is_new_v4 and is_3d:
+        import re as _re
+        _vid_re = _re.compile(r"\.(mp4|mov|webm|mkv|avi|m4v)(\?|$)", _re.IGNORECASE)
+        p_sources = deliverable.get("productMediaSources") or []
+        story_p = os.path.join(folder, "contracts", "story.json")
+        if os.path.isfile(story_p):
+            try:
+                p_sources = list(p_sources) + list((_load(story_p).get("product") or {}).get("realMediaSources") or [])
+            except Exception:
+                pass
+        for ps in p_sources:
+            if _vid_re.search(str(ps or "")):
+                errors.append("%s: entrega 3D usa vídeo de produto (%s) — PROIBIDO (use apenas imagens oficiais originais)" % (slug, ps))
     return errors
 
 

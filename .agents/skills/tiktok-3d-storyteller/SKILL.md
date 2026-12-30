@@ -4,7 +4,7 @@ description: >-
   Cria historinhas originais identificáveis (contracts/story.json) e roteiros multi-voz para
   vídeos 3D TikTok Shop Brasil. Transforma um produto viral comprovado (>=50k views) em uma
   situação cotidiana universal ("caraca, isso acontece comigo") com personagens com personalidade,
-  entrada natural do produto real como solução e easter eggs sutis de meme BR sem duplo sentido.
+  entrada natural do produto real como solução e easter eggs sutis de meme BR malícia leve e humor sugestivo permitidos dentro do limite TikTok-safe (adultos vestidos, zero nudez ou sexo explícito).
 ---
 
 # Roteirista de Historinhas 3D Originais (`tiktok-3d-storyteller`)
@@ -21,14 +21,14 @@ Use esta skill **sempre antes** de escrever o roteiro falado ou abrir o Blender 
 3. Estruture os beats em `work/<slug>/contracts/story.json` (`templates/contracts/story.schema.json`):
    - `hook` (0–2 s): joga o espectador direto na ação/perrengue. Sem cara de comercial, sem frase fixa (proibido `"Eu sei que você..."`), consultando `analytics/GANCHOS.md`.
    - `setup` + `escalation`: o personagem tenta resolver do jeito errado que todo mundo faz e piora.
-   - `turning_point` + `product_solution`: o **produto real** entra como a solução limpa e óbvia (`productRealMedia: true`, sempre em fotos/vídeos reais de ≥ 2 fontes).
+   - `turning_point` + `product_solution`: o **produto real** entra como a solução limpa e óbvia (`productRealMedia: true`, sempre em imagens oficiais originais do produto exato (nunca vídeo de terceiro/vendedor no 3D) de ≥ 2 fontes).
    - `payoff` + `cta`: resultado satisfatório na história + CTA leve para o carrinho laranja + pergunta que convida a comentar.
 
 ## 3. Easter eggs sutis de meme BR (atenção e comentários)
 - Inclua **pelo menos 1 detalhe pequeno** em roupa, caneca, pôster, celular ou prop de fundo que quem repara comenta (ex.: estampa `67` / `six seven`, caneca `farmando aura`, gírias atuais da internet BR).
 - Regras rígidas:
   - Discreto e bem-humorado — nunca vira o assunto principal do vídeo.
-  - **Zero duplo sentido**, leve safadeza ou insinuação sexual (`noDoubleEntendre: true`).
+  - **malícia leve e humor sugestivo permitidos dentro do limite TikTok-safe (adultos vestidos, zero nudez ou sexo explícito)**, leve safadeza ou insinuação sexual (`noDoubleEntendre: true`).
 
 ## 4. Mapeamento obrigatório de componentes e sub-componentes
 - Consulte `library/3d/registry.json` (`tsf/library3d.py`) e preencha `componentMap.reused` e `componentMap.created` (toda peça nova deve planejar **≥ 2 variantes**).

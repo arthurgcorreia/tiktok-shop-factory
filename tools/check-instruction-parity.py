@@ -32,6 +32,10 @@ REQUIRED_FILES = [
     os.path.join("tools", "validate-story.py"),
     os.path.join(".agents", "skills", "tiktok-3d-storyteller", "SKILL.md"),
     os.path.join(".agents", "skills", "blender-component-library", "SKILL.md"),
+    os.path.join("docs", "commands", "watch.md"),
+    os.path.join("skills", "watch", "SKILL.md"),
+    os.path.join("skills", "watch", "scripts", "watch_local.py"),
+    os.path.join("tools", "check-3d-acting-and-grounding.py"),
 ]
 
 INSTRUCTION_GLOBS_ROOTS = [
@@ -93,6 +97,8 @@ REQUIRED_IN_AGENTS = [
     "tS45q0QcrDHqHoaWdCDR",
     "element-map.json",
     "validate-element-map.py",
+    "/watch",
+    "check-3d-acting-and-grounding.py",
 ]
 
 

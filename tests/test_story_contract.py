@@ -175,11 +175,20 @@ class TestStoryContract(unittest.TestCase):
         errs = self.mod.validate_story_data(s)
         self.assertTrue(any("abertura fixa" in e for e in errs), errs)
 
-    def test_rejects_double_entendre_easter_egg(self):
+    def test_allows_playful_malicia_and_rejects_explicit_content(self):
         s = _valid_story()
-        s["memeEasterEggs"][0]["noDoubleEntendre"] = False
+        s["memeEasterEggs"][0].pop("noDoubleEntendre", None)
+        s["memeEasterEggs"][0]["subtletyNote"] = "Clima de casal com malícia leve TikTok-safe"
+        self.assertEqual(self.mod.validate_story_data(s), [])
+        s["memeEasterEggs"][0]["subtletyNote"] = "cena com nudez e sexo explícito"
         errs = self.mod.validate_story_data(s)
-        self.assertTrue(any("noDoubleEntendre" in e for e in errs), errs)
+        self.assertTrue(any("explícito" in e for e in errs), errs)
+
+    def test_rejects_product_video_in_3d_story(self):
+        s = _valid_story()
+        s["product"]["realMediaSources"] = ["assets/product/clipe.mp4", "assets/product/foto.jpg"]
+        errs = self.mod.validate_story_data(s)
+        self.assertTrue(any("PROIBIDO vídeo de produto" in e for e in errs), errs)
 
     def test_rejects_unknown_reused_component(self):
         s = copy.deepcopy(_valid_story())

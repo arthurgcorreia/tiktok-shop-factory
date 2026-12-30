@@ -12,7 +12,7 @@ Desde **29/12/2026** (decisão do Arthur), toda produção 3D padrão parte de u
 2. **`situation`**: premissa original, universal e reconhecível (nada de nicho obscuro).
 3. **`characters`**: cada personagem tem nome, personalidade marcante, lista de componentes da biblioteca (`library/3d`) e **`subComponents`** listando explicitamente como cada parte (olhos, boca, sobrancelhas, mãos, respiração, etc.) será animada — zero peças estáticas.
 4. **`beats`**: mínimo 5 beats cobrindo `hook`, `escalation`, `product_solution` (com `productRealMedia: true`), `payoff` e `cta`. Cada beat tem movimento de câmera explícito, lista de `sfx` (som em toda animação/movimento) e `animatedSubComponents`.
-5. **`memeEasterEggs`**: pelo menos 1 detalhe pequeno e bem-humorado que quem repara adora (ex.: estampa `67` / `six seven`, caneca ou pôster `farmando aura`, gírias atuais da internet BR). **Obrigatório `noDoubleEntendre: true`** — zero duplo sentido ou insinuação sexual.
+5. **`memeEasterEggs`**: pelo menos 1 detalhe pequeno e bem-humorado que quem repara adora (ex.: estampa `67` / `six seven`, caneca ou pôster `farmando aura`, gírias atuais da internet BR). **Obrigatório `noDoubleEntendre: true`** — dentro do limite TikTok-safe (malícia leve e humor adulto permitido, sem conteúdo explícito/nudez) ou insinuação sexual.
 6. **`componentMap`**: separa `reused` (IDs existentes em `library/3d/registry.json`) e `created` (peças novas que entram na biblioteca com `variantsPlanned` ≥ 2).
 7. **`texturesAndLighting`**: define mood de luz e texturas PBR reais para cenário e personagens (`noFlatPlastic: true`).
 

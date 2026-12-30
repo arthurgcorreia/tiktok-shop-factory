@@ -2,7 +2,7 @@
 
 > **Desde 29/12/2026 (22:46 BRT, decisão do Arthur):** toda produção padrão é **100% 3D no Blender**, na cadência de **5 vídeos por dia** no app. Paramos de copiar a referência viral cena a cena: cada vídeo conta uma **historinha original** com personagens com personalidade vivendo uma situação cotidiana que todo mundo reconhece, montada sobre a biblioteca paramétrica `library/3d/`.
 > **Banimento permanente (25/12/2026):** proibido usar bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`), proibido o boneco procedural Python antigo (`lib/blender/character3d.py`, `person`/`character_v2`) e proibido humano de blocos. Ver `AGENTS.md` › 2.2.
-> **Produto real (24/12/2026):** PROIBIDO recriar ou modelar o produto em código (Blender) e PROIBIDO inventar peças internas do produto. Sempre que o produto aparecer (cena 3D ou capa), use APENAS fotos ou vídeos originais reais dele (de múltiplas fontes). Ver `AGENTS.md` › 2.1.
+> **Produto real (24/12/2026):** PROIBIDO recriar ou modelar o produto em código (Blender) e PROIBIDO inventar peças internas do produto. Sempre que o produto aparecer (cena 3D ou capa), use APENAS imagens oficiais originais do produto exato (PROIBIDO vídeo de terceiro/vendedor no 3D) dele (de múltiplas fontes). Ver `AGENTS.md` › 2.1.
 
 ## 1. Papel da referência viral (≥ 50.000 views reais)
 - Use `scripts/garimpo_videos_ia.py --prefer-format 3d` ou um link enviado pelo Arthur com **mínimo de 50.000 visualizações reais**.
@@ -15,7 +15,7 @@ Antes de escrever o roteiro ou abrir o Blender, preencha `work/<slug>/contracts/
 | Fase | Tempo típico | O que acontece |
 |---|---|---|
 | `hook` | 0–2 s | Abertura direta na situação universal que prende na hora (*"caraca, isso acontece comigo"*). Sem frase fixa (proibido `"Eu sei que você..."`), seguindo o padrão do que já deu certo (`analytics/GANCHOS.md`, `analytics/BASELINE.md`). |
-| `setup` / `escalation` | 2–22 s | Personagem(ns) com personalidade real vivendo o perrengue do dia a dia. Troca de plano/câmera a cada 2–3 s. Inserção natural de **1+ easter egg sutil de meme BR** (ex.: estampa `67` / `six seven`, caneca `farmando aura`) — sempre discreto e com **zero duplo sentido**. |
+| `setup` / `escalation` | 2–22 s | Personagem(ns) com personalidade real vivendo o perrengue do dia a dia. Troca de plano/câmera a cada 2–3 s. Inserção natural de **1+ easter egg sutil de meme BR** (ex.: estampa `67` / `six seven`, caneca `farmando aura`) — sempre discreto e com **com malícia leve TikTok-safe (adultos vestidos, sem conteúdo explícito)**. |
 | `turning_point` | 22–32 s | A virada da história (alguém mostra a saída, ou o personagem descobre por que o jeito antigo falhava). Se houver explicação/corte transversal, é sempre da anatomia/fenômeno, **nunca** do produto. |
 | `product_solution` | 32–46 s | O **produto real** entra como solução natural da historinha, **exclusivamente via fotos/vídeos originais reais** (`mat_real_product_card_v1` / recorte real de múltiplas fontes, zero modelagem 3D do produto). Prova social só se houver número real verificado. |
 | `payoff` + `cta` | 46–58 s | Alívio/resultado satisfatório na vida do personagem + CTA natural para o carrinho laranja + pergunta leve para gerar comentários. |
