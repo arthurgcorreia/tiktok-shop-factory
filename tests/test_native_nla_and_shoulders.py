@@ -45,7 +45,7 @@ class TestNativeNlaAndShoulders(unittest.TestCase):
             # Desde 30/12/2026 14:40 BRT: Rocketbox também aposentado; produções novas sem humanos atuando.
             self.assertTrue("char_rocketbox_native_v1" in txt or "Rocketbox" in txt, f"{rel} missing Rocketbox retirement")
             self.assertIn("APOSENTADO", txt.upper(), f"{rel} missing retirement notice")
-            self.assertIn("sem humanos atuando", txt.lower(), f"{rel} missing non-human standard")
+            self.assertIn("bonequinhos simples de massinha", txt.lower(), f"{rel} missing bonequinho standard")
             self.assertIn("prévia curta", txt.lower(), f"{rel} missing short motion preview gate")
 
 

@@ -1,7 +1,7 @@
 # FORMATO 3D PADRÃO — Historinhas Originais + Biblioteca de Componentes (desde 29/12/2026)
 
 > **Desde 29/12/2026 (22:46 BRT, decisão do Arthur):** toda produção padrão é **100% 3D no Blender**, na cadência de **5 vídeos por dia** no app. Paramos de copiar a referência viral cena a cena: cada vídeo conta uma **historinha original** com personagens com personalidade vivendo uma situação cotidiana que todo mundo reconhece, montada sobre a biblioteca paramétrica `library/3d/`.
-> **Banimento permanente (25/12/2026):** rigs humanos profissionais de estúdio com expressões faciais (Blender Studio Snow/Rain CC-BY 4.0 via `char_studio_human_v1`) são autorizados e preferidos; continuam banidos apenas os ativos rejeitados (`man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, `character3d.py`, `character_v2.py`), proibido o boneco procedural Python antigo (`lib/blender/character3d.py`, `person`/`character_v2`) e proibido humano de blocos. Ver `AGENTS.md` › 2.2.
+> **Elenco (atualizado em 30/12/2026, 15:21 BRT, decisão do Arthur):** o padrão são os **bonequinhos simples de massinha** (`char_clay_bonequinho_v1`), o estilo dos vídeos que mais deram certo. Continuam fora: Snow/Rain (`char_studio_human_v1`), Rocketbox, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, `character_v2`, humanos de blocos e os humanos estilizados reprovados do lençol v1. Ver `AGENTS.md` › 2.0.4.
 > **Produto real (24/12/2026):** PROIBIDO recriar ou modelar o produto em código (Blender) e PROIBIDO inventar peças internas do produto. Sempre que o produto aparecer (cena 3D ou capa), use APENAS imagens oficiais originais do produto exato (PROIBIDO vídeo de terceiro/vendedor no 3D) dele (de múltiplas fontes). Ver `AGENTS.md` › 2.1.
 
 ## 1. Papel da referência viral (≥ 50.000 views reais)
@@ -34,10 +34,10 @@ Em vez de começar do zero a cada vídeo, toda cena 3D usa a biblioteca em códi
 - **Render econômico:** RunPod GPU econômica (RTX 3070 primeiro, Community Cloud primeiro, encerrar pod após uso), `720x1280`, `6` amostras, `OIDN`, `--existing skip`.
 - **Capa dedicada:** `s_cover()` + `docs/CAPA_PADRAO.md`, produto em foto original real, título legível fora do rosto, `cover.jpg` ≤ 300 KB.
 
-## 5. NOVO PADRÃO: histórias SEM humanos atuando (desde 30/12/2026, 14:40 BRT, decisão do Arthur)
-- **Blender, sem IA generativa, sem humanos atuando.** Rocketbox, Snow/Rain e humanos procedurais estão aposentados para produções novas (a prévia Rocketbox ficou dura e estranha). Entregas antigas continuam válidas.
-- **Quem conta a história:** animais estilizados, objetos expressivos, mascotes ou cenas explicativas (corte transversal da anatomia/fenômeno, mecanismos, causa e efeito), com narração ou vozes dos personagens. `story.json` declara `castFormat` e cada personagem declara `subjectKind`.
-- **Como se move:** câmera, física, *squash and stretch*, rigs simples e simpáticos, transformações. Evite depender de atuação humanoide complexa ou lip-sync preciso; boca simples e expressão por olhos, orelhas, postura e corpo.
-- **Mapa de movimento isolado (`acting-map.json` v2.0):** antes de animar, em contexto limpo, planeje o que cada sujeito faz em cada beat, inclusive quem não fala, com técnica, tempo e motivo. Movimento natural e com propósito, sem tremor.
-- **Portões:** `validate-story.py`, `validate-acting-map.py`, `check-3d-acting-and-grounding.py` (sem exigir ossos humanos), **prévia curta** em movimento antes do render completo e revisão final `/watch`.
-- **Mantidos:** produto só em imagens oficiais originais (PROIBIDO recriar ou modelar o produto em código), benchmark https://www.instagram.com/reel/DhahZh3h7YT/, zero risada ElevenLabs, `clean-narration-audio.py`, humor TikTok-safe, biblioteca `library/3d/`, economia de tokens.
+## 5. PADRÃO ATUAL: bonequinhos simples de massinha (desde 30/12/2026, 15:21 BRT)
+- O Arthur decidiu voltar aos **bonequinhos simples de massinha** (`Usa os bonequinhos mesmo, que fica mais suave`). Isso substitui a regra das 14:40 (`sem humanos atuando`). Ver `AGENTS.md` › 2.0.4.
+- Elenco padrão: `char_clay_bonequinho_v1` (`library/3d/characters/clay_bonequinho_v1.py`), com variantes de cabelo, barba, roupa, pele e cores, e movimentos suaves com easing (`anim_bonequinho_motions_v1`).
+- `story.json`: `castFormat: "clay_bonequinhos"` (ou `mixed_bonequinhos`) e `subjectKind: "clay_bonequinho"` nos bonequinhos, usando `char_clay_bonequinho_v1`.
+- Formato: narração conduzindo, curiosidade/explicação ou situação identificável, planos curtos misturando o bonequinho com closes 3D explicativos, movimento simples, suave e com propósito. Sem exigir lip-sync, mocap ou realismo Pixar.
+- Continuam fora: Snow/Rain, Rocketbox, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, humanos de blocos, `character_v2` e os humanos estilizados reprovados do lençol v1.
+- Mapa de atuação isolado e leve (`acting-map.json` v2.0), prévia curta antes do render completo e revisão final `/watch` continuam obrigatórios.

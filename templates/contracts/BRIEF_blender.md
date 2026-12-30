@@ -4,7 +4,7 @@ Leia a seção "O que a retenção mostrou" (o CLI cola abaixo, a partir de `ana
 
 **Produto real (desde 24/12/2026, 08:42 BRT):** PROIBIDO recriar ou modelar o produto em código (Blender) e PROIBIDO inventar/mostrar peças internas que não existem no produto original. Sempre que o produto aparecer, inclusive em `s_cover()`, use só a foto original real (`assets/cutout/` ou recorte equivalente). Ver `AGENTS.md` › 2.1.
 
-**Personagens proibidos:** `character3d` / `character_v2`, modelos stock/rigados e humano de blocos (`AGENTS.md` › 2.2).
+**Personagens:** padrão = bonequinhos simples de massinha (`char_clay_bonequinho_v1`, desde 30/12/2026 15:21 BRT). Proibidos: `character_v2`, Snow/Rain, Rocketbox, modelos stock/rigados e humano de blocos (`AGENTS.md` › 2.0.4).
 
 ## Regra das 3 Camadas em TODO shot
 1. **Herói / Ação:** personagem clay com vida (`actor` / `clay_actor3d.build_quadruped` ou acting próprio no mesmo ofício), corte da anatomia/efeito/fenômeno, ou foto original real do produto.
@@ -22,4 +22,4 @@ Leia a seção "O que a retenção mostrou" (o CLI cola abaixo, a partir de `ana
 8. Remova todos os `TODO_AGENT`, valide com `factory blender <slug>` (roda `tools/audit-3d-scene.py`) e inspecione frames `--test`, inclusive `s_cover:1`.
 9. Render completo: `720x1280`, `6` amostras, `OIDN`, `--existing skip`. RunPod só nas GPUs econômicas padrão.
 
-**Sem humanos atuando (desde 30/12/2026, 14:40 BRT):** cenas novas usam animais estilizados, objetos/mascotes expressivos ou cenas explicativas, com movimento por câmera, física, squash/stretch, rigs simples e transformações, executando `contracts/acting-map.json` v2.0. Gere uma prévia curta em movimento antes do render completo.
+**Bonequinhos simples de massinha (desde 30/12/2026, 15:21 BRT):** cenas novas usam `char_clay_bonequinho_v1` com movimentos simples, suaves e com propósito (`anim_bonequinho_motions_v1`), alternando com closes 3D explicativos e executando `contracts/acting-map.json` v2.0. Gere uma prévia curta em movimento antes do render completo.

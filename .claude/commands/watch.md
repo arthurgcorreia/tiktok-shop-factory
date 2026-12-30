@@ -27,9 +27,9 @@ Em seguida:
 
 8. **Metadados de postagem:** confirme que `card.json` preserva `referenceUrl` válido do TikTok e legenda limpa.
 
-## 3D sem humanos atuando (desde 30/12/2026, 14:40 BRT)
-Nos vídeos 3D novos, a história é contada por animais estilizados, objetos/mascotes expressivos ou cenas explicativas. Na revisão, além dos itens acima:
-9. **Sem humanos atuando:** nenhum humano protagonista (Rocketbox, Snow/Rain, humano procedural ou de blocos) aparece. Se aparecer = REPROVADO.
-10. **Movimento fluido e com propósito dos sujeitos não humanos:** câmera viva, física crível, *squash and stretch* agradável, rigs simples sem rigidez; nada de tremor/jitter, nada de movimento constante, nada de sujeito congelado; quem não está "falando" reage de leve. Boca simples acompanha a fala sem "ba ba ba".
-11. **Fidelidade ao mapa de movimento v2.0:** as ações planejadas em `contracts/acting-map.json` aparecem na tela nos tempos certos.
-12. Compare a qualidade técnica geral (modelagem, materiais, luz, câmera, acabamento) com o benchmark https://www.instagram.com/reel/DhahZh3h7YT/.
+## 3D com bonequinhos simples de massinha (desde 30/12/2026, 15:21 BRT)
+Nos vídeos 3D novos, o elenco padrão são os bonequinhos simples de massinha (`char_clay_bonequinho_v1`), como nos vídeos que mais deram certo. Na revisão, além dos itens acima:
+9. **Elenco certo:** os personagens são os bonequinhos simples, lisos e arredondados de massinha (ou animais, objetos, mascotes e cenas explicativas como complemento). Snow/Rain, Rocketbox, stock rigados, `character_v2`, humanos de blocos ou os humanos reprovados do lençol v1 = REPROVADO.
+10. **Movimento simples, suave e com propósito:** bonequinhos com movimentos suaves e com easing, sem tremor, sem rigidez estranha, sem movimento constante; ninguém congelado o plano inteiro. Lip-sync não é exigido; a boca simples pode mudar de expressão.
+11. **Ritmo e explicação:** narração conduzindo, planos curtos alternando o bonequinho com closes 3D explicativos, história original com gancho forte.
+12. **Fidelidade ao mapa de atuação v2.0** e qualidade técnica geral comparada ao benchmark https://www.instagram.com/reel/DhahZh3h7YT/.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-30T15:21:00-03:00",
   "categories": [
     "characters",
     "hair",
@@ -1632,7 +1632,7 @@
       "category": "characters",
       "module": "library/3d/characters/studio_human_rig_v1.py",
       "entrypoint": "load_studio_character",
-      "status": "ready",
+      "status": "deprecated",
       "description": "[APOSENTADO para poses FK manuais / CloudRig — use char_rocketbox_native_v1 + anim_nla_native_acting_v1] Rigs humanos profissionais de estúdio (Blender Studio Snow v4 masculino e Rain v3 feminino, licença CC-BY 4.0 com atribuição em STUDIO_RIGS_ATTRIBUTION.md), baixados sob demanda via fetch_studio_rigs.py (sem binários no git), customizáveis por código em roupa/cabelo/pele e com helpers de pose, expressões faciais e lip-sync.",
       "tags": [
         "humano",
@@ -1702,7 +1702,8 @@
       ],
       "usedInVideos": [
         "lencol-colchaz-casal-3d-v2"
-      ]
+      ],
+      "notes": "Fora do padrão desde 30/12/2026 15:21 BRT: elenco padrão são os bonequinhos simples (char_clay_bonequinho_v1). Mantido só como histórico."
     },
     {
       "id": "anim_mocap_retarget_v1",
@@ -1781,7 +1782,8 @@
       "usedInVideos": [
         "lencol-colchaz-casal-3d-v2"
       ],
-      "status": "ready"
+      "status": "deprecated",
+      "notes": "Fora do padrão desde 30/12/2026 15:21 BRT: elenco padrão são os bonequinhos simples (char_clay_bonequinho_v1). Mantido só como histórico."
     },
     {
       "id": "anim_facial_acting_v1",
@@ -1855,7 +1857,8 @@
       "usedInVideos": [
         "lencol-colchaz-casal-3d-v2"
       ],
-      "status": "ready"
+      "status": "deprecated",
+      "notes": "Fora do padrão desde 30/12/2026 15:21 BRT: elenco padrão são os bonequinhos simples (char_clay_bonequinho_v1). Mantido só como histórico."
     },
     {
       "id": "char_rocketbox_native_v1",
@@ -1924,7 +1927,8 @@
       "usedInVideos": [
         "lencol-colchaz-proof-v4"
       ],
-      "status": "ready"
+      "status": "deprecated",
+      "notes": "Fora do padrão desde 30/12/2026 15:21 BRT: elenco padrão são os bonequinhos simples (char_clay_bonequinho_v1). Mantido só como histórico."
     },
     {
       "id": "anim_nla_native_acting_v1",
@@ -1977,7 +1981,8 @@
       "usedInVideos": [
         "lencol-colchaz-proof-v4"
       ],
-      "status": "ready"
+      "status": "deprecated",
+      "notes": "Fora do padrão desde 30/12/2026 15:21 BRT: elenco padrão são os bonequinhos simples (char_clay_bonequinho_v1). Mantido só como histórico."
     },
     {
       "id": "anim_rhubarb_viseme_v1",
@@ -2019,7 +2024,245 @@
       "usedInVideos": [
         "lencol-colchaz-proof-v4"
       ],
-      "status": "ready"
+      "status": "deprecated",
+      "notes": "Fora do padrão desde 30/12/2026 15:21 BRT: elenco padrão são os bonequinhos simples (char_clay_bonequinho_v1). Mantido só como histórico."
+    },
+    {
+      "id": "char_clay_bonequinho_v1",
+      "name": "Bonequinho simples de massinha v1 (elenco padrão)",
+      "category": "characters",
+      "module": "library/3d/characters/clay_bonequinho_v1.py",
+      "entrypoint": "build_bonequinho",
+      "description": "Bonequinho simples, liso e arredondado de massinha dos vídeos que mais deram certo (corda-pular-3d-v1, ref-7705289827498904852-3d-v1 Kokeshi, kit-shakan-bodysplash-3d-v1, kit-dermachem-acido-salicilico-3d-v1). Elenco padrão desde 30/12/2026 15:21 BRT. Pivôs simples (corpo, cabeça, ombros, cotovelos), sem esqueleto, sem mocap e sem lip-sync.",
+      "tags": [
+        "personagem",
+        "bonequinho",
+        "massinha",
+        "clay",
+        "padrao",
+        "simples"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "esportista_faixa_vermelha",
+          "description": "Variante base",
+          "enum": [
+            "esportista_faixa_vermelha",
+            "moca_cabelo_longo",
+            "moca_coque",
+            "rapaz_barba_bone",
+            "senhor_gorro_barba",
+            "rapaz_cacheado"
+          ]
+        },
+        "hair": {
+          "type": "string",
+          "default": "short",
+          "description": "Cabelo/acessório de cabeça",
+          "enum": [
+            "short",
+            "long",
+            "bun",
+            "curly",
+            "cap",
+            "headband",
+            "beanie",
+            "none"
+          ]
+        },
+        "beard": {
+          "type": "string",
+          "default": "none",
+          "description": "Barba",
+          "enum": [
+            "none",
+            "stubble",
+            "full",
+            "mustache"
+          ]
+        },
+        "outfit": {
+          "type": "string",
+          "default": "tee_shorts",
+          "description": "Roupa",
+          "enum": [
+            "tee_shorts",
+            "dress",
+            "hoodie",
+            "tank"
+          ]
+        },
+        "skin": {
+          "type": "string",
+          "default": "clara",
+          "description": "Tom de pele",
+          "enum": [
+            "clara",
+            "media",
+            "morena",
+            "negra"
+          ]
+        },
+        "colors": {
+          "type": "object",
+          "default": {
+            "shirt": [
+              0.25,
+              0.55,
+              0.92
+            ],
+            "bottom": [
+              0.16,
+              0.16,
+              0.2
+            ],
+            "hair": [
+              0.12,
+              0.08,
+              0.06
+            ],
+            "accent": [
+              0.92,
+              0.16,
+              0.18
+            ]
+          },
+          "description": "Cores de roupa, cabelo e detalhe"
+        },
+        "expression": {
+          "type": "string",
+          "default": "neutral",
+          "description": "Expressão simples da boca",
+          "enum": [
+            "neutral",
+            "smile",
+            "tired",
+            "surprised",
+            "sad"
+          ]
+        },
+        "pose": {
+          "type": "string",
+          "default": "down",
+          "description": "Pose inicial dos braços",
+          "enum": [
+            "down",
+            "rope",
+            "up",
+            "chest",
+            "hips",
+            "wave",
+            "point"
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "default": 1.0,
+          "description": "Escala"
+        }
+      },
+      "variants": {
+        "esportista_faixa_vermelha": {
+          "hair": "headband",
+          "outfit": "tee_shorts"
+        },
+        "moca_cabelo_longo": {
+          "hair": "long",
+          "outfit": "dress",
+          "blush": true
+        },
+        "moca_coque": {
+          "hair": "bun",
+          "outfit": "hoodie",
+          "skin": "media",
+          "blush": true
+        },
+        "rapaz_barba_bone": {
+          "hair": "cap",
+          "beard": "full",
+          "skin": "morena"
+        },
+        "senhor_gorro_barba": {
+          "hair": "beanie",
+          "beard": "stubble",
+          "outfit": "hoodie"
+        },
+        "rapaz_cacheado": {
+          "hair": "curly",
+          "outfit": "tank",
+          "skin": "negra"
+        }
+      },
+      "subComponents": [
+        "body_breathe",
+        "head_turn",
+        "eyes_blink",
+        "brows",
+        "mouth_expression",
+        "shoulders",
+        "elbows"
+      ],
+      "previewThumbnail": "library/3d/previews/char_clay_bonequinho_v1.png",
+      "usedInVideos": [],
+      "status": "ready",
+      "notes": "Estilo liberado pelo Arthur em 30/12/2026 15:21 BRT. Movimentos: animate_idle, animate_blink, animate_head_turn, animate_nod, animate_wave, animate_arm_to, animate_hop, animate_pop_in (todos com easing)."
+    },
+    {
+      "id": "anim_bonequinho_motions_v1",
+      "name": "Movimentos suaves dos bonequinhos v1",
+      "category": "animations",
+      "module": "library/3d/characters/clay_bonequinho_v1.py",
+      "entrypoint": "animate_idle",
+      "description": "Movimentos simples, suaves e com easing para char_clay_bonequinho_v1: respiração (idle), piscada, virar a cabeça, aceno, levantar/apontar braço, pulinho com squash leve e pop-in. Sem mocap e sem lip-sync.",
+      "tags": [
+        "animacao",
+        "bonequinho",
+        "suave",
+        "easing"
+      ],
+      "params": {
+        "motion": {
+          "type": "string",
+          "default": "idle",
+          "description": "Movimento",
+          "enum": [
+            "idle",
+            "blink",
+            "head_turn",
+            "nod",
+            "wave",
+            "arm_to",
+            "hop",
+            "pop_in"
+          ]
+        }
+      },
+      "variants": {
+        "idle_respiracao": {
+          "motion": "idle"
+        },
+        "aceno": {
+          "motion": "wave"
+        },
+        "pulinho_squash": {
+          "motion": "hop"
+        },
+        "virar_cabeca": {
+          "motion": "head_turn"
+        }
+      },
+      "subComponents": [
+        "body_breathe",
+        "head_turn",
+        "eyes_blink",
+        "shoulders",
+        "elbows"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [],
+      "status": "ready",
+      "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
     }
   ]
 }

@@ -38,14 +38,21 @@ LAUGH_TAG_RE = re.compile(r"\[(?:[^\]]*(?:laugh|chuckl|giggl|riso|risada|risinho
 # Desde 30/12/2026 (14:40 BRT, decisão do Arthur): vídeos 3D novos NÃO têm humanos atuando.
 # Histórias são contadas por animais estilizados, objetos/mascotes expressivos ou cenas explicativas.
 CAST_FORMATS = {
+    # Desde 30/12/2026 (15:21 BRT, decisão do Arthur): bonequinhos simples de massinha são o elenco padrão.
+    "clay_bonequinhos", "mixed_bonequinhos",
     "stylized_animals", "expressive_objects", "mascots", "explainer_3d", "mixed_nonhuman",
 }
-SUBJECT_KINDS = {"animal", "object", "mascot", "explainer_element", "narrator_voice"}
+DEFAULT_CAST_FORMAT = "clay_bonequinhos"
+SUBJECT_KINDS = {"clay_bonequinho", "animal", "object", "mascot", "explainer_element", "narrator_voice"}
 RETIRED_HUMAN_RE = re.compile(
     r"rocketbox|char_studio_human|studio_human_rig|char_stylized_human|stylized_human|"
-    r"rig[-_ ]?snow|rig[-_ ]?rain|snow\s*v?4|rain\s*v?3|nla_native_acting|rhubarb",
+    r"rig[-_ ]?snow|rig[-_ ]?rain|snow\s*v?4|rain\s*v?3|nla_native_acting|rhubarb|"
+    r"character_v2|man-rigged|human-muscles-rigged|grab3d|diorama_?human",
     re.IGNORECASE,
 )
+# O estilo simples de massinha (bonequinhos) voltou a ser permitido em 30/12/2026 15:21 BRT,
+# somente pelo componente de biblioteca char_clay_bonequinho_v1.
+BONEQUINHO_COMPONENT = "char_clay_bonequinho_v1"
 
 
 def is_delivered_story(path):
@@ -205,10 +212,11 @@ def validate_story_data(data, registry_ids=None, legacy_delivered=False):
     # 6b. Elenco sem humanos atuando (desde 30/12/2026, 14:40 BRT) — não retroage em deliveries/
     if not legacy_delivered:
         cast = data.get("castFormat")
+        bonequinho_cast = cast in ("clay_bonequinhos", "mixed_bonequinhos")
         if cast not in CAST_FORMATS:
             errors.append(
                 f"castFormat obrigatório em produção 3D nova ({cast!r}); use um de {sorted(CAST_FORMATS)} "
-                "(sem humanos atuando desde 30/12/2026, 14:40 BRT)"
+                "(elenco padrão: bonequinhos simples de massinha, desde 30/12/2026 15:21 BRT)"
             )
         for idx, ch in enumerate(chars if isinstance(chars, list) else []):
             if not isinstance(ch, dict):
@@ -220,6 +228,14 @@ def validate_story_data(data, registry_ids=None, legacy_delivered=False):
                     f"personagem '{cname}': subjectKind obrigatório ({kind!r}); use um de {sorted(SUBJECT_KINDS)} "
                     "(humanos atuando aposentados)"
                 )
+            comp_ids = [str(c.get("id") or "") for c in (ch.get("components") or []) if isinstance(c, dict)]
+            if kind == "clay_bonequinho" and BONEQUINHO_COMPONENT not in comp_ids:
+                errors.append(
+                    f"personagem '{cname}': bonequinho precisa usar o componente {BONEQUINHO_COMPONENT} "
+                    "(estilo simples de massinha dos vídeos que deram certo)"
+                )
+            if kind != "clay_bonequinho" and bonequinho_cast and cast == "clay_bonequinhos":
+                errors.append(f"personagem '{cname}': castFormat clay_bonequinhos exige subjectKind clay_bonequinho (ou use mixed_bonequinhos)")
             m = RETIRED_HUMAN_RE.search(json.dumps(ch, ensure_ascii=False))
             if m:
                 errors.append(f"personagem '{cname}': humano atuando aposentado ({m.group(0)}); use animal, objeto, mascote ou cena explicativa")

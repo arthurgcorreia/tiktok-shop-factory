@@ -11,6 +11,7 @@ description: >-
 
 > **Desde 29/12/2026 (22:46 BRT):** toda geração padrão é **100% 3D no Blender**, na meta de **5 vídeos por dia** no app. Paramos de copiar cena a cena a referência viral: contamos **historinhas originais identificáveis** (`contracts/story.json`) montadas com a **biblioteca de componentes 3D (`library/3d/`)**.
 > **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`), nada do boneco procedural antigo (`lib/blender/character3d.py`) e nada de humano de blocos (`AGENTS.md` › 2.2).
+> **Atualização 30/12/2026 15:21 BRT:** o bonequinho simples de massinha voltou como elenco padrão via `char_clay_bonequinho_v1`. `character_v2` continua proibido.
 > **Produto real:** PROIBIDO recriar ou modelar o produto em código; o produto entra apenas via fotos/vídeos originais reais de múltiplas fontes (`AGENTS.md` › 2.1).
 
 # Produtor Ponta a Ponta — Vídeo 3D TikTok Shop BR (Historinhas + Biblioteca)
@@ -70,9 +71,11 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 - Rode `python3 skills/watch/scripts/watch_local.py work/<slug>/app/video-web.mp4 --out-dir work/<slug>/qa/watch --fps 0.6 --lang pt`, assista todos os frames + transcrição e grave `deliveries/<slug>/qa/watch-review.md` com `VEREDITO: APROVADO`.
 
 ## Humanos de estúdio (`char_studio_human_v1`)
+ _(Superado em 30/12/2026 15:21 BRT: o padrão são os bonequinhos simples de massinha, `char_clay_bonequinho_v1`; Snow/Rain, Rocketbox e `character_v2` continuam fora. Ver `AGENTS.md` › 2.0.4.)_
 - Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.
 
 ## Padrão de Atuação Natural, Etapa Isolada (`acting-map.json`), Lip-Sync e Áudio Limpo (30/12/2026)
+ _(Superado em 30/12/2026 15:21 BRT: o padrão são os bonequinhos simples de massinha, `char_clay_bonequinho_v1`; Snow/Rain, Rocketbox e `character_v2` continuam fora. Ver `AGENTS.md` › 2.0.4.)_
 - **Etapa isolada obrigatória antes de animar:** rode uma passada isolada (contexto limpo com apenas roteiro, personagens e staging) para gerar `work/<slug>/contracts/acting-map.json` e valide com `python3 tools/validate-acting-map.py`. Sem `acting-map.json` válido, a produção 3D é bloqueada.
 - **Corpo/braços (`library/3d/animations/mocap_retarget_v1.py`):** execute `apply_acting_map_body()` a partir do mapa — atuação natural, contida e com propósito (falante gesticula só nas ênfases e volta ao repouso; ouvinte fica calmo com braços em repouso e reações sutis motivadas; holds permitidos; limites articulares de pulso).
 - **Rosto/boca/olhar (`library/3d/animations/facial_acting_v1.py`):** execute `apply_acting_map_face()` — visemas pt-BR distintos, `LIMIT_ROTATION` local nos olhos (zero olho virado), olhar no cone frontal e sobrancelhas/pálpebras naturais.
@@ -80,13 +83,15 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 - **QA:** `tools/check-3d-acting-and-grounding.py --acting-map ...` bloqueia tanto estátua morta quanto convulsão/jitter, ouvinte agitado, pulso torcido (`> 65°`), olho virado (`> 32°`) e pés afundados.
 
 ## Atuação fluida nativa via Blender NLA (regra permanente — 30/12/2026)
+ _(Superado em 30/12/2026 15:21 BRT: o padrão são os bonequinhos simples de massinha, `char_clay_bonequinho_v1`; Snow/Rain, Rocketbox e `character_v2` continuam fora. Ver `AGENTS.md` › 2.0.4.)_
 - **CloudRig (Snow/Rain) com poses FK manuais está APOSENTADO** (gerava ombros travados e tronco rígido).
 - Use personagens com esqueleto nativo de biblioteca profissional de mocap (**`char_rocketbox_native_v1`**, licença MIT) + **`anim_nla_native_acting_v1`** (Blender NLA com blends suaves) + **`anim_rhubarb_viseme_v1`** (Rhubarb Lip Sync -> visemas Oculus + ARKit), mantendo a etapa isolada de `contracts/acting-map.json`.
 - Gate obrigatório: `tools/check-3d-acting-and-grounding.py` exige movimento real de clavículas (`>= 2.5°`) e coluna (`>= 1.2°`), suavidade sem jitter, e **prévia curta em movimento (~5–8 s)** antes do render completo na GPU.
 
-## NOVO PADRÃO: histórias SEM humanos atuando (desde 30/12/2026, 14:40 BRT, decisão do Arthur)
-- Os vídeos 3D continuam **no Blender** (proibido gerar imagem/vídeo com IA), mas **sem personagens humanos atuando**. Rocketbox (`char_rocketbox_native_v1`, `anim_nla_native_acting_v1`, `anim_rhubarb_viseme_v1`), Snow/Rain (`char_studio_human_v1`) e humanos procedurais (`char_stylized_human_v1/v2`) estão **aposentados** para produções novas; os banimentos antigos continuam. Detalhes: `AGENTS.md` › 2.0.3.
-- Produza a historinha com **animais estilizados, objetos expressivos, mascotes ou cenas explicativas**, nunca com humanos atuando. `story.json` declara `castFormat` e cada personagem `subjectKind`; os validadores bloqueiam humanos atuando em produção nova (entregas antigas em `deliveries/` continuam válidas).
-- Antes de animar, etapa isolada obrigatória de mapa de movimento `contracts/acting-map.json` com `schemaVersion: "2.0"` (`templates/contracts/BRIEF_acting_map.md`): para cada beat e cada sujeito em cena, inclusive quem não fala, planeje papel, emoção, intenção, atenção, ações (técnica, o que se move, tempo, motivo) e retorno ao repouso. Movimento natural, com propósito, sem tremor. Valide com `python3 tools/validate-acting-map.py`.
-- Portões: `tools/validate-story.py`, `tools/validate-acting-map.py`, `tools/check-3d-acting-and-grounding.py` (não exige ossos humanos), **prévia curta** em movimento (~5–8 s) antes do render completo e revisão final `/watch`.
-- Mantidos: produto só em imagens oficiais originais (nunca modelar o produto), benchmark https://www.instagram.com/reel/DhahZh3h7YT/, zero risada ElevenLabs, `tools/clean-narration-audio.py`, humor TikTok-safe, biblioteca `library/3d/`, economia de tokens.
+## PADRÃO ATUAL: bonequinhos simples de massinha (desde 30/12/2026, 15:21 BRT)
+- O Arthur decidiu voltar aos **bonequinhos simples de massinha** (`Usa os bonequinhos mesmo, que fica mais suave`). Isso substitui a regra das 14:40 (`sem humanos atuando`). Ver `AGENTS.md` › 2.0.4.
+- Elenco padrão: `char_clay_bonequinho_v1` (`library/3d/characters/clay_bonequinho_v1.py`), com variantes de cabelo, barba, roupa, pele e cores, e movimentos suaves com easing (`anim_bonequinho_motions_v1`).
+- `story.json`: `castFormat: "clay_bonequinhos"` (ou `mixed_bonequinhos`) e `subjectKind: "clay_bonequinho"` nos bonequinhos, usando `char_clay_bonequinho_v1`.
+- Formato: narração conduzindo, curiosidade/explicação ou situação identificável, planos curtos misturando o bonequinho com closes 3D explicativos, movimento simples, suave e com propósito. Sem exigir lip-sync, mocap ou realismo Pixar.
+- Continuam fora: Snow/Rain, Rocketbox, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, humanos de blocos, `character_v2` e os humanos estilizados reprovados do lençol v1.
+- Mapa de atuação isolado e leve (`acting-map.json` v2.0), prévia curta antes do render completo e revisão final `/watch` continuam obrigatórios.

@@ -226,13 +226,14 @@ def validate_acting_map(data: Dict[str, Any]) -> List[str]:
 import os as _os
 import re as _re
 
-NONHUMAN_KINDS = {"animal", "object", "mascot", "explainer_element", "narrator_voice"}
+NONHUMAN_KINDS = {"clay_bonequinho", "animal", "object", "mascot", "explainer_element", "narrator_voice"}
 MOTION_STYLES = {"simple_rig", "object_transform", "physics", "squash_stretch", "transformation", "camera_driven", "particles_fx"}
-CAST_FORMATS_V2 = {"stylized_animals", "expressive_objects", "mascots", "explainer_3d", "mixed_nonhuman"}
+CAST_FORMATS_V2 = {"clay_bonequinhos", "mixed_bonequinhos", "stylized_animals", "expressive_objects", "mascots", "explainer_3d", "mixed_nonhuman"}
 V2_ROLES = {"speaker", "listener", "narrated", "reactor", "environment"}
 V2_TECHNIQUES = {"camera", "physics", "squash_stretch", "simple_rig", "transformation", "object_transform", "idle_breath", "facial_simple", "particles_fx"}
 RETIRED_HUMAN_RE = _re.compile(
-    r"rocketbox|studio_human|stylized_human|cloudrig|rig[-_ ]?snow|rig[-_ ]?rain|\bsnow\b|\brain\b|mocap|rhubarb|bip01",
+    r"rocketbox|studio_human|stylized_human|cloudrig|rig[-_ ]?snow|rig[-_ ]?rain|\bsnow\b|\brain\b|mocap|rhubarb|bip01|"
+    r"character_v2|man-rigged|human-muscles-rigged|grab3d",
     _re.IGNORECASE,
 )
 MAX_SPEAKER_ACTIONS = 3
@@ -252,7 +253,7 @@ def validate_motion_map_v2(data: Dict[str, Any]) -> List[str]:
     if not isinstance(fps, int) or not (24 <= fps <= 60):
         errors.append("fps deve ser inteiro entre 24 e 60")
     if data.get("castFormat") not in CAST_FORMATS_V2:
-        errors.append(f"castFormat deve ser um de {sorted(CAST_FORMATS_V2)} (sem humanos atuando)")
+        errors.append(f"castFormat deve ser um de {sorted(CAST_FORMATS_V2)} (elenco padrão: bonequinhos simples de massinha)")
     iso = data.get("isolatedPlanningContext")
     if not isinstance(iso, dict) or iso.get("isolated") is not True:
         errors.append("isolatedPlanningContext.isolated deve ser true (etapa de planejamento em contexto limpo/isolado obrigatória)")

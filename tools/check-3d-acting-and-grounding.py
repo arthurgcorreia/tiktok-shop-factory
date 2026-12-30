@@ -36,6 +36,8 @@ RETIRED_CLOUDRIG_TOKENS = ("rig-snow", "rig-rain")
 # Desde 30/12/2026 (14:40 BRT, decisão do Arthur): produções 3D novas NÃO têm humanos atuando.
 # Rocketbox, Snow/Rain (CloudRig) e humanos procedurais ficam aposentados; elenco = animais
 # estilizados, objetos/mascotes expressivos ou cenas explicativas. O QA não exige ossos humanos.
+MAX_BONEQUINHO_ENERGY_PER_SEC = 2.5   # teto de energia/s para bonequinhos de massinha (pulinho/aceno/squash)
+MAX_BONEQUINHO_JITTER = 0.08          # teto de tremor para bonequinhos
 RETIRED_HUMAN_NAME_TOKENS = (
     "rocketbox", "rig-snow", "rig-rain", "rig_snow", "rig_rain", "studio_human", "stylized_human",
     "bip01", "character3d", "character_v2", "dioramahuman",
@@ -132,10 +134,10 @@ def _match_acting_map_char(rig_name: str, acting_map: dict | None) -> str | None
     if not acting_map:
         return None
     low = rig_name.lower()
-    for c in acting_map.get("characters", []):
+    for c in list(acting_map.get("characters", []) or []) + list(acting_map.get("subjects", []) or []):
         cname = str(c.get("name") or "")
         crig = str(c.get("rig") or "").lower()
-        if cname.lower() in low or (crig and crig in low):
+        if cname and (cname.lower() in low or (crig and crig in low)):
             return cname
     return None
 
@@ -151,6 +153,16 @@ def _is_retired_human(root, children) -> bool:
         if hits >= 2 or any(b.startswith("bip01") for b in bones):
             return True
     return False
+
+
+
+def _map_kind(map_char, acting_map):
+    if not map_char or not acting_map:
+        return None
+    for c in acting_map.get("subjects", []) or []:
+        if str(c.get("name")) == map_char:
+            return c.get("subjectKind")
+    return None
 
 
 def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None) -> dict:
@@ -453,7 +465,7 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
 
         if info["retired_human"] and not legacy_human_map:
             errors.append(
-                f"{shot_id}/{cname}: humano atuando aposentado (Rocketbox / Snow / Rain / humano procedural) — desde 30/12/2026 14:40 BRT use animais estilizados, objetos, mascotes ou cenas explicativas"
+                f"{shot_id}/{cname}: humano atuando aposentado (Rocketbox / Snow / Rain / humano procedural) — desde 30/12/2026 15:21 BRT use os bonequinhos simples de massinha (char_clay_bonequinho_v1)"
             )
         if info["retired_cloudrig"] and legacy_human_map:
             errors.append(
@@ -471,7 +483,12 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             errors.append(
                 f"{shot_id}/{cname}: personagem completamente estático em ossos DEF-* (energia={energy:.4f} < {MIN_NON_MOUTH_MOTION})"
             )
-        if is_multi_frame and energy_per_sec > MAX_NON_MOUTH_ENERGY_PER_SEC:
+        # Bonequinhos de massinha (pivôs simples, sem ossos): pulinho, aceno e squash são o movimento
+        # natural do estilo; usa tetos próprios, mantendo a trava contra tremor.
+        bonequinho = (not legacy_human_map) and (not info["is_armature"]) and _map_kind(info["map_char"], acting_map) == "clay_bonequinho"
+        energy_cap = MAX_BONEQUINHO_ENERGY_PER_SEC if bonequinho else MAX_NON_MOUTH_ENERGY_PER_SEC
+        jitter_cap = MAX_BONEQUINHO_JITTER if bonequinho else MAX_ARM_JITTER
+        if is_multi_frame and energy_per_sec > energy_cap:
             errors.append(
                 f"{shot_id}/{cname}: agitação excessiva no corpo (energy/s={energy_per_sec:.3f} > {MAX_NON_MOUTH_ENERGY_PER_SEC}; risco de convulsão)"
             )
@@ -483,7 +500,7 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             errors.append(
                 f"{shot_id}/{cname}: ouvinte mexendo braços demais enquanto o outro fala (listenerArmEnergy/s={listener_arm_per_sec:.3f} > {MAX_LISTENER_ARM_ENERGY_PER_SEC})"
             )
-        if is_multi_frame and jitter > MAX_ARM_JITTER:
+        if is_multi_frame and jitter > jitter_cap:
             errors.append(
                 f"{shot_id}/{cname}: tremor/jitter excessivo nos braços (armJitter={jitter:.4f} > {MAX_ARM_JITTER})"
             )

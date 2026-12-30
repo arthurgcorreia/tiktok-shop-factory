@@ -35,15 +35,18 @@ Quando `story.json > componentMap.created` pedir uma peça nova:
 
 ## 3. Regras invioláveis
 - **Banimentos permanentes (`AGENTS.md` › 2.2):** nunca importe nem registre `character3d.py`, `character_v2`, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D ou humano de blocos.
+  - **Atualização 30/12/2026 15:21 BRT:** o estilo simples de massinha está liberado somente pelo componente `char_clay_bonequinho_v1`; `character_v2` continua proibido.
 - **Produto real (`AGENTS.md` › 2.1):** nunca crie um componente 3D que modele o produto anunciado. O produto entra só por foto/vídeo real (`mat_real_product_card_v1`).
 - **Validação obrigatória:** rode `python3 tools/validate-3d-library.py` antes de commitar qualquer mudança na biblioteca.
 
 ## Humanos de estúdio (`char_studio_human_v1`)
+ _(Superado em 30/12/2026 15:21 BRT: o padrão são os bonequinhos simples de massinha, `char_clay_bonequinho_v1`; Snow/Rain, Rocketbox e `character_v2` continuam fora. Ver `AGENTS.md` › 2.0.4.)_
 - Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.
 
-## NOVO PADRÃO: histórias SEM humanos atuando (desde 30/12/2026, 14:40 BRT, decisão do Arthur)
-- Os vídeos 3D continuam **no Blender** (proibido gerar imagem/vídeo com IA), mas **sem personagens humanos atuando**. Rocketbox (`char_rocketbox_native_v1`, `anim_nla_native_acting_v1`, `anim_rhubarb_viseme_v1`), Snow/Rain (`char_studio_human_v1`) e humanos procedurais (`char_stylized_human_v1/v2`) estão **aposentados** para produções novas; os banimentos antigos continuam. Detalhes: `AGENTS.md` › 2.0.3.
-- Priorize e crie componentes não humanos: animais estilizados (ex.: `char_quadruped_dog_v1`), mascotes, objetos expressivos com olhos/expressão simples, elementos explicativos (cortes, mecanismos, setas 3D) e animações de câmera, física, squash/stretch e transformação, sempre com ≥ 2 variantes. Não use componentes humanos aposentados em produções novas.
-- Antes de animar, etapa isolada obrigatória de mapa de movimento `contracts/acting-map.json` com `schemaVersion: "2.0"` (`templates/contracts/BRIEF_acting_map.md`): para cada beat e cada sujeito em cena, inclusive quem não fala, planeje papel, emoção, intenção, atenção, ações (técnica, o que se move, tempo, motivo) e retorno ao repouso. Movimento natural, com propósito, sem tremor. Valide com `python3 tools/validate-acting-map.py`.
-- Portões: `tools/validate-story.py`, `tools/validate-acting-map.py`, `tools/check-3d-acting-and-grounding.py` (não exige ossos humanos), **prévia curta** em movimento (~5–8 s) antes do render completo e revisão final `/watch`.
-- Mantidos: produto só em imagens oficiais originais (nunca modelar o produto), benchmark https://www.instagram.com/reel/DhahZh3h7YT/, zero risada ElevenLabs, `tools/clean-narration-audio.py`, humor TikTok-safe, biblioteca `library/3d/`, economia de tokens.
+## PADRÃO ATUAL: bonequinhos simples de massinha (desde 30/12/2026, 15:21 BRT)
+- O Arthur decidiu voltar aos **bonequinhos simples de massinha** (`Usa os bonequinhos mesmo, que fica mais suave`). Isso substitui a regra das 14:40 (`sem humanos atuando`). Ver `AGENTS.md` › 2.0.4.
+- Elenco padrão: `char_clay_bonequinho_v1` (`library/3d/characters/clay_bonequinho_v1.py`), com variantes de cabelo, barba, roupa, pele e cores, e movimentos suaves com easing (`anim_bonequinho_motions_v1`).
+- `story.json`: `castFormat: "clay_bonequinhos"` (ou `mixed_bonequinhos`) e `subjectKind: "clay_bonequinho"` nos bonequinhos, usando `char_clay_bonequinho_v1`.
+- Formato: narração conduzindo, curiosidade/explicação ou situação identificável, planos curtos misturando o bonequinho com closes 3D explicativos, movimento simples, suave e com propósito. Sem exigir lip-sync, mocap ou realismo Pixar.
+- Continuam fora: Snow/Rain, Rocketbox, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, humanos de blocos, `character_v2` e os humanos estilizados reprovados do lençol v1.
+- Mapa de atuação isolado e leve (`acting-map.json` v2.0), prévia curta antes do render completo e revisão final `/watch` continuam obrigatórios.

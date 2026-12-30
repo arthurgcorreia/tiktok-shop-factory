@@ -21,7 +21,7 @@ Desde **29/12/2026** (decisão do Arthur), toda produção 3D padrão parte de u
 python3 tools/validate-story.py work/<slug>/contracts/story.json
 ```
 
-## Elenco sem humanos atuando (desde 30/12/2026, 14:40 BRT)
-- `castFormat` obrigatório em produção nova: `stylized_animals`, `expressive_objects`, `mascots`, `explainer_3d` ou `mixed_nonhuman`.
-- Cada item de `characters` traz `subjectKind`: `animal`, `object`, `mascot`, `explainer_element` ou `narrator_voice`. `subComponents` lista as partes desse sujeito (olhos, orelhas, rabo, corpo, peças móveis) e como cada uma se move.
-- Proibido em produção nova: Rocketbox, Snow/Rain, humanos procedurais e qualquer humano atuando. `tools/validate-story.py` bloqueia. `story.json` dentro de `deliveries/` (entregas antigas) continua válido.
+## Elenco padrão: bonequinhos simples de massinha (desde 30/12/2026, 15:21 BRT)
+- `castFormat` obrigatório em produção nova: `clay_bonequinhos` (padrão), `mixed_bonequinhos`, ou `stylized_animals`, `expressive_objects`, `mascots`, `explainer_3d`, `mixed_nonhuman` quando a história pedir.
+- Cada bonequinho traz `subjectKind: "clay_bonequinho"` e usa o componente `char_clay_bonequinho_v1` (variantes de cabelo, barba, roupa, pele e cores). `subComponents` lista corpo, cabeça, olhos/piscada, boca simples, ombros e cotovelos e como cada um se move.
+- Continuam fora: Snow/Rain, Rocketbox, `character_v2`, stock rigados, humanos de blocos e os humanos estilizados reprovados do lençol v1. `story.json` dentro de `deliveries/` continua válido.

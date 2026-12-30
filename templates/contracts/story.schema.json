@@ -35,13 +35,15 @@
     "castFormat": {
       "type": "string",
       "enum": [
+        "clay_bonequinhos",
+        "mixed_bonequinhos",
         "stylized_animals",
         "expressive_objects",
         "mascots",
         "explainer_3d",
         "mixed_nonhuman"
       ],
-      "description": "Obrigatório em produção 3D nova desde 30/12/2026 14:40 BRT: história sem humanos atuando (animais estilizados, objetos expressivos, mascotes, cena explicativa ou mistura não humana). Entregas antigas em deliveries/ ficam isentas."
+      "description": "Obrigatório em produção 3D nova. Desde 30/12/2026 15:21 BRT o elenco padrão são os bonequinhos simples de massinha (clay_bonequinhos, componente char_clay_bonequinho_v1); mixed_bonequinhos mistura bonequinhos com animais, objetos, mascotes ou cenas explicativas. A regra de 14:40 (sem humanos atuando) foi substituída."
     },
     "product": {
       "type": "object",
@@ -213,13 +215,14 @@
           "subjectKind": {
             "type": "string",
             "enum": [
+              "clay_bonequinho",
               "animal",
               "object",
               "mascot",
               "explainer_element",
               "narrator_voice"
             ],
-            "description": "Tipo do sujeito não humano. Obrigatório em produção nova desde 30/12/2026 14:40 BRT. Humanos atuando (Rocketbox, Snow/Rain, humanos procedurais) estão aposentados."
+            "description": "Tipo do personagem. clay_bonequinho = bonequinho simples de massinha (padrão desde 30/12/2026 15:21 BRT). Snow/Rain, Rocketbox, character_v2, stock rigados e humanos de blocos continuam fora."
           }
         }
       }

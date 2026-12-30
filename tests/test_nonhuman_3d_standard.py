@@ -94,8 +94,48 @@ class TestNonHumanStandard(unittest.TestCase):
                     ".agents/skills/blender-3d-director/SKILL.md", ".agents/skills/tiktok-3d-storyteller/SKILL.md",
                     ".agents/skills/blender-component-library/SKILL.md"):
             txt = (REPO / rel).read_text(encoding="utf-8").lower()
-            self.assertIn("sem humanos atuando", txt, rel)
+            self.assertIn("bonequinhos simples de massinha", txt, rel)
+            self.assertIn("15:21", txt, rel)
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestBonequinhoStandard(unittest.TestCase):
+    def test_component_registered_with_variants_and_motions(self):
+        reg = json.loads((REPO / "library" / "3d" / "registry.json").read_text(encoding="utf-8"))
+        ids = {c["id"]: c for c in reg["components"]}
+        c = ids["char_clay_bonequinho_v1"]
+        self.assertEqual(c["status"], "ready")
+        self.assertGreaterEqual(len(c["variants"]), 4)
+        self.assertTrue((REPO / c["module"]).is_file())
+        self.assertTrue((REPO / c["previewThumbnail"]).is_file())
+        self.assertIn("anim_bonequinho_motions_v1", ids)
+        for cid in ("char_studio_human_v1", "char_rocketbox_native_v1"):
+            self.assertEqual(ids[cid]["status"], "deprecated", cid)
+        src = (REPO / c["module"]).read_text(encoding="utf-8")
+        self.assertNotIn("import character3d", src)
+        for fn in ("build_bonequinho", "animate_idle", "animate_blink", "animate_head_turn", "animate_wave", "animate_hop"):
+            self.assertIn("def " + fn, src)
+
+    def test_story_accepts_bonequinho_cast_and_still_blocks_retired_humans(self):
+        vs = _load("validate-story.py")
+        self.assertIn("clay_bonequinhos", vs.CAST_FORMATS)
+        self.assertIn("clay_bonequinho", vs.SUBJECT_KINDS)
+        for bad in ("char_studio_human_v1", "char_rocketbox_native_v1", "char_stylized_human_v1", "character_v2"):
+            self.assertTrue(vs.RETIRED_HUMAN_RE.search(bad) or vs.BANNED_RE.search(bad), bad)
+        self.assertFalse(vs.RETIRED_HUMAN_RE.search("char_clay_bonequinho_v1"))
+
+    def test_acting_map_accepts_bonequinho_subject(self):
+        va = _load("validate-acting-map.py")
+        m = _v2_map()
+        m["castFormat"] = "clay_bonequinhos"
+        m["subjects"][0]["subjectKind"] = "clay_bonequinho"
+        self.assertEqual(va.validate_motion_map_v2(m), [])
+
+    def test_old_deliveries_still_validate(self):
+        vs = _load("validate-story.py")
+        p = REPO / "deliveries" / "lencol-colchaz-casal-3d-v2" / "contracts" / "story.json"
+        if p.is_file():
+            self.assertEqual(vs.check_file(str(p)), [])
