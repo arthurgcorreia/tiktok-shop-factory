@@ -1257,6 +1257,243 @@
       "previewThumbnail": null,
       "usedInVideos": [],
       "status": "ready"
+    },
+    {
+      "id": "char_stylized_human_v1",
+      "category": "characters",
+      "status": "ready",
+      "description": "Personagem humano adulto estilizado Pixar/clay paramétrico com cabeça suave, olhos com catchlight e piscada, sobrancelhas expressivas, boca com lip-sync, torso com respiração e braços/mãos articulados.",
+      "module": "library/3d/characters/stylized_human.py",
+      "entrypoint": "build_stylized_human",
+      "variants": {
+        "leo_casual_pijama": {
+          "variant": "leo_casual_pijama",
+          "seated": true
+        },
+        "bia_pijama_conforto": {
+          "variant": "bia_pijama_conforto",
+          "seated": true
+        },
+        "jovem_neutro": {
+          "variant": "jovem_neutro",
+          "seated": true
+        }
+      },
+      "subComponents": [
+        "olhos_e_palpebras",
+        "sobrancelhas",
+        "boca_visemas",
+        "cabeca_e_cabelo",
+        "torso_respiracao",
+        "maos_e_bracos"
+      ],
+      "tags": [
+        "humano",
+        "casal",
+        "estilizado",
+        "pixar",
+        "pijama",
+        "animavel"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "enum": [
+            "leo_casual_pijama",
+            "bia_pijama_conforto",
+            "jovem_neutro"
+          ],
+          "default": "leo_casual_pijama"
+        },
+        "seated": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v1"
+      ]
+    },
+    {
+      "id": "hair_stylized_v1",
+      "category": "hair",
+      "status": "ready",
+      "description": "Cabelos estilizados paramétricos em camadas NURBS/subsurf (curto bagunçado, longo ondulado com franja, coque alto).",
+      "module": "library/3d/hair/stylized_hair.py",
+      "entrypoint": "build_stylized_hair",
+      "variants": {
+        "curto_baguncado": {
+          "variant": "curto_baguncado"
+        },
+        "longo_ondulado_franja": {
+          "variant": "longo_ondulado_franja"
+        },
+        "coque_alto": {
+          "variant": "coque_alto"
+        }
+      },
+      "tags": [
+        "cabelo",
+        "hair",
+        "estilizado",
+        "camadas"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "enum": [
+            "curto_baguncado",
+            "longo_ondulado_franja",
+            "coque_alto"
+          ],
+          "default": "curto_baguncado"
+        }
+      },
+      "subComponents": [
+        "calota_base",
+        "mechas_nurbs"
+      ],
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v1"
+      ]
+    },
+    {
+      "id": "set_cozy_bedroom_v1",
+      "category": "sets",
+      "status": "ready",
+      "description": "Cenário de quarto aconchegante completo com paredes texturizadas, piso, tapete, criados-mudos, abajur quente, pisca-pisca, vela aromática, planta e caneca.",
+      "module": "library/3d/sets/bedroom_cozy.py",
+      "entrypoint": "build_cozy_bedroom",
+      "variants": {
+        "quarto_clima_noturno": {
+          "variant": "quarto_clima_noturno",
+          "bed_variant": "lencol_velho_bolinha"
+        },
+        "quarto_manha_hotel": {
+          "variant": "quarto_manha_hotel",
+          "bed_variant": "cama_arrumada_neutra"
+        }
+      },
+      "tags": [
+        "quarto",
+        "cama",
+        "noturno",
+        "aconchegante",
+        "hotel"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "enum": [
+            "quarto_clima_noturno",
+            "quarto_manha_hotel"
+          ],
+          "default": "quarto_clima_noturno"
+        },
+        "bed_variant": {
+          "type": "string",
+          "enum": [
+            "lencol_velho_bolinha",
+            "cama_arrumada_neutra"
+          ],
+          "default": "lencol_velho_bolinha"
+        }
+      },
+      "subComponents": [
+        "paredes_piso",
+        "criados_mudos",
+        "abajur_quente",
+        "pisca_pisca",
+        "caneca_easter_egg",
+        "vela_aromatica"
+      ],
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v1"
+      ]
+    },
+    {
+      "id": "prop_bed_couple_v1",
+      "category": "props",
+      "status": "ready",
+      "description": "Cama de casal 3D com cabeceira estofada e variante de lençol velho desbotado cheio de bolinhas (exclusivo para o 'antes', nunca modelando o produto real).",
+      "module": "library/3d/props/bed_and_pillows.py",
+      "entrypoint": "build_couple_bed",
+      "variants": {
+        "lencol_velho_bolinha": {
+          "variant": "lencol_velho_bolinha"
+        },
+        "cama_arrumada_neutra": {
+          "variant": "cama_arrumada_neutra"
+        }
+      },
+      "tags": [
+        "cama",
+        "casal",
+        "lencol_velho",
+        "bolinhas",
+        "travesseiro"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "enum": [
+            "lencol_velho_bolinha",
+            "cama_arrumada_neutra"
+          ],
+          "default": "lencol_velho_bolinha"
+        }
+      },
+      "subComponents": [
+        "base_madeira",
+        "cabeceira_estofada",
+        "colchao_lencol_antes",
+        "bolinhas_pilling",
+        "travesseiros"
+      ],
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v1"
+      ]
+    },
+    {
+      "id": "prop_romantic_candle_v1",
+      "category": "props",
+      "status": "ready",
+      "description": "Vela aromática em copo de vidro com chama dourada animada tremeluzente e luz quente.",
+      "module": "library/3d/props/candle_lamp.py",
+      "entrypoint": "build_romantic_candle",
+      "variants": {
+        "vela_acesa_clima": {
+          "variant": "vela_acesa_clima"
+        },
+        "vela_apagada": {
+          "variant": "vela_apagada"
+        }
+      },
+      "tags": [
+        "vela",
+        "clima",
+        "luz_quente",
+        "animado"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "enum": [
+            "vela_acesa_clima",
+            "vela_apagada"
+          ],
+          "default": "vela_acesa_clima"
+        }
+      },
+      "subComponents": [
+        "copo_vidro",
+        "cera",
+        "chama_tremeluzente",
+        "luz_quente"
+      ],
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v1"
+      ]
     }
   ]
 }

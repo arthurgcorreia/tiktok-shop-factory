@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "slug": "lencol-colchaz-casal-3d-v1",
+  "status": "ready",
+  "product": {
+    "name": "Jogo de Lençol + 2 Fronhas Colchaz Home Micropercal 400 Fios Ponto Palito",
+    "referenceUrl": "https://www.tiktok.com/@colchaz.home/video/7646156750726499602",
+    "referenceViews": 172700,
+    "painPoint": "Lençol velho, desbotado e cheio de bolinha que arranha a pele e faz o quarto parecer descuidado — vergonha instantânea quando chega visita ou o par.",
+    "solutionRole": "Jogo de Lençol Micropercal 400 Fios Colchaz Home com acabamento ponto palito e 2 fronhas (R$ 14,99 na oferta), macio como hotel 5 estrelas e sem bolinhas.",
+    "realMediaSources": [
+      "https://www.tiktok.com/@colchaz.home/video/7646156750726499602",
+      "https://www.tiktok.com/@colchaz.home/video/7656307248557346055",
+      "https://www.tiktok.com/@colchaz.home/video/7643876042913893639"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Casal adulto de pijama num clima romântico fofo à luz de vela na cama, quase dando um beijo, quando a namorada olha para baixo, sente o lençol velho cheio de bolinha do cara e corta o clima na hora com humor brasileiro natural.",
+    "relatabilityHook": "Todo mundo já passou vergonha (ou flagrou alguém) com aquele lençol velho, desbotado e cheio de bolinha que o cara se recusa a jogar fora. Opções testadas: (A) 'Cê dorme nesse lençol de bolinha?'; (B) 'Peraí... mano, PARA TUDO!' seguido de 'parece relíquia da casa da sua vó' e 'red flag total' — escolhida a B por interromper o clima nos primeiros 1,5s com gíria natural e retenção imediata.",
+    "universalAudience": "Jovens adultos e casais brasileiros que moram sozinhos ou dividem a cama e querem quarto com cara de hotel pagando pouco.",
+    "setting": "Quarto aconchegante noturno com luz quente de abajur, vela aromática acesa, pisca-pisca na parede e cama de casal.",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "bia",
+      "name": "Bia",
+      "personality": "Sincerona, divertida, expressiva, fala com gíria natural brasileira e não perdoa red flag doméstica.",
+      "role": "partner",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "components": [
+        {
+          "id": "char_stylized_human_v1",
+          "variant": "bia_pijama_conforto",
+          "isNew": true
+        },
+        {
+          "id": "hair_stylized_v1",
+          "variant": "longo_ondulado_franja",
+          "isNew": true
+        },
+        {
+          "id": "expr_catchlight_eyes_v1",
+          "variant": "aberto_vivo",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "olhos_e_palpebras",
+          "animation": "Olhar acompanhando Léo, depois descendo bruscamente para o lençol com piscada a cada 2,8s e olhos arregalados no susto",
+          "sfx": "record_scratch"
+        },
+        {
+          "part": "sobrancelhas",
+          "animation": "Arqueiam no clima fofo, franzem em choque ao ver as bolinhas e sobem em encantamento no final",
+          "sfx": "pop_brow"
+        },
+        {
+          "part": "boca_visemas",
+          "animation": "Abertura e forma sincronizadas às falas da Bia (sorriso, choque em O, fala expressiva)",
+          "sfx": "voice_bia"
+        },
+        {
+          "part": "cabeca_e_cabelo",
+          "animation": "Inclinação romântica, recuo brusco no susto e balanço suave no idle",
+          "sfx": "whoosh_turn"
+        },
+        {
+          "part": "torso_respiracao",
+          "animation": "Respiração contínua anim_breathe_v1 e inclinação para levantar da cama",
+          "sfx": "cloth_rustle"
+        },
+        {
+          "part": "maos_e_bracos",
+          "animation": "Apoia na cama, recolhe a mão com nojinho das bolinhas, gesticula no 'red flag' e acaricia o lençol novo",
+          "sfx": "hand_swipe"
+        }
+      ]
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "personality": "Gente boa, meio sem noção com o lençol antigo por apego emocional, mas salva a noite na hora H e comemora ter 'farmado aura'.",
+      "role": "protagonist",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "components": [
+        {
+          "id": "char_stylized_human_v1",
+          "variant": "leo_casual_pijama",
+          "isNew": true
+        },
+        {
+          "id": "hair_stylized_v1",
+          "variant": "curto_baguncado",
+          "isNew": true
+        },
+        {
+          "id": "expr_catchlight_eyes_v1",
+          "variant": "aberto_vivo",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "olhos_e_palpebras",
+          "animation": "Olhar apaixonado no início, piscada nervosa ao ser zoado e olhada confiante para a câmera no final",
+          "sfx": "blink_soft"
+        },
+        {
+          "part": "sobrancelhas",
+          "animation": "Subida de confusão no 'Ué, que foi?', caem sem graça e levantam orgulhosas no 'farmei aura'",
+          "sfx": "pop_brow"
+        },
+        {
+          "part": "boca_visemas",
+          "animation": "Lip-sync contínuo nas falas do Léo, sorriso sem graça e sorrisão vitorioso no final",
+          "sfx": "voice_leo"
+        },
+        {
+          "part": "cabeca_e_cabelo",
+          "animation": "Inclinação suave, coçada constrangida e virada direta para câmera no CTA",
+          "sfx": "whoosh_soft"
+        },
+        {
+          "part": "torso_respiracao",
+          "animation": "Respiração contínua anim_breathe_v1 e avanço rápido para pegar o lençol Colchaz",
+          "sfx": "cloth_rustle"
+        },
+        {
+          "part": "maos_e_bracos",
+          "animation": "Gesto confuso com as mãos, mostra o kit real Colchaz Home e faz gesto de vitória no payoff",
+          "sfx": "reveal_whoosh"
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "b1_hook",
+      "phase": "hook",
+      "tStart": 0,
+      "tEnd": 2.4,
+      "shot": "s1_hook_clima",
+      "cameraMove": "Push-in lento romântico que trava seco com micro-shake no corte de clima",
+      "action": "Léo e Bia de pijama na cama à luz quente de vela e pisca-pisca se aproximam para um beijo fofo; de repente Bia trava, olha para baixo e grita: 'Peraí... mano, PARA TUDO!'",
+      "productRealMedia": false,
+      "sfx": [
+        "warm_chime",
+        "record_scratch",
+        "impact_stop"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "prop_bed_couple_v1",
+        "prop_romantic_candle_v1",
+        "char_stylized_human_v1",
+        "hair_stylized_v1"
+      ],
+      "animatedSubComponents": [
+        "bia.olhos_e_palpebras",
+        "bia.sobrancelhas",
+        "bia.boca_visemas",
+        "bia.maos_e_bracos",
+        "leo.olhos_e_palpebras",
+        "leo.torso_respiracao"
+      ]
+    },
+    {
+      "id": "b2_setup",
+      "phase": "setup",
+      "tStart": 2.4,
+      "tEnd": 6.8,
+      "shot": "s2_lencol_velho",
+      "cameraMove": "Whip-pan rápido descendo para close dramático do lençol velho 3D cheio de bolinhas e voltando para Bia revoltada",
+      "action": "Léo pergunta 'Ué, que foi, Bia?'. Close no lençol velho desbotado cheio de bolinhas 3D enquanto Bia recolhe o braço e dispara: 'Cê tá de sacanagem que cê dorme nesse lençol aí?! Cheio de bolinha, desbotado, parece relíquia da casa da sua vó!'",
+      "productRealMedia": false,
+      "sfx": [
+        "whip_pan",
+        "fabric_scratch",
+        "comedy_boing"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "prop_bed_couple_v1",
+        "char_stylized_human_v1",
+        "prop_stink_waves_v1"
+      ],
+      "animatedSubComponents": [
+        "bia.boca_visemas",
+        "bia.sobrancelhas",
+        "bia.maos_e_bracos",
+        "leo.boca_visemas",
+        "leo.sobrancelhas"
+      ]
+    },
+    {
+      "id": "b3_escalation",
+      "phase": "escalation",
+      "tStart": 6.8,
+      "tEnd": 11.4,
+      "shot": "s3_red_flag",
+      "cameraMove": "Corte médio dinâmico acompanhando Bia levantando da cama enquanto Léo tenta se defender",
+      "action": "Léo tenta defender sem graça: 'Pô, mas eu tenho apego emocional...'. Bia se levanta gesticulando: 'Apego emocional nada, isso aí é red flag! Eu tô indo embora!'",
+      "productRealMedia": false,
+      "sfx": [
+        "awkward_slide",
+        "bed_creak",
+        "alert_ping"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "prop_bed_couple_v1",
+        "char_stylized_human_v1",
+        "prop_mug_v1"
+      ],
+      "animatedSubComponents": [
+        "leo.boca_visemas",
+        "leo.cabeca_e_cabelo",
+        "bia.torso_respiracao",
+        "bia.maos_e_bracos",
+        "bia.boca_visemas"
+      ]
+    },
+    {
+      "id": "b4_turning_point",
+      "phase": "turning_point",
+      "tStart": 11.4,
+      "tEnd": 14.8,
+      "shot": "s4_virada_colchaz",
+      "cameraMove": "Zoom-in enérgico em Léo segurando o cartão com foto real do Jogo de Lençol Colchaz Home com brilho dourado",
+      "action": "Léo corre com o pacote: 'Calma, calma! Olha o que acabou de chegar... o jogo de lençol da Colchaz!' — entra foto real do kit dobrado azul marinho.",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh_reveal",
+        "sparkle_chime",
+        "pop_card"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_stylized_human_v1",
+        "mat_real_product_card_v1",
+        "prop_sparkles_v1"
+      ],
+      "animatedSubComponents": [
+        "leo.maos_e_bracos",
+        "leo.boca_visemas",
+        "bia.olhos_e_palpebras",
+        "bia.sobrancelhas"
+      ]
+    },
+    {
+      "id": "b5_product_solution",
+      "phase": "product_solution",
+      "tStart": 14.8,
+      "tEnd": 22.8,
+      "shot": "s5_produto_real_mix",
+      "cameraMove": "Cortes dinâmicos em ritmo com zoom suave sobre 3 clipes reais distintos do lençol Colchaz Home (kit dobrado, macro do ponto palito branco, mão deslizando no micropercal 400 fios e cama pronta)",
+      "action": "Sequência real de produto de múltiplas fontes oficiais @colchaz.home mostrando o tecido azul marinho 400 fios, o ponto palito e a cama pronta com as 2 fronhas, enquanto Léo explica: 'Micropercal quatrocentos fios, acabamento ponto palito, não faz bolinha e já vem com duas fronhas! Sério, saiu por quinze reais no TikTok Shop!'",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh_cut_1",
+        "fabric_silk_glide",
+        "whoosh_cut_2",
+        "price_ding"
+      ],
+      "componentsUsed": [
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "produto_real_zoom_dinamico",
+        "cortes_multiplas_fontes_reais"
+      ]
+    },
+    {
+      "id": "b6_payoff",
+      "phase": "payoff",
+      "tStart": 22.8,
+      "tEnd": 27.2,
+      "shot": "s6_payoff_hotel",
+      "cameraMove": "Órbita suave no quarto com foto real do lençol em destaque lateral e sparkles de aura dourados",
+      "action": "Bia se joga de volta encantada e sorridente com o encarte real da cama feita ao lado: 'Mano, que absurdo de macio... parece cama de hotel cinco estrelas! Esquece, daqui eu não saio hoje!'",
+      "productRealMedia": true,
+      "sfx": [
+        "soft_bed_bounce",
+        "magic_glow",
+        "happy_chime"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_stylized_human_v1",
+        "mat_real_product_card_v1",
+        "prop_sparkles_v1",
+        "prop_romantic_candle_v1"
+      ],
+      "animatedSubComponents": [
+        "bia.boca_visemas",
+        "bia.olhos_e_palpebras",
+        "bia.maos_e_bracos",
+        "leo.sobrancelhas",
+        "leo.boca_visemas"
+      ]
+    },
+    {
+      "id": "b7_cta",
+      "phase": "cta",
+      "tStart": 27.2,
+      "tEnd": 31,
+      "shot": "s7_cta_aura",
+      "cameraMove": "Push-in leve no sorriso confiante do Léo olhando pra câmera com o cartão real do lençol Colchaz visível ao lado e a caneca 'FARMANDO AURA' no criado-mudo",
+      "action": "Léo pisca e olha pra câmera sorrindo: 'Aí sim, farmei aura! E o seu lençol, tá passando vergonha também? O link tá no carrinho laranja!'",
+      "productRealMedia": true,
+      "sfx": [
+        "aura_sparkle",
+        "cta_pop",
+        "outro_chime"
+      ],
+      "componentsUsed": [
+        "set_cozy_bedroom_v1",
+        "char_stylized_human_v1",
+        "mat_real_product_card_v1",
+        "prop_mug_v1",
+        "prop_sparkles_v1"
+      ],
+      "animatedSubComponents": [
+        "leo.olhos_e_palpebras",
+        "leo.sobrancelhas",
+        "leo.boca_visemas",
+        "leo.maos_e_bracos",
+        "bia.torso_respiracao"
+      ]
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 (six seven)",
+      "placement": "Estampa discreta '67' no peito da camiseta de pijama do Léo",
+      "shot": "s1_hook_clima",
+      "subtletyNote": "Pequeno detalhe impresso na camisa do Léo que quem repara comenta sem tirar o foco da história.",
+      "noDoubleEntendre": true
+    },
+    {
+      "meme": "farmando aura",
+      "placement": "Caneca no criado-mudo ao lado da cama com rótulo discreto 'FARMANDO AURA'",
+      "shot": "s7_cta_aura",
+      "subtletyNote": "Detalhe de fundo no criado-mudo que conecta com a piada final do Léo de forma limpa e engraçada.",
+      "noDoubleEntendre": true
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "mat_pbr_textured_v1",
+        "variant": "pele_estilizada"
+      },
+      {
+        "id": "mat_knit_fabric_v1",
+        "variant": "moletom_azul"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "variant": "padrao"
+      },
+      {
+        "id": "prop_mug_v1",
+        "variant": "preta_fosca"
+      },
+      {
+        "id": "prop_plant_v1",
+        "variant": "ceramica_branca"
+      },
+      {
+        "id": "prop_sparkles_v1",
+        "variant": "dourado_aura"
+      },
+      {
+        "id": "prop_stink_waves_v1",
+        "variant": "mau_cheiro"
+      },
+      {
+        "id": "expr_catchlight_eyes_v1",
+        "variant": "aberto_vivo"
+      },
+      {
+        "id": "anim_breathe_v1",
+        "variant": "calma"
+      },
+      {
+        "id": "anim_idle_head_v1",
+        "variant": "idle_suave"
+      },
+      {
+        "id": "anim_camera_orbit_v1",
+        "variant": "close_dramatico"
+      }
+    ],
+    "created": [
+      {
+        "id": "char_stylized_human_v1",
+        "category": "characters",
+        "variantsPlanned": [
+          "leo_casual_pijama",
+          "bia_pijama_conforto",
+          "jovem_neutro"
+        ],
+        "description": "Personagem humano adulto estilizado Pixar-like com subsurf suave, olhos com catchlight e piscada, sobrancelhas articuladas, boca com lip-sync, torso com respiração e braços/mãos articulados."
+      },
+      {
+        "id": "hair_stylized_v1",
+        "category": "hair",
+        "variantsPlanned": [
+          "curto_baguncado",
+          "longo_ondulado_franja",
+          "coque_alto"
+        ],
+        "description": "Cabelo estilizado paramétrico em camadas esculpidas com brilho suave PBR."
+      },
+      {
+        "id": "set_cozy_bedroom_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "quarto_clima_noturno",
+          "quarto_manha_hotel"
+        ],
+        "description": "Cenário de quarto acolhedor com paredes texturizadas, piso amadeirado, cabeceira estofada, criado-mudo, abajur quente, pisca-pisca e quadro."
+      },
+      {
+        "id": "prop_bed_couple_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "lencol_velho_bolinha",
+          "cama_arrumada_neutra"
+        ],
+        "description": "Cama de casal 3D com travesseiros e variante de lençol velho desbotado cheio de bolinhas (exclusivamente para o 'antes', nunca modelando o produto real)."
+      },
+      {
+        "id": "prop_romantic_candle_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "vela_acesa_clima",
+          "vela_apagada"
+        ],
+        "description": "Vela aromática em copo de vidro com chama animada tremeluzente e luz quente."
+      }
+    ]
+  },
+  "texturesAndLighting": {
+    "pbrMaterials": [
+      "Pele estilizada com Subsurface Scattering quente (mat_pbr_textured_v1)",
+      "Malha de pijama com bump de tecido (mat_knit_fabric_v1)",
+      "Tecido velho com noise de bolinhas e desbotamento no lençol 'antes'",
+      "Madeira fosca no piso e criado-mudo + cerâmica acetinada na caneca e vaso",
+      "Cartões de produto com fotos reais sem deformação (mat_real_product_card_v1)"
+    ],
+    "lightingMood": "Iluminação quente noturna acolhedora (luz de abajur 2900K + vela + pisca-pisca âmbar + rim light suave azul-lavanda para recorte cinematográfico AgX Punchy)",
+    "cameraStyle": "30 fps constante, push-in romântico, micro-shake cômico no corte, whip-pan para o lençol velho, órbita suave no payoff e zoom dinâmico nos clipes reais do produto",
+    "noFlatPlastic": true,
+    "setTextures": [
+      "Paredes de quarto com reboco quente e bump fino",
+      "Piso amadeirado fosco com variação de roughness",
+      "Cabeceira estofada em veludo/knit texturizado",
+      "Lençol velho 3D com ruído de bolinhas e tecido desbotado"
+    ],
+    "characterTextures": [
+      "Pele estilizada com Subsurface Scattering quente e micro-poros (mat_pbr_textured_v1)",
+      "Pijamas de malha com bump de fibra e roughness fosco (mat_knit_fabric_v1)",
+      "Cabelo estilizado com specular anisotrópico suave",
+      "Olhos com córnea reflexiva e catchlight duplo"
+    ]
+  }
+}
