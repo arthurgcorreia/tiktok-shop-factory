@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "lencol-colchaz-casal-3d-v1",
+      "productName": "Jogo de Lençol + 2 Fronhas Colchaz Home Micropercal 400 Fios Ponto Palito",
+      "caption": "O lençol antigo quase acabou com a noite dele 😂🛏️ #tiktokshopbrasil #casal #camaposta #lencol #achadinhos",
+      "cartCta": "LENÇOL AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-30T05:22:55Z",
+      "commitSha": "c87eb018aa848b1516345f687d321257a2a0a109",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6813215,
+      "videoSha1": "ca6c7d4ac89bbb9c467de755c538169070429272",
+      "coverBytes": 182259,
+      "coverSha1": "ce18fa1693a888185e83b063eff87bb0d0ab0ed7",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@colchaz.home/video/7646156750726499602"
+    },
+    {
       "id": "capacete-peels-urb2-mandaloriano-aura-v2",
       "productName": "Capacete Peels U-RB2 Dynamic",
       "caption": "Quem entendeu já clicou no carrinho laranja. #tiktokshopbrasil #moto #capacete #motociclista #motovlog",
