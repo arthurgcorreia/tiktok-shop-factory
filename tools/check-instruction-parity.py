@@ -81,6 +81,8 @@ REQUIRED_IN_AGENTS = [
     "Elenco multi-voz",
     "voiceSegments",
     "tS45q0QcrDHqHoaWdCDR",
+    "element-map.json",
+    "validate-element-map.py",
 ]
 
 

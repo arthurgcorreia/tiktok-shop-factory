@@ -333,6 +333,9 @@ Desde 28/12/2026 o 2D **não** é o padrão da produção nem da rotina agendada
 - **Sem buraco entre cenas:** revise os cortes quadro a quadro.
 - **Números só reais e com fonte.**
 - **Peças validadas:** se usar peça de `library/pieces/`, ela precisa estar validada (`python tools/validate-pieces.py`). Cena `custom` declara eventos de SFX no contrato.
+- **Mapa de Elementos obrigatório (desde 29/12/2026, pedido do Arthur):** ANTES de produzir/renderizar qualquer vídeo 2D, crie `contracts/element-map.json` (schema em `templates/contracts/element-map.schema.json`) listando 100% dos elementos em tela (personagens, ícones, fotos do produto, textos, badges, fundos, gráficos e props), com animação de entrada, movimento contínuo/idle, ênfase, saída, tempos e cues de SFX. A pipeline (`tsf/twod.py`) recusa renderizar sem esse mapa validado por `tools/validate-element-map.py`.
+- **100% dos elementos animados (ZERO elementos estáticos):** nada fica parado em tela no 2D. Personagem pequeno que fala precisa estar totalmente animado: lip-sync com as falas, piscada, movimento de cabeça e corpo, gestos e idle contínuo.
+- **SFX em toda animação:** toda entrada, movimento ou animação de elemento precisa ter um SFX correspondente alinhado no mix (tolerância `<= 0,15 s`, audível com música e narração ~ -14 LUFS), exceto no Aura Drop (`drop-aura`), que é somente música.
 - **Render 2D:** HyperFrames na nuvem de quem produz. Saída `build-tmp/video_noaudio.mp4`, depois `sfx`, `mix`, `qa` e `deliver`.
 - **Todas as outras regras valem igual:** blueprint da referência, roteiro de narração, produto em foto original, eleven_v4, SFX v3, música, capa dedicada, hashtags, entrega. **Aura Drop em 2D segue a seção 2.5: somente música, sem narração e sem SFX.** O `deliverable.json` sai com `format: "2d-hyperframes"` e `checks.followsReferenceConstruction`.
 
@@ -388,6 +391,7 @@ cp .env.example .env    # ELEVENLABS_API_KEY e RUNPOD_API_KEY; nunca commitar
 ```
 
 - Regras: `AGENTS.md`, o único arquivo padrão de regras (qualquer IA lê este arquivo).
+- Comandos/skills portáteis `/2d` e `/3d` (fonte única `docs/commands/{2d,3d}.md`, sincronizados por `scripts/sync_agent_docs.py`): `.claude/commands/{2d,3d}.md`, `.claude/skills/{2d,3d}/SKILL.md`, `.cursor/commands/{2d,3d}.md`, `.agents/skills/{2d,3d}/SKILL.md` e `.gemini/commands/{2d,3d}.toml`. Todos aceitam `<link-do-tiktok>`.
 - `/3d` = `python factory.py 3d <link>` (Blender, **padrão desde 28/12/2026**, replicando a referência, sem os bonecos proibidos da seção 2.2). Vídeo original: `python factory.py 3d --original --slug <slug>` (a entrega ainda grava o `referenceUrl` do TikTok com o produto na cesta amarela). `/2d` = `python factory.py 2d <link>` só quando o 2D for pedido. Edição de alto nível: seção 2.4. Formatos drop/surpresa: seção 2.5. `audioUrl` opcional na entrega: seção 6.
 - Antes de produzir: `factory analyze <link>` e `factory blueprint <slug>`.
 - Garimpo de referências: `python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20 --prefer-format 3d` (seção 2.3).

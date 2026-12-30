@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TikTok Shop 2D Element Map",
+  "description": "Mapa obrigatório de todos os elementos visuais em tela, suas animações (entrada, idle/contínua, ênfase, saída) e cues de SFX sincronizados.",
+  "type": "object",
+  "required": [
+    "version",
+    "slug",
+    "format",
+    "fps",
+    "durationSec",
+    "scenes"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "2d-hyperframes"
+      ]
+    },
+    "editFormat": {
+      "type": "string",
+      "enum": [
+        "standard",
+        "drop-aura",
+        "surprise"
+      ],
+      "default": "standard"
+    },
+    "fps": {
+      "type": "integer",
+      "const": 30
+    },
+    "durationSec": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "startSec",
+          "endSec",
+          "elements"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "startSec": {
+            "type": "number",
+            "minimum": 0
+          },
+          "endSec": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "elements": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "name",
+                "type",
+                "animations",
+                "sfx"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "character",
+                    "background",
+                    "prop",
+                    "product",
+                    "text",
+                    "badge",
+                    "icon",
+                    "chart",
+                    "effect",
+                    "arrow"
+                  ]
+                },
+                "talks": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "characterMotion": {
+                  "type": "object",
+                  "required": [
+                    "lipSync",
+                    "blink",
+                    "headMotion",
+                    "bodyMotion",
+                    "gestures",
+                    "idle"
+                  ],
+                  "properties": {
+                    "lipSync": {
+                      "type": "string",
+                      "minLength": 2
+                    },
+                    "blink": {
+                      "type": "string",
+                      "minLength": 2
+                    },
+                    "headMotion": {
+                      "type": "string",
+                      "minLength": 2
+                    },
+                    "bodyMotion": {
+                      "type": "string",
+                      "minLength": 2
+                    },
+                    "gestures": {
+                      "type": "string",
+                      "minLength": 2
+                    },
+                    "idle": {
+                      "type": "string",
+                      "minLength": 2
+                    }
+                  }
+                },
+                "animations": {
+                  "type": "object",
+                  "required": [
+                    "entrance",
+                    "idle"
+                  ],
+                  "properties": {
+                    "entrance": {
+                      "type": "object",
+                      "required": [
+                        "type",
+                        "startSec",
+                        "durationSec"
+                      ],
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "minLength": 2
+                        },
+                        "startSec": {
+                          "type": "number",
+                          "minimum": 0
+                        },
+                        "durationSec": {
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "detail": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "idle": {
+                      "type": "object",
+                      "required": [
+                        "type",
+                        "startSec",
+                        "endSec"
+                      ],
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "minLength": 2
+                        },
+                        "startSec": {
+                          "type": "number",
+                          "minimum": 0
+                        },
+                        "endSec": {
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "detail": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "emphasis": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "type",
+                          "timeSec",
+                          "durationSec"
+                        ],
+                        "properties": {
+                          "type": {
+                            "type": "string",
+                            "minLength": 2
+                          },
+                          "timeSec": {
+                            "type": "number",
+                            "minimum": 0
+                          },
+                          "durationSec": {
+                            "type": "number",
+                            "exclusiveMinimum": 0
+                          },
+                          "detail": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "exit": {
+                      "type": "object",
+                      "required": [
+                        "type",
+                        "startSec",
+                        "durationSec"
+                      ],
+                      "properties": {
+                        "type": {
+                          "type": "string",
+                          "minLength": 2
+                        },
+                        "startSec": {
+                          "type": "number",
+                          "minimum": 0
+                        },
+                        "durationSec": {
+                          "type": "number",
+                          "exclusiveMinimum": 0
+                        },
+                        "detail": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "sfx": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "event",
+                      "timeSec",
+                      "sfx"
+                    ],
+                    "properties": {
+                      "event": {
+                        "type": "string",
+                        "enum": [
+                          "entrance",
+                          "movement",
+                          "emphasis",
+                          "exit",
+                          "gesture",
+                          "lipSync"
+                        ]
+                      },
+                      "timeSec": {
+                        "type": "number",
+                        "minimum": 0
+                      },
+                      "sfx": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "gainDb": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

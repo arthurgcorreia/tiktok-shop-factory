@@ -1,0 +1,8 @@
+# Wrapper portátil gerado por scripts/sync_agent_docs.py. Fonte única: docs/commands/2d.md + AGENTS.md.
+description = "Produz vídeo 2D TikTok Shop (HyperFrames) a partir de um link do TikTok replicando a referência, com mapa obrigatório de elementos (element-map.json), 100% dos elementos animados (zero estáticos), SFX em toda animação, produto só em foto original real e QA completo."
+prompt = """
+Execute o fluxo /2d do repositório tiktok-shop-factory para o link/argumento: {{args}}
+
+1. Leia integralmente AGENTS.md e docs/commands/2d.md.
+2. Cumpra todas as regras obrigatórias, validações e portões de QA descritos em docs/commands/2d.md.
+"""

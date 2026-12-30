@@ -349,6 +349,13 @@ def scenes2d(P, dry=False):
 def render2d(P, dry=False):
     proj = P.p("hf")
     if not os.path.isfile(os.path.join(proj, "index.html")): raise StageError("projeto 2D ausente: rode factory scenes2d %s" % P.slug)
+    emap = P.contract("element-map.json")
+    if not os.path.isfile(emap):
+        raise StageError("contracts/element-map.json obrigatório antes do render 2D (use templates/contracts/element-map.schema.json)")
+    vcmd = [C.detect_tool("python3") or "python3", os.path.join(C.REPO, "tools", "validate-element-map.py"), emap, "--project", proj]
+    vproc = subprocess.run(vcmd, capture_output=True, text=True, encoding="utf-8")
+    if vproc.returncode != 0:
+        raise StageError("element-map.json reprovado antes do render 2D:\n" + (vproc.stdout + vproc.stderr).strip())
     out = P.p("build-tmp", "video_noaudio.mp4")
     if dry: log("dry-run: " + " ".join(hf_cmd() + ["render", "--fps", "30", "-o", out]), kind="run"); return
     secs = render(proj, out)

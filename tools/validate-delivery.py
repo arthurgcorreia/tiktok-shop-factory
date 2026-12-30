@@ -162,6 +162,18 @@ def check_delivery(folder):
         from importlib.machinery import SourceFileLoader
         vis = SourceFileLoader("visual_reference_qa", os.path.join(REPO, "tools", "visual-reference-qa.py")).load_module()
         errors.extend("%s: %s" % (slug, e) for e in vis.check(folder))
+    emap_path = os.path.join(folder, "element-map.json")
+    is_2d = str(deliverable.get("format") or "") == "2d-hyperframes"
+    if os.path.isfile(emap_path) or (is_2d and created >= "2026-12-30" and slug not in _legacy()):
+        if not os.path.isfile(emap_path):
+            errors.append("%s: entrega 2D nova sem element-map.json" % slug)
+        else:
+            vproc = subprocess.run(
+                [sys.executable, os.path.join(REPO, "tools", "validate-element-map.py"), emap_path],
+                capture_output=True, text=True, encoding="utf-8",
+            )
+            if vproc.returncode != 0:
+                errors.append("%s: element-map.json inválido (%s)" % (slug, (vproc.stdout + vproc.stderr).strip()))
     return errors
 
 

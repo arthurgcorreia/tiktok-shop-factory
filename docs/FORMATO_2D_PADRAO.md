@@ -31,3 +31,8 @@ As peças `2d-v2-infografico` e o primeiro vídeo `deliveries/hand-grip-2d-v1/` 
 - `/3d` → `python factory.py 3d <link>` (padrão desde 28/12/2026)
 - `/2d` → `python factory.py 2d <link>` (só quando pedido)
 - `python factory.py blueprint <slug>`
+
+## Mapa de Elementos, Animação 100% e SFX por Animação (obrigatório desde 29/12/2026, pedido do Arthur)
+1. **100% dos elementos animados (zero estáticos):** todo elemento em tela — personagens, ícones, produto (foto real), textos, badges, fundos, gráficos e props — precisa ter animação de entrada + movimento contínuo/idle. Personagem falante precisa declarar e executar `lipSync`, `blink`, `headMotion`, `bodyMotion`, `gestures` e `idle`.
+2. **Mapa obrigatório antes do render (`contracts/element-map.json`):** siga `templates/contracts/element-map.schema.json` e valide com `python3 tools/validate-element-map.py work/<slug>/contracts/element-map.json --project work/<slug>/hf`. O comando `render2d` recusa renderizar sem o mapa válido.
+3. **SFX em toda entrada/movimento/animação:** cada evento de animação no mapa precisa ter SFX correspondente alinhado (`<= 0,15 s`) no mix (exceto `drop-aura`, somente música).
