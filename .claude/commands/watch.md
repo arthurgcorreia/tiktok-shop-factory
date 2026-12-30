@@ -19,10 +19,10 @@ Em seguida:
 ## Checklist crítico obrigatório (`qa/watch-review.md`)
 1. **História e sentido geral:** a narrativa prende nos primeiros 2 s, faz sentido do começo ao fim, tem personalidade e entrega um payoff engraçado?
 2. **Zero flutuação / grounding:** todos os personagens mantêm contato real com cama, chão ou assento em todos os segundos? (Qualquer flutuação = REPROVADO.)
-3. **Atuação de corpo inteiro (zero boneco parado):** os personagens gesticulam com braços, cabeça, tronco, sobrancelhas, olhos e reagem quando o outro fala? Se parecer só lip-sync = REPROVADO.
+3. **Atuação fluida (zero braço travado/robótico, lip-sync real e olhar vivo):** os braços e mãos se movem com fluidez contínua de mocap (nunca em A-pose ou congelados por >= 2s)? O lip-sync acompanha fonemas/silêncio (sem "ba ba ba" cego)? Os olhos fazem contato visual real com pálpebras alertas (sem olhar travado no canto ou pálpebra caída) e sobrancelhas animadas? Qualquer falha = REPROVADO.
 4. **Beleza e distinção dos personagens:** os personagens são visualmente atraentes, expressivos e claramente distintos entre si?
 5. **Produto 100% fiel (fotos oficiais originais no 3D):** o produto aparece com nitidez usando exclusivamente fotos oficiais originais do anúncio (zero vídeo de terceiro no 3D, zero modelagem 3D do produto)?
-6. **Sincronia áudio + legendas + SFX:** transcrição bate com legendas brancas com contorno preto? Corte e ritmo limpos? Sem sobreposição de texto em rostos?
+6. **Áudio limpo (zero corte de palavra, zero risada forçada) + legendas + cenário limpo:** nenhuma palavra/sílaba cortada ou colada sem pausa natural? Zero risadas forçadas do ElevenLabs? Zero partículas brancas sem contexto em ambientes internos? Transcrição bate com legendas brancas com contorno preto e sem sobreposição em rostos?
 7. **Veredito explícito:** `VEREDITO: APROVADO` ou `VEREDITO: REPROVADO` (se reprovado, corrigir e re-renderizar antes de entregar).
 
 8. **Metadados de postagem:** confirme que `card.json` preserva `referenceUrl` válido do TikTok e legenda limpa.

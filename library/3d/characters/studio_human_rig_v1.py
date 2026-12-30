@@ -270,7 +270,7 @@ def load_studio_character(
     # Make Rain eyes follow head naturally when head turns
     face_pb = arm.pose.bones.get("Properties_Face")
     if face_pb and "eye_target_parents" in face_pb:
-        face_pb["eye_target_parents"] = 0
+        face_pb["eye_target_parents"] = 1
 
     # Customize materials in code so characters look distinct
     if outfit_colors:
@@ -360,11 +360,11 @@ def set_expression(char: Dict[str, object], emotion: str, frame: int, intensity:
     s = float(intensity)
     presets = {
         "neutral":     (0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.00),
-        "flirty":      (0.006, 0.002, -0.006, -0.005, 0.013, 0.010, 0.03),
+        "flirty":      (0.007, 0.004,  0.001,  0.001, 0.013, 0.010, 0.02),
         "happy":       (0.007, 0.007, -0.002, -0.002, 0.016, 0.016, 0.05),
-        "smug":        (0.009, -0.003, -0.005, -0.002, 0.014, 0.005, 0.02),
+        "smug":        (0.009, -0.003,  0.001,  0.002, 0.014, 0.005, 0.02),
         "shock":       (0.014, 0.014, 0.006, 0.006, -0.004, -0.004, 0.24),
-        "disgust":     (-0.009, -0.007, -0.005, -0.004, -0.011, -0.009, 0.04),
+        "disgust":     (-0.009, -0.007,  0.003,  0.003, -0.011, -0.009, 0.04),
         "awkward":     (0.008, -0.004, -0.002, -0.002, 0.005, -0.005, 0.04),
         "indignant":   (-0.010, -0.010, 0.003, 0.003, -0.008, -0.008, 0.06),
     }
@@ -398,12 +398,3 @@ def animate_speech_lipsync(
 
 def add_natural_blinks(char: Dict[str, object], f_start: int, f_end: int, period: int = 75, offset: int = 18) -> None:
     """Insert crisp 5-frame natural blinks on upper eyelids."""
-    f = f_start + offset
-    while f < f_end - 6:
-        key_bone_loc(char, "lid_upper_l", (0.0, 0.0, 0.0), f - 2)
-        key_bone_loc(char, "lid_upper_r", (0.0, 0.0, 0.0), f - 2)
-        key_bone_loc(char, "lid_upper_l", (0.0, -0.018, 0.0), f)
-        key_bone_loc(char, "lid_upper_r", (0.0, -0.018, 0.0), f)
-        key_bone_loc(char, "lid_upper_l", (0.0, 0.0, 0.0), f + 3)
-        key_bone_loc(char, "lid_upper_r", (0.0, 0.0, 0.0), f + 3)
-        f += period

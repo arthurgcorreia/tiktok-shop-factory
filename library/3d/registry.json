@@ -1703,6 +1703,159 @@
       "usedInVideos": [
         "lencol-colchaz-casal-3d-v2"
       ]
+    },
+    {
+      "id": "anim_mocap_retarget_v1",
+      "name": "Retargeting de Mocap Conversacional v1 (Quaternius CC0 + CMU Mocap)",
+      "category": "animations",
+      "module": "library/3d/animations/mocap_retarget_v1.py",
+      "entrypoint": "apply_mocap_sequence",
+      "description": "Biblioteca de retargeting de mocap conversacional real (Quaternius UAL CC0-1.0 + CMU Mocap BVH comercial) para rigs Snow v4.2 e Rain v3.2 com crossfade smoothstep, respiração contínua, curvatura natural dos dedos e baking seguro sem autoexec.",
+      "tags": [
+        "mocap",
+        "animacao",
+        "conversacional",
+        "snow",
+        "rain",
+        "retarget",
+        "cc0",
+        "cmu"
+      ],
+      "params": {
+        "seated": {
+          "type": "boolean",
+          "default": true
+        },
+        "blend_frames": {
+          "type": "integer",
+          "default": 10,
+          "min": 0,
+          "max": 30
+        },
+        "breathing_amp": {
+          "type": "number",
+          "default": 0.028,
+          "min": 0,
+          "max": 0.1
+        }
+      },
+      "variants": {
+        "seated_conversation": {
+          "clips": [
+            "sitting_idle",
+            "talk_explain_a",
+            "talk_listen_react_b"
+          ],
+          "seated": true
+        },
+        "seated_roast_and_shrug": {
+          "clips": [
+            "roast_indignant_a",
+            "arguing_expressive",
+            "defensive_react_b",
+            "shrug"
+          ],
+          "seated": true
+        },
+        "standing_pitch": {
+          "clips": [
+            "standing_talk",
+            "storytelling",
+            "wave_point"
+          ],
+          "seated": false
+        }
+      },
+      "subComponents": [
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "shoulders",
+        "upperarms",
+        "forearms",
+        "hands",
+        "fingers"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v2"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "anim_facial_acting_v1",
+      "name": "Atuação Facial, Lip-Sync por Fonemas/Visemas e Eye Look-At v1",
+      "category": "animations",
+      "module": "library/3d/animations/facial_acting_v1.py",
+      "entrypoint": "apply_phoneme_lipsync",
+      "description": "Lip-sync por fonemas/visemas em pt-BR dirigido pelo áudio real + timestamps por palavra (lábios fechados em M/B/P, arredondados em O/U, fechados no silêncio), eye look-at em espaço de mundo com sacadas e piscadas sem pálpebras caídas, e sobrancelhas animadas.",
+      "tags": [
+        "lipsync",
+        "fonemas",
+        "visemas",
+        "olhar",
+        "sobrancelhas",
+        "snow",
+        "rain",
+        "facial"
+      ],
+      "params": {
+        "fps": {
+          "type": "integer",
+          "default": 30,
+          "min": 24,
+          "max": 60
+        },
+        "saccade_amp": {
+          "type": "number",
+          "default": 0.028,
+          "min": 0,
+          "max": 0.1
+        }
+      },
+      "variants": {
+        "couple_dialogue_ptbr": {
+          "visemes": [
+            "REST",
+            "BMP",
+            "FV",
+            "OU",
+            "AA",
+            "EE",
+            "MID"
+          ],
+          "eyeLookAt": true,
+          "saccades": true
+        },
+        "solo_presenter_ptbr": {
+          "visemes": [
+            "REST",
+            "BMP",
+            "FV",
+            "OU",
+            "AA",
+            "EE",
+            "MID"
+          ],
+          "eyeLookAt": true,
+          "saccades": true
+        }
+      },
+      "subComponents": [
+        "jaw",
+        "lip_top",
+        "lip_bot",
+        "lip_corners",
+        "eyes_gaze",
+        "eyelids_blink",
+        "eyebrows"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "lencol-colchaz-casal-3d-v2"
+      ],
+      "status": "ready"
     }
   ]
 }

@@ -34,6 +34,8 @@ PRODUCT_VIDEO_WORD_RE = re.compile(
     re.IGNORECASE,
 )
 FIXED_OPENING_RE = re.compile(r"eu sei que voc[eê]", re.IGNORECASE)
+LAUGH_TAG_RE = re.compile(r"\[(?:[^\]]*(?:laugh|chuckl|giggl|riso|risada|risinho|gargalhad|rindo)[^\]]*)\]", re.IGNORECASE)
+LAUGH_WRITTEN_RE = re.compile(r"(?<!\w)(?:(?:ha){2,}h?|(?:he){2,}h?|(?:hi){2,}h?|k{3,}|(?:rs){2,})(?!\w)", re.IGNORECASE)
 
 
 def _load_registry_ids():
@@ -138,6 +140,9 @@ def validate_story_data(data, registry_ids=None):
             errors.append(f"beat '{bid}': sfx vazio (toda animação/movimento precisa de efeito sonoro)")
         if not (b.get("animatedSubComponents") or []):
             errors.append(f"beat '{bid}': animatedSubComponents vazio (zero elementos estáticos)")
+        b_txt = " ".join(str(b.get(k) or "") for k in ("dialogue", "voiceText", "summary", "action"))
+        if LAUGH_TAG_RE.search(b_txt) or LAUGH_WRITTEN_RE.search(b_txt):
+            errors.append(f"beat '{bid}': PROIBIDO risada ElevenLabs (tags [laughs]/riso escrito haha/kkk banidos)")
     missing_phases = REQUIRED_PHASES - phases_seen
     if missing_phases:
         errors.append(f"beats sem fase(s) obrigatória(s): {', '.join(sorted(missing_phases))}")

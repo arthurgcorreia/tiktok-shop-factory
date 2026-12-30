@@ -71,3 +71,10 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 
 ## Humanos de estúdio (`char_studio_human_v1`)
 - Para personagens humanos, prefira rigs profissionais de estúdio com controles faciais (Blender Studio Snow v4 e Rain v3, CC-BY 4.0 via `library/3d/characters/fetch_studio_rigs.py`), customizando cores/roupas/cabelo por código. Mantenha banidos apenas `character3d.py`, `character_v2.py`, `man-rigged.glb`, `human-muscles-rigged.glb` e Grab3D.
+
+## Padrão de Animação Mocap, Lip-Sync por Fonemas e Áudio Limpo (30/12/2026)
+- **Corpo/braços:** use `library/3d/animations/mocap_retarget_v1.py` (Quaternius UAL CC0-1.0 + CMU Mocap conversacional; zero clipes de combate para diálogo, zero A-pose ou braços congelados >= 2s).
+- **Rosto/boca/olhar:** use `library/3d/animations/facial_acting_v1.py` (visemas pt-BR guiados por áudio + timestamps por palavra, eye look-at em espaço de mundo com sacadas, pálpebras abertas/alertas e sobrancelhas animadas).
+- **Áudio:** proibido risadas ElevenLabs (`[laughs]`, `haha`/`kkk`, "rindo"/"risinho"); valide com `tools/clean-narration-audio.py --check-script` e limpe silêncios somente com `tools/clean-narration-audio.py` (análise espectral + Whisper).
+- **Cenário:** proibido partículas brancas caindo/flutuando em ambientes internos sem justificativa narrativa.
+- **QA:** `tools/check-3d-acting-and-grounding.py` mede ossos `DEF-*` avaliados (braços + janela estática < 2.0s) e aceita `--renders-dir` para checar movimento nos frames renderizados.
