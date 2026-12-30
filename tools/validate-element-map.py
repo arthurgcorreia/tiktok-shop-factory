@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Valida o mapa obrigatório de elementos 2D (element-map.json), animação 100% e SFX por animação.
+"""Valida element-map.json (v2): componentes de personagens, zero placeholders geométricos e SFX.
 
-Regra (desde 29/12/2026, pedido do Arthur):
-- Todo vídeo 2D precisa de contracts/element-map.json antes do render e na validação final.
-- 100% dos elementos em tela precisam estar mapeados e animados (entrada + movimento contínuo/idle; zero estáticos).
-- Personagem falante precisa declarar lipSync, blink, headMotion, bodyMotion, gestures e idle.
-- Todo evento de entrada/movimento/ênfase/saída precisa de SFX sincronizado (tolerância <= 0,15 s),
-  exceto no formato drop-aura (somente música).
-
-Uso:
-  python3 tools/validate-element-map.py <element-map.json> [--project <hf_dir>] [--sfx-timeline <json>]
-  python3 tools/validate-element-map.py --scaffold <hf_dir> --out <element-map.json>
+Regras obrigatórias (desde 29/12/2026, pedidos do Arthur):
+- Todo vídeo 2D exige contracts/element-map.json antes do render e na validação final.
+- 100% dos elementos em tela precisam estar mapeados e animados (entrada + idle; zero estáticos).
+- Personagem = UNIÃO DE COMPONENTES: TODO elemento type="character" (falante ou não, ex.: bactérias)
+  precisa declarar components[] com olhos/pupilas/pálpebras, boca e corpo/membros/espinhos,
+  e CADA sub-componente precisa existir no HTML e ser animado individualmente no script GSAP/JS.
+- Proibido forma geométrica bruta como placeholder: todo elemento declara visualQuality
+  (illustration/photo/texture/effect/text/ui-justified) e clipPaths retangulares orgânicos
+  (<clipPath><rect .../></clipPath> sem data-ui-justified="true") são reprovados.
+- Todo evento de entrada/movimento/ênfase/expressão exige SFX sincronizado (<= 0,15 s), exceto drop-aura.
 """
 import argparse
 import json
@@ -22,7 +22,13 @@ VALID_TYPES = {
     "character", "background", "prop", "product", "text",
     "badge", "icon", "chart", "effect", "arrow",
 }
+VALID_QUALITIES = {"illustration", "photo", "texture", "effect", "text", "ui-justified"}
+VALID_PARTS = {
+    "eyes", "pupils", "eyelids", "mouth", "eyebrows", "nose",
+    "head", "body", "arms", "legs", "spikes", "hair", "other",
+}
 STATIC_WORDS = {"none", "static", "estatico", "estático", "fixed", "fixo", "still", "parado", ""}
+RAW_PLACEHOLDER_WORDS = {"raw-rect", "box-wipe", "rect-wipe", "plain-rect", "placeholder", "quadrado-branco"}
 CHAR_MOTION_KEYS = ("lipSync", "blink", "headMotion", "bodyMotion", "gestures", "idle")
 SFX_TOLERANCE_SEC = 0.15
 
@@ -33,7 +39,6 @@ IGNORED_TAGS = {
 
 
 def _extract_html_elements(html_text):
-    """Retorna ids de elementos visíveis de cena e o texto dos scripts para conferir animação."""
     scripts = "\n".join(re.findall(r"<script[^>]*>(.*?)</script>", html_text, flags=re.S | re.I))
     body = re.sub(r"<(script|style|defs)\b[^>]*>.*?</\1>", "", html_text, flags=re.S | re.I)
     ids = set()
@@ -57,8 +62,20 @@ def _extract_html_elements(html_text):
     return ids, clips, scripts
 
 
+def _find_raw_rect_clippaths(html_text):
+    """Detecta <clipPath><rect .../></clipPath> sem data-ui-justified="true" (wipe retangular bruto)."""
+    bad = []
+    for m in re.finditer(r"<clipPath\b([^>]*)>(.*?)</clipPath>", html_text, flags=re.S | re.I):
+        attrs, inner = m.group(1), m.group(2)
+        if re.search(r'data-ui-justified\s*=\s*["\']true["\']', attrs, flags=re.I):
+            continue
+        if re.search(r"<rect\b", inner, flags=re.I) and not re.search(r"<path\b", inner, flags=re.I):
+            cid_m = re.search(r'\bid\s*=\s*["\']([^"\']+)["\']', attrs)
+            bad.append(cid_m.group(1) if cid_m else "clipPath-sem-id")
+    return bad
+
+
 def _is_animated_in_script(el_id, scripts):
-    """Verifica se o elemento #el_id é referenciado pelo script de timeline (GSAP/JS)."""
     escaped = re.escape(el_id)
     patterns = [
         r"#" + escaped + r"(?=[\s\"\',.#:\)\]]|$)",
@@ -69,7 +86,6 @@ def _is_animated_in_script(el_id, scripts):
 
 
 def _extract_index_audio_cues(hf_dir):
-    """Lê tags <audio data-start=...> do index.html do projeto HyperFrames."""
     idx_path = os.path.join(hf_dir, "index.html")
     if not os.path.isfile(idx_path):
         return []
@@ -96,7 +112,7 @@ def _extract_index_audio_cues(hf_dir):
 def validate_element_map(data, project_dir=None, sfx_timeline=None):
     errors = []
     warnings = []
-    stats = {"scenes": 0, "elements": 0, "talkingCharacters": 0, "sfxCues": 0}
+    stats = {"scenes": 0, "elements": 0, "components": 0, "talkingCharacters": 0, "sfxCues": 0}
 
     if not isinstance(data, dict):
         return ["element-map.json inválido: raiz precisa ser objeto JSON"], warnings, stats
@@ -146,6 +162,7 @@ def validate_element_map(data, project_dir=None, sfx_timeline=None):
             continue
 
         seen_el_ids = set()
+        char_comp_ids = []
         for el in elems:
             if not isinstance(el, dict):
                 errors.append(f"cena {sid}: elemento inválido")
@@ -162,6 +179,42 @@ def validate_element_map(data, project_dir=None, sfx_timeline=None):
             etype = str(el.get("type") or "").strip()
             if etype not in VALID_TYPES:
                 errors.append(f"cena {sid} #{eid}: type inválido ({etype!r})")
+
+            # Qualidade visual obrigatória (sem formas geométricas brutas como placeholder)
+            vq = str(el.get("visualQuality") or "").strip()
+            if vq not in VALID_QUALITIES:
+                errors.append(f"cena {sid} #{eid}: visualQuality obrigatório ({sorted(VALID_QUALITIES)}), veio {vq!r}")
+            elif vq == "ui-justified" and len(str(el.get("rawShapeJustification") or "").strip()) < 4:
+                errors.append(f"cena {sid} #{eid}: visualQuality='ui-justified' exige rawShapeJustification explicando o uso")
+
+            # Personagem = UNIÃO DE COMPONENTES (obrigatório para TODO character, falante ou não)
+            if etype == "character":
+                comps = el.get("components")
+                if not isinstance(comps, list) or len(comps) < 2:
+                    errors.append(f"cena {sid} #{eid}: personagem precisa declarar components[] com sub-componentes (olhos, boca, corpo/membros/espinhos)")
+                else:
+                    parts_seen = set()
+                    for comp in comps:
+                        if not isinstance(comp, dict):
+                            errors.append(f"cena {sid} #{eid}: componente inválido")
+                            continue
+                        cid = str(comp.get("id") or "").strip()
+                        cpart = str(comp.get("part") or "").strip()
+                        canim = str(comp.get("animation") or "").strip()
+                        if not cid:
+                            errors.append(f"cena {sid} #{eid}: componente sem id")
+                            continue
+                        if cpart not in VALID_PARTS:
+                            errors.append(f"cena {sid} #{eid} #{cid}: part inválido ({cpart!r})")
+                        if canim.lower() in STATIC_WORDS or len(canim) < 2:
+                            errors.append(f"cena {sid} #{eid} #{cid}: animação do sub-componente ausente ou estática")
+                        parts_seen.add(cpart)
+                        char_comp_ids.append((eid, cid))
+                        stats["components"] += 1
+                    if not (parts_seen & {"eyes", "pupils", "eyelids"}):
+                        errors.append(f"cena {sid} #{eid}: personagem precisa mapear e animar olhos/pupilas/pálpebras em components[]")
+                    if "mouth" not in parts_seen:
+                        errors.append(f"cena {sid} #{eid}: personagem precisa mapear e animar a boca (part='mouth') em components[]")
 
             if etype == "character" and el.get("talks"):
                 stats["talkingCharacters"] += 1
@@ -187,6 +240,8 @@ def validate_element_map(data, project_dir=None, sfx_timeline=None):
                 et = str(ent.get("type") or "").strip().lower()
                 if et in STATIC_WORDS:
                     errors.append(f"cena {sid} #{eid}: animations.entrance.type não pode ser estático ({et!r})")
+                if et in RAW_PLACEHOLDER_WORDS:
+                    errors.append(f"cena {sid} #{eid}: animations.entrance.type usa placeholder geométrico proibido ({et!r})")
                 dur = ent.get("durationSec")
                 if not isinstance(dur, (int, float)) or dur <= 0:
                     errors.append(f"cena {sid} #{eid}: animations.entrance.durationSec deve ser > 0")
@@ -202,6 +257,8 @@ def validate_element_map(data, project_dir=None, sfx_timeline=None):
                 it = str(idle.get("type") or "").strip().lower()
                 if it in STATIC_WORDS:
                     errors.append(f"cena {sid} #{eid}: animations.idle.type não pode ser estático ({it!r})")
+                if it in RAW_PLACEHOLDER_WORDS:
+                    errors.append(f"cena {sid} #{eid}: animations.idle.type usa placeholder geométrico proibido ({it!r})")
                 ist = idle.get("startSec")
                 ien = idle.get("endSec")
                 if not isinstance(ist, (int, float)) or not isinstance(ien, (int, float)) or ien <= ist:
@@ -261,6 +318,15 @@ def validate_element_map(data, project_dir=None, sfx_timeline=None):
                         errors.append(f"cena {sid}: elemento #{eid} listado no mapa não existe no HTML")
                     elif not _is_animated_in_script(eid, scripts):
                         errors.append(f"cena {sid}: elemento #{eid} está estático (não animado no script da cena)")
+                # Verifica cada sub-componente de personagem no HTML e no script!
+                for parent_id, cid in char_comp_ids:
+                    if cid not in html_ids:
+                        errors.append(f"cena {sid}: sub-componente #{cid} (de #{parent_id}) não existe no HTML")
+                    elif not _is_animated_in_script(cid, scripts):
+                        errors.append(f"cena {sid}: sub-componente #{cid} (de #{parent_id}) está estático (não animado no script da cena)")
+                # Bloqueia clipPath retangular bruto usado como efeito orgânico (ex: quadrado branco de raspagem)
+                for bad_clip in _find_raw_rect_clippaths(html_text):
+                    errors.append(f"cena {sid}: clipPath retangular bruto #{bad_clip} proibido para efeito orgânico (use <path> curvo ilustrado ou data-ui-justified=\"true\" só para UI)")
 
     if not music_only and (sfx_timeline is not None or project_dir):
         mix_times = []
@@ -302,6 +368,7 @@ def scaffold_from_project(project_dir, slug="video-2d"):
                     "id": eid,
                     "name": eid,
                     "type": "prop",
+                    "visualQuality": "illustration",
                     "animations": {
                         "entrance": {"type": "pop-in", "startSec": 0.0, "durationSec": 0.35},
                         "idle": {"type": "float", "startSec": 0.35, "endSec": 5.0},
@@ -312,7 +379,7 @@ def scaffold_from_project(project_dir, slug="video-2d"):
                 })
             scenes.append({"id": sid, "startSec": 0.0, "endSec": 5.0, "elements": elems})
     return {
-        "version": "1.0",
+        "version": "2.0",
         "slug": slug,
         "format": "2d-hyperframes",
         "editFormat": "standard",
@@ -366,6 +433,7 @@ def main():
 
     print(
         f"ok: element-map válido ({stats['scenes']} cenas, {stats['elements']} elementos, "
+        f"{stats['components']} sub-componentes de personagens, "
         f"{stats['talkingCharacters']} personagens falantes, {stats['sfxCues']} cues de SFX)"
     )
     return 0
