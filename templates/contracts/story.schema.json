@@ -32,6 +32,17 @@
         "ready"
       ]
     },
+    "castFormat": {
+      "type": "string",
+      "enum": [
+        "stylized_animals",
+        "expressive_objects",
+        "mascots",
+        "explainer_3d",
+        "mixed_nonhuman"
+      ],
+      "description": "Obrigatório em produção 3D nova desde 30/12/2026 14:40 BRT: história sem humanos atuando (animais estilizados, objetos expressivos, mascotes, cena explicativa ou mistura não humana). Entregas antigas em deliveries/ ficam isentas."
+    },
     "product": {
       "type": "object",
       "required": [
@@ -198,6 +209,17 @@
                 }
               }
             }
+          },
+          "subjectKind": {
+            "type": "string",
+            "enum": [
+              "animal",
+              "object",
+              "mascot",
+              "explainer_element",
+              "narrator_voice"
+            ],
+            "description": "Tipo do sujeito não humano. Obrigatório em produção nova desde 30/12/2026 14:40 BRT. Humanos atuando (Rocketbox, Snow/Rain, humanos procedurais) estão aposentados."
           }
         }
       }

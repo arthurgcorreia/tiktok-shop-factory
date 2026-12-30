@@ -26,3 +26,10 @@ Em seguida:
 7. **Veredito explícito:** `VEREDITO: APROVADO` ou `VEREDITO: REPROVADO` (se reprovado, corrigir e re-renderizar antes de entregar).
 
 8. **Metadados de postagem:** confirme que `card.json` preserva `referenceUrl` válido do TikTok e legenda limpa.
+
+## 3D sem humanos atuando (desde 30/12/2026, 14:40 BRT)
+Nos vídeos 3D novos, a história é contada por animais estilizados, objetos/mascotes expressivos ou cenas explicativas. Na revisão, além dos itens acima:
+9. **Sem humanos atuando:** nenhum humano protagonista (Rocketbox, Snow/Rain, humano procedural ou de blocos) aparece. Se aparecer = REPROVADO.
+10. **Movimento fluido e com propósito dos sujeitos não humanos:** câmera viva, física crível, *squash and stretch* agradável, rigs simples sem rigidez; nada de tremor/jitter, nada de movimento constante, nada de sujeito congelado; quem não está "falando" reage de leve. Boca simples acompanha a fala sem "ba ba ba".
+11. **Fidelidade ao mapa de movimento v2.0:** as ações planejadas em `contracts/acting-map.json` aparecem na tela nos tempos certos.
+12. Compare a qualidade técnica geral (modelagem, materiais, luz, câmera, acabamento) com o benchmark https://www.instagram.com/reel/DhahZh3h7YT/.

@@ -19,6 +19,7 @@ def _valid_story():
     return {
         "version": 1,
         "slug": "mini-ventilador-calor-3d-v1",
+        "castFormat": "stylized_animals",
         "status": "ready",
         "product": {
             "name": "Mini Ventilador Portátil USB",
@@ -45,6 +46,7 @@ def _valid_story():
                 "name": "Lucas",
                 "personality": "Dramático, trabalhador, sempre tenta improvisar na gambiarra antes de aceitar ajuda",
                 "role": "protagonist",
+                "subjectKind": "animal",
                 "voiceId": "CstacWqMhJQlnfLPxRG4",
                 "components": [
                     {"id": "char_quadruped_dog_v1", "variant": "caramelo_calor"}
@@ -195,6 +197,34 @@ class TestStoryContract(unittest.TestCase):
         s["componentMap"]["reused"].append({"id": "prop_que_nao_existe_v99"})
         errs = self.mod.validate_story_data(s)
         self.assertTrue(any("inexistente" in e for e in errs), errs)
+
+    def test_new_story_requires_nonhuman_cast(self):
+        s = _valid_story()
+        s.pop("castFormat")
+        errs = self.mod.validate_story_data(s)
+        self.assertTrue(any("castFormat" in e for e in errs), errs)
+        s = _valid_story()
+        s["characters"][0].pop("subjectKind")
+        errs = self.mod.validate_story_data(s)
+        self.assertTrue(any("subjectKind" in e for e in errs), errs)
+
+    def test_new_story_rejects_retired_acting_humans(self):
+        for cid in ("char_rocketbox_native_v1", "char_studio_human_v1", "char_stylized_human_v2"):
+            s = _valid_story()
+            s["characters"][0]["components"] = [{"id": cid}]
+            errs = self.mod.validate_story_data(s)
+            self.assertTrue(any("aposentado" in e for e in errs), (cid, errs))
+            s = _valid_story()
+            s["componentMap"]["reused"].append({"id": cid})
+            errs = self.mod.validate_story_data(s)
+            self.assertTrue(any("aposentado" in e for e in errs), (cid, errs))
+
+    def test_delivered_human_story_still_validates(self):
+        path = os.path.join(REPO, "deliveries", "lencol-colchaz-casal-3d-v2", "contracts", "story.json")
+        if os.path.isfile(path):
+            self.assertEqual(self.mod.check_file(path), [])
+            self.assertTrue(self.mod.is_delivered_story(path))
+        self.assertFalse(self.mod.is_delivered_story(os.path.join(REPO, "work", "x", "contracts", "story.json")))
 
 
 if __name__ == "__main__":

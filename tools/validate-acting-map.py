@@ -219,6 +219,142 @@ def validate_acting_map(data: Dict[str, Any]) -> List[str]:
     return errors
 
 
+# ---------------------------------------------------------------------------
+# schemaVersion 2.0 — mapa de movimento para sujeitos NÃO humanos
+# (desde 30/12/2026, 14:40 BRT, decisão do Arthur: sem humanos atuando no 3D)
+# ---------------------------------------------------------------------------
+import os as _os
+import re as _re
+
+NONHUMAN_KINDS = {"animal", "object", "mascot", "explainer_element", "narrator_voice"}
+MOTION_STYLES = {"simple_rig", "object_transform", "physics", "squash_stretch", "transformation", "camera_driven", "particles_fx"}
+CAST_FORMATS_V2 = {"stylized_animals", "expressive_objects", "mascots", "explainer_3d", "mixed_nonhuman"}
+V2_ROLES = {"speaker", "listener", "narrated", "reactor", "environment"}
+V2_TECHNIQUES = {"camera", "physics", "squash_stretch", "simple_rig", "transformation", "object_transform", "idle_breath", "facial_simple", "particles_fx"}
+RETIRED_HUMAN_RE = _re.compile(
+    r"rocketbox|studio_human|stylized_human|cloudrig|rig[-_ ]?snow|rig[-_ ]?rain|\bsnow\b|\brain\b|mocap|rhubarb|bip01",
+    _re.IGNORECASE,
+)
+MAX_SPEAKER_ACTIONS = 3
+MAX_LISTENER_ACTIONS = 1
+MIN_ACTION_SEC = 0.35
+
+
+def _is_delivered(path: str) -> bool:
+    return "deliveries" in _os.path.abspath(path).replace("\\", "/").split("/")
+
+
+def validate_motion_map_v2(data: Dict[str, Any]) -> List[str]:
+    errors: List[str] = []
+    if not str(data.get("slug") or "").strip():
+        errors.append("slug ausente")
+    fps = data.get("fps")
+    if not isinstance(fps, int) or not (24 <= fps <= 60):
+        errors.append("fps deve ser inteiro entre 24 e 60")
+    if data.get("castFormat") not in CAST_FORMATS_V2:
+        errors.append(f"castFormat deve ser um de {sorted(CAST_FORMATS_V2)} (sem humanos atuando)")
+    iso = data.get("isolatedPlanningContext")
+    if not isinstance(iso, dict) or iso.get("isolated") is not True:
+        errors.append("isolatedPlanningContext.isolated deve ser true (etapa de planejamento em contexto limpo/isolado obrigatória)")
+    else:
+        inputs = iso.get("inputsUsed")
+        if not isinstance(inputs, list) or len(inputs) < 2:
+            errors.append("isolatedPlanningContext.inputsUsed deve listar ao menos roteiro + sujeitos/staging")
+        if len(str(iso.get("notes") or "").strip()) < 10:
+            errors.append("isolatedPlanningContext.notes deve descrever brevemente o contexto isolado")
+
+    subs = data.get("subjects")
+    names: List[str] = []
+    if not isinstance(subs, list) or not subs:
+        errors.append("subjects deve listar pelo menos 1 sujeito não humano (animal, objeto, mascote ou elemento explicativo)")
+    else:
+        for idx, c in enumerate(subs):
+            if not isinstance(c, dict) or not str(c.get("name") or "").strip():
+                errors.append(f"subjects[{idx}]: name obrigatório")
+                continue
+            names.append(str(c["name"]))
+            if c.get("subjectKind") not in NONHUMAN_KINDS:
+                errors.append(f"subjects[{c['name']}]: subjectKind '{c.get('subjectKind')}' inválido (use {sorted(NONHUMAN_KINDS)}; humanos atuando aposentados)")
+            if c.get("motionStyle") not in MOTION_STYLES:
+                errors.append(f"subjects[{c['name']}]: motionStyle '{c.get('motionStyle')}' inválido (use {sorted(MOTION_STYLES)})")
+            m = RETIRED_HUMAN_RE.search(json.dumps(c, ensure_ascii=False))
+            if m:
+                errors.append(f"subjects[{c['name']}]: referência a humano atuando aposentado ({m.group(0)})")
+
+    staging = data.get("staging")
+    if not isinstance(staging, dict):
+        errors.append("staging ausente")
+    elif not isinstance(staging.get("floorZ"), (int, float)):
+        errors.append("staging.floorZ numérico obrigatório para grounding")
+
+    beats = data.get("beats")
+    if not isinstance(beats, list) or not beats:
+        errors.append("beats deve conter ao menos 1 beat/fala")
+        return errors
+    for b_idx, beat in enumerate(beats):
+        bid = beat.get("id") or f"beat_{b_idx}"
+        ts, te = beat.get("tStart"), beat.get("tEnd")
+        if not isinstance(ts, (int, float)) or not isinstance(te, (int, float)) or te <= ts:
+            errors.append(f"beat '{bid}': tStart/tEnd inválidos ({ts}..{te})")
+            continue
+        motion = beat.get("motion")
+        if not isinstance(motion, dict):
+            errors.append(f"beat '{bid}': campo 'motion' obrigatório (schemaVersion 2.0)")
+            continue
+        for n in names:
+            if n not in motion:
+                errors.append(f"beat '{bid}': falta mapeamento de movimento para '{n}' (todo sujeito em cena, inclusive quem não fala, deve ser mapeado)")
+        for n, ent in motion.items():
+            pre = f"beat '{bid}'/{n}"
+            if not isinstance(ent, dict):
+                errors.append(f"{pre}: entrada deve ser objeto")
+                continue
+            role = ent.get("role")
+            if role not in V2_ROLES:
+                errors.append(f"{pre}: role deve ser um de {sorted(V2_ROLES)}")
+            for k in ("emotion", "intent", "why"):
+                v = str(ent.get(k) or "").strip()
+                if len(v) < 3:
+                    errors.append(f"{pre}: '{k}' vazio ou curto demais")
+                elif _has_banned(v):
+                    errors.append(f"{pre}: '{k}' usa termo genérico/banido ('{v}')")
+            att = ent.get("attention")
+            if att is not None and (not isinstance(att, dict) or not str(att.get("target") or "").strip()):
+                errors.append(f"{pre}: attention.target obrigatório quando attention é informado")
+            acts = ent.get("actions")
+            if not isinstance(acts, list):
+                errors.append(f"{pre}: actions deve ser lista (pode ser vazia só para repouso/ambiente justificado em 'why')")
+                continue
+            if role == "speaker" and not acts:
+                errors.append(f"{pre}: quem conduz a fala (speaker) precisa de ao menos 1 ação motivada")
+            limit = MAX_LISTENER_ACTIONS if role in ("listener", "reactor") else MAX_SPEAKER_ACTIONS
+            if role == "environment":
+                limit = MAX_SPEAKER_ACTIONS
+            if len(acts) > limit:
+                errors.append(f"{pre}: {len(acts)} ações no mesmo beat (máx. {limit} para role '{role}'; movimento com propósito, sem agitação constante)")
+            for i, a in enumerate(acts):
+                ap = f"{pre}/actions[{i}]"
+                if not isinstance(a, dict):
+                    errors.append(f"{ap}: inválida")
+                    continue
+                if a.get("technique") not in V2_TECHNIQUES:
+                    errors.append(f"{ap}: technique '{a.get('technique')}' inválida (use {sorted(V2_TECHNIQUES)})")
+                if len(str(a.get("what") or "").strip()) < 4:
+                    errors.append(f"{ap}: 'what' obrigatório (o que se move e como)")
+                if len(str(a.get("why") or "").strip()) < 4:
+                    errors.append(f"{ap}: 'why' obrigatório (motivação da ação)")
+                if _has_banned(a.get("what")):
+                    errors.append(f"{ap}: 'what' usa termo genérico/banido")
+                a0, a1 = a.get("tStart"), a.get("tEnd")
+                if not isinstance(a0, (int, float)) or not isinstance(a1, (int, float)) or a1 <= a0:
+                    errors.append(f"{ap}: tStart/tEnd inválidos")
+                elif (a1 - a0) < MIN_ACTION_SEC:
+                    errors.append(f"{ap}: ação rápida demais ({a1 - a0:.2f}s < {MIN_ACTION_SEC}s; risco de movimento brusco/tremido)")
+                elif a0 < ts - 0.05 or a1 > te + 0.05:
+                    errors.append(f"{ap}: ação fora do intervalo do beat ({ts}..{te})")
+    return errors
+
+
 def main() -> int:
     if len(sys.argv) < 2:
         print("Uso: python3 tools/validate-acting-map.py <acting-map.json>", file=sys.stderr)
@@ -232,7 +368,12 @@ def main() -> int:
     except Exception as exc:
         print(f"ERRO ao ler JSON {p}: {exc}", file=sys.stderr)
         return 1
-    errs = validate_acting_map(data)
+    if data.get("schemaVersion") == "2.0" if isinstance(data, dict) else False:
+        errs = validate_motion_map_v2(data)
+    elif isinstance(data, dict) and data.get("schemaVersion") == "1.0" and not _is_delivered(str(p)):
+        errs = ["schemaVersion '1.0' é o mapa de atuação HUMANA aposentado (30/12/2026, 14:40 BRT): produção nova usa schemaVersion '2.0' com sujeitos não humanos (templates/contracts/BRIEF_acting_map.md)"]
+    else:
+        errs = validate_acting_map(data)
     if errs:
         print(f"FAIL acting-map ({len(errs)} erros):")
         for e in errs:

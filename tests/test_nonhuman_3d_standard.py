@@ -1,0 +1,101 @@
+import json, os, subprocess, sys, tempfile, unittest
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+
+
+def _load(name):
+    from importlib.machinery import SourceFileLoader
+    return SourceFileLoader(name.replace("-", "_").replace(".py", ""), str(REPO / "tools" / name)).load_module()
+
+
+def _v2_map():
+    return {
+        "schemaVersion": "2.0",
+        "slug": "exemplo-3d",
+        "fps": 30,
+        "castFormat": "stylized_animals",
+        "isolatedPlanningContext": {"isolated": True, "inputsUsed": ["script.json", "subjects", "staging"], "notes": "Planejado em contexto limpo."},
+        "subjects": [
+            {"name": "Caramelo", "subjectKind": "animal", "motionStyle": "simple_rig", "personality": "Dramático e calorento"},
+            {"name": "Ventilador", "subjectKind": "object", "motionStyle": "physics", "personality": "Velho e cansado"},
+        ],
+        "staging": {"setting": "Sala quente", "floorZ": 0.0},
+        "beats": [{
+            "id": "b1", "tStart": 0.0, "tEnd": 2.5,
+            "motion": {
+                "Caramelo": {"role": "speaker", "emotion": "derretendo", "intent": "pedir socorro",
+                             "attention": {"target": "camera"},
+                             "actions": [{"technique": "squash_stretch", "what": "corpo achata e orelhas caem no suspiro", "tStart": 0.4, "tEnd": 1.4, "why": "mostra o calor logo no gancho"}],
+                             "rest": "volta a respirar ofegante devagar", "why": "gancho visual do calor"},
+                "Ventilador": {"role": "listener", "emotion": "exausto", "intent": "continuar girando",
+                               "actions": [{"technique": "physics", "what": "cabeça do ventilador balança devagar e falha", "tStart": 1.5, "tEnd": 2.3, "why": "reage ao drama do cachorro"}],
+                               "why": "mostra que o ventilador velho não dá conta"},
+            },
+        }],
+    }
+
+
+class TestNonHumanStandard(unittest.TestCase):
+    def setUp(self):
+        self.val = _load("validate-acting-map.py")
+
+    def test_v2_motion_map_passes(self):
+        self.assertEqual(self.val.validate_motion_map_v2(_v2_map()), [])
+
+    def test_v2_requires_every_subject_each_beat(self):
+        m = _v2_map()
+        del m["beats"][0]["motion"]["Ventilador"]
+        self.assertTrue(any("Ventilador" in e for e in self.val.validate_motion_map_v2(m)))
+
+    def test_v2_rejects_human_subject_and_retired_rigs(self):
+        m = _v2_map()
+        m["subjects"][0]["subjectKind"] = "human"
+        self.assertTrue(any("subjectKind" in e for e in self.val.validate_motion_map_v2(m)))
+        m = _v2_map()
+        m["subjects"][0]["rig"] = "char_rocketbox_native_v1"
+        self.assertTrue(any("aposentado" in e for e in self.val.validate_motion_map_v2(m)))
+
+    def test_v2_listener_cannot_be_hyperactive(self):
+        m = _v2_map()
+        a = m["beats"][0]["motion"]["Ventilador"]["actions"][0]
+        m["beats"][0]["motion"]["Ventilador"]["actions"] = [dict(a), dict(a)]
+        self.assertTrue(any("máx. 1" in e for e in self.val.validate_motion_map_v2(m)))
+
+    def test_v2_rejects_too_fast_action(self):
+        m = _v2_map()
+        m["beats"][0]["motion"]["Caramelo"]["actions"][0]["tEnd"] = 0.5
+        self.assertTrue(any("rápida demais" in e for e in self.val.validate_motion_map_v2(m)))
+
+    def test_cli_rejects_legacy_human_map_for_new_production_but_not_deliveries(self):
+        legacy = {"schemaVersion": "1.0", "slug": "x"}
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "acting-map.json")
+            json.dump(legacy, open(p, "w"))
+            r = subprocess.run([sys.executable, str(REPO / "tools" / "validate-acting-map.py"), p], capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("aposentado", r.stdout)
+            p2 = os.path.join(d, "acting-map-v2.json")
+            json.dump(_v2_map(), open(p2, "w"))
+            r = subprocess.run([sys.executable, str(REPO / "tools" / "validate-acting-map.py"), p2], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertTrue(self.val._is_delivered(str(REPO / "deliveries" / "x" / "contracts" / "acting-map.json")))
+
+    def test_check_tool_does_not_demand_human_bones_for_v2(self):
+        src = (REPO / "tools" / "check-3d-acting-and-grounding.py").read_text(encoding="utf-8")
+        self.assertIn("legacy_human_map and is_multi_frame and info[\"is_armature\"] and info[\"clavicle_quats\"]", src)
+        self.assertIn("check_mapped_motion_v2", src)
+        self.assertIn("RETIRED_HUMAN_NAME_TOKENS", src)
+        self.assertIn("tts_allow_airborne", src)
+
+    def test_docs_require_nonhuman_cast(self):
+        for rel in ("AGENTS.md", "docs/commands/3d.md", ".claude/commands/3d.md", "docs/commands/watch.md",
+                    "docs/FORMATO_3D_PADRAO.md", ".agents/skills/tiktok-3d-producer/SKILL.md",
+                    ".agents/skills/blender-3d-director/SKILL.md", ".agents/skills/tiktok-3d-storyteller/SKILL.md",
+                    ".agents/skills/blender-component-library/SKILL.md"):
+            txt = (REPO / rel).read_text(encoding="utf-8").lower()
+            self.assertIn("sem humanos atuando", txt, rel)
+
+
+if __name__ == "__main__":
+    unittest.main()

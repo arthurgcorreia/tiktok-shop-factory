@@ -33,6 +33,17 @@ MIN_NON_MOUTH_MOTION = 0.04          # energia mínima total de ossos de deforma
 MIN_CLAVICLE_RANGE_DEG = 2.5         # excursão mínima (deg) de clavícula/ombro — bloqueia ombros travados
 MIN_SPINE_RANGE_DEG = 1.2            # excursão mínima (deg) de coluna/tronco — bloqueia tronco rígido
 RETIRED_CLOUDRIG_TOKENS = ("rig-snow", "rig-rain")
+# Desde 30/12/2026 (14:40 BRT, decisão do Arthur): produções 3D novas NÃO têm humanos atuando.
+# Rocketbox, Snow/Rain (CloudRig) e humanos procedurais ficam aposentados; elenco = animais
+# estilizados, objetos/mascotes expressivos ou cenas explicativas. O QA não exige ossos humanos.
+RETIRED_HUMAN_NAME_TOKENS = (
+    "rocketbox", "rig-snow", "rig-rain", "rig_snow", "rig_rain", "studio_human", "stylized_human",
+    "bip01", "character3d", "character_v2", "dioramahuman",
+)
+HUMAN_SKELETON_MARKERS = ("bip01", "def-spine", "def-upper_arm", "def-upperarm", "def-clavicle", "def-shoulder", "def-thigh")
+NONHUMAN_ROOT_PREFIXES = ("animal_", "mascot_", "mascote_", "obj_", "object_", "explainer_", "subj_", "prop_char_", "creature_")
+MIN_MAPPED_ACTION_MOTION = 0.015     # movimento mínimo mensurável (inclui escala) na janela de uma ação mapeada v2
+
 
 # Upper limits (prevent seizure/convulsion, hyperactive listener, broken wrists, rolled eyes)
 MAX_NON_MOUTH_ENERGY_PER_SEC = 0.25  # teto de energia média/s de corpo inteiro
@@ -89,6 +100,10 @@ def _is_char_root(obj, all_objs=None) -> bool:
         return False
     if obj.type == "ARMATURE":
         return not obj.hide_render
+    if any(low.startswith(p) for p in NONHUMAN_ROOT_PREFIXES) and obj.parent is None and not obj.hide_render:
+        if all_objs and any(o.type == "ARMATURE" and _has_ancestor(o, obj) for o in all_objs):
+            return False
+        return True
     if any(low.startswith(p.lower()) for p in CHAR_PREFIXES) and obj.parent is None and not obj.hide_render:
         if all_objs and any(o.type == "ARMATURE" and _has_ancestor(o, obj) for o in all_objs):
             return False
@@ -123,6 +138,19 @@ def _match_acting_map_char(rig_name: str, acting_map: dict | None) -> str | None
         if cname.lower() in low or (crig and crig in low):
             return cname
     return None
+
+
+
+def _is_retired_human(root, children) -> bool:
+    names = [root.name.lower()] + [c.name.lower() for c in children]
+    if any(tok in n for n in names for tok in RETIRED_HUMAN_NAME_TOKENS):
+        return True
+    if root.type == "ARMATURE":
+        bones = [b.name.lower() for b in root.data.bones]
+        hits = sum(1 for m in HUMAN_SKELETON_MARKERS if any(b.startswith(m) for b in bones))
+        if hits >= 2 or any(b.startswith("bip01") for b in bones):
+            return True
+    return False
 
 
 def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None) -> dict:
@@ -198,6 +226,9 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             "spine_quats": {},
             "uses_native_nla": bool(r.type == "ARMATURE" and r.animation_data and any(len(tr.strips) > 0 for tr in r.animation_data.nla_tracks)),
             "retired_cloudrig": any(tok in r.name.lower() for tok in RETIRED_CLOUDRIG_TOKENS),
+            "retired_human": _is_retired_human(r, children),
+            "airborne": any(bool(o.get("tts_allow_airborne")) for o in children),
+            "scale_series": {},
         }
 
     for f in frames:
@@ -268,6 +299,8 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
                     loc = ev.matrix_world.translation
                     q = ev.matrix_world.to_quaternion().normalized()
                     cur_poses[f"obj:{ch.name}"] = (loc.x, loc.y, loc.z, q.w, q.x, q.y, q.z)
+                    sc = ev.matrix_world.to_scale()
+                    info["scale_series"].setdefault(ch.name, []).append((sc.x, sc.y, sc.z))
 
             def _delta(cur_d, prev_d):
                 if prev_d is None or not cur_d:
@@ -311,6 +344,18 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
         z_base = min(z_vals) if z_vals else 0.0
         z_max = max(z_vals) if z_vals else 0.0
         z_drift = round(z_max - z_base, 4)
+        legacy_human_map = bool(acting_map) and str(acting_map.get("schemaVersion")) == "1.0"
+        grounding_mode = "bbox"
+        if not legacy_human_map and not info["retired_human"]:
+            # Sujeitos não humanos: squash/stretch e giro mudam a caixa delimitadora sem sair do chão.
+            # Mede o apoio pela origem da raiz (altura acima do menor valor dela) e o afundamento pela caixa.
+            root_z = [z for _, z in info["root_z_series"]]
+            if root_z:
+                z_drift = round(max(root_z) - min(root_z), 4)
+                grounding_mode = "root"
+                # Afundamento: a caixa também desce quando o sujeito gira/achata. Conta como afundado só
+                # se a raiz também desceu abaixo do menor valor dela em mais de |MIN_GROUND_Z|.
+                z_base = round(min(0.0, min(root_z) - root_z[0]), 4) if z_base < MIN_GROUND_Z else z_base
         energy = round(info["motion_energy"], 4)
         arm_energy = round(info["arm_motion_energy"], 4)
         eye_energy = round(info["eye_motion_energy"], 4)
@@ -327,6 +372,14 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
         else:
             jitter = 0.0
         jitter = round(jitter, 5)
+
+        scale_motion = 0.0
+        for series in info["scale_series"].values():
+            for i in range(1, len(series)):
+                scale_motion += sum(abs(series[i][k] - series[i - 1][k]) for k in range(3)) / 3.0
+        if not info["is_armature"]:
+            energy = round(energy + scale_motion, 4)
+            energy_per_sec = round(energy / duration_sec, 4)
 
         # Informational hold metric (holds are ALLOWED, no longer an error!)
         max_static_sec = 0.0
@@ -376,6 +429,9 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             "measuredDeformBones": info["has_def_bones"],
             "usesNativeNla": info["uses_native_nla"],
             "retiredCloudRig": info["retired_cloudrig"],
+            "retiredActingHuman": info["retired_human"],
+            "airborneAllowed": info["airborne"],
+            "groundingMode": grounding_mode,
             "clavicleMotionRangeDeg": clav_range_deg,
             "spineMotionRangeDeg": spine_range_deg,
             "nonMouthMotionEnergy": energy,
@@ -395,15 +451,19 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             "framesSampled": len(frames),
         }
 
-        if info["retired_cloudrig"]:
+        if info["retired_human"] and not legacy_human_map:
+            errors.append(
+                f"{shot_id}/{cname}: humano atuando aposentado (Rocketbox / Snow / Rain / humano procedural) — desde 30/12/2026 14:40 BRT use animais estilizados, objetos, mascotes ou cenas explicativas"
+            )
+        if info["retired_cloudrig"] and legacy_human_map:
             errors.append(
                 f"{shot_id}/{cname}: caminho CloudRig/poses manuais (Snow/Rain) foi APOSENTADO por ombros travados; use char_rocketbox_native_v1 + anim_nla_native_acting_v1"
             )
-        if is_multi_frame and info["is_armature"] and info["clavicle_quats"] and clav_range_deg < MIN_CLAVICLE_RANGE_DEG:
+        if legacy_human_map and is_multi_frame and info["is_armature"] and info["clavicle_quats"] and clav_range_deg < MIN_CLAVICLE_RANGE_DEG:
             errors.append(
                 f"{shot_id}/{cname}: ombros/clavículas travados (clavicleMotionRangeDeg={clav_range_deg:.1f} < {MIN_CLAVICLE_RANGE_DEG} deg)"
             )
-        if is_multi_frame and info["is_armature"] and info["spine_quats"] and spine_range_deg < MIN_SPINE_RANGE_DEG:
+        if legacy_human_map and is_multi_frame and info["is_armature"] and info["spine_quats"] and spine_range_deg < MIN_SPINE_RANGE_DEG:
             errors.append(
                 f"{shot_id}/{cname}: tronco/coluna travado (spineMotionRangeDeg={spine_range_deg:.1f} < {MIN_SPINE_RANGE_DEG} deg)"
             )
@@ -440,7 +500,7 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             errors.append(
                 f"{shot_id}/{cname}: rotação ocular extrema / olho virado (maxEyeAngle={max_eye_deg:.1f} deg > {MAX_EYE_ANGLE_DEG} deg)"
             )
-        if is_multi_frame and z_drift > MAX_FLOAT_DRIFT_Z:
+        if is_multi_frame and z_drift > MAX_FLOAT_DRIFT_Z and not info["airborne"]:
             errors.append(
                 f"{shot_id}/{cname}: possível flutuação detectada (zDrift={z_drift:.3f}m > {MAX_FLOAT_DRIFT_Z}m; zBase={z_base:.3f}m, zMax={z_max:.3f}m)"
             )
@@ -546,6 +606,88 @@ def check_mapped_gestures(acting_map: dict, fps: float, min_disp: float = 0.06) 
                     errors.append(f"{cname}/{beat.get('id')}: ouvinte sem reação visível de cabeça ({best:.1f} deg < 5 deg)")
     return errors, details
 
+
+def _subject_roots_v2(acting_map):
+    import bpy
+    roots = {}
+    objs = list(bpy.context.scene.objects)
+    cands = [o for o in objs if _is_char_root(o, objs)]
+    for sub in acting_map.get("subjects", []):
+        n = str(sub.get("name") or "").lower()
+        rig = str(sub.get("rig") or "").lower()
+        for o in cands:
+            low = o.name.lower()
+            if (n and n in low) or (rig and rig in low):
+                roots[sub["name"]] = o
+                break
+    return roots
+
+
+def _subject_state(root):
+    import bpy
+    dg = bpy.context.evaluated_depsgraph_get()
+    objs = [root] + [o for o in bpy.context.scene.objects if _has_ancestor(o, root)]
+    state = []
+    if root.type == "ARMATURE":
+        ev = root.evaluated_get(dg)
+        for pb in ev.pose.bones:
+            m = ev.matrix_world @ pb.matrix
+            state.append((tuple(m.translation), tuple(m.to_quaternion()), tuple(m.to_scale())))
+    for o in objs:
+        if o.type in ("MESH", "CURVE", "EMPTY") and not o.hide_render:
+            m = o.evaluated_get(dg).matrix_world
+            state.append((tuple(m.translation), tuple(m.to_quaternion()), tuple(m.to_scale())))
+    return state
+
+
+def _state_diff(a, b):
+    best = 0.0
+    for (la, qa, sa), (lb, qb, sb) in zip(a, b):
+        d = math.sqrt(sum((la[i] - lb[i]) ** 2 for i in range(3)))
+        dot = max(-1.0, min(1.0, abs(sum(qa[i] * qb[i] for i in range(4)))))
+        d += 0.25 * 2.0 * math.acos(dot)
+        d += sum(abs(sa[i] - sb[i]) for i in range(3)) / 3.0
+        best = max(best, d)
+    return best
+
+
+def check_mapped_motion_v2(acting_map: dict, fps: float) -> tuple:
+    """schemaVersion 2.0: cada ação mapeada de um sujeito não humano precisa gerar movimento
+    mensurável (posição, rotação ou escala/squash-stretch) dentro da sua janela. Não exige ossos humanos."""
+    import bpy
+    scene = bpy.context.scene
+    errors, details = [], []
+    roots = _subject_roots_v2(acting_map)
+    for sub in acting_map.get("subjects", []):
+        if sub.get("name") not in roots:
+            errors.append(f"{sub.get('name')}: sujeito do acting-map v2 não encontrado na cena (nomeie a raiz com o nome do sujeito ou prefixo animal_/mascot_/obj_/explainer_/subj_)")
+    for beat in acting_map.get("beats", []):
+        for sname, ent in (beat.get("motion") or {}).items():
+            root = roots.get(sname)
+            if root is None or not isinstance(ent, dict):
+                continue
+            for i, act in enumerate(ent.get("actions") or []):
+                try:
+                    f0 = max(scene.frame_start, int(round(float(act["tStart"]) * fps)) + 1)
+                    f1 = min(scene.frame_end, int(round(float(act["tEnd"]) * fps)) + 1)
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if f1 <= f0 or f0 > scene.frame_end or f1 < scene.frame_start:
+                    continue
+                scene.frame_set(f0)
+                base = _subject_state(root)
+                best = 0.0
+                for f in range(f0 + 1, f1 + 1, 2):
+                    scene.frame_set(f)
+                    best = max(best, _state_diff(base, _subject_state(root)))
+                ok = best >= MIN_MAPPED_ACTION_MOTION
+                details.append({"subject": sname, "beat": beat.get("id"), "action": i, "technique": act.get("technique"),
+                                "maxMotion": round(best, 4), "ok": ok})
+                if not ok:
+                    errors.append(f"{sname}/{beat.get('id')}: ação mapeada #{i} ({act.get('technique')}: {act.get('what')}) não aparece na cena (movimento {best:.4f} < {MIN_MAPPED_ACTION_MOTION})")
+    return errors, details
+
+
 def analyze_rendered_frames(renders_dir: str, fps: int = 30) -> dict:
     """Verifica movimento real diretamente nos frames PNG renderizados para pegar congelamentos pós-render."""
     import numpy as np
@@ -641,11 +783,15 @@ def main():
 
     if acting_map and blends:
         import bpy
+        is_v2 = str(acting_map.get("schemaVersion")) == "2.0"
         for bp in blends:
             if os.path.basename(bp).startswith("s_cover"):
                 continue
             bpy.ops.wm.open_mainfile(filepath=bp)
-            g_err, g_det = check_mapped_gestures(acting_map, float(bpy.context.scene.render.fps or args.fps))
+            if is_v2:
+                g_err, g_det = check_mapped_motion_v2(acting_map, float(bpy.context.scene.render.fps or args.fps))
+            else:
+                g_err, g_det = check_mapped_gestures(acting_map, float(bpy.context.scene.render.fps or args.fps))
             report.setdefault("mappedGestures", {})[os.path.basename(bp)] = g_det
             report["errors"].extend(g_err)
 

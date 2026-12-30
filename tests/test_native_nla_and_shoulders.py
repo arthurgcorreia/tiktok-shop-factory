@@ -42,8 +42,10 @@ class TestNativeNlaAndShoulders(unittest.TestCase):
             ".agents/skills/blender-3d-director/SKILL.md",
         ):
             txt = (REPO / rel).read_text(encoding="utf-8")
-            self.assertIn("char_rocketbox_native_v1", txt, f"{rel} missing char_rocketbox_native_v1")
-            self.assertIn("APOSENTADO", txt, f"{rel} missing CloudRig retirement notice")
+            # Desde 30/12/2026 14:40 BRT: Rocketbox também aposentado; produções novas sem humanos atuando.
+            self.assertTrue("char_rocketbox_native_v1" in txt or "Rocketbox" in txt, f"{rel} missing Rocketbox retirement")
+            self.assertIn("APOSENTADO", txt.upper(), f"{rel} missing retirement notice")
+            self.assertIn("sem humanos atuando", txt.lower(), f"{rel} missing non-human standard")
             self.assertIn("prévia curta", txt.lower(), f"{rel} missing short motion preview gate")
 
 

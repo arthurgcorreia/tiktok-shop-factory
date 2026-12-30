@@ -21,3 +21,5 @@ Leia a seção "O que a retenção mostrou" (o CLI cola abaixo, a partir de `ana
 7. Defina `def s_cover():` com composição própria para a capa dedicada (`docs/CAPA_PADRAO.md`).
 8. Remova todos os `TODO_AGENT`, valide com `factory blender <slug>` (roda `tools/audit-3d-scene.py`) e inspecione frames `--test`, inclusive `s_cover:1`.
 9. Render completo: `720x1280`, `6` amostras, `OIDN`, `--existing skip`. RunPod só nas GPUs econômicas padrão.
+
+**Sem humanos atuando (desde 30/12/2026, 14:40 BRT):** cenas novas usam animais estilizados, objetos/mascotes expressivos ou cenas explicativas, com movimento por câmera, física, squash/stretch, rigs simples e transformações, executando `contracts/acting-map.json` v2.0. Gere uma prévia curta em movimento antes do render completo.

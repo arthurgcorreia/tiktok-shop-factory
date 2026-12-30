@@ -1,4 +1,37 @@
-# BRIEF — Etapa Isolada de Planejamento de Atuação (`contracts/acting-map.json`)
+# BRIEF — Etapa Isolada de Mapa de Movimento (`contracts/acting-map.json`)
+
+> **Desde 30/12/2026 (14:40 BRT, decisão do Arthur): sem humanos atuando.** Produções 3D novas usam `schemaVersion: "2.0"` (abaixo). O formato `1.0` descrito mais adiante é o mapa humano legado e só vale como histórico.
+
+## schemaVersion 2.0 — sujeitos não humanos
+Rode a etapa em **contexto limpo e isolado**, recebendo apenas o roteiro com tempos, os sujeitos em cena (animal, objeto, mascote, elemento explicativo) e o staging. Não anime nada antes de validar o mapa.
+
+Para cada beat e **cada sujeito em cena, inclusive quem não está falando**, preencha `beats[].motion[Sujeito]`:
+1. `role`: `speaker` (conduz a fala), `listener`/`reactor` (ouve ou reage), `narrated` (mostrado enquanto a narração fala) ou `environment`.
+2. `emotion`, `intent` e `why`: o que sente, o que quer e por que se move.
+3. `attention.target`: para onde a atenção vai (outro sujeito, produto em foto oficial, câmera).
+4. `actions[]`: cada ação com `technique` (`camera`, `physics`, `squash_stretch`, `simple_rig`, `transformation`, `object_transform`, `idle_breath`, `facial_simple`, `particles_fx`), `what`, `tStart`, `tEnd` (mínimo 0,35 s, dentro do beat) e `why`.
+5. `rest`: como volta ao repouso.
+
+Limites: `speaker` precisa de ≥ 1 ação e no máximo 3 por beat; `listener`/`reactor` no máximo 1 reação sutil. Nada de movimento constante, tremor ou ação genérica.
+
+Estrutura mínima:
+```json
+{
+  "schemaVersion": "2.0",
+  "slug": "exemplo-3d",
+  "fps": 30,
+  "castFormat": "stylized_animals",
+  "isolatedPlanningContext": {"isolated": true, "inputsUsed": ["script.json", "subjects", "staging"], "notes": "Planejado em contexto limpo."},
+  "subjects": [{"name": "Caramelo", "subjectKind": "animal", "motionStyle": "simple_rig", "personality": "Dramático e calorento"}],
+  "staging": {"setting": "Sala quente", "floorZ": 0.0},
+  "beats": [{"id": "b1", "tStart": 0.0, "tEnd": 2.5, "motion": {"Caramelo": {"role": "speaker", "emotion": "derretendo", "intent": "pedir socorro", "attention": {"target": "camera"}, "actions": [{"technique": "squash_stretch", "what": "corpo achata e orelhas caem no suspiro", "tStart": 0.4, "tEnd": 1.4, "why": "mostra o calor logo no gancho"}], "rest": "volta a respirar ofegante devagar", "why": "gancho visual do calor"}}}]
+}
+```
+Validação: `python3 tools/validate-acting-map.py work/<slug>/contracts/acting-map.json`.
+
+---
+
+## Legado (schemaVersion 1.0 — atuação humana, aposentado)
 
 > **Regra central (desde 30/12/2026, pedido do Arthur):** antes de abrir ou codar qualquer animação no Blender, execute uma etapa **dedicada e isolada** em um contexto limpo (subagente separado, sessão limpa ou passe isolado) recebendo **apenas**:
 > 1. O roteiro / falas com tempos (`script.json` / `timeline.json`)

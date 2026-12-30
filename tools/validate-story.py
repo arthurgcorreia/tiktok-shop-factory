@@ -35,6 +35,25 @@ PRODUCT_VIDEO_WORD_RE = re.compile(
 )
 FIXED_OPENING_RE = re.compile(r"eu sei que voc[eê]", re.IGNORECASE)
 LAUGH_TAG_RE = re.compile(r"\[(?:[^\]]*(?:laugh|chuckl|giggl|riso|risada|risinho|gargalhad|rindo)[^\]]*)\]", re.IGNORECASE)
+# Desde 30/12/2026 (14:40 BRT, decisão do Arthur): vídeos 3D novos NÃO têm humanos atuando.
+# Histórias são contadas por animais estilizados, objetos/mascotes expressivos ou cenas explicativas.
+CAST_FORMATS = {
+    "stylized_animals", "expressive_objects", "mascots", "explainer_3d", "mixed_nonhuman",
+}
+SUBJECT_KINDS = {"animal", "object", "mascot", "explainer_element", "narrator_voice"}
+RETIRED_HUMAN_RE = re.compile(
+    r"rocketbox|char_studio_human|studio_human_rig|char_stylized_human|stylized_human|"
+    r"rig[-_ ]?snow|rig[-_ ]?rain|snow\s*v?4|rain\s*v?3|nla_native_acting|rhubarb",
+    re.IGNORECASE,
+)
+
+
+def is_delivered_story(path):
+    """story.json dentro de deliveries/ é histórico já entregue: regras novas de elenco não retroagem."""
+    parts = os.path.abspath(path).replace("\\", "/").split("/")
+    return "deliveries" in parts
+
+
 LAUGH_WRITTEN_RE = re.compile(r"(?<!\w)(?:(?:ha){2,}h?|(?:he){2,}h?|(?:hi){2,}h?|k{3,}|(?:rs){2,})(?!\w)", re.IGNORECASE)
 
 
@@ -46,7 +65,7 @@ def _load_registry_ids():
     return {c.get("id") for c in (data.get("components") or []) if c.get("id")}
 
 
-def validate_story_data(data, registry_ids=None):
+def validate_story_data(data, registry_ids=None, legacy_delivered=False):
     errors = []
     if registry_ids is None:
         registry_ids = _load_registry_ids()
@@ -183,6 +202,34 @@ def validate_story_data(data, registry_ids=None):
             if not isinstance(vp, list) or len(vp) < 2:
                 errors.append(f"componentMap.created '{cid}': precisa planejar >= 2 variantes reutilizáveis")
 
+    # 6b. Elenco sem humanos atuando (desde 30/12/2026, 14:40 BRT) — não retroage em deliveries/
+    if not legacy_delivered:
+        cast = data.get("castFormat")
+        if cast not in CAST_FORMATS:
+            errors.append(
+                f"castFormat obrigatório em produção 3D nova ({cast!r}); use um de {sorted(CAST_FORMATS)} "
+                "(sem humanos atuando desde 30/12/2026, 14:40 BRT)"
+            )
+        for idx, ch in enumerate(chars if isinstance(chars, list) else []):
+            if not isinstance(ch, dict):
+                continue
+            cname = ch.get("name") or f"characters[{idx}]"
+            kind = str(ch.get("subjectKind") or "")
+            if kind not in SUBJECT_KINDS:
+                errors.append(
+                    f"personagem '{cname}': subjectKind obrigatório ({kind!r}); use um de {sorted(SUBJECT_KINDS)} "
+                    "(humanos atuando aposentados)"
+                )
+            m = RETIRED_HUMAN_RE.search(json.dumps(ch, ensure_ascii=False))
+            if m:
+                errors.append(f"personagem '{cname}': humano atuando aposentado ({m.group(0)}); use animal, objeto, mascote ou cena explicativa")
+        if isinstance(cmap, dict):
+            for item in (cmap.get("reused") or []) + (cmap.get("created") or []):
+                if isinstance(item, dict):
+                    m = RETIRED_HUMAN_RE.search(str(item.get("id") or ""))
+                    if m:
+                        errors.append(f"componentMap usa humano atuando aposentado: {item.get('id')}")
+
     # 7. Texturas e iluminação (sem plástico liso)
     tl = data.get("texturesAndLighting") or {}
     if tl.get("noFlatPlastic") is not True:
@@ -201,7 +248,7 @@ def check_file(path):
             data = json.load(fh)
     except ValueError as exc:
         return [f"story.json inválido: {exc}"]
-    return validate_story_data(data)
+    return validate_story_data(data, legacy_delivered=is_delivered_story(path))
 
 
 def main(argv=None):

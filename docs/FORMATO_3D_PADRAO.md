@@ -33,3 +33,11 @@ Em vez de começar do zero a cada vídeo, toda cena 3D usa a biblioteca em códi
 - **Áudio impecável:** roteiro multi-voz (1–3 vozes, `narrationPlan` + `voiceSegments` com emoção e entonação linha a linha, ElevenLabs `eleven_v4`), **SFX em toda animação/movimento** e música no mix.
 - **Render econômico:** RunPod GPU econômica (RTX 3070 primeiro, Community Cloud primeiro, encerrar pod após uso), `720x1280`, `6` amostras, `OIDN`, `--existing skip`.
 - **Capa dedicada:** `s_cover()` + `docs/CAPA_PADRAO.md`, produto em foto original real, título legível fora do rosto, `cover.jpg` ≤ 300 KB.
+
+## 5. NOVO PADRÃO: histórias SEM humanos atuando (desde 30/12/2026, 14:40 BRT, decisão do Arthur)
+- **Blender, sem IA generativa, sem humanos atuando.** Rocketbox, Snow/Rain e humanos procedurais estão aposentados para produções novas (a prévia Rocketbox ficou dura e estranha). Entregas antigas continuam válidas.
+- **Quem conta a história:** animais estilizados, objetos expressivos, mascotes ou cenas explicativas (corte transversal da anatomia/fenômeno, mecanismos, causa e efeito), com narração ou vozes dos personagens. `story.json` declara `castFormat` e cada personagem declara `subjectKind`.
+- **Como se move:** câmera, física, *squash and stretch*, rigs simples e simpáticos, transformações. Evite depender de atuação humanoide complexa ou lip-sync preciso; boca simples e expressão por olhos, orelhas, postura e corpo.
+- **Mapa de movimento isolado (`acting-map.json` v2.0):** antes de animar, em contexto limpo, planeje o que cada sujeito faz em cada beat, inclusive quem não fala, com técnica, tempo e motivo. Movimento natural e com propósito, sem tremor.
+- **Portões:** `validate-story.py`, `validate-acting-map.py`, `check-3d-acting-and-grounding.py` (sem exigir ossos humanos), **prévia curta** em movimento antes do render completo e revisão final `/watch`.
+- **Mantidos:** produto só em imagens oficiais originais (PROIBIDO recriar ou modelar o produto em código), benchmark https://www.instagram.com/reel/DhahZh3h7YT/, zero risada ElevenLabs, `clean-narration-audio.py`, humor TikTok-safe, biblioteca `library/3d/`, economia de tokens.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "TikTok Shop 3D Acting Map Contract (contracts/acting-map.json)",
-  "description": "Mapa obrigatório de atuação planejado em contexto limpo e isolado antes de tocar no Blender. Mapeia emoção, intenção, olhar, rosto, cabeça, torso, braços, mãos, timing e motivação de TODOS os personagens em cena (quem fala e quem escuta).",
+  "description": "Mapa obrigatório de atuação/movimento planejado em contexto limpo e isolado antes de tocar no Blender. Desde 30/12/2026 14:40 BRT usa schemaVersion 2.0 para sujeitos não humanos (animais, objetos, mascotes, elementos explicativos): o que cada sujeito faz em cada beat, com qual técnica de movimento, quando e por quê, inclusive quem não está falando.",
   "type": "object",
   "required": [
     "schemaVersion",
@@ -15,7 +15,11 @@
   "properties": {
     "schemaVersion": {
       "type": "string",
-      "const": "1.0"
+      "enum": [
+        "1.0",
+        "2.0"
+      ],
+      "description": "'2.0' = mapa de movimento para sujeitos não humanos (obrigatório em produção nova desde 30/12/2026 14:40 BRT). '1.0' = mapa humano legado, aceito só para histórico."
     },
     "slug": {
       "type": "string",
@@ -400,6 +404,157 @@
                 }
               }
             }
+          },
+          "motion": {
+            "type": "object",
+            "description": "schemaVersion 2.0: movimento planejado por sujeito (inclui quem não está 'falando')",
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "role",
+                "emotion",
+                "intent",
+                "why",
+                "actions"
+              ],
+              "properties": {
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "speaker",
+                    "listener",
+                    "narrated",
+                    "reactor",
+                    "environment"
+                  ]
+                },
+                "emotion": {
+                  "type": "string"
+                },
+                "intent": {
+                  "type": "string"
+                },
+                "why": {
+                  "type": "string"
+                },
+                "attention": {
+                  "type": "object",
+                  "properties": {
+                    "target": {
+                      "type": "string"
+                    },
+                    "why": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "actions": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "technique",
+                      "what",
+                      "tStart",
+                      "tEnd",
+                      "why"
+                    ],
+                    "properties": {
+                      "technique": {
+                        "type": "string",
+                        "enum": [
+                          "camera",
+                          "physics",
+                          "squash_stretch",
+                          "simple_rig",
+                          "transformation",
+                          "object_transform",
+                          "idle_breath",
+                          "facial_simple",
+                          "particles_fx"
+                        ]
+                      },
+                      "what": {
+                        "type": "string"
+                      },
+                      "tStart": {
+                        "type": "number"
+                      },
+                      "tApex": {
+                        "type": "number"
+                      },
+                      "tEnd": {
+                        "type": "number"
+                      },
+                      "why": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "rest": {
+                  "type": "string",
+                  "description": "Como o sujeito volta ao repouso depois da ação"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "castFormat": {
+      "type": "string",
+      "enum": [
+        "stylized_animals",
+        "expressive_objects",
+        "mascots",
+        "explainer_3d",
+        "mixed_nonhuman"
+      ]
+    },
+    "subjects": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Sujeitos não humanos em cena (schemaVersion 2.0)",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "subjectKind",
+          "motionStyle"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "subjectKind": {
+            "type": "string",
+            "enum": [
+              "animal",
+              "object",
+              "mascot",
+              "explainer_element",
+              "narrator_voice"
+            ]
+          },
+          "motionStyle": {
+            "type": "string",
+            "enum": [
+              "simple_rig",
+              "object_transform",
+              "physics",
+              "squash_stretch",
+              "transformation",
+              "camera_driven",
+              "particles_fx"
+            ]
+          },
+          "personality": {
+            "type": "string"
+          },
+          "airborne": {
+            "type": "boolean",
+            "description": "true se o sujeito voa/flutua por natureza (ex.: nuvem, partícula); marque tts_allow_airborne no objeto Blender"
           }
         }
       }
