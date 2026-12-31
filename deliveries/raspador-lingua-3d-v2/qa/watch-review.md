@@ -1,8 +1,8 @@
-# Revisão Crítica `/watch` — `raspador-lingua-3d-v1`
+# Revisão Crítica `/watch` — `raspador-lingua-3d-v2`
 
 - **Data:** 2026-12-31 (BRT)
-- **Vídeo avaliado:** `deliveries/raspador-lingua-3d-v1/video-web.mp4` (1080x1920, 30 fps CFR, 40,3 s, 5,80 MB)
-- **Capa avaliada:** `deliveries/raspador-lingua-3d-v1/cover.jpg` (1080x1920, 137,6 KB)
+- **Vídeo avaliado:** `deliveries/raspador-lingua-3d-v2/video-web.mp4` (1080x1920, 30 fps CFR, 40,3 s, 5,80 MB)
+- **Capa avaliada:** `deliveries/raspador-lingua-3d-v2/cover.jpg` (1080x1920, 137,6 KB)
 - **Frames inspecionados:** 24 frames extraídos a 0,6 fps cobrindo todos os 12 shots (`s01`–`s12`) + capa dedicada (`s_cover`).
 
 ## Checagem item a item

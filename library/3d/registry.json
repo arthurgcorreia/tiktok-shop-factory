@@ -589,7 +589,7 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "raspador-lingua-3d-v1"
+        "raspador-lingua-3d-v2"
       ],
       "status": "ready"
     },
@@ -724,7 +724,7 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "raspador-lingua-3d-v1"
+        "raspador-lingua-3d-v2"
       ],
       "status": "ready"
     },
@@ -794,7 +794,7 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "raspador-lingua-3d-v1"
+        "raspador-lingua-3d-v2"
       ],
       "status": "ready"
     },
@@ -1071,7 +1071,7 @@
       "previewThumbnail": null,
       "usedInVideos": [
         "tapete-gelado-cachorro-3d-v1",
-        "raspador-lingua-3d-v1"
+        "raspador-lingua-3d-v2"
       ],
       "status": "ready"
     },
@@ -2201,7 +2201,7 @@
       ],
       "previewThumbnail": "library/3d/previews/char_clay_bonequinho_v1.png",
       "usedInVideos": [
-        "raspador-lingua-3d-v1"
+        "raspador-lingua-3d-v2"
       ],
       "status": "ready",
       "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
@@ -2259,7 +2259,7 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "raspador-lingua-3d-v1"
+        "raspador-lingua-3d-v2"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2303,7 +2303,7 @@
       },
       "previewThumbnail": "library/3d/previews/prop_tongue_diorama_v1.png",
       "usedInVideos": [
-        "raspador-lingua-3d-v1"
+        "raspador-lingua-3d-v2"
       ],
       "subComponents": [
         "tongue",
