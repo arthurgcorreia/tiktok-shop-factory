@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "raspador-lingua-3d-v1",
+      "productName": "Kit Limpador Raspador de Língua Aço Inox Formato em U",
+      "caption": "Escovou e o bafo continuou? O segredo tá na língua, não no dente. #higienebucal #cuidadospessoais #dicasdesaude #achadinhos #tiktokshopbrasil",
+      "cartCta": "RASPADOR AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-31T15:03:42Z",
+      "commitSha": "49efef449bd5dab0db2706f26a8249dc9e5faa01",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6090626,
+      "videoSha1": "b2536baee00d8767098e6347d92cad9965c5e815",
+      "coverBytes": 140901,
+      "coverSha1": "395a6f253db1b55c3b63bf16ad6e4807b0524911",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7711044858890259733"
+    },
+    {
       "id": "lencol-colchaz-casal-3d-v2",
       "productName": "Jogo de Lençol + 2 Fronhas Colchaz Home Micropercal 400 Fios Ponto Palito",
       "caption": "O lençol antigo quase acabou com a noite dele 😂🛏️ #tiktokshopbrasil #casal #camaposta #lencol #achadinhos",
