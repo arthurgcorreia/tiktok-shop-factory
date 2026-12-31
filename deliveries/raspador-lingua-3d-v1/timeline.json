@@ -1,0 +1,102 @@
+{
+  "slug": "raspador-lingua-3d-v1",
+  "fps": 30,
+  "duration": 40.3,
+  "res": [
+    720,
+    1280
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0,
+      "end": 2.8,
+      "frames": 84,
+      "label": "Hook 1: Beto chega animado perto da Lari na sala"
+    },
+    {
+      "id": "s02",
+      "start": 2.8,
+      "end": 5.7,
+      "frames": 87,
+      "label": "Hook 2: Nuvem de bafo verde e Lari recua chocada"
+    },
+    {
+      "id": "s03",
+      "start": 5.7,
+      "end": 8.7,
+      "frames": 90,
+      "label": "Banheiro: Beto confere no espelho com caneca 67"
+    },
+    {
+      "id": "s04",
+      "start": 8.7,
+      "end": 10.8,
+      "frames": 63,
+      "label": "Close banheiro: Beto aponta chocado pra língua"
+    },
+    {
+      "id": "s05",
+      "start": 10.8,
+      "end": 13.5,
+      "frames": 81,
+      "label": "Close língua: camada branca de saburra cresce"
+    },
+    {
+      "id": "s06",
+      "start": 13.5,
+      "end": 16.3,
+      "frames": 84,
+      "label": "Macro papilas: bactérias verdes quicando"
+    },
+    {
+      "id": "s07",
+      "start": 16.3,
+      "end": 19,
+      "frames": 81,
+      "label": "Macro gases: bolhas de enxofre subindo"
+    },
+    {
+      "id": "s08",
+      "start": 19,
+      "end": 24.6,
+      "frames": 168,
+      "label": "Escova comum empurra bactérias de um lado pro outro"
+    },
+    {
+      "id": "s09",
+      "start": 24.6,
+      "end": 29.2,
+      "frames": 138,
+      "label": "Vitrine oficial 1: foto real recortada do raspador inox"
+    },
+    {
+      "id": "s10",
+      "start": 29.2,
+      "end": 33.2,
+      "frames": 120,
+      "label": "Vitrine oficial 2: foto real de uso do raspador"
+    },
+    {
+      "id": "s11",
+      "start": 33.2,
+      "end": 36.2,
+      "frames": 90,
+      "label": "Língua rosinha limpa com brilhos ciano de frescor"
+    },
+    {
+      "id": "s12",
+      "start": 36.2,
+      "end": 40.3,
+      "frames": 123,
+      "label": "Payoff + CTA: Beto aura dourada, Lari sorri + foto oficial"
+    },
+    {
+      "id": "s_cover",
+      "start": 0,
+      "end": 0.04,
+      "frames": 1,
+      "label": "Capa dedicada 3D bonequinho + bactérias + foto oficial"
+    }
+  ]
+}

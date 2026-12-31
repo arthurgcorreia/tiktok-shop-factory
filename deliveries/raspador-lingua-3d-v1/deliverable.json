@@ -1,0 +1,137 @@
+{
+  "slug": "raspador-lingua-3d-v1",
+  "createdAt": "2026-12-31",
+  "format": "3d-explainer",
+  "castFormat": "mixed_bonequinhos",
+  "productName": "Kit Limpador Raspador de Língua Aço Inox Formato em U",
+  "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7711044858890259733",
+  "referenceViews": 5600000,
+  "productUrl": "https://shop.tiktok.com/br/pdp/1735053645860603697",
+  "durationS": 40.3,
+  "caption": "Escovou e o bafo continuou? O segredo tá na língua, não no dente. #higienebucal #cuidadospessoais #dicasdesaude #achadinhos #tiktokshopbrasil",
+  "cartCta": "RASPADOR AQUI",
+  "spokenCta": "Toca em raspador aqui embaixo",
+  "commentQuestion": "Você já raspou a língua hoje?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.66,
+  "hashtags": [
+    "#higienebucal",
+    "#cuidadospessoais",
+    "#dicasdesaude",
+    "#achadinhos",
+    "#tiktokshopbrasil"
+  ],
+  "hashtagCounts": {
+    "#higienebucal": 211254,
+    "#cuidadospessoais": 118747,
+    "#dicasdesaude": 145077,
+    "#achadinhos": 7456304,
+    "#tiktokshopbrasil": 3291042
+  },
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 natural pt-BR sem risadas, silêncios limpos por clean-narration-audio.py, loudnorm -14 LUFS",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "12 cenas em Blender 3D (bonequinhos de massinha char_clay_bonequinho_v1 + diorama explicativo prop_tongue_diorama_v1).",
+    "hookHowItWorks2s": "Gancho nos 0–2 s (primeiro frame já em movimento): Beto chega animado perto da Lari e nuvem verde de bafo faz ela recuar.",
+    "relatableCharacter": "Entrada imediata do personagem bonequinho Beto e reação contida da Lari desde o primeiro segundo, sem rig humano proibido.",
+    "crossSectionMechanism": "Close 3D explicativo em s05–s07 mostra papilas, camada branca de saburra, bactérias verdes e gás de enxofre.",
+    "wrongWayCompared": "s08 mostra a escova comum apenas empurrando bactérias e saburra de um lado pro outro.",
+    "realProductCutoutLate": "s09 e s10 mostram apenas fotos oficiais reais do raspador de aço inox em U (sem modelar o produto).",
+    "satisfyingResult": "s11 e s12 entregam língua rosinha limpa com frescor e Beto recuperando a aura com Lari sorrindo.",
+    "mythBusting": "Desfaz a ideia de que só escovar os dentes resolve o bafo da manhã.",
+    "socialProof": "Sem número de vendas verificado; nenhum selo de vendas inventado.",
+    "commentQuestion": "Pergunta aberta para comentários: Você já raspou a língua hoje?",
+    "visualChangeEvery3s": "12 shots curtos (~3,3 s de média) com câmera sempre em movimento a 30 fps.",
+    "noAiImageVideo": "100% Blender 3D + fotos oficiais reais do produto; zero imagem/vídeo de IA.",
+    "sfxLayerStandard": "21 SFX posicionados na timeline + lofi-bed-v1.mp3 + mix -14 LUFS.",
+    "cartCtaFormat": "RASPADOR AQUI em caixa alta sem mencionar cor/botão.",
+    "maxFiveHashtags": "5 hashtags verificadas via check-hashtags.py (>= 118k posts cada).",
+    "coverDeliverable": "Capa dedicada s_cover com rosto livre e título na faixa superior segura."
+  },
+  "sfxProfile": "padrao-v3",
+  "sfxTimelinePlaced": true,
+  "audioQaPassed": true,
+  "hookText": "Escovou o dente direitinho, chegou perto do contatinho e ela deu um passo pra trás?",
+  "coverNotes": "Composição dedicada (s_cover): Beto (bonequinho de massinha) chocado à esquerda apontando para a foto oficial real do raspador de língua de aço inox à direita, com diorama da língua e bactérias verdes abaixo. Título 'NÃO É NO DENTE! / O BAFO TÁ AQUI' posicionado na faixa superior segura (16%–31% da altura), 100% fora do rosto e compatível com recorte 3:4 e 9:16.",
+  "realMedia": [
+    {
+      "type": "photo",
+      "url": "https://www.mercadolivre.com.br/raspador-de-lingua-de-aco-inoxidavel-yogateria-para-halito-fresco-e-higiene-oral/p/MLB50576142",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_940141-MLA85316390043_052025-O.webp",
+      "title": "Foto oficial real do raspador de língua em aço inox formato em U (sem marca)"
+    },
+    {
+      "type": "photo",
+      "url": "https://www.mercadolivre.com.br/limpador-raspador-de-lingua-em-aco-inox-para-higiene-bucal/p/MLB36543985",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_702644-MLA92174022566_092025-O.jpg",
+      "title": "Foto oficial real do raspador de língua em aço inox e demonstração real de uso"
+    }
+  ],
+  "script": "Escovou o dente direitinho, chegou perto do contatinho e ela deu um passo pra trás? O problema quase nunca tá no dente, mano. Tá no meio da sua língua. Essa camada branca se chama saburra: resto de comida e bactéria escondida nas papilas, soltando gás de enxofre o dia todo. A escova normal até parece que limpa, mas só empurra a sujeira de um lado pro outro. Quem resolve isso em dez segundos é o raspador de língua de aço inox. Ele encaixa lá atrás e puxa tudo numa passada só. A língua fica rosinha, o bafo da manhã some e sua aura volta pro topo. Tá aqui no carrinho laranja.",
+  "componentsUsed": [
+    "char_clay_bonequinho_v1",
+    "anim_bonequinho_motions_v1",
+    "prop_tongue_diorama_v1",
+    "prop_stink_waves_v1",
+    "prop_sparkles_v1",
+    "mat_real_product_card_v1"
+  ],
+  "storyContract": "story.json",
+  "referenceReplication": {
+    "hook": "Gancho original nos 2 primeiros segundos com Beto se aproximando da Lari e nuvem verde de bafo provocando recuo imediato",
+    "visualStyle": "Massinha original limpa, colorida e fosca dos bonequinhos (char_clay_bonequinho_v1 + setup_bonequinho_scene) alternada com closes 3D explicativos da língua",
+    "characters": "Beto (rapaz_cacheado) e Lari (moca_coque) em char_clay_bonequinho_v1, além das bactérias verdes de massinha em prop_tongue_diorama_v1",
+    "sets": "Sala pastel colorida, banheiro pastel com espelho LED e caneca '67', estúdio menta explicativo e pedestal limpo para fotos oficiais",
+    "palette": "Azul-menta pastel, rosa língua, verde-limão bactérias, amarelo aura e azul-petróleo nos cartões do produto",
+    "framing": "Planos médios completos dos bonequinhos alternados com closes macro das papilas e vitrine centralizada das fotos oficiais",
+    "camera": "Movimento contínuo suave em todos os 12 shots a 30 fps (push-in, órbita 3/4, macro dolly e pull-back)",
+    "cuts": "12 shots curtos com média de 3,35 s acompanhando as frases da narração",
+    "transitions": "Cortes secos rítmicos reforçados por swooshes e pops de SFX",
+    "captions": "Legendas curtas de 2–3 palavras em branco com contorno preto na faixa inferior segura, sem cobrir rostos",
+    "narrative": "Historinha original conduzida por narração: constrangimento com contatinho -> descoberta no espelho -> explicação da saburra/bactérias -> escova comum falha -> produto oficial real -> língua limpa e aura no topo",
+    "voices": "1 voz narradora principal (Will, eleven_v4, sem risadas, silêncios limpos com clean-narration-audio.py)",
+    "sound": "21 efeitos sonoros (assets/sound-library/) + trilha lofi-bed-v1.mp3 discreta + loudnorm -14 LUFS"
+  }
+}

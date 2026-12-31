@@ -1,0 +1,405 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "raspador-lingua-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "contracts/story.json",
+      "audio/narration_words.json",
+      "library/3d/characters/clay_bonequinho_v1.py"
+    ],
+    "notes": "Etapa isolada de planejamento de movimento para bonequinhos simples de massinha e diorama explicativo, garantindo gestos suaves com propósito e ouvinte contido sem tremor."
+  },
+  "staging": {
+    "setting": "Sala pastel (shots 1 e 8), banheiro pastel com espelho (shot 2), estúdio explicativo língua (shots 3, 4, 5, 7) e pedestal foto real (shot 6)",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.05,
+    "positions": {
+      "Beto": [
+        -0.58,
+        0,
+        0
+      ],
+      "Lari": [
+        0.58,
+        0,
+        0
+      ],
+      "Bacterias": [
+        0,
+        0,
+        0.5
+      ]
+    }
+  },
+  "subjects": [
+    {
+      "name": "Beto",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "rig": "char_clay_bonequinho_v1"
+    },
+    {
+      "name": "Lari",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "rig": "char_clay_bonequinho_v1"
+    },
+    {
+      "name": "Bacterias",
+      "subjectKind": "mascot",
+      "motionStyle": "squash_stretch",
+      "rig": "prop_tongue_diorama_v1"
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook_contatinho",
+      "tStart": 0,
+      "tEnd": 5.7,
+      "motion": {
+        "Beto": {
+          "role": "narrated",
+          "emotion": "empolgado_depois_constrangido",
+          "intent": "Se aproxima animado para falar com Lari e fica sem graça quando sai o bafo",
+          "why": "Abre o gancho visual imediato da situação constrangedora",
+          "attention": {
+            "target": "Lari"
+          },
+          "actions": [
+            {
+              "technique": "squash_stretch",
+              "what": "Pulinho animado leve para frente com respiração suave",
+              "why": "Mostra confiança inicial de quem acabou de escovar os dentes",
+              "tStart": 0.1,
+              "tEnd": 1.8
+            },
+            {
+              "technique": "simple_rig",
+              "what": "Gira levemente a cabeça e abaixa o braço com expressão constrangida",
+              "why": "Reage ao recuo da Lari após a nuvem verde",
+              "tStart": 3.1,
+              "tEnd": 5.4
+            }
+          ]
+        },
+        "Lari": {
+          "role": "listener",
+          "emotion": "surpresa_desconforto",
+          "intent": "Ouvinte calma inicialmente, depois recua um passo ao sentir o bafo",
+          "why": "Confirma o impacto do mau hálito com reação única e contida",
+          "attention": {
+            "target": "Beto"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "Recua suavemente 0.35m para a direita virando o rosto de lado",
+              "why": "Reação clara e limpa ao bafo sem agitação",
+              "tStart": 2.9,
+              "tEnd": 5.2
+            }
+          ]
+        },
+        "Bacterias": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Ainda não visíveis neste plano da sala",
+          "why": "Plano focado nos dois bonequinhos e na nuvem de bafo",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "b02_banheiro_espelho",
+      "tStart": 5.7,
+      "tEnd": 10.8,
+      "motion": {
+        "Beto": {
+          "role": "narrated",
+          "emotion": "curioso_depois_surpreso",
+          "intent": "Se olha no espelho do banheiro e percebe que o problema está na língua",
+          "why": "Faz a ponte da situação social para a descoberta anatômica",
+          "attention": {
+            "target": "Espelho"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "Vira a cabeça suavemente para esquerda e direita diante do espelho",
+              "why": "Inspeciona os dentes limpos e estranha o cheiro",
+              "tStart": 6,
+              "tEnd": 8.3
+            },
+            {
+              "technique": "simple_rig",
+              "what": "Ergue o braço direito aberto apontando para a boca com expressão chocada",
+              "why": "Descobre a camada branca na língua",
+              "tStart": 8.7,
+              "tEnd": 10.5
+            }
+          ]
+        },
+        "Lari": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena durante o momento solo no banheiro",
+          "why": "Foco total na descoberta do protagonista",
+          "actions": []
+        },
+        "Bacterias": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Ainda não visíveis antes do zoom na língua",
+          "why": "Preparação para o corte macro",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "b03_lingua_saburra",
+      "tStart": 10.8,
+      "tEnd": 13.5,
+      "motion": {
+        "Beto": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena no close explicativo",
+          "why": "Alternância de plano do bonequinho para explicação 3D",
+          "actions": []
+        },
+        "Lari": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena no close explicativo",
+          "why": "Foco didático na saburra",
+          "actions": []
+        },
+        "Bacterias": {
+          "role": "narrated",
+          "emotion": "escondidas_na_saburra",
+          "intent": "Camada branca de saburra cresce suavemente sobre as papilas da língua",
+          "why": "Visualiza exatamente o que é a saburra mencionada pela narração",
+          "actions": [
+            {
+              "technique": "transformation",
+              "what": "Blobs de saburra crescem de escala 0.3 para 1.0 sobre as papilas",
+              "why": "Ilustra o acúmulo branco na superfície da língua",
+              "tStart": 11,
+              "tEnd": 13.3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b04_bacterias_enxofre",
+      "tStart": 13.5,
+      "tEnd": 19,
+      "motion": {
+        "Beto": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena no close macro das bactérias",
+          "why": "Foco total nas bactérias e gases de enxofre",
+          "actions": []
+        },
+        "Lari": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena no close macro",
+          "why": "Foco didático na causa do mau hálito",
+          "actions": []
+        },
+        "Bacterias": {
+          "role": "narrated",
+          "emotion": "travessas_ativas",
+          "intent": "Quicam suavemente entre as papilas enquanto bolhas de gás de enxofre sobem",
+          "why": "Torna tangível e divertido o mecanismo do cheiro ruim",
+          "actions": [
+            {
+              "technique": "squash_stretch",
+              "what": "5 bactérias verdes fazem pulinhos leves defasados com squash suave",
+              "why": "Mostra atividade microbiana entre as papilas sem tremor",
+              "tStart": 13.7,
+              "tEnd": 18.8
+            },
+            {
+              "technique": "particles_fx",
+              "what": "Bolhas amarelo-esverdeadas de enxofre sobem em curva suave",
+              "why": "Ilustra a liberação contínua de gás de enxofre",
+              "tStart": 14.5,
+              "tEnd": 18.9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b05_escova_empurra",
+      "tStart": 19,
+      "tEnd": 24.6,
+      "motion": {
+        "Beto": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena durante demonstração da escova",
+          "why": "Plano explicativo da causa do problema persistir",
+          "actions": []
+        },
+        "Lari": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena durante demonstração da escova",
+          "why": "Foco no comportamento da escova comum",
+          "actions": []
+        },
+        "Bacterias": {
+          "role": "narrated",
+          "emotion": "deboche_inabaladas",
+          "intent": "Escova azul varre de um lado pro outro e as bactérias apenas deslizam junto e voltam",
+          "why": "Prova visualmente por que a escova comum não remove a saburra",
+          "actions": [
+            {
+              "technique": "object_transform",
+              "what": "Escova de massinha azul desliza direita-esquerda-direita sobre a língua",
+              "why": "Demonstra o movimento típico da escovação na língua",
+              "tStart": 19.3,
+              "tEnd": 24.3
+            },
+            {
+              "technique": "object_transform",
+              "what": "Bactérias e saburra acompanham o deslocamento lateral sem sair da língua",
+              "why": "Evidencia que a sujeira só muda de lugar",
+              "tStart": 19.6,
+              "tEnd": 24.3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b06_produto_real",
+      "tStart": 24.6,
+      "tEnd": 33.2,
+      "motion": {
+        "Beto": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena durante vitrine limpa das fotos oficiais do produto",
+          "why": "Máxima clareza para o produto real sem poluição visual",
+          "actions": []
+        },
+        "Lari": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena na vitrine do produto",
+          "why": "Foco exclusivo nas fotos oficiais reais do raspador de inox",
+          "actions": []
+        },
+        "Bacterias": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena na vitrine do produto",
+          "why": "Transição limpa para apresentar a solução oficial",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "b07_lingua_limpa",
+      "tStart": 33.2,
+      "tEnd": 36.2,
+      "motion": {
+        "Beto": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena no resultado macro da língua limpa",
+          "why": "Entrega o alívio visual do antes/depois",
+          "actions": []
+        },
+        "Lari": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena no resultado macro",
+          "why": "Foco na transformação da língua",
+          "actions": []
+        },
+        "Bacterias": {
+          "role": "narrated",
+          "emotion": "eliminadas_frescor",
+          "intent": "Língua rosinha limpa pulsa suave com brilhos azul-ciano subindo",
+          "why": "Confirma o resultado de frescor e hálito limpo",
+          "actions": [
+            {
+              "technique": "particles_fx",
+              "what": "Brilhos ciano de frescor sobem girando suavemente acima da língua rosinha",
+              "why": "Traduz visualmente o hálito fresco",
+              "tStart": 33.4,
+              "tEnd": 36
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b08_cta_aura",
+      "tStart": 36.2,
+      "tEnd": 40.3,
+      "motion": {
+        "Beto": {
+          "role": "narrated",
+          "emotion": "confiante_radiante",
+          "intent": "Dá pulinho alegre com aura dourada e acena para fora celebrando o resultado",
+          "why": "Fecha a história em alta energia e convida para o carrinho laranja",
+          "attention": {
+            "target": "Camera"
+          },
+          "actions": [
+            {
+              "technique": "squash_stretch",
+              "what": "Pulinho alegre suave com brilhos dourados orbitando",
+              "why": "Visualiza a aura voltando pro topo",
+              "tStart": 36.4,
+              "tEnd": 38.2
+            },
+            {
+              "technique": "simple_rig",
+              "what": "Aceno aberto para fora do corpo sem cruzar o rosto",
+              "why": "Convite amigável pro CTA no carrinho laranja",
+              "tStart": 37.8,
+              "tEnd": 40
+            }
+          ]
+        },
+        "Lari": {
+          "role": "listener",
+          "emotion": "encantada_aprovacao",
+          "intent": "Ouvinte sorridente faz um leve aceno positivo com a cabeça",
+          "why": "Fecha o arco emocional do gancho inicial com aprovação sincera",
+          "attention": {
+            "target": "Beto"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "Um aceno suave de cabeça positivo mantendo postura calma",
+              "why": "Reação contida e calorosa de aprovação",
+              "tStart": 37,
+              "tEnd": 39.2
+            }
+          ]
+        },
+        "Bacterias": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Eliminadas; fora de cena no encerramento",
+          "why": "Vitória do hálito fresco",
+          "actions": []
+        }
+      }
+    }
+  ]
+}

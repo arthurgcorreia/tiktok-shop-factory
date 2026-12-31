@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "slug": "raspador-lingua-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "Raspador de Língua Aço Inox (Kit Formato em U)",
+    "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7711044858890259733",
+    "referenceViews": 5600000,
+    "painPoint": "Escovar os dentes todo dia e ainda passar vergonha com bafo perto do contatinho por causa da saburra na língua",
+    "solutionRole": "Raspador de língua de aço inox remove a camada branca de saburra e bactérias em 10 segundos numa passada só",
+    "realMediaSources": [
+      "https://http2.mlstatic.com/D_NQ_NP_940141-MLA85316390043_052025-O.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_702644-MLA92174022566_092025-O.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Beto escova os dentes caprichado, chega perto do contatinho Lari e ela dá um passo para trás por causa do bafo; no espelho ele descobre que o culpado é a saburra cheia de bactérias na língua, entende por que a escova só empurra sujeira e recupera a aura com o raspador de língua de aço inox.",
+    "relatabilityHook": "Escovou o dente direitinho, chegou perto do contatinho e ela deu um passo pra trás?",
+    "universalAudience": "Jovens e adultos brasileiros que escovam os dentes mas sofrem com bafo da manhã ou insegurança ao conversar de perto",
+    "setting": "Sala pastel colorida dos bonequinhos, banheiro pastel com espelho e caneca '67', e diorama 3D explicativo da língua em massinha",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "beto",
+      "name": "Beto",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Empolgado, gente boa, um pouco avoado no começo mas fica super confiante quando resolve o problema e recupera a aura",
+      "role": "protagonist",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_cacheado"
+        },
+        {
+          "id": "anim_bonequinho_motions_v1",
+          "variant": "pulinho_squash"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "cabeca",
+          "animation": "virada suave para Lari e para o espelho"
+        },
+        {
+          "part": "olhos",
+          "animation": "piscadas naturais a cada 3s"
+        },
+        {
+          "part": "boca",
+          "animation": "muda de expressão (feliz, chocado, sorrindo)"
+        },
+        {
+          "part": "bracos",
+          "animation": "aponta no espelho e acena aberto para fora no CTA"
+        },
+        {
+          "part": "tronco",
+          "animation": "respiração leve e pulinho com squash no payoff"
+        }
+      ]
+    },
+    {
+      "id": "lari",
+      "name": "Lari",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Carismática, sincera nas reações faciais, recua assustada com o bafo mas sorri encantada quando o Beto aparece com hálito fresco",
+      "role": "partner",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque"
+        },
+        {
+          "id": "anim_bonequinho_motions_v1",
+          "variant": "idle_respiracao"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "cabeca",
+          "animation": "vira de lado ao recuar e acena positivo no final"
+        },
+        {
+          "part": "olhos",
+          "animation": "piscadas calmas acompanhando Beto"
+        },
+        {
+          "part": "boca",
+          "animation": "expressão chocada no gancho e sorriso caloroso no CTA"
+        },
+        {
+          "part": "tronco",
+          "animation": "recuo suave de 0.35m no gancho e respiração calma"
+        }
+      ]
+    },
+    {
+      "id": "bacterias_saburra",
+      "name": "Bactérias da Saburra",
+      "subjectKind": "mascot",
+      "personality": "Bichinhos verdes travessos de massinha escondidos entre as papilas soltando bolhas de enxofre e deslizando com a escova comum",
+      "role": "antagonist",
+      "components": [
+        {
+          "id": "prop_tongue_diorama_v1",
+          "variant": "saburra_bacterias"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo",
+          "animation": "pulinhos defasados com squash suave entre papilas"
+        },
+        {
+          "part": "saburra",
+          "animation": "camada branca cresce e desliza com a escova"
+        },
+        {
+          "part": "bolhas_enxofre",
+          "animation": "sobem em curva suave acima da língua"
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook_contatinho",
+      "phase": "hook",
+      "tStart": 0,
+      "tEnd": 5.7,
+      "summary": "Beto chega perto da Lari todo confiante na sala; nuvem verde de bafo sai e Lari recua assustada",
+      "dialogue": "Escovou o dente direitinho, chegou perto do contatinho e ela deu um passo pra trás?",
+      "cameraMove": "Push-in suave em plano médio fechando na reação da Lari recuando",
+      "sfx": [
+        "whoosh_suave",
+        "puff_bafo",
+        "boing_choque"
+      ],
+      "animatedSubComponents": [
+        "beto_pulinho",
+        "beto_boca",
+        "nuvem_bafo",
+        "lari_recuo",
+        "lari_olhos"
+      ]
+    },
+    {
+      "id": "b02_banheiro_espelho",
+      "phase": "problem",
+      "tStart": 5.7,
+      "tEnd": 10.8,
+      "summary": "Beto no banheiro pastel olha no espelho, vira a cabeça e descobre o problema na língua; caneca com '67' na bancada",
+      "dialogue": "O problema quase nunca tá no dente, mano. Tá no meio da sua língua.",
+      "cameraMove": "Órbita 3/4 suave aproximando do Beto diante do espelho",
+      "sfx": [
+        "transicao_swoosh",
+        "pop_descoberta"
+      ],
+      "animatedSubComponents": [
+        "beto_cabeca_giro",
+        "beto_braco_aponta",
+        "beto_piscada",
+        "espelho_brilho"
+      ]
+    },
+    {
+      "id": "b03_lingua_saburra",
+      "phase": "explanation",
+      "tStart": 10.8,
+      "tEnd": 13.5,
+      "summary": "Close 3D explicativo da língua em massinha mostrando a camada branca de saburra cobrindo as papilas",
+      "dialogue": "Essa camada branca se chama saburra.",
+      "cameraMove": "Macro top-down com push-in suave sobre a superfície das papilas",
+      "sfx": [
+        "whoosh_macro",
+        "squish_saburra"
+      ],
+      "animatedSubComponents": [
+        "papilas_ondulacao",
+        "camada_saburra_surgir"
+      ]
+    },
+    {
+      "id": "b04_bacterias_enxofre",
+      "phase": "escalation",
+      "tStart": 13.5,
+      "tEnd": 19,
+      "summary": "Close nas papilas com 5 bactérias verdes de massinha quicando e soltando bolhas amarelo-esverdeadas de gás de enxofre",
+      "dialogue": "Resto de comida e bactéria escondida nas papilas, soltando gás de enxofre o dia todo.",
+      "cameraMove": "Dolly lateral rasante entre as papilas acompanhando as bolhas subindo",
+      "sfx": [
+        "pop_bacterias",
+        "bolhas_enxofre",
+        "tick_ritmo"
+      ],
+      "animatedSubComponents": [
+        "bacterias_squash_bounce",
+        "bolhas_enxofre_subindo",
+        "papilas_respiracao"
+      ]
+    },
+    {
+      "id": "b05_escova_empurra",
+      "phase": "failed_attempt",
+      "tStart": 19,
+      "tEnd": 24.6,
+      "summary": "Escova de dente em massinha azul passa de um lado pro outro, mas só desliza as bactérias e a saburra sem remover",
+      "dialogue": "A escova normal até parece que limpa, mas só empurra a sujeira de um lado pro outro.",
+      "cameraMove": "Panorâmica acompanhando o vai-e-vem da escova sobre a língua",
+      "sfx": [
+        "escova_varre_esq",
+        "escova_varre_dir",
+        "boing_bacterias"
+      ],
+      "animatedSubComponents": [
+        "escova_vaivem",
+        "bacterias_deslizando",
+        "saburra_arrastando"
+      ]
+    },
+    {
+      "id": "b06_produto_real",
+      "phase": "product_solution",
+      "tStart": 24.6,
+      "tEnd": 33.2,
+      "productRealMedia": true,
+      "summary": "Apresentação limpa em estúdio com fotos oficiais reais do raspador de língua de aço inox em U (recorte limpo + foto real de uso)",
+      "dialogue": "Quem resolve isso em dez segundos é o raspador de língua de aço inox. Ele encaixa lá atrás e puxa tudo numa passada só.",
+      "cameraMove": "Arco hero suave com zoom controlado nas fotos oficiais reais do produto",
+      "sfx": [
+        "reveal_sparkle",
+        "whoosh_card",
+        "chime_limpeza"
+      ],
+      "animatedSubComponents": [
+        "foto_oficial_flutuacao",
+        "sparkles_estudio",
+        "card_uso_real_entrada"
+      ]
+    },
+    {
+      "id": "b07_lingua_limpa",
+      "phase": "payoff",
+      "tStart": 33.2,
+      "tEnd": 36.2,
+      "summary": "Língua em massinha agora rosinha e limpa, com onda de frescor e brilhos azul-ciano subindo",
+      "dialogue": "A língua fica rosinha, o bafo da manhã some...",
+      "cameraMove": "Pull-back leve com tilt ascendente seguindo os brilhos de frescor",
+      "sfx": [
+        "onda_frescor",
+        "sparkles_ciano"
+      ],
+      "animatedSubComponents": [
+        "lingua_rosinha_pulso",
+        "sparkles_frescor_subindo"
+      ]
+    },
+    {
+      "id": "b08_cta_aura",
+      "phase": "cta",
+      "tStart": 36.2,
+      "tEnd": 40.3,
+      "summary": "Beto e Lari de volta na sala: Beto dá pulinho feliz com aura dourada e acena para fora; Lari sorri e aprova; foto oficial do raspador no canto direito",
+      "dialogue": "...e sua aura volta pro topo. Tá aqui no carrinho laranja.",
+      "cameraMove": "Push-in positivo fechando no sorriso dos bonequinhos e no recorte real do produto",
+      "sfx": [
+        "aura_chime",
+        "pulinho_pop",
+        "cta_pop_click"
+      ],
+      "animatedSubComponents": [
+        "beto_pulinho_aceno",
+        "lari_sorriso_nod",
+        "aura_sparkles",
+        "foto_produto_flutuando"
+      ]
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 (six seven)",
+      "placement": "Caneca de banheiro branca com número '67' em azul sobre a bancada do espelho no shot 2",
+      "subtletyNote": "Detalhe sutil de cenário que prende atenção sem competir com o rosto do personagem"
+    },
+    {
+      "meme": "Aura +999 / farmando aura",
+      "placement": "Brilhos dourados orbitando o Beto no payoff final quando o narrador diz que a aura volta pro topo",
+      "subtletyNote": "Integrado naturalmente à virada de confiança do bonequinho"
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "rapaz_cacheado / moca_coque"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao / aceno / pulinho_squash / virar_cabeca"
+      },
+      {
+        "id": "prop_stink_waves_v1",
+        "category": "props",
+        "variant": "mau_cheiro"
+      },
+      {
+        "id": "prop_sparkles_v1",
+        "category": "props",
+        "variant": "dourado_aura / limpeza_azul"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "category": "materials",
+        "variant": "padrao"
+      }
+    ],
+    "created": [
+      {
+        "id": "prop_tongue_diorama_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "saburra_bacterias",
+          "lingua_limpa_fresca"
+        ],
+        "reason": "Diorama explicativo 3D de língua em massinha fosca com papilas, saburra, bactérias verdes e variante limpa"
+      }
+    ]
+  },
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "setTextures": [
+      "sala pastel massinha fosca suave",
+      "banheiro pastel cerâmica acetinada",
+      "estúdio menta degradê macio"
+    ],
+    "characterTextures": [
+      "massinha original fosca e macia clay3d.clay nos bonequinhos char_clay_bonequinho_v1",
+      "massinha fosca suave nas papilas e bactérias"
+    ],
+    "lightingStyle": "setup_bonequinho_scene() original (Cycles Standard, luz de estúdio macia, sombras suaves, cenários pastel coloridos)",
+    "materialNotes": "Massinha original limpa, colorida, fosca e macia (clay3d.clay) nos bonequinhos e no diorama da língua; fotos oficiais reais do produto sem modelagem 3D",
+    "benchmarkRef": "https://www.instagram.com/reel/DhahZh3h7YT/"
+  }
+}

@@ -588,7 +588,9 @@
         "led_ring"
       ],
       "previewThumbnail": null,
-      "usedInVideos": [],
+      "usedInVideos": [
+        "raspador-lingua-3d-v1"
+      ],
       "status": "ready"
     },
     {
@@ -721,7 +723,9 @@
         "wave_ribbons"
       ],
       "previewThumbnail": null,
-      "usedInVideos": [],
+      "usedInVideos": [
+        "raspador-lingua-3d-v1"
+      ],
       "status": "ready"
     },
     {
@@ -789,7 +793,9 @@
         "sparkle_stars"
       ],
       "previewThumbnail": null,
-      "usedInVideos": [],
+      "usedInVideos": [
+        "raspador-lingua-3d-v1"
+      ],
       "status": "ready"
     },
     {
@@ -1064,7 +1070,8 @@
       "subComponents": [],
       "previewThumbnail": null,
       "usedInVideos": [
-        "tapete-gelado-cachorro-3d-v1"
+        "tapete-gelado-cachorro-3d-v1",
+        "raspador-lingua-3d-v1"
       ],
       "status": "ready"
     },
@@ -2142,7 +2149,7 @@
         },
         "scale": {
           "type": "number",
-          "default": 1.0,
+          "default": 1,
           "description": "Escala"
         }
       },
@@ -2193,7 +2200,9 @@
         "elbows"
       ],
       "previewThumbnail": "library/3d/previews/char_clay_bonequinho_v1.png",
-      "usedInVideos": [],
+      "usedInVideos": [
+        "raspador-lingua-3d-v1"
+      ],
       "status": "ready",
       "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
     },
@@ -2249,9 +2258,61 @@
         "elbows"
       ],
       "previewThumbnail": null,
-      "usedInVideos": [],
+      "usedInVideos": [
+        "raspador-lingua-3d-v1"
+      ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
+    },
+    {
+      "id": "prop_tongue_diorama_v1",
+      "category": "props",
+      "status": "ready",
+      "description": "Diorama explicativo 3D de língua em massinha fosca com papilas, camada de saburra, bactérias verdes expressivas, gases de enxofre e variante limpa com brilhos de frescor.",
+      "module": "library/3d/props/tongue_diorama_v1.py",
+      "entrypoint": "build_tongue_diorama",
+      "tags": [
+        "tongue",
+        "oral-hygiene",
+        "explainer",
+        "bacteria",
+        "clay",
+        "saburra"
+      ],
+      "params": {
+        "variant": {
+          "type": "enum",
+          "values": [
+            "saburra_bacterias",
+            "lingua_limpa_fresca"
+          ],
+          "default": "saburra_bacterias"
+        },
+        "scale": {
+          "type": "number",
+          "default": 1
+        }
+      },
+      "variants": {
+        "saburra_bacterias": {
+          "variant": "saburra_bacterias"
+        },
+        "lingua_limpa_fresca": {
+          "variant": "lingua_limpa_fresca"
+        }
+      },
+      "previewThumbnail": "library/3d/previews/prop_tongue_diorama_v1.png",
+      "usedInVideos": [
+        "raspador-lingua-3d-v1"
+      ],
+      "subComponents": [
+        "tongue",
+        "papillae",
+        "saburra_blobs",
+        "bacteria",
+        "sulfur_puffs",
+        "sparkles"
+      ]
     }
   ]
 }
