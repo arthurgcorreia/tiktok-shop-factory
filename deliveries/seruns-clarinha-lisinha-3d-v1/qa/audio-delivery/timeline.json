@@ -1,0 +1,404 @@
+{
+  "fps": 30,
+  "duration": 50.97,
+  "voice": "/var/tmp/tts109/repo/work/seruns-clarinha-lisinha-3d-v1/audio/narration.wav",
+  "music": "/var/tmp/tts109/repo/assets/music/lofi-bed-v1.mp3",
+  "events": [
+    {
+      "type": "hook",
+      "t": 0.15,
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "label": "Luna hop inicio"
+    },
+    {
+      "type": "popup",
+      "t": 0.75,
+      "file": "popup/popup-hollow-pop-ov2.wav",
+      "label": "Luna pulinho 2"
+    },
+    {
+      "type": "popup",
+      "t": 1.35,
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "label": "Luna pulinho 3"
+    },
+    {
+      "type": "popup",
+      "t": 1.95,
+      "file": "popup/popup-hollow-pop-ov2.wav",
+      "label": "Luna pulinho 4"
+    },
+    {
+      "type": "impact",
+      "t": 2.4,
+      "file": "impact/impact-soft-hit-ov2.wav",
+      "label": "Choque bolinhas e manchas"
+    },
+    {
+      "type": "camera_move",
+      "t": 3.3,
+      "file": "transition/camera-energy-riser-ov8.wav",
+      "label": "Push-in no choque da Luna"
+    },
+    {
+      "type": "camera_move",
+      "t": 4.6,
+      "file": "transition/rotate-up-swish-ov11.wav",
+      "label": "Camera fecha no rosto chocado"
+    },
+    {
+      "type": "impact",
+      "t": 5.7,
+      "file": "impact/impact-low-hit-ov1.wav",
+      "label": "Luna travada olhando as manchas"
+    },
+    {
+      "type": "transition",
+      "t": 6.5,
+      "file": "transition/zoomin-windy-swoosh-ov6.wav",
+      "label": "Transicao close 3D pele"
+    },
+    {
+      "type": "grow",
+      "t": 8.6,
+      "file": "grow/grow-boing-ov1.wav",
+      "label": "Bolinhas inflamando"
+    },
+    {
+      "type": "grow",
+      "t": 10.1,
+      "file": "grow/grow-funny-boing-ov2.wav",
+      "label": "Pelo encravando"
+    },
+    {
+      "type": "grow",
+      "t": 11.7,
+      "file": "grow/grow-boing-ov1.wav",
+      "label": "Bolinhas crescendo"
+    },
+    {
+      "type": "zoom_in",
+      "t": 12.0,
+      "file": "transition/zoomin-windy-swoosh-ov6.wav",
+      "label": "Zoom no pelo encravado"
+    },
+    {
+      "type": "appear",
+      "t": 13.3,
+      "file": "popup/popup-hollow-pop-ov2.wav",
+      "label": "Manchas escuras surgindo"
+    },
+    {
+      "type": "appear",
+      "t": 14.4,
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "label": "Mancha maior"
+    },
+    {
+      "type": "transition",
+      "t": 15.3,
+      "file": "transition/transition-swoosh-padrao-v1.wav",
+      "label": "Volta ao quarto"
+    },
+    {
+      "type": "popup",
+      "t": 17.6,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "label": "Bia pop-in"
+    },
+    {
+      "type": "impact",
+      "t": 19.3,
+      "file": "satisfying/squish-squeak-plop-ov3.wav",
+      "label": "Luna cabisbaixa"
+    },
+    {
+      "type": "camera_move",
+      "t": 20.9,
+      "file": "transition/slide-swipe-whoosh-ov9.wav",
+      "label": "Camera abre para as duas"
+    },
+    {
+      "type": "appear",
+      "t": 22.4,
+      "file": "mechanical/click-soft-ui-ov1.wav",
+      "label": "Bia acena com a cabeca"
+    },
+    {
+      "type": "camera_move",
+      "t": 23.7,
+      "file": "transition/rotate-up-swish-ov11.wav",
+      "label": "Entrada do close Lisinha oficial",
+      "levelDb": -4
+    },
+    {
+      "type": "slide_in",
+      "t": 25.8,
+      "file": "transition/slide-swoop-ov10.wav",
+      "label": "Onda calmante Lisinha"
+    },
+    {
+      "type": "particles",
+      "t": 27.3,
+      "file": "satisfying/squish-gooey-ov1.wav",
+      "label": "Gotinhas do serum caindo"
+    },
+    {
+      "type": "shrink",
+      "t": 28.9,
+      "file": "grow/shrink-boing-down-ov3.wav",
+      "label": "Bolinhas murchando"
+    },
+    {
+      "type": "shrink",
+      "t": 30.4,
+      "file": "grow/shrink-boing-down-ov3.wav",
+      "label": "Pelo encravado retraindo"
+    },
+    {
+      "type": "camera_move",
+      "t": 31.78,
+      "file": "transition/slide-swipe-whoosh-ov9.wav",
+      "label": "Entrada do close Clarinha oficial"
+    },
+    {
+      "type": "particles",
+      "t": 34.167,
+      "file": "notification/notification-chime-padrao-v1.wav",
+      "label": "Onda dourada uniformizando"
+    },
+    {
+      "type": "particles",
+      "t": 35.6,
+      "file": "reveal/reveal-sparkle-padrao-v1.wav",
+      "label": "Estrelinhas douradas"
+    },
+    {
+      "type": "disappear",
+      "t": 37.2,
+      "file": "popup/disappear-bubble-pop-out-ov4.wav",
+      "label": "Manchas clareando"
+    },
+    {
+      "type": "transition",
+      "t": 38.75,
+      "file": "transition/transition-swoosh-padrao-v1.wav",
+      "label": "Transicao payoff quarto"
+    },
+    {
+      "type": "appear",
+      "t": 39.3,
+      "file": "reveal/reveal-sparkle-ov1.wav",
+      "label": "Kit oficial surge no payoff"
+    },
+    {
+      "type": "popup",
+      "t": 39.6,
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "label": "Luna pulando feliz",
+      "levelDb": -4
+    },
+    {
+      "type": "appear",
+      "t": 41.5,
+      "file": "hook/hook-magic-ring-alt2.wav",
+      "label": "Luna farmando aura",
+      "levelDb": -9
+    },
+    {
+      "type": "particles",
+      "t": 42.8,
+      "file": "reveal/reveal-star-ov2.wav",
+      "label": "Aurinhas girando"
+    },
+    {
+      "type": "popup",
+      "t": 44.3,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "label": "Bia comemorando"
+    },
+    {
+      "type": "reveal",
+      "t": 45.88,
+      "file": "reveal/reveal-sparkle-poof-alt1.wav",
+      "label": "Vitrine oficial Kit"
+    },
+    {
+      "type": "camera_move",
+      "t": 47.6,
+      "file": "transition/transition-sweep-alt1.wav",
+      "label": "Push-in na vitrine"
+    },
+    {
+      "type": "cta",
+      "t": 49,
+      "file": "cta/cta-pop-click-padrao-v1.wav",
+      "label": "CTA carrinho laranja"
+    },
+    {
+      "type": "cta",
+      "t": 50.3,
+      "file": "cta/cta-plop-alt1.wav",
+      "label": "Fecho do CTA"
+    }
+  ],
+  "sfxProfile": "padrao-v3",
+  "visualEvents": [
+    {
+      "type": "hook",
+      "t": 0.15
+    },
+    {
+      "type": "popup",
+      "t": 0.75
+    },
+    {
+      "type": "popup",
+      "t": 1.35
+    },
+    {
+      "type": "popup",
+      "t": 1.95
+    },
+    {
+      "type": "impact",
+      "t": 2.4
+    },
+    {
+      "type": "camera_move",
+      "t": 3.3
+    },
+    {
+      "type": "camera_move",
+      "t": 4.6
+    },
+    {
+      "type": "impact",
+      "t": 5.7
+    },
+    {
+      "type": "transition",
+      "t": 6.5
+    },
+    {
+      "type": "grow",
+      "t": 8.6
+    },
+    {
+      "type": "grow",
+      "t": 10.1
+    },
+    {
+      "type": "grow",
+      "t": 11.7
+    },
+    {
+      "type": "zoom_in",
+      "t": 12.0
+    },
+    {
+      "type": "appear",
+      "t": 13.3
+    },
+    {
+      "type": "appear",
+      "t": 14.4
+    },
+    {
+      "type": "transition",
+      "t": 15.3
+    },
+    {
+      "type": "popup",
+      "t": 17.6
+    },
+    {
+      "type": "impact",
+      "t": 19.3
+    },
+    {
+      "type": "camera_move",
+      "t": 20.9
+    },
+    {
+      "type": "appear",
+      "t": 22.4
+    },
+    {
+      "type": "camera_move",
+      "t": 23.7
+    },
+    {
+      "type": "slide_in",
+      "t": 25.8
+    },
+    {
+      "type": "particles",
+      "t": 27.3
+    },
+    {
+      "type": "shrink",
+      "t": 28.9
+    },
+    {
+      "type": "shrink",
+      "t": 30.4
+    },
+    {
+      "type": "camera_move",
+      "t": 31.78
+    },
+    {
+      "type": "particles",
+      "t": 34.167
+    },
+    {
+      "type": "particles",
+      "t": 35.6
+    },
+    {
+      "type": "disappear",
+      "t": 37.2
+    },
+    {
+      "type": "transition",
+      "t": 38.75
+    },
+    {
+      "type": "appear",
+      "t": 39.3
+    },
+    {
+      "type": "popup",
+      "t": 39.6
+    },
+    {
+      "type": "appear",
+      "t": 41.5
+    },
+    {
+      "type": "particles",
+      "t": 42.8
+    },
+    {
+      "type": "popup",
+      "t": 44.3
+    },
+    {
+      "type": "reveal",
+      "t": 45.88
+    },
+    {
+      "type": "camera_move",
+      "t": 47.6
+    },
+    {
+      "type": "cta",
+      "t": 49
+    },
+    {
+      "type": "cta",
+      "t": 50.3
+    }
+  ]
+}

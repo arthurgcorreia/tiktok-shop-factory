@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "seruns-clarinha-lisinha-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "narration_timestamps_and_7_beat_script",
+      "subjects_luna_bia_pelemacro3d_and_pastel_room_staging"
+    ],
+    "notes": "Planejamento isolado de movimento focado apenas em motivação, contenção e ritmo dos bonequinhos de massinha e do corte 3D de pele em cada beat, garantindo ouvintes calmos e zero agitação sem motivo."
+  },
+  "staging": {
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.05,
+    "cameraStyle": "Planos curtos alternando bonequinhos no quarto pastel e closes macro 3D da pele"
+  },
+  "subjects": [
+    {
+      "name": "Luna",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "moca_cabelo_longo"
+    },
+    {
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "moca_coque"
+    },
+    {
+      "name": "PeleMacro3D",
+      "subjectKind": "explainer_element",
+      "motionStyle": "transformation",
+      "variant": "skin_cross_section_clay"
+    }
+  ],
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0,
+      "tEnd": 6.56,
+      "motion": {
+        "Luna": {
+          "role": "narrated",
+          "emotion": "empolgada_para_chocada",
+          "intent": "Começa animada pronta pra sair de short e leva um susto ao notar bolinhas e manchas",
+          "why": "Abre o vídeo com energia alta no gancho e contrasta com a dor real em 2 segundos",
+          "attention": {
+            "target": "camera_depois_propria_perna"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "Dois pulinhos suaves de animação (animate_hop) com sorriso feliz",
+              "tStart": 0.1,
+              "tEnd": 2.2,
+              "why": "Mostra a animação pós-depilação pronta pro look"
+            },
+            {
+              "technique": "facial_simple",
+              "what": "Vira a cabeça para baixo (animate_head_turn) e troca expressão para chocada com braços abrindo em susto",
+              "tStart": 2.4,
+              "tEnd": 6.2,
+              "why": "Materializa o impacto visual das bolinhas e manchas no dia seguinte"
+            }
+          ],
+          "rest": "Fica parada em postura surpresa respirando suavemente até o corte"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento até a virada em s03",
+          "why": "Mantém foco total na Luna durante o gancho",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "PeleMacro3D": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Entra somente no close explicativo de s02",
+          "why": "Não polui o gancho no quarto",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 6.56,
+      "tEnd": 15.36,
+      "motion": {
+        "Luna": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Cede espaço ao close explicativo da pele",
+          "why": "Alternância de planos mantém retenção alta",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Entra somente em s03",
+          "why": "Foco total na explicação visual",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "PeleMacro3D": {
+          "role": "narrated",
+          "emotion": "irritada_didatica",
+          "intent": "Mostrar com clareza o pelo encravando, as bolinhas inflamando e a mancha escurecendo",
+          "why": "Responde visualmente à narração explicativa sobre o que acontece debaixo da pele",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "technique": "transformation",
+              "what": "Pelo central se curva sob a superfície da epiderme enquanto 3 bolinhas vermelhas inflam suavemente",
+              "tStart": 6.8,
+              "tEnd": 11.4,
+              "why": "Ilustra 'o pelo corta rente, encrava, inflama o poro'"
+            },
+            {
+              "technique": "transformation",
+              "what": "Mancha escura de melanina se acentua na lateral da superfície da pele",
+              "tStart": 11.6,
+              "tEnd": 15,
+              "why": "Ilustra o escurecimento por atrito em axila e virilha"
+            }
+          ],
+          "rest": "Mantém estado irritado estável para o corte de volta ao quarto"
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 15.36,
+      "tEnd": 23.74,
+      "motion": {
+        "Luna": {
+          "role": "listener",
+          "emotion": "desanimada_depois_curiosa",
+          "intent": "Ouve o desabafo da narração cabisbaixa e depois vira o olhar interessada para Bia",
+          "why": "Ouvinte contida: reage só com cabeça e olhar, sem agitar braços",
+          "attention": {
+            "target": "Bia"
+          },
+          "actions": [
+            {
+              "technique": "facial_simple",
+              "what": "Vira a cabeça suavemente de cabisbaixa para olhar para Bia com piscada natural",
+              "tStart": 18.6,
+              "tEnd": 22.8,
+              "why": "Reage com curiosidade quando a amiga surge trazendo a solução"
+            }
+          ],
+          "rest": "Braços calmos ao lado do corpo com respiração discreta"
+        },
+        "Bia": {
+          "role": "speaker",
+          "emotion": "confiante_animada",
+          "intent": "Entrar no quarto animando Luna e sinalizar a chegada da dupla de séruns",
+          "why": "Quebra o clima de frustração e introduz a solução com leveza",
+          "attention": {
+            "target": "Luna"
+          },
+          "actions": [
+            {
+              "technique": "squash_stretch",
+              "what": "Entrada suave com animate_pop_in ao lado direito de Luna",
+              "tStart": 17.6,
+              "tEnd": 18.5,
+              "why": "Aparição marcante e limpa no padrão dos bonequinhos"
+            },
+            {
+              "technique": "simple_rig",
+              "what": "Aceno aberto para fora do corpo (animate_wave) seguido de aceno confiante de cabeça (animate_nod)",
+              "tStart": 18.7,
+              "tEnd": 22.9,
+              "why": "Comunica cumplicidade e apresenta a dupla que virou febre"
+            }
+          ],
+          "rest": "Retorna o braço suavemente ao repouso ao final do beat"
+        },
+        "PeleMacro3D": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda s04 para mostrar o efeito do Lisinha",
+          "why": "Cena focada na interação das bonequinhas",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 23.74,
+      "tEnd": 31.81,
+      "motion": {
+        "Luna": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Cede espaço para o Lisinha e o close da pele",
+          "why": "Destaque total para a foto oficial do produto e efeito calmante",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena durante a demonstração do Lisinha",
+          "why": "Mantém composição limpa com produto oficial + close 3D",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "PeleMacro3D": {
+          "role": "narrated",
+          "emotion": "aliviada_calma",
+          "intent": "Mostrar a onda rosada do Lisinha acalmando a pele e retraindo o pelo encravado",
+          "why": "Conecta visualmente o benefício real do Lisinha (Telocapil + efeito calmante)",
+          "attention": {
+            "target": "foto_oficial_lisinha"
+          },
+          "actions": [
+            {
+              "technique": "particles_fx",
+              "what": "Gotas e onda suave rosada percorrem a superfície da pele ao lado da foto oficial do Lisinha",
+              "tStart": 24.4,
+              "tEnd": 28,
+              "why": "Representa a aplicação calmante pós-depilação"
+            },
+            {
+              "technique": "transformation",
+              "what": "Bolinhas vermelhas murcham suavemente e o pelo encravado afina e retrai",
+              "tStart": 27.6,
+              "tEnd": 31.4,
+              "why": "Mostra o alívio imediato e a redução do crescimento dos pelos"
+            }
+          ],
+          "rest": "Superfície da pele permanece calma e lisa para a entrada do Clarinha"
+        }
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 31.81,
+      "tEnd": 38.78,
+      "motion": {
+        "Luna": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena durante a demonstração do Clarinha",
+          "why": "Mantém foco na foto oficial do Clarinha e no clareamento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena durante a demonstração do Clarinha",
+          "why": "Mantém foco no produto e no efeito visual",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "PeleMacro3D": {
+          "role": "narrated",
+          "emotion": "luminosa_uniforme",
+          "intent": "Mostrar a onda dourada do Clarinha uniformizando o tom da pele",
+          "why": "Conecta visualmente o benefício real do Clarinha (uniformiza o tom da pele)",
+          "attention": {
+            "target": "foto_oficial_clarinha"
+          },
+          "actions": [
+            {
+              "technique": "particles_fx",
+              "what": "Onda dourada suave desliza sobre a pele ao lado da foto oficial do Clarinha",
+              "tStart": 32.3,
+              "tEnd": 35.6,
+              "why": "Representa o sérum clareador corporal agindo sem pesar"
+            },
+            {
+              "technique": "transformation",
+              "what": "Manchas escuras clareiam gradualmente até a superfície ficar totalmente uniforme e radiante",
+              "tStart": 35,
+              "tEnd": 38.4,
+              "why": "Entrega o resultado visual satisfatório antes do payoff"
+            }
+          ],
+          "rest": "Pele lisa e uniforme brilhando suavemente"
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 38.78,
+      "tEnd": 45.91,
+      "motion": {
+        "Luna": {
+          "role": "speaker",
+          "emotion": "radiante_confiante",
+          "intent": "Comemorar a pele lisinha e uniforme farmando aura com alegria natural",
+          "why": "Fecha o arco emocional da história com recompensa visual imediata",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "Pulinhos felizes (animate_hop) e aceno aberto comemorando com sorriso largo",
+              "tStart": 39.2,
+              "tEnd": 43.8,
+              "why": "Traduz a confiança de usar o look sem preocupação"
+            },
+            {
+              "technique": "particles_fx",
+              "what": "Anel discreto de brilhos dourados gira suavemente atrás da Luna",
+              "tStart": 42,
+              "tEnd": 45.5,
+              "why": "Reforça o detalhe de meme 'farmar aura de verdade'"
+            }
+          ],
+          "rest": "Aterrissa suavemente sorrindo para a câmera"
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "orgulhosa_feliz",
+          "intent": "Aprovar a transformação da amiga de forma contida e natural",
+          "why": "Reatora calma: 1 ação sutil de cabeça, sem roubar o foco da Luna",
+          "attention": {
+            "target": "Luna"
+          },
+          "actions": [
+            {
+              "technique": "facial_simple",
+              "what": "Aceno suave de cabeça (animate_nod) sorrindo para Luna",
+              "tStart": 40.5,
+              "tEnd": 44.2,
+              "why": "Confirma o sucesso da dica com naturalidade"
+            }
+          ],
+          "rest": "Braços relaxados em repouso"
+        },
+        "PeleMacro3D": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Encerrada a explicação macro",
+          "why": "Foco total no payoff das bonequinhas",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 45.91,
+      "tEnd": 51.57,
+      "motion": {
+        "Luna": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Cede a tela final inteira para as fotos oficiais do kit",
+          "why": "CTA limpo com máxima clareza do produto oficial",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Fora de cena na vitrine final",
+          "why": "Zero poluição visual no CTA",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "PeleMacro3D": {
+          "role": "narrated",
+          "emotion": "vitrine_limpa",
+          "intent": "Apresentar a vitrine pastel com as fotos oficiais originais do kit Clarinha + Lisinha",
+          "why": "Mostra exatamente o produto do carrinho laranja com flutuação sutil e brilho limpo",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "technique": "camera",
+              "what": "Push-in lento e suave da câmera enquanto o recorte oficial dos dois frascos flutua levemente sobre pedestal pastel",
+              "tStart": 46.1,
+              "tEnd": 51.3,
+              "why": "Dá vida à vitrine final sem modelar o produto em 3D"
+            }
+          ],
+          "rest": "Estabiliza enquadramento limpo no último segundo"
+        }
+      }
+    }
+  ]
+}

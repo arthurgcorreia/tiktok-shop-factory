@@ -106,3 +106,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 | 2026-12-30 | `lencol-colchaz-casal-3d-v2` | Historinha 3D casal | "Vem cá, gato... hoje eu não vou deixar você dormir cedo... PERAÍ! Mano, para tudo! Que lixa é essa na sua cama?!" | O lençol antigo quase acabou com a noite dele 😂🛏️ #tiktokshopbrasil #casal #camaposta #lencol #achadinhos |
 
 - **meys-formula-x-barba-3d-v1** (2026-12-31, 3D bonequinhos): Gancho falado: "Por que a barba de uns caras cresce igual mata fechada e a sua parece um código de barras?" | Legenda: "Por que a barba de uns fecha fácil e a sua parece código de barras? Olha o que acontece na raiz #tiktokshopbrasil #barba #barbeiro #cabelomasculino #achadinhos"
+
+- **seruns-clarinha-lisinha-3d-v1** (2026-12-31, 3D bonequinhos): Gancho falado: "Você se depila toda bonitinha pra usar aquele short, e no dia seguinte a pele já acorda cheia de bolinha e mancha escura?" | Legenda: "Se depilou e a pele acordou cheia de bolinha e mancha? Olha essa dupla de séruns #tiktokshopbrasil #depilacao #cuidadoscomapele #skincare #achadinhos"

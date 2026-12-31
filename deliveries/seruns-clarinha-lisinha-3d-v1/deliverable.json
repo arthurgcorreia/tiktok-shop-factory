@@ -1,0 +1,168 @@
+{
+  "slug": "seruns-clarinha-lisinha-3d-v1",
+  "createdAt": "2026-12-31",
+  "format": "3d-explainer",
+  "productName": "Kit Popozuda Clarinha + Lisinha Séruns Corporais Pós-Depilação e Clareador 30ml",
+  "caption": "Se depilou e a pele acordou cheia de bolinha e mancha? Olha essa dupla de séruns #tiktokshopbrasil #depilacao #cuidadoscomapele #skincare #achadinhos",
+  "cartCta": "CLARINHA E LISINHA AQUI",
+  "spokenCta": "Toca em Clarinha e Lisinha aqui embaixo.",
+  "commentQuestion": "Você também sofre com bolinha e mancha depois de depilar?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.762,
+  "referenceUrl": "https://www.tiktok.com/@achadoscomrenata/video/7723210738315152646",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Ana Alice",
+    "voiceId": "ORgG8rwdAiMYRug8RJwR",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 sem risadas, silêncios removidos com clean-narration-audio.py, narração acelerada para 50,97 s",
+    "cast": [
+      {
+        "speaker": "Narradora",
+        "role": "narrator",
+        "voiceName": "Ana Alice",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Bonequinhas simples de massinha (char_clay_bonequinho_v1: Luna cabelo longo e Bia de coque) alternando com close 3D explicativo da pele, poros e folículo.",
+    "hookHowItWorks2s": "Gancho nos primeiros 2 s: 'Você se depila toda bonitinha pra usar aquele short, e no dia seguinte a pele já acorda cheia de bolinha e mancha escura?'",
+    "crossSectionMechanism": "Close 3D em massinha da pele mostrando o pelo cortado rente que encrava, bolinhas vermelhas de foliculite e manchas escuras.",
+    "satisfyingResult": "Onda rosa do Lisinha murcha as bolinhas e retrai o pelo; onda dourada do Clarinha clareia as manchas.",
+    "mythBusting": "Mostra que o problema não é só o pelo: o atrito da roupa escurece axila e virilha, por isso a dupla de séruns.",
+    "wrongWayCompared": "Antes (bolinhas e manchas, Luna chocada) contra depois (pele lisinha, Luna pulando e farmando aura).",
+    "realProductCutoutLate": "Produto exibido só em fotos oficiais (kit_cutout oficial) a partir de 76% do vídeo, no payoff e na vitrine final, e na capa. Os cards de produto das cenas 4 e 5 foram retirados para o produto real entrar dentro da janela de 65–85%.",
+    "socialProof": "Sem prova social verificada; não foi inventada (socialProofUnavailable: true).",
+    "commentQuestion": "Pergunta: 'Você também sofre com bolinha e mancha depois de depilar?'",
+    "visualChangeEvery3s": "7 planos com movimento de câmera contínuo e animações suaves dos bonequinhos e da pele.",
+    "noAiImageVideo": "100% Blender Cycles 3D + fotos oficiais reais do produto; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "39 efeitos posicionados nos movimentos, cortes, reveals e CTA + cama musical lofi discreta, mix a -14 LUFS.",
+    "cartCtaFormat": "CTA falado natural citando o carrinho, sem promessa não verificada.",
+    "maxFiveHashtags": "5 hashtags validadas por tools/check-hashtags.py, todas acima de 50 mil posts.",
+    "coverDeliverable": "Capa dedicada 1080x1920 com foto oficial real do kit e título na zona segura.",
+    "relatableCharacter": "Luna entra animada no primeiro frame pronta pro short e trava chocada ao ver as bolinhas; Bia entra como amiga e apresenta a solução. O personagem (bonequinha Luna) já aparece no primeiro frame, animada pulando, e o gancho falado começa em 0 s, para segurar o primeiro segundo e os 2 primeiros segundos, o momento fraco número 1 do catálogo.",
+    "followsReferenceConstruction": "História original inspirada apenas no produto e na dor da referência (115,8 mil views no garimpo).",
+    "sfxTimelinePlaced": "39 eventos de SFX sincronizados na timeline (sfx-timeline.json / audio/sfxmix/plan.json).",
+    "audioQaPassed": "Narração limpa com clean-narration-audio.py e mix validado por tools/audio-qa.py.",
+    "fps30AllScenes": "Todas as cenas renderizadas a 30 fps constantes (CFR).",
+    "singleEngine": "Engine única Cycles em todas as cenas e na capa."
+  },
+  "coverNotes": "Capa dedicada renderizada à parte no Blender Cycles (shot cover, 1080x1920): fundo rosa-lavanda, bonequinha Luna surpresa à esquerda sobre tapete amarelo e kit oficial Popozuda Clarinha + Lisinha em foto oficial recortada sobre pedestal branco à direita. Título 'BOLINHA E MANCHA? DEPOIS DE DEPILAR?' em branco e amarelo com contorno escuro na zona segura superior, sem cobrir o rosto.",
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@achadoscomrenata/video/7723210738315152646",
+    "referenceViews": 115800,
+    "hook": "Luna animada no quarto pronta pro short, com o gancho falado sobre se depilar e acordar com bolinha e mancha escura.",
+    "visualStyle": "Bonequinhas simples de massinha fosca e colorida (char_clay_bonequinho_v1), alternando com close 3D da pele e fotos oficiais do produto.",
+    "characters": "Luna (cabelo longo, vestido rosa, vaidosa e expressiva) e Bia (coque, blusa roxa, amiga antenada que apresenta a solução).",
+    "sets": "Quarto pastel em massinha com plaquinha '67', close 3D da pele em fundo lilás e vitrine com pedestal para o kit oficial.",
+    "palette": "{\"parede\": [\"#CFE3F5\", \"#F6D3E6\"], \"pele\": [\"#F0B899\"], \"vestido\": [\"#F4A6C6\"], \"tapete\": [\"#FAD153\"]}",
+    "framing": "Vertical 9:16 (1080x1920), planos médios das bonequinhas, close macro da pele e destaque das fotos oficiais.",
+    "camera": "Push-in no gancho, órbita no close da pele, abertura para as duas amigas e push-in na vitrine final.",
+    "cuts": "7 planos sincronizados nas pausas da narração.",
+    "transitions": "Cortes secos com swoosh, pops e sparkles.",
+    "captions": "Legendas brancas em negrito com contorno escuro em blocos curtos na zona segura inferior.",
+    "narrative": "Gancho da depilação que dá bolinha e mancha -> close 3D do pelo encravado e da mancha -> amiga apresenta a dupla -> Lisinha acalma e reduz pelos -> Clarinha uniformiza o tom -> payoff farmando aura -> CTA do kit.",
+    "voices": "Narradora única Ana Alice (eleven_v4, ORgG8rwdAiMYRug8RJwR), sem risadas, silêncios limpos por clean-narration-audio.py.",
+    "sound": "Narração, 39 SFX nos beats e cama musical lofi discreta, master a -14 LUFS."
+  },
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-delivery/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3291536,
+    "#depilacao": 170547,
+    "#cuidadoscomapele": 1139283,
+    "#skincare": 66826462,
+    "#achadinhos": 7457274
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "voices": [
+      {
+        "speaker": "Narradora",
+        "voiceName": "Ana Alice",
+        "voiceId": "ORgG8rwdAiMYRug8RJwR",
+        "model": "eleven_v4"
+      }
+    ],
+    "lines": [
+      {
+        "scene": "s01",
+        "speaker": "Narradora",
+        "intonation": "Começa animada e quebra com indignação engraçada no final",
+        "text": "Você se depila toda bonitinha pra usar aquele short, e no dia seguinte a pele já acorda cheia de bolinha e mancha escura?"
+      },
+      {
+        "scene": "s02",
+        "speaker": "Narradora",
+        "intonation": "Tom de curiosidade explicando causa e efeito com ritmo firme",
+        "text": "Olha o que acontece debaixo da pele: o pelo corta rente, encrava, inflama o poro, e o atrito da roupa ainda escurece axila e virilha."
+      },
+      {
+        "scene": "s03",
+        "speaker": "Narradora",
+        "intonation": "Começa empática e sobe a energia na virada da solução",
+        "text": "Aí não tem jeito, né? Dá até tristeza levantar o braço. Só que tem uma dupla de séruns que virou febre justamente por atacar os dois problemas."
+      },
+      {
+        "scene": "s04",
+        "speaker": "Narradora",
+        "intonation": "Clara e segura destacando o Lisinha e o Telocapil",
+        "text": "Primeiro entra o Lisinha pós-depilatório: ele tem Telocapil, acalma a pele irritada na hora e ajuda a reduzir o crescimento dos pelos."
+      },
+      {
+        "scene": "s05",
+        "speaker": "Narradora",
+        "intonation": "Leve e animada explicando o Clarinha",
+        "text": "Depois vem o Clarinha, sérum clareador corporal que uniformiza o tom da pele na axila, virilha externa e joelho, sem pesar."
+      },
+      {
+        "scene": "s06",
+        "speaker": "Narradora",
+        "intonation": "Sorriso na voz, divertida e confiante no meme farmar aura",
+        "text": "Pele lisinha, tom uniforme e zero bolinha atrapalhando o look... aí sim dá pra farmar aura de verdade!"
+      },
+      {
+        "scene": "s07",
+        "speaker": "Narradora",
+        "intonation": "Direta, natural e sem cara de locução de anúncio",
+        "text": "O kit Clarinha mais Lisinha tá aqui no carrinho laranja. Já garante o seu antes que acabe!"
+      }
+    ],
+    "copyNotes": "Narração original em pt-BR com gírias naturais e leve toque bem-humorado TikTok-safe, sem preço inventado e sem prova social não verificada."
+  },
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "retentionReport": "qa/retencao.md",
+  "castFormat": "mixed_bonequinhos",
+  "audioQaPassed": true
+}

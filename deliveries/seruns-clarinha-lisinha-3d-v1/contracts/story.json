@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "slug": "seruns-clarinha-lisinha-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "Kit Popozuda Clarinha + Lisinha Séruns Corporais Pós-Depilação e Clareador 30ml",
+    "referenceUrl": "https://www.tiktok.com/@achadoscomrenata/video/7723210738315152646",
+    "referenceViews": 163600,
+    "painPoint": "Depois de se depilar para usar short ou biquíni, a pele acorda cheia de bolinhas vermelhas de foliculite, pelos encravados e manchas escurecidas em axila, virilha externa e joelho.",
+    "solutionRole": "A dupla de séruns corporais Popozuda ataca as duas dores: Lisinha com Telocapil acalma a pele pós-depilação e ajuda a reduzir os pelos, enquanto Clarinha uniformiza o tom da pele.",
+    "realMediaSources": [
+      "assets/product/lisinha_official.png",
+      "assets/product/clarinha_official.png",
+      "assets/product/kit_cutout.png"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Luna se arruma animada no quarto pronta pra colocar seu short favorito depois de se depilar, mas trava no susto ao ver bolinhas e manchas escuras; após um close 3D explicando o porquê debaixo da pele, sua amiga Bia entra apresentando a dupla Clarinha + Lisinha.",
+    "relatabilityHook": "Você se depila toda bonitinha pra usar aquele short, e no dia seguinte a pele já acorda cheia de bolinha e mancha escura?",
+    "universalAudience": "Pessoas que se depilam e sofrem com bolinhas vermelhas, pelos encravados e áreas escurecidas por atrito",
+    "setting": "Quarto pastel aconchegante em massinha limpa alternando com close 3D explicativo da camada da pele, poros e folículos",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "luna",
+      "name": "Luna",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Expressiva, vaidosa e bem-humorada — vai da empolgação pro desespero cômico em um segundo e comemora com energia quando a pele fica lisinha.",
+      "role": "protagonist",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_cabelo_longo",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "body_root_hop_idle",
+          "animation": "respiração suave em repouso, pulinhos alegres com curva suave e entrada com easing"
+        },
+        {
+          "part": "head_and_expression",
+          "animation": "virada de cabeça com easing, piscadas naturais e troca de expressão (happy, shocked, sad, happy)"
+        },
+        {
+          "part": "arms_shoulders",
+          "animation": "braços abertos pra fora ao acenar/comemorar, mãos levantadas no susto e retorno calmo ao repouso"
+        }
+      ]
+    },
+    {
+      "id": "bia",
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Amiga antenada e direta que sempre tem o achado certo pra salvar o rolê sem enrolação.",
+      "role": "friend",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "body_pop_in_idle",
+          "animation": "entrada suave com pop_in e respiração leve em repouso"
+        },
+        {
+          "part": "head_nod_gaze",
+          "animation": "aceno confiante de cabeça e virada suave olhando para Luna"
+        },
+        {
+          "part": "arms_wave_rest",
+          "animation": "aceno aberto para fora do corpo na entrada e retorno calmo ao repouso enquanto ouve"
+        }
+      ]
+    },
+    {
+      "id": "pele_macro",
+      "name": "PeleMacro3D",
+      "subjectKind": "explainer_element",
+      "personality": "Corte didático 3D da epiderme e folículo piloso em massinha macia, mostrando de forma clara causa e efeito.",
+      "role": "explainer",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_cabelo_longo",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "ingrown_hair_follicle",
+          "animation": "pelo se curvando sob a epiderme e depois afinando/retraindo com a onda do Lisinha"
+        },
+        {
+          "part": "folliculitis_bumps",
+          "animation": "bolinhas avermelhadas pulsando levemente na irritação e murchando suavemente com o efeito calmante"
+        },
+        {
+          "part": "melanin_patches_glow",
+          "animation": "manchas escuras na superfície clareando gradualmente com a onda dourada do Clarinha"
+        }
+      ]
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_cabelo_longo"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_coque"
+      }
+    ],
+    "created": []
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0,
+      "tEnd": 6.56,
+      "summary": "Luna pula animada no quarto pronta pro short, olha pra baixo e trava chocada ao notar as bolinhas e manchas.",
+      "cameraMove": "Dolly-in suave frontal no quarto pastel até close médio na reação chocada da Luna",
+      "sfx": [
+        "pop_hop",
+        "record_scratch_alert"
+      ],
+      "animatedSubComponents": [
+        "luna.body_root_hop_idle",
+        "luna.head_and_expression",
+        "luna.arms_shoulders"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s02",
+      "phase": "problem_explainer",
+      "tStart": 6.56,
+      "tEnd": 15.36,
+      "summary": "Close 3D explicativo da pele: o pelo cortado rente se curva e encrava, inflama o poro formando bolinhas vermelhas e manchas escuras aparecem.",
+      "cameraMove": "Órbita macro lenta sobre o corte 3D da pele destacando o folículo e as bolinhas",
+      "sfx": [
+        "swoosh_zoom_in",
+        "soft_pulse_irritation"
+      ],
+      "animatedSubComponents": [
+        "pele_macro.ingrown_hair_follicle",
+        "pele_macro.folliculitis_bumps",
+        "pele_macro.melanin_patches_glow"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s03",
+      "phase": "relatable_banter",
+      "tStart": 15.36,
+      "tEnd": 23.74,
+      "summary": "Luna aparece cabisbaixa no quarto; Bia entra com pop-in suave, acena para fora e faz aceno confiante apresentando a virada.",
+      "cameraMove": "Panorâmica suave abrindo do rosto cabisbaixo da Luna para enquadrar Luna e Bia lado a lado",
+      "sfx": [
+        "swoosh_transition",
+        "pop_in_friend"
+      ],
+      "animatedSubComponents": [
+        "luna.head_and_expression",
+        "bia.body_pop_in_idle",
+        "bia.arms_wave_rest"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s04",
+      "phase": "product_solution",
+      "tStart": 23.74,
+      "tEnd": 31.81,
+      "summary": "Foto oficial original do Lisinha entra em composição limpa ao lado do close 3D da pele enquanto uma onda rosada calmante apaga a vermelhidão e retrai o pelo.",
+      "cameraMove": "Travelling suave acompanhando a onda calmante do Lisinha pela epiderme com a foto oficial em destaque",
+      "sfx": [
+        "reveal_sparkle",
+        "soothing_wave_whoosh"
+      ],
+      "animatedSubComponents": [
+        "pele_macro.folliculitis_bumps",
+        "pele_macro.ingrown_hair_follicle"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s05",
+      "phase": "product_solution",
+      "tStart": 31.81,
+      "tEnd": 38.78,
+      "summary": "Foto oficial original do Clarinha entra em composição limpa enquanto uma onda dourada luminosa uniformiza o tom da pele e dissolve as manchas escuras.",
+      "cameraMove": "Glide lateral elegante sobre a superfície da pele ficando uniforme ao lado da foto oficial do Clarinha",
+      "sfx": [
+        "reveal_chime",
+        "golden_glow_sweep"
+      ],
+      "animatedSubComponents": [
+        "pele_macro.melanin_patches_glow"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s06",
+      "phase": "payoff",
+      "tStart": 38.78,
+      "tEnd": 45.91,
+      "summary": "De volta ao quarto iluminado: Luna pula feliz, acena com brilho dourado ao redor farmando aura enquanto Bia balança a cabeça comemorando.",
+      "cameraMove": "Zoom-out leve com arco celebratório destacando Luna brilhando e Bia ao lado",
+      "sfx": [
+        "pop_hop_happy",
+        "aura_sparkle_chime"
+      ],
+      "animatedSubComponents": [
+        "luna.body_root_hop_idle",
+        "luna.arms_shoulders",
+        "bia.head_nod_gaze"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s07",
+      "phase": "cta",
+      "tStart": 45.91,
+      "tEnd": 51.57,
+      "summary": "Vitrine limpa de estúdio pastel com as fotos oficiais originais do kit Clarinha + Lisinha flutuando suavemente com brilhos discretos e chamada para o carrinho laranja.",
+      "cameraMove": "Push-in lento e estável no pedestal com as fotos oficiais do kit Clarinha + Lisinha",
+      "sfx": [
+        "final_reveal_chime",
+        "soft_click_cta"
+      ],
+      "animatedSubComponents": [
+        "pele_macro.melanin_patches_glow"
+      ],
+      "productRealMedia": true
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 / six seven",
+      "placement": "Quadro decorativo na parede do quarto pastel com o número '67' estilizado ao fundo",
+      "tiktokSafe": true
+    },
+    {
+      "meme": "farmar aura",
+      "placement": "Na cena s06, Luna comemora com halo suave de brilho dourado enquanto a narração cita 'farmar aura de verdade'",
+      "tiktokSafe": true
+    }
+  ],
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "setTextures": [
+      "Massinha fosca macia (clay3d.clay) no quarto pastel com piso quente, tapete amarelo, almofadas e quadro decorativo",
+      "Superfície 3D de pele em massinha suave com subcamada quente e contraste limpo entre vermelhidão, mancha e brilho uniforme"
+    ],
+    "characterTextures": [
+      "Massinha original limpa, fosca e macia do char_clay_bonequinho_v1 (moca_cabelo_longo e moca_coque), sem texturas realistas"
+    ],
+    "lightingStyle": "setup_bonequinho_scene (Cycles, Standard, luz de estúdio macia com 3 áreas + sol suave no padrão corda-pular/Kokeshi)"
+  }
+}
