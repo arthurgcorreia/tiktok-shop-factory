@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "meys-formula-x-barba-3d-v1",
+      "productName": "Meys Fórmula X Tônico de Cabelo e Barba 60ml",
+      "caption": "Por que a barba de uns fecha fácil e a sua parece código de barras? Olha o que acontece na raiz #tiktokshopbrasil #barba #barbeiro #cabelomasculino #achadinhos",
+      "cartCta": "FÓRMULA X AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-31T15:08:48Z",
+      "commitSha": "c6f2574e76392e020acd2e524a9be9e2576e8772",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 4618983,
+      "videoSha1": "b2537a612c771d4651776cfd2e191571fd3ac1ce",
+      "coverBytes": 167609,
+      "coverSha1": "bfa64ab95bef15b4067095b7c29e234eea2e9f23",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7709916207519927573"
+    },
+    {
       "id": "raspador-lingua-3d-v2",
       "productName": "Kit Limpador Raspador de Língua Aço Inox Formato em U",
       "caption": "Escovou e o bafo continuou? O segredo tá na língua, não no dente. #higienebucal #cuidadospessoais #dicasdesaude #achadinhos #tiktokshopbrasil",
