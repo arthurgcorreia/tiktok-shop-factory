@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "seruns-clarinha-lisinha-3d-v1",
+      "productName": "Kit Popozuda Clarinha + Lisinha Séruns Corporais Pós-Depilação e Clareador 30ml",
+      "caption": "Se depilou e a pele acordou cheia de bolinha e mancha? Olha essa dupla de séruns #tiktokshopbrasil #depilacao #cuidadoscomapele #skincare #achadinhos",
+      "cartCta": "CLARINHA E LISINHA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2026-12-31T16:09:20Z",
+      "commitSha": "d638eca39b0703eae657f8e43155385609fc4b76",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6453388,
+      "videoSha1": "7bd518776b9febbe9d2bb7af287c2eef1aa0d6f6",
+      "coverBytes": 241963,
+      "coverSha1": "5344296bde8870f42a9484b51294f72db850c504",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@achadoscomrenata/video/7723210738315152646"
+    },
+    {
       "id": "meys-formula-x-barba-3d-v1",
       "productName": "Meys Fórmula X Tônico de Cabelo e Barba 60ml",
       "caption": "Por que a barba de uns fecha fácil e a sua parece código de barras? Olha o que acontece na raiz #tiktokshopbrasil #barba #barbeiro #cabelomasculino #achadinhos",
