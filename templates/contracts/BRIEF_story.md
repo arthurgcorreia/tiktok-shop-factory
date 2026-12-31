@@ -3,12 +3,12 @@
 Desde **29/12/2026** (decisão do Arthur), toda produção 3D padrão parte de uma **historinha original** planejada em `work/<slug>/contracts/story.json` (schema em `templates/contracts/story.schema.json`) **antes** de escrever o roteiro falado ou abrir o Blender.
 
 ## Por que existe
-- **Fim do copia e cola:** a referência viral do TikTok (≥ 50.000 views reais) serve **apenas** para escolher um produto comprovadamente vencedor e entender a dor/uso do público. Não copiamos as cenas da referência.
+- **Fim do copia e cola:** a referência viral do TikTok (carrinho laranja do TikTok Shop, mais de 10.000 curtidas verificadas e animação 3D ou 2D) serve **apenas** para escolher um produto comprovadamente vencedor e entender a dor/uso do público. Não copiamos as cenas da referência.
 - **Identificação real ("caraca, isso acontece comigo"):** criamos personagens com personalidade vivendo uma situação cotidiana universal que todo mundo reconhece, com o **produto real** entrando como a solução natural da história.
 - **Biblioteca viva (`library/3d/`):** antes de modelar qualquer coisa, mapeamos todos os componentes e sub-componentes necessários, reutilizamos o que já existe no `library/3d/registry.json` e planejamos as peças faltantes já com **2+ variantes reutilizáveis**.
 
 ## Checklist obrigatório para `status: "ready"`
-1. **`product`**: `referenceUrl` real do TikTok com `referenceViews >= 50000`, dor clara, papel como solução e **mínimo 2 fontes reais** de foto/vídeo do produto exato (`modeledIn3D: false`).
+1. **`product`**: `referenceUrl` real do TikTok com `referenceLikes > 10000`, `referenceLikesVerified: true`, `referenceCart: true` e `referenceFormat` `3d` ou `2d` (`referenceViews` é opcional e informativo), dor clara, papel como solução e **mínimo 2 fontes reais** de foto/vídeo do produto exato (`modeledIn3D: false`).
 2. **`situation`**: premissa original, universal e reconhecível (nada de nicho obscuro).
 3. **`characters`**: cada personagem tem nome, personalidade marcante, lista de componentes da biblioteca (`library/3d`) e **`subComponents`** listando explicitamente como cada parte (olhos, boca, sobrancelhas, mãos, respiração, etc.) será animada — zero peças estáticas.
 4. **`beats`**: mínimo 5 beats cobrindo `hook`, `escalation`, `product_solution` (com `productRealMedia: true`), `payoff` e `cta`. Cada beat tem movimento de câmera explícito, lista de `sfx` (som em toda animação/movimento) e `animatedSubComponents`.

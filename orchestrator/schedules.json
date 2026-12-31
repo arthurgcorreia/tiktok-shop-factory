@@ -70,15 +70,18 @@
     "antigravity": "só na nuvem dele; nunca no PC do Arthur, nunca no RunPod",
     "format": {
       "default": "3d",
-      "dailyTarget": 5,
+      "dailyTarget": 3,
       "storyFirst": true,
       "componentLibrary": "library/3d/registry.json",
       "optional": "2d (/2d ou --format 2d) e edições (Aura Drop / Surpresa) apenas sob pedido explícito do Arthur",
       "replicateReference": false,
-      "garimpo": "python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20 --prefer-format 3d",
+      "garimpo": "python3 scripts/garimpo_videos_ia.py --out-dir /workspace/garimpo-ia --max-videos 20 --prefer-format 3d --min-likes 10000",
       "storyContract": "contracts/story.json (python3 tools/validate-story.py)",
       "blueprint": "python factory.py blueprint <slug>",
-      "note": "Desde 29/12/2026 (22:46 BRT) toda geração padrão é 100% 3D, 5 vídeos/dia no app, contando historinhas originais identificáveis com biblioteca de componentes 3D (library/3d/). Referência viral (>=50k views) serve apenas para escolher produto e entender dor."
+      "note": "Desde 31/12/2026 (13:43 BRT) toda geração padrão é 100% 3D, 3 vídeos/dia no app (02:00, 03:30 e 05:00 BRT), contando historinhas originais identificáveis com biblioteca de componentes 3D (library/3d/). Referência: carrinho laranja do TikTok Shop, mais de 10.000 curtidas verificadas e animação 3D ou 2D; descartar pessoas reais filmadas. A referência serve apenas para escolher produto e entender dor. Os vídeos ficam no app e o Arthur posta sozinho; nunca postar automaticamente.",
+      "autoPost": false,
+      "referenceMinLikesExclusive": 10000,
+      "garimpoBrowserMerge": "python3 scripts/garimpo_merge_browser.py --out-dir /workspace/garimpo-ia"
     }
   }
 }

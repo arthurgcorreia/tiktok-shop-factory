@@ -1,11 +1,11 @@
 # FORMATO 3D PADRÃO — Historinhas Originais + Biblioteca de Componentes (desde 29/12/2026)
 
-> **Desde 29/12/2026 (22:46 BRT, decisão do Arthur):** toda produção padrão é **100% 3D no Blender**, na cadência de **5 vídeos por dia** no app. Paramos de copiar a referência viral cena a cena: cada vídeo conta uma **historinha original** com personagens com personalidade vivendo uma situação cotidiana que todo mundo reconhece, montada sobre a biblioteca paramétrica `library/3d/`.
+> **Desde 29/12/2026 (22:46 BRT, decisão do Arthur):** toda produção padrão é **100% 3D no Blender**, com a cadência atualizada em 31/12/2026 (13:43 BRT) para **3 vídeos por dia** no app. Os vídeos prontos ficam no app e o **Arthur posta sozinho**; **nunca poste automaticamente**. Paramos de copiar a referência viral cena a cena: cada vídeo conta uma **historinha original** com personagens com personalidade vivendo uma situação cotidiana que todo mundo reconhece, montada sobre a biblioteca paramétrica `library/3d/`.
 > **Elenco (atualizado em 30/12/2026, 15:21 BRT, decisão do Arthur):** o padrão são os **bonequinhos simples de massinha** (`char_clay_bonequinho_v1`), o estilo dos vídeos que mais deram certo. Continuam fora: Snow/Rain (`char_studio_human_v1`), Rocketbox, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, `character_v2`, humanos de blocos e os humanos estilizados reprovados do lençol v1. Ver `AGENTS.md` › 2.0.4.
 > **Produto real (24/12/2026):** PROIBIDO recriar ou modelar o produto em código (Blender) e PROIBIDO inventar peças internas do produto. Sempre que o produto aparecer (cena 3D ou capa), use APENAS imagens oficiais originais do produto exato (PROIBIDO vídeo de terceiro/vendedor no 3D) dele (de múltiplas fontes). Ver `AGENTS.md` › 2.1.
 
-## 1. Papel da referência viral (≥ 50.000 views reais)
-- Use `scripts/garimpo_videos_ia.py --prefer-format 3d` ou um link enviado pelo Arthur com **mínimo de 50.000 visualizações reais**.
+## 1. Papel da referência viral (carrinho laranja do TikTok Shop, mais de 10.000 curtidas verificadas e animação 3D ou 2D)
+- Use `scripts/garimpo_videos_ia.py --min-likes 10000 --prefer-format 3d` ou um link enviado pelo Arthur. **Toda referência** precisa ter o **carrinho laranja do TikTok Shop**, **mais de 10.000 curtidas verificadas** e ser **animação 3D ou 2D** como as nossas (bonequinhos de massinha, objetos com rosto, closes explicativos ou infográficos animados). **Descarte vídeos com pessoas reais filmadas.** Views são apenas informativas.
 - A referência serve para **escolher um produto vencedor** e entender a **dor real do público**, **nunca** para copiar o roteiro ou as cenas.
 - O link da referência continua obrigatório no `card.json` (`referenceUrl`) para o Arthur abrir a cesta amarela na hora de postar.
 

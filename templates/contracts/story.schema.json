@@ -50,7 +50,10 @@
       "required": [
         "name",
         "referenceUrl",
-        "referenceViews",
+        "referenceLikes",
+        "referenceLikesVerified",
+        "referenceCart",
+        "referenceFormat",
         "painPoint",
         "solutionRole",
         "realMediaSources"
@@ -65,8 +68,12 @@
           "pattern": "^https://(www\\.|vt\\.|vm\\.)?tiktok\\.com/"
         },
         "referenceViews": {
-          "type": "integer",
-          "minimum": 50000
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Informativo; não é critério de aprovação"
         },
         "painPoint": {
           "type": "string",
@@ -88,6 +95,28 @@
         "modeledIn3D": {
           "type": "boolean",
           "const": false
+        },
+        "referenceLikes": {
+          "type": "integer",
+          "minimum": 10001,
+          "description": "Curtidas reais verificadas, estritamente acima de 10.000"
+        },
+        "referenceLikesVerified": {
+          "type": "boolean",
+          "const": true
+        },
+        "referenceCart": {
+          "type": "boolean",
+          "const": true,
+          "description": "Carrinho laranja do TikTok Shop confirmado"
+        },
+        "referenceFormat": {
+          "type": "string",
+          "enum": [
+            "3d",
+            "2d"
+          ],
+          "description": "Animação 3D ou 2D; pessoas reais filmadas são descartadas"
         }
       }
     },

@@ -1,15 +1,15 @@
 ---
 name: tiktok-3d-producer
 description: >-
-  Produz de ponta a ponta um vídeo 3D TikTok Shop Brasil no padrão único 100% 3D (5 vídeos/dia):
-  garimpo de produto viral (>=50k views), planejamento de historinha original identificável
+  Produz de ponta a ponta um vídeo 3D TikTok Shop Brasil no padrão único 100% 3D (3 vídeos/dia):
+  garimpo de produto viral (>10k curtidas verificadas), planejamento de historinha original identificável
   (contracts/story.json), reuso e evolução da biblioteca paramétrica library/3d/, roteiro
   multi-voz ElevenLabs eleven_v4, direção 3D com massinha original limpa e colorida e sub-componentes 100% animados,
   easter eggs sutis de meme BR, render econômico no RunPod, SFX em todo movimento, capa dedicada,
   QA completo e entrega no app PWA.
 ---
 
-> **Desde 29/12/2026 (22:46 BRT):** toda geração padrão é **100% 3D no Blender**, na meta de **5 vídeos por dia** no app. Paramos de copiar cena a cena a referência viral: contamos **historinhas originais identificáveis** (`contracts/story.json`) montadas com a **biblioteca de componentes 3D (`library/3d/`)**.
+> **Desde 29/12/2026 (22:46 BRT):** toda geração padrão é **100% 3D no Blender**; desde **31/12/2026 (13:43 BRT)**, na meta de **3 vídeos por dia** no app. Os vídeos prontos ficam no app e o **Arthur posta sozinho**; **nunca poste automaticamente**. Paramos de copiar cena a cena a referência viral: contamos **historinhas originais identificáveis** (`contracts/story.json`) montadas com a **biblioteca de componentes 3D (`library/3d/`)**.
 > **Banimento permanente:** nada de bonecos 3D prontos/stock rigados (Grab3D `man-rigged.glb`, `human-muscles-rigged.glb`), nada do boneco procedural antigo (`lib/blender/character3d.py`) e nada de humano de blocos (`AGENTS.md` › 2.2).
 > **Atualização 30/12/2026 15:21 BRT:** o bonequinho simples de massinha voltou como elenco padrão via `char_clay_bonequinho_v1`. `character_v2` continua proibido.
 > **Produto real:** PROIBIDO recriar ou modelar o produto em código; o produto entra apenas via fotos/vídeos originais reais de múltiplas fontes (`AGENTS.md` › 2.1).
@@ -26,8 +26,8 @@ Siga esta ordem exata (sem pular etapas). Ative em conjunto:
 2. Leia `AGENTS.md`, `docs/FORMATO_3D_PADRAO.md`, `library/3d/README.md`, `analytics/LEARNINGS.md`, `analytics/BASELINE.md` e `analytics/GANCHOS.md`.
 3. Adicione/assuma o item na fila (`factory queue add` + `factory queue claim --worker <agente>`) e envie `heartbeat` durante etapas longas.
 
-## 2. Escolha de produto comprovado (≥ 50.000 views reais) e mídia real
-1. Garimpo ou link do Arthur: confira **views reais ≥ 50.000** (`scripts/garimpo_videos_ia.py --prefer-format 3d`). Use a referência **apenas** para escolher o produto e entender a dor do público, **não** para copiar as cenas.
+## 2. Escolha de produto comprovado (carrinho laranja do TikTok Shop, mais de 10.000 curtidas verificadas e animação 3D ou 2D) e mídia real
+1. Garimpo ou link do Arthur: confira as **curtidas verificadas > 10.000** (`scripts/garimpo_videos_ia.py --min-likes 10000 --prefer-format 3d`, ou `--check-url <link>`). **Toda referência** precisa ter o **carrinho laranja do TikTok Shop**, **mais de 10.000 curtidas verificadas** e ser **animação 3D ou 2D** como as nossas (bonequinhos de massinha, objetos com rosto, closes explicativos ou infográficos animados). **Descarte vídeos com pessoas reais filmadas.** Views são apenas informativas. Use a referência **apenas** para escolher o produto e entender a dor do público, **não** para copiar as cenas.
 2. Rode `factory analyze "<link>" --slug <slug>` para coletar metadados e `referenceUrl`.
 3. Colete **≥ 2 fontes reais** de fotos/vídeos do produto exato (sem selos de marketplace), recorte o fundo com método clássico (GrabCut/OpenCV, **zero IA generativa**) em `assets/cutout/` e inspecione visualmente.
 4. Preencha `contracts/research.json` com fontes reais (`soldCount: null` se não houver fonte real verificada) e valide com `factory research <slug>`.

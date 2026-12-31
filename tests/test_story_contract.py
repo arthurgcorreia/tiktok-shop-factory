@@ -25,6 +25,10 @@ def _valid_story():
             "name": "Mini Ventilador Portátil USB",
             "referenceUrl": "https://www.tiktok.com/@exemplo/video/7724091128487644434",
             "referenceViews": 261000,
+            "referenceLikes": 15000,
+            "referenceLikesVerified": True,
+            "referenceCart": True,
+            "referenceFormat": "3d",
             "painPoint": "Calor absurdo no transporte e no trabalho sem ar-condicionado",
             "solutionRole": "Alívio imediato que cabe na mochila e salva o dia do protagonista",
             "realMediaSources": [
@@ -141,11 +145,35 @@ class TestStoryContract(unittest.TestCase):
     def test_valid_story_passes(self):
         self.assertEqual(self.mod.validate_story_data(_valid_story()), [])
 
-    def test_rejects_low_views_reference(self):
+    def test_rejects_low_or_unverified_likes_reference(self):
+        for likes in (None, 58, 10000, "12000", True):
+            s = _valid_story()
+            s["product"]["referenceLikes"] = likes
+            s["product"]["referenceViews"] = 5000000
+            errs = self.mod.validate_story_data(s)
+            self.assertTrue(any("referenceLikes" in e for e in errs), (likes, errs))
+        s = _valid_story()
+        s["product"]["referenceLikesVerified"] = False
+        self.assertTrue(any("referenceLikesVerified" in e for e in self.mod.validate_story_data(s)))
+
+    def test_views_are_informational_and_requires_cart_and_animation(self):
         s = _valid_story()
         s["product"]["referenceViews"] = 12000
-        errs = self.mod.validate_story_data(s)
-        self.assertTrue(any("50000" in e for e in errs), errs)
+        s["product"]["referenceLikes"] = 10001
+        self.assertEqual(self.mod.validate_story_data(s), [])
+        s["product"].pop("referenceViews")
+        self.assertEqual(self.mod.validate_story_data(s), [])
+        s["product"]["referenceCart"] = False
+        self.assertTrue(any("referenceCart" in e for e in self.mod.validate_story_data(s)))
+        s = _valid_story()
+        s["product"]["referenceFormat"] = "live_action"
+        self.assertTrue(any("referenceFormat" in e for e in self.mod.validate_story_data(s)))
+
+    def test_delivered_legacy_story_does_not_need_new_fields(self):
+        s = _valid_story()
+        for k in ("referenceLikes", "referenceLikesVerified", "referenceCart", "referenceFormat"):
+            s["product"].pop(k)
+        self.assertEqual(self.mod.validate_story_data(s, legacy_delivered=True), [])
 
     def test_rejects_modeled_product(self):
         s = _valid_story()

@@ -255,7 +255,7 @@ def check():
         "historinha original",
         "contracts/story.json",
         "library/3d/registry.json",
-        "5 vídeos por dia",
+        "3 vídeos por dia",
         "farmando aura",
         "validate-3d-library.py",
         "validate-story.py",
@@ -276,6 +276,19 @@ def check():
         errors.append("AGENTS.md ainda diz que o foco padrão é o 2D (revogado em 28/12/2026)")
     if "Use no mínimo 6 das 8 peças da família" in agents:
         errors.append("AGENTS.md ainda obriga a família 2d-v2-infografico")
+    for needle in ("--min-likes 10000", "mais de 10.000 curtidas verificadas", "carrinho laranja do tiktok shop",
+                   "referencias-do-dia.json", "garimpo_merge_browser.py", "nunca poste automaticamente"):
+        if needle.lower() not in agents.lower():
+            errors.append("AGENTS.md sem trecho obrigatório de 31/12/2026: %s" % needle)
+    import re
+    old_floor = re.compile(r"(?:≥|>=|mínimo(?: de)?|piso(?: de)?)\s*(?:50[.,_ ]?000|50 ?mil|50k)\s*(?:views|visualiza)", re.I)
+    for rel in ("AGENTS.md", "docs/commands/2d.md", "docs/commands/3d.md",
+                ".agents/skills/tiktok-3d-producer/SKILL.md", ".agents/skills/tiktok-3d-storyteller/SKILL.md",
+                "docs/FORMATO_3D_PADRAO.md", "templates/contracts/BRIEF_story.md"):
+        body = (_read(rel) or "").replace("*", "")
+        if old_floor.search(body):
+            errors.append("%s ainda usa o piso antigo de visualizações (substituído em 31/12/2026)" % rel)
+
     errors.extend(check_garimpo_and_banned_assets())
     cmd3_docs = _read(os.path.join("docs", "commands", "3d.md"))
     cmd2_docs = _read(os.path.join("docs", "commands", "2d.md"))

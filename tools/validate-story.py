@@ -87,14 +87,27 @@ def validate_story_data(data, registry_ids=None, legacy_delivered=False):
     if data.get("status") != "ready":
         errors.append(f"status precisa ser 'ready' antes de produzir (atual: {data.get('status')!r})")
 
-    # 1. Produto e referência viral >= 50k
+    # 1. Produto e referência viral: mais de 10.000 curtidas verificadas (31/12/2026)
     prod = data.get("product") or {}
     ref_url = str(prod.get("referenceUrl") or "")
     if not re.match(r"^https://(www\.|vt\.|vm\.)?tiktok\.com/", ref_url):
         errors.append("product.referenceUrl precisa ser link válido do TikTok")
+    likes = prod.get("referenceLikes")
+    # Histórico já entregue não é reprocessado; se informar curtidas, elas continuam valendo.
+    if not (legacy_delivered and "referenceLikes" not in prod):
+        if not isinstance(likes, int) or isinstance(likes, bool) or likes <= 10000:
+            errors.append(f"product.referenceLikes precisa ser > 10000 curtidas verificadas (atual: {likes!r})")
+        if prod.get("referenceLikesVerified") is not True:
+            errors.append("product.referenceLikesVerified precisa ser true (curtidas conferidas em fonte real)")
+    if not legacy_delivered or prod.get("referenceCart") is not None:
+        if prod.get("referenceCart") is not True:
+            errors.append("product.referenceCart precisa ser true (carrinho laranja do TikTok Shop confirmado)")
+    if not legacy_delivered or prod.get("referenceFormat") is not None:
+        if prod.get("referenceFormat") not in ("3d", "2d"):
+            errors.append("product.referenceFormat precisa ser 3d ou 2d; vídeos com pessoas reais filmadas são descartados")
     views = prod.get("referenceViews")
-    if not isinstance(views, int) or views < 50000:
-        errors.append(f"product.referenceViews precisa ser >= 50000 (atual: {views!r})")
+    if views is not None and (not isinstance(views, int) or isinstance(views, bool) or views < 0):
+        errors.append(f"product.referenceViews é informativo e, se informado, precisa ser inteiro >= 0 (atual: {views!r})")
     if prod.get("modeledIn3D") is True:
         errors.append("PROIBIDO modelar o produto em 3D (product.modeledIn3D deve ser false)")
     sources = prod.get("realMediaSources") or []

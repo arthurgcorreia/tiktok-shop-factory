@@ -12,4 +12,4 @@ Link/argumento recebido: `$ARGUMENTS`
 
 1. Leia integralmente `AGENTS.md` e `docs/commands/watch.md` antes de agir.
 2. Siga todos os passos obrigatórios de `docs/commands/watch.md` usando o argumento/link recebido.
-3. Se o usuário não passou link, peça o link do vídeo viral do TikTok (mínimo 50.000 views) ou confirme `--original --slug <slug>`.
+3. Se o usuário não passou link, peça o link do vídeo viral do TikTok (carrinho laranja do TikTok Shop, mais de 10.000 curtidas verificadas e animação 3D ou 2D) ou confirme `--original --slug <slug>`.

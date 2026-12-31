@@ -2,7 +2,7 @@
 name: tiktok-3d-storyteller
 description: >-
   Cria historinhas originais identificáveis (contracts/story.json) e roteiros multi-voz para
-  vídeos 3D TikTok Shop Brasil. Transforma um produto viral comprovado (>=50k views) em uma
+  vídeos 3D TikTok Shop Brasil. Transforma um produto viral comprovado (>10k curtidas verificadas) em uma
   situação cotidiana universal ("caraca, isso acontece comigo") com personagens com personalidade,
   entrada natural do produto real como solução e easter eggs sutis de meme BR malícia leve e humor sugestivo permitidos dentro do limite TikTok-safe (adultos vestidos, zero nudez ou sexo explícito).
 ---
@@ -12,7 +12,7 @@ description: >-
 Use esta skill **sempre antes** de escrever o roteiro falado ou abrir o Blender no fluxo `/3d`.
 
 ## 1. Regra central: zero copia e cola
-- A referência viral do TikTok (mínimo **50.000 views reais**) serve **apenas** para confirmar demanda do produto e entender a dor do público.
+- A referência viral do TikTok (carrinho laranja do TikTok Shop, mais de 10.000 curtidas verificadas e animação 3D ou 2D) serve **apenas** para confirmar demanda do produto e entender a dor do público.
 - **Nunca** copie o roteiro, as piadas ou a sequência de cenas da referência. Crie uma **historinha original** que qualquer brasileiro reconheça nos primeiros 2 segundos.
 
 ## 2. Como construir uma situação universal (*"caraca, isso acontece comigo"*)

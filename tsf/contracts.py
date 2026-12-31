@@ -46,7 +46,7 @@ def research_template(meta):
         "soldCountNote": "<PREENCHER: fonte do número, ou por que não há número real>",
         "priceRange": "<PREENCHER faixa de preço com fontes>",
         "whyProduct": "<PREENCHER por que esse produto (tendência, quantos criadores postam, crescimento)>",
-        "trend": {"creatorsPosting": None, "referenceViews": (meta or {}).get("views"), "sources": []},
+        "trend": {"creatorsPosting": None, "referenceViews": (meta or {}).get("views"), "referenceLikes": (meta or {}).get("likes"), "referenceLikesVerified": isinstance((meta or {}).get("likes"), int) and not isinstance((meta or {}).get("likes"), bool), "sources": []},
         "photos": [{"file": "assets/product/raw/<arquivo>", "sourceUrl": "<PREENCHER>"}],
         "cutouts": ["assets/cutout/<produto>_cut.png"],
         "variationOf": None,
