@@ -1,9 +1,9 @@
 {
   "slug": "sea-salt-better-3d-v1",
   "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",
-  "views": 622,
-  "avgWatch": 5.22,
-  "fullWatch": 0.009000000000000001,
+  "views": 660,
+  "avgWatch": 5.15,
+  "fullWatch": 0.008,
   "publishedAt": "2026-12-29T13:26:00-03:00",
   "postId": "7724757384618380596",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757384618380596",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": true,
-  "ageHours": 20.23,
+  "ageHours": 44.23,
   "firstScene": "s01: Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
   "hasTimeline": true,
   "duration": 73.1,
-  "at1": 0.46,
+  "at1": 0.47,
   "at2": 0.29,
-  "at3": 0.22,
-  "dropAt1": 0.54,
+  "at3": 0.23,
+  "dropAt1": 0.53,
   "moments": [
     {
       "id": "hook",
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.22,
+      "atStart": 0.23,
       "atEnd": 0.12,
-      "drop": 0.1,
+      "drop": 0.11000000000000001,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado."
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.54,
-      "perSecond": 0.54,
+      "drop": 0.53,
+      "perSecond": 0.53,
       "fromPct": 1.0,
-      "toPct": 0.46,
+      "toPct": 0.47,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
       "moment": "hook",
@@ -81,9 +81,9 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.17000000000000004,
-      "perSecond": 0.17000000000000004,
-      "fromPct": 0.46,
+      "drop": 0.18,
+      "perSecond": 0.18,
+      "fromPct": 0.47,
       "toPct": 0.29,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.06999999999999998,
-      "perSecond": 0.06999999999999998,
+      "drop": 0.05999999999999997,
+      "perSecond": 0.05999999999999997,
       "fromPct": 0.29,
-      "toPct": 0.22,
+      "toPct": 0.23,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.52,
       "atStart": 1.0,
-      "atEnd": 0.1992,
-      "drop": 0.8008
+      "atEnd": 0.20400000000000001,
+      "drop": 0.796
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "mechanism",
       "start": 3.52,
       "end": 6.34,
-      "atStart": 0.1992,
+      "atStart": 0.20400000000000001,
       "atEnd": 0.12,
-      "drop": 0.07919999999999999
+      "drop": 0.08400000000000002
     },
     {
       "id": "s03",

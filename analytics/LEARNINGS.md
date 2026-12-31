@@ -1,6 +1,6 @@
 # Aprendizados de retenção
 
-Atualizado em 2026-12-30T12:40:00+00:00. Este arquivo é obrigatório em todo vídeo novo: research, roteiro e cenas leem isto antes de produzir. Um clone novo do `main` já traz o baseline.
+Atualizado em 2026-12-31T12:40:00+00:00. Este arquivo é obrigatório em todo vídeo novo: research, roteiro e cenas leem isto antes de produzir. Um clone novo do `main` já traz o baseline.
 
 ## O que a retenção mostrou
 
@@ -8,7 +8,7 @@ Cada vídeo já postado perde de 21% a 65% dos espectadores no primeiro segundo.
 Aos 2 s, 43 de 53 vídeos estão abaixo da metade. O gancho (primeiro frame + os 2 primeiros segundos) é o momento fraco número 1 do catálogo.
 Melhor gancho até aqui: `kit-shakan-bodysplash-2d-v1` — 79% ainda assistem em 1 s, 58% em 2 s, média 8,2 s. Legenda que foi ao ar: "O segredo dos 3 horários pra ficar cheiroso o dia todo sem enjoar ✨ #tiktokshopbrasil #bodysplash #perfumemasculino #perfume #cheiroso".
 Primeira cena desse vídeo: Gancho narrativo de curiosidade sem frase fixa já no primeiro frame e primeiro segundo: Caio invisível na padaria (medidor de presença em 3%) enquanto a atendente chama 'PRÓXIMO!'..
-O segundo melhor é `serum-cilios-3d-v1` (75% em 1 s). Legenda: "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza". Primeira cena: s01: Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.
+O segundo melhor é `kitop-fatiador-couve-surpresa-preco-v1` (76% em 1 s). Legenda: "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos". Primeira cena: Primeiro frame já mostra Star-Lord incrédulo; Carla fala desde o início da couve esquecida na geladeira.
 Piores ganchos: `corda-pular-2d-v1` (35% em 1 s, média 2,2 s). Legenda: "Eu sei o que você sente na frente do espelho… 💔 #tiktokshopbrasil #emagrecimento #perderpeso #pularcorda #treinoemcasa".
 Primeira cena de `corda-pular-2d-v1`: s01 0–3 s: close do espelho + 'Eu sei que, quando você se olha no espelho...' (gancho de ferida emocional, primeiro frame no objeto da pessoa), sem 'como funciona'..
 Observação 1 — primeiro frame (o que os dados mostraram, não é fórmula): os vídeos que abriram em close 3D estranho de uma coisa que a pessoa já tem e que está errada (tecido com bolinha, fibra suja do sofá) ficaram em cerca de 70% em 1 s. Os que abriram no miolo abstrato do aparelho, em packshot, em preço, em "por menos do que você imagina", em Natal-oferta ou na palavra "kit" como assunto ficaram em cerca de 36%. A abertura segue o padrão do que já deu certo e a referência de cada vídeo.
@@ -20,8 +20,8 @@ Observação 5 — personagem: nos vídeos lidos, o personagem entra depois do g
 
 ## Momentos fracos que se repetem
 
-- **gancho (0–2 s)** — em 53 vídeo(s), queda média 38,3% no trecho. O roteiro novo tem que dizer, nas notas, como este vídeo corrige isso (basta uma destas palavras: gancho, primeiro frame, primeiro segundo).
-- **entrada do personagem** — em 9 vídeo(s), queda média 10,7% no trecho. O roteiro novo tem que dizer, nas notas, como este vídeo corrige isso (basta uma destas palavras: personagem, boneco).
+- **gancho (0–2 s)** — em 53 vídeo(s), queda média 38,8% no trecho. O roteiro novo tem que dizer, nas notas, como este vídeo corrige isso (basta uma destas palavras: gancho, primeiro frame, primeiro segundo).
+- **entrada do personagem** — em 7 vídeo(s), queda média 11,1% no trecho. O roteiro novo tem que dizer, nas notas, como este vídeo corrige isso (basta uma destas palavras: personagem, boneco).
 
 ## Ainda sem post ou sem curva
 
@@ -53,12 +53,14 @@ O job diário (09:00 America/Sao_Paulo) relê a conta, casa entrega sem post e, 
 
 ## Comparação 2D e 3D nesta leitura
 
-Leitura do TikTok Studio em 30/12/2026. Isto descreve o que os números mostraram e não vira padrão visual fixo. A produção agendada é 3D, com historinha original e identificável, sem copiar a construção da referência e sem travar um molde visual.
+Leitura do TikTok Studio em 31/12/2026. Isto descreve o que os números mostraram e não vira padrão visual fixo. A produção agendada é 3D, com historinha original, sem travar um molde visual.
 
-No catálogo com curva, a mediana de quem ainda assiste no segundo 1 é 64% nos 16 vídeos 2D e 63% nos 33 vídeos 3D. No segundo 2, a mediana é 45% no 2D e 40% no 3D. O tempo médio mediano é 5,4 s no 2D e 5,2 s no 3D. A diferença de formato continua pequena.
+No catálogo com curva, a mediana de quem ainda assiste no segundo 1 é 62,5% nos 16 vídeos 2D e 63% nos 33 vídeos 3D. No segundo 2, a mediana é 44,5% no 2D e 40% no 3D. O tempo médio mediano é 5,4 s no 2D e 5,2 s no 3D. A diferença de formato continua pequena. Os 3 vídeos de surpresa ficaram com mediana de 63% no segundo 1, mas só 34% no segundo 2 e tempo médio mediano de 2,5 s.
 
-Dos posts de 29/12, os ganchos mais fortes no primeiro segundo foram o 3D serum-cilios-3d-v1 (75% ainda no segundo 1, 59% no segundo 2, média 9,6 s, 393 views) e o 3D creme-depilatorio-aloe-vera-3d-v1 (73% no segundo 1, 59% no segundo 2, média 10,3 s, 189 views). O 3D adesivo-hidrocoloide-espinhas-3d-v1 também segurou 73% no segundo 1, mas caiu para 49% no segundo 2 (365 views, média 6,4 s). O 3D sea-salt-better-3d-v1 foi a queda forte desta leitura: 46% no segundo 1 e 29% no segundo 2, apesar de 622 views e média 5,2 s. A abertura é um bloco de couro cabeludo em corte na praia, e a narração começa com uma pergunta ("Já reparou que seu cabelo fica melhor depois de um dia na praia?"). Os três 3D que seguraram melhor abrem com uma ação visível e uma pergunta concreta: a escovinha no cílio, a comparação lâmina contra creme, o adesivo na espinha. Todos esses roteiros usam um narrador só, então esta leitura não separa divisão de vozes.
+Não entrou vídeo novo desde 29/12. A releitura mudou o segundo melhor gancho: o sérum de cílios 3D caiu de 75% para 72% no segundo 1, e o fatiador de couve (surpresa) ficou em 76% no segundo 1, com 43% no segundo 2 e média de 3,2 s (280 views). O 2D cera-cabelo-fixacao-2d-v1 subiu de 73% para 75% no segundo 1 e está em 57% no segundo 2 (451 views, média 7,0 s). O melhor gancho continua o 2D kit-shakan-bodysplash-2d-v1, com 79% no segundo 1.
 
-Os vídeos de surpresa de 29/12 seguraram o primeiro segundo (fatiador 75%, máscara 72%, porta-cartões 65%), mas o tempo médio ficou curto (3,2 s, 2,9 s e 2,6 s) e a queda do segundo 1 para o segundo 2 foi grande. Segurar o primeiro segundo não bastou para manter a pessoa depois.
+A queda forte desta leitura é o 2D fone-gamer-qkz-enzo-2d-v1: as views foram de 1.333 para 8.931, mas quem ainda assiste no segundo 1 caiu de 63% para 53%, no segundo 2 de 44% para 35%, e a média caiu de 5,1 s para 3,5 s. O outro fone 2D, fone-qkz-enzo-2d-v1, cresceu de 1.741 para 4.162 views e manteve o gancho (72% no segundo 1, 48% no segundo 2, média 6,4 s). Escala de views, neste par, não veio junto com o mesmo gancho.
 
-Nos posts de 28/12, a releitura mudou dois ganchos que ontem pareciam fracos. O 3D escova-eletrica-pegadas-3d-v1 foi de 53% para 66% no segundo 1, de 67 para 150 views e de 4,0 s para 6,8 s de média. O 2D fone-gamer-qkz-enzo-2d-v1 foi de 51% para 63% no segundo 1 e de 134 para 1.333 views. O 2D fone-qkz-enzo-2d-v1 segue com mais views entre os de 28/12 (1.741) e 71% no segundo 1. A leitura inicial, com poucas views, não fechou o gancho.
+A máscara de cravos em surpresa, lanbena-cravos-surpresa-preco-v1, foi de 78 para 327 views e caiu de 72% para 55% no segundo 1 e de 39% para 24% no segundo 2, com média de 2,2 s. O 3D creme-depilatorio-aloe-vera-3d-v1 segue estável: 73% no segundo 1, 59% no segundo 2, média 10,4 s, só 192 views. O 3D sea-salt-better-3d-v1 continua fraco no gancho: 47% no segundo 1 e 29% no segundo 2 (660 views).
+
+Os roteiros recentes lidos seguem com narrador só, então esta leitura não separa divisão de vozes. A fidelidade à referência não aparece como diferença medida aqui: o que mudou foi a retenção depois que as views cresceram.

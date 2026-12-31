@@ -5,15 +5,15 @@
 - Post: `7722694831478443284`
 - Legenda que foi ao ar: Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos
 - Publicado em: 2026-12-24T07:00:00-03:00
-- Views: 746 · tempo médio: 5,5 s · viram até o fim: 0,9%
+- Views: 750 · tempo médio: 5,5 s · viram até o fim: 0,9%
 - No segundo 1 ainda estão 69% (saíram 31%). No segundo 2: 48%. No segundo 3: 37%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)
 
 ### Momentos-chave
 
 - **gancho (0–2 s)** (0 s–2 s): 100% → 48%, queda 52% — `s01` Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)
-- **entrada do personagem** (5,1 s–7,4 s): 25,8% → 18%, queda 7,8% — `s02` Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho
+- **entrada do personagem** (5,1 s–7,4 s): 25,8% → 18,4%, queda 7,4% — `s02` Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho
 - **revelação do produto** (41,2 s–44,2 s): 2% → 1%, queda 1% — `s14` Palco hero 3D (env_studio_stage + arco luminoso no topo) com foto real recortada da Creatina Pura Dark Lab 300g inteira no pedestal
 - **CTA / final** (48,7 s–55,4 s): 1% → 0%, queda 1% — `s16` Bruno adulto resolvido 30 dias depois, braço firme e sorriso + Creatina Dark Lab no palco + seta pro carrinho
 
@@ -28,8 +28,8 @@
 | Cena | Intervalo | Queda |
 |---|---|---|
 | `s01` Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s) | 0 s–5,1 s | 74,2% |
-| `s02` Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho | 5,1 s–7,4 s | 7,8% |
-| `s03` Close Bruno tremendo na metade da série, gota de suor e haltere caindo com esforço | 7,4 s–12,3 s | 9,3% |
+| `s02` Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho | 5,1 s–7,4 s | 7,4% |
+| `s03` Close Bruno tremendo na metade da série, gota de suor e haltere caindo com esforço | 7,4 s–12,3 s | 9,7% |
 | `s04` Corte transversal 3D da fibra muscular seca com bateria de ATP apagando em vermelho | 12,3 s–14,4 s | 1,1% |
 | `s05` Zoom macro na célula muscular com medidor gauge_3d caindo a zero e fibras murchando | 14,4 s–17,5 s | 1,1% |
 | `s06` Bancada 3D moderna: cristais brancos puros de creatina caindo em câmera lenta e entrando no corte | 17,5 s–19,9 s | 1,4% |

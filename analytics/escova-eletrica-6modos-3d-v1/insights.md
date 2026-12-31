@@ -5,7 +5,7 @@
 - Post: `7723272622741409025`
 - Legenda que foi ao ar: Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos
 - Publicado em: 2026-12-25T13:32:00-03:00
-- Views: 161 · tempo médio: 3,2 s · viram até o fim: 0,5%
+- Views: 165 · tempo médio: 3,2 s · viram até o fim: 0,5%
 - No segundo 1 ainda estão 53% (saíram 47%). No segundo 2: 19%. No segundo 3: 11%.
 - Snapshot: `48h`
 - Primeira cena: s01: Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).
@@ -30,8 +30,8 @@
 | `s01` Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto). | 0 s–5,1 s | 93% |
 | `s02` Ventilador de mesa 3D massinha com cara brava (3 botões) ao lado do personagem adulto Bruno rindo. | 5,1 s–6,9 s | 0,9% |
 | `s03` Bruno adulto com calendário 3D de 6 dias acendendo em sequência + foto real recortada da escova. | 6,9 s–10,6 s | 1,1% |
-| `s04` Dia 1 Iniciante: Bruno adulto rindo com pena 3D flutuando + foto real recortada da escova vibrando leve. | 10,6 s–14,5 s | 0% |
-| `s05` Dia 2 Suave: Bruno adulto flutuando relaxado em nuvem 3D massinha + foto real da escova. | 14,5 s–18,1 s | 1% |
+| `s04` Dia 1 Iniciante: Bruno adulto rindo com pena 3D flutuando + foto real recortada da escova vibrando leve. | 10,6 s–14,5 s | 0,5% |
+| `s05` Dia 2 Suave: Bruno adulto flutuando relaxado em nuvem 3D massinha + foto real da escova. | 14,5 s–18,1 s | 0,5% |
 | `s06` Dia 3 Limpeza: arcada de dentes 3D massinha recebendo ondas azuis com a foto real da escova ao lado. | 18,1 s–21,2 s | 0% |
 | `s07` Dia 4 Polimento: dente 3D gigante ficando branco espelhado com estrelinhas 3D e barra de brilho a 100%. | 21,2 s–25,9 s | 1% |
 | `s08` Modo Massagem: Bruno adulto de toalha na cabeça num spa 3D com velas, bambus e corações subindo. | 25,9 s–28,2 s | 0% |

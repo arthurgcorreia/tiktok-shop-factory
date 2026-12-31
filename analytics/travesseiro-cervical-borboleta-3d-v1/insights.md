@@ -5,7 +5,7 @@
 - Post: `7722994437206347028`
 - Legenda que foi ao ar: Passa a noite inteira na posição errada e acorda travado? Olha o que acontece na sua cervical 👀 #tiktokshopbrasil #sono #dormir #postura #travesseiro
 - Publicado em: 2026-12-24T19:02:00-03:00
-- Views: 690 · tempo médio: 2,4 s · viram até o fim: 0,7%
+- Views: 693 · tempo médio: 2,4 s · viram até o fim: 0,7%
 - No segundo 1 ainda estão 40% (saíram 60%). No segundo 2: 22%. No segundo 3: 15%.
 - Snapshot: `48h`
 - Primeira cena: s01: Close macro 3D do pescoço torto afundando num travesseiro comum com coluna cervical brilhando em vermelho alerta e medidor de tensão subindo

@@ -1,9 +1,9 @@
 {
   "slug": "serum-cilios-3d-v1",
   "caption": "Seu rímel aumentou os cílios ou só fez cobertura? 👀 #tiktokshopbrasil #cilios #sobrancelhas #maquiagem #dicasdebeleza",
-  "views": 393,
-  "avgWatch": 9.61,
-  "fullWatch": 0.005,
+  "views": 770,
+  "avgWatch": 7.94,
+  "fullWatch": 0.004,
   "publishedAt": "2026-12-29T14:29:00-03:00",
   "postId": "7724757412653124885",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757412653124885",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": true,
-  "ageHours": 19.18,
+  "ageHours": 43.18,
   "firstScene": "s01: Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
   "hasTimeline": true,
   "duration": 82.03,
-  "at1": 0.75,
-  "at2": 0.59,
-  "at3": 0.47,
-  "dropAt1": 0.25,
+  "at1": 0.72,
+  "at2": 0.54,
+  "at3": 0.43,
+  "dropAt1": 0.28,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.59,
-      "drop": 0.41000000000000003,
+      "atEnd": 0.54,
+      "drop": 0.45999999999999996,
       "sceneId": "s01",
       "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo."
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.47,
-      "atEnd": 0.35,
-      "drop": 0.12,
+      "atStart": 0.43,
+      "atEnd": 0.28,
+      "drop": 0.14999999999999997,
       "sceneId": "s02",
       "sceneDesc": "Olho âmbar frontal com cílios pretos bem carregados; etiqueta vermelha 'não crescem ✗'."
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 50.61251,
       "end": 53.61251,
-      "atStart": 0.023874899999999998,
-      "atEnd": 0.013874899999999996,
-      "drop": 0.010000000000000002,
+      "atStart": 0.02,
+      "atEnd": 0.01,
+      "drop": 0.01,
       "sceneId": "s20",
       "sceneDesc": "Produto real: frasco âmbar Senhor Saboeiro, tampa preta ao lado, disco amarelo com borda branca."
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.25,
-      "perSecond": 0.25,
+      "drop": 0.28,
+      "perSecond": 0.28,
       "fromPct": 1.0,
-      "toPct": 0.75,
+      "toPct": 0.72,
       "sceneId": "s01",
       "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.16000000000000003,
-      "perSecond": 0.16000000000000003,
-      "fromPct": 0.75,
-      "toPct": 0.59,
+      "drop": 0.17999999999999994,
+      "perSecond": 0.17999999999999994,
+      "fromPct": 0.72,
+      "toPct": 0.54,
       "sceneId": "s01",
       "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.12,
-      "perSecond": 0.12,
-      "fromPct": 0.59,
-      "toPct": 0.47,
+      "drop": 0.11000000000000004,
+      "perSecond": 0.11000000000000004,
+      "fromPct": 0.54,
+      "toPct": 0.43,
       "sceneId": "s01",
       "sceneDesc": "Macro do início: escovinha de rímel rosa entra pela esquerda e pinta cílios de um olho âmbar enorme; outro olho aparece ao fundo.",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.89,
       "atStart": 1.0,
-      "atEnd": 0.48319999999999996,
-      "drop": 0.5168
+      "atEnd": 0.4421,
+      "drop": 0.5579000000000001
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "mechanism",
       "start": 2.89,
       "end": 5.49,
-      "atStart": 0.48319999999999996,
-      "atEnd": 0.36529999999999996,
-      "drop": 0.1179
+      "atStart": 0.4421,
+      "atEnd": 0.3004,
+      "drop": 0.1417
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "mechanism",
       "start": 5.49,
       "end": 8.53,
-      "atStart": 0.36529999999999996,
-      "atEnd": 0.23290000000000005,
-      "drop": 0.1323999999999999
+      "atStart": 0.3004,
+      "atEnd": 0.17880000000000004,
+      "drop": 0.12159999999999996
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "mechanism",
       "start": 8.53,
       "end": 11.14,
-      "atStart": 0.23290000000000005,
-      "atEnd": 0.1986,
-      "drop": 0.03430000000000005
+      "atStart": 0.17880000000000004,
+      "atEnd": 0.15,
+      "drop": 0.028800000000000048
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "mechanism",
       "start": 11.14,
       "end": 15.07,
-      "atStart": 0.1986,
-      "atEnd": 0.1593,
-      "drop": 0.0393
+      "atStart": 0.15,
+      "atEnd": 0.11929999999999999,
+      "drop": 0.030700000000000005
     },
     {
       "id": "s06",
@@ -160,8 +160,8 @@
       "kind": "mechanism",
       "start": 15.07,
       "end": 17.52,
-      "atStart": 0.1593,
-      "atEnd": 0.14,
+      "atStart": 0.11929999999999999,
+      "atEnd": 0.1,
       "drop": 0.019299999999999984
     },
     {
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 17.52,
       "end": 19.05,
-      "atStart": 0.14,
-      "atEnd": 0.13,
-      "drop": 0.010000000000000009
+      "atStart": 0.1,
+      "atEnd": 0.1,
+      "drop": 0.0
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "mechanism",
       "start": 19.05,
       "end": 20.17,
-      "atStart": 0.13,
-      "atEnd": 0.13,
-      "drop": 0.0
+      "atStart": 0.1,
+      "atEnd": 0.0983,
+      "drop": 0.001700000000000007
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "mechanism",
       "start": 20.17,
       "end": 22.38,
-      "atStart": 0.13,
-      "atEnd": 0.1262,
-      "drop": 0.003799999999999998
+      "atStart": 0.0983,
+      "atEnd": 0.09,
+      "drop": 0.008300000000000002
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 22.38,
       "end": 24.46,
-      "atStart": 0.1262,
-      "atEnd": 0.12,
-      "drop": 0.006200000000000011
+      "atStart": 0.09,
+      "atEnd": 0.09,
+      "drop": 0.0
     },
     {
       "id": "s11",
@@ -210,8 +210,8 @@
       "kind": "mechanism",
       "start": 24.46,
       "end": 26.6,
-      "atStart": 0.12,
-      "atEnd": 0.11399999999999999,
+      "atStart": 0.09,
+      "atEnd": 0.08399999999999999,
       "drop": 0.006000000000000005
     },
     {
@@ -220,9 +220,9 @@
       "kind": "mechanism",
       "start": 26.6,
       "end": 29.08,
-      "atStart": 0.11399999999999999,
-      "atEnd": 0.09920000000000002,
-      "drop": 0.014799999999999966
+      "atStart": 0.08399999999999999,
+      "atEnd": 0.07920000000000002,
+      "drop": 0.004799999999999971
     },
     {
       "id": "s13",
@@ -230,8 +230,8 @@
       "kind": "mechanism",
       "start": 29.08,
       "end": 33.62,
-      "atStart": 0.09920000000000002,
-      "atEnd": 0.08,
+      "atStart": 0.07920000000000002,
+      "atEnd": 0.06,
       "drop": 0.019200000000000023
     },
     {
@@ -240,8 +240,8 @@
       "kind": "mechanism",
       "start": 33.62,
       "end": 36.38,
-      "atStart": 0.08,
-      "atEnd": 0.08,
+      "atStart": 0.06,
+      "atEnd": 0.06,
       "drop": 0.0
     },
     {
@@ -250,8 +250,8 @@
       "kind": "mechanism",
       "start": 36.38,
       "end": 38.15,
-      "atStart": 0.08,
-      "atEnd": 0.07,
+      "atStart": 0.06,
+      "atEnd": 0.05,
       "drop": 0.009999999999999995
     },
     {
@@ -260,8 +260,8 @@
       "kind": "mechanism",
       "start": 38.15,
       "end": 39.79,
-      "atStart": 0.07,
-      "atEnd": 0.07,
+      "atStart": 0.05,
+      "atEnd": 0.05,
       "drop": 0.0
     },
     {
@@ -270,9 +270,9 @@
       "kind": "mechanism",
       "start": 39.79,
       "end": 41.77,
-      "atStart": 0.07,
-      "atEnd": 0.06,
-      "drop": 0.010000000000000009
+      "atStart": 0.05,
+      "atEnd": 0.04229999999999997,
+      "drop": 0.007700000000000033
     },
     {
       "id": "s18",
@@ -280,9 +280,9 @@
       "kind": "mechanism",
       "start": 41.77,
       "end": 47.14,
-      "atStart": 0.06,
-      "atEnd": 0.0486,
-      "drop": 0.0114
+      "atStart": 0.04229999999999997,
+      "atEnd": 0.03,
+      "drop": 0.01229999999999997
     },
     {
       "id": "s19",
@@ -290,9 +290,9 @@
       "kind": "mechanism",
       "start": 47.14,
       "end": 50.61,
-      "atStart": 0.0486,
-      "atEnd": 0.023900000000000005,
-      "drop": 0.024699999999999993
+      "atStart": 0.03,
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998
     },
     {
       "id": "s20",
@@ -300,9 +300,9 @@
       "kind": "product",
       "start": 50.61,
       "end": 53.09,
-      "atStart": 0.023900000000000005,
-      "atEnd": 0.019099999999999964,
-      "drop": 0.00480000000000004
+      "atStart": 0.02,
+      "atEnd": 0.010000000000000002,
+      "drop": 0.009999999999999998
     },
     {
       "id": "s21",
@@ -310,9 +310,9 @@
       "kind": "mechanism",
       "start": 53.09,
       "end": 54.36,
-      "atStart": 0.019099999999999964,
+      "atStart": 0.010000000000000002,
       "atEnd": 0.01,
-      "drop": 0.009099999999999964
+      "drop": 1.734723475976807e-18
     },
     {
       "id": "s22",
@@ -341,8 +341,8 @@
       "start": 55.64,
       "end": 59.75,
       "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0
+      "atEnd": 0.009999999999999998,
+      "drop": 1.734723475976807e-18
     },
     {
       "id": "s25",
@@ -350,9 +350,9 @@
       "kind": "product",
       "start": 59.75,
       "end": 61.57,
-      "atStart": 0.01,
+      "atStart": 0.009999999999999998,
       "atEnd": 0.01,
-      "drop": 0.0
+      "drop": -1.734723475976807e-18
     },
     {
       "id": "s26",

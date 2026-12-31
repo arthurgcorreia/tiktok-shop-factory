@@ -1,24 +1,24 @@
 {
   "slug": "escova-eletrica-pegadas-3d-v1",
   "caption": "Eu escovava andando pela casa e a mão nem mexia 🪥 #tiktokshopbrasil #escovaeletrica #escovadedente #higienebucal #achadinhos",
-  "views": 150,
-  "avgWatch": 6.8,
-  "fullWatch": 0.034,
+  "views": 179,
+  "avgWatch": 6.98,
+  "fullWatch": 0.036000000000000004,
   "publishedAt": "2026-12-28T22:41:00-03:00",
   "postId": "7724535053727976725",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724535053727976725",
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 34.98,
+  "early": false,
+  "ageHours": 58.98,
   "firstScene": "s01: Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
   "hasTimeline": true,
   "duration": 45.38,
-  "at1": 0.66,
-  "at2": 0.48,
+  "at1": 0.65,
+  "at2": 0.47,
   "at3": 0.38,
-  "dropAt1": 0.33999999999999997,
+  "dropAt1": 0.35,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.48,
-      "drop": 0.52,
+      "atEnd": 0.47,
+      "drop": 0.53,
       "sceneId": "s01",
       "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 30.676880000000004,
       "end": 33.676880000000004,
-      "atStart": 0.06,
+      "atStart": 0.07,
       "atEnd": 0.043231199999999956,
-      "drop": 0.016768800000000042,
+      "drop": 0.02676880000000005,
       "sceneId": "s11",
       "sceneDesc": "Revelação: foto real da escova preta (noon) em pedestal com brilho, menino surge ao lado"
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.33999999999999997,
-      "perSecond": 0.33999999999999997,
+      "drop": 0.35,
+      "perSecond": 0.35,
       "fromPct": 1.0,
-      "toPct": 0.66,
+      "toPct": 0.65,
       "sceneId": "s01",
       "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
       "moment": "hook",
@@ -83,8 +83,8 @@
       "toS": 2.0,
       "drop": 0.18000000000000005,
       "perSecond": 0.18000000000000005,
-      "fromPct": 0.66,
-      "toPct": 0.48,
+      "fromPct": 0.65,
+      "toPct": 0.47,
       "sceneId": "s01",
       "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.09999999999999998,
-      "perSecond": 0.09999999999999998,
-      "fromPct": 0.48,
+      "drop": 0.08999999999999997,
+      "perSecond": 0.08999999999999997,
+      "fromPct": 0.47,
       "toPct": 0.38,
       "sceneId": "s01",
       "sceneDesc": "Menino cacheado 3D (clay) escovando com espuma andando no corredor, pegadas de espuma no chão — plaquinha 'ESCOVO ANDANDO'",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.82,
       "atStart": 1.0,
-      "atEnd": 0.398,
-      "drop": 0.602
+      "atEnd": 0.3962,
+      "drop": 0.6038
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "problem",
       "start": 2.82,
       "end": 4.86,
-      "atStart": 0.398,
-      "atEnd": 0.267,
-      "drop": 0.131
+      "atStart": 0.3962,
+      "atEnd": 0.26839999999999997,
+      "drop": 0.12780000000000002
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "problem",
       "start": 4.86,
       "end": 7.88,
-      "atStart": 0.267,
-      "atEnd": 0.1812,
-      "drop": 0.08580000000000002
+      "atStart": 0.26839999999999997,
+      "atEnd": 0.1912,
+      "drop": 0.07719999999999996
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 7.88,
       "end": 10.76,
-      "atStart": 0.1812,
-      "atEnd": 0.14240000000000003,
-      "drop": 0.03879999999999997
+      "atStart": 0.1912,
+      "atEnd": 0.1524,
+      "drop": 0.0388
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem",
       "start": 10.76,
       "end": 15.18,
-      "atStart": 0.14240000000000003,
-      "atEnd": 0.11999999999999998,
-      "drop": 0.022400000000000045
+      "atStart": 0.1524,
+      "atEnd": 0.1282,
+      "drop": 0.0242
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "problem",
       "start": 15.18,
       "end": 18.56,
-      "atStart": 0.11999999999999998,
-      "atEnd": 0.1144,
-      "drop": 0.00559999999999998
+      "atStart": 0.1282,
+      "atEnd": 0.12,
+      "drop": 0.008200000000000013
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "problem",
       "start": 18.56,
       "end": 21.65,
-      "atStart": 0.1144,
-      "atEnd": 0.1,
-      "drop": 0.014399999999999996
+      "atStart": 0.12,
+      "atEnd": 0.11000000000000001,
+      "drop": 0.009999999999999981
     },
     {
       "id": "s08",
@@ -180,9 +180,9 @@
       "kind": "problem",
       "start": 21.65,
       "end": 23.85,
-      "atStart": 0.1,
-      "atEnd": 0.09149999999999998,
-      "drop": 0.008500000000000021
+      "atStart": 0.11000000000000001,
+      "atEnd": 0.1,
+      "drop": 0.010000000000000009
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "problem",
       "start": 23.85,
       "end": 27.19,
-      "atStart": 0.09149999999999998,
-      "atEnd": 0.07,
-      "drop": 0.021499999999999977
+      "atStart": 0.1,
+      "atEnd": 0.08,
+      "drop": 0.020000000000000004
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "problem",
       "start": 27.19,
       "end": 30.67,
-      "atStart": 0.07,
-      "atEnd": 0.06,
-      "drop": 0.010000000000000009
+      "atStart": 0.08,
+      "atEnd": 0.07,
+      "drop": 0.009999999999999995
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "product",
       "start": 30.67,
       "end": 32.85,
-      "atStart": 0.06,
+      "atStart": 0.07,
       "atEnd": 0.05149999999999999,
-      "drop": 0.008500000000000008
+      "drop": 0.018500000000000016
     },
     {
       "id": "s12",

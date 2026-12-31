@@ -1,7 +1,7 @@
 {
   "slug": "creatina-darklab-3d-v1",
   "caption": "Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos",
-  "views": 746,
+  "views": 750,
   "avgWatch": 5.5,
   "fullWatch": 0.009000000000000001,
   "publishedAt": "2026-12-24T07:00:00-03:00",
@@ -9,9 +9,9 @@
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7722694831478443284",
   "matchConfidence": 1.0,
   "matchSource": "caption",
-  "slot": "48h",
+  "slot": "7d",
   "early": false,
-  "ageHours": 146.67,
+  "ageHours": 170.67,
   "firstScene": "s01: Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)",
   "hasTimeline": true,
   "duration": 55.35,
@@ -37,8 +37,8 @@
       "start": 5.08,
       "end": 7.4,
       "atStart": 0.2576,
-      "atEnd": 0.18,
-      "drop": 0.0776,
+      "atEnd": 0.184,
+      "drop": 0.0736,
       "sceneId": "s02",
       "sceneDesc": "Bruno adulto na academia segurando haltere, faz careta, olha pro espelho e vê o braço murcho"
     },
@@ -121,8 +121,8 @@
       "start": 5.08,
       "end": 7.4,
       "atStart": 0.2576,
-      "atEnd": 0.18,
-      "drop": 0.0776
+      "atEnd": 0.184,
+      "drop": 0.0736
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "character",
       "start": 7.4,
       "end": 12.26,
-      "atStart": 0.18,
+      "atStart": 0.184,
       "atEnd": 0.0874,
-      "drop": 0.09259999999999999
+      "drop": 0.09659999999999999
     },
     {
       "id": "s04",

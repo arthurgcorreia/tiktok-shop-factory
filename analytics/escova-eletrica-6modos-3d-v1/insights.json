@@ -1,8 +1,8 @@
 {
   "slug": "escova-eletrica-6modos-3d-v1",
   "caption": "Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos",
-  "views": 161,
-  "avgWatch": 3.2,
+  "views": 165,
+  "avgWatch": 3.16,
   "fullWatch": 0.005,
   "publishedAt": "2026-12-25T13:32:00-03:00",
   "postId": "7723272622741409025",
@@ -11,7 +11,7 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 116.13,
+  "ageHours": 140.13,
   "firstScene": "s01: Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
   "hasTimeline": true,
   "duration": 55.31,
@@ -141,8 +141,8 @@
       "start": 10.64,
       "end": 14.52,
       "atStart": 0.05,
-      "atEnd": 0.05,
-      "drop": 0.0
+      "atEnd": 0.044800000000000006,
+      "drop": 0.005199999999999996
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "other",
       "start": 14.52,
       "end": 18.06,
-      "atStart": 0.05,
+      "atStart": 0.044800000000000006,
       "atEnd": 0.04,
-      "drop": 0.010000000000000002
+      "drop": 0.004800000000000006
     },
     {
       "id": "s06",
