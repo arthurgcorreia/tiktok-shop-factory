@@ -1,0 +1,157 @@
+{
+  "slug": "meys-formula-x-barba-3d-v1",
+  "createdAt": "2026-12-31",
+  "format": "3d-explainer",
+  "productName": "Meys Fórmula X Tônico de Cabelo e Barba 60ml",
+  "caption": "Por que a barba de uns fecha fácil e a sua parece código de barras? Olha o que acontece na raiz #tiktokshopbrasil #barba #barbeiro #cabelomasculino #achadinhos",
+  "cartCta": "FÓRMULA X AQUI",
+  "spokenCta": "Confere o Fórmula X aqui embaixo.",
+  "commentQuestion": "Tu já tem barba fechada ou ainda tá sofrendo com falha?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.412,
+  "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7709916207519927573",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 sem risadas, clean-narration-audio.py, atempo 1.18, loudnorm -15 LUFS",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "socialProof": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "audioQaPassed": true,
+    "fps30AllScenes": true,
+    "singleEngine": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Bonequinhos simples de massinha (char_clay_bonequinho_v1) alternando com corte 3D explicativo do folículo (prop_follicle_cutaway_v1).",
+    "hookHowItWorks2s": "Gancho imediato nos primeiros 2s: 'Por que a barba de uns caras cresce igual mata fechada e a sua parece um código de barras?'",
+    "crossSectionMechanism": "Corte 3D em massinha mostrando epiderme, derme, hipoderme, bulbos adormecidos e absorção de gotas aquosas na raiz.",
+    "satisfyingResult": "Fios engrossando e crescendo no corte 3D seguido do payoff do Léo com barba cheia, sorriso e brilhos.",
+    "mythBusting": "Desmistifica receitas caseiras e óleos melequentos que só deixam o rosto brilhando sem nutrir o folículo.",
+    "wrongWayCompared": "Compara óleo melequento caseiro (tigela amarela) vs tônico aquoso leve sem álcool e sem minoxidil.",
+    "realProductCutoutLate": "Produto exibido exclusivamente em fotos oficiais reais da loja Meys (meys-still-cutout.png e meys-ativos.jpg) a partir de 41,2% do vídeo.",
+    "socialProof": "Prova social do card TikTok Shop não disponível/não fabricada (socialProofUnavailable: true).",
+    "commentQuestion": "Pergunta final: 'Tu já tem barba fechada ou ainda tá sofrendo com falha?'",
+    "visualChangeEvery3s": "7 planos distintos + movimento contínuo de câmera e animações suaves em todos os trechos.",
+    "noAiImageVideo": "100% Blender Cycles 3D + fotos oficiais reais do produto; zero imagem ou vídeo gerados por IA.",
+    "sfxLayerStandard": "SFX posicionados nas transições, gancho, revelação do produto e CTA + cama musical discreta.",
+    "cartCtaFormat": "CTA curto e natural no carrinho sem promessas não verificadas.",
+    "maxFiveHashtags": "Exatamente 5 hashtags relevantes e limpas validadas por tools/check-hashtags.py.",
+    "coverDeliverable": "Capa dedicada 1080x1920 renderizada no Blender com foto oficial real do produto e título na zona segura 3:4.",
+    "relatableCharacter": "Entrada do personagem Léo já no primeiro frame sem tempo morto, com expressão clara, barba falhada identificável e amigo Caio reagindo calmamente como ouvinte.",
+    "followsReferenceConstruction": "História 100% original inspirada apenas no produto e dor da referência de 432 mil views.",
+    "sfxTimelinePlaced": "7 eventos de SFX sincronizados com precisão de milissegundos na linha do tempo.",
+    "audioQaPassed": "Narração limpa com clean-narration-audio.py e mix validado por tools/audio-qa.py.",
+    "fps30AllScenes": "Todas as 7 cenas renderizadas em 30 fps constantes (CFR).",
+    "singleEngine": "Engine única Cycles em todas as cenas e na capa."
+  },
+  "coverNotes": "Enquadramento 3D dedicado no Blender Cycles com fundo azul-petróleo e halo ciano, bonequinho Léo sorrindo com barba cheia à esquerda, foto oficial recortada real do Meys Fórmula X à direita sem sobrepor rosto e título 'BARBA FALHADA? OLHA ISSO!' na zona segura superior 3:4/9:16.",
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7709916207519927573",
+    "referenceViews": 432100,
+    "hook": "Abertura direta no bonequinho Léo com barba falhada no espelho nos primeiros 2 segundos perguntando por que a barba de uns cresce fechada e a sua parece código de barras.",
+    "visualStyle": "Bonequinhos simples de massinha fosca e colorida (char_clay_bonequinho_v1) no padrão de corda-pular-3d-v1 e Kokeshi, alternando com corte 3D explicativo da pele e estúdio limpo de produto oficial.",
+    "characters": "Léo (bonequinho de massinha com barba falhada que vira barba cheia no payoff e estampa '67') e Caio (amigo de boné amarelo e barba cheia atuando como ouvinte calmo).",
+    "sets": "Banheiro colorido em massinha com espelho, pia e plaquinha 'AURA', corte anatômico 3D da pele em fundo pastel e estúdio escuro com pedestal ciano para o produto oficial.",
+    "palette": "{\"parede\": [\"#BDE3F0\"], \"pele\": [\"#F7C7A6\"], \"camiseta\": [\"#248FBD\"], \"agua\": [\"#33D6F5\"], \"estudio\": [\"#172435\"]}",
+    "framing": "Vertical 9:16 (1080x1920) com planos curtos alternando 3/4, close de expressão, macro do corte 3D e destaque central do frasco real.",
+    "camera": "Movimento contínuo suave com push-in no gancho, pan ligando Léo e Caio, arco no corte 3D e pull-back no CTA.",
+    "cuts": "7 planos curtos sincronizados exatamente nas pausas da narração limpa.",
+    "transitions": "Cortes secos sincronizados com whoosh, sparkle e chime.",
+    "captions": "Legendas brancas em negrito com contorno escuro em blocos de 3 a 4 palavras na zona segura inferior.",
+    "narrative": "Gancho de curiosidade sobre barba falhada -> mito do óleo caseiro melequento -> explicação 3D do folículo dormindo -> revelação do produto oficial Meys Fórmula X -> absorção aquosa e crescimento dos fios -> payoff de barba cheia + CTA com pergunta.",
+    "voices": "Narrador único Will (eleven_v4, CstacWqMhJQlnfLPxRG4), sem risadas, silêncios limpos por clean-narration-audio.py.",
+    "sound": "Narração a -15 LUFS, 7 SFX posicionados nos beats e cama musical discreta."
+  },
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-qa.json/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3290973,
+    "#barba": 874748,
+    "#barbeiro": 516861,
+    "#cabelomasculino": 53103,
+    "#achadinhos": 7456250
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "voices": [
+      {
+        "speaker": "Narrador",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ],
+    "lines": [
+      {
+        "scene": "s01",
+        "speaker": "Narrador",
+        "intonation": "curioso e direto",
+        "text": "Por que a barba de uns caras cresce igual mata fechada e a sua parece um código de barras?"
+      },
+      {
+        "scene": "s02",
+        "speaker": "Narrador",
+        "intonation": "irônico e conversacional",
+        "text": "Aí tu passa receita caseira, óleo melequento, e só fica com a cara brilhando sem fechar uma falha."
+      },
+      {
+        "scene": "s03",
+        "speaker": "Narrador",
+        "intonation": "explicativo e envolvente",
+        "text": "O segredo tá aqui embaixo da pele. O folículo não tá morto, ele só tá dormindo sem nutriente na raiz."
+      },
+      {
+        "scene": "s04",
+        "speaker": "Narrador",
+        "intonation": "confiante e claro",
+        "text": "É aí que entra o Fórmula X da Meys. São quinze ativos em base de água, com biotina e oito aminoácidos, sem álcool e sem minoxidil."
+      },
+      {
+        "scene": "s05",
+        "speaker": "Narrador",
+        "intonation": "empolgado e leve",
+        "text": "Tu borrifa de manhã e à noite, seca em segundos sem deixar oleoso, e vai fortalecendo o fio até fechar as falhas. Até o cheiro parece perfume."
+      },
+      {
+        "scene": "s06",
+        "speaker": "Narrador",
+        "intonation": "amigável e convidativo",
+        "text": "Tu já tem barba fechada ou ainda tá sofrendo com falha? Comenta aí e confere o Fórmula X no carrinho aqui embaixo."
+      }
+    ]
+  }
+}

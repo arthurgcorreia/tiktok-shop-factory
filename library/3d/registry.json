@@ -2313,6 +2313,54 @@
         "sulfur_puffs",
         "sparkles"
       ]
+    },
+    {
+      "id": "prop_follicle_cutaway_v1",
+      "category": "props",
+      "name": "Corte 3D de Pele e Folículo Capilar (Massinha)",
+      "module": "library/3d/props/follicle_cutaway_v1.py",
+      "entrypoint": "build_follicle_cutaway",
+      "description": "Bloco anatômico estilizado em massinha mostrando epiderme, derme, hipoderme, bulbos foliculares e fios de barba/cabelo com absorção de gotas aquosas e crescimento progressivo.",
+      "tags": [
+        "foliculo",
+        "barba",
+        "cabelo",
+        "explicativo",
+        "massinha",
+        "pele",
+        "corte"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "dormant_patchy",
+          "description": "Estado dos folículos",
+          "enum": [
+            "dormant_patchy",
+            "active_thick"
+          ]
+        }
+      },
+      "variants": {
+        "dormant_patchy": {
+          "variant": "dormant_patchy"
+        },
+        "active_thick": {
+          "variant": "active_thick"
+        }
+      },
+      "subComponents": [
+        "skin_layers",
+        "follicle_bulbs",
+        "hair_strands",
+        "aqua_drops"
+      ],
+      "previewThumbnail": null,
+      "usedInVideos": [
+        "meys-formula-x-barba-3d-v1"
+      ],
+      "status": "ready",
+      "notes": "Criado para meys-formula-x-barba-3d-v1 e reutilizável em qualquer explicação 3D de barba, cabelo ou couro cabeludo."
     }
   ]
 }

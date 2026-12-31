@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "slug": "meys-formula-x-barba-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "Meys Fórmula X Tônico de Cabelo e Barba 60ml",
+    "referenceUrl": "https://www.tiktok.com/@curiio.lab/video/7709916207519927573",
+    "referenceViews": 432100,
+    "modeledIn3D": false,
+    "realMediaSources": [
+      "assets/product/meys-still-01.jpg",
+      "assets/product/meys-nevoa-uso.jpg",
+      "assets/product/meys-ativos.jpg"
+    ],
+    "painPoint": "Barba rala e cheia de falhas estilo código de barras que não fecha com receitas caseiras oleosas",
+    "solutionRole": "Tônico diário aquoso sem álcool e sem minoxidil com 15 ativos (8 aminoácidos, 6 extratos vegetais e biotina) que absorve em segundos e fortalece o folículo na raiz"
+  },
+  "situation": {
+    "originalStory": true,
+    "premise": "Léo se olha no espelho inconformado com a barba falhada enquanto seu amigo Caio já tem barba fechada, descobre em close 3D que o folículo só está dormindo sem nutriente e encontra o Fórmula X da Meys.",
+    "relatabilityHook": "Por que a barba de uns caras cresce igual mata fechada e a sua parece um código de barras?",
+    "universalAudience": "Homens jovens e adultos que querem fechar falhas na barba sem deixar o rosto oleoso ou irritado",
+    "setting": "Banheiro moderno colorido em massinha com espelho e pia, alternando com corte 3D explicativo da pele e folículo capilar"
+  },
+  "characters": [
+    {
+      "name": "Leo",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Jovem brasileiro bem-humorado, expressivo e inconformado com as falhas da barba antes do rolê, tentando farmar aura no espelho",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "esportista_faixa_vermelha",
+          "role": "protagonista"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "head",
+          "animation": "virada suave para o espelho e para a câmera com easing"
+        },
+        {
+          "part": "eyes",
+          "animation": "piscadas naturais em momentos de pausa"
+        },
+        {
+          "part": "mouth",
+          "animation": "troca de expressão de frustrado para surpreso e sorriso largo"
+        },
+        {
+          "part": "arms",
+          "animation": "gesto contido de frustração e aceno aberto no final"
+        }
+      ]
+    },
+    {
+      "name": "Caio",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Amigo tranquilo de barba cheia e boné, confiante e sereno que observa e reage de forma sutil",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_barba_bone",
+          "role": "amigo_ouvinte"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "head",
+          "animation": "aceno curto de cabeça e olhar calmo para o Léo"
+        },
+        {
+          "part": "eyes",
+          "animation": "piscadas discretas enquanto escuta"
+        },
+        {
+          "part": "mouth",
+          "animation": "sorriso tranquilo de quem já resolveu"
+        },
+        {
+          "part": "body",
+          "animation": "respiração leve e postura relaxada"
+        }
+      ]
+    },
+    {
+      "name": "FoliculoExplicativo",
+      "subjectKind": "explainer_element",
+      "personality": "Bloco 3D anatômico estilizado em massinha mostrando a camada de pele, o bulbo folicular adormecido e os fios engrossando ao absorver o tônico aquoso",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "esportista_faixa_vermelha",
+          "role": "referencia_paleta_massinha"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "skin_cross_section",
+          "animation": "revelação em corte suave com zoom de câmera"
+        },
+        {
+          "part": "hair_strands",
+          "animation": "crescimento e espessamento progressivo dos fios na raiz"
+        },
+        {
+          "part": "aqua_drops",
+          "animation": "gotas aquosas descendo e sendo absorvidas pelo bulbo sem oleosidade"
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "s1_hook",
+      "phase": "hook",
+      "tStart": 0,
+      "tEnd": 4.6,
+      "summary": "Léo olha a barba falhada no espelho e vira indignado para a câmera.",
+      "dialogue": "Por que a barba de uns caras cresce igual mata fechada e a sua parece um código de barras?",
+      "cameraMove": "push-in suave até close 3/4 do rosto do Léo no espelho",
+      "sfx": [
+        "hook_pop",
+        "whoosh_in"
+      ],
+      "animatedSubComponents": [
+        "Leo.head",
+        "Leo.eyes",
+        "Leo.mouth",
+        "Leo.arms"
+      ]
+    },
+    {
+      "id": "s2_myth_pain",
+      "phase": "conflict",
+      "tStart": 4.6,
+      "tEnd": 10.2,
+      "summary": "Léo reclama das receitas caseiras melequentas enquanto Caio de barba cheia observa calmo.",
+      "dialogue": "Aí tu passa receita caseira, óleo melequento, e só fica com a cara brilhando sem fechar uma falha.",
+      "cameraMove": "pan suave ligando Léo frustrado ao amigo Caio sereno ao fundo",
+      "sfx": [
+        "slide_whoosh",
+        "squish_oil"
+      ],
+      "animatedSubComponents": [
+        "Leo.arms",
+        "Leo.head",
+        "Caio.head",
+        "Caio.eyes"
+      ]
+    },
+    {
+      "id": "s3_follicle_problem",
+      "phase": "explanation",
+      "tStart": 10.2,
+      "tEnd": 15.9,
+      "summary": "Close 3D explicativo em corte de pele mostrando folículos adormecidos e fios finos.",
+      "dialogue": "O segredo tá aqui embaixo da pele. O folículo não tá morto, ele só tá dormindo sem nutriente na raiz.",
+      "cameraMove": "mergulho de câmera em arco para o corte 3D da pele",
+      "sfx": [
+        "zoom_whoosh",
+        "pulse_deep"
+      ],
+      "animatedSubComponents": [
+        "FoliculoExplicativo.skin_cross_section",
+        "FoliculoExplicativo.hair_strands"
+      ]
+    },
+    {
+      "id": "s4_product_reveal",
+      "phase": "product_solution",
+      "tStart": 15.9,
+      "tEnd": 24.3,
+      "productRealMedia": true,
+      "summary": "Apresentação dedicada do frasco real Meys Fórmula X recortado da foto oficial com névoa aquosa e badges dos ativos.",
+      "dialogue": "É aí que entra o Fórmula X da Meys. São quinze ativos em base de água, com biotina e oito aminoácidos, sem álcool e sem minoxidil.",
+      "cameraMove": "revelação dinâmica com zoom leve e rotação sutil sobre pedestal iluminado",
+      "sfx": [
+        "reveal_sparkle",
+        "spray_mist"
+      ],
+      "animatedSubComponents": [
+        "FoliculoExplicativo.aqua_drops",
+        "Leo.eyes"
+      ]
+    },
+    {
+      "id": "s5_follicle_action",
+      "phase": "payoff",
+      "tStart": 24.3,
+      "tEnd": 32.5,
+      "summary": "Gotas aquosas penetram o folículo e os fios crescem fortes; corta para Léo com barba cheia e sorriso satisfeito.",
+      "dialogue": "Tu borrifa de manhã e à noite, seca em segundos sem deixar oleoso, e vai fortalecendo o fio até fechar as falhas. Até o cheiro parece perfume.",
+      "cameraMove": "travelling lateral no corte 3D subindo para Léo transformado",
+      "sfx": [
+        "water_drop",
+        "grow_chime",
+        "pop_happy"
+      ],
+      "animatedSubComponents": [
+        "FoliculoExplicativo.aqua_drops",
+        "FoliculoExplicativo.hair_strands",
+        "Leo.mouth",
+        "Leo.body"
+      ]
+    },
+    {
+      "id": "s6_cta",
+      "phase": "cta",
+      "tStart": 32.5,
+      "tEnd": 38.6,
+      "productRealMedia": true,
+      "summary": "Léo com barba fechada acena feliz ao lado da foto oficial real do Meys Fórmula X.",
+      "dialogue": "Tu já tem barba fechada ou ainda tá sofrendo com falha? Comenta aí e confere o Fórmula X no carrinho aqui embaixo.",
+      "cameraMove": "pull-back suave enquadrando Léo acenando e a foto oficial do produto",
+      "sfx": [
+        "wave_whoosh",
+        "cta_chime"
+      ],
+      "animatedSubComponents": [
+        "Leo.arms",
+        "Leo.head",
+        "Leo.mouth"
+      ]
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 / farmando aura",
+      "placement": "Estampa discreta '67' na camiseta do Léo e plaquinha 'AURA' no cantinho do espelho do banheiro",
+      "subtletyNote": "Detalhe de fundo divertido que recompensa quem presta atenção sem poluir o foco"
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "variantsUsed": [
+          "esportista_faixa_vermelha",
+          "rapaz_barba_bone"
+        ]
+      }
+    ],
+    "created": [
+      {
+        "id": "prop_follicle_cutaway_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "dormant_patchy",
+          "active_thick"
+        ]
+      }
+    ]
+  },
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "setTextures": [
+      "massinha fosca suave do banheiro colorido",
+      "azulejo pastel com rejunte discreto",
+      "corte de pele em camadas macias"
+    ],
+    "characterTextures": [
+      "massinha clay3d original fosca e limpa de char_clay_bonequinho_v1"
+    ],
+    "lighting": "setup_bonequinho_lighting com Cycles, sombras suaves, luz principal quente e rim light limpa"
+  }
+}

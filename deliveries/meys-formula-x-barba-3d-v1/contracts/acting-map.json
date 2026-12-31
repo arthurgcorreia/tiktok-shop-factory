@@ -1,0 +1,331 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "meys-formula-x-barba-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "contracts/story.json",
+      "contracts/script.json",
+      "staging_banheiro_e_foliculo"
+    ],
+    "notes": "Etapa isolada focada apenas em mapear quem age, quem escuta e o porquê de cada movimento suave com easing."
+  },
+  "staging": {
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.35
+  },
+  "subjects": [
+    {
+      "name": "Leo",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig"
+    },
+    {
+      "name": "Caio",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig"
+    },
+    {
+      "name": "FoliculoExplicativo",
+      "subjectKind": "explainer_element",
+      "motionStyle": "transformation"
+    }
+  ],
+  "beats": [
+    {
+      "id": "s1_hook",
+      "tStart": 0,
+      "tEnd": 4.6,
+      "motion": {
+        "Leo": {
+          "role": "speaker",
+          "emotion": "frustrado",
+          "intent": "mostrar indignação com a barba falhada no espelho",
+          "why": "Narrador abre a pergunta direta sobre barba código de barras enquanto Léo se olha",
+          "attention": {
+            "target": "espelho_depois_camera"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "vira a cabeça do espelho para a câmera com easing suave",
+              "why": "conectar com o espectador no gancho",
+              "tStart": 0.4,
+              "tEnd": 4.3
+            },
+            {
+              "technique": "facial_simple",
+              "what": "muda boca para expressão triste/frustrada e pisca",
+              "why": "reforçar frustração com as falhas",
+              "tStart": 0.4,
+              "tEnd": 4.3
+            }
+          ]
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "calmo",
+          "intent": "fora de quadro nesta cena solo no banheiro",
+          "why": "Plano fechado apenas em Léo para foco total no gancho",
+          "actions": []
+        },
+        "FoliculoExplicativo": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "não aparece nesta cena",
+          "why": "Reservado para o close explicativo da cena 3",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s2_myth_pain",
+      "tStart": 4.6,
+      "tEnd": 10.2,
+      "motion": {
+        "Leo": {
+          "role": "speaker",
+          "emotion": "inconformado",
+          "intent": "reclamar das receitas caseiras melequentas",
+          "why": "Acompanha a fala sobre óleo melequento sem resultado",
+          "attention": {
+            "target": "Caio"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "ergue os braços em gesto contido de desabafo e baixa suave",
+              "why": "marcar a frustração com receitas caseiras",
+              "tStart": 5,
+              "tEnd": 9.9
+            },
+            {
+              "technique": "simple_rig",
+              "what": "inclina a cabeça olhando para Caio",
+              "why": "comparar com a barba cheia do amigo",
+              "tStart": 5,
+              "tEnd": 9.9
+            }
+          ]
+        },
+        "Caio": {
+          "role": "listener",
+          "emotion": "sereno",
+          "intent": "escutar calmo com barba fechada",
+          "why": "Contraste visual calmo enquanto o amigo reclama",
+          "attention": {
+            "target": "Leo"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "aceno curto e tranquilo de cabeça mantendo braços relaxados",
+              "why": "reagir sem agitação enquanto escuta",
+              "tStart": 5,
+              "tEnd": 9.9
+            }
+          ]
+        },
+        "FoliculoExplicativo": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de cena",
+          "why": "Entra apenas no corte anatômico da cena seguinte",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s3_follicle_problem",
+      "tStart": 10.2,
+      "tEnd": 15.9,
+      "motion": {
+        "Leo": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro durante o corte anatômico",
+          "why": "Foco 100% na explicação 3D do folículo",
+          "actions": []
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro durante o corte anatômico",
+          "why": "Foco 100% na explicação 3D do folículo",
+          "actions": []
+        },
+        "FoliculoExplicativo": {
+          "role": "narrated",
+          "emotion": "adormecido",
+          "intent": "mostrar folículos pequenos e fios ralos sob a pele",
+          "why": "Ilustrar visualmente que o folículo está dormindo sem nutriente",
+          "actions": [
+            {
+              "technique": "camera",
+              "what": "aproximação suave em arco até o bulbo folicular",
+              "why": "guiar o olhar para dentro da pele",
+              "tStart": 10.6,
+              "tEnd": 15.6
+            },
+            {
+              "technique": "idle_breath",
+              "what": "pulsação lenta e fraca do bulbo adormecido",
+              "why": "mostrar que está vivo porém dormente",
+              "tStart": 10.6,
+              "tEnd": 15.6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s4_product_reveal",
+      "tStart": 15.9,
+      "tEnd": 24.3,
+      "motion": {
+        "Leo": {
+          "role": "environment",
+          "emotion": "curioso",
+          "intent": "fora de quadro na composição dedicada do produto oficial",
+          "why": "Destaque limpo e exclusivo para a foto oficial real do Fórmula X",
+          "actions": []
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco exclusivo no produto oficial",
+          "actions": []
+        },
+        "FoliculoExplicativo": {
+          "role": "narrated",
+          "emotion": "ativo",
+          "intent": "névoa aquosa e partículas sutis em volta da composição oficial do frasco",
+          "why": "Comunicar visualmente a base aquosa leve e os 15 ativos",
+          "actions": [
+            {
+              "technique": "object_transform",
+              "what": "entrada suave da placa com foto oficial real e flutuação levíssima",
+              "why": "apresentar o produto com capricho de comercial",
+              "tStart": 16.3,
+              "tEnd": 24
+            },
+            {
+              "technique": "particles_fx",
+              "what": "gotículas aquosas azuis translúcidas subindo ao redor do spray",
+              "why": "mostrar absorção leve sem álcool e sem óleo",
+              "tStart": 16.3,
+              "tEnd": 24
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s5_follicle_action",
+      "tStart": 24.3,
+      "tEnd": 32.5,
+      "motion": {
+        "FoliculoExplicativo": {
+          "role": "narrated",
+          "emotion": "revigorado",
+          "intent": "absorver gotas aquosas e engrossar os fios",
+          "why": "Mostrar o efeito contínuo de fortalecimento na raiz",
+          "actions": [
+            {
+              "technique": "transformation",
+              "what": "gotas descem até o bulbo e os fios engrossam e crescem com easing suave",
+              "why": "entregar satisfação visual de causa e efeito",
+              "tStart": 24.7,
+              "tEnd": 32.2
+            }
+          ]
+        },
+        "Leo": {
+          "role": "reactor",
+          "emotion": "feliz",
+          "intent": "celebrar a barba preenchida e macia",
+          "why": "Payoff emocional com a transformação do protagonista",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "technique": "squash_stretch",
+              "what": "pulinho curto e sorriso largo exibindo barba cheia",
+              "why": "comemorar o resultado com carisma de massinha",
+              "tStart": 24.7,
+              "tEnd": 32.2
+            }
+          ]
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "satisfeito",
+          "intent": "fora de quadro no close do resultado",
+          "why": "Destaque total para a virada do Léo",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s6_cta",
+      "tStart": 32.5,
+      "tEnd": 38.6,
+      "motion": {
+        "Leo": {
+          "role": "speaker",
+          "emotion": "confiante",
+          "intent": "acenando para o público e chamando comentário e carrinho",
+          "why": "Fechamento amigável com CTA claro ao lado da foto oficial do produto",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "abre o braço direito para fora e acena suavemente",
+              "why": "despedida simpática sem atravessar a cabeça",
+              "tStart": 32.9,
+              "tEnd": 38.3
+            },
+            {
+              "technique": "facial_simple",
+              "what": "mantém sorriso largo e piscada natural",
+              "why": "fechar o vídeo com vida e simpatia",
+              "tStart": 32.9,
+              "tEnd": 38.3
+            }
+          ]
+        },
+        "Caio": {
+          "role": "listener",
+          "emotion": "aprovacao",
+          "intent": "acenar discretamente com a cabeça ao fundo",
+          "why": "Aprovar a barba nova do amigo sem roubar a atenção",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "what": "aceno curto de cabeça confirmando",
+              "why": "apoio calmo de ouvinte no encerramento",
+              "tStart": 32.9,
+              "tEnd": 38.3
+            }
+          ]
+        },
+        "FoliculoExplicativo": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro no CTA final",
+          "why": "Cena final com bonequinhos e foto oficial do produto",
+          "actions": []
+        }
+      }
+    }
+  ]
+}
