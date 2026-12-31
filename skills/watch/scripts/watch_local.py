@@ -85,7 +85,14 @@ def transcribe_local(video_path: str, lang: str = "pt", model_size: str = "base"
     except ImportError:
         return [{"start": 0.0, "end": 0.0, "text": "[faster-whisper não instalado]"}]
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
-    segments, _ = model.transcribe(video_path, language=lang, beam_size=3, vad_filter=True)
+    # Decodifica pelo ffmpeg para evitar incompatibilidade entre faster-whisper e PyAV.
+    import numpy as np
+    raw = subprocess.check_output([
+        "ffmpeg", "-nostdin", "-v", "error", "-i", video_path,
+        "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-",
+    ])
+    audio = np.frombuffer(raw, dtype=np.float32).copy()
+    segments, _ = model.transcribe(audio, language=lang, beam_size=3, vad_filter=True)
     return [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()} for s in segments]
 
 

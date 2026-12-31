@@ -21,7 +21,7 @@
     "voiceId": "CstacWqMhJQlnfLPxRG4",
     "model": "eleven_v4",
     "v4Unavailable": false,
-    "settings": "eleven_v4 sem risadas, clean-narration-audio.py, atempo 1.18, loudnorm -15 LUFS",
+    "settings": "eleven_v4 sem risadas, clean-narration-audio.py, atempo 1.18, loudnorm -14 LUFS, SFX v3",
     "cast": [
       {
         "speaker": "Narrador",
@@ -67,14 +67,14 @@
     "commentQuestion": "Pergunta final: 'Tu já tem barba fechada ou ainda tá sofrendo com falha?'",
     "visualChangeEvery3s": "7 planos distintos + movimento contínuo de câmera e animações suaves em todos os trechos.",
     "noAiImageVideo": "100% Blender Cycles 3D + fotos oficiais reais do produto; zero imagem ou vídeo gerados por IA.",
-    "sfxLayerStandard": "SFX posicionados nas transições, gancho, revelação do produto e CTA + cama musical discreta.",
+    "sfxLayerStandard": "26 efeitos da sound-library posicionados pelo tools/sfx-place.py v3, com cama musical.",
     "cartCtaFormat": "CTA curto e natural no carrinho sem promessas não verificadas.",
     "maxFiveHashtags": "Exatamente 5 hashtags relevantes e limpas validadas por tools/check-hashtags.py.",
     "coverDeliverable": "Capa dedicada 1080x1920 renderizada no Blender com foto oficial real do produto e título na zona segura 3:4.",
     "relatableCharacter": "Entrada do personagem Léo já no primeiro frame sem tempo morto, com expressão clara, barba falhada identificável e amigo Caio reagindo calmamente como ouvinte.",
     "followsReferenceConstruction": "História 100% original inspirada apenas no produto e dor da referência de 432 mil views.",
-    "sfxTimelinePlaced": "7 eventos de SFX sincronizados com precisão de milissegundos na linha do tempo.",
-    "audioQaPassed": "Narração limpa com clean-narration-audio.py e mix validado por tools/audio-qa.py.",
+    "sfxTimelinePlaced": "26 eventos de SFX sincronizados com a linha do tempo pelo tools/sfx-place.py v3.",
+    "audioQaPassed": "tools/audio-qa.py v3 passou no áudio final.",
     "fps30AllScenes": "Todas as 7 cenas renderizadas em 30 fps constantes (CFR).",
     "singleEngine": "Engine única Cycles em todas as cenas e na capa."
   },
@@ -94,10 +94,10 @@
     "captions": "Legendas brancas em negrito com contorno escuro em blocos de 3 a 4 palavras na zona segura inferior.",
     "narrative": "Gancho de curiosidade sobre barba falhada -> mito do óleo caseiro melequento -> explicação 3D do folículo dormindo -> revelação do produto oficial Meys Fórmula X -> absorção aquosa e crescimento dos fios -> payoff de barba cheia + CTA com pergunta.",
     "voices": "Narrador único Will (eleven_v4, CstacWqMhJQlnfLPxRG4), sem risadas, silêncios limpos por clean-narration-audio.py.",
-    "sound": "Narração a -15 LUFS, 7 SFX posicionados nos beats e cama musical discreta."
+    "sound": "26 efeitos sonoros discretos e cama musical, com volume de -14 LUFS."
   },
   "sfxProfile": "padrao-v3",
-  "audioQaReport": "qa/audio-qa.json/report.json",
+  "audioQaReport": "qa/audio-delivery/report.json",
   "hashtagCounts": {
     "#tiktokshopbrasil": 3290973,
     "#barba": 874748,
@@ -153,5 +153,9 @@
         "text": "Tu já tem barba fechada ou ainda tá sofrendo com falha? Comenta aí e confere o Fórmula X no carrinho aqui embaixo."
       }
     ]
-  }
+  },
+  "castFormat": "mixed_bonequinhos",
+  "productUrl": "https://www.meys.com.br/products/mey-s-tonico-cabelo-e-barba-formula-x",
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "audioQaPassed": true
 }

@@ -1,20 +1,36 @@
 # Revisão Crítica /watch — `meys-formula-x-barba-3d-v1`
 
 - **Data:** 31/12/2026 (BRT)
-- **Vídeo avaliado:** `deliveries/meys-formula-x-barba-3d-v1/video-web.mp4` (1080x1920, 30.0 fps CFR, 38,53 s, 4,41 MB)
-- **Capa avaliada:** `deliveries/meys-formula-x-barba-3d-v1/cover.jpg` (1080x1920, 163,7 KB)
-- **Referência viral:** https://www.tiktok.com/@curiio.lab/video/7709916207519927573 (432.100 views verificadas)
-- **Frames inspecionados:** 20 frames (0,5 fps) cobrindo 100% da linha do tempo (00:00 a 00:38,5) via `skills/watch/scripts/watch_local.py`.
+- **Vídeo avaliado:** `deliveries/meys-formula-x-barba-3d-v1/video-web.mp4` (1080x1920, 30 fps, 38,53 s)
+- **Referência:** https://www.tiktok.com/@curiio.lab/video/7709916207519927573 (432.100 views)
+- **Método:** extração com `skills/watch/scripts/watch_local.py` a 1 fps (39 quadros, do início ao fim), quadros antes e depois dos 6 cortes, quadros adicionais de cada plano com personagens e decodificação de todos os 1.156 quadros para detectar cortes inesperados. A transcrição automática inicial do `watch_local.py` falhou por incompatibilidade do decodificador; o áudio completo foi transcrito com faster-whisper a partir do áudio decodificado pelo ffmpeg.
 
-## Checklist Crítico (Bonequinhos Simples de Massinha — AGENTS.md 2.0.4)
+## Linha do tempo
+1. **0–4,6 s:** Léo, com barba falhada, vira a cabeça, pisca e abre os braços durante o gancho do "código de barras".
+2. **4,6–10,2 s:** Léo gesticula sobre receitas caseiras; Caio escuta com calma e acena.
+3. **10,2–15,9 s:** corte da pele (`prop_follicle_cutaway_v1`) mostrando os folículos adormecidos, com câmera em arco.
+4. **15,9–24,3 s:** foto oficial do Meys Fórmula X em pedestal, com gotas azuis.
+5. **24,3–30,6 s:** gotas descem e os fios crescem.
+6. **30,6–32,5 s:** Léo pula de alegria com a barba cheia e acena.
+7. **32,5–38,53 s:** Léo e Caio ao lado da foto oficial; os dois aparecem com os pés apoiados no chão.
 
-1. **Elenco certo:** Sim — bonequinhos simples, lisos e arredondados de massinha via `char_clay_bonequinho_v1` (Léo e Caio), alternando com corte 3D explicativo do folículo (`prop_follicle_cutaway_v1`). Zero humanos realistas/stock/Rocketbox/Snow/Rain.
-2. **Visual fiel aos originais:** Sim — massinha fosca, limpa, colorida e luz macia de estúdio no mesmo padrão de `corda-pular-3d-v1` e Kokeshi. Cabelo e barba não cobrem olhos nem boca.
-3. **Movimento simples, suave e com propósito:** Sim — Léo pisca, vira a cabeça, gesticula de forma contida na dor, dá pulinho no payoff e acena abrindo o braço esquerdo para fora (sem atravessar a cabeça); Caio atua como ouvinte calmo com aceno discreto de cabeça. Sem tremor, sem congelamento, sem flutuação (grounding verificado em `z=0.0`).
-4. **Ritmo, gancho e história original:** Sim — gancho imediato nos 2 primeiros segundos ("Por que a barba de uns caras cresce igual mata fechada e a sua parece um código de barras?"), linguagem brasileira natural, easter eggs sutis ("67" na camiseta do Léo e plaquinha "AURA" na bancada) e virada clara com explicação visual do folículo.
-5. **Produto oficial em imagens reais:** Sim — o Meys Fórmula X aparece exclusivamente através de fotos oficiais originais recortadas da loja Meys (`meys-still-cutout.png` e `meys-ativos.jpg`) na cena 4 (a partir de 41,2% do vídeo), na cena 6 (CTA) e na capa dedicada. Zero modelagem 3D do produto, zero vídeo de terceiro, zero geração por IA.
-6. **Áudio e legendas:** Narração `eleven_v4` (Will `CstacWqMhJQlnfLPxRG4`), sem risadas, silêncios limpos por `tools/clean-narration-audio.py`, SFX sincronizados nas transições e cama musical discreta (`tools/audio-qa.py` PASSOU). Legendas sincronizadas legíveis na zona segura.
-7. **Capa dedicada:** `cover.jpg` (1080x1920, 163,7 KB) com enquadramento próprio no Blender, título "BARBA FALHADA? OLHA ISSO!" fora do rosto e dentro da zona segura 3:4/9:16, foto oficial real recortada do frasco sem poluição visual.
-8. **Pontos honestos de melhoria para futuras iterações:** Na cena 2 (frame ~00:09), o pan para o Caio recorta parcialmente o ombro esquerdo do Léo; na cena 4, a base do recorte da garrafa passa bem próxima à borda frontal do anel ciano do pedestal. Nenhum dos dois compromete a clareza ou a retenção.
+## Correções nesta revisão
+- A legenda de 9,08–10,11 s dizia **"fechar mata falha"**. Corrigida para **"fechar uma falha"**, remontando o vídeo a partir dos frames originais do RunPod.
+- O áudio anterior tinha cortes sem efeito sonoro detectável. O mix foi refeito com 26 efeitos da biblioteca e música, em -14 LUFS, mantendo a mesma narração.
+- O mapa de atuação foi ajustado para corresponder aos cortes reais; os validadores foram alinhados ao padrão atual de bonequinhos.
+
+## Checklist
+- **Elenco e movimento:** bonequinhos simples de massinha via `char_clay_bonequinho_v1`, visualmente distintos. Movimentos suaves e com propósito; nenhum personagem congelado, tremendo ou flutuando (exceto o pulinho intencional), e nenhuma interseção grave.
+- **Áudio:** a transcrição do vídeo final contém toda a narração, do gancho ao CTA final, sem palavras cortadas. Não há risadas do ElevenLabs; o roteiro também passou na verificação de risadas.
+- **Produto:** aparece somente em foto oficial. A imagem usada é idêntica (SHA-1) à do anúncio oficial em https://www.meys.com.br/products/mey-s-tonico-cabelo-e-barba-formula-x. Nenhum produto modelado e nenhum vídeo de terceiros.
+- **Capa:** dedicada, com título legível fora do rosto e a foto oficial do produto.
+
+## Pontos fracos restantes
+- Os planos são mais longos que os 2–3 s recomendados: são 7 planos em 38,5 s, e o plano do produto dura 8,4 s. A segunda foto oficial preparada para essa cena quase não aparece.
+- Os cortes explicativos deixam uma área grande e clara acima e abaixo da pele. A abertura é muito clara.
+- Na panorâmica da cena 2, Léo fica parcialmente cortado pela lateral. Em alguns quadros, os braços de Léo e Caio se encostam.
+- No encerramento, o frasco fica à frente da perna de Caio e algumas legendas passam perto ou sobre a parte inferior do frasco. As legendas usam DejaVu Sans, não TikTok Sans, e duas delas juntam o fim de uma frase com o início da seguinte.
+- A narração está acelerada (1,18x), e a passagem de barba falhada para cheia acontece sem indicar o tempo de uso; a marca recomenda uso contínuo por até 3 meses.
+- A afirmação de que todo folículo "só está dormindo sem nutriente" simplifica a biologia.
 
 **VEREDITO: APROVADO**

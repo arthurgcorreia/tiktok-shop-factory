@@ -31,6 +31,12 @@
       "name": "FoliculoExplicativo",
       "subjectKind": "explainer_element",
       "motionStyle": "transformation"
+    },
+    {
+      "name": "FotoOficial",
+      "rig": "MeysOfficialPhoto",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform"
     }
   ],
   "beats": [
@@ -76,6 +82,13 @@
           "emotion": "neutro",
           "intent": "não aparece nesta cena",
           "why": "Reservado para o close explicativo da cena 3",
+          "actions": []
+        },
+        "FotoOficial": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco nos elementos desta cena",
           "actions": []
         }
       }
@@ -134,6 +147,13 @@
           "intent": "fora de cena",
           "why": "Entra apenas no corte anatômico da cena seguinte",
           "actions": []
+        },
+        "FotoOficial": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco nos elementos desta cena",
+          "actions": []
         }
       }
     },
@@ -177,6 +197,13 @@
               "tEnd": 15.6
             }
           ]
+        },
+        "FotoOficial": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco nos elementos desta cena",
+          "actions": []
         }
       }
     },
@@ -199,7 +226,7 @@
           "why": "Foco exclusivo no produto oficial",
           "actions": []
         },
-        "FoliculoExplicativo": {
+        "FotoOficial": {
           "role": "narrated",
           "emotion": "ativo",
           "intent": "névoa aquosa e partículas sutis em volta da composição oficial do frasco",
@@ -220,13 +247,20 @@
               "tEnd": 24
             }
           ]
+        },
+        "FoliculoExplicativo": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco exclusivo no produto oficial",
+          "actions": []
         }
       }
     },
     {
-      "id": "s5_follicle_action",
+      "id": "s5a_follicle_action",
       "tStart": 24.3,
-      "tEnd": 32.5,
+      "tEnd": 30.6,
       "motion": {
         "FoliculoExplicativo": {
           "role": "narrated",
@@ -239,9 +273,44 @@
               "what": "gotas descem até o bulbo e os fios engrossam e crescem com easing suave",
               "why": "entregar satisfação visual de causa e efeito",
               "tStart": 24.7,
-              "tEnd": 32.2
+              "tEnd": 30.6
             }
           ]
+        },
+        "Leo": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco no corte explicativo",
+          "actions": []
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "satisfeito",
+          "intent": "fora de quadro no close do resultado",
+          "why": "Destaque total para a virada do Léo",
+          "actions": []
+        },
+        "FotoOficial": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco nos elementos desta cena",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s5b_leo_payoff",
+      "tStart": 30.6,
+      "tEnd": 32.5,
+      "motion": {
+        "FoliculoExplicativo": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco no resultado do Léo",
+          "actions": []
         },
         "Leo": {
           "role": "reactor",
@@ -256,7 +325,7 @@
               "technique": "squash_stretch",
               "what": "pulinho curto e sorriso largo exibindo barba cheia",
               "why": "comemorar o resultado com carisma de massinha",
-              "tStart": 24.7,
+              "tStart": 30.7,
               "tEnd": 32.2
             }
           ]
@@ -266,6 +335,13 @@
           "emotion": "satisfeito",
           "intent": "fora de quadro no close do resultado",
           "why": "Destaque total para a virada do Léo",
+          "actions": []
+        },
+        "FotoOficial": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "fora de quadro",
+          "why": "Foco nos elementos desta cena",
           "actions": []
         }
       }
@@ -323,6 +399,13 @@
           "emotion": "neutro",
           "intent": "fora de quadro no CTA final",
           "why": "Cena final com bonequinhos e foto oficial do produto",
+          "actions": []
+        },
+        "FotoOficial": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "acompanha os personagens no encerramento",
+          "why": "Mantém o produto visível no encerramento",
           "actions": []
         }
       }

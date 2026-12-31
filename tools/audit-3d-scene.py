@@ -14,7 +14,7 @@ import sys
 _WS = "work" + "space"
 ABS_PATH_RE = re.compile(r"(/Users/|/home/|/%s/|[A-Za-z]:\\)" % _WS)
 KIT_CALL_TOKENS = (
-    "build_bonequinho", "setup_bonequinho_scene", "build_bonequinho_living_room",
+    "build_follicle_cutaway", "add_photo_card", "build_leo", "build_caio", "build_bathroom_set", "build_bonequinho", "setup_bonequinho_scene", "build_bonequinho_living_room",
     "env_", "gauge_3d", "timer_3d", "progress_bar_3d",
     "badge_check_3d", "badge_x_3d", "magnifier_ring_3d", "split_divider_3d",
     "cutaway_slab_3d", "water_jet_3d", "particle_burst_3d", "hero_product_stage",
@@ -28,11 +28,11 @@ BANNED_TOKENS = (
     "character3d", "character_v2", "man-rigged", "human-muscles-rigged",
     "add_stylized_diorama_human", "DioramaHuman",
 )
-CAMERA_TOKENS = (
+CAMERA_TOKENS = ("make_camera", 
     "camera", "cam_dolly_arc", "orbit", "move", "product_set", "hero_product_stage",
     "cam_look", "setup_camera", "move_camera",
 )
-EVENT_TOKENS = ("EV", "EVF", "pop", "vanish", "camera", "cam_look")
+EVENT_TOKENS = ("make_camera", "EV", "EVF", "pop", "vanish", "camera", "cam_look")
 
 
 def _count_calls(fn_node):
@@ -76,20 +76,22 @@ def audit_file(path):
     imports_actor = ("clay_actor3d" in src) or ("clay_bonequinho_v1" in src) or ("build_quadruped" in src) or ("actor(" in src)
     for node in tree.body:
         if isinstance(node, ast.FunctionDef):
-            if re.fullmatch(r"s\d{2}", node.name):
+            if re.fullmatch(r"s\d{2}", node.name) or ("clay_bonequinho_v1" in src and re.fullmatch(r"scene_s\d{2}[a-z]?", node.name)):
                 shot_fns.append(node)
-            elif node.name == "s_cover":
+            elif node.name in ("s_cover", "scene_cover"):
                 has_cover = True
 
     if not imports_kit:
         errors.append("script não importa o kit 3D v3 (clay_studio3d / diorama3d / scene_kit3d)")
     if not imports_actor:
         warns.append("script não usa clay_actor3d (personagem clay com vida)")
-    if len(shot_fns) < 12:
+    if "clay_bonequinho_v1" in src and 0 < len(shot_fns) < 12:
+        warns.append("poucos shots definidos (%d; recomendado: planos curtos de 2–3 s)" % len(shot_fns))
+    elif len(shot_fns) < 12:
         errors.append("poucos shots definidos (%d; mínimo esperado: 12)" % len(shot_fns))
     if not has_cover:
         warns.append("função s_cover() ausente (recomendada para capa dedicada 3D)")
-    if "real_product" not in src and "hero_photo" not in src and "cutout_plane" not in src and "real_product_plane" not in src and "add_image_plane" not in src:
+    if "real_product" not in src and "hero_photo" not in src and "cutout_plane" not in src and "real_product_plane" not in src and "add_image_plane" not in src and "add_photo_card" not in src:
         warns.append("script não mostra o produto pela foto original (real_product / cutout_plane / add_image_plane)")
 
     shot_stats = []

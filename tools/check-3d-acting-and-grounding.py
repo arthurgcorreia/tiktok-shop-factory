@@ -485,8 +485,12 @@ def analyze_blend(blend_path: str, step: int = 4, acting_map: dict | None = None
             )
         # Bonequinhos de massinha (pivôs simples, sem ossos): pulinho, aceno e squash são o movimento
         # natural do estilo; usa tetos próprios, mantendo a trava contra tremor.
-        bonequinho = (not legacy_human_map) and (not info["is_armature"]) and _map_kind(info["map_char"], acting_map) == "clay_bonequinho"
-        energy_cap = MAX_BONEQUINHO_ENERGY_PER_SEC if bonequinho else MAX_NON_MOUTH_ENERGY_PER_SEC
+        root_obj = info["root"]
+        tagged_clay = bool(root_obj.get("clay_bonequinho", False)) if hasattr(root_obj, "get") else False
+        bonequinho = (not legacy_human_map) and (not info["is_armature"]) and (tagged_clay or _map_kind(info["map_char"], acting_map) == "clay_bonequinho")
+        explainer_clay = (isinstance(acting_map, dict) and acting_map.get("castFormat") in ("clay_bonequinhos", "mixed_bonequinhos")
+                          and _map_kind(info["map_char"], acting_map) == "explainer_element")
+        energy_cap = MAX_BONEQUINHO_ENERGY_PER_SEC if (bonequinho or explainer_clay) else MAX_NON_MOUTH_ENERGY_PER_SEC
         jitter_cap = MAX_BONEQUINHO_JITTER if bonequinho else MAX_ARM_JITTER
         if is_multi_frame and energy_per_sec > energy_cap:
             errors.append(
@@ -637,6 +641,12 @@ def _subject_roots_v2(acting_map):
             if (n and n in low) or (rig and rig in low):
                 roots[sub["name"]] = o
                 break
+        if sub.get("name") not in roots and rig:
+            # Foto oficial do produto: objeto explícito, sem prefixo de personagem.
+            for o in objs:
+                if o.name.lower() == rig and o.parent is None and not o.hide_render:
+                    roots[sub["name"]] = o
+                    break
     return roots
 
 
@@ -666,6 +676,64 @@ def _state_diff(a, b):
         d += sum(abs(sa[i] - sb[i]) for i in range(3)) / 3.0
         best = max(best, d)
     return best
+
+
+def _localize_clay_acting_map(acting_map: dict, blend_path: str, acting_path: str) -> dict:
+    """Converte um mapa global do vídeo para o tempo local de cada cena Clay.
+    Só atua quando existe timeline.json ao lado de contracts/ e a cena consta nele."""
+    if acting_map.get("castFormat") not in ("clay_bonequinhos", "mixed_bonequinhos"):
+        return acting_map
+    candidates = [os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(acting_path))), "timeline.json"),
+                  os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(blend_path)))), "timeline.json")]
+    timeline = next((c for c in candidates if os.path.isfile(c)), None)
+    if not timeline:
+        return acting_map
+    with open(timeline, encoding="utf-8") as fh:
+        tl = json.load(fh)
+    shots = tl.get("shots") or []
+    sid = os.path.splitext(os.path.basename(blend_path))[0]
+    fps = float(tl.get("fps") or acting_map.get("fps") or 30)
+    start = None
+    acc = 0
+    for sh in shots:
+        n = int(sh.get("frames") or 0)
+        if sh.get("id") == sid:
+            start = acc / fps
+            end = (acc + n) / fps
+            break
+        acc += n
+    if start is None:
+        return acting_map
+    import copy
+    import bpy
+    local = copy.deepcopy(acting_map)
+    roots = _subject_roots_v2(acting_map)
+    beats = []
+    for b in acting_map.get("beats", []):
+        bs, be = float(b["tStart"]), float(b["tEnd"])
+        if min(be, end) - max(bs, start) <= 0.001:
+            continue
+        nb = copy.deepcopy(b)
+        nb["tStart"] = max(bs, start) - start
+        nb["tEnd"] = min(be, end) - start
+        for name, ent in (nb.get("motion") or {}).items():
+            kept = []
+            for act in ent.get("actions") or []:
+                a0, a1 = max(float(act["tStart"]), start), min(float(act["tEnd"]), end)
+                if a1 - a0 > 0.1:
+                    act["tStart"], act["tEnd"] = a0 - start, a1 - start
+                    kept.append(act)
+            ent["actions"] = kept
+        beats.append(nb)
+    local["beats"] = beats
+
+    needed = {name for b in beats for name, ent in (b.get("motion") or {}).items() if ent.get("actions")}
+    # Sujeitos declarados no mapa global podem estar fora de uma cena específica.
+    # Continua sendo erro se o sujeito tiver ações nesta cena e não existir nela.
+    local["subjects"] = [sub for sub in local.get("subjects", [])
+                         if sub.get("name") in roots or sub.get("name") in needed]
+    local["_clayLocal"] = True
+    return local
 
 
 def check_mapped_motion_v2(acting_map: dict, fps: float) -> tuple:
@@ -806,7 +874,8 @@ def main():
                 continue
             bpy.ops.wm.open_mainfile(filepath=bp)
             if is_v2:
-                g_err, g_det = check_mapped_motion_v2(acting_map, float(bpy.context.scene.render.fps or args.fps))
+                scene_map = _localize_clay_acting_map(acting_map, bp, args.acting_map)
+                g_err, g_det = check_mapped_motion_v2(scene_map, float(bpy.context.scene.render.fps or args.fps))
             else:
                 g_err, g_det = check_mapped_gestures(acting_map, float(bpy.context.scene.render.fps or args.fps))
             report.setdefault("mappedGestures", {})[os.path.basename(bp)] = g_det

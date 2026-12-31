@@ -226,6 +226,45 @@ def build_deliverable(P, qa_passed=None, dry=False):
     return d
 
 
+def qa_manual_clay(P, old, dry=False):
+    """QA de montagem própria com bonequinhos: preserva os metadados escritos à mão."""
+    if dry:
+        log("dry-run: rodaria QA preservando o deliverable.json existente", kind="warn")
+        return
+    plan_rel = old.get("sfxPlan") or "audio/out/plan.json"
+    voice = P.p("audio", "vo_offset.wav")
+    if not os.path.isfile(voice):
+        voice = P.p("audio", "out", "stems", "voice.wav")
+    script = " ".join(x.get("text", "") for x in (old.get("narrationPlan") or {}).get("lines", [])).strip()
+    args = [_py(), os.path.join(TOOLS, "audio-qa.py"), "critique", P.p("video.mp4"),
+            "--plan", P.p(*plan_rel.split("/")), "--voice", voice, "--video", P.p("video.mp4"),
+            "--fps", str(C.get("video.fps") or 30), "--out", P.p("qa", "audio")]
+    if script:
+        args += ["--script", script]
+    music = P.p("audio", "out", "stems", "music.wav")
+    if os.path.isfile(music):
+        args += ["--music", music]
+    run(args, check=False)
+    rep = read_json(P.p("qa", "audio", "report.json"), {}) or {}
+    old["audioQaPassed"] = rep.get("passed") is True
+    old["audioQaReport"] = "qa/audio/report.json"
+    old["sfxPlan"] = plan_rel
+    if isinstance(old.get("prerenderChecks"), dict):
+        old["prerenderChecks"]["audioQaPassed"] = old["audioQaPassed"]
+    write_json(P.p("deliverable.json"), old)
+    if rep.get("passed") is not True:
+        raise StageError("audio-qa reprovou: veja work/%s/qa/audio/report.md" % P.slug)
+    p = run([node(), os.path.join(TOOLS, "validate-deliverable.mjs"), P.root], check=False, capture=True)
+    print(p.stdout[-4000:])
+    if p.returncode != 0:
+        raise StageError("validate-deliverable reprovou (veja acima)")
+    vis = run([sys.executable, os.path.join(TOOLS, "visual-reference-qa.py"), P.root], check=False, capture=True)
+    print((vis.stdout or "")[-2000:])
+    if vis.returncode != 0:
+        raise StageError("visual-reference-qa reprovou (veja acima)")
+    log("QA PASSOU", kind="ok")
+
+
 def qa(P, dry=False):
     if _new_aura_project(P):
         old = read_json(P.p("deliverable.json"), {}) or {}
@@ -254,6 +293,12 @@ def qa(P, dry=False):
             raise StageError("visual-reference-qa reprovou (veja acima)")
         log("QA PASSOU", kind="ok")
         return
+    old_manual = read_json(P.p("deliverable.json"), {}) or {}
+    if (old_manual.get("castFormat") in ("clay_bonequinhos", "mixed_bonequinhos")
+            and old_manual.get("narrationPlan")
+            and not os.path.isfile(P.p("audio", "vo_offset.wav"))
+            and os.path.isfile(P.p("audio", "out", "stems", "voice.wav"))):
+        return qa_manual_clay(P, old_manual, dry=dry)
     build_deliverable(P, dry=dry)
     if dry:
         log("dry-run: rodaria audio-qa critique e validate-deliverable em %s" % os.path.relpath(P.root, C.REPO), kind="warn"); return

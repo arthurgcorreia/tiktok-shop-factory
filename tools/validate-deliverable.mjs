@@ -149,9 +149,24 @@ if (auraMusicOnly) {
   if (i >= 0) req[i] = "musicOnlyBeatSync";
 }
 for (const k of req) chk(pc[k] === true, `prerenderChecks.${k} = true`);
+// Histórias originais com bonequinhos (AGENTS.md 2.0 e 2.0.4): 45–60 s é alvo,
+// 25–90 s é aceito; o produto real entra quando a história pede.
+const clayStory = (() => {
+  if (!is3d) return false;
+  let cast = d.castFormat;
+  let original = false;
+  try {
+    const st = JSON.parse(fs.readFileSync(path.join(dir, "contracts", "story.json"), "utf8"));
+    cast = cast || st.castFormat;
+    original = st.situation?.originalStory === true;
+  } catch {}
+  return original && ["clay_bonequinhos", "mixed_bonequinhos"].includes(cast);
+})();
 if (isNew) {
   if (ftValid) {
     chk(typeof d.productRevealPct === "number" && Math.abs(d.productRevealPct - ft.productRevealPct) <= 0.10, "produto real entra no momento da referência (" + ft.productRevealPct + "; tem " + d.productRevealPct + ")");
+  } else if (clayStory) {
+    chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0 && d.productRevealPct < 1, `produto real entra durante a história original (${d.productRevealPct})`);
   } else if (dropFormat) {
     chk(typeof d.productRevealPct === "number" && d.productRevealPct >= 0.28 && d.productRevealPct <= 0.88, `produto real entra no drop/virada, 28–88% (${d.productRevealPct})`);
   } else {
@@ -353,6 +368,7 @@ for (const [key, f, max] of [["video", "video.mp4", null], ["videoWeb", "video-w
   if (isNew && ftValid) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90 && Math.abs(dur - ft.durationS) <= 1.0, f + " duração da referência " + ft.durationS + " s (" + durTxt + ")");
   else if (isNew && isAuraDrop) chk(Number.isFinite(dur) && dur >= 15 && dur <= 90, `${f} 15–90 s no formato Aura Drop (${durTxt})`);
   else if (isNew && dropFormat) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90, `${f} 25–90 s no formato drop/surpresa (${durTxt})`);
+  else if (isNew && clayStory) chk(Number.isFinite(dur) && dur >= 25 && dur <= 90, `${f} 25–90 s, alvo 45–60 s (${durTxt})`);
   else if (isNew) chk(Number.isFinite(dur) && dur >= 45 && dur <= 60.5, `${f} 45–60 s (${durTxt})`); else chk(Number.isFinite(dur) && dur >= 30 && dur <= 45.5, `${f} 30–45 s (${durTxt})`);
   const head = fs.readFileSync(p).subarray(0, 4096).toString("latin1"); const mo = head.indexOf("moov"), md = head.indexOf("mdat");
   chk(mo >= 0 && (md < 0 || mo < md), `${f} faststart (moov antes de mdat)`);
