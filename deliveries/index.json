@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "camiseta-canelada-3d-v2",
+      "productName": "Camiseta Masculina Canelada estilo Americana RAPPER Blusa Camisa Slim Americana Justa Ao Corpo",
+      "caption": "A roupa mudou tudo na foto do aniversário de namoro 👀 #tiktokshopbrasil #modamasculina #camiseta #estilo #casal",
+      "cartCta": "CAMISETA CANELADA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-01T19:41:13Z",
+      "commitSha": "7d80765835af2037ebceb353fc45c562e58f94ee",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7839167,
+      "videoSha1": "ba061bc62dd644884a85939956c839c1b86c4b95",
+      "coverBytes": 196428,
+      "coverSha1": "4fffa3e8c6f85e371a7f778a1a8029c523234d3b",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@gabi.angelless/video/7711418966794718471"
+    },
+    {
       "id": "camiseta-canelada-3d-v1",
       "productName": "Camiseta Masculina Canelada estilo Americana RAPPER Blusa Camisa Slim Americana Justa Ao Corpo",
       "caption": "A roupa mudou tudo na foto do aniversário de namoro 👀 #tiktokshopbrasil #modamasculina #camiseta #estilo #casal",
