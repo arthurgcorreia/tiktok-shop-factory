@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "mascara-dormir-fone-bluetooth-3d-v2",
+      "productName": "Tapa Olho Máscara Dormir Fone De Ouvido Bluetooth Confortável",
+      "caption": "Seu amor acorda cedinho e você só quer dormir? Olha essa máscara 😴 #tiktokshopbrasil #sono #dormirbem #achadinhos #casal",
+      "cartCta": "MÁSCARA DE DORMIR AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-01T20:18:29Z",
+      "commitSha": "713e11d924af93e6707b0fd339a04382c5027e30",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 8030157,
+      "videoSha1": "fe07a6aa34840d499ba583afb8d750a6bb933c02",
+      "coverBytes": 211794,
+      "coverSha1": "520fcfde1e69337e9235c2bd5c7dad9a3f50ef1b",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@05gate/video/7722171819683335444"
+    },
+    {
       "id": "camiseta-canelada-3d-v2",
       "productName": "Camiseta Masculina Canelada estilo Americana RAPPER Blusa Camisa Slim Americana Justa Ao Corpo",
       "caption": "A roupa mudou tudo na foto do aniversário de namoro 👀 #tiktokshopbrasil #modamasculina #camiseta #estilo #casal",
