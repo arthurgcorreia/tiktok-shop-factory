@@ -1,0 +1,1360 @@
+{
+  "fps": 30,
+  "duration": 54.36666666666667,
+  "voice": "/var/tmp/slot1-20270101/work/mascara-dormir-fone-bluetooth-3d-v1/audio/narration.wav",
+  "music": "/var/tmp/slot1-20270101/assets/music/lofi-bed-v1.mp3",
+  "words": [
+    {
+      "text": "Sete",
+      "start": 0.0,
+      "end": 0.611
+    },
+    {
+      "text": "da",
+      "start": 0.611,
+      "end": 0.685
+    },
+    {
+      "text": "manhã",
+      "start": 0.685,
+      "end": 1.0
+    },
+    {
+      "text": "do",
+      "start": 1.0,
+      "end": 1.148
+    },
+    {
+      "text": "Ano",
+      "start": 1.148,
+      "end": 1.241
+    },
+    {
+      "text": "Novo,",
+      "start": 1.241,
+      "end": 1.685
+    },
+    {
+      "text": "e",
+      "start": 2.056,
+      "end": 2.13
+    },
+    {
+      "text": "o",
+      "start": 2.13,
+      "end": 2.204
+    },
+    {
+      "text": "Dudu",
+      "start": 2.204,
+      "end": 2.444
+    },
+    {
+      "text": "abriu",
+      "start": 2.444,
+      "end": 2.759
+    },
+    {
+      "text": "a",
+      "start": 2.759,
+      "end": 2.815
+    },
+    {
+      "text": "cortina",
+      "start": 2.815,
+      "end": 3.222
+    },
+    {
+      "text": "como",
+      "start": 3.222,
+      "end": 3.426
+    },
+    {
+      "text": "se",
+      "start": 3.426,
+      "end": 3.556
+    },
+    {
+      "text": "fosse",
+      "start": 3.556,
+      "end": 3.778
+    },
+    {
+      "text": "o",
+      "start": 3.778,
+      "end": 4.093
+    },
+    {
+      "text": "dono",
+      "start": 4.093,
+      "end": 4.315
+    },
+    {
+      "text": "do",
+      "start": 4.315,
+      "end": 4.444
+    },
+    {
+      "text": "sol!",
+      "start": 4.444,
+      "end": 4.796
+    },
+    {
+      "text": "A",
+      "start": 5.259,
+      "end": 5.37
+    },
+    {
+      "text": "meta",
+      "start": 5.37,
+      "end": 5.537
+    },
+    {
+      "text": "dele",
+      "start": 5.537,
+      "end": 5.944
+    },
+    {
+      "text": "era",
+      "start": 5.944,
+      "end": 6.13
+    },
+    {
+      "text": "acordar",
+      "start": 6.13,
+      "end": 6.481
+    },
+    {
+      "text": "cedo",
+      "start": 6.481,
+      "end": 6.944
+    },
+    {
+      "text": "e",
+      "start": 6.944,
+      "end": 7.037
+    },
+    {
+      "text": "fazer",
+      "start": 7.037,
+      "end": 7.296
+    },
+    {
+      "text": "café",
+      "start": 7.296,
+      "end": 7.63
+    },
+    {
+      "text": "com",
+      "start": 7.63,
+      "end": 7.852
+    },
+    {
+      "text": "música.",
+      "start": 7.852,
+      "end": 8.278
+    },
+    {
+      "text": "A",
+      "start": 8.722,
+      "end": 8.796
+    },
+    {
+      "text": "da",
+      "start": 8.796,
+      "end": 8.889
+    },
+    {
+      "text": "Clara",
+      "start": 8.889,
+      "end": 9.185
+    },
+    {
+      "text": "era",
+      "start": 9.185,
+      "end": 9.574
+    },
+    {
+      "text": "dormir",
+      "start": 9.574,
+      "end": 9.852
+    },
+    {
+      "text": "mais",
+      "start": 9.852,
+      "end": 10.167
+    },
+    {
+      "text": "um",
+      "start": 10.167,
+      "end": 10.37
+    },
+    {
+      "text": "pouquinho.",
+      "start": 10.37,
+      "end": 10.667
+    },
+    {
+      "text": "Ela",
+      "start": 11.185,
+      "end": 11.315
+    },
+    {
+      "text": "jogou",
+      "start": 11.315,
+      "end": 11.722
+    },
+    {
+      "text": "o",
+      "start": 11.722,
+      "end": 11.833
+    },
+    {
+      "text": "travesseiro",
+      "start": 11.833,
+      "end": 12.278
+    },
+    {
+      "text": "na",
+      "start": 12.278,
+      "end": 12.37
+    },
+    {
+      "text": "cabeça,",
+      "start": 12.37,
+      "end": 12.87
+    },
+    {
+      "text": "mas",
+      "start": 13.148,
+      "end": 13.296
+    },
+    {
+      "text": "não",
+      "start": 13.296,
+      "end": 13.537
+    },
+    {
+      "text": "rolou,",
+      "start": 13.537,
+      "end": 13.926
+    },
+    {
+      "text": "mano:",
+      "start": 14.204,
+      "end": 14.241
+    },
+    {
+      "text": "era",
+      "start": 14.5,
+      "end": 14.63
+    },
+    {
+      "text": "claridade",
+      "start": 14.63,
+      "end": 15.241
+    },
+    {
+      "text": "e",
+      "start": 15.241,
+      "end": 15.63
+    },
+    {
+      "text": "som",
+      "start": 15.63,
+      "end": 15.981
+    },
+    {
+      "text": "ao",
+      "start": 15.981,
+      "end": 16.148
+    },
+    {
+      "text": "mesmo",
+      "start": 16.148,
+      "end": 16.444
+    },
+    {
+      "text": "tempo.",
+      "start": 16.444,
+      "end": 16.944
+    },
+    {
+      "text": "Mesmo",
+      "start": 17.259,
+      "end": 17.63
+    },
+    {
+      "text": "com",
+      "start": 17.63,
+      "end": 17.778
+    },
+    {
+      "text": "o",
+      "start": 17.778,
+      "end": 17.907
+    },
+    {
+      "text": "olho",
+      "start": 17.907,
+      "end": 18.037
+    },
+    {
+      "text": "fechado,",
+      "start": 18.037,
+      "end": 18.574
+    },
+    {
+      "text": "parte",
+      "start": 18.796,
+      "end": 19.019
+    },
+    {
+      "text": "da",
+      "start": 19.019,
+      "end": 19.167
+    },
+    {
+      "text": "luz",
+      "start": 19.167,
+      "end": 19.352
+    },
+    {
+      "text": "atravessa",
+      "start": 19.352,
+      "end": 20.037
+    },
+    {
+      "text": "a",
+      "start": 20.037,
+      "end": 20.241
+    },
+    {
+      "text": "pálpebra.",
+      "start": 20.241,
+      "end": 20.611
+    },
+    {
+      "text": "E",
+      "start": 20.889,
+      "end": 20.981
+    },
+    {
+      "text": "o",
+      "start": 20.981,
+      "end": 21.056
+    },
+    {
+      "text": "ouvido",
+      "start": 21.056,
+      "end": 21.444
+    },
+    {
+      "text": "continua",
+      "start": 21.444,
+      "end": 21.981
+    },
+    {
+      "text": "captando",
+      "start": 21.981,
+      "end": 22.463
+    },
+    {
+      "text": "sons",
+      "start": 22.463,
+      "end": 22.741
+    },
+    {
+      "text": "durante",
+      "start": 22.741,
+      "end": 23.148
+    },
+    {
+      "text": "o",
+      "start": 23.148,
+      "end": 23.352
+    },
+    {
+      "text": "sono.",
+      "start": 23.352,
+      "end": 23.537
+    },
+    {
+      "text": "Ele",
+      "start": 23.926,
+      "end": 24.056
+    },
+    {
+      "text": "tentou",
+      "start": 24.056,
+      "end": 24.352
+    },
+    {
+      "text": "pedir",
+      "start": 24.352,
+      "end": 24.593
+    },
+    {
+      "text": "desculpa",
+      "start": 24.593,
+      "end": 25.167
+    },
+    {
+      "text": "com",
+      "start": 25.167,
+      "end": 25.315
+    },
+    {
+      "text": "um",
+      "start": 25.315,
+      "end": 25.5
+    },
+    {
+      "text": "abracinho.",
+      "start": 25.5,
+      "end": 26.0
+    },
+    {
+      "text": "A",
+      "start": 26.0,
+      "end": 26.463
+    },
+    {
+      "text": "Clara",
+      "start": 26.463,
+      "end": 26.704
+    },
+    {
+      "text": "avisou:",
+      "start": 26.704,
+      "end": 27.13
+    },
+    {
+      "text": "carinho",
+      "start": 27.481,
+      "end": 27.852
+    },
+    {
+      "text": "só",
+      "start": 27.852,
+      "end": 28.222
+    },
+    {
+      "text": "depois",
+      "start": 28.222,
+      "end": 28.556
+    },
+    {
+      "text": "de",
+      "start": 28.556,
+      "end": 28.759
+    },
+    {
+      "text": "dormir!",
+      "start": 28.759,
+      "end": 29.0
+    },
+    {
+      "text": "Então",
+      "start": 29.426,
+      "end": 29.685
+    },
+    {
+      "text": "ele",
+      "start": 29.685,
+      "end": 30.037
+    },
+    {
+      "text": "mudou",
+      "start": 30.037,
+      "end": 30.389
+    },
+    {
+      "text": "o",
+      "start": 30.389,
+      "end": 30.574
+    },
+    {
+      "text": "jogo.",
+      "start": 30.574,
+      "end": 30.796
+    },
+    {
+      "text": "Deu",
+      "start": 31.222,
+      "end": 31.352
+    },
+    {
+      "text": "pra",
+      "start": 31.352,
+      "end": 31.519
+    },
+    {
+      "text": "ela",
+      "start": 31.519,
+      "end": 31.741
+    },
+    {
+      "text": "essa",
+      "start": 31.741,
+      "end": 31.963
+    },
+    {
+      "text": "máscara",
+      "start": 31.963,
+      "end": 32.444
+    },
+    {
+      "text": "de",
+      "start": 32.444,
+      "end": 32.593
+    },
+    {
+      "text": "dormir",
+      "start": 32.593,
+      "end": 32.889
+    },
+    {
+      "text": "com",
+      "start": 32.889,
+      "end": 33.093
+    },
+    {
+      "text": "fone",
+      "start": 33.093,
+      "end": 33.37
+    },
+    {
+      "text": "Bluetooth,",
+      "start": 33.37,
+      "end": 33.741
+    },
+    {
+      "text": "que",
+      "start": 34.167,
+      "end": 34.222
+    },
+    {
+      "text": "cobre",
+      "start": 34.222,
+      "end": 34.435
+    },
+    {
+      "text": "os",
+      "start": 34.435,
+      "end": 34.648
+    },
+    {
+      "text": "olhos",
+      "start": 34.648,
+      "end": 34.926
+    },
+    {
+      "text": "e",
+      "start": 34.926,
+      "end": 35.222
+    },
+    {
+      "text": "toca",
+      "start": 35.222,
+      "end": 35.426
+    },
+    {
+      "text": "música",
+      "start": 35.426,
+      "end": 35.833
+    },
+    {
+      "text": "só",
+      "start": 35.833,
+      "end": 36.259
+    },
+    {
+      "text": "pra",
+      "start": 36.259,
+      "end": 36.426
+    },
+    {
+      "text": "quem",
+      "start": 36.426,
+      "end": 36.556
+    },
+    {
+      "text": "usa.",
+      "start": 36.556,
+      "end": 36.889
+    },
+    {
+      "text": "O",
+      "start": 37.204,
+      "end": 37.278
+    },
+    {
+      "text": "tecido",
+      "start": 37.278,
+      "end": 37.667
+    },
+    {
+      "text": "tem",
+      "start": 37.667,
+      "end": 37.852
+    },
+    {
+      "text": "noventa",
+      "start": 37.852,
+      "end": 38.104
+    },
+    {
+      "text": "e",
+      "start": 38.104,
+      "end": 38.356
+    },
+    {
+      "text": "cinco",
+      "start": 38.356,
+      "end": 38.607
+    },
+    {
+      "text": "por",
+      "start": 38.607,
+      "end": 38.859
+    },
+    {
+      "text": "cento",
+      "start": 38.859,
+      "end": 39.111
+    },
+    {
+      "text": "de",
+      "start": 39.111,
+      "end": 39.352
+    },
+    {
+      "text": "algodão.",
+      "start": 39.352,
+      "end": 39.722
+    },
+    {
+      "text": "Segundo",
+      "start": 40.056,
+      "end": 40.296
+    },
+    {
+      "text": "o",
+      "start": 40.296,
+      "end": 40.426
+    },
+    {
+      "text": "anúncio,",
+      "start": 40.426,
+      "end": 40.759
+    },
+    {
+      "text": "toca",
+      "start": 40.981,
+      "end": 41.148
+    },
+    {
+      "text": "mais",
+      "start": 41.148,
+      "end": 41.481
+    },
+    {
+      "text": "de",
+      "start": 41.481,
+      "end": 41.722
+    },
+    {
+      "text": "dez",
+      "start": 41.722,
+      "end": 42.056
+    },
+    {
+      "text": "horas.",
+      "start": 42.056,
+      "end": 42.389
+    },
+    {
+      "text": "Clara",
+      "start": 42.926,
+      "end": 43.13
+    },
+    {
+      "text": "voltou",
+      "start": 43.13,
+      "end": 43.63
+    },
+    {
+      "text": "a",
+      "start": 43.63,
+      "end": 43.722
+    },
+    {
+      "text": "relaxar",
+      "start": 43.722,
+      "end": 44.148
+    },
+    {
+      "text": "com",
+      "start": 44.148,
+      "end": 44.296
+    },
+    {
+      "text": "a",
+      "start": 44.296,
+      "end": 44.37
+    },
+    {
+      "text": "playlist",
+      "start": 44.37,
+      "end": 44.593
+    },
+    {
+      "text": "dela,",
+      "start": 44.593,
+      "end": 45.074
+    },
+    {
+      "text": "e",
+      "start": 45.37,
+      "end": 45.407
+    },
+    {
+      "text": "o",
+      "start": 45.407,
+      "end": 45.463
+    },
+    {
+      "text": "Dudu",
+      "start": 45.463,
+      "end": 45.741
+    },
+    {
+      "text": "tomou",
+      "start": 45.741,
+      "end": 46.111
+    },
+    {
+      "text": "café",
+      "start": 46.111,
+      "end": 46.426
+    },
+    {
+      "text": "em",
+      "start": 46.426,
+      "end": 46.648
+    },
+    {
+      "text": "paz.",
+      "start": 46.648,
+      "end": 46.833
+    },
+    {
+      "text": "Recuperou",
+      "start": 47.352,
+      "end": 47.833
+    },
+    {
+      "text": "a",
+      "start": 47.833,
+      "end": 47.981
+    },
+    {
+      "text": "aura",
+      "start": 47.981,
+      "end": 48.204
+    },
+    {
+      "text": "inteira!",
+      "start": 48.204,
+      "end": 48.907
+    },
+    {
+      "text": "Toca",
+      "start": 49.278,
+      "end": 49.463
+    },
+    {
+      "text": "em",
+      "start": 49.463,
+      "end": 49.574
+    },
+    {
+      "text": "máscara",
+      "start": 49.574,
+      "end": 49.907
+    },
+    {
+      "text": "de",
+      "start": 49.907,
+      "end": 50.074
+    },
+    {
+      "text": "dormir",
+      "start": 50.074,
+      "end": 50.333
+    },
+    {
+      "text": "aqui",
+      "start": 50.333,
+      "end": 50.556
+    },
+    {
+      "text": "embaixo.",
+      "start": 50.556,
+      "end": 50.944
+    },
+    {
+      "text": "Você",
+      "start": 50.944,
+      "end": 51.5
+    },
+    {
+      "text": "acorda",
+      "start": 51.5,
+      "end": 51.889
+    },
+    {
+      "text": "cedo",
+      "start": 51.889,
+      "end": 52.278
+    },
+    {
+      "text": "ou",
+      "start": 52.278,
+      "end": 52.611
+    },
+    {
+      "text": "dorme",
+      "start": 52.611,
+      "end": 53.0
+    },
+    {
+      "text": "até",
+      "start": 53.0,
+      "end": 53.13
+    },
+    {
+      "text": "tarde?",
+      "start": 53.13,
+      "end": 53.5
+    }
+  ],
+  "events": [
+    {
+      "t": 0.0667,
+      "type": "hook",
+      "label": "Início do plano s01",
+      "levelDb": 0.0
+    },
+    {
+      "t": 1.0,
+      "type": "slide_out",
+      "label": "Cortinas terminam de abrir",
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "anchor": "peak",
+      "levelDb": -7
+    },
+    {
+      "t": 1.6333,
+      "type": "click",
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "t": 2.7667,
+      "type": "click",
+      "label": "Dudu: Vira o rosto para a câmera e acena com o braço direito aberto",
+      "levelDb": -3.0
+    },
+    {
+      "t": 4.0667,
+      "type": "click",
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "t": 5.0333,
+      "type": "transition",
+      "label": "Início do plano s02"
+    },
+    {
+      "t": 5.5,
+      "type": "popup",
+      "label": "Dudu: Aponta para a caneca sobre o criado-mudo e inclina o tronco nessa direção",
+      "file": "popup/popup-bubble-pop-ov1.wav"
+    },
+    {
+      "t": 7.1,
+      "type": "click",
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "t": 8.1,
+      "type": "click",
+      "label": "Dudu: Volta o olhar para Clara e assente sorrindo",
+      "levelDb": -6.0
+    },
+    {
+      "t": 8.4667,
+      "type": "click",
+      "label": "Clara: Olha para Dudu, inclina levemente a cabeça e muda para expressão cansada"
+    },
+    {
+      "t": 10.9333,
+      "type": "transition",
+      "label": "Início do plano s03"
+    },
+    {
+      "t": 11.5,
+      "type": "slide_in",
+      "label": "Travesseiro se move"
+    },
+    {
+      "t": 11.8333,
+      "type": "popup",
+      "label": "Aparição detectada no vídeo",
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "levelDb": -7
+    },
+    {
+      "t": 12.2,
+      "type": "impact",
+      "label": "Travesseiro pousa na cama"
+    },
+    {
+      "t": 13.0333,
+      "type": "click",
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "t": 13.4,
+      "type": "transition",
+      "label": "Mudança de enquadramento s03",
+      "anchor": "peak",
+      "file": "transition/slide-swipe-whoosh-ov9.wav"
+    },
+    {
+      "t": 14.3333,
+      "type": "click",
+      "label": "Clara: Vira a cabeça e o olhar para Dudu com sobrancelhas tensas"
+    },
+    {
+      "t": 15.7,
+      "type": "camera_move",
+      "label": "Câmera: s03 em movimento",
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "levelDb": -6,
+      "anchor": "peak"
+    },
+    {
+      "t": 17.1,
+      "type": "transition",
+      "label": "Início do plano s04"
+    },
+    {
+      "t": 18.9,
+      "type": "camera_move",
+      "label": "Câmera: s04 em movimento",
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "levelDb": -6,
+      "anchor": "peak"
+    },
+    {
+      "t": 20.6667,
+      "type": "popup",
+      "label": "Ondas sonoras",
+      "file": "popup/popup-hollow-pop-ov2.wav"
+    },
+    {
+      "t": 22.2,
+      "type": "camera_move",
+      "label": "Câmera: s04 em movimento",
+      "file": "transition/slide-swipe-whoosh-ov9.wav",
+      "levelDb": -14.0
+    },
+    {
+      "t": 23.7333,
+      "type": "transition",
+      "label": "Início do plano s05"
+    },
+    {
+      "t": 23.9667,
+      "type": "slide_in",
+      "label": "Dudu: Abre os braços e inclina o tronco para Clara, oferecendo um abraço"
+    },
+    {
+      "t": 25.5667,
+      "type": "click",
+      "label": "Dudu: retorno do gesto",
+      "levelDb": -4.0
+    },
+    {
+      "t": 26.5667,
+      "type": "popup",
+      "label": "Clara: Levanta uma mão à frente do corpo, negando calmamente, e sorri de leve",
+      "file": "popup/popup-mouth-pop-ov3.wav"
+    },
+    {
+      "t": 28.0667,
+      "type": "click",
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "t": 29.1667,
+      "type": "popup",
+      "label": "Dudu: Levanta a mão e aponta para fora, com sorriso",
+      "file": "popup/popup-bubble-pop-ov1.wav"
+    },
+    {
+      "t": 30.2667,
+      "type": "click",
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "t": 31.0,
+      "type": "reveal",
+      "label": "Início do plano s06",
+      "levelDb": -1.0
+    },
+    {
+      "t": 31.2333,
+      "type": "click",
+      "label": "Clara: Olha para a foto oficial e sorri surpresa"
+    },
+    {
+      "t": 32.5667,
+      "type": "camera_move",
+      "label": "Câmera: s06 em movimento",
+      "file": "transition/slide-swipe-whoosh-ov9.wav",
+      "levelDb": -18
+    },
+    {
+      "t": 33.9,
+      "type": "popup",
+      "label": "Clara: Aponta com o braço interno para a foto oficial, acompanhando com o tronco",
+      "file": "popup/popup-hollow-pop-ov2.wav"
+    },
+    {
+      "t": 35.6667,
+      "type": "click",
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "t": 37.0333,
+      "type": "transition",
+      "label": "Início do plano s07"
+    },
+    {
+      "t": 37.2,
+      "type": "rotate",
+      "label": "Vitrine oficial gira suavemente"
+    },
+    {
+      "t": 39.0333,
+      "type": "camera_move",
+      "label": "Câmera: s07 em movimento",
+      "file": "transition/slide-swipe-whoosh-ov9.wav",
+      "levelDb": -14.0
+    },
+    {
+      "t": 40.8333,
+      "type": "popup",
+      "label": "Câmera: s07 em movimento",
+      "file": "popup/popup-mouth-pop-ov3.wav"
+    },
+    {
+      "t": 42.6667,
+      "type": "transition",
+      "label": "Início do plano s08"
+    },
+    {
+      "t": 43.0667,
+      "type": "slide_in",
+      "label": "Clara: Balança suavemente o tronco e a cabeça para os lados, com olhos semicerrados por um instante"
+    },
+    {
+      "t": 44.8667,
+      "type": "click",
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "t": 46.5333,
+      "type": "particles",
+      "label": "Estrelas de aura"
+    },
+    {
+      "t": 48.1333,
+      "type": "click",
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "t": 49.1,
+      "type": "cta",
+      "label": "Início do plano s09"
+    },
+    {
+      "t": 49.2667,
+      "type": "popup",
+      "label": "Clara: Aponta para baixo, na direção do produto indicado",
+      "file": "popup/popup-bubble-pop-ov1.wav"
+    },
+    {
+      "t": 50.6333,
+      "type": "click",
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "t": 52.0,
+      "type": "popup",
+      "label": "Clara: Acena para a câmera com o braço externo e inclina a cabeça perguntando",
+      "file": "popup/popup-hollow-pop-ov2.wav"
+    },
+    {
+      "t": 53.3667,
+      "type": "click",
+      "label": "Clara: retorno do gesto"
+    }
+  ],
+  "sfxProfile": "padrao-v3",
+  "visualEvents": [
+    {
+      "type": "transition",
+      "t": 0.0667,
+      "label": "Início do plano s01"
+    },
+    {
+      "type": "slide_out",
+      "t": 1.0,
+      "label": "Cortinas terminam de abrir"
+    },
+    {
+      "type": "click",
+      "t": 1.6333,
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "type": "click",
+      "t": 2.7667,
+      "label": "Dudu: Vira o rosto para a câmera e acena com o braço direito aberto"
+    },
+    {
+      "type": "click",
+      "t": 4.0667,
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "type": "transition",
+      "t": 5.0333,
+      "label": "Início do plano s02"
+    },
+    {
+      "type": "popup",
+      "t": 5.5,
+      "label": "Dudu: Aponta para a caneca sobre o criado-mudo e inclina o tronco nessa direção"
+    },
+    {
+      "type": "click",
+      "t": 7.1,
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "type": "click",
+      "t": 8.1,
+      "label": "Dudu: Volta o olhar para Clara e assente sorrindo"
+    },
+    {
+      "type": "click",
+      "t": 8.4667,
+      "label": "Clara: Olha para Dudu, inclina levemente a cabeça e muda para expressão cansada"
+    },
+    {
+      "type": "transition",
+      "t": 10.9333,
+      "label": "Início do plano s03"
+    },
+    {
+      "type": "slide_in",
+      "t": 11.5,
+      "label": "Travesseiro se move"
+    },
+    {
+      "type": "popup",
+      "t": 11.8333,
+      "label": "Aparição detectada no vídeo"
+    },
+    {
+      "type": "impact",
+      "t": 12.2,
+      "label": "Travesseiro pousa na cama"
+    },
+    {
+      "type": "click",
+      "t": 13.0333,
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "type": "transition",
+      "t": 13.4,
+      "label": "Mudança de enquadramento s03"
+    },
+    {
+      "type": "click",
+      "t": 14.3333,
+      "label": "Clara: Vira a cabeça e o olhar para Dudu com sobrancelhas tensas"
+    },
+    {
+      "type": "camera_move",
+      "t": 15.7,
+      "label": "Câmera: s03 em movimento"
+    },
+    {
+      "type": "transition",
+      "t": 17.1,
+      "label": "Início do plano s04"
+    },
+    {
+      "type": "camera_move",
+      "t": 18.9,
+      "label": "Câmera: s04 em movimento"
+    },
+    {
+      "type": "popup",
+      "t": 20.6667,
+      "label": "Ondas sonoras"
+    },
+    {
+      "type": "camera_move",
+      "t": 22.2,
+      "label": "Câmera: s04 em movimento"
+    },
+    {
+      "type": "transition",
+      "t": 23.7333,
+      "label": "Início do plano s05"
+    },
+    {
+      "type": "slide_in",
+      "t": 23.9667,
+      "label": "Dudu: Abre os braços e inclina o tronco para Clara, oferecendo um abraço"
+    },
+    {
+      "type": "click",
+      "t": 25.5667,
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "type": "popup",
+      "t": 26.5667,
+      "label": "Clara: Levanta uma mão à frente do corpo, negando calmamente, e sorri de leve"
+    },
+    {
+      "type": "click",
+      "t": 28.0667,
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "type": "popup",
+      "t": 29.1667,
+      "label": "Dudu: Levanta a mão e aponta para fora, com sorriso"
+    },
+    {
+      "type": "click",
+      "t": 30.2667,
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "type": "transition",
+      "t": 31.0,
+      "label": "Início do plano s06"
+    },
+    {
+      "type": "click",
+      "t": 31.2333,
+      "label": "Clara: Olha para a foto oficial e sorri surpresa"
+    },
+    {
+      "type": "camera_move",
+      "t": 32.5667,
+      "label": "Câmera: s06 em movimento"
+    },
+    {
+      "type": "popup",
+      "t": 33.9,
+      "label": "Clara: Aponta com o braço interno para a foto oficial, acompanhando com o tronco"
+    },
+    {
+      "type": "click",
+      "t": 35.6667,
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "type": "transition",
+      "t": 37.0333,
+      "label": "Início do plano s07"
+    },
+    {
+      "type": "rotate",
+      "t": 37.2,
+      "label": "Vitrine oficial gira suavemente"
+    },
+    {
+      "type": "camera_move",
+      "t": 39.0333,
+      "label": "Câmera: s07 em movimento"
+    },
+    {
+      "type": "popup",
+      "t": 40.8333,
+      "label": "Câmera: s07 em movimento"
+    },
+    {
+      "type": "transition",
+      "t": 42.6667,
+      "label": "Início do plano s08"
+    },
+    {
+      "type": "slide_in",
+      "t": 43.0667,
+      "label": "Clara: Balança suavemente o tronco e a cabeça para os lados, com olhos semicerrados por um instante"
+    },
+    {
+      "type": "click",
+      "t": 44.8667,
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "type": "particles",
+      "t": 46.5333,
+      "label": "Estrelas de aura"
+    },
+    {
+      "type": "click",
+      "t": 48.1333,
+      "label": "Dudu: retorno do gesto"
+    },
+    {
+      "type": "transition",
+      "t": 49.1,
+      "label": "Início do plano s09"
+    },
+    {
+      "type": "popup",
+      "t": 49.2667,
+      "label": "Clara: Aponta para baixo, na direção do produto indicado"
+    },
+    {
+      "type": "click",
+      "t": 50.6333,
+      "label": "Clara: retorno do gesto"
+    },
+    {
+      "type": "popup",
+      "t": 52.0,
+      "label": "Clara: Acena para a câmera com o braço externo e inclina a cabeça perguntando"
+    },
+    {
+      "type": "click",
+      "t": 53.3667,
+      "label": "Clara: retorno do gesto"
+    }
+  ]
+}

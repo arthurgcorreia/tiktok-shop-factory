@@ -1,0 +1,704 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mascara-dormir-fone-bluetooth-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "script.json",
+      "timeline.json",
+      "subjects",
+      "staging"
+    ],
+    "notes": "Passe separado antes de animar, usando somente roteiro temporizado, personagens e posições. A narração é externa; ouvintes mantêm reações sutis. Bonequinhos usam expressões simples conforme AGENTS.md 2.0.4."
+  },
+  "subjects": [
+    {
+      "name": "Clara",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "moca_coque",
+      "personality": "Sonolenta, direta e bem-humorada"
+    },
+    {
+      "name": "Dudu",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "rapaz_barba_bone",
+      "personality": "Animado pela manhã e carinhoso"
+    },
+    {
+      "name": "Sentidos",
+      "subjectKind": "explainer_element",
+      "motionStyle": "transformation",
+      "variant": "manha_clara"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "variant": "foto_oficial"
+    }
+  ],
+  "staging": {
+    "setting": "Quarto de casal; Clara à esquerda em x=-0,72, Dudu à direita em x=0,72; vitrine com Clara à esquerda e foto oficial à direita",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0.0,
+      "tEnd": 5.033,
+      "motion": {
+        "Dudu": {
+          "role": "narrated",
+          "emotion": "empolgado",
+          "intent": "Celebrar a própria meta de acordar cedo",
+          "why": "Abertura com ação clara desde o primeiro frame",
+          "attention": {
+            "target": "janela, depois câmera"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre os dois braços para fora e estufa o tronco olhando a janela",
+              "tStart": 0.0,
+              "tEnd": 2.416,
+              "why": "Mostra a empolgação com a claridade"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "wave",
+              "what": "Vira o rosto para a câmera e acena com o braço direito aberto",
+              "tStart": 2.768,
+              "tEnd": 4.731,
+              "why": "Cumprimenta o novo dia antes de perceber o incômodo"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Clara": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 5.033,
+      "tEnd": 10.933,
+      "motion": {
+        "Dudu": {
+          "role": "narrated",
+          "emotion": "animado",
+          "intent": "Apresentar seus planos de café e música",
+          "why": "Conta o plano do personagem",
+          "attention": {
+            "target": "caneca de café"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "point",
+              "what": "Aponta para a caneca sobre o criado-mudo e inclina o tronco nessa direção",
+              "tStart": 5.505,
+              "tEnd": 7.865,
+              "why": "Indica a meta de fazer café"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "nod",
+              "what": "Volta o olhar para Clara e assente sorrindo",
+              "tStart": 8.101,
+              "tEnd": 9.635,
+              "why": "Percebe que ela está ao lado"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Clara": {
+          "role": "listener",
+          "emotion": "sonolenta",
+          "intent": "Mostrar que ainda quer dormir",
+          "why": "Reação cansada ao ouvir os planos do namorado",
+          "attention": {
+            "target": "Dudu"
+          },
+          "expression": "tired",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Olha para Dudu, inclina levemente a cabeça e muda para expressão cansada",
+              "tStart": 8.455,
+              "tEnd": 10.579,
+              "why": "Reage ao plano que atrapalha seu sono"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 10.933,
+      "tEnd": 17.1,
+      "motion": {
+        "Clara": {
+          "role": "narrated",
+          "emotion": "incomodada",
+          "intent": "Reclamar da claridade e do barulho",
+          "why": "Escalada do problema",
+          "attention": {
+            "target": "janela, depois Dudu"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre os braços para fora com tronco levemente inclinado para trás",
+              "tStart": 11.55,
+              "tEnd": 13.77,
+              "why": "Expressa frustração com a falta de resultado"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira a cabeça e o olhar para Dudu com sobrancelhas tensas",
+              "tStart": 14.325,
+              "tEnd": 16.483,
+              "why": "Pede que ele perceba o problema"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Dudu": {
+          "role": "listener",
+          "emotion": "surpreso",
+          "intent": "Entender que incomodou Clara",
+          "why": "Ovinte calmo que percebe o erro",
+          "attention": {
+            "target": "Clara"
+          },
+          "expression": "neutral",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira devagar para Clara, ergue as sobrancelhas e fica surpreso",
+              "tStart": 13.277,
+              "tEnd": 15.99,
+              "why": "Reage à reclamação da namorada"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 17.1,
+      "tEnd": 23.733,
+      "motion": {
+        "Sentidos": {
+          "role": "narrated",
+          "emotion": "didático",
+          "intent": "Explicar por que luz e som atrapalham o sono",
+          "why": "Close explicativo do fenômeno",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "neutral",
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "light",
+              "what": "A pálpebra fecha e parte dos pontos de luz atravessa até o olho",
+              "tStart": 17.233,
+              "tEnd": 20.549,
+              "why": "Mostra passagem parcial de luz"
+            },
+            {
+              "technique": "transformation",
+              "gesture": "sound",
+              "what": "Ondas sonoras avançam até a orelha estilizada",
+              "tStart": 20.682,
+              "tEnd": 23.468,
+              "why": "Mostra que o ouvido continua captando som"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Clara": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Dudu": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 23.733,
+      "tEnd": 31.0,
+      "motion": {
+        "Dudu": {
+          "role": "narrated",
+          "emotion": "arrependido",
+          "intent": "Pedir desculpas e depois ter uma ideia",
+          "why": "Virada da história",
+          "attention": {
+            "target": "Clara"
+          },
+          "expression": "neutral",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "hug",
+              "what": "Abre os braços e inclina o tronco para Clara, oferecendo um abraço",
+              "tStart": 23.951,
+              "tEnd": 26.349,
+              "why": "Pedido de desculpas carinhoso"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "point",
+              "what": "Levanta a mão e aponta para fora, com sorriso",
+              "tStart": 29.183,
+              "tEnd": 30.782,
+              "why": "Indica que encontrou uma solução"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Clara": {
+          "role": "listener",
+          "emotion": "decidida",
+          "intent": "Adiar o carinho até conseguir descansar",
+          "why": "Resposta divertida da namorada",
+          "attention": {
+            "target": "Dudu"
+          },
+          "expression": "neutral",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "stop",
+              "what": "Levanta uma mão à frente do corpo, negando calmamente, e sorri de leve",
+              "tStart": 26.567,
+              "tEnd": 28.82,
+              "why": "Responde ao pedido de abraço"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 31.0,
+      "tEnd": 37.033,
+      "motion": {
+        "Clara": {
+          "role": "narrated",
+          "emotion": "curiosa e aliviada",
+          "intent": "Apresentar a máscara real",
+          "why": "Revelação do produto",
+          "attention": {
+            "target": "foto oficial do produto"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Olha para a foto oficial e sorri surpresa",
+              "tStart": 31.241,
+              "tEnd": 33.293,
+              "why": "Descoberta do produto"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "point",
+              "what": "Aponta com o braço interno para a foto oficial, acompanhando com o tronco",
+              "tStart": 33.896,
+              "tEnd": 36.551,
+              "why": "Direciona a atenção ao produto"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Dudu": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 37.033,
+      "tEnd": 42.667,
+      "motion": {
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "informativa",
+          "intent": "Mostrar outra foto oficial da mesma máscara",
+          "why": "Detalhar tecido e uso",
+          "attention": {
+            "target": "foto oficial do produto"
+          },
+          "expression": "neutral",
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "A foto oficial interna inclina-se suavemente sobre o suporte enquanto a câmera desliza",
+              "tStart": 37.202,
+              "tEnd": 42.385,
+              "why": "Permite ver o outro lado do produto real"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Clara": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Dudu": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 42.667,
+      "tEnd": 49.1,
+      "motion": {
+        "Clara": {
+          "role": "narrated",
+          "emotion": "relaxada",
+          "intent": "Aproveitar a tranquilidade",
+          "why": "Desfecho satisfatório",
+          "attention": {
+            "target": "câmera, depois Dudu"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "sway",
+              "what": "Balança suavemente o tronco e a cabeça para os lados, com olhos semicerrados por um instante",
+              "tStart": 43.053,
+              "tEnd": 45.755,
+              "why": "Relaxa ouvindo sua playlist"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "nod",
+              "what": "Olha para Dudu e assente sorrindo",
+              "tStart": 46.527,
+              "tEnd": 47.685,
+              "why": "Demonstra que aceitou as desculpas"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Dudu": {
+          "role": "listener",
+          "emotion": "aliviado",
+          "intent": "Comemorar discretamente a reconciliação",
+          "why": "Reação do parceiro ao desfecho",
+          "attention": {
+            "target": "Clara"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "wave",
+              "what": "Sorri e acena uma vez para fora com o braço direito",
+              "tStart": 46.655,
+              "tEnd": 48.843,
+              "why": "Mostra que recuperou a aura"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 49.1,
+      "tEnd": 54.367,
+      "motion": {
+        "Clara": {
+          "role": "narrated",
+          "emotion": "acolhedora",
+          "intent": "Convidar o público a ver o produto e comentar",
+          "why": "Chamada final",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "point",
+              "what": "Aponta para baixo, na direção do produto indicado",
+              "tStart": 49.258,
+              "tEnd": 51.312,
+              "why": "Acompanha a chamada para o produto"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "wave",
+              "what": "Acena para a câmera com o braço externo e inclina a cabeça perguntando",
+              "tStart": 51.997,
+              "tEnd": 54.051,
+              "why": "Acompanha a pergunta ao público"
+            }
+          ],
+          "rest": "Retorna suavemente à postura de repouso, com pés no chão, respiração discreta, piscadas e olhar mantido no foco sem tremor."
+        },
+        "Dudu": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Sentidos": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora_de_cena",
+          "intent": "Aguarda fora do enquadramento",
+          "why": "Mantém o foco no assunto deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    }
+  ]
+}

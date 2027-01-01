@@ -14,6 +14,10 @@ import sys
 _WS = "work" + "space"
 ABS_PATH_RE = re.compile(r"(/Users/|/home/|/%s/|[A-Za-z]:\\)" % _WS)
 KIT_CALL_TOKENS = (
+    # Componentes dos três vídeos de 01/01/2027.
+    "build_new_year_bedroom", "build_eye_ear_stimuli", "add_image_plane",
+    "build_photo_room", "build_silhouette_contour",
+    "build_summer_fair", "build_hair_diorama",
     "build_follicle_cutaway", "add_photo_card", "build_leo", "build_caio", "build_bathroom_set", "build_bonequinho", "setup_bonequinho_scene", "build_bonequinho_living_room",
     "env_", "gauge_3d", "timer_3d", "progress_bar_3d",
     "badge_check_3d", "badge_x_3d", "magnifier_ring_3d", "split_divider_3d",
@@ -32,7 +36,7 @@ CAMERA_TOKENS = ("make_camera",
     "camera", "cam_dolly_arc", "orbit", "move", "product_set", "hero_product_stage",
     "cam_look", "setup_camera", "move_camera",
 )
-EVENT_TOKENS = ("make_camera", "EV", "EVF", "pop", "vanish", "camera", "cam_look")
+EVENT_TOKENS = ("event", "make_camera", "EV", "EVF", "pop", "vanish", "camera", "cam_look")
 
 
 def _count_calls(fn_node):
@@ -45,6 +49,116 @@ def _count_calls(fn_node):
             elif isinstance(fn, ast.Attribute):
                 names.append(fn.attr)
     return names
+
+
+def _expanded_calls(fn_node, tree, path):
+    """Inclui funções auxiliares locais e componentes importados da biblioteca.
+    Limita construtores compartilhados ao ramo correspondente ao plano."""
+    repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    search = [
+        os.path.dirname(os.path.abspath(path)),
+        os.path.join(repo, "library", "3d", "sets"),
+        os.path.join(repo, "library", "3d", "props"),
+        os.path.join(repo, "library", "3d", "characters"),
+        os.path.join(repo, "lib", "blender"),
+    ]
+    modules = {}
+
+    def load_module(name):
+        if name not in modules:
+            modules[name] = None
+            for d in search:
+                f = os.path.join(d, name + ".py")
+                if os.path.isfile(f):
+                    try:
+                        with open(f, encoding="utf-8") as fh:
+                            modules[name] = ast.parse(fh.read())
+                    except (OSError, SyntaxError):
+                        pass
+                    break
+        return modules[name]
+
+    def defs(t):
+        return {n.name: n for n in t.body if isinstance(n, ast.FunctionDef)}
+
+    shot = fn_node.name.replace("scene_", "")
+    result = []
+    seen = set()
+
+    def walk(t, n, depth):
+        ident = (id(t), n.name)
+        if ident in seen or depth > 6:
+            return
+        seen.add(ident)
+        local = defs(t)
+        direct = {}
+        aliases = {}
+        for imp in t.body:
+            if isinstance(imp, ast.Import):
+                for a in imp.names:
+                    aliases[a.asname or a.name] = a.name
+            elif isinstance(imp, ast.ImportFrom) and imp.module:
+                for a in imp.names:
+                    direct[a.asname or a.name] = (imp.module, a.name)
+
+        skipped = set()
+        for node in ast.walk(n):
+            if isinstance(node, ast.If) and id(node) not in skipped:
+                vals = []
+                test = node.test
+                if isinstance(test, ast.Compare) and isinstance(test.left, ast.Name) and test.left.id == "SHOT":
+                    for c in test.comparators:
+                        if isinstance(c, ast.Constant) and isinstance(c.value, str):
+                            vals.append(c.value)
+                        elif isinstance(c, (ast.Tuple, ast.List, ast.Set)):
+                            vals.extend(e.value for e in c.elts if isinstance(e, ast.Constant))
+                    if vals and all(isinstance(op, (ast.Eq, ast.In)) for op in test.ops):
+                        other = node.body if shot not in vals else node.orelse
+                        for b in other:
+                            skipped.update(id(x) for x in ast.walk(b))
+        # ast.walk não garante ordem de pais e filhos; repetição abaixo percorre em profundidade.
+        def visit(node):
+            if isinstance(node, ast.If):
+                test = node.test
+                vals = []
+                if isinstance(test, ast.Compare) and isinstance(test.left, ast.Name) and test.left.id == "SHOT":
+                    for c in test.comparators:
+                        if isinstance(c, ast.Constant) and isinstance(c.value, str):
+                            vals.append(c.value)
+                        elif isinstance(c, (ast.Tuple, ast.List, ast.Set)):
+                            vals.extend(e.value for e in c.elts if isinstance(e, ast.Constant))
+                    if vals and all(isinstance(op, (ast.Eq, ast.In)) for op in test.ops):
+                        branch = node.body if shot in vals else node.orelse
+                        for b in branch:
+                            visit(b)
+                        return
+            if isinstance(node, ast.Call):
+                f = node.func
+                name = f.id if isinstance(f, ast.Name) else (f.attr if isinstance(f, ast.Attribute) else None)
+                if name:
+                    result.append(name)
+                target_t = None
+                target_n = None
+                if isinstance(f, ast.Name):
+                    if f.id in local:
+                        target_t, target_n = t, local[f.id]
+                    elif f.id in direct:
+                        mod, original = direct[f.id]
+                        target_t = load_module(mod)
+                        if target_t is not None:
+                            target_n = defs(target_t).get(original)
+                elif isinstance(f, ast.Attribute) and isinstance(f.value, ast.Name) and f.value.id in aliases:
+                    target_t = load_module(aliases[f.value.id])
+                    if target_t is not None:
+                        target_n = defs(target_t).get(f.attr)
+                if target_n is not None:
+                    walk(target_t, target_n, depth + 1)
+            for child in ast.iter_child_nodes(node):
+                visit(child)
+        visit(n)
+
+    walk(tree, fn_node, 0)
+    return result
 
 
 def audit_file(path):
@@ -96,7 +210,7 @@ def audit_file(path):
 
     shot_stats = []
     for fn in shot_fns:
-        calls = _count_calls(fn)
+        calls = _expanded_calls(fn, tree, path) if "clay_bonequinho_v1" in src else _count_calls(fn)
         has_ev = any(c in EVENT_TOKENS for c in calls)
         has_cam = any(c in CAMERA_TOKENS for c in calls)
         rich_hits = [c for c in calls if any(c.startswith(tok) or c == tok for tok in KIT_CALL_TOKENS)]

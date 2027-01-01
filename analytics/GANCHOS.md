@@ -110,3 +110,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **seruns-clarinha-lisinha-3d-v1** (2026-12-31, 3D bonequinhos): Gancho falado: "Você se depila toda bonitinha pra usar aquele short, e no dia seguinte a pele já acorda cheia de bolinha e mancha escura?" | Legenda: "Se depilou e a pele acordou cheia de bolinha e mancha? Olha essa dupla de séruns #tiktokshopbrasil #depilacao #cuidadoscomapele #skincare #achadinhos"
 
 - **leave-in-fox-for-men-3d-v1** (2027-01-01, 3D bonequinhos): Gancho falado: "O vento detonou a aura do Davi logo no primeiro encontro!" | Legenda: "O vento estragou o penteado logo no primeiro encontro 👀 #tiktokshopbrasil #cabelomasculino #cabelo #frizz #leavein"
+
+- **mascara-dormir-fone-bluetooth-3d-v1** (2027-01-01, 3D bonequinhos): Gancho falado: "Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!" | Legenda: "Seu amor acorda cedinho e você só quer dormir? Olha essa máscara 😴 #tiktokshopbrasil #sono #dormirbem #achadinhos #casal"

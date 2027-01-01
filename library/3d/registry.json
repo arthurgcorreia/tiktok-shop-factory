@@ -528,7 +528,8 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "leave-in-fox-for-men-3d-v1"
+        "leave-in-fox-for-men-3d-v1",
+        "mascara-dormir-fone-bluetooth-3d-v1"
       ],
       "status": "ready"
     },
@@ -663,7 +664,8 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "leave-in-fox-for-men-3d-v1"
+        "leave-in-fox-for-men-3d-v1",
+        "mascara-dormir-fone-bluetooth-3d-v1"
       ],
       "status": "ready"
     },
@@ -1463,7 +1465,8 @@
         "travesseiros"
       ],
       "usedInVideos": [
-        "lencol-colchaz-casal-3d-v1"
+        "lencol-colchaz-casal-3d-v1",
+        "mascara-dormir-fone-bluetooth-3d-v1"
       ]
     },
     {
@@ -2207,7 +2210,8 @@
       "previewThumbnail": "library/3d/previews/char_clay_bonequinho_v1.png",
       "usedInVideos": [
         "raspador-lingua-3d-v2",
-        "leave-in-fox-for-men-3d-v1"
+        "leave-in-fox-for-men-3d-v1",
+        "mascara-dormir-fone-bluetooth-3d-v1"
       ],
       "status": "ready",
       "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
@@ -2266,7 +2270,8 @@
       "previewThumbnail": null,
       "usedInVideos": [
         "raspador-lingua-3d-v2",
-        "leave-in-fox-for-men-3d-v1"
+        "leave-in-fox-for-men-3d-v1",
+        "mascara-dormir-fone-bluetooth-3d-v1"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2453,6 +2458,95 @@
       "previewThumbnail": "library/3d/previews/prop_fios_cabelo_v1.png",
       "usedInVideos": [
         "leave-in-fox-for-men-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "set_ano_novo_quarto_v1",
+      "name": "Quarto de Ano Novo v1",
+      "category": "sets",
+      "module": "library/3d/sets/ano_novo_quarto_v1.py",
+      "entrypoint": "build_new_year_bedroom",
+      "description": "Quarto de casal de massinha com cama, cortinas animáveis, café, rádio e decoração de Ano Novo.",
+      "tags": [
+        "massinha",
+        "sono",
+        "quarto"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "manha_verde_agua",
+          "enum": [
+            "manha_verde_agua",
+            "noite_lilas"
+          ]
+        }
+      },
+      "variants": {
+        "manha_verde_agua": {
+          "variant": "manha_verde_agua"
+        },
+        "noite_lilas": {
+          "variant": "noite_lilas"
+        }
+      },
+      "subComponents": [
+        "janela",
+        "cortinas",
+        "cama",
+        "guirlanda",
+        "calendario",
+        "criado_mudo"
+      ],
+      "previewThumbnail": "library/3d/previews/set_ano_novo_quarto_v1.png",
+      "usedInVideos": [
+        "mascara-dormir-fone-bluetooth-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_eye_ear_stimuli_v1",
+      "name": "Diorama de Luz e Som v1",
+      "category": "props",
+      "module": "library/3d/props/eye_ear_stimuli_v1.py",
+      "entrypoint": "build_eye_ear_stimuli",
+      "description": "Diorama didático genérico mostrando luz atravessando parcialmente a pálpebra e ondas sonoras chegando ao ouvido.",
+      "tags": [
+        "massinha",
+        "sono",
+        "quarto"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "manha_clara",
+          "enum": [
+            "manha_clara",
+            "noite_calma"
+          ]
+        }
+      },
+      "variants": {
+        "manha_clara": {
+          "variant": "manha_clara"
+        },
+        "noite_calma": {
+          "variant": "noite_calma"
+        }
+      },
+      "subComponents": [
+        "sol",
+        "olho",
+        "palpebra",
+        "luz",
+        "radio",
+        "orelha",
+        "ondas_sonoras"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_eye_ear_stimuli_v1.png",
+      "usedInVideos": [
+        "mascara-dormir-fone-bluetooth-3d-v1"
       ],
       "status": "ready"
     }
