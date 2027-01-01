@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "leave-in-fox-for-men-3d-v1",
+      "productName": "LEAVE IN PARA CABELO MASCULINO FOX FOR MEN PROTEÇÃO TÉRMICA - BRILHO E HIDRATAÇÃO INSTENSA",
+      "caption": "O vento estragou o penteado logo no primeiro encontro 👀 #tiktokshopbrasil #cabelomasculino #cabelo #frizz #leavein",
+      "cartCta": "FOX AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-01T11:05:13Z",
+      "commitSha": "0cc25cfe5f302481c3b5b56c467c67022580e748",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7036420,
+      "videoSha1": "6a455c8afcc2c42e638ae33f084ae197efdff359",
+      "coverBytes": 209740,
+      "coverSha1": "91595255d57b7414bc37d38ba953f8e472228038",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@05gate/video/7720008874098527495"
+    },
+    {
       "id": "seruns-clarinha-lisinha-3d-v1",
       "productName": "Kit Popozuda Clarinha + Lisinha Séruns Corporais Pós-Depilação e Clareador 30ml",
       "caption": "Se depilou e a pele acordou cheia de bolinha e mancha? Olha essa dupla de séruns #tiktokshopbrasil #depilacao #cuidadoscomapele #skincare #achadinhos",
