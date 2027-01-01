@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "slug": "camiseta-canelada-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "Camiseta Masculina Canelada estilo Americana RAPPER Blusa Camisa Slim Americana Justa Ao Corpo",
+    "productId": "1732113041469900792",
+    "productUrl": "https://shop.tiktok.com/br/pdp/camiseta-masculina-canelada-estilo-americana-rapper-slim-fit/1732113041469900792",
+    "referenceUrl": "https://www.tiktok.com/@gabi.angelless/video/7711418966794718471",
+    "referenceViews": 724755,
+    "referenceLikes": 22545,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "2d",
+    "referenceEvidence": "TikWM em 01/01/2027: 22.545 curtidas, is_ec_video=1 e orange_shopping_cart_icon.png. Página pública do TikTok registrada mais cedo no mesmo dia: âncora do anúncio 1732113041469900792. Quadros do vídeo mostram animação 2D.",
+    "painPoint": "Roupas muito largas escondem a silhueta e deixam a pessoa desconfortável com a própria aparência em fotos e ocasiões especiais.",
+    "solutionRole": "Camiseta canelada de modelagem slim que acompanha melhor o contorno do corpo.",
+    "realMediaSources": [
+      "assets/product/official_01.jpg",
+      "assets/product/official_03.jpg",
+      "assets/product/official_06.jpg",
+      "assets/product/official_07.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "No terceiro aniversário de namoro, Caio aparece desleixado para a foto que Bia preparou em casa. Bia explica por que o caimento muda a aparência na foto e lhe dá uma camiseta canelada de presente.",
+    "relatabilityHook": "Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!",
+    "universalAudience": "Pessoas que se arrumam para fotos de casal e datas comemorativas",
+    "setting": "Sala colorida de massinha decorada para foto de aniversário de namoro, com tripé de câmera, balões, alternando com explicações de silhueta e vitrine do produto",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "caio",
+      "name": "Caio",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Adulto simpático e despreocupado, acha que qualquer roupa serve e fica envergonhado com as provocações da namorada.",
+      "role": "protagonist",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_cacheado",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Pés firmes no chão; tronco e respiração suaves, inclinação do corpo inteiro nos gestos."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira suavemente para o outro personagem ou para o foco da cena e repousa."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas em momentos diferentes, olhar direcionado e mudança de direção conforme a ação."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples e suaves de cansaço, surpresa, desconfiança e felicidade."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Gestos curtos e intencionais com ombros acompanhando, braços para fora do corpo e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "bia",
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Adulta caprichosa e brincalhona, organiza cada detalhe e provoca o namorado com carinho.",
+      "role": "partner",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_cabelo_longo",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Pés firmes no chão; tronco e respiração suaves, inclinação do corpo inteiro nos gestos."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira suavemente para o outro personagem ou para o foco da cena e repousa."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas em momentos diferentes, olhar direcionado e mudança de direção conforme a ação."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples e suaves de cansaço, surpresa, desconfiança e felicidade."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Gestos curtos e intencionais com ombros acompanhando, braços para fora do corpo e retorno ao repouso."
+        }
+      ]
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "rapaz_cacheado"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_cabelo_longo"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao"
+      },
+      {
+        "id": "prop_mug_v1",
+        "category": "props",
+        "variant": "cafe_creme"
+      },
+      {
+        "id": "prop_plant_v1",
+        "category": "props",
+        "variant": "terracota"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "category": "materials",
+        "variant": "padrao"
+      }
+    ],
+    "created": [
+      {
+        "id": "set_foto_aniversario_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "namoro_coral",
+          "festa_azul"
+        ],
+        "reason": "Sala decorada para fotos comemorativas, com câmera em tripé."
+      },
+      {
+        "id": "prop_silhueta_contorno_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "contorno_amplo",
+          "contorno_proximo"
+        ],
+        "reason": "Explicar visualmente como o contorno externo altera a percepção de uma silhueta, sem representar o produto."
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0.0,
+      "tEnd": 4.567,
+      "summary": "Caio se apresenta orgulhoso diante da Bia para a foto do aniversário; Bia reage com surpresa.",
+      "cameraMove": "Push-in suave no Caio",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "caio.corpo e respiração",
+        "caio.cabeça",
+        "caio.olhos e pálpebras",
+        "caio.boca e sobrancelhas",
+        "caio.ombros, braços, cotovelos e mãos",
+        "bia.corpo e respiração",
+        "bia.cabeça",
+        "bia.olhos e pálpebras",
+        "bia.boca e sobrancelhas",
+        "bia.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s02",
+      "phase": "setup",
+      "tStart": 4.567,
+      "tEnd": 9.667,
+      "summary": "Visão da sala decorada; Caio aponta para o próprio rosto enquanto Bia observa.",
+      "cameraMove": "Movimento lateral da sala",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "caio.corpo e respiração",
+        "caio.cabeça",
+        "caio.olhos e pálpebras",
+        "caio.boca e sobrancelhas",
+        "caio.ombros, braços, cotovelos e mãos",
+        "bia.corpo e respiração",
+        "bia.cabeça",
+        "bia.olhos e pálpebras",
+        "bia.boca e sobrancelhas",
+        "bia.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s03",
+      "phase": "escalation",
+      "tStart": 9.667,
+      "tEnd": 15.167,
+      "summary": "Close de Bia provocando Caio, que fica sem graça.",
+      "cameraMove": "Push-in no rosto da Bia",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "caio.corpo e respiração",
+        "caio.cabeça",
+        "caio.olhos e pálpebras",
+        "caio.boca e sobrancelhas",
+        "caio.ombros, braços, cotovelos e mãos",
+        "bia.corpo e respiração",
+        "bia.cabeça",
+        "bia.olhos e pálpebras",
+        "bia.boca e sobrancelhas",
+        "bia.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s04",
+      "phase": "escalation",
+      "tStart": 15.167,
+      "tEnd": 20.6,
+      "summary": "Explicação visual: contorno largo e retangular em volta de uma forma de torso genérica.",
+      "cameraMove": "Aproximação da silhueta",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "cenário ou elementos explicativos",
+        "câmera"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s05",
+      "phase": "turning_point",
+      "tStart": 20.6,
+      "tEnd": 25.733,
+      "summary": "Explicação visual: contorno acompanha a mesma forma e linhas verticais destacam a silhueta.",
+      "cameraMove": "Órbita suave na comparação",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "cenário ou elementos explicativos",
+        "câmera"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s06",
+      "phase": "turning_point",
+      "tStart": 25.733,
+      "tEnd": 30.033,
+      "summary": "Bia gesticula em direção ao lado da sala e Caio demonstra curiosidade antes de receber o presente.",
+      "cameraMove": "Movimento lateral entre Bia e Caio",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "caio.corpo e respiração",
+        "caio.cabeça",
+        "caio.olhos e pálpebras",
+        "caio.boca e sobrancelhas",
+        "caio.ombros, braços, cotovelos e mãos",
+        "bia.corpo e respiração",
+        "bia.cabeça",
+        "bia.olhos e pálpebras",
+        "bia.boca e sobrancelhas",
+        "bia.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s07",
+      "phase": "product_solution",
+      "tStart": 30.033,
+      "tEnd": 34.167,
+      "summary": "Plano dedicado às fotos oficiais recortadas das camisetas preta e branca.",
+      "cameraMove": "Push-in na vitrine",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "cenário ou elementos explicativos",
+        "câmera"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s08",
+      "phase": "product_solution",
+      "tStart": 34.167,
+      "tEnd": 38.3,
+      "summary": "Plano dedicado a outro ângulo da foto oficial e detalhe do tecido.",
+      "cameraMove": "Deslize lateral na vitrine",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "cenário ou elementos explicativos",
+        "câmera"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s09",
+      "phase": "payoff",
+      "tStart": 38.3,
+      "tEnd": 43.9,
+      "summary": "Detalhe da foto oficial em que o modelo usa a camiseta, seguido da reação de Bia.",
+      "cameraMove": "Aproximação suave",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "caio.corpo e respiração",
+        "caio.cabeça",
+        "caio.olhos e pálpebras",
+        "caio.boca e sobrancelhas",
+        "caio.ombros, braços, cotovelos e mãos",
+        "bia.corpo e respiração",
+        "bia.cabeça",
+        "bia.olhos e pálpebras",
+        "bia.boca e sobrancelhas",
+        "bia.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s10",
+      "phase": "cta",
+      "tStart": 43.9,
+      "tEnd": 49.033,
+      "summary": "Vitrine final com as duas camisetas oficiais e convite para comentar.",
+      "cameraMove": "Afastamento suave da vitrine",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "cenário ou elementos explicativos",
+        "câmera"
+      ],
+      "productRealMedia": true
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 / six seven",
+      "placement": "Pequena placa decorativa na estante com 67",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    },
+    {
+      "meme": "farmando aura",
+      "placement": "Pequeno quadro na parede da sala",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    }
+  ],
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "setTextures": [
+      "Massinha fosca colorida nas paredes, piso de madeira e tapete",
+      "Textura discreta nos móveis"
+    ],
+    "characterTextures": [
+      "Massinha original limpa, fosca e macia do char_clay_bonequinho_v1"
+    ],
+    "lightingStyle": "setup_bonequinho_scene (Cycles, Standard, luz de estúdio macia original)"
+  }
+}

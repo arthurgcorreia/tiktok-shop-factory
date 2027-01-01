@@ -1,0 +1,841 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "camiseta-canelada-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "script.json",
+      "timeline.json",
+      "subjects",
+      "staging"
+    ],
+    "notes": "Passe dedicado em processo separado, antes de animar, recebendo somente o roteiro temporizado, os personagens e o staging."
+  },
+  "subjects": [
+    {
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "moca_cabelo_longo",
+      "personality": "Adulta caprichosa e brincalhona, organiza cada detalhe e provoca o namorado com carinho."
+    },
+    {
+      "name": "Caio",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "rapaz_cacheado",
+      "personality": "Adulto simpático e despreocupado, acha que qualquer roupa serve e fica envergonhado com as provocações da namorada."
+    },
+    {
+      "name": "Contorno",
+      "subjectKind": "explainer_element",
+      "motionStyle": "transformation",
+      "variant": "contorno_amplo"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "variant": "foto_oficial"
+    }
+  ],
+  "staging": {
+    "setting": "Sala decorada para foto de aniversário de namoro. Bia à esquerda em x=-0,86; Caio à direita em x=0,86. Nos planos finais, Bia fica abaixo à esquerda e a foto oficial acima, separada dela.",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0.0,
+      "tEnd": 4.566666666666666,
+      "motion": {
+        "Bia": {
+          "role": "listener",
+          "emotion": "surpresa",
+          "intent": "Mostrar que estranhou a roupa do namorado",
+          "why": "Acompanha o sentido da narração: Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!",
+          "attention": {
+            "target": "Caio"
+          },
+          "gaze": "Caio",
+          "expression": "neutral",
+          "expressionEnd": "surprised",
+          "expressionChange": 0.38,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira a cabeça para Caio, inclina levemente o tronco e ergue as sobrancelhas, braços em repouso",
+              "tStart": 1.37,
+              "tEnd": 3.562,
+              "why": "Percebe que ele não se arrumou para a foto"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Caio": {
+          "role": "narrated",
+          "emotion": "despreocupado",
+          "intent": "Posar para a foto sem se preocupar com a roupa",
+          "why": "Acompanha o sentido da narração: Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "smile",
+          "expressionEnd": "surprised",
+          "expressionChange": 0.72,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre os braços para fora, eleva um pouco os ombros e estufa o peito sorrindo",
+              "tStart": 0.0,
+              "tEnd": 2.192,
+              "why": "Posa confiante desde o primeiro frame"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira a cabeça e os olhos para Bia e muda para expressão surpresa",
+              "tStart": 2.512,
+              "tEnd": 4.293,
+              "why": "Percebe a reação da namorada"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 4.566666666666666,
+      "tEnd": 9.666666666666666,
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "orgulhosa",
+          "intent": "Mostrar a decoração preparada",
+          "why": "Acompanha o sentido da narração: A Bia montou um cantinho lindo na sala. Ele chegou com a roupa de lavar o quintal.",
+          "attention": {
+            "target": "decoração da sala"
+          },
+          "gaze": "decoração da sala",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre o braço externo para fora e inclina o tronco, apresentando a sala decorada",
+              "tStart": 4.822,
+              "tEnd": 6.607,
+              "why": "Mostra o cantinho que preparou"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira o rosto para Caio e inclina a cabeça",
+              "tStart": 7.525,
+              "tEnd": 9.157,
+              "why": "Nota a roupa com que ele chegou"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Caio": {
+          "role": "listener",
+          "emotion": "tranquilo",
+          "intent": "Convencer a namorada de que está tudo bem",
+          "why": "Acompanha o sentido da narração: A Bia montou um cantinho lindo na sala. Ele chegou com a roupa de lavar o quintal.",
+          "attention": {
+            "target": "Bia"
+          },
+          "gaze": "Bia",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Olha para Bia, inclina a cabeça e mantém os braços relaxados",
+              "tStart": 7.372,
+              "tEnd": 9.157,
+              "why": "Reage com naturalidade ao olhar dela"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 9.666666666666666,
+      "tEnd": 15.166666666666666,
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "brincalhona",
+          "intent": "Provocar Caio por causa da blusa larga",
+          "why": "Acompanha o sentido da narração: Ela olhou de lado: aquela blusa velha era tão larga que dava pra abrigar o casal da chuva.",
+          "attention": {
+            "target": "Caio"
+          },
+          "gaze": "Caio",
+          "expression": "neutral",
+          "expressionEnd": "smile",
+          "expressionChange": 0.65,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "point",
+              "what": "Aponta com o braço externo para a parte inferior e olha de lado para Caio, acompanhando com o tronco",
+              "tStart": 9.997,
+              "tEnd": 11.977,
+              "why": "Indica a roupa inadequada"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre os dois braços para fora e inclina o tronco para trás",
+              "tStart": 12.417,
+              "tEnd": 14.617,
+              "why": "Enfatiza o tamanho exagerado da blusa velha"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Caio": {
+          "role": "listener",
+          "emotion": "envergonhado",
+          "intent": "Entender a crítica da namorada",
+          "why": "Acompanha o sentido da narração: Ela olhou de lado: aquela blusa velha era tão larga que dava pra abrigar o casal da chuva.",
+          "attention": {
+            "target": "Bia"
+          },
+          "gaze": "Bia",
+          "expression": "smile",
+          "expressionEnd": "sad",
+          "expressionChange": 0.52,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "downlook",
+              "what": "Olha para baixo, baixa um pouco a cabeça e encurva levemente o tronco, braços em repouso",
+              "tStart": 12.142,
+              "tEnd": 14.507,
+              "why": "Fica sem graça com a provocação"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 15.166666666666666,
+      "tEnd": 20.6,
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Contorno": {
+          "role": "narrated",
+          "emotion": "didático",
+          "intent": "Explicar o efeito de um contorno amplo",
+          "why": "Acompanha o sentido da narração: E olha o motivo, mano: quando sobra tecido pros lados, a silhueta vira quase um retângulo.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "wide",
+              "what": "O contorno laranja se amplia lateralmente ao redor da mesma forma de torso azul e destaca as setas laterais",
+              "tStart": 15.384,
+              "tEnd": 19.948,
+              "why": "Mostra como o excesso de espaço lateral cria uma silhueta retangular"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 20.6,
+      "tEnd": 25.733333333333334,
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Contorno": {
+          "role": "narrated",
+          "emotion": "didático",
+          "intent": "Explicar o efeito de um contorno próximo",
+          "why": "Acompanha o sentido da narração: Com um caimento mais perto do corpo, a foto mostra melhor o contorno da mesma pessoa.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "close",
+              "what": "O contorno se aproxima suavemente da mesma forma de torso azul",
+              "tStart": 20.857,
+              "tEnd": 23.269,
+              "why": "Compara o contorno próximo com o amplo"
+            },
+            {
+              "technique": "transformation",
+              "gesture": "lines",
+              "what": "Traços verticais suaves aparecem sobre o fundo ao lado da silhueta",
+              "tStart": 23.423,
+              "tEnd": 25.323,
+              "why": "Destaca a direção vertical da silhueta"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 25.733333333333334,
+      "tEnd": 30.033333333333335,
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "contente",
+          "intent": "Entregar o presente e indicar onde ele pode se trocar",
+          "why": "Acompanha o sentido da narração: A Bia tinha guardado um presente. O Caio foi se trocar rapidinho.",
+          "attention": {
+            "target": "Caio, depois lateral"
+          },
+          "gaze": "Caio, depois lateral",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "hug",
+              "what": "Estende as mãos para a frente e inclina o tronco em direção a Caio",
+              "tStart": 25.905,
+              "tEnd": 27.367,
+              "why": "Oferece o presente com carinho"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "pointout",
+              "what": "Aponta com o braço externo para a lateral e volta o olhar para Caio",
+              "tStart": 27.797,
+              "tEnd": 29.517,
+              "why": "Indica o caminho para ele se trocar"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Caio": {
+          "role": "listener",
+          "emotion": "curioso",
+          "intent": "Aceitar o presente e ir se trocar",
+          "why": "Acompanha o sentido da narração: A Bia tinha guardado um presente. O Caio foi se trocar rapidinho.",
+          "attention": {
+            "target": "Bia"
+          },
+          "gaze": "Bia",
+          "expression": "neutral",
+          "expressionEnd": "smile",
+          "expressionChange": 0.3,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "nod",
+              "what": "Olha para Bia, sorri e assente com a cabeça e um leve movimento do tronco",
+              "tStart": 26.937,
+              "tEnd": 28.743,
+              "why": "Aceita trocar de roupa"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 30.033333333333335,
+      "tEnd": 34.166666666666664,
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "informativa",
+          "intent": "Mostrar a camiseta real",
+          "why": "Acompanha o sentido da narração: Era essa camiseta canelada slim, com gola redonda e manga curta.",
+          "attention": {
+            "target": "foto oficial"
+          },
+          "gaze": "foto oficial",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "reveal",
+              "what": "A foto oficial recortada das duas camisetas cresce suavemente na vitrine",
+              "tStart": 30.116,
+              "tEnd": 31.067,
+              "why": "Apresenta o produto real"
+            },
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "A vitrine gira levemente enquanto a câmera se aproxima",
+              "tStart": 31.48,
+              "tEnd": 33.96,
+              "why": "Exibe gola, mangas e tecido sem distorcer a foto"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        }
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 34.166666666666664,
+      "tEnd": 38.3,
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "informativa",
+          "intent": "Mostrar as cores e a orientação de medidas",
+          "why": "Acompanha o sentido da narração: Tem preta e branca. Como é ajustada, confere a tabela de medidas.",
+          "attention": {
+            "target": "foto oficial"
+          },
+          "gaze": "foto oficial",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "reveal",
+              "what": "A foto oficial da camiseta branca aparece suavemente",
+              "tStart": 34.249,
+              "tEnd": 35.2,
+              "why": "Mostra a opção branca de perto"
+            },
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "O quadro com a tabela oficial de medidas se aproxima levemente",
+              "tStart": 36.151,
+              "tEnd": 37.887,
+              "why": "Orienta a escolha do tamanho"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        }
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 38.3,
+      "tEnd": 43.9,
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "encantada e brincalhona",
+          "intent": "Aprovar o novo visual e brincar sobre pegar a camiseta",
+          "why": "Acompanha o sentido da narração: A Bia aprovou a foto na hora. E avisou que, à noite, a camiseta branca seria dela.",
+          "attention": {
+            "target": "foto oficial, depois câmera"
+          },
+          "gaze": "foto oficial, depois câmera",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "uplook",
+              "what": "Olha para a foto oficial acima, eleva um pouco o queixo e assente sorrindo",
+              "tStart": 38.58,
+              "tEnd": 40.54,
+              "why": "Aprova o resultado da foto"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "hug",
+              "what": "Traz as mãos para a frente do peito, inclina a cabeça e sorri para a câmera",
+              "tStart": 41.38,
+              "tEnd": 43.452,
+              "why": "Brinca que vai ficar com a camiseta branca"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "informativa",
+          "intent": "Manter o produto real visível no desfecho",
+          "why": "Acompanha o sentido da narração: A Bia aprovou a foto na hora. E avisou que, à noite, a camiseta branca seria dela.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "A foto oficial permanece no suporte e desliza muito levemente para cima",
+              "tStart": 38.86,
+              "tEnd": 43.06,
+              "why": "Mantém o produto visível junto à reação de Bia"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 43.9,
+      "tEnd": 49.03333333333333,
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "acolhedora",
+          "intent": "Convidar o público a escolher uma cor",
+          "why": "Acompanha o sentido da narração: Toca em camiseta canelada aqui embaixo. Você prefere a preta ou a branca?",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "pointout",
+              "what": "Aponta para baixo com o braço externo, inclinando o tronco",
+              "tStart": 44.105,
+              "tEnd": 45.953,
+              "why": "Acompanha a chamada para o produto"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "wave",
+              "what": "Acena uma vez com o braço externo aberto para fora e inclina a cabeça",
+              "tStart": 46.569,
+              "tEnd": 48.725,
+              "why": "Faz a pergunta sobre a cor preferida"
+            }
+          ],
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Caio": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Contorno": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "informativa",
+          "intent": "Mostrar as duas cores disponíveis",
+          "why": "Acompanha o sentido da narração: Toca em camiseta canelada aqui embaixo. Você prefere a preta ou a branca?",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "A vitrine oficial gira suavemente alguns graus",
+              "tStart": 44.311,
+              "tEnd": 48.263,
+              "why": "Mantém as duas opções claras até o final"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        }
+      }
+    }
+  ]
+}

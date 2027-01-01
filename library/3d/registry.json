@@ -529,7 +529,8 @@
       "previewThumbnail": null,
       "usedInVideos": [
         "leave-in-fox-for-men-3d-v1",
-        "mascara-dormir-fone-bluetooth-3d-v1"
+        "mascara-dormir-fone-bluetooth-3d-v1",
+        "camiseta-canelada-3d-v1"
       ],
       "status": "ready"
     },
@@ -665,7 +666,8 @@
       "previewThumbnail": null,
       "usedInVideos": [
         "leave-in-fox-for-men-3d-v1",
-        "mascara-dormir-fone-bluetooth-3d-v1"
+        "mascara-dormir-fone-bluetooth-3d-v1",
+        "camiseta-canelada-3d-v1"
       ],
       "status": "ready"
     },
@@ -1078,7 +1080,8 @@
       "usedInVideos": [
         "tapete-gelado-cachorro-3d-v1",
         "raspador-lingua-3d-v2",
-        "leave-in-fox-for-men-3d-v1"
+        "leave-in-fox-for-men-3d-v1",
+        "camiseta-canelada-3d-v1"
       ],
       "status": "ready"
     },
@@ -2211,7 +2214,8 @@
       "usedInVideos": [
         "raspador-lingua-3d-v2",
         "leave-in-fox-for-men-3d-v1",
-        "mascara-dormir-fone-bluetooth-3d-v1"
+        "mascara-dormir-fone-bluetooth-3d-v1",
+        "camiseta-canelada-3d-v1"
       ],
       "status": "ready",
       "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
@@ -2271,7 +2275,8 @@
       "usedInVideos": [
         "raspador-lingua-3d-v2",
         "leave-in-fox-for-men-3d-v1",
-        "mascara-dormir-fone-bluetooth-3d-v1"
+        "mascara-dormir-fone-bluetooth-3d-v1",
+        "camiseta-canelada-3d-v1"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2549,6 +2554,151 @@
         "mascara-dormir-fone-bluetooth-3d-v1"
       ],
       "status": "ready"
+    },
+    {
+      "id": "set_foto_aniversario_v1",
+      "name": "Sala de foto comemorativa v1",
+      "category": "sets",
+      "module": "library/3d/sets/foto_aniversario_v1.py",
+      "entrypoint": "build_photo_room",
+      "description": "Sala de massinha decorada para fotos, com arco, câmera em tripé, bolo, balões e quadros.",
+      "tags": [
+        "massinha",
+        "moda",
+        "celebração"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "namoro_coral",
+          "enum": [
+            "namoro_coral",
+            "festa_azul"
+          ]
+        }
+      },
+      "variants": {
+        "namoro_coral": {
+          "variant": "namoro_coral"
+        },
+        "festa_azul": {
+          "variant": "festa_azul"
+        }
+      },
+      "subComponents": [
+        "arco",
+        "tripé",
+        "bolo",
+        "balões",
+        "quadros",
+        "tapete"
+      ],
+      "previewThumbnail": "library/3d/previews/set_foto_aniversario_v1.png",
+      "usedInVideos": [
+        "camiseta-canelada-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_silhueta_contorno_v1",
+      "name": "Silhueta e contorno v1",
+      "category": "props",
+      "module": "library/3d/props/silhueta_contorno_v1.py",
+      "entrypoint": "build_silhouette_contour",
+      "description": "Diorama didático que compara contornos amplos e próximos ao redor da mesma figura genérica.",
+      "tags": [
+        "massinha",
+        "moda",
+        "celebração"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "contorno_amplo",
+          "enum": [
+            "contorno_amplo",
+            "contorno_proximo"
+          ]
+        }
+      },
+      "variants": {
+        "contorno_amplo": {
+          "variant": "contorno_amplo"
+        },
+        "contorno_proximo": {
+          "variant": "contorno_proximo"
+        }
+      },
+      "subComponents": [
+        "figura",
+        "contorno",
+        "setas",
+        "linhas",
+        "rótulo"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_silhueta_contorno_v1.png",
+      "usedInVideos": [
+        "camiseta-canelada-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "roupa_blusa_velha_larga_v1",
+      "name": "Blusa velha, larga e desbotada v1",
+      "category": "clothes",
+      "module": "library/3d/clothes/roupa_blusa_velha_larga_v1.py",
+      "entrypoint": "apply_old_loose_shirt",
+      "description": "Veste o bonequinho de massinha com uma blusa velha bem larga e comprida, de cor lavada, com mangas folgadas presas aos ombros, gola caída, barra irregular, manchas e remendo. Para planos 'antes' em histórias de roupa.",
+      "tags": [
+        "massinha",
+        "roupa",
+        "antes e depois",
+        "moda"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "cinza_desbotado",
+          "enum": [
+            "cinza_desbotado",
+            "bege_desbotado",
+            "verde_desbotado"
+          ]
+        },
+        "width": {
+          "type": "number",
+          "default": 1.0,
+          "min": 0.8,
+          "max": 1.4
+        }
+      },
+      "variants": {
+        "cinza_desbotado": {
+          "variant": "cinza_desbotado"
+        },
+        "bege_desbotado": {
+          "variant": "bege_desbotado"
+        },
+        "verde_desbotado": {
+          "variant": "verde_desbotado"
+        }
+      },
+      "subComponents": [
+        "tronco largo",
+        "ombros caídos",
+        "gola caída",
+        "mangas folgadas",
+        "punhos",
+        "barra irregular",
+        "manchas",
+        "remendo"
+      ],
+      "previewThumbnail": "library/3d/previews/roupa_blusa_velha_larga_v1.png",
+      "usedInVideos": [
+        "camiseta-canelada-3d-v1"
+      ],
+      "status": "ready",
+      "notes": "Criado para camiseta-canelada-3d-v1. As mangas são filhas dos pivôs de ombro e acompanham os braços; o tronco acompanha o corpo."
     }
   ]
 }

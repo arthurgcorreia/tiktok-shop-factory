@@ -112,3 +112,4 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **leave-in-fox-for-men-3d-v1** (2027-01-01, 3D bonequinhos): Gancho falado: "O vento detonou a aura do Davi logo no primeiro encontro!" | Legenda: "O vento estragou o penteado logo no primeiro encontro 👀 #tiktokshopbrasil #cabelomasculino #cabelo #frizz #leavein"
 
 - **mascara-dormir-fone-bluetooth-3d-v1** (2027-01-01, 3D bonequinhos): Gancho falado: "Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!" | Legenda: "Seu amor acorda cedinho e você só quer dormir? Olha essa máscara 😴 #tiktokshopbrasil #sono #dormirbem #achadinhos #casal"
+- **camiseta-canelada-3d-v1** (2027-01-01, 3D bonequinhos): Gancho falado: "Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!" | Legenda: "A roupa mudou tudo na foto do aniversário de namoro 👀 #tiktokshopbrasil #modamasculina #camiseta #estilo #casal"

@@ -1,0 +1,460 @@
+{
+  "slug": "camiseta-canelada-3d-v1",
+  "createdAt": "2027-01-01",
+  "format": "3d-explainer",
+  "productName": "Camiseta Masculina Canelada estilo Americana RAPPER Blusa Camisa Slim Americana Justa Ao Corpo",
+  "productUrl": "https://shop.tiktok.com/br/pdp/camiseta-masculina-canelada-estilo-americana-rapper-slim-fit/1732113041469900792",
+  "caption": "A roupa mudou tudo na foto do aniversário de namoro 👀 #tiktokshopbrasil #modamasculina #camiseta #estilo #casal",
+  "cartCta": "CAMISETA CANELADA AQUI",
+  "spokenCta": "Toca em camiseta canelada aqui embaixo.",
+  "commentQuestion": "Você prefere a preta ou a branca?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.613,
+  "referenceUrl": "https://www.tiktok.com/@gabi.angelless/video/7711418966794718471",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 sem risadas; silêncios analisados com clean-narration-audio.py; velocidade 1,06x",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "socialProof": true,
+    "retentionLearnings": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Bonequinhos simples de massinha Bia (moca_cabelo_longo) e Caio (rapaz_cacheado), alternando com explicação 3D genérica de silhueta.",
+    "hookHowItWorks2s": "Gancho no primeiro segundo: 'Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!' O casal aparece no primeiro frame.",
+    "crossSectionMechanism": "Demonstração 3D genérica comparando uma silhueta ampla, quase retangular, com uma silhueta mais próxima do corpo; nenhuma peça do produto foi modelada.",
+    "satisfyingResult": "Bia aprova a foto e brinca que a camiseta branca será dela à noite; a foto oficial aparece ao lado dela.",
+    "mythBusting": "A mesma pessoa pode parecer diferente na foto conforme o espaço que sobra entre a roupa e o corpo.",
+    "wrongWayCompared": "Caio chega para a foto de aniversário de namoro com uma blusa velha e larga, antes de receber o presente de Bia.",
+    "realProductCutoutLate": "Produto mostrado somente por fotos oficiais do anúncio TikTok Shop 1732113041469900792, na virada da história a partir de 30,03 s (61%), e na capa.",
+    "commentQuestion": "Pergunta final: 'Você prefere a preta ou a branca?'",
+    "visualChangeEvery3s": "Dez planos com cortes internos, câmera em movimento, mudanças de gesto e legendas curtas.",
+    "noAiImageVideo": "100% Blender Cycles 3D e fotos oficiais reais do produto; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "46 efeitos sincronizados com cortes, gestos e movimentos de câmera, mais música lofi discreta.",
+    "cartCtaFormat": "CAMISETA CANELADA AQUI; CTA falado: Toca em camiseta canelada aqui embaixo.",
+    "maxFiveHashtags": "Cinco hashtags verificadas com tools/check-hashtags.py, todas acima de 50 mil posts.",
+    "coverDeliverable": "Capa dedicada 1080x1920 com foto oficial e título fora dos rostos.",
+    "relatableCharacter": "Bia prepara a foto de três anos de namoro e Caio chega com uma roupa descuidada. O gancho começa no primeiro frame e no primeiro segundo.",
+    "followsReferenceConstruction": "História original; a referência valida somente o produto e a dor, sem copiar suas cenas.",
+    "sfxTimelinePlaced": "46 eventos de SFX sincronizados em sfx-timeline.json.",
+    "fps30AllScenes": "Todas as cenas em 30 fps.",
+    "singleEngine": "Cycles em todas as cenas e na capa.",
+    "socialProof": "Sem prova social verificada; nenhuma foi inventada.",
+    "retentionLearnings": "Gancho falado e casal visível no primeiro frame; explicação 3D da silhueta no meio; solução com fotos oficiais; pergunta final. Os personagens Bia e Caio já estão em cena no primeiro frame; não há espera pela entrada do personagem."
+  },
+  "retentionFixes": "Gancho falado e casal visível no primeiro frame; explicação 3D da silhueta no meio; solução com fotos oficiais; pergunta final. Os personagens Bia e Caio já estão em cena no primeiro frame; não há espera pela entrada do personagem.",
+  "coverNotes": "Capa dedicada renderizada separadamente no Blender Cycles: fundo verde-azulado, Bia e Caio na parte inferior, fotos oficiais recortadas das camisetas preta e branca acima e título 'A FOTO QUASE DEU ERRADO!' no topo, longe dos rostos.",
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@gabi.angelless/video/7711418966794718471",
+    "referenceViews": 724755,
+    "hook": "Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!",
+    "visualStyle": "Bonequinhos simples de massinha em Blender, explicação de silhueta e fotos oficiais.",
+    "characters": "Caio cacheado e Bia de cabelo longo.",
+    "sets": "Sala decorada para foto de aniversário, explicação de contorno e vitrine.",
+    "palette": "coral, pêssego, azul e amarelo",
+    "framing": "Vertical 9:16; planos médios, closes explicativos e vitrine.",
+    "camera": "Push-in, lateral e órbitas suaves.",
+    "cuts": "Cortes entre cenas e mudanças internas de enquadramento.",
+    "transitions": "Cortes com efeitos sonoros suaves.",
+    "captions": "Legendas brancas com contorno escuro.",
+    "narrative": "História original de um casal tirando foto de aniversário de namoro; a referência serviu apenas para validar produto e dor.",
+    "voices": "Narrador Will, eleven_v4, sem risadas.",
+    "sound": "Narração, SFX e música lo-fi."
+  },
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-delivery/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3298843,
+    "#modamasculina": 3442867,
+    "#camiseta": 815900,
+    "#estilo": 4711433,
+    "#casal": 8415141
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "Narrador padrão para historinha narrada."
+      }
+    ],
+    "voices": [
+      {
+        "name": "Will",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "style": "Natural, conversacional, sem risadas"
+      }
+    ],
+    "lines": [
+      {
+        "id": "seg_01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "surpresa",
+        "intonation": "Começa forte e imediata",
+        "text": "Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!",
+        "emphasis": [
+          "foto"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[surprised] Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!"
+      },
+      {
+        "id": "seg_02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "bem-humorada",
+        "intonation": "Conversa natural",
+        "text": "A Bia montou um cantinho lindo na sala. Ele chegou com a roupa de lavar o quintal.",
+        "emphasis": [
+          "quintal"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "A Bia montou um cantinho lindo na sala. Ele chegou com a roupa de lavar o quintal."
+      },
+      {
+        "id": "seg_03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "provocação",
+        "intonation": "Provocação leve",
+        "text": "Ela olhou de lado: aquela blusa velha era tão larga que dava pra abrigar o casal da chuva.",
+        "emphasis": [
+          "chuva"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Ela olhou de lado: aquela blusa velha era tão larga que dava pra abrigar o casal da chuva."
+      },
+      {
+        "id": "seg_04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "explicativa",
+        "intonation": "Curiosidade clara",
+        "text": "E olha o motivo, mano: quando sobra tecido pros lados, a silhueta vira quase um retângulo.",
+        "emphasis": [
+          "retângulo"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[curious] E olha o motivo, mano: quando sobra tecido pros lados, a silhueta vira quase um retângulo."
+      },
+      {
+        "id": "seg_05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "explicativa",
+        "intonation": "Tom de descoberta",
+        "text": "Com um caimento mais perto do corpo, a foto mostra melhor o contorno da mesma pessoa.",
+        "emphasis": [
+          "pessoa"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Com um caimento mais perto do corpo, a foto mostra melhor o contorno da mesma pessoa."
+      },
+      {
+        "id": "seg_06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "antecipação",
+        "intonation": "Cria expectativa",
+        "text": "A Bia tinha guardado um presente. O Caio foi se trocar rapidinho.",
+        "emphasis": [
+          "presente"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "A Bia tinha guardado um presente. O Caio foi se trocar rapidinho."
+      },
+      {
+        "id": "seg_07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "explicativa",
+        "intonation": "Mostra com clareza",
+        "text": "Era essa camiseta canelada slim, com gola redonda e manga curta.",
+        "emphasis": [
+          "camiseta canelada"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[excited] Era essa camiseta canelada slim, com gola redonda e manga curta."
+      },
+      {
+        "id": "seg_08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "explicativa",
+        "intonation": "Dica tranquila",
+        "text": "Tem preta e branca. Como é ajustada, confere a tabela de medidas.",
+        "emphasis": [
+          "tabela de medidas"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Tem preta e branca. Como é ajustada, confere a tabela de medidas."
+      },
+      {
+        "id": "seg_09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "brincalhona",
+        "intonation": "Malícia leve e divertida",
+        "text": "A Bia aprovou a foto na hora. E avisou que, à noite, a camiseta branca seria dela.",
+        "emphasis": [
+          "dela"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "A Bia aprovou a foto na hora. E avisou que, à noite, a camiseta branca seria dela."
+      },
+      {
+        "id": "seg_10",
+        "sceneId": "s10",
+        "scene": "s10",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "convidativa",
+        "intonation": "Convite natural",
+        "text": "Toca em camiseta canelada aqui embaixo. Você prefere a preta ou a branca?",
+        "emphasis": [
+          "camiseta canelada"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[curious] Toca em camiseta canelada aqui embaixo. Você prefere a preta ou a branca?"
+      }
+    ],
+    "copyNotes": "Narração original em pt-BR, natural e com gíria, sem risadas. O gancho começa no primeiro segundo com o susto da foto de aniversário, e o personagem Caio já aparece gesticulando no primeiro frame ao lado da personagem Bia. Sem preço, urgência ou prova social inventados; características tiradas do título e das imagens oficiais do anúncio."
+  },
+  "voiceSegments": [
+    {
+      "id": "seg_01",
+      "sceneId": "s01",
+      "scene": "s01",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "surpresa",
+      "intonation": "Começa forte e imediata",
+      "text": "Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!",
+      "emphasis": [
+        "foto"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[surprised] Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!"
+    },
+    {
+      "id": "seg_02",
+      "sceneId": "s02",
+      "scene": "s02",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "bem-humorada",
+      "intonation": "Conversa natural",
+      "text": "A Bia montou um cantinho lindo na sala. Ele chegou com a roupa de lavar o quintal.",
+      "emphasis": [
+        "quintal"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "A Bia montou um cantinho lindo na sala. Ele chegou com a roupa de lavar o quintal."
+    },
+    {
+      "id": "seg_03",
+      "sceneId": "s03",
+      "scene": "s03",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "provocação",
+      "intonation": "Provocação leve",
+      "text": "Ela olhou de lado: aquela blusa velha era tão larga que dava pra abrigar o casal da chuva.",
+      "emphasis": [
+        "chuva"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Ela olhou de lado: aquela blusa velha era tão larga que dava pra abrigar o casal da chuva."
+    },
+    {
+      "id": "seg_04",
+      "sceneId": "s04",
+      "scene": "s04",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "explicativa",
+      "intonation": "Curiosidade clara",
+      "text": "E olha o motivo, mano: quando sobra tecido pros lados, a silhueta vira quase um retângulo.",
+      "emphasis": [
+        "retângulo"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[curious] E olha o motivo, mano: quando sobra tecido pros lados, a silhueta vira quase um retângulo."
+    },
+    {
+      "id": "seg_05",
+      "sceneId": "s05",
+      "scene": "s05",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "explicativa",
+      "intonation": "Tom de descoberta",
+      "text": "Com um caimento mais perto do corpo, a foto mostra melhor o contorno da mesma pessoa.",
+      "emphasis": [
+        "pessoa"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Com um caimento mais perto do corpo, a foto mostra melhor o contorno da mesma pessoa."
+    },
+    {
+      "id": "seg_06",
+      "sceneId": "s06",
+      "scene": "s06",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "antecipação",
+      "intonation": "Cria expectativa",
+      "text": "A Bia tinha guardado um presente. O Caio foi se trocar rapidinho.",
+      "emphasis": [
+        "presente"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "A Bia tinha guardado um presente. O Caio foi se trocar rapidinho."
+    },
+    {
+      "id": "seg_07",
+      "sceneId": "s07",
+      "scene": "s07",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "explicativa",
+      "intonation": "Mostra com clareza",
+      "text": "Era essa camiseta canelada slim, com gola redonda e manga curta.",
+      "emphasis": [
+        "camiseta canelada"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[excited] Era essa camiseta canelada slim, com gola redonda e manga curta."
+    },
+    {
+      "id": "seg_08",
+      "sceneId": "s08",
+      "scene": "s08",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "explicativa",
+      "intonation": "Dica tranquila",
+      "text": "Tem preta e branca. Como é ajustada, confere a tabela de medidas.",
+      "emphasis": [
+        "tabela de medidas"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Tem preta e branca. Como é ajustada, confere a tabela de medidas."
+    },
+    {
+      "id": "seg_09",
+      "sceneId": "s09",
+      "scene": "s09",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "brincalhona",
+      "intonation": "Malícia leve e divertida",
+      "text": "A Bia aprovou a foto na hora. E avisou que, à noite, a camiseta branca seria dela.",
+      "emphasis": [
+        "dela"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "A Bia aprovou a foto na hora. E avisou que, à noite, a camiseta branca seria dela."
+    },
+    {
+      "id": "seg_10",
+      "sceneId": "s10",
+      "scene": "s10",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "convidativa",
+      "intonation": "Convite natural",
+      "text": "Toca em camiseta canelada aqui embaixo. Você prefere a preta ou a branca?",
+      "emphasis": [
+        "camiseta canelada"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[curious] Toca em camiseta canelada aqui embaixo. Você prefere a preta ou a branca?"
+    }
+  ],
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "retentionReport": "qa/retencao.md",
+  "castFormat": "mixed_bonequinhos",
+  "audioQaPassed": true,
+  "script": "Três anos de namoro, e o Caio quase estragou a foto por causa da roupa! A Bia montou um cantinho lindo na sala. Ele chegou com a roupa de lavar o quintal. Ela olhou de lado: aquela blusa velha era tão larga que dava pra abrigar o casal da chuva. E olha o motivo, mano: quando sobra tecido pros lados, a silhueta vira quase um retângulo. Com um caimento mais perto do corpo, a foto mostra melhor o contorno da mesma pessoa. A Bia tinha guardado um presente. O Caio foi se trocar rapidinho. Era essa camiseta canelada slim, com gola redonda e manga curta. Tem preta e branca. Como é ajustada, confere a tabela de medidas. A Bia aprovou a foto na hora. E avisou que, à noite, a camiseta branca seria dela. Toca em camiseta canelada aqui embaixo. Você prefere a preta ou a branca?"
+}
