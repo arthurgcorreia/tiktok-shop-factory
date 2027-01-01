@@ -1,0 +1,49 @@
+{
+  "source": "https://tiktok-shop-app-eta.vercel.app/api/feedback",
+  "feedback": [
+    {
+      "slug": "camiseta-canelada-3d-v2",
+      "status": "postado",
+      "reasons": [],
+      "note": "",
+      "updatedAt": "2027-01-01T22:48:20.924Z"
+    },
+    {
+      "slug": "lencol-colchaz-casal-3d-v2",
+      "status": "descartado",
+      "reasons": [
+        "outro"
+      ],
+      "note": "eu não gostei desse padrão não achei muito difícil de de criar então descarta esse vídeo aí então acho que não vale a pena a gente tentar fazer dele não não faça mais vídeos assim mantenha o padrão que você já tá fazendo porque tá ficando bom",
+      "updatedAt": "2027-01-01T22:48:14.829Z",
+      "action": "Padrão de humanos detalhados Snow/Rain rejeitado; manter bonequinhos simples de massinha."
+    },
+    {
+      "slug": "mascara-dormir-fone-bluetooth-3d-v1",
+      "status": "descartado",
+      "reasons": [
+        "outro"
+      ],
+      "note": "A versão nova desse vídeo já saiu",
+      "updatedAt": "2027-01-01T22:47:47.972Z",
+      "action": "Descartado por já existir versão nova; não é crítica ao estilo. Futuras versões anteriores serão retiradas automaticamente."
+    },
+    {
+      "slug": "camiseta-canelada-3d-v1",
+      "status": "descartado",
+      "reasons": [
+        "outro"
+      ],
+      "note": "A versão nova desse vídeo já tinha saído e você deixou a versão velha isso foi um erro seu essa é a versão velha.",
+      "updatedAt": "2027-01-01T22:46:55.516Z",
+      "action": "Erro ao deixar versão antiga na lista; novas versões agora retiram automaticamente as anteriores não postadas."
+    },
+    {
+      "slug": "mascara-dormir-fone-bluetooth-3d-v2",
+      "status": "postado",
+      "reasons": [],
+      "note": "",
+      "updatedAt": "2027-01-01T22:46:16.493Z"
+    }
+  ]
+}

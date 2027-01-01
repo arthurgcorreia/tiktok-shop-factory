@@ -259,6 +259,11 @@ def validate_story_data(data, registry_ids=None, legacy_delivered=False):
                     if m:
                         errors.append(f"componentMap usa humano atuando aposentado: {item.get('id')}")
 
+        if REPO not in sys.path:
+            sys.path.insert(0, REPO)
+        from tsf.character_standard import check_story
+        errors.extend(check_story(data, REPO))
+
     # 7. Texturas e iluminação (sem plástico liso)
     tl = data.get("texturesAndLighting") or {}
     if tl.get("noFlatPlastic") is not True:

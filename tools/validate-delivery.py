@@ -205,6 +205,14 @@ def check_delivery(folder):
         for ps in p_sources:
             if _vid_re.search(str(ps or "")):
                 errors.append("%s: entrega 3D usa vídeo de produto (%s) — PROIBIDO (use apenas imagens oficiais originais)" % (slug, ps))
+    # Feedback do Arthur em 01/01/2027: somente entregas novas; histórico permanece válido.
+    from tsf.replacement import historical, validate_replacements
+    is_actual = os.path.dirname(folder) == os.path.join(os.path.abspath(REPO), "deliveries")
+    if not (is_actual and slug in historical(REPO)):
+        from tsf.character_standard import check_delivery_standard
+        errors.extend(check_delivery_standard(folder, deliverable, repo=REPO))
+        if is_actual and "replaces" in deliverable:
+            errors.extend(validate_replacements(REPO, slug, deliverable))
     return errors
 
 
