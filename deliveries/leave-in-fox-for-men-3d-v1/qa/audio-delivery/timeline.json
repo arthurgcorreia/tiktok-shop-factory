@@ -1,0 +1,1202 @@
+{
+  "fps": 30,
+  "duration": 47.63333333333333,
+  "voice": "/var/tmp/slot3-2027-01-01/work/leave-in-fox-for-men-3d-v1/audio/narration.wav",
+  "music": "/var/tmp/slot3-2027-01-01/assets/music/lofi-bed-v1.mp3",
+  "words": [
+    {
+      "text": "O",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "text": "vento",
+      "start": 0.14,
+      "end": 0.56
+    },
+    {
+      "text": "detonou",
+      "start": 0.56,
+      "end": 1.18
+    },
+    {
+      "text": "a",
+      "start": 1.18,
+      "end": 1.38
+    },
+    {
+      "text": "aura",
+      "start": 1.38,
+      "end": 1.54
+    },
+    {
+      "text": "do",
+      "start": 1.54,
+      "end": 1.68
+    },
+    {
+      "text": "Davi",
+      "start": 1.68,
+      "end": 2.02
+    },
+    {
+      "text": "logo",
+      "start": 2.02,
+      "end": 2.3
+    },
+    {
+      "text": "no",
+      "start": 2.3,
+      "end": 2.52
+    },
+    {
+      "text": "primeiro",
+      "start": 2.52,
+      "end": 2.86
+    },
+    {
+      "text": "encontro!",
+      "start": 2.86,
+      "end": 3.56
+    },
+    {
+      "text": "Ele",
+      "start": 3.94,
+      "end": 4.1
+    },
+    {
+      "text": "passou",
+      "start": 4.1,
+      "end": 4.38
+    },
+    {
+      "text": "quarenta",
+      "start": 4.38,
+      "end": 4.86
+    },
+    {
+      "text": "minutos",
+      "start": 4.86,
+      "end": 5.38
+    },
+    {
+      "text": "arrumando",
+      "start": 5.38,
+      "end": 5.94
+    },
+    {
+      "text": "o",
+      "start": 5.94,
+      "end": 6.12
+    },
+    {
+      "text": "cabelo",
+      "start": 6.12,
+      "end": 6.44
+    },
+    {
+      "text": "pra",
+      "start": 6.44,
+      "end": 6.62
+    },
+    {
+      "text": "encontrar",
+      "start": 6.62,
+      "end": 6.96
+    },
+    {
+      "text": "a",
+      "start": 6.96,
+      "end": 7.16
+    },
+    {
+      "text": "Lu.",
+      "start": 7.16,
+      "end": 7.4
+    },
+    {
+      "text": "Passou",
+      "start": 7.78,
+      "end": 8.04
+    },
+    {
+      "text": "água",
+      "start": 8.04,
+      "end": 8.24
+    },
+    {
+      "text": "nos",
+      "start": 8.24,
+      "end": 8.42
+    },
+    {
+      "text": "fios,",
+      "start": 8.42,
+      "end": 8.88
+    },
+    {
+      "text": "fingindo",
+      "start": 8.88,
+      "end": 9.42
+    },
+    {
+      "text": "costume.",
+      "start": 9.52,
+      "end": 9.9
+    },
+    {
+      "text": "Secou,",
+      "start": 10.36,
+      "end": 10.84
+    },
+    {
+      "text": "e",
+      "start": 10.84,
+      "end": 11.24
+    },
+    {
+      "text": "o",
+      "start": 11.24,
+      "end": 11.32
+    },
+    {
+      "text": "frizz",
+      "start": 11.32,
+      "end": 11.58
+    },
+    {
+      "text": "voltou",
+      "start": 11.58,
+      "end": 11.94
+    },
+    {
+      "text": "pior,",
+      "start": 11.94,
+      "end": 12.34
+    },
+    {
+      "text": "mano.",
+      "start": 12.34,
+      "end": 12.86
+    },
+    {
+      "text": "A",
+      "start": 13.34,
+      "end": 13.46
+    },
+    {
+      "text": "água",
+      "start": 13.46,
+      "end": 13.68
+    },
+    {
+      "text": "evapora,",
+      "start": 13.68,
+      "end": 14.28
+    },
+    {
+      "text": "mas",
+      "start": 14.52,
+      "end": 14.62
+    },
+    {
+      "text": "o",
+      "start": 14.62,
+      "end": 14.78
+    },
+    {
+      "text": "fio",
+      "start": 14.78,
+      "end": 14.98
+    },
+    {
+      "text": "ressecado",
+      "start": 14.98,
+      "end": 15.56
+    },
+    {
+      "text": "continua",
+      "start": 15.56,
+      "end": 15.96
+    },
+    {
+      "text": "áspero,",
+      "start": 16.2,
+      "end": 16.52
+    },
+    {
+      "text": "e",
+      "start": 16.52,
+      "end": 16.94
+    },
+    {
+      "text": "as",
+      "start": 16.94,
+      "end": 17.08
+    },
+    {
+      "text": "pontas",
+      "start": 17.08,
+      "end": 17.4
+    },
+    {
+      "text": "se",
+      "start": 17.4,
+      "end": 17.6
+    },
+    {
+      "text": "abrem",
+      "start": 17.6,
+      "end": 17.86
+    },
+    {
+      "text": "de",
+      "start": 17.86,
+      "end": 18.02
+    },
+    {
+      "text": "novo.",
+      "start": 18.02,
+      "end": 18.34
+    },
+    {
+      "text": "Meu",
+      "start": 18.66,
+      "end": 18.88
+    },
+    {
+      "text": "bem,",
+      "start": 18.88,
+      "end": 19.16
+    },
+    {
+      "text": "só",
+      "start": 19.52,
+      "end": 19.78
+    },
+    {
+      "text": "água",
+      "start": 19.78,
+      "end": 20.14
+    },
+    {
+      "text": "não",
+      "start": 20.14,
+      "end": 20.3
+    },
+    {
+      "text": "vai",
+      "start": 20.3,
+      "end": 20.46
+    },
+    {
+      "text": "salvar",
+      "start": 20.46,
+      "end": 20.76
+    },
+    {
+      "text": "esse",
+      "start": 20.76,
+      "end": 20.98
+    },
+    {
+      "text": "teu",
+      "start": 20.98,
+      "end": 21.14
+    },
+    {
+      "text": "cabelo,",
+      "start": 21.14,
+      "end": 21.54
+    },
+    {
+      "text": "não.",
+      "start": 21.54,
+      "end": 21.78
+    },
+    {
+      "text": "Aí",
+      "start": 22.425,
+      "end": 22.685
+    },
+    {
+      "text": "ela",
+      "start": 22.685,
+      "end": 22.865
+    },
+    {
+      "text": "mostrou",
+      "start": 22.865,
+      "end": 23.225
+    },
+    {
+      "text": "o",
+      "start": 23.225,
+      "end": 23.505
+    },
+    {
+      "text": "leave-in",
+      "start": 23.505,
+      "end": 23.785
+    },
+    {
+      "text": "Fox",
+      "start": 23.785,
+      "end": 24.065
+    },
+    {
+      "text": "for",
+      "start": 24.065,
+      "end": 24.345
+    },
+    {
+      "text": "Men,",
+      "start": 24.345,
+      "end": 24.625
+    },
+    {
+      "text": "que",
+      "start": 24.845,
+      "end": 24.925
+    },
+    {
+      "text": "você",
+      "start": 24.925,
+      "end": 25.145
+    },
+    {
+      "text": "passa",
+      "start": 25.145,
+      "end": 25.645
+    },
+    {
+      "text": "e",
+      "start": 25.645,
+      "end": 25.865
+    },
+    {
+      "text": "não",
+      "start": 25.865,
+      "end": 26.105
+    },
+    {
+      "text": "precisa",
+      "start": 26.105,
+      "end": 26.465
+    },
+    {
+      "text": "enxaguar.",
+      "start": 26.465,
+      "end": 27.005
+    },
+    {
+      "text": "Hidrata,",
+      "start": 27.365,
+      "end": 27.925
+    },
+    {
+      "text": "controla",
+      "start": 28.185,
+      "end": 28.565
+    },
+    {
+      "text": "o",
+      "start": 28.565,
+      "end": 28.665
+    },
+    {
+      "text": "frizz",
+      "start": 28.665,
+      "end": 28.925
+    },
+    {
+      "text": "e",
+      "start": 28.925,
+      "end": 29.185
+    },
+    {
+      "text": "dá",
+      "start": 29.185,
+      "end": 29.365
+    },
+    {
+      "text": "proteção",
+      "start": 29.365,
+      "end": 29.825
+    },
+    {
+      "text": "térmica.",
+      "start": 29.825,
+      "end": 30.405
+    },
+    {
+      "text": "É",
+      "start": 30.725,
+      "end": 30.805
+    },
+    {
+      "text": "só",
+      "start": 30.805,
+      "end": 30.925
+    },
+    {
+      "text": "passar",
+      "start": 30.925,
+      "end": 31.185
+    },
+    {
+      "text": "pouquinho",
+      "start": 31.325,
+      "end": 31.645
+    },
+    {
+      "text": "no",
+      "start": 31.645,
+      "end": 31.845
+    },
+    {
+      "text": "cabelo",
+      "start": 31.845,
+      "end": 32.125
+    },
+    {
+      "text": "úmido.",
+      "start": 32.125,
+      "end": 32.485
+    },
+    {
+      "text": "Com",
+      "start": 32.485,
+      "end": 32.945
+    },
+    {
+      "text": "os",
+      "start": 32.945,
+      "end": 33.125
+    },
+    {
+      "text": "fios",
+      "start": 33.125,
+      "end": 33.325
+    },
+    {
+      "text": "mais",
+      "start": 33.325,
+      "end": 33.545
+    },
+    {
+      "text": "alinhados,",
+      "start": 33.545,
+      "end": 34.125
+    },
+    {
+      "text": "a",
+      "start": 34.445,
+      "end": 34.465
+    },
+    {
+      "text": "luz",
+      "start": 34.465,
+      "end": 34.605
+    },
+    {
+      "text": "reflete",
+      "start": 34.605,
+      "end": 35.165
+    },
+    {
+      "text": "melhor,",
+      "start": 35.165,
+      "end": 35.465
+    },
+    {
+      "text": "e",
+      "start": 35.465,
+      "end": 35.925
+    },
+    {
+      "text": "aparece",
+      "start": 35.925,
+      "end": 36.205
+    },
+    {
+      "text": "aquele",
+      "start": 36.205,
+      "end": 36.505
+    },
+    {
+      "text": "brilho",
+      "start": 36.505,
+      "end": 37.025
+    },
+    {
+      "text": "bonito.",
+      "start": 37.025,
+      "end": 37.685
+    },
+    {
+      "text": "No",
+      "start": 38.085,
+      "end": 38.205
+    },
+    {
+      "text": "encontro",
+      "start": 38.205,
+      "end": 38.565
+    },
+    {
+      "text": "seguinte,",
+      "start": 38.565,
+      "end": 38.885
+    },
+    {
+      "text": "ele",
+      "start": 39.285,
+      "end": 39.405
+    },
+    {
+      "text": "chegou",
+      "start": 39.405,
+      "end": 39.705
+    },
+    {
+      "text": "farmando",
+      "start": 39.705,
+      "end": 40.485
+    },
+    {
+      "text": "aura.",
+      "start": 40.665,
+      "end": 40.845
+    },
+    {
+      "text": "A",
+      "start": 41.165,
+      "end": 41.265
+    },
+    {
+      "text": "Lu",
+      "start": 41.265,
+      "end": 41.445
+    },
+    {
+      "text": "pediu",
+      "start": 41.445,
+      "end": 41.625
+    },
+    {
+      "text": "licença",
+      "start": 41.625,
+      "end": 42.045
+    },
+    {
+      "text": "pra",
+      "start": 42.045,
+      "end": 42.245
+    },
+    {
+      "text": "um",
+      "start": 42.245,
+      "end": 42.345
+    },
+    {
+      "text": "cafuné.",
+      "start": 42.345,
+      "end": 42.765
+    },
+    {
+      "text": "Toca",
+      "start": 43.125,
+      "end": 43.352
+    },
+    {
+      "text": "em",
+      "start": 43.352,
+      "end": 43.578
+    },
+    {
+      "text": "leave-in",
+      "start": 43.578,
+      "end": 43.805
+    },
+    {
+      "text": "Fox",
+      "start": 43.805,
+      "end": 44.105
+    },
+    {
+      "text": "aqui",
+      "start": 44.105,
+      "end": 44.365
+    },
+    {
+      "text": "embaixo.",
+      "start": 44.365,
+      "end": 44.745
+    },
+    {
+      "text": "Teu",
+      "start": 45.105,
+      "end": 45.245
+    },
+    {
+      "text": "cabelo",
+      "start": 45.245,
+      "end": 45.485
+    },
+    {
+      "text": "também",
+      "start": 45.485,
+      "end": 45.805
+    },
+    {
+      "text": "arma",
+      "start": 45.805,
+      "end": 46.165
+    },
+    {
+      "text": "quando",
+      "start": 46.165,
+      "end": 46.425
+    },
+    {
+      "text": "seca?",
+      "start": 46.425,
+      "end": 46.785
+    }
+  ],
+  "events": [
+    {
+      "t": 0.0,
+      "type": "hook",
+      "label": "Início do plano s01",
+      "levelDb": -5.0
+    },
+    {
+      "t": 1.0333,
+      "type": "click",
+      "label": "Lu: Vira suavemente a cabeça e os olhos para Davi e ergue as sobrancelhas",
+      "levelDb": -1
+    },
+    {
+      "t": 1.8333,
+      "type": "transition",
+      "label": "Mudança de enquadramento s01",
+      "levelDb": -14.0,
+      "file": "transition/transition-swoosh3-ov2.wav"
+    },
+    {
+      "t": 1.9333,
+      "type": "popup",
+      "label": "Davi: Inclina a cabeça para trás e olha para cima",
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "levelDb": -10.0
+    },
+    {
+      "t": 2.5333,
+      "type": "appear",
+      "label": "Movimento detectado no vídeo",
+      "levelDb": -8.0
+    },
+    {
+      "t": 3.7333,
+      "type": "transition",
+      "label": "Início do plano s02",
+      "levelDb": -7.0
+    },
+    {
+      "t": 4.1333,
+      "type": "popup",
+      "label": "Davi: Abre o braço externo e inclina o tronco em direção a Lu",
+      "file": "popup/popup-hollow-pop-ov2.wav",
+      "levelDb": -10.0
+    },
+    {
+      "t": 4.8667,
+      "type": "appear",
+      "label": "Movimento detectado no vídeo",
+      "levelDb": -8.0
+    },
+    {
+      "t": 5.1,
+      "type": "click",
+      "label": "Lu: Assente de leve olhando para Davi, com braços relaxados",
+      "levelDb": -4.0
+    },
+    {
+      "t": 5.6333,
+      "type": "transition",
+      "label": "Mudança de enquadramento s02",
+      "levelDb": -7.0
+    },
+    {
+      "t": 6.1333,
+      "type": "appear",
+      "label": "Movimento detectado no vídeo",
+      "levelDb": -8.0
+    },
+    {
+      "t": 6.9667,
+      "type": "appear",
+      "label": "Movimento detectado no vídeo",
+      "levelDb": -8.0
+    },
+    {
+      "t": 7.6,
+      "type": "transition",
+      "label": "Início do plano s03",
+      "levelDb": -7.0
+    },
+    {
+      "t": 7.9333,
+      "type": "slide_in",
+      "label": "Davi: Acena uma vez com o braço externo para fora do corpo",
+      "levelDb": -9.0
+    },
+    {
+      "t": 10.3,
+      "type": "transition",
+      "label": "Mudança de enquadramento s03",
+      "levelDb": -7.0
+    },
+    {
+      "t": 10.5,
+      "type": "slide_in",
+      "label": "Davi: Abre os dois braços e recua levemente o tronco",
+      "levelDb": -9.0
+    },
+    {
+      "t": 13.1,
+      "type": "transition",
+      "label": "Início do plano s04",
+      "levelDb": -7.0
+    },
+    {
+      "t": 13.7333,
+      "type": "slide_in",
+      "label": "Gotas evaporam e fios se abrem",
+      "levelDb": -9.0
+    },
+    {
+      "t": 15.0,
+      "type": "appear",
+      "label": "Movimento detectado no vídeo",
+      "levelDb": -8.0
+    },
+    {
+      "t": 15.5,
+      "type": "popup",
+      "label": "Mudança visível nos fios",
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -17
+    },
+    {
+      "t": 15.7667,
+      "type": "transition",
+      "label": "Mudança de enquadramento s04",
+      "levelDb": -7.0
+    },
+    {
+      "t": 18.5,
+      "type": "transition",
+      "label": "Início do plano s05",
+      "levelDb": -7.0
+    },
+    {
+      "t": 18.6333,
+      "type": "slide_in",
+      "label": "Lu: Abre o braço externo e inclina o tronco em direção a Davi enquanto fala",
+      "levelDb": -9.0
+    },
+    {
+      "t": 20.2667,
+      "type": "transition",
+      "label": "Mudança de enquadramento s05",
+      "levelDb": -7.0
+    },
+    {
+      "t": 20.6667,
+      "type": "popup",
+      "label": "Lu: Gesticula com a mão interna na direção de Davi",
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "levelDb": -10.0
+    },
+    {
+      "t": 22.1,
+      "type": "reveal",
+      "label": "Início do plano s06",
+      "levelDb": -5.0
+    },
+    {
+      "t": 22.2,
+      "type": "popup",
+      "label": "A foto oficial do leave-in cresce suavemente na vitrine",
+      "file": "popup/popup-hollow-pop-ov2.wav",
+      "levelDb": -10.0
+    },
+    {
+      "t": 24.6,
+      "type": "transition",
+      "label": "Mudança de enquadramento s06",
+      "levelDb": -7.0
+    },
+    {
+      "t": 27.2,
+      "type": "transition",
+      "label": "Início do plano s07",
+      "levelDb": -7.0
+    },
+    {
+      "t": 27.3,
+      "type": "popup",
+      "label": "A foto oficial do leave-in cresce suavemente na vitrine",
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -10.0
+    },
+    {
+      "t": 29.8,
+      "type": "transition",
+      "label": "Mudança de enquadramento s07",
+      "levelDb": -7.0
+    },
+    {
+      "t": 31.3333,
+      "type": "appear",
+      "label": "Movimento detectado no vídeo",
+      "levelDb": -8.0
+    },
+    {
+      "t": 32.5,
+      "type": "transition",
+      "label": "Início do plano s08",
+      "levelDb": -5,
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "anchor": "peak"
+    },
+    {
+      "t": 33.1333,
+      "type": "slide_in",
+      "label": "Fios se alinham",
+      "levelDb": -9.0
+    },
+    {
+      "t": 34.8667,
+      "type": "particles",
+      "label": "Mudança visível nos fios",
+      "levelDb": -10.0
+    },
+    {
+      "t": 35.1667,
+      "type": "transition",
+      "label": "Mudança de enquadramento s08",
+      "levelDb": -14
+    },
+    {
+      "t": 37.9,
+      "type": "transition",
+      "label": "Início do plano s09",
+      "levelDb": -7.0
+    },
+    {
+      "t": 38.2,
+      "type": "slide_in",
+      "label": "Davi: Abre suavemente os braços e ergue o peito",
+      "levelDb": -9.0
+    },
+    {
+      "t": 39.0,
+      "type": "appear",
+      "label": "Movimento detectado no vídeo",
+      "levelDb": -8.0
+    },
+    {
+      "t": 40.3667,
+      "type": "transition",
+      "label": "Mudança de enquadramento s09",
+      "levelDb": -7.0
+    },
+    {
+      "t": 40.9333,
+      "type": "slide_in",
+      "label": "Davi: Inclina o tronco e a cabeça em direção a Lu",
+      "levelDb": -9.0
+    },
+    {
+      "t": 42.9333,
+      "type": "cta",
+      "label": "Início do plano s10",
+      "levelDb": -8.0
+    },
+    {
+      "t": 43.0333,
+      "type": "popup",
+      "label": "A foto oficial do leave-in cresce suavemente na vitrine",
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "levelDb": -10.0
+    },
+    {
+      "t": 43.1667,
+      "type": "popup",
+      "label": "Davi: Estende a mão interna para a foto oficial no centro e olha para ela",
+      "file": "popup/popup-hollow-pop-ov2.wav",
+      "levelDb": -10.0
+    },
+    {
+      "t": 44.5667,
+      "type": "click",
+      "label": "Lu: Vira suavemente a cabeça para a foto oficial no centro, com os braços em repouso",
+      "levelDb": -4.0
+    },
+    {
+      "t": 45.2333,
+      "type": "transition",
+      "label": "Mudança de enquadramento s10",
+      "levelDb": -3,
+      "file": "transition/transition-sweep-alt1.wav"
+    },
+    {
+      "t": 45.4667,
+      "type": "slide_in",
+      "label": "Davi: Acena para a câmera com o braço aberto para fora",
+      "levelDb": -9.0
+    }
+  ],
+  "sfxProfile": "padrao-v3",
+  "visualEvents": [
+    {
+      "type": "transition",
+      "t": 0.0,
+      "label": "Início do plano s01"
+    },
+    {
+      "type": "click",
+      "t": 1.0333,
+      "label": "Lu: Vira suavemente a cabeça e os olhos para Davi e ergue as sobrancelhas"
+    },
+    {
+      "type": "transition",
+      "t": 1.8333,
+      "label": "Mudança de enquadramento s01"
+    },
+    {
+      "type": "popup",
+      "t": 1.9333,
+      "label": "Davi: Inclina a cabeça para trás e olha para cima"
+    },
+    {
+      "type": "appear",
+      "t": 2.5333,
+      "label": "Movimento detectado no vídeo"
+    },
+    {
+      "type": "transition",
+      "t": 3.7333,
+      "label": "Início do plano s02"
+    },
+    {
+      "type": "popup",
+      "t": 4.1333,
+      "label": "Davi: Abre o braço externo e inclina o tronco em direção a Lu"
+    },
+    {
+      "type": "appear",
+      "t": 4.8667,
+      "label": "Movimento detectado no vídeo"
+    },
+    {
+      "type": "click",
+      "t": 5.1,
+      "label": "Lu: Assente de leve olhando para Davi, com braços relaxados"
+    },
+    {
+      "type": "transition",
+      "t": 5.6333,
+      "label": "Mudança de enquadramento s02"
+    },
+    {
+      "type": "appear",
+      "t": 6.1333,
+      "label": "Movimento detectado no vídeo"
+    },
+    {
+      "type": "appear",
+      "t": 6.9667,
+      "label": "Movimento detectado no vídeo"
+    },
+    {
+      "type": "transition",
+      "t": 7.6,
+      "label": "Início do plano s03"
+    },
+    {
+      "type": "slide_in",
+      "t": 7.9333,
+      "label": "Davi: Acena uma vez com o braço externo para fora do corpo"
+    },
+    {
+      "type": "transition",
+      "t": 10.3,
+      "label": "Mudança de enquadramento s03"
+    },
+    {
+      "type": "slide_in",
+      "t": 10.5,
+      "label": "Davi: Abre os dois braços e recua levemente o tronco"
+    },
+    {
+      "type": "transition",
+      "t": 13.1,
+      "label": "Início do plano s04"
+    },
+    {
+      "type": "slide_in",
+      "t": 13.7333,
+      "label": "Gotas evaporam e fios se abrem"
+    },
+    {
+      "type": "appear",
+      "t": 15.0,
+      "label": "Movimento detectado no vídeo"
+    },
+    {
+      "type": "popup",
+      "t": 15.5,
+      "label": "Mudança visível nos fios"
+    },
+    {
+      "type": "transition",
+      "t": 15.7667,
+      "label": "Mudança de enquadramento s04"
+    },
+    {
+      "type": "transition",
+      "t": 18.5,
+      "label": "Início do plano s05"
+    },
+    {
+      "type": "slide_in",
+      "t": 18.6333,
+      "label": "Lu: Abre o braço externo e inclina o tronco em direção a Davi enquanto fala"
+    },
+    {
+      "type": "transition",
+      "t": 20.2667,
+      "label": "Mudança de enquadramento s05"
+    },
+    {
+      "type": "popup",
+      "t": 20.6667,
+      "label": "Lu: Gesticula com a mão interna na direção de Davi"
+    },
+    {
+      "type": "transition",
+      "t": 22.1,
+      "label": "Início do plano s06"
+    },
+    {
+      "type": "popup",
+      "t": 22.2,
+      "label": "A foto oficial do leave-in cresce suavemente na vitrine"
+    },
+    {
+      "type": "transition",
+      "t": 24.6,
+      "label": "Mudança de enquadramento s06"
+    },
+    {
+      "type": "transition",
+      "t": 27.2,
+      "label": "Início do plano s07"
+    },
+    {
+      "type": "popup",
+      "t": 27.3,
+      "label": "A foto oficial do leave-in cresce suavemente na vitrine"
+    },
+    {
+      "type": "transition",
+      "t": 29.8,
+      "label": "Mudança de enquadramento s07"
+    },
+    {
+      "type": "appear",
+      "t": 31.3333,
+      "label": "Movimento detectado no vídeo"
+    },
+    {
+      "type": "transition",
+      "t": 32.5,
+      "label": "Início do plano s08"
+    },
+    {
+      "type": "slide_in",
+      "t": 33.1333,
+      "label": "Fios se alinham"
+    },
+    {
+      "type": "particles",
+      "t": 34.8667,
+      "label": "Mudança visível nos fios"
+    },
+    {
+      "type": "transition",
+      "t": 35.1667,
+      "label": "Mudança de enquadramento s08"
+    },
+    {
+      "type": "transition",
+      "t": 37.9,
+      "label": "Início do plano s09"
+    },
+    {
+      "type": "slide_in",
+      "t": 38.2,
+      "label": "Davi: Abre suavemente os braços e ergue o peito"
+    },
+    {
+      "type": "appear",
+      "t": 39.0,
+      "label": "Movimento detectado no vídeo"
+    },
+    {
+      "type": "transition",
+      "t": 40.3667,
+      "label": "Mudança de enquadramento s09"
+    },
+    {
+      "type": "slide_in",
+      "t": 40.9333,
+      "label": "Davi: Inclina o tronco e a cabeça em direção a Lu"
+    },
+    {
+      "type": "transition",
+      "t": 42.9333,
+      "label": "Início do plano s10"
+    },
+    {
+      "type": "popup",
+      "t": 43.0333,
+      "label": "A foto oficial do leave-in cresce suavemente na vitrine"
+    },
+    {
+      "type": "popup",
+      "t": 43.1667,
+      "label": "Davi: Estende a mão interna para a foto oficial no centro e olha para ela"
+    },
+    {
+      "type": "click",
+      "t": 44.5667,
+      "label": "Lu: Vira suavemente a cabeça para a foto oficial no centro, com os braços em repouso"
+    },
+    {
+      "type": "transition",
+      "t": 45.2333,
+      "label": "Mudança de enquadramento s10"
+    },
+    {
+      "type": "slide_in",
+      "t": 45.4667,
+      "label": "Davi: Acena para a câmera com o braço aberto para fora"
+    }
+  ]
+}

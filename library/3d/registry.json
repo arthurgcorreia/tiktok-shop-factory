@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T15:21:00-03:00",
+  "updatedAt": "2027-01-01",
   "categories": [
     "characters",
     "hair",
@@ -527,7 +527,9 @@
         "liquid_surface"
       ],
       "previewThumbnail": null,
-      "usedInVideos": [],
+      "usedInVideos": [
+        "leave-in-fox-for-men-3d-v1"
+      ],
       "status": "ready"
     },
     {
@@ -660,7 +662,9 @@
         "leaves_sway"
       ],
       "previewThumbnail": null,
-      "usedInVideos": [],
+      "usedInVideos": [
+        "leave-in-fox-for-men-3d-v1"
+      ],
       "status": "ready"
     },
     {
@@ -1071,7 +1075,8 @@
       "previewThumbnail": null,
       "usedInVideos": [
         "tapete-gelado-cachorro-3d-v1",
-        "raspador-lingua-3d-v2"
+        "raspador-lingua-3d-v2",
+        "leave-in-fox-for-men-3d-v1"
       ],
       "status": "ready"
     },
@@ -2201,7 +2206,8 @@
       ],
       "previewThumbnail": "library/3d/previews/char_clay_bonequinho_v1.png",
       "usedInVideos": [
-        "raspador-lingua-3d-v2"
+        "raspador-lingua-3d-v2",
+        "leave-in-fox-for-men-3d-v1"
       ],
       "status": "ready",
       "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
@@ -2259,7 +2265,8 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "raspador-lingua-3d-v2"
+        "raspador-lingua-3d-v2",
+        "leave-in-fox-for-men-3d-v1"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2361,6 +2368,93 @@
       ],
       "status": "ready",
       "notes": "Criado para meys-formula-x-barba-3d-v1 e reutilizável em qualquer explicação 3D de barba, cabelo ou couro cabeludo."
+    },
+    {
+      "id": "set_feira_verao_v1",
+      "name": "Feira de verão v1",
+      "category": "sets",
+      "module": "library/3d/sets/feira_verao_v1.py",
+      "entrypoint": "build_summer_fair",
+      "description": "Feira ao ar livre de massinha, com barraca de toldo, frutas, bandeirinhas, placas e plantas.",
+      "tags": [
+        "massinha",
+        "feira",
+        "verão",
+        "ar livre"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "feira_tarde",
+          "enum": [
+            "feira_tarde",
+            "feira_frutas"
+          ]
+        }
+      },
+      "variants": {
+        "feira_tarde": {
+          "variant": "feira_tarde"
+        },
+        "feira_frutas": {
+          "variant": "feira_frutas"
+        }
+      },
+      "subComponents": [
+        "barraca",
+        "toldo",
+        "frutas",
+        "bandeirinhas",
+        "placas",
+        "plantas"
+      ],
+      "previewThumbnail": "library/3d/previews/set_feira_verao_v1.png",
+      "usedInVideos": [
+        "leave-in-fox-for-men-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_fios_cabelo_v1",
+      "name": "Diorama de fios de cabelo v1",
+      "category": "props",
+      "module": "library/3d/props/fios_cabelo_v1.py",
+      "entrypoint": "build_hair_diorama",
+      "description": "Diorama didático de fios genéricos, mostrando ressecamento ou alinhamento e brilho.",
+      "tags": [
+        "massinha",
+        "cabelo",
+        "explicativo"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "fios_ressecados",
+          "enum": [
+            "fios_ressecados",
+            "fios_alinhados"
+          ]
+        }
+      },
+      "variants": {
+        "fios_ressecados": {
+          "variant": "fios_ressecados"
+        },
+        "fios_alinhados": {
+          "variant": "fios_alinhados"
+        }
+      },
+      "subComponents": [
+        "base",
+        "fios",
+        "gotas",
+        "estrelas"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_fios_cabelo_v1.png",
+      "usedInVideos": [
+        "leave-in-fox-for-men-3d-v1"
+      ],
+      "status": "ready"
     }
   ]
 }

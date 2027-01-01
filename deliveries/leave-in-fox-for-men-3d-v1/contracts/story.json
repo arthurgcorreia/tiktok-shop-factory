@@ -1,0 +1,406 @@
+{
+  "version": 1,
+  "slug": "leave-in-fox-for-men-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "LEAVE IN PARA CABELO MASCULINO FOX FOR MEN PROTEÇÃO TÉRMICA - BRILHO E HIDRATAÇÃO INSTENSA",
+    "productId": "1734314356380174275",
+    "productUrl": "https://shop.tiktok.com/br/pdp/leave-in-para-cabelo-masculino-fox-for-men-protecao-termica/1734314356380174275?source=anchor",
+    "referenceUrl": "https://www.tiktok.com/@05gate/video/7720008874098527495",
+    "referenceViews": 770900,
+    "referenceLikes": 13714,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "3d",
+    "referenceEvidence": "TikWM em 01/01/2027: 13.714 curtidas e orange_shopping_cart_icon.png. Página pública do TikTok: isECVideo=1 e âncora do anúncio 1734314356380174275. Quadros do vídeo confirmam animação 3D.",
+    "painPoint": "Cabelo masculino ressecado que arma e perde o penteado depois de secar.",
+    "solutionRole": "Leave-in de 240 ml sem enxágue para hidratar, controlar o frizz, facilitar a modelagem e oferecer proteção térmica.",
+    "realMediaSources": [
+      "assets/product/official_03.jpg",
+      "assets/product/official_04.jpg",
+      "assets/product/official_06.jpg",
+      "assets/product/official_07.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Davi, vaidoso e cheio de confiança, tem o penteado desfeito pelo vento no primeiro encontro com Lu em uma feira de verão ao ar livre.",
+    "relatabilityHook": "O vento detonou a aura do Davi logo no primeiro encontro!",
+    "universalAudience": "Adultos que arrumam o cabelo para sair e veem o penteado desmanchar quando os fios secam.",
+    "setting": "Feira de verão colorida de massinha, com barracas, toldos listrados e varal de bandeirinhas; alterna com closes de fios de cabelo e vitrine do produto.",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "davi",
+      "name": "Davi",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Adulto vaidoso e confiante, tenta disfarçar qualquer perrengue.",
+      "role": "protagonist",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_cacheado",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Pés firmes no chão; tronco e respiração suaves, inclinação do corpo inteiro nos gestos."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira suavemente para o outro personagem ou para o foco da cena e repousa."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas em momentos diferentes, olhar direcionado e mudança de direção conforme a ação."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões suaves; a boca de quem fala acompanha as palavras e os fonemas do áudio, enquanto quem escuta mantém a boca fechada e reage."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Gestos curtos e intencionais com ombros acompanhando, braços para fora do corpo e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "lu",
+      "name": "Lu",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Adulta observadora, carinhosa e prática, dá conselhos com leve provocação.",
+      "role": "partner",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Pés firmes no chão; tronco e respiração suaves, inclinação do corpo inteiro nos gestos."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira suavemente para o outro personagem ou para o foco da cena e repousa."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas em momentos diferentes, olhar direcionado e mudança de direção conforme a ação."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões suaves; a boca de quem fala acompanha as palavras e os fonemas do áudio, enquanto quem escuta mantém a boca fechada e reage."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Gestos curtos e intencionais com ombros acompanhando, braços para fora do corpo e retorno ao repouso."
+        }
+      ]
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "rapaz_cacheado"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_coque"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao"
+      },
+      {
+        "id": "prop_mug_v1",
+        "category": "props",
+        "variant": "cafe_creme"
+      },
+      {
+        "id": "prop_plant_v1",
+        "category": "props",
+        "variant": "terracota"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "category": "materials",
+        "variant": "padrao"
+      }
+    ],
+    "created": [
+      {
+        "id": "set_feira_verao_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "feira_tarde",
+          "feira_frutas"
+        ],
+        "reason": "Feira ao ar livre para o primeiro encontro."
+      },
+      {
+        "id": "prop_fios_cabelo_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "fios_ressecados",
+          "fios_alinhados"
+        ],
+        "reason": "Explicar o ressecamento e o alinhamento dos fios de cabelo."
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0.0,
+      "tEnd": 3.733,
+      "summary": "Davi chega à feira de verão e reage ao cabelo desarrumado pelo vento; Lu olha surpresa.",
+      "cameraMove": "Aproximação suave seguida de outro ângulo lateral",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "lu.corpo e respiração",
+        "lu.cabeça",
+        "lu.olhos e pálpebras",
+        "lu.boca e sobrancelhas",
+        "lu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s02",
+      "phase": "setup",
+      "tStart": 3.733,
+      "tEnd": 7.6,
+      "summary": "Davi abre os braços tentando explicar o esforço; Lu escuta com calma.",
+      "cameraMove": "Deslocamento lateral suave e aproximação curta",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "lu.corpo e respiração",
+        "lu.cabeça",
+        "lu.olhos e pálpebras",
+        "lu.boca e sobrancelhas",
+        "lu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s03",
+      "phase": "escalation",
+      "tStart": 7.6,
+      "tEnd": 13.1,
+      "summary": "Davi tenta disfarçar o desconforto e olha para cima; Lu acompanha com expressão preocupada.",
+      "cameraMove": "Aproximação suave seguida de outro ângulo lateral",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "lu.corpo e respiração",
+        "lu.cabeça",
+        "lu.olhos e pálpebras",
+        "lu.boca e sobrancelhas",
+        "lu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s04",
+      "phase": "escalation",
+      "tStart": 13.1,
+      "tEnd": 18.5,
+      "summary": "Close explicativo de fios de cabelo: gotas de água diminuem e os fios se afastam.",
+      "cameraMove": "Deslocamento lateral suave e aproximação curta",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "fios.pontas",
+        "fios.gotas"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s05",
+      "phase": "turning_point",
+      "tStart": 18.5,
+      "tEnd": 22.1,
+      "summary": "Lu inclina a cabeça e explica a Davi, que escuta e concorda.",
+      "cameraMove": "Aproximação suave seguida de outro ângulo lateral",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "lu.corpo e respiração",
+        "lu.cabeça",
+        "lu.olhos e pálpebras",
+        "lu.boca e sobrancelhas",
+        "lu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s06",
+      "phase": "product_solution",
+      "tStart": 22.1,
+      "tEnd": 27.2,
+      "summary": "Vitrine com recorte da foto oficial do leave-in Fox for Men.",
+      "cameraMove": "Deslocamento lateral suave e aproximação curta",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "vitrine.foto_oficial"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s07",
+      "phase": "product_solution",
+      "tStart": 27.2,
+      "tEnd": 32.5,
+      "summary": "Duas fotos oficiais do anúncio mostram o frasco e a tampa original aberta.",
+      "cameraMove": "Aproximação suave seguida de outro ângulo lateral",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "vitrine.foto_oficial"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s08",
+      "phase": "product_solution",
+      "tStart": 32.5,
+      "tEnd": 37.9,
+      "summary": "Close explicativo de fios alinhados se acomodando após o cuidado.",
+      "cameraMove": "Deslocamento lateral suave e aproximação curta",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "fios.pontas",
+        "fios.gotas"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s09",
+      "phase": "payoff",
+      "tStart": 37.9,
+      "tEnd": 42.933,
+      "summary": "Davi se apresenta confiante na feira; Lu sorri e se inclina para ele.",
+      "cameraMove": "Aproximação suave seguida de outro ângulo lateral",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "lu.corpo e respiração",
+        "lu.cabeça",
+        "lu.olhos e pálpebras",
+        "lu.boca e sobrancelhas",
+        "lu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s10",
+      "phase": "cta",
+      "tStart": 42.933,
+      "tEnd": 47.633,
+      "summary": "Davi apresenta a foto oficial do leave-in, Lu acompanha com o olhar e Davi se despede.",
+      "cameraMove": "Deslocamento lateral suave e aproximação curta",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "lu.corpo e respiração",
+        "lu.cabeça",
+        "lu.olhos e pálpebras",
+        "lu.boca e sobrancelhas",
+        "lu.ombros, braços, cotovelos e mãos",
+        "vitrine.foto_oficial"
+      ],
+      "productRealMedia": true
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 / six seven",
+      "placement": "Pequena placa decorativa 67 na lateral da barraca da feira",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    },
+    {
+      "meme": "farmando aura",
+      "placement": "Placa da barraca com a inscrição farmando aura e narração da cena final",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    }
+  ],
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "setTextures": [
+      "Massinha fosca colorida nas paredes, piso de madeira e tapete",
+      "Textura discreta nos móveis"
+    ],
+    "characterTextures": [
+      "Massinha original limpa, fosca e macia do char_clay_bonequinho_v1"
+    ],
+    "lightingStyle": "setup_bonequinho_scene (Cycles, Standard, luz de estúdio macia original)"
+  }
+}

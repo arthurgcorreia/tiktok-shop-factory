@@ -108,3 +108,5 @@ Fonte de cada linha: campo `source` em `analytics/ganchos.json`. Entregas existe
 - **meys-formula-x-barba-3d-v1** (2026-12-31, 3D bonequinhos): Gancho falado: "Por que a barba de uns caras cresce igual mata fechada e a sua parece um código de barras?" | Legenda: "Por que a barba de uns fecha fácil e a sua parece código de barras? Olha o que acontece na raiz #tiktokshopbrasil #barba #barbeiro #cabelomasculino #achadinhos"
 
 - **seruns-clarinha-lisinha-3d-v1** (2026-12-31, 3D bonequinhos): Gancho falado: "Você se depila toda bonitinha pra usar aquele short, e no dia seguinte a pele já acorda cheia de bolinha e mancha escura?" | Legenda: "Se depilou e a pele acordou cheia de bolinha e mancha? Olha essa dupla de séruns #tiktokshopbrasil #depilacao #cuidadoscomapele #skincare #achadinhos"
+
+- **leave-in-fox-for-men-3d-v1** (2027-01-01, 3D bonequinhos): Gancho falado: "O vento detonou a aura do Davi logo no primeiro encontro!" | Legenda: "O vento estragou o penteado logo no primeiro encontro 👀 #tiktokshopbrasil #cabelomasculino #cabelo #frizz #leavein"

@@ -1,0 +1,866 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "leave-in-fox-for-men-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "script.json",
+      "timeline.json",
+      "subjects",
+      "staging"
+    ],
+    "notes": "Passe dedicado em processo separado, antes de animar, recebendo somente roteiro temporizado, personagens e staging."
+  },
+  "subjects": [
+    {
+      "name": "Davi",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "rapaz_cacheado",
+      "personality": "Adulto vaidoso e confiante, tenta disfarçar qualquer perrengue."
+    },
+    {
+      "name": "Lu",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "moca_coque",
+      "personality": "Adulta observadora, carinhosa e prática, dá conselhos com leve provocação."
+    },
+    {
+      "name": "Fios",
+      "subjectKind": "explainer_element",
+      "motionStyle": "transformation",
+      "variant": "fios_ressecados"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "variant": "foto_oficial"
+    }
+  ],
+  "staging": {
+    "setting": "Feira de verão. Lu à esquerda e Davi à direita, separados por 1,88 m. No encerramento, os dois ficam nas laterais da foto oficial central.",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0.0,
+      "tEnd": 3.7333333333333334,
+      "motion": {
+        "Davi": {
+          "role": "narrated",
+          "emotion": "surpreendido",
+          "intent": "Reagir ao vento que desfez seu penteado",
+          "why": "Acompanha a fala: O vento detonou a aura do Davi logo no primeiro encontro!",
+          "attention": {
+            "target": "Lu"
+          },
+          "gaze": "Lu",
+          "expression": "surprised",
+          "expressionEnd": "sad",
+          "expressionChange": 0.52,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Começa com os braços abertos para fora e o tronco recuado, depois abaixa os braços",
+              "tStart": 0.0,
+              "tEnd": 1.755,
+              "why": "Mostra o susto desde o primeiro frame"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "uplook",
+              "what": "Inclina a cabeça para trás e olha para cima",
+              "tStart": 1.941,
+              "tEnd": 3.509,
+              "why": "Percebe que o cabelo foi desfeito pelo vento"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Lu": {
+          "role": "listener",
+          "emotion": "curiosa",
+          "intent": "Observar a reação de Davi",
+          "why": "Acompanha a fala: O vento detonou a aura do Davi logo no primeiro encontro!",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "smile",
+          "expressionEnd": "surprised",
+          "expressionChange": 0.52,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira suavemente a cabeça e os olhos para Davi e ergue as sobrancelhas",
+              "tStart": 1.045,
+              "tEnd": 3.061,
+              "why": "Reage à surpresa dele sem gesticular"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 3.7333333333333334,
+      "tEnd": 7.6,
+      "motion": {
+        "Davi": {
+          "role": "narrated",
+          "emotion": "envergonhado",
+          "intent": "Explicar quanto se esforçou para se arrumar",
+          "why": "Acompanha a fala: Ele passou quarenta minutos arrumando o cabelo pra encontrar a Lu.",
+          "attention": {
+            "target": "Lu"
+          },
+          "gaze": "Lu",
+          "expression": "sad",
+          "expressionEnd": "tired",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "pointout",
+              "what": "Abre o braço externo e inclina o tronco em direção a Lu",
+              "tStart": 4.12,
+              "tEnd": 5.86,
+              "why": "Tenta justificar o desastre do penteado"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "nod",
+              "what": "Inclina a cabeça para baixo em um aceno resignado",
+              "tStart": 6.053,
+              "tEnd": 7.368,
+              "why": "Admite que o esforço não deu certo"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Lu": {
+          "role": "listener",
+          "emotion": "calma",
+          "intent": "Escutar Davi com empatia",
+          "why": "Acompanha a fala: Ele passou quarenta minutos arrumando o cabelo pra encontrar a Lu.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "neutral",
+          "expressionEnd": "smile",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "nod",
+              "what": "Assente de leve olhando para Davi, com braços relaxados",
+              "tStart": 5.087,
+              "tEnd": 6.749,
+              "why": "Mostra que está ouvindo a explicação"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 7.6,
+      "tEnd": 13.1,
+      "motion": {
+        "Davi": {
+          "role": "narrated",
+          "emotion": "fingindo confiança",
+          "intent": "Disfarçar o problema e depois se frustrar",
+          "why": "Acompanha a fala: Passou água nos fios, fingindo costume. Secou, e o frizz voltou pior, mano.",
+          "attention": {
+            "target": "camera"
+          },
+          "gaze": "camera",
+          "expression": "smile",
+          "expressionEnd": "tired",
+          "expressionChange": 0.52,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "wave",
+              "what": "Acena uma vez com o braço externo para fora do corpo",
+              "tStart": 7.93,
+              "tEnd": 9.965,
+              "why": "Finge naturalidade depois de molhar o cabelo"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre os dois braços e recua levemente o tronco",
+              "tStart": 10.515,
+              "tEnd": 12.77,
+              "why": "Reage à volta do frizz"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Lu": {
+          "role": "listener",
+          "emotion": "preocupada",
+          "intent": "Observar o novo frizz",
+          "why": "Acompanha a fala: Passou água nos fios, fingindo costume. Secou, e o frizz voltou pior, mano.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "neutral",
+          "expressionEnd": "tired",
+          "expressionChange": 0.52,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Olha para Davi e inclina a cabeça de lado",
+              "tStart": 10.46,
+              "tEnd": 12.55,
+              "why": "Percebe que molhar o cabelo não resolveu"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 13.1,
+      "tEnd": 18.5,
+      "motion": {
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lu": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Fios": {
+          "role": "narrated",
+          "emotion": "didática",
+          "intent": "Mostrar o ressecamento dos fios",
+          "why": "A água evapora, mas o fio ressecado continua áspero, e as pontas se abrem de novo.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "dry",
+              "what": "As gotas evaporam e os fios de cabelo se afastam e se curvam",
+              "tStart": 13.748,
+              "tEnd": 17.312,
+              "why": "Mostrar o ressecamento dos fios"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 18.5,
+      "tEnd": 22.1,
+      "motion": {
+        "Davi": {
+          "role": "listener",
+          "emotion": "atento",
+          "intent": "Aceitar o conselho de Lu",
+          "why": "Acompanha a fala: Meu bem, só água não vai salvar esse teu cabelo, não.",
+          "attention": {
+            "target": "Lu"
+          },
+          "gaze": "Lu",
+          "expression": "neutral",
+          "expressionEnd": "smile",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira o rosto para Lu e acompanha com os olhos, boca fechada",
+              "tStart": 20.228,
+              "tEnd": 21.74,
+              "why": "Escuta a explicação sem interromper"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Lu": {
+          "role": "speaker",
+          "emotion": "carinhosa",
+          "intent": "Explicar a Davi que só água não resolve",
+          "why": "Acompanha a fala: Meu bem, só água não vai salvar esse teu cabelo, não.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "smile",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre o braço externo e inclina o tronco em direção a Davi enquanto fala",
+              "tStart": 18.644,
+              "tEnd": 20.48,
+              "why": "Enfatiza o conselho carinhoso"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "point",
+              "what": "Gesticula com a mão interna na direção de Davi",
+              "tStart": 20.66,
+              "tEnd": 21.884,
+              "why": "Indica que o conselho é para o cabelo dele"
+            }
+          ],
+          "lipSync": true,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 22.1,
+      "tEnd": 27.2,
+      "motion": {
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lu": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "didática",
+          "intent": "Mostrar o produto real",
+          "why": "Aí ela mostrou o leave-in Fox for Men, que você passa e não precisa enxaguar.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "reveal",
+              "what": "A foto oficial do leave-in cresce suavemente na vitrine",
+              "tStart": 22.202,
+              "tEnd": 23.273,
+              "why": "Mostrar o produto real"
+            },
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "A vitrine gira levemente e retorna",
+              "tStart": 24.548,
+              "tEnd": 26.588,
+              "why": "Exibe a foto sem distorcer o produto"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 27.2,
+      "tEnd": 32.5,
+      "motion": {
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lu": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "didática",
+          "intent": "Mostrar o produto real",
+          "why": "Hidrata, controla o frizz e dá proteção térmica. É só passar pouquinho no cabelo úmido.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "reveal",
+              "what": "A foto oficial do leave-in cresce suavemente na vitrine",
+              "tStart": 27.306,
+              "tEnd": 28.419,
+              "why": "Mostrar o produto real"
+            },
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "A vitrine gira levemente e retorna",
+              "tStart": 29.744,
+              "tEnd": 31.864,
+              "why": "Exibe a foto sem distorcer o produto"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        }
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 32.5,
+      "tEnd": 37.9,
+      "motion": {
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lu": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Fios": {
+          "role": "narrated",
+          "emotion": "didática",
+          "intent": "Mostrar fios cuidados e alinhados",
+          "why": "Com os fios mais alinhados, a luz reflete melhor, e aparece aquele brilho bonito.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "smooth",
+              "what": "Os fios se alinham suavemente e surgem pontos de brilho sobre eles",
+              "tStart": 33.148,
+              "tEnd": 36.604,
+              "why": "Mostrar fios cuidados e alinhados"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 37.9,
+      "tEnd": 42.93333333333333,
+      "motion": {
+        "Davi": {
+          "role": "narrated",
+          "emotion": "confiante",
+          "intent": "Apresentar-se com o cabelo arrumado",
+          "why": "Acompanha a fala: No encontro seguinte, ele chegou farmando aura. A Lu pediu licença pra um cafuné.",
+          "attention": {
+            "target": "Lu"
+          },
+          "gaze": "Lu",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "open",
+              "what": "Abre suavemente os braços e ergue o peito",
+              "tStart": 38.202,
+              "tEnd": 40.165,
+              "why": "Mostra confiança no segundo encontro"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "hug",
+              "what": "Inclina o tronco e a cabeça em direção a Lu",
+              "tStart": 40.92,
+              "tEnd": 42.631,
+              "why": "Aceita com carinho o pedido de cafuné"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Lu": {
+          "role": "listener",
+          "emotion": "encantada",
+          "intent": "Aproximar-se de Davi com carinho",
+          "why": "Acompanha a fala: No encontro seguinte, ele chegou farmando aura. A Lu pediu licença pra um cafuné.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Inclina a cabeça para Davi e sorri, mantendo os pés no chão",
+              "tStart": 40.316,
+              "tEnd": 42.43,
+              "why": "Demonstra carinho ao ver o cabelo arrumado"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 42.93333333333333,
+      "tEnd": 47.63333333333333,
+      "motion": {
+        "Davi": {
+          "role": "narrated",
+          "emotion": "feliz",
+          "intent": "Convidar o público a ver o produto",
+          "why": "Acompanha a fala: Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?",
+          "attention": {
+            "target": "produto"
+          },
+          "gaze": "produto",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "pointinner",
+              "what": "Estende a mão interna para a foto oficial no centro e olha para ela",
+              "tStart": 43.168,
+              "tEnd": 45.095,
+              "why": "Apresenta o produto real"
+            },
+            {
+              "technique": "simple_rig",
+              "gesture": "wave",
+              "what": "Acena para a câmera com o braço aberto para fora",
+              "tStart": 45.471,
+              "tEnd": 47.257,
+              "why": "Despede-se do público"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Lu": {
+          "role": "listener",
+          "emotion": "animada",
+          "intent": "Acompanhar a recomendação",
+          "why": "Acompanha a fala: Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?",
+          "attention": {
+            "target": "produto"
+          },
+          "gaze": "produto",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.45,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira suavemente a cabeça para a foto oficial no centro, com os braços em repouso",
+              "tStart": 44.578,
+              "tEnd": 46.599,
+              "why": "Acompanha a indicação de Davi"
+            }
+          ],
+          "lipSync": false,
+          "rest": "Volta com suavidade ao repouso, pés apoiados no chão, respiração discreta e piscadas naturais."
+        },
+        "Fios": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Permanece fora do enquadramento",
+          "why": "Não participa deste plano",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "didática",
+          "intent": "Mostrar o produto real",
+          "why": "Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "neutral",
+          "expressionEnd": "neutral",
+          "expressionChange": 0.5,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "reveal",
+              "what": "A foto oficial do leave-in cresce suavemente na vitrine",
+              "tStart": 43.027,
+              "tEnd": 44.014,
+              "why": "Mostrar o produto real"
+            },
+            {
+              "technique": "object_transform",
+              "gesture": "showcase",
+              "what": "A vitrine gira levemente e retorna",
+              "tStart": 45.189,
+              "tEnd": 47.069,
+              "why": "Exibe a foto sem distorcer o produto"
+            }
+          ],
+          "rest": "Permanece estável após a ação."
+        }
+      }
+    }
+  ]
+}

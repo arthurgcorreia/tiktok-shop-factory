@@ -1,0 +1,479 @@
+{
+  "slug": "leave-in-fox-for-men-3d-v1",
+  "createdAt": "2027-01-01",
+  "format": "3d-explainer",
+  "productName": "LEAVE IN PARA CABELO MASCULINO FOX FOR MEN PROTEÇÃO TÉRMICA - BRILHO E HIDRATAÇÃO INSTENSA",
+  "productUrl": "https://shop.tiktok.com/br/pdp/leave-in-para-cabelo-masculino-fox-for-men-protecao-termica/1734314356380174275?source=anchor",
+  "caption": "O vento estragou o penteado logo no primeiro encontro 👀 #tiktokshopbrasil #cabelomasculino #cabelo #frizz #leavein",
+  "cartCta": "FOX AQUI",
+  "spokenCta": "Toca em leave-in Fox aqui embaixo.",
+  "commentQuestion": "Teu cabelo também arma quando seca?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.464,
+  "referenceUrl": "https://www.tiktok.com/@05gate/video/7720008874098527495",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 sem risadas; silêncios analisados com clean-narration-audio.py",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "Lu",
+        "role": "character",
+        "voiceName": "Raquel - For Conversational",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "socialProof": true,
+    "retentionLearnings": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Bonequinhos simples de massinha Davi (rapaz_cacheado) e Lu (moca_coque), alternando com explicação 3D genérica dos fios de cabelo.",
+    "hookHowItWorks2s": "Gancho no primeiro segundo: 'O vento detonou a aura do Davi logo no primeiro encontro!' O casal aparece no primeiro frame.",
+    "crossSectionMechanism": "Demonstração 3D genérica de fios ressecados que se abrem quando a água evapora e de fios alinhados que refletem a luz; o produto não foi modelado.",
+    "satisfyingResult": "No encontro seguinte, Davi chega farmando aura e Lu pede licença para um cafuné; a foto oficial termina entre os dois.",
+    "mythBusting": "Molhar o cabelo só com água não resolve o frizz de fios ressecados.",
+    "wrongWayCompared": "Davi tenta disfarçar o cabelo bagunçado pelo vento molhando os fios com água.",
+    "realProductCutoutLate": "Produto mostrado somente por fotos oficiais do anúncio TikTok Shop 1734314356380174275, na virada da história a partir de 22,10 s (46%), e na capa.",
+    "commentQuestion": "Pergunta final: 'Teu cabelo também arma quando seca?'",
+    "visualChangeEvery3s": "Dez planos com cortes internos, câmera em movimento, mudanças de gesto e legendas curtas.",
+    "noAiImageVideo": "100% Blender Cycles 3D e fotos oficiais reais do produto; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "36 efeitos sincronizados com cortes, gestos e movimentos de câmera, mais música lofi discreta.",
+    "cartCtaFormat": "LEAVE IN FOX AQUI; CTA falado: Toca em leave-in Fox aqui embaixo.",
+    "maxFiveHashtags": "Cinco hashtags verificadas com tools/check-hashtags.py, todas acima de 50 mil posts.",
+    "coverDeliverable": "Capa dedicada 1080x1920 com foto oficial e título fora dos rostos.",
+    "relatableCharacter": "Davi chega ao primeiro encontro na feira de verão e o vento desmancha seu cabelo. O gancho começa no primeiro frame e no primeiro segundo.",
+    "followsReferenceConstruction": "História original; a referência valida somente o produto e a dor, sem copiar suas cenas.",
+    "sfxTimelinePlaced": "36 eventos de SFX sincronizados em sfx-timeline.json.",
+    "fps30AllScenes": "Todas as cenas em 30 fps.",
+    "singleEngine": "Cycles em todas as cenas e na capa.",
+    "socialProof": "Sem prova social verificada; nenhuma foi inventada.",
+    "retentionLearnings": "Gancho falado e casal visível no primeiro frame; explicação 3D dos fios de cabelo no meio; solução com fotos oficiais; pergunta final. Os personagens Davi e Lu já estão em cena no primeiro frame; não há espera pela entrada do personagem."
+  },
+  "retentionFixes": "Gancho falado e casal visível no primeiro frame; explicação 3D dos fios de cabelo no meio; solução com fotos oficiais; pergunta final. Os personagens Davi e Lu já estão em cena no primeiro frame; não há espera pela entrada do personagem.",
+  "coverNotes": "Capa dedicada renderizada separadamente no Blender Cycles: fundo coral com círculo dourado, Lu à esquerda e Davi à direita, foto oficial do leave-in Fox for Men sobre pedestal no centro e título \"40 MINUTOS DE PENTEADO!\" no topo, longe dos rostos.",
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@05gate/video/7720008874098527495",
+    "referenceViews": 770900,
+    "hook": "O vento detonou a aura do Davi logo no primeiro encontro!",
+    "visualStyle": "Bonequinhos simples de massinha em Blender, closes explicativos de cabelo e fotos oficiais.",
+    "characters": "Davi cacheado e Lu de coque.",
+    "sets": "Feira de verão ao ar livre, diorama de fios e vitrine.",
+    "palette": "turquesa, amarelo, azul e coral",
+    "framing": "Vertical 9:16; planos médios, closes explicativos e vitrine.",
+    "camera": "Push-in e movimentos laterais suaves.",
+    "cuts": "Cortes entre cenas e mudanças internas de enquadramento.",
+    "transitions": "Cortes com efeitos sonoros suaves.",
+    "captions": "Legendas brancas com contorno escuro.",
+    "narrative": "História original de um primeiro encontro na feira; a referência serviu apenas para validar produto e dor.",
+    "voices": "Will narra e Raquel interpreta Lu, eleven_v4, sem risadas.",
+    "sound": "Narração, SFX e música lo-fi."
+  },
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-delivery/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3299007,
+    "#cabelomasculino": 53161,
+    "#cabelo": 4866862,
+    "#frizz": 188756,
+    "#leavein": 77155
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "Narrador padrão conduz a história."
+      },
+      {
+        "speaker": "Lu",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "why": "Fala carinhosa e natural da Lu."
+      }
+    ],
+    "voices": [
+      {
+        "name": "Will",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "style": "Natural e conversacional"
+      },
+      {
+        "name": "Raquel - For Conversational",
+        "role": "character",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "style": "Natural e conversacional"
+      }
+    ],
+    "lines": [
+      {
+        "id": "seg_01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "surpresa",
+        "intonation": "Começa forte e imediata",
+        "text": "O vento detonou a aura do Davi logo no primeiro encontro!",
+        "emphasis": [
+          "detonou"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[surprised] O vento detonou a aura do Davi logo no primeiro encontro!"
+      },
+      {
+        "id": "seg_02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "bem-humorada",
+        "intonation": "Conversa natural",
+        "text": "Ele passou quarenta minutos arrumando o cabelo pra encontrar a Lu.",
+        "emphasis": [
+          "quarenta"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Ele passou quarenta minutos arrumando o cabelo pra encontrar a Lu."
+      },
+      {
+        "id": "seg_03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "bem-humorada",
+        "intonation": "Conversa natural",
+        "text": "Passou água nos fios, fingindo costume. Secou, e o frizz voltou pior, mano.",
+        "emphasis": [
+          "nos"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Passou água nos fios, fingindo costume. Secou, e o frizz voltou pior, mano."
+      },
+      {
+        "id": "seg_04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "curiosidade",
+        "intonation": "Conversa natural",
+        "text": "A água evapora, mas o fio ressecado continua áspero, e as pontas se abrem de novo.",
+        "emphasis": [
+          "evapora"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[curious] A água evapora, mas o fio ressecado continua áspero, e as pontas se abrem de novo."
+      },
+      {
+        "id": "seg_05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Lu",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "acolhedora",
+        "intonation": "Conversa natural",
+        "text": "Meu bem, só água não vai salvar esse teu cabelo, não.",
+        "emphasis": [
+          "só"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[warm] Meu bem, só água não vai salvar esse teu cabelo, não."
+      },
+      {
+        "id": "seg_06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descoberta",
+        "intonation": "Conversa natural",
+        "text": "Aí ela mostrou o leave-in Fox for Men, que você passa e não precisa enxaguar.",
+        "emphasis": [
+          "mostrou"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[excited] Aí ela mostrou o leave-in Fox for Men, que você passa e não precisa enxaguar."
+      },
+      {
+        "id": "seg_07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "natural",
+        "intonation": "Conversa natural",
+        "text": "Hidrata, controla o frizz e dá proteção térmica. É só passar pouquinho no cabelo úmido.",
+        "emphasis": [
+          "o"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Hidrata, controla o frizz e dá proteção térmica. É só passar pouquinho no cabelo úmido."
+      },
+      {
+        "id": "seg_08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "curiosidade",
+        "intonation": "Conversa natural",
+        "text": "Com os fios mais alinhados, a luz reflete melhor, e aparece aquele brilho bonito.",
+        "emphasis": [
+          "fios"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[curious] Com os fios mais alinhados, a luz reflete melhor, e aparece aquele brilho bonito."
+      },
+      {
+        "id": "seg_09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "alegria",
+        "intonation": "Conversa natural",
+        "text": "No encontro seguinte, ele chegou farmando aura. A Lu pediu licença pra um cafuné.",
+        "emphasis": [
+          "seguinte"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[excited] No encontro seguinte, ele chegou farmando aura. A Lu pediu licença pra um cafuné."
+      },
+      {
+        "id": "seg_10",
+        "sceneId": "s10",
+        "scene": "s10",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "curiosidade",
+        "intonation": "Conversa natural",
+        "text": "Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?",
+        "emphasis": [
+          "leave-in"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[curious] Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?"
+      }
+    ],
+    "copyNotes": "História original em pt-BR, com gíria natural e sem risadas. O gancho começa no primeiro segundo com o vento acabando com a aura do Davi; os personagens aparecem desde o primeiro frame. Sem preço ou prova social inventados. Características do produto conforme o anúncio e a página oficial da Fox for Men."
+  },
+  "voiceSegments": [
+    {
+      "id": "seg_01",
+      "sceneId": "s01",
+      "scene": "s01",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "surpresa",
+      "intonation": "Começa forte e imediata",
+      "text": "O vento detonou a aura do Davi logo no primeiro encontro!",
+      "emphasis": [
+        "detonou"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[surprised] O vento detonou a aura do Davi logo no primeiro encontro!"
+    },
+    {
+      "id": "seg_02",
+      "sceneId": "s02",
+      "scene": "s02",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "bem-humorada",
+      "intonation": "Conversa natural",
+      "text": "Ele passou quarenta minutos arrumando o cabelo pra encontrar a Lu.",
+      "emphasis": [
+        "quarenta"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Ele passou quarenta minutos arrumando o cabelo pra encontrar a Lu."
+    },
+    {
+      "id": "seg_03",
+      "sceneId": "s03",
+      "scene": "s03",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "bem-humorada",
+      "intonation": "Conversa natural",
+      "text": "Passou água nos fios, fingindo costume. Secou, e o frizz voltou pior, mano.",
+      "emphasis": [
+        "nos"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Passou água nos fios, fingindo costume. Secou, e o frizz voltou pior, mano."
+    },
+    {
+      "id": "seg_04",
+      "sceneId": "s04",
+      "scene": "s04",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "curiosidade",
+      "intonation": "Conversa natural",
+      "text": "A água evapora, mas o fio ressecado continua áspero, e as pontas se abrem de novo.",
+      "emphasis": [
+        "evapora"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[curious] A água evapora, mas o fio ressecado continua áspero, e as pontas se abrem de novo."
+    },
+    {
+      "id": "seg_05",
+      "sceneId": "s05",
+      "scene": "s05",
+      "speaker": "Lu",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "acolhedora",
+      "intonation": "Conversa natural",
+      "text": "Meu bem, só água não vai salvar esse teu cabelo, não.",
+      "emphasis": [
+        "só"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[warm] Meu bem, só água não vai salvar esse teu cabelo, não."
+    },
+    {
+      "id": "seg_06",
+      "sceneId": "s06",
+      "scene": "s06",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descoberta",
+      "intonation": "Conversa natural",
+      "text": "Aí ela mostrou o leave-in Fox for Men, que você passa e não precisa enxaguar.",
+      "emphasis": [
+        "mostrou"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[excited] Aí ela mostrou o leave-in Fox for Men, que você passa e não precisa enxaguar."
+    },
+    {
+      "id": "seg_07",
+      "sceneId": "s07",
+      "scene": "s07",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "natural",
+      "intonation": "Conversa natural",
+      "text": "Hidrata, controla o frizz e dá proteção térmica. É só passar pouquinho no cabelo úmido.",
+      "emphasis": [
+        "o"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Hidrata, controla o frizz e dá proteção térmica. É só passar pouquinho no cabelo úmido."
+    },
+    {
+      "id": "seg_08",
+      "sceneId": "s08",
+      "scene": "s08",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "curiosidade",
+      "intonation": "Conversa natural",
+      "text": "Com os fios mais alinhados, a luz reflete melhor, e aparece aquele brilho bonito.",
+      "emphasis": [
+        "fios"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[curious] Com os fios mais alinhados, a luz reflete melhor, e aparece aquele brilho bonito."
+    },
+    {
+      "id": "seg_09",
+      "sceneId": "s09",
+      "scene": "s09",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "alegria",
+      "intonation": "Conversa natural",
+      "text": "No encontro seguinte, ele chegou farmando aura. A Lu pediu licença pra um cafuné.",
+      "emphasis": [
+        "seguinte"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[excited] No encontro seguinte, ele chegou farmando aura. A Lu pediu licença pra um cafuné."
+    },
+    {
+      "id": "seg_10",
+      "sceneId": "s10",
+      "scene": "s10",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "curiosidade",
+      "intonation": "Conversa natural",
+      "text": "Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?",
+      "emphasis": [
+        "leave-in"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[curious] Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?"
+    }
+  ],
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "retentionReport": "qa/retencao.md",
+  "castFormat": "mixed_bonequinhos",
+  "audioQaPassed": true,
+  "script": "O vento detonou a aura do Davi logo no primeiro encontro! Ele passou quarenta minutos arrumando o cabelo pra encontrar a Lu. Passou água nos fios, fingindo costume. Secou, e o frizz voltou pior, mano. A água evapora, mas o fio ressecado continua áspero, e as pontas se abrem de novo. Meu bem, só água não vai salvar esse teu cabelo, não. Aí ela mostrou o leave-in Fox for Men, que você passa e não precisa enxaguar. Hidrata, controla o frizz e dá proteção térmica. É só passar pouquinho no cabelo úmido. Com os fios mais alinhados, a luz reflete melhor, e aparece aquele brilho bonito. No encontro seguinte, ele chegou farmando aura. A Lu pediu licença pra um cafuné. Toca em leave-in Fox aqui embaixo. Teu cabelo também arma quando seca?"
+}
