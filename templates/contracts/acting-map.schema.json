@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "TikTok Shop 3D Acting Map Contract (contracts/acting-map.json)",
-  "description": "Mapa obrigatório de atuação/movimento planejado em contexto limpo e isolado antes de tocar no Blender. Desde 30/12/2026 14:40 BRT usa schemaVersion 2.0 para sujeitos não humanos (animais, objetos, mascotes, elementos explicativos): o que cada sujeito faz em cada beat, com qual técnica de movimento, quando e por quê, inclusive quem não está falando. Desde 30/12/2026 15:21 BRT o elenco padrão são os bonequinhos simples de massinha (subjectKind clay_bonequinho): mapa leve, com movimentos simples, suaves e com propósito; lip-sync e mocap não são exigidos.",
+  "description": "Mapa obrigatório de atuação/movimento planejado em contexto limpo e isolado antes de tocar no Blender. Desde 30/12/2026 14:40 BRT usa schemaVersion 2.0 para sujeitos não humanos (animais, objetos, mascotes, elementos explicativos): o que cada sujeito faz em cada beat, com qual técnica de movimento, quando e por quê, inclusive quem não está falando. Desde 30/12/2026 15:21 BRT o elenco padrão são os bonequinhos simples de massinha (subjectKind clay_bonequinho): mapa leve, com movimentos simples, suaves e com propósito; lip-sync e mocap não são exigidos. Desde 01/01/2027 16:00 BRT (regra permanente do Arthur), cada beat exige também o objeto 'camera' com efeito, alvo, timestamps, propósito e easing — câmera estática/travada é proibida.",
   "type": "object",
   "required": [
     "schemaVersion",
@@ -496,6 +496,69 @@
                   "type": "string",
                   "description": "Como o sujeito volta ao repouso depois da ação"
                 }
+              }
+            }
+          },
+          "camera": {
+            "type": "object",
+            "description": "Plano obrigatório de efeito de câmera para o beat (nunca estática/travada). Regra permanente desde 01/01/2027 16:00 BRT.",
+            "required": [
+              "effect",
+              "target",
+              "tStart",
+              "tEnd",
+              "purpose",
+              "easing"
+            ],
+            "properties": {
+              "effect": {
+                "type": "string",
+                "enum": [
+                  "slow_push_in",
+                  "zoom_punch",
+                  "focus_rack",
+                  "pan_truck",
+                  "orbit_subtle",
+                  "handheld_drift",
+                  "whip_transition",
+                  "dolly_out_reveal",
+                  "tilt_reveal"
+                ]
+              },
+              "target": {
+                "type": "string",
+                "minLength": 2,
+                "description": "Personagem, dupla ou elemento focado pela câmera."
+              },
+              "tStart": {
+                "type": "number",
+                "minimum": 0
+              },
+              "tEnd": {
+                "type": "number",
+                "minimum": 0
+              },
+              "purpose": {
+                "type": "string",
+                "minLength": 4,
+                "description": "Por que esse efeito de câmera entra aqui."
+              },
+              "easing": {
+                "type": "string",
+                "enum": [
+                  "ease_in_out",
+                  "ease_out",
+                  "ease_in",
+                  "smoothstep",
+                  "cubic_out",
+                  "linear_gentle",
+                  "punch_out"
+                ]
+              },
+              "intensity": {
+                "type": "number",
+                "minimum": 0.35,
+                "maximum": 1.8
               }
             }
           }

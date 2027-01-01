@@ -67,3 +67,13 @@ Para cada fala/beat (`beats[]`), preencha `acting[Personagem]` respondendo expli
 python3 tools/validate-acting-map.py work/<slug>/contracts/acting-map.json
 ```
 O código de animação (`apply_acting_map_body` e `apply_acting_map_face`) **deve executar esse mapa**, nunca escolher gestos genéricos no escuro.
+
+## Plano de câmera obrigatório por beat (regra permanente desde 01/01/2027, 16:00 BRT)
+Nenhum plano pode ter câmera parada ou travada. Todo item em `beats[]` **deve** incluir o objeto `camera`:
+- `effect`: um de `slow_push_in`, `zoom_punch`, `focus_rack`, `pan_truck`, `orbit_subtle`, `handheld_drift`, `whip_transition`, `dolly_out_reveal`, `tilt_reveal` (**proibido** `static`, `locked`, `none`, `parada`, `travada`).
+- `target`: quem ou o que a câmera foca (ex.: `"Caio"`, `"Bia"`, `"casal"`, `"produto_oficial"`).
+- `tStart` / `tEnd`: intervalo em segundos dentro do beat (mínimo 0,30 s).
+- `purpose`: motivo narrativo do efeito (ex.: *"aproxima no rosto da Bia quando ela estranha a blusa velha"*).
+- `easing`: um de `ease_in_out`, `ease_out`, `ease_in`, `smoothstep`, `cubic_out`, `linear_gentle`, `punch_out`.
+- `intensity` (opcional, 0,35..1,8): intensidade contida e elegante — nunca tremor rápido ou enjoativo.
+- Use o componente reutilizável `anim_camera_moves_v1` (`library/3d/animations/camera_moves_v1.py`) para aplicar `beat["camera"]` direto no Blender.

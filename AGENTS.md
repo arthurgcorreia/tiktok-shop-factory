@@ -161,6 +161,20 @@ O Arthur decidiu: `Usa os bonequinhos mesmo, que fica mais suave, mano. Deu mais
 - **Mapa de atuação isolado, leve:** antes de animar, em contexto limpo, `contracts/acting-map.json` `schemaVersion: "2.0"` com `subjectKind: "clay_bonequinho"`: para cada plano e cada bonequinho, o que ele faz, com qual movimento suave, quando e por quê. Poucas ações com propósito, sem tremor.
 - **Mantidos:** roteiro original (sem copiar a referência), gancho forte, linguagem natural com gírias, detalhes de meme, malícia opcional TikTok-safe, produto só em **imagens oficiais originais** (**PROIBIDO recriar ou modelar o produto em código**, nada de vídeo de terceiros), **prévia curta** antes do render completo, revisão final `/watch`, zero risada ElevenLabs, `tools/clean-narration-audio.py`, biblioteca reutilizável e economia de tokens.
 
+
+### 2.0.5 REGRA PERMANENTE: 100% 3D no Blender (outros formatos aposentados) + Efeitos de Câmera Obrigatórios no Mapa (desde 01/01/2027, 16:00 BRT, decisão do Arthur)
+- **Versão do padrão:** `2.0.5` (atualizada em 01/01/2027, 16:00 BRT).
+- **Todos os vídeos são obrigatoriamente 3D no Blender:** o Arthur aposentou 2D, Aura Drop, Surpresa e qualquer outro formato. Esqueça outras opções — toda produção de vídeo TikTok Shop é **100% 3D no Blender** com os bonequinhos simples de massinha (`char_clay_bonequinho_v1`). (Os documentos/scripts antigos de 2D ficam apenas como arquivo histórico no repositório.)
+- **Câmera NUNCA parada ou travada (regra permanente da pipeline):** todo plano/beat de todo vídeo 3D precisa ter efeito de câmera planejado **antes de animar**, no mapa isolado (`contracts/acting-map.json`), campo obrigatório `beats[].camera`:
+  - `effect`: um de `slow_push_in` (aproximação suave), `zoom_punch` (zoom marcado na batida), `focus_rack` (foco em personagem específico que fala ou reage), `pan_truck` (travelling lateral), `orbit_subtle` (órbita discreta), `handheld_drift` (respiração orgânica contida), `whip_transition` (entrada ágil entre planos), `dolly_out_reveal` (abertura revelando produto/cena) ou `tilt_reveal`.
+  - `target`: quem ou o que a câmera foca (ex.: `"Caio"`, `"Bia"`, `"casal"`, `"produto_oficial"`).
+  - `tStart` / `tEnd`: intervalo em segundos dentro do beat (mínimo 0,30 s).
+  - `purpose`: motivo narrativo claro do efeito.
+  - `easing`: `ease_in_out`, `ease_out`, `ease_in`, `smoothstep`, `cubic_out`, `linear_gentle` ou `punch_out`.
+  - **Qualidade contida e intencional:** efeitos elegantes e motivados, combinando com o movimento natural dos bonequinhos — **proibido** câmera estática/travada e **proibido** tremor constante enjoativo.
+- **Validador e componente reutilizável:** `tools/validate-acting-map.py` reprova automaticamente qualquer mapa novo se faltar `camera` em algum beat ou se algum beat declarar câmera estática/travada. Use o componente reutilizável `anim_camera_moves_v1` (`library/3d/animations/camera_moves_v1.py`) para aplicar `beat["camera"]` direto no Blender.
+- **Portão no `/watch`:** a revisão crítica final (`docs/commands/watch.md`, item 14) reprova imediatamente qualquer vídeo que tenha plano com câmera parada/travada.
+
 ### 2.1 Produto real: PROIBIDO recriar ou modelar o produto em código (obrigatório desde 24/12/2026, 08:42 BRT, pedido do Arthur)
 Vale para **2D e 3D**, para a capa e para qualquer IA (Grok Bot, Antigravity/Gemini, Claude, Cursor...).
 - **PROIBIDO recriar ou modelar o produto em código**: nem em **2D** (SVG, HTML, CSS, Canvas, peças da `library/`, HyperFrames) nem em **3D** (Blender, malhas procedurais, props 3D). Isso inclui desenhar, esculpir ou montar uma "versão" do produto, mesmo parecida.

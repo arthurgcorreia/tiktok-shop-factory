@@ -239,13 +239,26 @@ RETIRED_HUMAN_RE = _re.compile(
 MAX_SPEAKER_ACTIONS = 3
 MAX_LISTENER_ACTIONS = 1
 MIN_ACTION_SEC = 0.35
+VALID_CAMERA_EFFECTS = {
+    "slow_push_in", "zoom_punch", "focus_rack", "pan_truck",
+    "orbit_subtle", "handheld_drift", "whip_transition",
+    "dolly_out_reveal", "tilt_reveal",
+}
+VALID_CAMERA_EASINGS = {
+    "ease_in_out", "ease_out", "ease_in", "smoothstep",
+    "cubic_out", "linear_gentle", "punch_out",
+}
+BANNED_STATIC_CAMERA_WORDS = {
+    "static", "locked", "none", "parada", "travada", "estatica", "estática", "fixa", "frozen", "still",
+}
+MIN_CAMERA_SEC = 0.30
 
 
 def _is_delivered(path: str) -> bool:
     return "deliveries" in _os.path.abspath(path).replace("\\", "/").split("/")
 
 
-def validate_motion_map_v2(data: Dict[str, Any]) -> List[str]:
+def validate_motion_map_v2(data: Dict[str, Any], require_camera: bool = True) -> List[str]:
     errors: List[str] = []
     if not str(data.get("slug") or "").strip():
         errors.append("slug ausente")
@@ -298,6 +311,37 @@ def validate_motion_map_v2(data: Dict[str, Any]) -> List[str]:
         if not isinstance(ts, (int, float)) or not isinstance(te, (int, float)) or te <= ts:
             errors.append(f"beat '{bid}': tStart/tEnd inválidos ({ts}..{te})")
             continue
+        if require_camera:
+            cam = beat.get("camera")
+            if not isinstance(cam, dict):
+                errors.append(f"beat '{bid}': campo 'camera' obrigatório (efeito de câmera planejado; câmera parada/travada é proibida desde 01/01/2027)")
+            else:
+                if cam.get("static") is True or cam.get("locked") is True:
+                    errors.append(f"beat '{bid}'/camera: câmera estática/travada é proibida")
+                eff = str(cam.get("effect") or "").strip().lower()
+                if not eff or eff in BANNED_STATIC_CAMERA_WORDS or eff not in VALID_CAMERA_EFFECTS:
+                    errors.append(f"beat '{bid}'/camera: effect '{cam.get('effect')}' inválido ou estático (use {sorted(VALID_CAMERA_EFFECTS)})")
+                tgt = str(cam.get("target") or "").strip()
+                if len(tgt) < 2:
+                    errors.append(f"beat '{bid}'/camera: target obrigatório (quem ou o que a câmera foca)")
+                purp = str(cam.get("purpose") or cam.get("why") or "").strip()
+                if len(purp) < 4:
+                    errors.append(f"beat '{bid}'/camera: purpose obrigatório (motivo do efeito de câmera)")
+                elif _has_banned(purp):
+                    errors.append(f"beat '{bid}'/camera: purpose usa termo genérico/banido ('{purp}')")
+                eas = str(cam.get("easing") or "").strip()
+                if eas not in VALID_CAMERA_EASINGS:
+                    errors.append(f"beat '{bid}'/camera: easing '{eas}' inválido (use {sorted(VALID_CAMERA_EASINGS)})")
+                c0, c1 = cam.get("tStart"), cam.get("tEnd")
+                if not isinstance(c0, (int, float)) or not isinstance(c1, (int, float)) or c1 <= c0:
+                    errors.append(f"beat '{bid}'/camera: tStart/tEnd inválidos ({c0}..{c1})")
+                elif (c1 - c0) < MIN_CAMERA_SEC:
+                    errors.append(f"beat '{bid}'/camera: duração do efeito curta demais ({c1 - c0:.2f}s < {MIN_CAMERA_SEC}s)")
+                elif c0 < ts - 0.05 or c1 > te + 0.05:
+                    errors.append(f"beat '{bid}'/camera: efeito fora do intervalo do beat ({ts}..{te})")
+                inten = cam.get("intensity")
+                if inten is not None and (not isinstance(inten, (int, float)) or not (0.35 <= float(inten) <= 1.8)):
+                    errors.append(f"beat '{bid}'/camera: intensity fora do limite [0.35, 1.8] ({inten})")
         motion = beat.get("motion")
         if not isinstance(motion, dict):
             errors.append(f"beat '{bid}': campo 'motion' obrigatório (schemaVersion 2.0)")
@@ -370,7 +414,7 @@ def main() -> int:
         print(f"ERRO ao ler JSON {p}: {exc}", file=sys.stderr)
         return 1
     if data.get("schemaVersion") == "2.0" if isinstance(data, dict) else False:
-        errs = validate_motion_map_v2(data)
+        errs = validate_motion_map_v2(data, require_camera=not _is_delivered(str(p)))
     elif isinstance(data, dict) and data.get("schemaVersion") == "1.0" and not _is_delivered(str(p)):
         errs = ["schemaVersion '1.0' é o mapa de atuação HUMANA aposentado (30/12/2026, 14:40 BRT): produção nova usa schemaVersion '2.0' com sujeitos não humanos (templates/contracts/BRIEF_acting_map.md)"]
     else:

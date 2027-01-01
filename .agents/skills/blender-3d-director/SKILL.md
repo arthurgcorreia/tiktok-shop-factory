@@ -80,3 +80,7 @@ Leia sob demanda:
 - Formato: narração conduzindo, curiosidade/explicação ou situação identificável, planos curtos misturando o bonequinho com closes 3D explicativos, movimento simples, suave e com propósito. Sem exigir lip-sync, mocap ou realismo Pixar.
 - Continuam fora: Snow/Rain, Rocketbox, `man-rigged.glb`, `human-muscles-rigged.glb`, Grab3D, humanos de blocos, `character_v2` e os humanos estilizados reprovados do lençol v1.
 - Mapa de atuação isolado e leve (`acting-map.json` v2.0), prévia curta antes do render completo e revisão final `/watch` continuam obrigatórios.
+
+## Regra permanente de câmera (01/01/2027, 16:00 BRT)
+- Todos os vídeos são obrigatoriamente **3D no Blender** (outros formatos aposentados).
+- **Câmera nunca parada/travada:** cada beat em `contracts/acting-map.json` exige `camera` (`effect`, `target`, `tStart`, `tEnd`, `purpose`, `easing`), validado por `tools/validate-acting-map.py` e executado com `anim_camera_moves_v1` (`library/3d/animations/camera_moves_v1.py`). Efeitos elegantes e motivados (push-in, zoom punch, foco no personagem, pan/orbit/dolly-out/drift suave), nunca estáticos nem com tremor enjoativo.

@@ -2667,7 +2667,7 @@
         },
         "width": {
           "type": "number",
-          "default": 1.0,
+          "default": 1,
           "min": 0.8,
           "max": 1.4
         }
@@ -2699,6 +2699,116 @@
       ],
       "status": "ready",
       "notes": "Criado para camiseta-canelada-3d-v1. As mangas são filhas dos pivôs de ombro e acompanham os braços; o tronco acompanha o corpo."
+    },
+    {
+      "id": "anim_camera_moves_v1",
+      "name": "Movimentos e efeitos de câmera 3D v1",
+      "category": "animations",
+      "module": "library/3d/animations/camera_moves_v1.py",
+      "entrypoint": "apply_camera_move",
+      "description": "Aplica efeitos de câmera suaves, intencionais e com easing em cenas Blender (push-in, zoom punch, focus rack, pan/truck, órbita sutil, handheld drift, whip transition, dolly-out reveal e tilt reveal), garantindo que nenhum plano fique com câmera parada ou travada.",
+      "tags": [
+        "camera",
+        "movimento",
+        "zoom",
+        "foco",
+        "easing",
+        "obrigatorio"
+      ],
+      "params": {
+        "effect": {
+          "type": "string",
+          "default": "slow_push_in",
+          "enum": [
+            "slow_push_in",
+            "zoom_punch",
+            "focus_rack",
+            "pan_truck",
+            "orbit_subtle",
+            "handheld_drift",
+            "whip_transition",
+            "dolly_out_reveal",
+            "tilt_reveal"
+          ]
+        },
+        "easing": {
+          "type": "string",
+          "default": "ease_in_out",
+          "enum": [
+            "ease_in_out",
+            "ease_out",
+            "ease_in",
+            "smoothstep",
+            "cubic_out",
+            "linear_gentle",
+            "punch_out"
+          ]
+        },
+        "intensity": {
+          "type": "number",
+          "default": 1,
+          "min": 0.35,
+          "max": 1.8
+        }
+      },
+      "variants": {
+        "slow_push_in": {
+          "effect": "slow_push_in",
+          "easing": "ease_in_out",
+          "intensity": 1
+        },
+        "zoom_punch": {
+          "effect": "zoom_punch",
+          "easing": "punch_out",
+          "intensity": 1.1
+        },
+        "focus_rack": {
+          "effect": "focus_rack",
+          "easing": "ease_in_out",
+          "intensity": 1
+        },
+        "pan_truck": {
+          "effect": "pan_truck",
+          "easing": "ease_in_out",
+          "intensity": 1
+        },
+        "orbit_subtle": {
+          "effect": "orbit_subtle",
+          "easing": "smoothstep",
+          "intensity": 1
+        },
+        "handheld_drift": {
+          "effect": "handheld_drift",
+          "easing": "ease_in_out",
+          "intensity": 0.85
+        },
+        "whip_transition": {
+          "effect": "whip_transition",
+          "easing": "punch_out",
+          "intensity": 1
+        },
+        "dolly_out_reveal": {
+          "effect": "dolly_out_reveal",
+          "easing": "ease_out",
+          "intensity": 1
+        },
+        "tilt_reveal": {
+          "effect": "tilt_reveal",
+          "easing": "ease_out",
+          "intensity": 1
+        }
+      },
+      "subComponents": [
+        "CamTarget TRACK_TO",
+        "location keyframes",
+        "lens zoom keyframes",
+        "bezier auto-clamped easing"
+      ],
+      "usedInVideos": [
+        "camiseta-canelada-3d-v2"
+      ],
+      "status": "ready",
+      "notes": "Criado em 01/01/2027 (regra permanente do Arthur): câmera nunca parada/travada; compatível direto com beat['camera'] do acting-map.json."
     }
   ]
 }

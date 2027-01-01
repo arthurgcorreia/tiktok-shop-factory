@@ -23,6 +23,7 @@ def _v2_map():
         "staging": {"setting": "Sala quente", "floorZ": 0.0},
         "beats": [{
             "id": "b1", "tStart": 0.0, "tEnd": 2.5,
+            "camera": {"effect": "slow_push_in", "target": "Caramelo", "tStart": 0.0, "tEnd": 2.5, "purpose": "aproxima na expressão derretendo do cachorro no gancho", "easing": "ease_in_out", "intensity": 1.0},
             "motion": {
                 "Caramelo": {"role": "speaker", "emotion": "derretendo", "intent": "pedir socorro",
                              "attention": {"target": "camera"},
@@ -152,3 +153,31 @@ class TestBonequinhoStandard(unittest.TestCase):
         p = REPO / "deliveries" / "lencol-colchaz-casal-3d-v2" / "contracts" / "story.json"
         if p.is_file():
             self.assertEqual(vs.check_file(str(p)), [])
+
+
+class TestCameraPlanRule(unittest.TestCase):
+    def setUp(self):
+        self.val = _load("validate-acting-map.py")
+
+    def test_v2_requires_camera_plan_each_beat(self):
+        m = _v2_map()
+        del m["beats"][0]["camera"]
+        errs = self.val.validate_motion_map_v2(m)
+        self.assertTrue(any("camera" in e for e in errs), errs)
+
+    def test_v2_rejects_static_or_locked_camera(self):
+        m = _v2_map()
+        m["beats"][0]["camera"]["effect"] = "static"
+        errs = self.val.validate_motion_map_v2(m)
+        self.assertTrue(any("inválido ou estático" in e for e in errs), errs)
+        m2 = _v2_map()
+        m2["beats"][0]["camera"]["static"] = True
+        errs2 = self.val.validate_motion_map_v2(m2)
+        self.assertTrue(any("estática/travada" in e for e in errs2), errs2)
+
+    def test_camera_library_component_registered(self):
+        reg = json.loads((REPO / "library" / "3d" / "registry.json").read_text(encoding="utf-8"))
+        ids = {c["id"]: c for c in reg["components"]}
+        self.assertIn("anim_camera_moves_v1", ids)
+        self.assertEqual(ids["anim_camera_moves_v1"]["status"], "ready")
+        self.assertTrue((REPO / ids["anim_camera_moves_v1"]["module"]).is_file())
