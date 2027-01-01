@@ -1,0 +1,425 @@
+{
+  "slug": "mascara-dormir-fone-bluetooth-3d-v2",
+  "createdAt": "2027-01-01",
+  "format": "3d-explainer",
+  "productName": "Tapa Olho Máscara Dormir Fone De Ouvido Bluetooth Confortável",
+  "productUrl": "https://shop.tiktok.com/br/pdp/1731957675897882599",
+  "caption": "Seu amor acorda cedinho e você só quer dormir? Olha essa máscara 😴 #tiktokshopbrasil #sono #dormirbem #achadinhos #casal",
+  "cartCta": "MÁSCARA DE DORMIR AQUI",
+  "spokenCta": "Toca em máscara de dormir aqui embaixo.",
+  "commentQuestion": "Você acorda cedo ou dorme até tarde?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.57,
+  "referenceUrl": "https://www.tiktok.com/@05gate/video/7722171819683335444",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 sem risadas; silêncios analisados com clean-narration-audio.py; velocidade 1,08x",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "socialProof": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Bonequinhos simples de massinha Clara (moca_coque) e Dudu (rapaz_barba_bone), alternando com diorama 3D de olho e ouvido.",
+    "hookHowItWorks2s": "Gancho no primeiro segundo: 'Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!' As cortinas abrem e Dudu aparece no primeiro frame.",
+    "crossSectionMechanism": "Corte 3D genérico do olho mostrando parte da luz atravessando a pálpebra e ondas sonoras chegando ao ouvido; nenhuma peça do produto foi modelada.",
+    "satisfyingResult": "Clara relaxa com a própria playlist e Dudu toma café em paz; a foto oficial aparece acima do casal.",
+    "mythBusting": "Fechar os olhos não bloqueia toda a luz e o ouvido continua captando sons durante o sono.",
+    "wrongWayCompared": "Clara tenta bloquear a claridade e o som com um travesseiro, sem sucesso, antes de receber a máscara.",
+    "realProductCutoutLate": "Produto mostrado somente por fotos oficiais do anúncio TikTok Shop 1731957675897882599, na virada da história a partir de 31 s (57%), e na capa.",
+    "commentQuestion": "Pergunta final: 'Você acorda cedo ou dorme até tarde?'",
+    "visualChangeEvery3s": "Nove planos com câmera em movimento, mudanças de gesto e legendas curtas com palavra atual em amarelo.",
+    "noAiImageVideo": "100% Blender Cycles 3D e fotos oficiais reais do produto; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "47 efeitos sincronizados com cortes, gestos e movimentos de câmera, mais música lofi discreta.",
+    "cartCtaFormat": "MÁSCARA DE DORMIR AQUI; CTA falado: Toca em máscara de dormir aqui embaixo.",
+    "maxFiveHashtags": "Cinco hashtags verificadas com tools/check-hashtags.py, todas acima de 50 mil posts.",
+    "coverDeliverable": "Capa dedicada 1080x1920 com foto oficial e título fora dos rostos.",
+    "relatableCharacter": "Clara quer continuar dormindo na manhã de Ano Novo enquanto o namorado Dudu acorda animado. O gancho começa no primeiro frame e no primeiro segundo.",
+    "followsReferenceConstruction": "História original; a referência valida somente o produto e a dor, sem copiar suas cenas.",
+    "sfxTimelinePlaced": "47 eventos de SFX sincronizados em sfx-timeline.json.",
+    "fps30AllScenes": "Todas as cenas em 30 fps.",
+    "singleEngine": "Cycles em todas as cenas e na capa.",
+    "socialProof": "Sem prova social verificada; nenhuma foi inventada."
+  },
+  "retentionFixes": "Gancho falado e personagem Dudu visível no primeiro frame; cortinas abrindo no primeiro segundo; explicação 3D no meio; solução com fotos oficiais; pergunta final.",
+  "coverNotes": "Capa dedicada renderizada separadamente no Blender Cycles: fundo coral com círculo amarelo, Clara cansada e Dudu surpreso na parte inferior, foto oficial recortada da máscara no centro e título 'ANO NOVO, DEIXA EU DORMIR!' em faixa roxa na parte superior, longe dos rostos.",
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@05gate/video/7722171819683335444",
+    "referenceViews": 1000000,
+    "hook": "Dudu abre a cortina cedo no primeiro dia do ano e incomoda a namorada.",
+    "visualStyle": "Bonequinhos simples de massinha em Blender, close explicativo de olho e ouvido e fotos oficiais.",
+    "characters": "Clara de coque e Dudu de barba e boné.",
+    "sets": "Quarto verde-água, close explicativo e vitrine lilás.",
+    "palette": "verde-água, lilás, coral e amarelo",
+    "framing": "Vertical 9:16; planos médios, closes explicativos e vitrine.",
+    "camera": "Plano de câmera dinâmico obrigatório (regra 2.0.5) nos 9 planos: arco+push-in na s01, pan/truck Dudu→Clara na s02, zoom punch + corte 3/4 na s03, crane-down olho→ouvido na s04, focus rack + zoom punch na s05, dolly reveal oficial na s06, órbita diagonal na s07, foco playlist+café+pull-back na s08 e push-in invertido na s09.",
+    "cuts": "Cortes entre cenas e mudanças internas de enquadramento.",
+    "transitions": "Cortes com efeitos sonoros suaves.",
+    "captions": "Legendas brancas com contorno escuro.",
+    "narrative": "História original de casal com horários diferentes na manhã de Ano Novo; a referência serviu apenas para validar produto e dor.",
+    "voices": "Narrador Will, eleven_v4, sem risadas.",
+    "sound": "Narração, SFX e música lo-fi."
+  },
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-delivery/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3298700,
+    "#sono": 746335,
+    "#dormirbem": 76129,
+    "#achadinhos": 7470184,
+    "#casal": 8414880
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "Narrador padrão para historinha narrada."
+      }
+    ],
+    "voices": [
+      {
+        "name": "Will",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "style": "Natural, conversacional, sem risadas"
+      }
+    ],
+    "lines": [
+      {
+        "id": "seg_01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "surpresa divertida",
+        "intonation": "Começa forte e imediata, com indignação bem-humorada",
+        "text": "Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!",
+        "emphasis": [
+          "Sete da manhã"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[surprised] Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!"
+      },
+      {
+        "id": "seg_02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "narrativa",
+        "intonation": "Tom de conversa, destacando o contraste entre o casal",
+        "text": "A meta dele era acordar cedo e fazer café com música. A da Clara era dormir mais um pouquinho.",
+        "emphasis": [
+          "dormir mais um pouquinho"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[curious] A meta dele era acordar cedo e fazer café com música. A da Clara era dormir mais um pouquinho."
+      },
+      {
+        "id": "seg_03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "empática",
+        "intonation": "Ritmo natural, com ênfase nas duas fontes de incômodo",
+        "text": "Ela jogou o travesseiro na cabeça, mas não rolou, mano: era claridade e som ao mesmo tempo.",
+        "emphasis": [
+          "não rolou"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[concerned] Ela jogou o travesseiro na cabeça, mas não rolou, mano: era claridade e som ao mesmo tempo."
+      },
+      {
+        "id": "seg_04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "curiosa",
+        "intonation": "Explicação clara e curiosa, ritmo firme",
+        "text": "Mesmo com o olho fechado, parte da luz atravessa a pálpebra. E o ouvido continua captando sons durante o sono.",
+        "emphasis": [
+          "pálpebra"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[curious] Mesmo com o olho fechado, parte da luz atravessa a pálpebra. E o ouvido continua captando sons durante o sono."
+      },
+      {
+        "id": "seg_05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "divertida",
+        "intonation": "Leve malícia de casal, sobe a curiosidade no final",
+        "text": "Ele tentou pedir desculpa com um abracinho. A Clara avisou: carinho só depois de dormir! Então ele mudou o jogo.",
+        "emphasis": [
+          "mudar o jogo"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Ele tentou pedir desculpa com um abracinho. A Clara avisou: carinho só depois de dormir! Então ele mudou o jogo."
+      },
+      {
+        "id": "seg_06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descoberta",
+        "intonation": "Clareza e entusiasmo contido ao mostrar o produto",
+        "text": "Deu pra ela essa máscara de dormir com fone Bluetooth, que cobre os olhos e toca música só pra quem usa.",
+        "emphasis": [
+          "máscara de dormir"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[excited] Deu pra ela essa máscara de dormir com fone Bluetooth, que cobre os olhos e toca música só pra quem usa."
+      },
+      {
+        "id": "seg_07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "informativa",
+        "intonation": "Tom seguro e natural",
+        "text": "O tecido tem noventa e cinco por cento de algodão. Segundo o anúncio, toca mais de dez horas.",
+        "emphasis": [
+          "algodão"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "O tecido tem noventa e cinco por cento de algodão. Segundo o anúncio, toca mais de dez horas."
+      },
+      {
+        "id": "seg_08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "alívio",
+        "intonation": "Tom tranquilo e satisfeito",
+        "text": "Clara voltou a relaxar com a playlist dela, e o Dudu tomou café em paz. Recuperou a aura inteira!",
+        "emphasis": [
+          "aura"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[confident] Clara voltou a relaxar com a playlist dela, e o Dudu tomou café em paz. Recuperou a aura inteira!"
+      },
+      {
+        "id": "seg_09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "direta",
+        "intonation": "Convite natural ao produto e pergunta ao público",
+        "text": "Toca em máscara de dormir aqui embaixo. Você acorda cedo ou dorme até tarde?",
+        "emphasis": [
+          "máscara de dormir"
+        ],
+        "pauses": "Pausa natural curta entre as frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Toca em máscara de dormir aqui embaixo. Você acorda cedo ou dorme até tarde?"
+      }
+    ],
+    "copyNotes": "Narração original em pt-BR, natural e com gíria, sem risadas. O gancho começa no primeiro segundo com uma situação reconhecível da manhã de Ano Novo, e o personagem Dudu já aparece gesticulando no primeiro frame. O personagem Clara entra em seguida. Sem preço, urgência ou prova social inventados; características do produto tiradas das imagens oficiais do anúncio."
+  },
+  "voiceSegments": [
+    {
+      "id": "seg_01",
+      "sceneId": "s01",
+      "scene": "s01",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "surpresa divertida",
+      "intonation": "Começa forte e imediata, com indignação bem-humorada",
+      "text": "Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!",
+      "emphasis": [
+        "Sete da manhã"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[surprised] Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!"
+    },
+    {
+      "id": "seg_02",
+      "sceneId": "s02",
+      "scene": "s02",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "narrativa",
+      "intonation": "Tom de conversa, destacando o contraste entre o casal",
+      "text": "A meta dele era acordar cedo e fazer café com música. A da Clara era dormir mais um pouquinho.",
+      "emphasis": [
+        "dormir mais um pouquinho"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[curious] A meta dele era acordar cedo e fazer café com música. A da Clara era dormir mais um pouquinho."
+    },
+    {
+      "id": "seg_03",
+      "sceneId": "s03",
+      "scene": "s03",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "empática",
+      "intonation": "Ritmo natural, com ênfase nas duas fontes de incômodo",
+      "text": "Ela jogou o travesseiro na cabeça, mas não rolou, mano: era claridade e som ao mesmo tempo.",
+      "emphasis": [
+        "não rolou"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[concerned] Ela jogou o travesseiro na cabeça, mas não rolou, mano: era claridade e som ao mesmo tempo."
+    },
+    {
+      "id": "seg_04",
+      "sceneId": "s04",
+      "scene": "s04",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "curiosa",
+      "intonation": "Explicação clara e curiosa, ritmo firme",
+      "text": "Mesmo com o olho fechado, parte da luz atravessa a pálpebra. E o ouvido continua captando sons durante o sono.",
+      "emphasis": [
+        "pálpebra"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[curious] Mesmo com o olho fechado, parte da luz atravessa a pálpebra. E o ouvido continua captando sons durante o sono."
+    },
+    {
+      "id": "seg_05",
+      "sceneId": "s05",
+      "scene": "s05",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "divertida",
+      "intonation": "Leve malícia de casal, sobe a curiosidade no final",
+      "text": "Ele tentou pedir desculpa com um abracinho. A Clara avisou: carinho só depois de dormir! Então ele mudou o jogo.",
+      "emphasis": [
+        "mudar o jogo"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Ele tentou pedir desculpa com um abracinho. A Clara avisou: carinho só depois de dormir! Então ele mudou o jogo."
+    },
+    {
+      "id": "seg_06",
+      "sceneId": "s06",
+      "scene": "s06",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descoberta",
+      "intonation": "Clareza e entusiasmo contido ao mostrar o produto",
+      "text": "Deu pra ela essa máscara de dormir com fone Bluetooth, que cobre os olhos e toca música só pra quem usa.",
+      "emphasis": [
+        "máscara de dormir"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[excited] Deu pra ela essa máscara de dormir com fone Bluetooth, que cobre os olhos e toca música só pra quem usa."
+    },
+    {
+      "id": "seg_07",
+      "sceneId": "s07",
+      "scene": "s07",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "informativa",
+      "intonation": "Tom seguro e natural",
+      "text": "O tecido tem noventa e cinco por cento de algodão. Segundo o anúncio, toca mais de dez horas.",
+      "emphasis": [
+        "algodão"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "O tecido tem noventa e cinco por cento de algodão. Segundo o anúncio, toca mais de dez horas."
+    },
+    {
+      "id": "seg_08",
+      "sceneId": "s08",
+      "scene": "s08",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "alívio",
+      "intonation": "Tom tranquilo e satisfeito",
+      "text": "Clara voltou a relaxar com a playlist dela, e o Dudu tomou café em paz. Recuperou a aura inteira!",
+      "emphasis": [
+        "aura"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[confident] Clara voltou a relaxar com a playlist dela, e o Dudu tomou café em paz. Recuperou a aura inteira!"
+    },
+    {
+      "id": "seg_09",
+      "sceneId": "s09",
+      "scene": "s09",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "direta",
+      "intonation": "Convite natural ao produto e pergunta ao público",
+      "text": "Toca em máscara de dormir aqui embaixo. Você acorda cedo ou dorme até tarde?",
+      "emphasis": [
+        "máscara de dormir"
+      ],
+      "pauses": "Pausa natural curta entre as frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Toca em máscara de dormir aqui embaixo. Você acorda cedo ou dorme até tarde?"
+    }
+  ],
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "retentionReport": "qa/retencao.md",
+  "castFormat": "mixed_bonequinhos",
+  "audioQaPassed": true
+}

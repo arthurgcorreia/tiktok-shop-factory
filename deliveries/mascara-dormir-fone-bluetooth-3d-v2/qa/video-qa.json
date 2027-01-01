@@ -1,0 +1,78 @@
+{
+  "ferramenta": "tools/video-qa.py",
+  "geradoEm": "2027-01-01T17:06:40-0300",
+  "criterios": {
+    "resolucao": "1080x1920",
+    "fps": "30 constante (sem VFR)",
+    "duracao_s": [
+      25.0,
+      90.0
+    ],
+    "dessincronia_av_max_s": 0.35,
+    "video_web_max_mb": 8.0,
+    "preto": {
+      "media_menor_que": 12.0,
+      "desvio_menor_que": 10.0,
+      "max_s": 0.5
+    },
+    "chapado": {
+      "desvio_menor_que": 8.0,
+      "max_s": 0.5
+    },
+    "congelado": {
+      "diferenca_menor_que": 0.8,
+      "max_s": 2.5
+    },
+    "capa": {
+      "resolucao": "1080x1920",
+      "max_kb": 300,
+      "media_min": 18.0,
+      "desvio_min": 15.0
+    }
+  },
+  "totalFalhas": 0,
+  "passou": true,
+  "resultados": [
+    {
+      "arquivo": "/var/tmp/slot1v2/work/mascara-dormir-fone-bluetooth-3d-v2/video-web.mp4",
+      "tipo": "video",
+      "falhas": [],
+      "avisos": [],
+      "metricas": {
+        "bytes": 8036274,
+        "mb": 7.664,
+        "resolucao": "1080x1920",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "fps": 30.0,
+        "duracao_s": 54.367,
+        "dessincronia_av_s": 0.011,
+        "limite_mb": 8.0,
+        "frames_analisados": 109,
+        "amostragem_fps": 2.0,
+        "menor_media_luminancia": 108.61,
+        "menor_desvio": 39.85,
+        "menor_diferenca_entre_frames": 2.554,
+        "diferenca_media_entre_frames": 23.135
+      },
+      "trechos_pretos": [],
+      "trechos_chapados": [],
+      "trechos_congelados": [],
+      "segundos": 1.93
+    },
+    {
+      "arquivo": "/var/tmp/slot1v2/work/mascara-dormir-fone-bluetooth-3d-v2/cover.jpg",
+      "tipo": "capa",
+      "falhas": [],
+      "avisos": [],
+      "metricas": {
+        "bytes": 203028,
+        "formato": "JPEG",
+        "resolucao": "1080x1920",
+        "media_luminancia": 119.99,
+        "desvio": 45.45
+      },
+      "segundos": 0.04
+    }
+  ]
+}

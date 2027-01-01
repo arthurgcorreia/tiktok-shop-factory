@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "slug": "mascara-dormir-fone-bluetooth-3d-v2",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "Tapa Olho Máscara Dormir Fone De Ouvido Bluetooth Confortável",
+    "productId": "1731957675897882599",
+    "productUrl": "https://shop.tiktok.com/br/pdp/1731957675897882599",
+    "referenceUrl": "https://www.tiktok.com/@05gate/video/7722171819683335444",
+    "referenceViews": 1000000,
+    "referenceLikes": 19740,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "2d",
+    "referenceEvidence": "TikWM e página pública do TikTok: is_ec_video=1, orange_shopping_cart_icon.png, âncora do anúncio único; quadros do vídeo mostram animação 2D.",
+    "painPoint": "Quem divide o quarto com alguém que acorda ou dorme em outro horário sofre com claridade e música ou barulho.",
+    "solutionRole": "Máscara de dormir que cobre os olhos e reproduz áudio por Bluetooth para quem está usando.",
+    "realMediaSources": [
+      "assets/product/official_01.jpg",
+      "assets/product/official_02.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Na primeira manhã do ano, Dudu começa sua meta de acordar cedo abrindo a cortina e ouvindo música, atrapalhando o sono da namorada Clara. Depois de tentar pedir desculpas, ele dá a ela uma máscara de dormir com fone Bluetooth, e os dois seguem ritmos diferentes em paz.",
+    "relatabilityHook": "Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!",
+    "universalAudience": "Casais e pessoas que dividem o quarto e têm horários de sono diferentes",
+    "setting": "Quarto de casal em massinha verde-água e lilás, com janela, cama e café, alternando com close explicativo de olho e ouvido e vitrine do produto",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "clara",
+      "name": "Clara",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Adulta bem-humorada que adora dormir até tarde; paciente, mas direta quando atrapalham seu descanso.",
+      "role": "protagonist",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Pés firmes no chão; tronco e respiração suaves, inclinação do corpo inteiro nos gestos."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira suavemente para o outro personagem ou para o foco da cena e repousa."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas em momentos diferentes, olhar direcionado e mudança de direção conforme a ação."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples e suaves de cansaço, surpresa, desconfiança e felicidade."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Gestos curtos e intencionais com ombros acompanhando, braços para fora do corpo e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "dudu",
+      "name": "Dudu",
+      "subjectKind": "clay_bonequinho",
+      "personality": "Adulto carinhoso e exageradamente animado pela manhã; vive prometendo metas e tenta consertar os próprios vacilos.",
+      "role": "partner",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_barba_bone",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Pés firmes no chão; tronco e respiração suaves, inclinação do corpo inteiro nos gestos."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira suavemente para o outro personagem ou para o foco da cena e repousa."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas em momentos diferentes, olhar direcionado e mudança de direção conforme a ação."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples e suaves de cansaço, surpresa, desconfiança e felicidade."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Gestos curtos e intencionais com ombros acompanhando, braços para fora do corpo e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "sentidos",
+      "name": "Olho e ouvido explicativos",
+      "subjectKind": "explainer_element",
+      "personality": "Diorama didático de luz atravessando a pálpebra e som chegando ao ouvido.",
+      "role": "explainer",
+      "components": [
+        {
+          "id": "prop_eye_ear_stimuli_v1",
+          "variant": "manha_clara",
+          "isNew": true
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "luz",
+          "animation": "Pontos de luz avançam até a pálpebra e uma parte passa."
+        },
+        {
+          "part": "palpebra",
+          "animation": "A pálpebra fecha suavemente sobre o olho."
+        },
+        {
+          "part": "ondas",
+          "animation": "Ondas sonoras se deslocam em direção à orelha."
+        }
+      ]
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_coque"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "rapaz_barba_bone"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao"
+      },
+      {
+        "id": "prop_bed_couple_v1",
+        "category": "props",
+        "variant": "cama_arrumada_neutra"
+      },
+      {
+        "id": "prop_mug_v1",
+        "category": "props",
+        "variant": "cafe_creme"
+      },
+      {
+        "id": "prop_plant_v1",
+        "category": "props",
+        "variant": "ceramica_branca"
+      }
+    ],
+    "created": [
+      {
+        "id": "prop_eye_ear_stimuli_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "manha_clara",
+          "noite_calma"
+        ],
+        "reason": "Explicar passagem parcial de luz pela pálpebra e percepção de som; reutilizável em outros vídeos sobre sentidos."
+      },
+      {
+        "id": "set_ano_novo_quarto_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "manha_verde_agua",
+          "noite_lilas"
+        ],
+        "reason": "Quarto de massinha simples com janela de cortinas, cama e café, diferente do quarto dos vídeos anteriores."
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0,
+      "tEnd": 5.033,
+      "summary": "Dudu, empolgado, abre os braços junto à janela enquanto o sol da manhã entra no quarto.",
+      "cameraMove": "Push-in rápido e suave no Dudu desde o primeiro frame",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "dudu.corpo e respiração",
+        "dudu.cabeça",
+        "dudu.olhos e pálpebras",
+        "dudu.boca e sobrancelhas",
+        "dudu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s02",
+      "phase": "setup",
+      "tStart": 5.033,
+      "tEnd": 10.933,
+      "summary": "Dudu aponta animado para a caneca de café; Clara, cansada, olha para ele e balança a cabeça.",
+      "cameraMove": "Deslocamento lateral mostrando os dois personagens",
+      "sfx": [
+        "whoosh",
+        "tap"
+      ],
+      "animatedSubComponents": [
+        "clara.corpo e respiração",
+        "clara.cabeça",
+        "clara.olhos e pálpebras",
+        "clara.boca e sobrancelhas",
+        "clara.ombros, braços, cotovelos e mãos",
+        "dudu.corpo e respiração",
+        "dudu.cabeça",
+        "dudu.olhos e pálpebras",
+        "dudu.boca e sobrancelhas",
+        "dudu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s03",
+      "phase": "escalation",
+      "tStart": 10.933,
+      "tEnd": 17.1,
+      "summary": "Clara se inclina cansada ao lado da cama e abre as mãos; Dudu escuta e fica surpreso.",
+      "cameraMove": "Plano três-quartos médio com aproximação lenta",
+      "sfx": [
+        "whoosh",
+        "thud"
+      ],
+      "animatedSubComponents": [
+        "clara.corpo e respiração",
+        "clara.cabeça",
+        "clara.olhos e pálpebras",
+        "clara.boca e sobrancelhas",
+        "clara.ombros, braços, cotovelos e mãos",
+        "dudu.corpo e respiração",
+        "dudu.cabeça",
+        "dudu.olhos e pálpebras",
+        "dudu.boca e sobrancelhas",
+        "dudu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s04",
+      "phase": "explainer",
+      "tStart": 17.1,
+      "tEnd": 23.733,
+      "summary": "Close 3D explicativo: raios atravessam parcialmente uma pálpebra estilizada e ondas sonoras chegam a uma orelha.",
+      "cameraMove": "Órbita macro sobre pálpebra e orelha explicativas",
+      "sfx": [
+        "whoosh",
+        "shimmer",
+        "pulse"
+      ],
+      "animatedSubComponents": [
+        "prop_eye_ear_stimuli_v1.luz",
+        "prop_eye_ear_stimuli_v1.palpebra",
+        "prop_eye_ear_stimuli_v1.ondas"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s05",
+      "phase": "turning_point",
+      "tStart": 23.733,
+      "tEnd": 31,
+      "summary": "Dudu estende os braços pedindo desculpas; Clara faz um gesto calmo de espera.",
+      "cameraMove": "Plano médio dos dois com arco suave",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "animatedSubComponents": [
+        "clara.corpo e respiração",
+        "clara.cabeça",
+        "clara.olhos e pálpebras",
+        "clara.boca e sobrancelhas",
+        "clara.ombros, braços, cotovelos e mãos",
+        "dudu.corpo e respiração",
+        "dudu.cabeça",
+        "dudu.olhos e pálpebras",
+        "dudu.boca e sobrancelhas",
+        "dudu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s06",
+      "phase": "product_solution",
+      "tStart": 31,
+      "tEnd": 37.033,
+      "summary": "Foto oficial recortada da máscara aparece sobre pedestal, com Clara apresentando o produto.",
+      "cameraMove": "Push-in revelando a foto oficial grande no centro",
+      "sfx": [
+        "pop",
+        "chime"
+      ],
+      "animatedSubComponents": [
+        "clara.corpo e respiração",
+        "clara.cabeça",
+        "clara.olhos e pálpebras",
+        "clara.boca e sobrancelhas",
+        "clara.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s07",
+      "phase": "product_solution",
+      "tStart": 37.033,
+      "tEnd": 42.667,
+      "summary": "Segunda foto oficial mostra a parte interna e o tecido da mesma máscara.",
+      "cameraMove": "Deslizamento lateral próximo à segunda foto oficial",
+      "sfx": [
+        "whoosh",
+        "tap"
+      ],
+      "animatedSubComponents": [
+        "foto oficial",
+        "câmara"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s08",
+      "phase": "payoff",
+      "tStart": 42.667,
+      "tEnd": 49.1,
+      "summary": "Clara relaxada balança suavemente ao som da música; Dudu comemora com aceno aberto.",
+      "cameraMove": "Abertura suave com leve órbita ao redor do casal",
+      "sfx": [
+        "whoosh",
+        "hop",
+        "sparkle"
+      ],
+      "animatedSubComponents": [
+        "clara.corpo e respiração",
+        "clara.cabeça",
+        "clara.olhos e pálpebras",
+        "clara.boca e sobrancelhas",
+        "clara.ombros, braços, cotovelos e mãos",
+        "dudu.corpo e respiração",
+        "dudu.cabeça",
+        "dudu.olhos e pálpebras",
+        "dudu.boca e sobrancelhas",
+        "dudu.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s09",
+      "phase": "cta",
+      "tStart": 49.1,
+      "tEnd": 54.367,
+      "summary": "Vitrine dedicada com as fotos oficiais e Clara apresentando; convite para comentar.",
+      "cameraMove": "Push-in lento final na vitrine",
+      "sfx": [
+        "chime",
+        "click"
+      ],
+      "animatedSubComponents": [
+        "clara.corpo e respiração",
+        "clara.cabeça",
+        "clara.olhos e pálpebras",
+        "clara.boca e sobrancelhas",
+        "clara.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": true
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67 / six seven",
+      "placement": "Pequeno calendário decorativo na parede com anotações e o número 67",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    },
+    {
+      "meme": "farmando aura",
+      "placement": "Pequena placa apoiada no criado-mudo com 'farmando aura'; a narração cita a aura do Dudu",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    }
+  ],
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "setTextures": [
+      "Massinha fosca colorida nas paredes, piso de tábuas, tapete, cortinas e móveis",
+      "Textura discreta no tecido da colcha e no tapete"
+    ],
+    "characterTextures": [
+      "Massinha original limpa, fosca e macia do char_clay_bonequinho_v1"
+    ],
+    "lightingStyle": "setup_bonequinho_scene (Cycles, Standard, luz de estúdio macia original)"
+  }
+}
