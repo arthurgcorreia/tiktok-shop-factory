@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "mascara-dormir-fone-bluetooth-3d-v1",
+      "productName": "Tapa Olho Máscara Dormir Fone De Ouvido Bluetooth Confortável",
+      "caption": "Seu amor acorda cedinho e você só quer dormir? Olha essa máscara 😴 #tiktokshopbrasil #sono #dormirbem #achadinhos #casal",
+      "cartCta": "MÁSCARA DE DORMIR AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-01T11:08:14Z",
+      "commitSha": "077d314c01a0d2dc0224b6a48b3eb047f54ce490",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7476418,
+      "videoSha1": "593e26f16af8d51ccd2ccb6e6764db51a6284745",
+      "coverBytes": 199105,
+      "coverSha1": "10fb5fff1889f36eac50f8c235773145ed2d9617",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@05gate/video/7722171819683335444"
+    },
+    {
       "id": "leave-in-fox-for-men-3d-v1",
       "productName": "LEAVE IN PARA CABELO MASCULINO FOX FOR MEN PROTEÇÃO TÉRMICA - BRILHO E HIDRATAÇÃO INSTENSA",
       "caption": "O vento estragou o penteado logo no primeiro encontro 👀 #tiktokshopbrasil #cabelomasculino #cabelo #frizz #leavein",
