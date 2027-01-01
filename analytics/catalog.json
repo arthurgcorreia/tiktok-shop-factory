@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:40:00+00:00",
+  "generatedAt": "2027-01-01T12:45:00+00:00",
   "linked": [
     {
       "slug": "adesivo-hidrocoloide-espinhas-3d-v1",
@@ -212,6 +212,12 @@
       "matchSource": "caption"
     },
     {
+      "slug": "meys-formula-x-barba-3d-v1",
+      "tiktokPostId": "7725629212404583701",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "papa-bolinhas-3d-v2",
       "tiktokPostId": "7719133484073127188",
       "matchConfidence": 0.89,
@@ -226,7 +232,7 @@
     {
       "slug": "pasta-roxa-3d-v1",
       "tiktokPostId": "7719992610190036244",
-      "matchConfidence": 0.3704,
+      "matchConfidence": 0.4032,
       "matchSource": "slugGuess"
     },
     {
@@ -260,6 +266,12 @@
       "matchSource": "caption"
     },
     {
+      "slug": "raspador-lingua-3d-v2",
+      "tiktokPostId": "7725544543013162261",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "ref-7705289827498904852-3d-v1",
       "tiktokPostId": "7720655979976740117",
       "matchConfidence": 1.0,
@@ -286,6 +298,12 @@
     {
       "slug": "serum-cilios-3d-v1",
       "tiktokPostId": "7724757412653124885",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "seruns-clarinha-lisinha-3d-v1",
+      "tiktokPostId": "7725629743927790869",
       "matchConfidence": 1.0,
       "matchSource": "caption"
     },
@@ -340,6 +358,11 @@
       "slug": "calca-wideleg-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "camiseta-canelada-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
       "slug": "capacete-peels-urb2-mandaloriano-aura-v1",
@@ -397,7 +420,17 @@
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
+      "slug": "leave-in-fox-for-men-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "lencol-colchaz-casal-3d-v2",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "mascara-dormir-fone-bluetooth-3d-v1",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },

@@ -5,7 +5,7 @@
 - Post: `7722694831478443284`
 - Legenda que foi ao ar: Você se mata a semana toda pra ficar duro... e na hora tá murcho 👀 #tiktokshopbrasil #creatina #academia #treino #suplementos
 - Publicado em: 2026-12-24T07:00:00-03:00
-- Views: 750 · tempo médio: 5,5 s · viram até o fim: 0,9%
+- Views: 753 · tempo médio: 5,5 s · viram até o fim: 0,9%
 - No segundo 1 ainda estão 69% (saíram 31%). No segundo 2: 48%. No segundo 3: 37%.
 - Snapshot: `7d`
 - Primeira cena: s01: Macro 3D bíceps estilizado murchando com ar saindo + espelho da academia ao fundo (gancho 0-3s)

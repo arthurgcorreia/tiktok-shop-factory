@@ -1,0 +1,107 @@
+{
+  "slug": "seruns-clarinha-lisinha-3d-v1",
+  "caption": "Se depilou e a pele acordou cheia de bolinha e mancha? Olha essa dupla de séruns #tiktokshopbrasil #depilacao #cuidadoscomapele #skincare #achadinhos",
+  "views": 69,
+  "avgWatch": 1.92,
+  "fullWatch": 0.0,
+  "publishedAt": "2026-12-31T21:29:00-03:00",
+  "postId": "7725629743927790869",
+  "shareUrl": "https://www.tiktok.com/@thurknot/video/7725629743927790869",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 12.27,
+  "firstScene": "Gancho nos primeiros 2 s: 'Você se depila toda bonitinha pra usar aquele short, e no dia seguinte a pele já acorda cheia de bolinha e mancha escura?'",
+  "hasTimeline": false,
+  "duration": 51.0,
+  "at1": 0.49,
+  "at2": 0.2,
+  "at3": 0.15,
+  "dropAt1": 0.51,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.2,
+      "drop": 0.8,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.15,
+      "atEnd": 0.09,
+      "drop": 0.06,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 38.862,
+      "end": 41.862,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 45.0,
+      "end": 51.0,
+      "atStart": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.51,
+      "perSecond": 0.51,
+      "fromPct": 1.0,
+      "toPct": 0.49,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.29,
+      "perSecond": 0.29,
+      "fromPct": 0.49,
+      "toPct": 0.2,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.05000000000000002,
+      "perSecond": 0.05000000000000002,
+      "fromPct": 0.2,
+      "toPct": 0.15,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

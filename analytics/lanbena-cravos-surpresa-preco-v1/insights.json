@@ -1,24 +1,24 @@
 {
   "slug": "lanbena-cravos-surpresa-preco-v1",
   "caption": "A selfie tava boa até eu dar zoom… 😳 Adivinha quanto custou essa máscara? #tiktokshopbrasil #skincare #cuidadoscomapele #cravos #dicasdebeleza",
-  "views": 327,
-  "avgWatch": 2.17,
-  "fullWatch": 0.003,
+  "views": 393,
+  "avgWatch": 2.07,
+  "fullWatch": 0.002,
   "publishedAt": "2026-12-29T12:57:00-03:00",
   "postId": "7724755760109931777",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724755760109931777",
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 44.72,
+  "early": false,
+  "ageHours": 68.8,
   "firstScene": "Primeiro frame já mostra Mr. Bean surpreso e o problema comum da selfie ampliada; personagem visível desde o primeiro segundo.",
   "hasTimeline": true,
   "duration": 26.5,
-  "at1": 0.55,
-  "at2": 0.24,
-  "at3": 0.17,
-  "dropAt1": 0.44999999999999996,
+  "at1": 0.54,
+  "at2": 0.23,
+  "at3": 0.16,
+  "dropAt1": 0.45999999999999996,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.24,
-      "drop": 0.76,
+      "atEnd": 0.23,
+      "drop": 0.77,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.17,
-      "atEnd": 0.06,
-      "drop": 0.11000000000000001,
+      "atStart": 0.16,
+      "atEnd": 0.05,
+      "drop": 0.11,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 8.69995,
       "end": 11.69995,
-      "atStart": 0.03300050000000001,
-      "atEnd": 0.02,
-      "drop": 0.013000500000000009,
+      "atStart": 0.023000500000000007,
+      "atEnd": 0.013000500000000007,
+      "drop": 0.01,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.44999999999999996,
-      "perSecond": 0.44999999999999996,
+      "drop": 0.45999999999999996,
+      "perSecond": 0.45999999999999996,
       "fromPct": 1.0,
-      "toPct": 0.55,
+      "toPct": 0.54,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "hook",
@@ -83,8 +83,8 @@
       "toS": 2.0,
       "drop": 0.31000000000000005,
       "perSecond": 0.31000000000000005,
-      "fromPct": 0.55,
-      "toPct": 0.24,
+      "fromPct": 0.54,
+      "toPct": 0.23,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.06999999999999998,
-      "perSecond": 0.06999999999999998,
-      "fromPct": 0.24,
-      "toPct": 0.17,
+      "drop": 0.07,
+      "perSecond": 0.07,
+      "fromPct": 0.23,
+      "toPct": 0.16,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 1.8666666666666667,
       "atStart": 1.0,
-      "atEnd": 0.2813333333333333,
-      "drop": 0.7186666666666667
+      "atEnd": 0.27133333333333337,
+      "drop": 0.7286666666666666
     },
     {
       "id": null,
@@ -120,9 +120,9 @@
       "kind": null,
       "start": 1.8666666666666667,
       "end": 3.6666666666666665,
-      "atStart": 0.2813333333333333,
-      "atEnd": 0.14333333333333337,
-      "drop": 0.13799999999999996
+      "atStart": 0.27133333333333337,
+      "atEnd": 0.13333333333333333,
+      "drop": 0.13800000000000004
     },
     {
       "id": null,
@@ -130,9 +130,9 @@
       "kind": null,
       "start": 3.6666666666666665,
       "end": 5.066666666666666,
-      "atStart": 0.14333333333333337,
-      "atEnd": 0.08800000000000001,
-      "drop": 0.05533333333333336
+      "atStart": 0.13333333333333333,
+      "atEnd": 0.07800000000000001,
+      "drop": 0.05533333333333332
     },
     {
       "id": null,
@@ -140,9 +140,9 @@
       "kind": null,
       "start": 5.066666666666666,
       "end": 6.266666666666667,
-      "atStart": 0.08800000000000001,
-      "atEnd": 0.05466666666666667,
-      "drop": 0.03333333333333334
+      "atStart": 0.07800000000000001,
+      "atEnd": 0.04733333333333334,
+      "drop": 0.030666666666666675
     },
     {
       "id": null,
@@ -150,9 +150,9 @@
       "kind": null,
       "start": 6.266666666666667,
       "end": 7.433333333333334,
-      "atStart": 0.05466666666666667,
-      "atEnd": 0.04,
-      "drop": 0.014666666666666668
+      "atStart": 0.04733333333333334,
+      "atEnd": 0.035666666666666666,
+      "drop": 0.011666666666666672
     },
     {
       "id": null,
@@ -160,9 +160,9 @@
       "kind": null,
       "start": 7.433333333333334,
       "end": 8.7,
-      "atStart": 0.04,
-      "atEnd": 0.033,
-      "drop": 0.006999999999999999
+      "atStart": 0.035666666666666666,
+      "atEnd": 0.023000000000000007,
+      "drop": 0.01266666666666666
     },
     {
       "id": null,
@@ -170,9 +170,9 @@
       "kind": null,
       "start": 8.7,
       "end": 9.933333333333334,
-      "atStart": 0.033,
-      "atEnd": 0.020666666666666663,
-      "drop": 0.012333333333333339
+      "atStart": 0.023000000000000007,
+      "atEnd": 0.02,
+      "drop": 0.003000000000000006
     },
     {
       "id": null,
@@ -180,9 +180,9 @@
       "kind": null,
       "start": 9.933333333333334,
       "end": 10.766666666666667,
-      "atStart": 0.020666666666666663,
+      "atStart": 0.02,
       "atEnd": 0.02,
-      "drop": 0.0006666666666666626
+      "drop": 0.0
     },
     {
       "id": null,
@@ -191,8 +191,8 @@
       "start": 10.766666666666667,
       "end": 11.6,
       "atStart": 0.02,
-      "atEnd": 0.02,
-      "drop": 0.0
+      "atEnd": 0.014000000000000004,
+      "drop": 0.005999999999999997
     },
     {
       "id": null,
@@ -200,9 +200,9 @@
       "kind": null,
       "start": 11.6,
       "end": 12.9,
-      "atStart": 0.02,
-      "atEnd": 0.02,
-      "drop": 0.0
+      "atStart": 0.014000000000000004,
+      "atEnd": 0.01,
+      "drop": 0.0040000000000000036
     },
     {
       "id": null,
@@ -210,9 +210,9 @@
       "kind": null,
       "start": 12.9,
       "end": 14.1,
-      "atStart": 0.02,
-      "atEnd": 0.019000000000000006,
-      "drop": 0.000999999999999994
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": null,
@@ -220,9 +220,9 @@
       "kind": null,
       "start": 14.1,
       "end": 15.366666666666667,
-      "atStart": 0.019000000000000006,
-      "atEnd": 0.010000000000000002,
-      "drop": 0.009000000000000005
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": null,
@@ -230,9 +230,9 @@
       "kind": null,
       "start": 15.366666666666667,
       "end": 16.6,
-      "atStart": 0.010000000000000002,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": 1.734723475976807e-18
+      "drop": 0.0
     },
     {
       "id": null,
@@ -251,8 +251,8 @@
       "start": 17.7,
       "end": 18.7,
       "atStart": 0.01,
-      "atEnd": 0.010000000000000002,
-      "drop": -1.734723475976807e-18
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": null,
@@ -260,9 +260,9 @@
       "kind": null,
       "start": 18.7,
       "end": 19.666666666666668,
-      "atStart": 0.010000000000000002,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": 1.734723475976807e-18
+      "drop": 0.0
     },
     {
       "id": null,
@@ -301,8 +301,8 @@
       "start": 22.866666666666667,
       "end": 24.133333333333333,
       "atStart": 0.01,
-      "atEnd": 0.008666666666666671,
-      "drop": 0.0013333333333333287
+      "atEnd": 0.0,
+      "drop": 0.01
     },
     {
       "id": null,
@@ -310,9 +310,9 @@
       "kind": null,
       "start": 24.133333333333333,
       "end": 25.333333333333332,
-      "atStart": 0.008666666666666671,
+      "atStart": 0.0,
       "atEnd": 0.0,
-      "drop": 0.008666666666666671
+      "drop": 0.0
     },
     {
       "id": null,

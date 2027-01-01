@@ -1,24 +1,24 @@
 {
   "slug": "tomi-mito-porta-cartoes-surpresa-preco-v1",
   "caption": "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos",
-  "views": 312,
-  "avgWatch": 2.54,
-  "fullWatch": 0.01,
+  "views": 875,
+  "avgWatch": 2.69,
+  "fullWatch": 0.006999999999999999,
   "publishedAt": "2026-12-29T13:03:00-03:00",
   "postId": "7724757248722980117",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757248722980117",
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 44.62,
+  "early": false,
+  "ageHours": 68.7,
   "firstScene": "Primeiro frame já mostra Andy Dwyer surpreso; o protagonista fala sobre atrasar a fila procurando um cartão. O personagem aparece desde o primeiro segundo.",
   "hasTimeline": true,
   "duration": 28.9,
-  "at1": 0.63,
-  "at2": 0.34,
-  "at3": 0.21,
-  "dropAt1": 0.37,
+  "at1": 0.62,
+  "at2": 0.33,
+  "at3": 0.23,
+  "dropAt1": 0.38,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.34,
-      "drop": 0.6599999999999999,
+      "atEnd": 0.33,
+      "drop": 0.6699999999999999,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.21,
-      "atEnd": 0.07,
-      "drop": 0.13999999999999999,
+      "atStart": 0.23,
+      "atEnd": 0.09,
+      "drop": 0.14,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 8.96767,
       "end": 11.96767,
-      "atStart": 0.04,
-      "atEnd": 0.0203233,
-      "drop": 0.019676700000000002,
+      "atStart": 0.0403233,
+      "atEnd": 0.03,
+      "drop": 0.0103233,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -59,8 +59,8 @@
       "start": 22.9,
       "end": 28.9,
       "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0,
+      "atEnd": 0.0,
+      "drop": 0.01,
       "sceneId": null,
       "sceneDesc": ""
     }
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.37,
-      "perSecond": 0.37,
+      "drop": 0.38,
+      "perSecond": 0.38,
       "fromPct": 1.0,
-      "toPct": 0.63,
+      "toPct": 0.62,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "hook",
@@ -83,8 +83,8 @@
       "toS": 2.0,
       "drop": 0.29,
       "perSecond": 0.29,
-      "fromPct": 0.63,
-      "toPct": 0.34,
+      "fromPct": 0.62,
+      "toPct": 0.33,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.13000000000000003,
-      "perSecond": 0.13000000000000003,
-      "fromPct": 0.34,
-      "toPct": 0.21,
+      "drop": 0.1,
+      "perSecond": 0.1,
+      "fromPct": 0.33,
+      "toPct": 0.23,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 1.7333333333333334,
       "atStart": 1.0,
-      "atEnd": 0.41733333333333333,
-      "drop": 0.5826666666666667
+      "atEnd": 0.4073333333333333,
+      "drop": 0.5926666666666667
     },
     {
       "id": null,
@@ -120,9 +120,9 @@
       "kind": null,
       "start": 1.7333333333333334,
       "end": 3.533333333333333,
-      "atStart": 0.41733333333333333,
-      "atEnd": 0.18333333333333335,
-      "drop": 0.23399999999999999
+      "atStart": 0.4073333333333333,
+      "atEnd": 0.19266666666666668,
+      "drop": 0.21466666666666664
     },
     {
       "id": null,
@@ -130,9 +130,9 @@
       "kind": null,
       "start": 3.533333333333333,
       "end": 4.966666666666667,
-      "atStart": 0.18333333333333335,
-      "atEnd": 0.102,
-      "drop": 0.08133333333333335
+      "atStart": 0.19266666666666668,
+      "atEnd": 0.12133333333333332,
+      "drop": 0.07133333333333336
     },
     {
       "id": null,
@@ -140,9 +140,9 @@
       "kind": null,
       "start": 4.966666666666667,
       "end": 6.166666666666667,
-      "atStart": 0.102,
-      "atEnd": 0.065,
-      "drop": 0.03699999999999999
+      "atStart": 0.12133333333333332,
+      "atEnd": 0.08499999999999999,
+      "drop": 0.03633333333333333
     },
     {
       "id": null,
@@ -150,9 +150,9 @@
       "kind": null,
       "start": 6.166666666666667,
       "end": 7.633333333333334,
-      "atStart": 0.065,
-      "atEnd": 0.04,
-      "drop": 0.025
+      "atStart": 0.08499999999999999,
+      "atEnd": 0.05366666666666667,
+      "drop": 0.031333333333333324
     },
     {
       "id": null,
@@ -160,9 +160,9 @@
       "kind": null,
       "start": 7.633333333333334,
       "end": 8.966666666666667,
-      "atStart": 0.04,
-      "atEnd": 0.04,
-      "drop": 0.0
+      "atStart": 0.05366666666666667,
+      "atEnd": 0.04033333333333334,
+      "drop": 0.013333333333333329
     },
     {
       "id": null,
@@ -170,9 +170,9 @@
       "kind": null,
       "start": 8.966666666666667,
       "end": 9.933333333333334,
-      "atStart": 0.04,
-      "atEnd": 0.030666666666666665,
-      "drop": 0.009333333333333336
+      "atStart": 0.04033333333333334,
+      "atEnd": 0.04,
+      "drop": 0.00033333333333333826
     },
     {
       "id": null,
@@ -180,9 +180,9 @@
       "kind": null,
       "start": 9.933333333333334,
       "end": 11.2,
-      "atStart": 0.030666666666666665,
-      "atEnd": 0.028000000000000008,
-      "drop": 0.0026666666666666575
+      "atStart": 0.04,
+      "atEnd": 0.03,
+      "drop": 0.010000000000000002
     },
     {
       "id": null,
@@ -190,9 +190,9 @@
       "kind": null,
       "start": 11.2,
       "end": 12.433333333333334,
-      "atStart": 0.028000000000000008,
-      "atEnd": 0.020000000000000004,
-      "drop": 0.008000000000000004
+      "atStart": 0.03,
+      "atEnd": 0.025666666666666664,
+      "drop": 0.004333333333333335
     },
     {
       "id": null,
@@ -200,9 +200,9 @@
       "kind": null,
       "start": 12.433333333333334,
       "end": 13.7,
-      "atStart": 0.020000000000000004,
+      "atStart": 0.025666666666666664,
       "atEnd": 0.02,
-      "drop": 3.469446951953614e-18
+      "drop": 0.005666666666666664
     },
     {
       "id": null,
@@ -251,8 +251,8 @@
       "start": 18.4,
       "end": 19.633333333333333,
       "atStart": 0.01,
-      "atEnd": 0.009999999999999998,
-      "drop": 1.734723475976807e-18
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": null,
@@ -260,9 +260,9 @@
       "kind": null,
       "start": 19.633333333333333,
       "end": 20.533333333333335,
-      "atStart": 0.009999999999999998,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": -1.734723475976807e-18
+      "drop": 0.0
     },
     {
       "id": null,
@@ -271,8 +271,8 @@
       "start": 20.533333333333335,
       "end": 21.5,
       "atStart": 0.01,
-      "atEnd": 0.010000000000000002,
-      "drop": -1.734723475976807e-18
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": null,
@@ -280,9 +280,9 @@
       "kind": null,
       "start": 21.5,
       "end": 22.766666666666666,
-      "atStart": 0.010000000000000002,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": 1.734723475976807e-18
+      "drop": 0.0
     },
     {
       "id": null,
@@ -311,8 +311,8 @@
       "start": 24.966666666666665,
       "end": 26.233333333333334,
       "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0
+      "atEnd": 0.007666666666666658,
+      "drop": 0.0023333333333333426
     },
     {
       "id": null,
@@ -320,9 +320,9 @@
       "kind": null,
       "start": 26.233333333333334,
       "end": 27.466666666666665,
-      "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0
+      "atStart": 0.007666666666666658,
+      "atEnd": 0.0,
+      "drop": 0.007666666666666658
     },
     {
       "id": null,
@@ -330,8 +330,8 @@
       "kind": null,
       "start": 27.466666666666665,
       "end": 28.9,
-      "atStart": 0.01,
-      "atEnd": 0.01,
+      "atStart": 0.0,
+      "atEnd": 0.0,
       "drop": 0.0
     }
   ]

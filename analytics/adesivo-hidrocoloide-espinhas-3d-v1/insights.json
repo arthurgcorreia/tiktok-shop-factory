@@ -1,22 +1,22 @@
 {
   "slug": "adesivo-hidrocoloide-espinhas-3d-v1",
   "caption": "Por que o adesivo de espinha fica branquinho? 👀 #tiktokshopbrasil #skincare #cuidadoscomapele #dicasdebeleza #acne",
-  "views": 726,
-  "avgWatch": 5.49,
-  "fullWatch": 0.0,
+  "views": 1425,
+  "avgWatch": 6.17,
+  "fullWatch": 0.004,
   "publishedAt": "2026-12-29T13:04:00-03:00",
   "postId": "7724757378586922261",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757378586922261",
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 44.6,
+  "early": false,
+  "ageHours": 68.68,
   "firstScene": "s01: Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
   "hasTimeline": true,
   "duration": 60.18,
   "at1": 0.71,
-  "at2": 0.45,
+  "at2": 0.44,
   "at3": 0.32,
   "dropAt1": 0.29000000000000004,
   "moments": [
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.45,
-      "drop": 0.55,
+      "atEnd": 0.44,
+      "drop": 0.56,
       "sceneId": "s01",
       "sceneDesc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha."
     },
@@ -37,8 +37,8 @@
       "start": 3.0,
       "end": 6.0,
       "atStart": 0.32,
-      "atEnd": 0.17,
-      "drop": 0.15,
+      "atEnd": 0.19,
+      "drop": 0.13,
       "sceneId": "s02",
       "sceneDesc": "Macro oblíquo da superfície da pele bege com espinha rosa e pontinha branca. O adesivo redondo transparente desce e se espalha ao redor da espinha."
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 39.7188,
       "end": 42.7188,
-      "atStart": 0.02,
-      "atEnd": 0.01,
-      "drop": 0.01,
+      "atStart": 0.022811999999999985,
+      "atEnd": 0.02,
+      "drop": 0.0028119999999999847,
       "sceneId": "s13",
       "sceneDesc": "Foto/vídeo real de uma mão segurando a cartela transparente de adesivos, sobre pedestal branco e fundo azul muito claro; partículas. Etiquetas 'transparente', 'vários tamanhos', '36 adesivos'."
     },
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 54.24,
       "end": 60.18,
-      "atStart": 0.0,
+      "atStart": 0.01,
       "atEnd": 0.0,
-      "drop": 0.0,
+      "drop": 0.01,
       "sceneId": "s18",
       "sceneDesc": "Foto real do produto sobre base cilíndrica cinza, fundo azul; seta laranja curva aponta para baixo à esquerda."
     }
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.25999999999999995,
-      "perSecond": 0.25999999999999995,
+      "drop": 0.26999999999999996,
+      "perSecond": 0.26999999999999996,
       "fromPct": 0.71,
-      "toPct": 0.45,
+      "toPct": 0.44,
       "sceneId": "s01",
       "sceneDesc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.13,
-      "perSecond": 0.13,
-      "fromPct": 0.45,
+      "drop": 0.12,
+      "perSecond": 0.12,
+      "fromPct": 0.44,
       "toPct": 0.32,
       "sceneId": "s01",
       "sceneDesc": "Close extremo de rosto 3D estilizado, ocupando quase toda a tela; olhos fechados em traços curvos, nariz arredondado, lábios rosados e sobrancelhas retas. Espinha avermelhada na bochecha; a câmera desliza até ela e um adesivo transparente entra sobre a espinha.",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.46,
       "atStart": 1.0,
-      "atEnd": 0.3902,
-      "drop": 0.6098
+      "atEnd": 0.38480000000000003,
+      "drop": 0.6152
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "mechanism",
       "start": 2.46,
       "end": 5.29,
-      "atStart": 0.3902,
-      "atEnd": 0.1913,
-      "drop": 0.1989
+      "atStart": 0.38480000000000003,
+      "atEnd": 0.2042,
+      "drop": 0.18060000000000004
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "mechanism",
       "start": 5.29,
       "end": 8.2,
-      "atStart": 0.1913,
-      "atEnd": 0.138,
-      "drop": 0.053299999999999986
+      "atStart": 0.2042,
+      "atEnd": 0.158,
+      "drop": 0.04619999999999999
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "mechanism",
       "start": 8.2,
       "end": 12.32,
-      "atStart": 0.138,
-      "atEnd": 0.11679999999999999,
-      "drop": 0.021200000000000024
+      "atStart": 0.158,
+      "atEnd": 0.1268,
+      "drop": 0.031200000000000006
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "mechanism",
       "start": 12.32,
       "end": 16.45,
-      "atStart": 0.11679999999999999,
-      "atEnd": 0.0855,
-      "drop": 0.03129999999999998
+      "atStart": 0.1268,
+      "atEnd": 0.1,
+      "drop": 0.02679999999999999
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 16.45,
       "end": 20.05,
-      "atStart": 0.0855,
-      "atEnd": 0.08,
-      "drop": 0.005500000000000005
+      "atStart": 0.1,
+      "atEnd": 0.08999999999999998,
+      "drop": 0.010000000000000023
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 20.05,
       "end": 21.12,
-      "atStart": 0.08,
-      "atEnd": 0.08,
-      "drop": 0.0
+      "atStart": 0.08999999999999998,
+      "atEnd": 0.09,
+      "drop": -1.3877787807814457e-17
     },
     {
       "id": "s08",
@@ -180,8 +180,8 @@
       "kind": "mechanism",
       "start": 21.12,
       "end": 23.72,
-      "atStart": 0.08,
-      "atEnd": 0.07280000000000002,
+      "atStart": 0.09,
+      "atEnd": 0.08280000000000001,
       "drop": 0.007199999999999984
     },
     {
@@ -190,9 +190,9 @@
       "kind": "mechanism",
       "start": 23.72,
       "end": 29.6,
-      "atStart": 0.07280000000000002,
-      "atEnd": 0.05,
-      "drop": 0.022800000000000015
+      "atStart": 0.08280000000000001,
+      "atEnd": 0.06399999999999999,
+      "drop": 0.018800000000000025
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "mechanism",
       "start": 29.6,
       "end": 33.52,
-      "atStart": 0.05,
-      "atEnd": 0.04,
-      "drop": 0.010000000000000002
+      "atStart": 0.06399999999999999,
+      "atEnd": 0.05,
+      "drop": 0.013999999999999985
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "mechanism",
       "start": 33.52,
       "end": 36.62,
-      "atStart": 0.04,
-      "atEnd": 0.02,
-      "drop": 0.02
+      "atStart": 0.05,
+      "atEnd": 0.033800000000000024,
+      "drop": 0.01619999999999998
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "mechanism",
       "start": 36.62,
       "end": 39.73,
-      "atStart": 0.02,
-      "atEnd": 0.02,
-      "drop": 0.0
+      "atStart": 0.033800000000000024,
+      "atEnd": 0.022700000000000033,
+      "drop": 0.011099999999999992
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "product",
       "start": 39.73,
       "end": 43.98,
-      "atStart": 0.02,
-      "atEnd": 0.009999999999999998,
-      "drop": 0.010000000000000002
+      "atStart": 0.022700000000000033,
+      "atEnd": 0.019999999999999997,
+      "drop": 0.0027000000000000357
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "mechanism",
       "start": 43.98,
       "end": 46.95,
-      "atStart": 0.009999999999999998,
+      "atStart": 0.019999999999999997,
       "atEnd": 0.01,
-      "drop": -1.734723475976807e-18
+      "drop": 0.009999999999999997
     },
     {
       "id": "s15",
@@ -251,8 +251,8 @@
       "start": 46.95,
       "end": 49.98,
       "atStart": 0.01,
-      "atEnd": 0.00020000000000003126,
-      "drop": 0.009799999999999968
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "mechanism",
       "start": 49.98,
       "end": 52.47,
-      "atStart": 0.00020000000000003126,
-      "atEnd": 0.0,
-      "drop": 0.00020000000000003126
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": "s17",
@@ -270,8 +270,8 @@
       "kind": "mechanism",
       "start": 52.47,
       "end": 54.24,
-      "atStart": 0.0,
-      "atEnd": 0.0,
+      "atStart": 0.01,
+      "atEnd": 0.01,
       "drop": 0.0
     },
     {
@@ -280,9 +280,9 @@
       "kind": "cta",
       "start": 54.24,
       "end": 60.18,
-      "atStart": 0.0,
+      "atStart": 0.01,
       "atEnd": 0.0,
-      "drop": 0.0
+      "drop": 0.01
     }
   ]
 }

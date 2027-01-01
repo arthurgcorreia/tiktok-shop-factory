@@ -1,9 +1,9 @@
 {
   "slug": "escova-eletrica-6modos-3d-v1",
   "caption": "Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos",
-  "views": 165,
-  "avgWatch": 3.16,
-  "fullWatch": 0.005,
+  "views": 188,
+  "avgWatch": 3.17,
+  "fullWatch": 0.004,
   "publishedAt": "2026-12-25T13:32:00-03:00",
   "postId": "7723272622741409025",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723272622741409025",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 140.13,
+  "ageHours": 164.22,
   "firstScene": "s01: Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
   "hasTimeline": true,
   "duration": 55.31,
-  "at1": 0.53,
+  "at1": 0.54,
   "at2": 0.19,
   "at3": 0.11,
-  "dropAt1": 0.47,
+  "dropAt1": 0.45999999999999996,
   "moments": [
     {
       "id": "hook",
@@ -47,8 +47,8 @@
       "label": "revelação do produto",
       "start": 42.97587,
       "end": 45.97587,
-      "atStart": 0.01,
-      "atEnd": 0.01,
+      "atStart": 0.02,
+      "atEnd": 0.02,
       "drop": 0.0,
       "sceneId": "s14",
       "sceneDesc": "Reveal hero do kit oficial real recortado em português (escova + caixa 3 cores + 4 refis + USB) sobre hero_product_stage (~77%)."
@@ -58,9 +58,9 @@
       "label": "CTA / final",
       "start": 50.52,
       "end": 55.31,
-      "atStart": 0.0,
+      "atStart": 0.01,
       "atEnd": 0.0,
-      "drop": 0.0,
+      "drop": 0.01,
       "sceneId": "s16",
       "sceneDesc": "Bruno adulto sorrindo feliz ao lado do kit oficial real recortado com espaço livre no canto inferior esquerdo para a seta do carrinho."
     }
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.47,
-      "perSecond": 0.47,
+      "drop": 0.45999999999999996,
+      "perSecond": 0.45999999999999996,
       "fromPct": 1.0,
-      "toPct": 0.53,
+      "toPct": 0.54,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
       "moment": "hook",
@@ -81,9 +81,9 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.34,
-      "perSecond": 0.34,
-      "fromPct": 0.53,
+      "drop": 0.35000000000000003,
+      "perSecond": 0.35000000000000003,
+      "fromPct": 0.54,
       "toPct": 0.19,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
@@ -161,8 +161,8 @@
       "start": 18.06,
       "end": 21.16,
       "atStart": 0.04,
-      "atEnd": 0.04,
-      "drop": 0.0
+      "atEnd": 0.038400000000000004,
+      "drop": 0.0015999999999999973
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "satisfying",
       "start": 21.16,
       "end": 25.86,
-      "atStart": 0.04,
+      "atStart": 0.038400000000000004,
       "atEnd": 0.03,
-      "drop": 0.010000000000000002
+      "drop": 0.008400000000000005
     },
     {
       "id": "s08",
@@ -201,8 +201,8 @@
       "start": 30.7,
       "end": 33.38,
       "atStart": 0.023000000000000007,
-      "atEnd": 0.01,
-      "drop": 0.013000000000000006
+      "atEnd": 0.02,
+      "drop": 0.003000000000000006
     },
     {
       "id": "s11",
@@ -210,8 +210,8 @@
       "kind": "mechanism",
       "start": 33.38,
       "end": 37.52,
-      "atStart": 0.01,
-      "atEnd": 0.01,
+      "atStart": 0.02,
+      "atEnd": 0.02,
       "drop": 0.0
     },
     {
@@ -220,8 +220,8 @@
       "kind": "tip",
       "start": 37.52,
       "end": 39.76,
-      "atStart": 0.01,
-      "atEnd": 0.01,
+      "atStart": 0.02,
+      "atEnd": 0.02,
       "drop": 0.0
     },
     {
@@ -230,8 +230,8 @@
       "kind": "howto",
       "start": 39.76,
       "end": 42.98,
-      "atStart": 0.01,
-      "atEnd": 0.01,
+      "atStart": 0.02,
+      "atEnd": 0.02,
       "drop": 0.0
     },
     {
@@ -240,8 +240,8 @@
       "kind": "product",
       "start": 42.98,
       "end": 49.12,
-      "atStart": 0.01,
-      "atEnd": 0.0,
+      "atStart": 0.02,
+      "atEnd": 0.01,
       "drop": 0.01
     },
     {
@@ -250,8 +250,8 @@
       "kind": "other",
       "start": 49.12,
       "end": 50.52,
-      "atStart": 0.0,
-      "atEnd": 0.0,
+      "atStart": 0.01,
+      "atEnd": 0.01,
       "drop": 0.0
     },
     {
@@ -260,9 +260,9 @@
       "kind": "cta",
       "start": 50.52,
       "end": 55.31,
-      "atStart": 0.0,
+      "atStart": 0.01,
       "atEnd": 0.0,
-      "drop": 0.0
+      "drop": 0.01
     }
   ]
 }

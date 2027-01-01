@@ -1,0 +1,238 @@
+{
+  "slug": "raspador-lingua-3d-v2",
+  "caption": "Escovou e o bafo continuou? O segredo tá na língua, não no dente. #higienebucal #cuidadospessoais #dicasdesaude #achadinhos #tiktokshopbrasil",
+  "views": 298,
+  "avgWatch": 2.73,
+  "fullWatch": 0.003,
+  "publishedAt": "2026-12-31T15:58:00-03:00",
+  "postId": "7725544543013162261",
+  "shareUrl": "https://www.tiktok.com/@thurknot/video/7725544543013162261",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 17.78,
+  "firstScene": "Gancho nos 0–2 s (primeiro frame já em movimento): Beto chega animado perto da Lari e nuvem verde de bafo faz ela recuar.",
+  "hasTimeline": true,
+  "duration": 40.3,
+  "at1": 0.6,
+  "at2": 0.31,
+  "at3": 0.21,
+  "dropAt1": 0.4,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.31,
+      "drop": 0.69,
+      "sceneId": "s01",
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.21,
+      "atEnd": 0.09,
+      "drop": 0.12,
+      "sceneId": "s02",
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 26.598,
+      "end": 29.598,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": "s09",
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 34.3,
+      "end": 40.3,
+      "atStart": 0.010000000000000002,
+      "atEnd": 0.0,
+      "drop": 0.010000000000000002,
+      "sceneId": "s11",
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.4,
+      "perSecond": 0.4,
+      "fromPct": 1.0,
+      "toPct": 0.6,
+      "sceneId": "s01",
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.29,
+      "perSecond": 0.29,
+      "fromPct": 0.6,
+      "toPct": 0.31,
+      "sceneId": "s01",
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.1,
+      "perSecond": 0.1,
+      "fromPct": 0.31,
+      "toPct": 0.21,
+      "sceneId": "s01",
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01",
+      "desc": "",
+      "kind": null,
+      "start": 0.0,
+      "end": 2.8,
+      "atStart": 1.0,
+      "atEnd": 0.23,
+      "drop": 0.77
+    },
+    {
+      "id": "s02",
+      "desc": "",
+      "kind": null,
+      "start": 2.8,
+      "end": 5.7,
+      "atStart": 0.23,
+      "atEnd": 0.102,
+      "drop": 0.128
+    },
+    {
+      "id": "s03",
+      "desc": "",
+      "kind": null,
+      "start": 5.7,
+      "end": 8.7,
+      "atStart": 0.102,
+      "atEnd": 0.04300000000000001,
+      "drop": 0.05899999999999998
+    },
+    {
+      "id": "s04",
+      "desc": "",
+      "kind": null,
+      "start": 8.7,
+      "end": 10.8,
+      "atStart": 0.04300000000000001,
+      "atEnd": 0.031999999999999994,
+      "drop": 0.011000000000000017
+    },
+    {
+      "id": "s05",
+      "desc": "",
+      "kind": null,
+      "start": 10.8,
+      "end": 13.5,
+      "atStart": 0.031999999999999994,
+      "atEnd": 0.02,
+      "drop": 0.011999999999999993
+    },
+    {
+      "id": "s06",
+      "desc": "",
+      "kind": null,
+      "start": 13.5,
+      "end": 16.3,
+      "atStart": 0.02,
+      "atEnd": 0.009999999999999998,
+      "drop": 0.010000000000000002
+    },
+    {
+      "id": "s07",
+      "desc": "",
+      "kind": null,
+      "start": 16.3,
+      "end": 19.0,
+      "atStart": 0.009999999999999998,
+      "atEnd": 0.01,
+      "drop": -1.734723475976807e-18
+    },
+    {
+      "id": "s08",
+      "desc": "",
+      "kind": null,
+      "start": 19.0,
+      "end": 24.6,
+      "atStart": 0.01,
+      "atEnd": 0.009999999999999998,
+      "drop": 1.734723475976807e-18
+    },
+    {
+      "id": "s09",
+      "desc": "",
+      "kind": null,
+      "start": 24.6,
+      "end": 29.2,
+      "atStart": 0.009999999999999998,
+      "atEnd": 0.01,
+      "drop": -1.734723475976807e-18
+    },
+    {
+      "id": "s10",
+      "desc": "",
+      "kind": null,
+      "start": 29.2,
+      "end": 33.2,
+      "atStart": 0.01,
+      "atEnd": 0.009999999999999998,
+      "drop": 1.734723475976807e-18
+    },
+    {
+      "id": "s11",
+      "desc": "",
+      "kind": null,
+      "start": 33.2,
+      "end": 36.2,
+      "atStart": 0.009999999999999998,
+      "atEnd": 0.01,
+      "drop": -1.734723475976807e-18
+    },
+    {
+      "id": "s12",
+      "desc": "",
+      "kind": null,
+      "start": 36.2,
+      "end": 40.3,
+      "atStart": 0.01,
+      "atEnd": 0.0,
+      "drop": 0.01
+    },
+    {
+      "id": "s_cover",
+      "desc": "",
+      "kind": null,
+      "start": 0.0,
+      "end": 0.04,
+      "atStart": 1.0,
+      "atEnd": 0.984,
+      "drop": 0.016000000000000014
+    }
+  ]
+}

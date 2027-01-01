@@ -1,0 +1,90 @@
+{
+  "slot": "48h",
+  "available": true,
+  "early": true,
+  "ageHours": 12.3,
+  "fetchedAt": "2027-01-01T12:45:00+00:00",
+  "source": "studio-curves-2027-01-01-import-full.json",
+  "publishedAt": "2026-12-31T21:27:00-03:00",
+  "videoViews": null,
+  "averageTimeWatched": 2.4,
+  "fullVideoWatchedRate": 0.004,
+  "durationS": 38.0,
+  "impressionSources": [],
+  "engagementLikes": [],
+  "retention": [
+    {
+      "second": 0.0,
+      "percentage": 1.0
+    },
+    {
+      "second": 1.0,
+      "percentage": 0.35
+    },
+    {
+      "second": 2.0,
+      "percentage": 0.2
+    },
+    {
+      "second": 3.0,
+      "percentage": 0.15
+    },
+    {
+      "second": 4.0,
+      "percentage": 0.12
+    },
+    {
+      "second": 5.0,
+      "percentage": 0.08
+    },
+    {
+      "second": 6.0,
+      "percentage": 0.07
+    },
+    {
+      "second": 7.0,
+      "percentage": 0.05
+    },
+    {
+      "second": 8.0,
+      "percentage": 0.04
+    },
+    {
+      "second": 9.0,
+      "percentage": 0.04
+    },
+    {
+      "second": 10.0,
+      "percentage": 0.03
+    },
+    {
+      "second": 12.0,
+      "percentage": 0.03
+    },
+    {
+      "second": 13.0,
+      "percentage": 0.02
+    },
+    {
+      "second": 17.0,
+      "percentage": 0.02
+    },
+    {
+      "second": 18.0,
+      "percentage": 0.01
+    },
+    {
+      "second": 34.0,
+      "percentage": 0.01
+    },
+    {
+      "second": 35.0,
+      "percentage": 0.0
+    },
+    {
+      "second": 38.0,
+      "percentage": 0.0
+    }
+  ],
+  "reason": "curva lida antes de completar 48 h; vale como snapshot de 48 h porque o vídeo ainda não tem 7 dias. O job não apaga esta curva. O snapshot de 7 dias fica para a próxima leitura."
+}

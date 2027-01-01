@@ -1,14 +1,14 @@
 {
   "slot": "48h",
   "available": true,
-  "early": true,
-  "ageHours": 44.72,
-  "fetchedAt": "2026-12-31T12:40:00+00:00",
-  "source": "studio-curves-2026-12-31-import-full.json",
+  "early": false,
+  "ageHours": 68.8,
+  "fetchedAt": "2027-01-01T12:45:00+00:00",
+  "source": "studio-curves-2027-01-01-import-full.json",
   "publishedAt": "2026-12-29T12:57:00-03:00",
-  "videoViews": 327,
-  "averageTimeWatched": 2.17,
-  "fullVideoWatchedRate": 0.003,
+  "videoViews": 393,
+  "averageTimeWatched": 2.07,
+  "fullVideoWatchedRate": 0.002,
   "durationS": 26.0,
   "impressionSources": [],
   "engagementLikes": [],
@@ -19,27 +19,27 @@
     },
     {
       "second": 1.0,
-      "percentage": 0.55
+      "percentage": 0.54
     },
     {
       "second": 2.0,
-      "percentage": 0.24
+      "percentage": 0.23
     },
     {
       "second": 3.0,
-      "percentage": 0.17
+      "percentage": 0.16
     },
     {
       "second": 4.0,
-      "percentage": 0.13
+      "percentage": 0.12
     },
     {
       "second": 5.0,
-      "percentage": 0.09
+      "percentage": 0.08
     },
     {
       "second": 6.0,
-      "percentage": 0.06
+      "percentage": 0.05
     },
     {
       "second": 7.0,
@@ -47,30 +47,26 @@
     },
     {
       "second": 8.0,
-      "percentage": 0.04
-    },
-    {
-      "second": 9.0,
       "percentage": 0.03
     },
     {
-      "second": 10.0,
+      "second": 9.0,
       "percentage": 0.02
     },
     {
-      "second": 14.0,
+      "second": 11.0,
       "percentage": 0.02
     },
     {
-      "second": 15.0,
+      "second": 12.0,
+      "percentage": 0.01
+    },
+    {
+      "second": 23.0,
       "percentage": 0.01
     },
     {
       "second": 24.0,
-      "percentage": 0.01
-    },
-    {
-      "second": 25.0,
       "percentage": 0.0
     },
     {
@@ -78,5 +74,5 @@
       "percentage": 0.0
     }
   ],
-  "reason": "curva lida antes de completar 48 h; vale como snapshot de 48 h porque o vídeo ainda não tem 7 dias. O job não apaga esta curva. O snapshot de 7 dias fica para a próxima leitura."
+  "reason": null
 }

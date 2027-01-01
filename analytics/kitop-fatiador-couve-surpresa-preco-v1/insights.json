@@ -1,8 +1,8 @@
 {
   "slug": "kitop-fatiador-couve-surpresa-preco-v1",
   "caption": "Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos",
-  "views": 280,
-  "avgWatch": 3.24,
+  "views": 326,
+  "avgWatch": 3.18,
   "fullWatch": 0.003,
   "publishedAt": "2026-12-29T13:20:00-03:00",
   "postId": "7724757425168928020",
@@ -10,15 +10,15 @@
   "matchConfidence": 1.0,
   "matchSource": "caption",
   "slot": "48h",
-  "early": true,
-  "ageHours": 44.33,
+  "early": false,
+  "ageHours": 68.42,
   "firstScene": "Primeiro frame já mostra Star-Lord incrédulo; Carla fala desde o início da couve esquecida na geladeira.",
   "hasTimeline": true,
   "duration": 31.433333333333334,
-  "at1": 0.76,
-  "at2": 0.43,
+  "at1": 0.75,
+  "at2": 0.42,
   "at3": 0.27,
-  "dropAt1": 0.24,
+  "dropAt1": 0.25,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.43,
-      "drop": 0.5700000000000001,
+      "atEnd": 0.42,
+      "drop": 0.5800000000000001,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -48,8 +48,8 @@
       "start": 11.501456666666666,
       "end": 14.501456666666666,
       "atStart": 0.03,
-      "atEnd": 0.03,
-      "drop": 0.0,
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998,
       "sceneId": null,
       "sceneDesc": ""
     },
@@ -71,8 +71,8 @@
       "toS": 2.0,
       "drop": 0.33,
       "perSecond": 0.33,
-      "fromPct": 0.76,
-      "toPct": 0.43,
+      "fromPct": 0.75,
+      "toPct": 0.42,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.24,
-      "perSecond": 0.24,
+      "drop": 0.25,
+      "perSecond": 0.25,
       "fromPct": 1.0,
-      "toPct": 0.76,
+      "toPct": 0.75,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "hook",
@@ -93,9 +93,9 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.15999999999999998,
-      "perSecond": 0.15999999999999998,
-      "fromPct": 0.43,
+      "drop": 0.14999999999999997,
+      "perSecond": 0.14999999999999997,
+      "fromPct": 0.42,
       "toPct": 0.27,
       "sceneId": null,
       "sceneDesc": "",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.4,
       "atStart": 1.0,
-      "atEnd": 0.366,
-      "drop": 0.634
+      "atEnd": 0.36,
+      "drop": 0.64
     },
     {
       "id": null,
@@ -120,9 +120,9 @@
       "kind": null,
       "start": 2.4,
       "end": 4.266666666666667,
-      "atStart": 0.366,
-      "atEnd": 0.15466666666666667,
-      "drop": 0.21133333333333332
+      "atStart": 0.36,
+      "atEnd": 0.16200000000000003,
+      "drop": 0.19799999999999995
     },
     {
       "id": null,
@@ -130,9 +130,9 @@
       "kind": null,
       "start": 4.266666666666667,
       "end": 5.8,
-      "atStart": 0.15466666666666667,
+      "atStart": 0.16200000000000003,
       "atEnd": 0.1,
-      "drop": 0.05466666666666667
+      "drop": 0.06200000000000003
     },
     {
       "id": null,
@@ -141,8 +141,8 @@
       "start": 5.8,
       "end": 7.266666666666667,
       "atStart": 0.1,
-      "atEnd": 0.07733333333333334,
-      "drop": 0.02266666666666667
+      "atEnd": 0.06733333333333334,
+      "drop": 0.03266666666666666
     },
     {
       "id": null,
@@ -150,9 +150,9 @@
       "kind": null,
       "start": 7.266666666666667,
       "end": 9.033333333333333,
-      "atStart": 0.07733333333333334,
+      "atStart": 0.06733333333333334,
       "atEnd": 0.049666666666666665,
-      "drop": 0.027666666666666673
+      "drop": 0.017666666666666678
     },
     {
       "id": null,
@@ -181,8 +181,8 @@
       "start": 12.7,
       "end": 14.566666666666666,
       "atStart": 0.03,
-      "atEnd": 0.03,
-      "drop": 0.0
+      "atEnd": 0.02,
+      "drop": 0.009999999999999998
     },
     {
       "id": null,
@@ -190,8 +190,8 @@
       "kind": null,
       "start": 14.566666666666666,
       "end": 15.6,
-      "atStart": 0.03,
-      "atEnd": 0.03,
+      "atStart": 0.02,
+      "atEnd": 0.02,
       "drop": 0.0
     },
     {
@@ -200,9 +200,9 @@
       "kind": null,
       "start": 15.6,
       "end": 17.133333333333333,
-      "atStart": 0.03,
+      "atStart": 0.02,
       "atEnd": 0.02,
-      "drop": 0.009999999999999998
+      "drop": 0.0
     },
     {
       "id": null,

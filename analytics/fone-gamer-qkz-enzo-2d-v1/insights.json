@@ -1,8 +1,8 @@
 {
   "slug": "fone-gamer-qkz-enzo-2d-v1",
   "caption": "Você não morreu pro lag, morreu sem ouvir o passo. Qual jogo te irrita mais? #tiktokshopbrasil #setupgamer #gamerbrasil #fonedeouvido #gamer",
-  "views": 8931,
-  "avgWatch": 3.48,
+  "views": null,
+  "avgWatch": 3.28,
   "fullWatch": 0.003,
   "publishedAt": "2026-12-28T20:20:00-03:00",
   "postId": "7724498683668008212",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 61.33,
+  "ageHours": 85.42,
   "firstScene": "s01: Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
   "hasTimeline": true,
   "duration": 57.69,
-  "at1": 0.53,
-  "at2": 0.35,
-  "at3": 0.24,
-  "dropAt1": 0.47,
+  "at1": 0.51,
+  "at2": 0.32,
+  "at3": 0.23,
+  "dropAt1": 0.49,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.35,
-      "drop": 0.65,
+      "atEnd": 0.32,
+      "drop": 0.6799999999999999,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.24,
+      "atStart": 0.23,
       "atEnd": 0.11,
-      "drop": 0.13,
+      "drop": 0.12000000000000001,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 47.132729999999995,
       "end": 50.132729999999995,
-      "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0,
+      "atStart": 0.008672700000000049,
+      "atEnd": 0.0,
+      "drop": 0.008672700000000049,
       "sceneId": "s11",
       "sceneDesc": "Foto real do QKZ Enzo + foto real do microfone do cabo com callouts MICROFONE, Gancho atrás da orelha e + CASE: MIC, GANCHO E CASE."
     },
@@ -59,8 +59,8 @@
       "start": 0.0,
       "end": 3.98,
       "atStart": 1.0,
-      "atEnd": 0.1714,
-      "drop": 0.8286,
+      "atEnd": 0.1712,
+      "drop": 0.8288,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?"
     }
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.47,
-      "perSecond": 0.47,
+      "drop": 0.49,
+      "perSecond": 0.49,
       "fromPct": 1.0,
-      "toPct": 0.53,
+      "toPct": 0.51,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.18000000000000005,
-      "perSecond": 0.18000000000000005,
-      "fromPct": 0.53,
-      "toPct": 0.35,
+      "drop": 0.19,
+      "perSecond": 0.19,
+      "fromPct": 0.51,
+      "toPct": 0.32,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.10999999999999999,
-      "perSecond": 0.10999999999999999,
-      "fromPct": 0.35,
-      "toPct": 0.24,
+      "drop": 0.09,
+      "perSecond": 0.09,
+      "fromPct": 0.32,
+      "toPct": 0.23,
       "sceneId": "s01",
       "sceneDesc": "Radar tático verde: ponto vermelho se aproxima pelas costas da seta do jogador + flash vermelho de morte + título MORREU PELAS COSTAS?",
       "moment": "cta",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.98,
       "atStart": 1.0,
-      "atEnd": 0.1714,
-      "drop": 0.8286
+      "atEnd": 0.1712,
+      "drop": 0.8288
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "problem",
       "start": 3.98,
       "end": 8.38,
-      "atStart": 0.1714,
-      "atEnd": 0.08239999999999999,
-      "drop": 0.08900000000000001
+      "atStart": 0.1712,
+      "atEnd": 0.07619999999999999,
+      "drop": 0.095
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "problem",
       "start": 8.38,
       "end": 15.38,
-      "atStart": 0.08239999999999999,
+      "atStart": 0.07619999999999999,
       "atEnd": 0.03619999999999999,
-      "drop": 0.0462
+      "drop": 0.04
     },
     {
       "id": "s04",
@@ -151,8 +151,8 @@
       "start": 18.64,
       "end": 25.98,
       "atStart": 0.03,
-      "atEnd": 0.02,
-      "drop": 0.009999999999999998
+      "atEnd": 0.010199999999999997,
+      "drop": 0.0198
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism",
       "start": 25.98,
       "end": 31.92,
-      "atStart": 0.02,
-      "atEnd": 0.009999999999999998,
-      "drop": 0.010000000000000002
+      "atStart": 0.010199999999999997,
+      "atEnd": 0.01,
+      "drop": 0.00019999999999999706
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "result",
       "start": 31.92,
       "end": 34.5,
-      "atStart": 0.009999999999999998,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": -1.734723475976807e-18
+      "drop": 0.0
     },
     {
       "id": "s08",
@@ -201,8 +201,8 @@
       "start": 43.64,
       "end": 47.16,
       "atStart": 0.01,
-      "atEnd": 0.01,
-      "drop": 0.0
+      "atEnd": 0.008400000000000034,
+      "drop": 0.001599999999999966
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "product",
       "start": 47.16,
       "end": 51.9,
-      "atStart": 0.01,
-      "atEnd": 0.0010000000000000143,
-      "drop": 0.008999999999999985
+      "atStart": 0.008400000000000034,
+      "atEnd": 0.0,
+      "drop": 0.008400000000000034
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "cta",
       "start": 51.9,
       "end": 57.69,
-      "atStart": 0.0010000000000000143,
+      "atStart": 0.0,
       "atEnd": 0.0,
-      "drop": 0.0010000000000000143
+      "drop": 0.0
     }
   ]
 }
