@@ -1085,7 +1085,8 @@
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
         "barbeador-luatek-daling-3d-v1",
-        "kit-dermachem-acido-salicilico-3d-v2"
+        "kit-dermachem-acido-salicilico-3d-v2",
+        "gel-esfoliante-ceno-3d-v1"
       ],
       "status": "ready"
     },
@@ -2225,7 +2226,8 @@
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
         "barbeador-luatek-daling-3d-v1",
-        "kit-dermachem-acido-salicilico-3d-v2"
+        "kit-dermachem-acido-salicilico-3d-v2",
+        "gel-esfoliante-ceno-3d-v1"
       ],
       "status": "ready",
       "notes": "Código original com Armature esquelética real (21 ossos) e animação por pose.bones (inclui animate_shout_desperate para CTA gritada). Cenário e luz: setup_bonequinho_scene()."
@@ -2290,7 +2292,8 @@
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
         "barbeador-luatek-daling-3d-v1",
-        "kit-dermachem-acido-salicilico-3d-v2"
+        "kit-dermachem-acido-salicilico-3d-v2",
+        "gel-esfoliante-ceno-3d-v1"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2826,7 +2829,8 @@
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
         "barbeador-luatek-daling-3d-v1",
-        "kit-dermachem-acido-salicilico-3d-v2"
+        "kit-dermachem-acido-salicilico-3d-v2",
+        "gel-esfoliante-ceno-3d-v1"
       ],
       "status": "ready",
       "notes": "Criado em 01/01/2027 (regra permanente do Arthur): câmera nunca parada/travada; compatível direto com beat['camera'] do acting-map.json."
@@ -3355,6 +3359,54 @@
       "previewThumbnail": "library/3d/previews/prop_poro_cravo_corte_v1.png",
       "usedInVideos": [
         "kit-dermachem-acido-salicilico-3d-v2"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "set_festa_banheiro_ceno_v1",
+      "name": "Festa em casa e banheiro",
+      "category": "sets",
+      "module": "library/3d/sets/festa_banheiro_ceno_v1.py",
+      "entrypoint": "build",
+      "description": "Sala de festa doméstica com balões, bandeirinhas e globo espelhado, e banheiro com azulejos, pia e toalhas; inclui copo e bucha genéricos.",
+      "tags": [
+        "massinha",
+        "festa",
+        "banheiro",
+        "amigas",
+        "autocuidado"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "festa_lilas",
+          "enum": [
+            "festa_lilas",
+            "banheiro_menta"
+          ]
+        }
+      },
+      "variants": {
+        "festa_lilas": {
+          "variant": "festa_lilas"
+        },
+        "banheiro_menta": {
+          "variant": "banheiro_menta"
+        }
+      },
+      "subComponents": [
+        "balões",
+        "bandeirinhas",
+        "globo espelhado",
+        "pia",
+        "espelho",
+        "toalhas",
+        "copo",
+        "bucha"
+      ],
+      "previewThumbnail": "library/3d/previews/set_festa_banheiro_ceno_v1.png",
+      "usedInVideos": [
+        "gel-esfoliante-ceno-3d-v1"
       ],
       "status": "ready"
     }

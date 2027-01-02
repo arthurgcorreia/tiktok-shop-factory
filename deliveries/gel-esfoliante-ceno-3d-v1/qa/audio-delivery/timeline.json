@@ -1,0 +1,933 @@
+{
+  "fps": 30,
+  "duration": 35.733333333333334,
+  "voice": "/var/tmp/slot3-2027-01-02/work/gel-esfoliante-ceno-3d-v1/audio/voice.wav",
+  "music": "assets/music/lofi-bed-v1.mp3",
+  "words": [
+    {
+      "text": "A",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "text": "Lia",
+      "start": 0.32,
+      "end": 0.4
+    },
+    {
+      "text": "escondeu",
+      "start": 0.4,
+      "end": 0.92
+    },
+    {
+      "text": "as",
+      "start": 0.92,
+      "end": 1.2
+    },
+    {
+      "text": "mãos",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "text": "e",
+      "start": 1.44,
+      "end": 1.6
+    },
+    {
+      "text": "recusou",
+      "start": 1.6,
+      "end": 2.06
+    },
+    {
+      "text": "dançar",
+      "start": 2.06,
+      "end": 2.34
+    },
+    {
+      "text": "na",
+      "start": 2.34,
+      "end": 2.62
+    },
+    {
+      "text": "festa!",
+      "start": 2.62,
+      "end": 3.06
+    },
+    {
+      "text": "O",
+      "start": 3.4,
+      "end": 3.54
+    },
+    {
+      "text": "dorso",
+      "start": 3.54,
+      "end": 3.86
+    },
+    {
+      "text": "das",
+      "start": 3.86,
+      "end": 4.04
+    },
+    {
+      "text": "mãos",
+      "start": 4.04,
+      "end": 4.26
+    },
+    {
+      "text": "tava",
+      "start": 4.26,
+      "end": 4.6
+    },
+    {
+      "text": "áspero",
+      "start": 4.6,
+      "end": 5.1
+    },
+    {
+      "text": "e",
+      "start": 5.1,
+      "end": 5.42
+    },
+    {
+      "text": "todo",
+      "start": 5.42,
+      "end": 5.62
+    },
+    {
+      "text": "descascando.",
+      "start": 5.62,
+      "end": 6.62
+    },
+    {
+      "text": "Ela",
+      "start": 6.78,
+      "end": 6.96
+    },
+    {
+      "text": "passou",
+      "start": 6.96,
+      "end": 7.18
+    },
+    {
+      "text": "a",
+      "start": 7.18,
+      "end": 7.36
+    },
+    {
+      "text": "bucha",
+      "start": 7.36,
+      "end": 7.5
+    },
+    {
+      "text": "com",
+      "start": 7.5,
+      "end": 7.88
+    },
+    {
+      "text": "força",
+      "start": 7.88,
+      "end": 8.2
+    },
+    {
+      "text": "e",
+      "start": 8.2,
+      "end": 8.38
+    },
+    {
+      "text": "deixou",
+      "start": 8.38,
+      "end": 8.68
+    },
+    {
+      "text": "tudo",
+      "start": 8.68,
+      "end": 9.0
+    },
+    {
+      "text": "vermelho.",
+      "start": 9.0,
+      "end": 9.7
+    },
+    {
+      "text": "A",
+      "start": 9.88,
+      "end": 10.0
+    },
+    {
+      "text": "Mel",
+      "start": 10.0,
+      "end": 10.1
+    },
+    {
+      "text": "fez",
+      "start": 10.1,
+      "end": 10.28
+    },
+    {
+      "text": "sinal",
+      "start": 10.28,
+      "end": 10.56
+    },
+    {
+      "text": "de",
+      "start": 10.56,
+      "end": 10.88
+    },
+    {
+      "text": "pare",
+      "start": 10.88,
+      "end": 11.1
+    },
+    {
+      "text": "e",
+      "start": 11.1,
+      "end": 11.38
+    },
+    {
+      "text": "chamou",
+      "start": 11.38,
+      "end": 11.62
+    },
+    {
+      "text": "pro",
+      "start": 11.62,
+      "end": 11.76
+    },
+    {
+      "text": "banheiro.",
+      "start": 11.76,
+      "end": 12.3
+    },
+    {
+      "text": "Lá",
+      "start": 12.46,
+      "end": 12.66
+    },
+    {
+      "text": "dentro,",
+      "start": 12.66,
+      "end": 13.0
+    },
+    {
+      "text": "mostrou",
+      "start": 13.04,
+      "end": 13.42
+    },
+    {
+      "text": "o",
+      "start": 13.42,
+      "end": 13.42
+    },
+    {
+      "text": "gel",
+      "start": 13.42,
+      "end": 13.72
+    },
+    {
+      "text": "esfoliante",
+      "start": 13.72,
+      "end": 14.36
+    },
+    {
+      "text": "Ceno",
+      "start": 14.36,
+      "end": 14.74
+    },
+    {
+      "text": "sem",
+      "start": 14.74,
+      "end": 15.04
+    },
+    {
+      "text": "grãos.",
+      "start": 15.04,
+      "end": 15.46
+    },
+    {
+      "text": "Esse",
+      "start": 15.74,
+      "end": 15.98
+    },
+    {
+      "text": "gel",
+      "start": 15.98,
+      "end": 16.22
+    },
+    {
+      "text": "serve",
+      "start": 16.22,
+      "end": 16.54
+    },
+    {
+      "text": "tanto",
+      "start": 16.54,
+      "end": 16.86
+    },
+    {
+      "text": "pro",
+      "start": 16.86,
+      "end": 17.04
+    },
+    {
+      "text": "rosto",
+      "start": 17.04,
+      "end": 17.42
+    },
+    {
+      "text": "quanto",
+      "start": 17.42,
+      "end": 17.66
+    },
+    {
+      "text": "pro",
+      "start": 17.66,
+      "end": 17.84
+    },
+    {
+      "text": "corpo.",
+      "start": 17.84,
+      "end": 18.24
+    },
+    {
+      "text": "Com",
+      "start": 18.46,
+      "end": 18.64
+    },
+    {
+      "text": "a",
+      "start": 18.64,
+      "end": 18.76
+    },
+    {
+      "text": "pele",
+      "start": 18.76,
+      "end": 19.0
+    },
+    {
+      "text": "seca,",
+      "start": 19.0,
+      "end": 19.52
+    },
+    {
+      "text": "a",
+      "start": 19.64,
+      "end": 19.74
+    },
+    {
+      "text": "Lia",
+      "start": 19.74,
+      "end": 19.84
+    },
+    {
+      "text": "espalhou",
+      "start": 19.84,
+      "end": 20.32
+    },
+    {
+      "text": "o",
+      "start": 20.32,
+      "end": 20.48
+    },
+    {
+      "text": "gel",
+      "start": 20.48,
+      "end": 20.56
+    },
+    {
+      "text": "na",
+      "start": 20.56,
+      "end": 20.78
+    },
+    {
+      "text": "mão.",
+      "start": 20.78,
+      "end": 21.0
+    },
+    {
+      "text": "Massageou",
+      "start": 21.3,
+      "end": 21.84
+    },
+    {
+      "text": "bem",
+      "start": 21.84,
+      "end": 22.14
+    },
+    {
+      "text": "de",
+      "start": 22.14,
+      "end": 22.4
+    },
+    {
+      "text": "leve",
+      "start": 22.4,
+      "end": 22.74
+    },
+    {
+      "text": "e",
+      "start": 22.74,
+      "end": 23.04
+    },
+    {
+      "text": "saíram",
+      "start": 23.04,
+      "end": 23.38
+    },
+    {
+      "text": "umas",
+      "start": 23.38,
+      "end": 23.64
+    },
+    {
+      "text": "bolinhas",
+      "start": 23.64,
+      "end": 24.06
+    },
+    {
+      "text": "brancas.",
+      "start": 24.06,
+      "end": 24.76
+    },
+    {
+      "text": "Aí",
+      "start": 24.9,
+      "end": 25.16
+    },
+    {
+      "text": "a",
+      "start": 25.16,
+      "end": 25.36
+    },
+    {
+      "text": "Mel",
+      "start": 25.36,
+      "end": 25.46
+    },
+    {
+      "text": "derramou",
+      "start": 25.46,
+      "end": 25.88
+    },
+    {
+      "text": "água",
+      "start": 25.88,
+      "end": 26.22
+    },
+    {
+      "text": "e",
+      "start": 26.22,
+      "end": 26.38
+    },
+    {
+      "text": "levou",
+      "start": 26.38,
+      "end": 26.64
+    },
+    {
+      "text": "tudo",
+      "start": 26.64,
+      "end": 26.92
+    },
+    {
+      "text": "embora.",
+      "start": 26.92,
+      "end": 27.28
+    },
+    {
+      "text": "De",
+      "start": 27.28,
+      "end": 27.8
+    },
+    {
+      "text": "volta",
+      "start": 27.8,
+      "end": 28.0
+    },
+    {
+      "text": "à",
+      "start": 28.0,
+      "end": 28.18
+    },
+    {
+      "text": "festa,",
+      "start": 28.18,
+      "end": 28.58
+    },
+    {
+      "text": "a",
+      "start": 28.82,
+      "end": 28.88
+    },
+    {
+      "text": "Lia",
+      "start": 28.88,
+      "end": 28.94
+    },
+    {
+      "text": "puxou",
+      "start": 28.94,
+      "end": 29.48
+    },
+    {
+      "text": "a",
+      "start": 29.48,
+      "end": 29.6
+    },
+    {
+      "text": "amiga",
+      "start": 29.6,
+      "end": 29.76
+    },
+    {
+      "text": "pra",
+      "start": 29.76,
+      "end": 29.98
+    },
+    {
+      "text": "dançar!",
+      "start": 29.98,
+      "end": 30.32
+    },
+    {
+      "text": "SOCORRO!",
+      "start": 30.485,
+      "end": 31.325
+    },
+    {
+      "text": "NÃO",
+      "start": 31.565,
+      "end": 31.805
+    },
+    {
+      "text": "PERDE",
+      "start": 31.805,
+      "end": 32.125
+    },
+    {
+      "text": "ESSA",
+      "start": 32.125,
+      "end": 32.365
+    },
+    {
+      "text": "DANÇA!",
+      "start": 32.365,
+      "end": 32.885
+    },
+    {
+      "text": "TOCA",
+      "start": 33.105,
+      "end": 33.385
+    },
+    {
+      "text": "NO",
+      "start": 33.385,
+      "end": 33.565
+    },
+    {
+      "text": "GEL",
+      "start": 33.565,
+      "end": 33.845
+    },
+    {
+      "text": "CENO",
+      "start": 34.185,
+      "end": 34.485
+    },
+    {
+      "text": "AQUI",
+      "start": 34.485,
+      "end": 34.605
+    },
+    {
+      "text": "EMBAIXO!",
+      "start": 34.605,
+      "end": 35.045
+    }
+  ],
+  "sfxProfile": "padrao-v3",
+  "cuts": [
+    1.6,
+    3.2333333333333334,
+    5.43333,
+    6.7,
+    8.36667,
+    9.8,
+    12.366666666666667,
+    14.36667,
+    15.6,
+    18.333333333333332,
+    21.133333333333333,
+    23.03333,
+    24.833333333333332,
+    27.266666666666666,
+    28.86667,
+    30.5,
+    33.0
+  ],
+  "events": [
+    {
+      "type": "hook",
+      "t": 0.06,
+      "levelDb": -5
+    },
+    {
+      "type": "cut",
+      "t": 1.6,
+      "levelDb": -12
+    },
+    {
+      "type": "appear",
+      "t": 2.6333333333333333,
+      "levelDb": -13
+    },
+    {
+      "type": "cut",
+      "t": 3.2333333333333334
+    },
+    {
+      "type": "appear",
+      "t": 4.966666666666667
+    },
+    {
+      "type": "cut",
+      "t": 5.43333,
+      "levelDb": -12
+    },
+    {
+      "type": "cut",
+      "t": 6.7
+    },
+    {
+      "type": "appear",
+      "t": 8.2,
+      "levelDb": -13
+    },
+    {
+      "type": "cut",
+      "t": 8.36667,
+      "levelDb": -12
+    },
+    {
+      "type": "appear",
+      "t": 9.0,
+      "levelDb": -13
+    },
+    {
+      "type": "cut",
+      "t": 9.8,
+      "levelDb": -8
+    },
+    {
+      "type": "click",
+      "t": 11.066666666666666
+    },
+    {
+      "type": "reveal",
+      "t": 12.366666666666667,
+      "levelDb": -5
+    },
+    {
+      "type": "appear",
+      "t": 13.066666666666666,
+      "levelDb": -13
+    },
+    {
+      "type": "popup",
+      "t": 14.0
+    },
+    {
+      "type": "cut",
+      "t": 14.36667,
+      "levelDb": -12
+    },
+    {
+      "type": "cut",
+      "t": 15.6
+    },
+    {
+      "type": "appear",
+      "t": 16.566666666666666,
+      "levelDb": -13
+    },
+    {
+      "type": "text_pop",
+      "t": 16.966666666666665
+    },
+    {
+      "type": "appear",
+      "t": 17.433333333333334,
+      "levelDb": -13
+    },
+    {
+      "type": "cut",
+      "t": 18.333333333333332
+    },
+    {
+      "type": "squish",
+      "t": 19.733333333333334
+    },
+    {
+      "type": "cut",
+      "t": 21.133333333333333
+    },
+    {
+      "type": "stroke",
+      "t": 22.366666666666667
+    },
+    {
+      "type": "cut",
+      "t": 23.03333,
+      "levelDb": -12
+    },
+    {
+      "type": "appear",
+      "t": 23.6
+    },
+    {
+      "type": "appear",
+      "t": 24.066666666666666,
+      "levelDb": -13
+    },
+    {
+      "type": "cut",
+      "t": 24.833333333333332
+    },
+    {
+      "type": "squish",
+      "t": 26.033333333333335
+    },
+    {
+      "type": "appear",
+      "t": 26.4,
+      "levelDb": -13
+    },
+    {
+      "type": "cut",
+      "t": 27.266666666666666
+    },
+    {
+      "type": "cut",
+      "t": 28.86667,
+      "levelDb": -9
+    },
+    {
+      "type": "cta",
+      "t": 30.5
+    },
+    {
+      "type": "impact",
+      "t": 31.733333333333334
+    },
+    {
+      "type": "cut",
+      "t": 33.0
+    },
+    {
+      "type": "appear",
+      "t": 34.2,
+      "levelDb": -17
+    },
+    {
+      "type": "click",
+      "t": 34.36666666666667
+    },
+    {
+      "type": "appear",
+      "t": 35.233333333333334,
+      "levelDb": -17
+    }
+  ],
+  "visualEvents": [
+    {
+      "type": "hook",
+      "t": 0.06,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 1.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 2.6333333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 3.2333333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 4.966666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 5.43333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 6.7,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 8.2,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 8.36667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 9.0,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 9.8,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 11.066666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "reveal",
+      "t": 12.366666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 13.066666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 14.0,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 14.36667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 15.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 16.566666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "text_pop",
+      "t": 16.966666666666665,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 17.433333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 18.333333333333332,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "squish",
+      "t": 19.733333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 21.133333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "stroke",
+      "t": 22.366666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 23.03333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 23.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 24.066666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 24.833333333333332,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "squish",
+      "t": 26.033333333333335,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 26.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 27.266666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 28.86667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cta",
+      "t": 30.5,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "impact",
+      "t": 31.733333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 33.0,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 34.2,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 34.36666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 35.233333333333334,
+      "label": "ação ou movimento de câmera"
+    }
+  ]
+}

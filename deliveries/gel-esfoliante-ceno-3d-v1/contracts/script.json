@@ -1,0 +1,471 @@
+{
+  "slug": "gel-esfoliante-ceno-3d-v1",
+  "createdAt": "2027-01-02T05:30:00-03:00",
+  "model": "eleven_v4",
+  "cta": {
+    "delivery": "grito_desesperado",
+    "shouted": true,
+    "loud": true,
+    "tone": "assustado_desesperado",
+    "speaker": "Mel",
+    "speakerKind": "clay_bonequinho",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "SOCORRO! NÃO PERDE ESSA DANÇA! TOCA NO GEL CENO AQUI EMBAIXO!",
+    "line": "SOCORRO! NÃO PERDE ESSA DANÇA! TOCA NO GEL CENO AQUI EMBAIXO!",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustada e desesperada",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "acting": "Mel grita assustada e desesperada para a câmera, levanta os braços e aponta para baixo."
+  },
+  "narrationPlan": {
+    "voiceCount": 1,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "why": "Narração informal."
+      },
+      {
+        "speaker": "Mel",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "why": "Tomada separada de grito desesperado da personagem; a primeira tomada com Amandoca ficou ininteligível."
+      }
+    ],
+    "lines": [
+      {
+        "id": "s01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "surpresa",
+        "intonation": "conversa natural e animada",
+        "text": "A Lia escondeu as mãos e recusou dançar na festa!",
+        "emphasis": [
+          "Lia"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 0.0,
+        "tEnd": 3.2333333333333334
+      },
+      {
+        "id": "s02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "O dorso das mãos tava áspero e todo descascando.",
+        "emphasis": [
+          "dorso"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 3.2333333333333334,
+        "tEnd": 6.7
+      },
+      {
+        "id": "s03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Ela passou a bucha com força e deixou tudo vermelho.",
+        "emphasis": [
+          "passou"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 6.7,
+        "tEnd": 9.8
+      },
+      {
+        "id": "s04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "A Mel fez sinal de pare e chamou pro banheiro.",
+        "emphasis": [
+          "Mel"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 9.8,
+        "tEnd": 12.366666666666667
+      },
+      {
+        "id": "s05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "animada",
+        "intonation": "conversa natural e animada",
+        "text": "Lá dentro, mostrou o gel esfoliante Ceno sem grãos.",
+        "emphasis": [
+          "dentro,"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 12.366666666666667,
+        "tEnd": 15.6
+      },
+      {
+        "id": "s06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Esse gel serve tanto pro rosto quanto pro corpo.",
+        "emphasis": [
+          "gel"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 15.6,
+        "tEnd": 18.333333333333332
+      },
+      {
+        "id": "s07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Com a pele seca, a Lia espalhou o gel na mão.",
+        "emphasis": [
+          "a"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 18.333333333333332,
+        "tEnd": 21.133333333333333
+      },
+      {
+        "id": "s08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "curiosa",
+        "intonation": "conversa natural e animada",
+        "text": "Massageou bem de leve e saíram umas bolinhas brancas.",
+        "emphasis": [
+          "bem"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 21.133333333333333,
+        "tEnd": 24.833333333333332
+      },
+      {
+        "id": "s09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Aí a Mel derramou água e levou tudo embora.",
+        "emphasis": [
+          "a"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 24.833333333333332,
+        "tEnd": 27.266666666666666
+      },
+      {
+        "id": "s10",
+        "sceneId": "s10",
+        "scene": "s10",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "feliz",
+        "intonation": "conversa natural e animada",
+        "text": "De volta à festa, a Lia puxou a amiga pra dançar!",
+        "emphasis": [
+          "volta"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 27.266666666666666,
+        "tEnd": 30.5
+      },
+      {
+        "id": "s11",
+        "sceneId": "s11",
+        "scene": "s11",
+        "speaker": "Mel",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "desespero",
+        "intonation": "grito assustado e mais alto",
+        "text": "SOCORRO! NÃO PERDE ESSA DANÇA!",
+        "emphasis": [
+          "SOCORRO!"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 30.5,
+        "tEnd": 33.0
+      },
+      {
+        "id": "s12",
+        "sceneId": "s12",
+        "scene": "s12",
+        "speaker": "Mel",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "desespero",
+        "intonation": "grito assustado e mais alto",
+        "text": "TOCA NO GEL CENO AQUI EMBAIXO!",
+        "emphasis": [
+          "TOCA"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 33.0,
+        "tEnd": 35.733333333333334
+      }
+    ],
+    "copyNotes": "História original em português brasileiro coloquial, sem risadas. O gancho e a personagem aparecem no primeiro frame e no primeiro segundo."
+  },
+  "voiceSegments": [
+    {
+      "id": "s01",
+      "sceneId": "s01",
+      "scene": "s01",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "surpresa",
+      "intonation": "conversa natural e animada",
+      "text": "A Lia escondeu as mãos e recusou dançar na festa!",
+      "emphasis": [
+        "Lia"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 0.0,
+      "tEnd": 3.2333333333333334
+    },
+    {
+      "id": "s02",
+      "sceneId": "s02",
+      "scene": "s02",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "O dorso das mãos tava áspero e todo descascando.",
+      "emphasis": [
+        "dorso"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 3.2333333333333334,
+      "tEnd": 6.7
+    },
+    {
+      "id": "s03",
+      "sceneId": "s03",
+      "scene": "s03",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Ela passou a bucha com força e deixou tudo vermelho.",
+      "emphasis": [
+        "passou"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 6.7,
+      "tEnd": 9.8
+    },
+    {
+      "id": "s04",
+      "sceneId": "s04",
+      "scene": "s04",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "A Mel fez sinal de pare e chamou pro banheiro.",
+      "emphasis": [
+        "Mel"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 9.8,
+      "tEnd": 12.366666666666667
+    },
+    {
+      "id": "s05",
+      "sceneId": "s05",
+      "scene": "s05",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "animada",
+      "intonation": "conversa natural e animada",
+      "text": "Lá dentro, mostrou o gel esfoliante Ceno sem grãos.",
+      "emphasis": [
+        "dentro,"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 12.366666666666667,
+      "tEnd": 15.6
+    },
+    {
+      "id": "s06",
+      "sceneId": "s06",
+      "scene": "s06",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Esse gel serve tanto pro rosto quanto pro corpo.",
+      "emphasis": [
+        "gel"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 15.6,
+      "tEnd": 18.333333333333332
+    },
+    {
+      "id": "s07",
+      "sceneId": "s07",
+      "scene": "s07",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Com a pele seca, a Lia espalhou o gel na mão.",
+      "emphasis": [
+        "a"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 18.333333333333332,
+      "tEnd": 21.133333333333333
+    },
+    {
+      "id": "s08",
+      "sceneId": "s08",
+      "scene": "s08",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "curiosa",
+      "intonation": "conversa natural e animada",
+      "text": "Massageou bem de leve e saíram umas bolinhas brancas.",
+      "emphasis": [
+        "bem"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 21.133333333333333,
+      "tEnd": 24.833333333333332
+    },
+    {
+      "id": "s09",
+      "sceneId": "s09",
+      "scene": "s09",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Aí a Mel derramou água e levou tudo embora.",
+      "emphasis": [
+        "a"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 24.833333333333332,
+      "tEnd": 27.266666666666666
+    },
+    {
+      "id": "s10",
+      "sceneId": "s10",
+      "scene": "s10",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "feliz",
+      "intonation": "conversa natural e animada",
+      "text": "De volta à festa, a Lia puxou a amiga pra dançar!",
+      "emphasis": [
+        "volta"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 27.266666666666666,
+      "tEnd": 30.5
+    },
+    {
+      "id": "s11",
+      "sceneId": "s11",
+      "scene": "s11",
+      "speaker": "Mel",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "desespero",
+      "intonation": "grito assustado e mais alto",
+      "text": "SOCORRO! NÃO PERDE ESSA DANÇA!",
+      "emphasis": [
+        "SOCORRO!"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 30.5,
+      "tEnd": 33.0
+    },
+    {
+      "id": "s12",
+      "sceneId": "s12",
+      "scene": "s12",
+      "speaker": "Mel",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "desespero",
+      "intonation": "grito assustado e mais alto",
+      "text": "TOCA NO GEL CENO AQUI EMBAIXO!",
+      "emphasis": [
+        "TOCA"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 33.0,
+      "tEnd": 35.733333333333334
+    }
+  ],
+  "voiceText": "A Lia escondeu as mãos e recusou dançar na festa! O dorso das mãos tava áspero e todo descascando. Ela passou a bucha com força e deixou tudo vermelho. A Mel fez sinal de pare e chamou pro banheiro. Lá dentro, mostrou o gel esfoliante Ceno sem grãos. Esse gel serve tanto pro rosto quanto pro corpo. Com a pele seca, a Lia espalhou o gel na mão. Massageou bem de leve e saíram umas bolinhas brancas. Aí a Mel derramou água e levou tudo embora. De volta à festa, a Lia puxou a amiga pra dançar! SOCORRO! NÃO PERDE ESSA DANÇA! TOCA NO GEL CENO AQUI EMBAIXO!",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3311436,
+    "#skincare": 66911797,
+    "#esfoliante": 94206,
+    "#cuidadoscomapele": 1143437,
+    "#autocuidado": 4150851
+  },
+  "cover": {
+    "atShot": "s_cover",
+    "titleLines": [
+      "ELA NÃO QUERIA DANÇAR",
+      "POR CAUSA DISSO?!"
+    ],
+    "pill": ""
+  }
+}

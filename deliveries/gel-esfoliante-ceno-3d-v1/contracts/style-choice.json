@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "gel-esfoliante-ceno-3d-v1",
+  "productCategory": "autocuidado e esfoliação corporal",
+  "selectedStyle": "clay-bonequinhos-cotidiano",
+  "candidates": [
+    {
+      "styleId": "clay-bonequinhos-cotidiano",
+      "scores": {
+        "product_fit": 5,
+        "hook_strength": 5,
+        "product_clarity": 5,
+        "production_cost_risk": 5,
+        "recent_variety": 1,
+        "feedback_history": 4
+      },
+      "weightedScore": 86,
+      "notes": "Duas amigas adultas se preparando para uma festa; o constrangimento com a pele áspera aparece no primeiro quadro e a foto oficial do gel entra com clareza."
+    },
+    {
+      "styleId": "maquete-diorama-explicativo",
+      "scores": {
+        "product_fit": 5,
+        "hook_strength": 3,
+        "product_clarity": 4,
+        "production_cost_risk": 4,
+        "recent_variety": 3,
+        "feedback_history": 3
+      },
+      "weightedScore": 76,
+      "notes": "Bom para explicar a remoção de células mortas, mas reduz a identificação com uma historinha de amigas."
+    },
+    {
+      "styleId": "desafio-curiosidade-absurda",
+      "scores": {
+        "product_fit": 3,
+        "hook_strength": 4,
+        "product_clarity": 4,
+        "production_cost_risk": 4,
+        "recent_variety": 4,
+        "feedback_history": 3
+      },
+      "weightedScore": 73,
+      "notes": "Permitiria um desafio de esfoliação, porém deixa a conversa entre as personagens menos natural."
+    },
+    {
+      "styleId": "orgao-objeto-personificado",
+      "scores": {
+        "product_fit": 4,
+        "hook_strength": 4,
+        "product_clarity": 3,
+        "production_cost_risk": 2,
+        "recent_variety": 3,
+        "feedback_history": 2
+      },
+      "weightedScore": 64,
+      "notes": "Personificar a bucha daria humor, mas faltam componentes e houve descarte de animação nesse tipo de história."
+    }
+  ],
+  "justification": "Os bonequinhos cotidianos tiveram a maior nota e são o padrão aprovado pelo Arthur. A história será diferente das recentes: duas amigas, preparo para festa e esfoliação suave do pescoço e cotovelo.",
+  "recentDeliveriesChecked": [
+    "probiotico-brightpet-caes-3d-v1",
+    "enxaguante-royal-echo-id-3d-v2",
+    "probiotico-brightpet-caes-3d-v2",
+    "barbeador-luatek-daling-3d-v1",
+    "kit-dermachem-acido-salicilico-3d-v2"
+  ],
+  "feedbackConsulted": true,
+  "pacingPlan": {
+    "targetShotSecondsMin": 1.5,
+    "targetShotSecondsMax": 3.0,
+    "sceneChangeBeforeSeconds": 12.37,
+    "notes": "Planos de até 3 s; mudança do quarto para o banheiro antes de 15 s."
+  },
+  "lightingPlan": {
+    "threePointLighting": true,
+    "key": "Luz principal area quente frontal lateral",
+    "fill": "Luz de preenchimento suave no lado oposto",
+    "rim": "Contraluz atrás das personagens",
+    "notes": "Key + Fill + Rim em todos os planos."
+  }
+}

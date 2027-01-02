@@ -1,0 +1,956 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "gel-esfoliante-ceno-3d-v1",
+  "fps": 30,
+  "castFormat": "clay_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "contracts/planning-input.json: script.json",
+      "subjects",
+      "staging"
+    ],
+    "notes": "Passe dedicado de planejamento antes de qualquer animação, a partir do roteiro, dos sujeitos e do staging; sem subagente separado neste executor."
+  },
+  "subjects": [
+    {
+      "name": "Lia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulta animada, mas fica tímida quando acha que a pele está áspera."
+    },
+    {
+      "name": "Mel",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulta prestativa e direta, prefere cuidar da pele com calma."
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Vitrine"
+    }
+  ],
+  "staging": {
+    "setting": "Sala de festa com bandeirinhas, balões e globo de luz; banheiro com azulejos, pia e toalhas.",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4,
+    "positions": "Lia à esquerda e Mel à direita quando juntas, ou Lia à direita nas cenas de enxágue; produto oficial em vitrine."
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0.0,
+      "tEnd": 3.2333333333333334,
+      "scene": "s01",
+      "shows": "Lia: Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada. Mel: Estende a mão convidando para dançar, depois abaixa o braço, surpresa.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "envergonhada",
+          "intent": "Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Mel"
+          },
+          "actions": [
+            {
+              "clip": "lia_recolhe_maos_envergonhada",
+              "technique": "skeletal_rig",
+              "what": "Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada.",
+              "tStart": 0.0,
+              "tEnd": 3.2333333333333334,
+              "why": "Representar a frase: A Lia escondeu as mãos e recusou dançar na festa!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "narrated",
+          "emotion": "surpresa",
+          "intent": "Estende a mão convidando para dançar, depois abaixa o braço, surpresa.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Lia"
+          },
+          "actions": [
+            {
+              "clip": "mel_convida_e_abaixa_braco",
+              "technique": "skeletal_rig",
+              "what": "Estende a mão convidando para dançar, depois abaixa o braço, surpresa.",
+              "tStart": 0.0,
+              "tEnd": 3.2333333333333334,
+              "why": "Representar a frase: A Lia escondeu as mãos e recusou dançar na festa!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Lia",
+        "tStart": 0.0,
+        "tEnd": 3.2333333333333334,
+        "purpose": "Lia: Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada. Mel: Estende a mão convidando para dançar, depois abaix",
+        "easing": "punch_out",
+        "intensity": 0.45
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 3.2333333333333334,
+      "tEnd": 6.7,
+      "scene": "s02",
+      "shows": "Lia: Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "preocupada",
+          "intent": "Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Lia"
+          },
+          "actions": [
+            {
+              "clip": "lia_examina_dorso_descascando",
+              "technique": "skeletal_rig",
+              "what": "Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso.",
+              "tStart": 3.2333333333333334,
+              "tEnd": 6.7,
+              "why": "Representar a frase: O dorso das mãos tava áspero e todo descascando."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Lia",
+        "tStart": 3.2333333333333334,
+        "tEnd": 6.7,
+        "purpose": "Lia: Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso.",
+        "easing": "ease_in_out",
+        "intensity": 0.45
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 6.7,
+      "tEnd": 9.8,
+      "scene": "s03",
+      "shows": "Lia: Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "incomodada",
+          "intent": "Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Lia"
+          },
+          "actions": [
+            {
+              "clip": "lia_esfrega_bucha",
+              "technique": "skeletal_rig",
+              "what": "Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta.",
+              "tStart": 6.7,
+              "tEnd": 9.8,
+              "why": "Representar a frase: Ela passou a bucha com força e deixou tudo vermelho."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Lia",
+        "tStart": 6.7,
+        "tEnd": 9.8,
+        "purpose": "Lia: Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta.",
+        "easing": "smoothstep",
+        "intensity": 0.45
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 9.8,
+      "tEnd": 12.366666666666667,
+      "scene": "s04",
+      "shows": "Lia: Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga. Mel: Ergue a palma em sinal de pare e depois aponta para a porta do banheiro.",
+      "motion": {
+        "Lia": {
+          "role": "listener",
+          "emotion": "atenta",
+          "intent": "Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Mel"
+          },
+          "actions": [
+            {
+              "clip": "lia_interrompe_esfregacao",
+              "technique": "skeletal_rig",
+              "what": "Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga.",
+              "tStart": 9.8,
+              "tEnd": 12.366666666666667,
+              "why": "Representar a frase: A Mel fez sinal de pare e chamou pro banheiro."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "narrated",
+          "emotion": "cuidadosa",
+          "intent": "Ergue a palma em sinal de pare e depois aponta para a porta do banheiro.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Mel"
+          },
+          "actions": [
+            {
+              "clip": "mel_sinal_pare_indica_banheiro",
+              "technique": "skeletal_rig",
+              "what": "Ergue a palma em sinal de pare e depois aponta para a porta do banheiro.",
+              "tStart": 9.8,
+              "tEnd": 12.366666666666667,
+              "why": "Representar a frase: A Mel fez sinal de pare e chamou pro banheiro."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Mel",
+        "tStart": 9.8,
+        "tEnd": 12.366666666666667,
+        "purpose": "Lia: Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga. Mel: Ergue a palma em sinal de pare e depois aponta para a porta ",
+        "easing": "ease_out",
+        "intensity": 0.5
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 12.366666666666667,
+      "tEnd": 15.6,
+      "scene": "s05",
+      "shows": "Lia: Olha para cima, curiosa, vendo a foto oficial do gel. Mel: Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço.",
+      "motion": {
+        "Lia": {
+          "role": "listener",
+          "emotion": "curiosa",
+          "intent": "Olha para cima, curiosa, vendo a foto oficial do gel.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "lia_descobre_produto",
+              "technique": "skeletal_rig",
+              "what": "Olha para cima, curiosa, vendo a foto oficial do gel.",
+              "tStart": 12.366666666666667,
+              "tEnd": 15.6,
+              "why": "Representar a frase: Lá dentro, mostrou o gel esfoliante Ceno sem grãos."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "narrated",
+          "emotion": "animada",
+          "intent": "Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "mel_apresenta_vitrine",
+              "technique": "skeletal_rig",
+              "what": "Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço.",
+              "tStart": 12.366666666666667,
+              "tEnd": 15.6,
+              "why": "Representar a frase: Lá dentro, mostrou o gel esfoliante Ceno sem grãos."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Vitrine": {
+          "role": "reactor",
+          "emotion": "neutra",
+          "intent": "Exibir a foto oficial do gel Ceno",
+          "why": "Mostrar o produto real",
+          "attention": {
+            "target": "câmera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_foto_s05",
+              "technique": "object_transform",
+              "what": "Foto oficial permanece inteira no enquadramento com leve entrada.",
+              "tStart": 12.366666666666667,
+              "tEnd": 15.6,
+              "why": "Identificar o produto anunciado"
+            }
+          ],
+          "rest": "Foto centralizada na moldura"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "produto_oficial",
+        "tStart": 12.366666666666667,
+        "tEnd": 15.6,
+        "purpose": "Lia: Olha para cima, curiosa, vendo a foto oficial do gel. Mel: Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço.",
+        "easing": "cubic_out",
+        "intensity": 0.45
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 15.6,
+      "tEnd": 18.333333333333332,
+      "scene": "s06",
+      "shows": "Lia: Acena concordando ao lado da segunda foto oficial do produto.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "interessada",
+          "intent": "Acena concordando ao lado da segunda foto oficial do produto.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "lia_concorda_acenando",
+              "technique": "skeletal_rig",
+              "what": "Acena concordando ao lado da segunda foto oficial do produto.",
+              "tStart": 15.6,
+              "tEnd": 18.333333333333332,
+              "why": "Representar a frase: Esse gel serve tanto pro rosto quanto pro corpo."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "reactor",
+          "emotion": "neutra",
+          "intent": "Exibir a foto oficial do gel Ceno",
+          "why": "Mostrar o produto real",
+          "attention": {
+            "target": "câmera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_foto_s06",
+              "technique": "object_transform",
+              "what": "Foto oficial permanece inteira no enquadramento com leve entrada.",
+              "tStart": 15.6,
+              "tEnd": 18.333333333333332,
+              "why": "Identificar o produto anunciado"
+            }
+          ],
+          "rest": "Foto centralizada na moldura"
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "produto_oficial",
+        "tStart": 15.6,
+        "tEnd": 18.333333333333332,
+        "purpose": "Lia: Acena concordando ao lado da segunda foto oficial do produto.",
+        "easing": "ease_in_out",
+        "intensity": 0.4
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 18.333333333333332,
+      "tEnd": 21.133333333333333,
+      "scene": "s07",
+      "shows": "Lia: Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "concentrada",
+          "intent": "Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Lia"
+          },
+          "actions": [
+            {
+              "clip": "lia_espalha_gel",
+              "technique": "skeletal_rig",
+              "what": "Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita.",
+              "tStart": 18.333333333333332,
+              "tEnd": 21.133333333333333,
+              "why": "Representar a frase: Com a pele seca, a Lia espalhou o gel na mão."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Lia",
+        "tStart": 18.333333333333332,
+        "tEnd": 21.133333333333333,
+        "purpose": "Lia: Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita.",
+        "easing": "ease_out",
+        "intensity": 0.45
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 21.133333333333333,
+      "tEnd": 24.833333333333332,
+      "scene": "s08",
+      "shows": "Lia: Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "surpresa",
+          "intent": "Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Lia"
+          },
+          "actions": [
+            {
+              "clip": "lia_massageia_circular",
+              "technique": "skeletal_rig",
+              "what": "Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação.",
+              "tStart": 21.133333333333333,
+              "tEnd": 24.833333333333332,
+              "why": "Representar a frase: Massageou bem de leve e saíram umas bolinhas brancas."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Lia",
+        "tStart": 21.133333333333333,
+        "tEnd": 24.833333333333332,
+        "purpose": "Lia: Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação.",
+        "easing": "linear_gentle",
+        "intensity": 0.35
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 24.833333333333332,
+      "tEnd": 27.266666666666666,
+      "scene": "s09",
+      "shows": "Lia: Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem. Mel: Inclina um copo e derrama um fio de água sobre a mão de Lia.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "aliviada",
+          "intent": "Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Mel"
+          },
+          "actions": [
+            {
+              "clip": "lia_recebe_agua_aliviada",
+              "technique": "skeletal_rig",
+              "what": "Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem.",
+              "tStart": 24.833333333333332,
+              "tEnd": 27.266666666666666,
+              "why": "Representar a frase: Aí a Mel derramou água e levou tudo embora."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "narrated",
+          "emotion": "prestativa",
+          "intent": "Inclina um copo e derrama um fio de água sobre a mão de Lia.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Mel"
+          },
+          "actions": [
+            {
+              "clip": "mel_derrama_copo",
+              "technique": "skeletal_rig",
+              "what": "Inclina um copo e derrama um fio de água sobre a mão de Lia.",
+              "tStart": 24.833333333333332,
+              "tEnd": 27.266666666666666,
+              "why": "Representar a frase: Aí a Mel derramou água e levou tudo embora."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Mel",
+        "tStart": 24.833333333333332,
+        "tEnd": 27.266666666666666,
+        "purpose": "Lia: Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem. Mel: Inclina um copo e derrama um fio de água sobre a mão de L",
+        "easing": "ease_in",
+        "intensity": 0.35
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 27.266666666666666,
+      "tEnd": 30.5,
+      "scene": "s10",
+      "shows": "Lia: Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando. Mel: Estende a própria mão e balança o corpo no sentido oposto, com o braço de fora levantado.",
+      "motion": {
+        "Lia": {
+          "role": "narrated",
+          "emotion": "feliz",
+          "intent": "Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Mel"
+          },
+          "actions": [
+            {
+              "clip": "lia_chama_para_dancar",
+              "technique": "skeletal_rig",
+              "what": "Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando.",
+              "tStart": 27.266666666666666,
+              "tEnd": 30.5,
+              "why": "Representar a frase: De volta à festa, a Lia puxou a amiga pra dançar!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "narrated",
+          "emotion": "feliz",
+          "intent": "Estende a própria mão e balança o corpo no sentido oposto, com o braço de fora levantado.",
+          "why": "Mostrar o que a narração diz neste momento ou reagir à amiga",
+          "attention": {
+            "target": "Lia"
+          },
+          "actions": [
+            {
+              "clip": "mel_aceita_danca",
+              "technique": "skeletal_rig",
+              "what": "Estende a própria mão e balança o corpo no sentido oposto, com o braço de fora levantado.",
+              "tStart": 27.266666666666666,
+              "tEnd": 30.5,
+              "why": "Representar a frase: De volta à festa, a Lia puxou a amiga pra dançar!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Lia",
+        "tStart": 27.266666666666666,
+        "tEnd": 30.5,
+        "purpose": "Lia: Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando. Mel: Estende a própria mão e balança o corpo no sentido opos",
+        "easing": "ease_out",
+        "intensity": 0.4,
+        "direction": "reverse"
+      }
+    },
+    {
+      "id": "s11",
+      "tStart": 30.5,
+      "tEnd": 33.0,
+      "scene": "s11",
+      "shows": "Mel: Grita assustada para a câmera e levanta os dois braços ao lado da foto oficial do gel.",
+      "motion": {
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Mel": {
+          "role": "speaker",
+          "emotion": "assustada e desesperada",
+          "intent": "Grita assustada para a câmera e levanta os dois braços.",
+          "why": "Mostrar a CTA gritada e a reação da amiga",
+          "attention": {
+            "target": "câmera"
+          },
+          "actions": [
+            {
+              "clip": "mel_grita_levanta_bracos",
+              "technique": "skeletal_rig",
+              "what": "Grita assustada para a câmera e levanta os dois braços.",
+              "tStart": 30.5,
+              "tEnd": 33.0,
+              "why": "Representar a frase: SOCORRO! NÃO PERDE ESSA DANÇA!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Vitrine": {
+          "role": "reactor",
+          "emotion": "neutra",
+          "intent": "Exibir a foto oficial do gel Ceno",
+          "why": "Mostrar o produto real",
+          "attention": {
+            "target": "câmera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_foto_s11",
+              "technique": "object_transform",
+              "what": "Foto oficial permanece inteira no enquadramento com leve entrada.",
+              "tStart": 30.5,
+              "tEnd": 33.0,
+              "why": "Identificar o produto anunciado"
+            }
+          ],
+          "rest": "Foto centralizada na moldura"
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Mel",
+        "tStart": 30.5,
+        "tEnd": 33.0,
+        "purpose": "Destacar o grito desesperado de Mel",
+        "easing": "ease_out",
+        "intensity": 0.35
+      }
+    },
+    {
+      "id": "s12",
+      "tStart": 33.0,
+      "tEnd": 35.733333333333334,
+      "scene": "s12",
+      "shows": "Lia: Leva as mãos ao peito, assustada, e observa a amiga. Mel: Continua gritando e aponta para baixo, indicando o carrinho.",
+      "motion": {
+        "Lia": {
+          "role": "listener",
+          "emotion": "assustada",
+          "intent": "Leva as mãos ao peito, assustada, e observa a amiga.",
+          "why": "Mostrar a CTA gritada e a reação da amiga",
+          "attention": {
+            "target": "Mel"
+          },
+          "actions": [
+            {
+              "clip": "lia_leva_maos_ao_peito",
+              "technique": "skeletal_rig",
+              "what": "Leva as mãos ao peito, assustada, e observa a amiga.",
+              "tStart": 33.0,
+              "tEnd": 35.733333333333334,
+              "why": "Representar a frase: TOCA NO GEL CENO AQUI EMBAIXO!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Mel": {
+          "role": "speaker",
+          "emotion": "assustada e desesperada",
+          "intent": "Grita desesperada e aponta para baixo duas vezes, indicando o carrinho.",
+          "why": "Mostrar a CTA gritada e a reação da amiga",
+          "attention": {
+            "target": "câmera"
+          },
+          "actions": [
+            {
+              "clip": "mel_grita_aponta_carrinho",
+              "technique": "skeletal_rig",
+              "what": "Grita desesperada e aponta para baixo duas vezes, indicando o carrinho.",
+              "tStart": 33.0,
+              "tEnd": 35.733333333333334,
+              "why": "Representar a frase: TOCA NO GEL CENO AQUI EMBAIXO!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Vitrine": {
+          "role": "reactor",
+          "emotion": "neutra",
+          "intent": "Exibir a foto oficial do gel Ceno",
+          "why": "Mostrar o produto real",
+          "attention": {
+            "target": "câmera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_foto_s12",
+              "technique": "object_transform",
+              "what": "Foto oficial permanece inteira no enquadramento com leve entrada.",
+              "tStart": 33.0,
+              "tEnd": 35.733333333333334,
+              "why": "Identificar o produto anunciado"
+            }
+          ],
+          "rest": "Foto centralizada na moldura"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Mel",
+        "tStart": 33.0,
+        "tEnd": 35.733333333333334,
+        "purpose": "Destacar Mel apontando para o carrinho",
+        "easing": "ease_in_out",
+        "intensity": 0.35
+      }
+    }
+  ],
+  "narrationCoverage": [
+    {
+      "phrase": "A Lia escondeu as mãos e recusou dançar na festa!",
+      "beatId": "s01",
+      "visualAction": "Lia: Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada. Mel: Estende a mão convidando para dançar, depois abaixa o braço, surpresa."
+    },
+    {
+      "phrase": "O dorso das mãos tava áspero e todo descascando.",
+      "beatId": "s02",
+      "visualAction": "Lia: Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso."
+    },
+    {
+      "phrase": "Ela passou a bucha com força e deixou tudo vermelho.",
+      "beatId": "s03",
+      "visualAction": "Lia: Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta."
+    },
+    {
+      "phrase": "A Mel fez sinal de pare e chamou pro banheiro.",
+      "beatId": "s04",
+      "visualAction": "Lia: Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga. Mel: Ergue a palma em sinal de pare e depois aponta para a porta do banheiro."
+    },
+    {
+      "phrase": "Lá dentro, mostrou o gel esfoliante Ceno sem grãos.",
+      "beatId": "s05",
+      "visualAction": "Lia: Olha para cima, curiosa, vendo a foto oficial do gel. Mel: Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço."
+    },
+    {
+      "phrase": "Esse gel serve tanto pro rosto quanto pro corpo.",
+      "beatId": "s06",
+      "visualAction": "Lia: Acena concordando ao lado da segunda foto oficial do produto."
+    },
+    {
+      "phrase": "Com a pele seca, a Lia espalhou o gel na mão.",
+      "beatId": "s07",
+      "visualAction": "Lia: Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita."
+    },
+    {
+      "phrase": "Massageou bem de leve e saíram umas bolinhas brancas.",
+      "beatId": "s08",
+      "visualAction": "Lia: Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação."
+    },
+    {
+      "phrase": "Aí a Mel derramou água e levou tudo embora.",
+      "beatId": "s09",
+      "visualAction": "Lia: Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem. Mel: Inclina um copo e derrama um fio de água sobre a mão de Lia."
+    },
+    {
+      "phrase": "De volta à festa, a Lia puxou a amiga pra dançar!",
+      "beatId": "s10",
+      "visualAction": "Lia: Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando. Mel: Estende a própria mão e balança o corpo no sentido oposto, com o braço de fora levantado."
+    },
+    {
+      "phrase": "SOCORRO! NÃO PERDE ESSA DANÇA!",
+      "beatId": "s11",
+      "visualAction": "Mel: Grita assustada para a câmera e levanta os dois braços ao lado da foto oficial do gel."
+    },
+    {
+      "phrase": "TOCA NO GEL CENO AQUI EMBAIXO!",
+      "beatId": "s12",
+      "visualAction": "Lia: Leva as mãos ao peito, assustada, e observa a amiga. Mel: Continua gritando e aponta para baixo, indicando o carrinho."
+    }
+  ]
+}

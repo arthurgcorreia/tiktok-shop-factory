@@ -1,0 +1,45 @@
+{
+  "script": [
+    "A Lia escondeu as mãos e recusou dançar na festa!",
+    "O dorso das mãos tava áspero e todo descascando.",
+    "Ela passou a bucha com força e deixou tudo vermelho.",
+    "A Mel fez sinal de pare e chamou pro banheiro.",
+    "Lá dentro, mostrou o gel esfoliante Ceno sem grãos.",
+    "Esse gel serve tanto pro rosto quanto pro corpo.",
+    "Com a pele seca, a Lia espalhou o gel na mão.",
+    "Massageou bem de leve e saíram umas bolinhas brancas.",
+    "Aí a Mel derramou água e levou tudo embora.",
+    "De volta à festa, a Lia puxou a amiga pra dançar!",
+    "SOCORRO! NÃO PERDE ESSA DANÇA! TOCA NO CENO AQUI EMBAIXO!"
+  ],
+  "subjects": [
+    {
+      "name": "Lia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulta animada, mas fica tímida quando acha que a pele está áspera."
+    },
+    {
+      "name": "Mel",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulta prestativa e direta, prefere cuidar da pele com calma."
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Vitrine"
+    }
+  ],
+  "staging": {
+    "setting": "Sala de festa com bandeirinhas, balões e globo de luz; banheiro com azulejos, pia e toalhas.",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4,
+    "positions": "Lia à esquerda e Mel à direita quando juntas, ou Lia à direita nas cenas de enxágue; produto oficial em vitrine."
+  }
+}

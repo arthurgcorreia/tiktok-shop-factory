@@ -1,0 +1,749 @@
+{
+  "version": 1,
+  "slug": "gel-esfoliante-ceno-3d-v1",
+  "status": "ready",
+  "castFormat": "clay_bonequinhos",
+  "skeletalAnimation": true,
+  "product": {
+    "name": "Gel Esfoliante Ceno 50g — Gel Esfoliante Purificante Global",
+    "productId": "1738158571109058052",
+    "productUrl": "https://shop.tiktok.com/br/pdp/gel-esfoliante-purificante-50g-textura-refrescante/1738158571109058052",
+    "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7720403796848954644",
+    "referenceViews": 1527604,
+    "referenceLikes": 33700,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "2d",
+    "referenceEvidence": "Verificado em 02/01/2027 no TikTok web e TikWM: 33.700 curtidas, animação 2D, ícone orange_shopping_cart_icon e is_ec_video=1. A narração cita o carrinho laranja. A página pública do mesmo vídeo salva em 29/12/2026 contém a âncora do produto 1738158571109058052; as fotos oficiais desse anúncio correspondem ao tubo Ceno de 50g mostrado no vídeo.",
+    "painPoint": "Mãos ásperas e descascando, pioradas ao esfregar com força antes de uma festa.",
+    "solutionRole": "Gel esfoliante suave de 50g para remover células mortas do rosto e do corpo; aplicar na pele seca, massagear e enxaguar.",
+    "realMediaSources": [
+      "assets/product/gel-esfoliante-ceno-3d-v1/original_01.jpg",
+      "assets/product/gel-esfoliante-ceno-3d-v1/original_05.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Numa festa em casa, Lia se recusa a dançar porque está com vergonha das mãos ásperas. Ela piora a pele esfregando com uma bucha. A amiga Mel a leva ao banheiro e apresenta o gel Ceno; depois, Lia volta e chama a amiga para dançar.",
+    "relatabilityHook": "A Lia escondeu as mãos e recusou dançar na festa!",
+    "universalAudience": "Adultos que se incomodam com a pele áspera em momentos sociais.",
+    "setting": "Sala de festa com bandeirinhas, balões e globo de luz; banheiro com azulejos, pia e toalhas.",
+    "conflict": "Lia esfrega as mãos com força usando uma bucha e deixa a pele vermelha.",
+    "turningPoint": "Mel interrompe a amiga e mostra o gel esfoliante Ceno no banheiro.",
+    "resolution": "Lia aplica o gel na pele seca, massageia, enxágua e volta a dançar com as mãos lisinhas.",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "lia",
+      "name": "Lia",
+      "subjectKind": "clay_bonequinho",
+      "componentId": "char_clay_bonequinho_v1",
+      "variant": "moca_coque",
+      "role": "protagonist",
+      "personality": "Adulta animada, mas fica tímida quando acha que a pele está áspera.",
+      "distinctVisuals": "Mulher de pele clara, cabelo ruivo preso em coque e vestido roxo.",
+      "armature": true,
+      "motionStyle": "skeletal_rig",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Mandíbula sincronizada com a fala quando o personagem fala; expressões e sobrancelhas mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "mel",
+      "name": "Mel",
+      "subjectKind": "clay_bonequinho",
+      "componentId": "char_clay_bonequinho_v1",
+      "variant": "moca_cabelo_longo",
+      "role": "friend",
+      "personality": "Adulta prestativa e direta, prefere cuidar da pele com calma.",
+      "distinctVisuals": "Mulher de pele escura, cabelo longo preto, camiseta amarela e calça verde.",
+      "armature": true,
+      "motionStyle": "skeletal_rig",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_cabelo_longo",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Mandíbula sincronizada com a fala quando o personagem fala; expressões e sobrancelhas mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0.0,
+      "tEnd": 3.2333333333333334,
+      "shot": "s01",
+      "setting": "festa",
+      "cameraMove": "zoom_punch em Lia",
+      "action": "Lia: Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada. Mel: Estende a mão convidando para dançar, depois abaixa o braço, surpresa.",
+      "summary": "Lia: Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada. Mel: Estende a mão convidando para dançar, depois abaixa o braço, surpresa.",
+      "speaker": "Narrador",
+      "voiceText": "A Lia escondeu as mãos e recusou dançar na festa!",
+      "sfx": [
+        "pop",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Lia",
+        "tStart": 0,
+        "tEnd": 2.86,
+        "purpose": "Lia: Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada. Mel: Estende a mão convidando para dançar, depois abaix",
+        "easing": "punch_out",
+        "intensity": 0.45
+      },
+      "characterActions": {
+        "Lia": "Recolhe as mãos para trás e inclina o tronco para longe da amiga, envergonhada.",
+        "Mel": "Estende a mão convidando para dançar, depois abaixa o braço, surpresa."
+      }
+    },
+    {
+      "id": "s02",
+      "phase": "problem",
+      "tStart": 3.2333333333333334,
+      "tEnd": 6.7,
+      "shot": "s02",
+      "setting": "festa",
+      "cameraMove": "slow_push_in em Lia",
+      "action": "Lia: Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso.",
+      "summary": "Lia: Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso.",
+      "speaker": "Narrador",
+      "voiceText": "O dorso das mãos tava áspero e todo descascando.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Lia",
+        "tStart": 0,
+        "tEnd": 2.57,
+        "purpose": "Lia: Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso.",
+        "easing": "ease_in_out",
+        "intensity": 0.45
+      },
+      "characterActions": {
+        "Lia": "Levanta a mão esquerda diante do peito e olha para as casquinhas no dorso."
+      }
+    },
+    {
+      "id": "s03",
+      "phase": "problem",
+      "tStart": 6.7,
+      "tEnd": 9.8,
+      "shot": "s03",
+      "setting": "festa",
+      "cameraMove": "pan_truck em Lia",
+      "action": "Lia: Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta.",
+      "summary": "Lia: Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta.",
+      "speaker": "Narrador",
+      "voiceText": "Ela passou a bucha com força e deixou tudo vermelho.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Lia",
+        "tStart": 0,
+        "tEnd": 2.86,
+        "purpose": "Lia: Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta.",
+        "easing": "smoothstep",
+        "intensity": 0.45
+      },
+      "characterActions": {
+        "Lia": "Esfrega a mão esquerda com uma bucha amarela; a mão fica vermelha e ela faz careta."
+      }
+    },
+    {
+      "id": "s04",
+      "phase": "turn",
+      "tStart": 9.8,
+      "tEnd": 12.366666666666667,
+      "shot": "s04",
+      "setting": "festa",
+      "cameraMove": "orbit_subtle em Mel",
+      "action": "Lia: Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga. Mel: Ergue a palma em sinal de pare e depois aponta para a porta do banheiro.",
+      "summary": "Lia: Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga. Mel: Ergue a palma em sinal de pare e depois aponta para a porta do banheiro.",
+      "speaker": "Narrador",
+      "voiceText": "A Mel fez sinal de pare e chamou pro banheiro.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Mel",
+        "tStart": 0,
+        "tEnd": 2.86,
+        "purpose": "Lia: Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga. Mel: Ergue a palma em sinal de pare e depois aponta para a porta ",
+        "easing": "ease_out",
+        "intensity": 0.5
+      },
+      "characterActions": {
+        "Lia": "Abaixa a bucha e acompanha com o olhar a direção indicada pela amiga.",
+        "Mel": "Ergue a palma em sinal de pare e depois aponta para a porta do banheiro."
+      }
+    },
+    {
+      "id": "s05",
+      "phase": "product_solution",
+      "tStart": 12.366666666666667,
+      "tEnd": 15.6,
+      "shot": "s05",
+      "setting": "banheiro",
+      "cameraMove": "tilt_reveal em produto_oficial",
+      "action": "Lia: Olha para cima, curiosa, vendo a foto oficial do gel. Mel: Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço.",
+      "summary": "Lia: Olha para cima, curiosa, vendo a foto oficial do gel. Mel: Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço.",
+      "speaker": "Narrador",
+      "voiceText": "Lá dentro, mostrou o gel esfoliante Ceno sem grãos.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "produto_oficial",
+        "tStart": 0,
+        "tEnd": 2.57,
+        "purpose": "Lia: Olha para cima, curiosa, vendo a foto oficial do gel. Mel: Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço.",
+        "easing": "cubic_out",
+        "intensity": 0.45
+      },
+      "characterActions": {
+        "Lia": "Olha para cima, curiosa, vendo a foto oficial do gel.",
+        "Mel": "Apresenta a vitrine com a foto oficial do gel Ceno abrindo o braço."
+      },
+      "productRealMedia": true
+    },
+    {
+      "id": "s06",
+      "phase": "product_solution",
+      "tStart": 15.6,
+      "tEnd": 18.333333333333332,
+      "shot": "s06",
+      "setting": "banheiro",
+      "cameraMove": "dolly_out_reveal em produto_oficial",
+      "action": "Lia: Acena concordando ao lado da segunda foto oficial do produto.",
+      "summary": "Lia: Acena concordando ao lado da segunda foto oficial do produto.",
+      "speaker": "Narrador",
+      "voiceText": "Esse gel serve tanto pro rosto quanto pro corpo.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "produto_oficial",
+        "tStart": 0,
+        "tEnd": 2.57,
+        "purpose": "Lia: Acena concordando ao lado da segunda foto oficial do produto.",
+        "easing": "ease_in_out",
+        "intensity": 0.4
+      },
+      "characterActions": {
+        "Lia": "Acena concordando ao lado da segunda foto oficial do produto."
+      },
+      "productRealMedia": true
+    },
+    {
+      "id": "s07",
+      "phase": "product_solution",
+      "tStart": 18.333333333333332,
+      "tEnd": 21.133333333333333,
+      "shot": "s07",
+      "setting": "banheiro",
+      "cameraMove": "focus_rack em Lia",
+      "action": "Lia: Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita.",
+      "summary": "Lia: Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita.",
+      "speaker": "Narrador",
+      "voiceText": "Com a pele seca, a Lia espalhou o gel na mão.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Lia",
+        "tStart": 0,
+        "tEnd": 3.14,
+        "purpose": "Lia: Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita.",
+        "easing": "ease_out",
+        "intensity": 0.45
+      },
+      "characterActions": {
+        "Lia": "Estende a mão esquerda e espalha uma camada discreta de gel translúcido com a mão direita."
+      }
+    },
+    {
+      "id": "s08",
+      "phase": "product_solution",
+      "tStart": 21.133333333333333,
+      "tEnd": 24.833333333333332,
+      "shot": "s08",
+      "setting": "banheiro",
+      "cameraMove": "handheld_drift em Lia",
+      "action": "Lia: Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação.",
+      "summary": "Lia: Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação.",
+      "speaker": "Narrador",
+      "voiceText": "Massageou bem de leve e saíram umas bolinhas brancas.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Lia",
+        "tStart": 0,
+        "tEnd": 2.57,
+        "purpose": "Lia: Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação.",
+        "easing": "linear_gentle",
+        "intensity": 0.35
+      },
+      "characterActions": {
+        "Lia": "Faz círculos suaves com a mão direita sobre a esquerda; surgem bolinhas brancas de esfoliação."
+      }
+    },
+    {
+      "id": "s09",
+      "phase": "product_solution",
+      "tStart": 24.833333333333332,
+      "tEnd": 27.266666666666666,
+      "shot": "s09",
+      "setting": "banheiro",
+      "cameraMove": "whip_transition em Mel",
+      "action": "Lia: Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem. Mel: Inclina um copo e derrama um fio de água sobre a mão de Lia.",
+      "summary": "Lia: Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem. Mel: Inclina um copo e derrama um fio de água sobre a mão de Lia.",
+      "speaker": "Narrador",
+      "voiceText": "Aí a Mel derramou água e levou tudo embora.",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Mel",
+        "tStart": 0,
+        "tEnd": 2.57,
+        "purpose": "Lia: Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem. Mel: Inclina um copo e derrama um fio de água sobre a mão de L",
+        "easing": "ease_in",
+        "intensity": 0.35
+      },
+      "characterActions": {
+        "Lia": "Mantém a mão esquerda estendida sob a água e observa as bolinhas saírem.",
+        "Mel": "Inclina um copo e derrama um fio de água sobre a mão de Lia."
+      }
+    },
+    {
+      "id": "s10",
+      "phase": "resolution",
+      "tStart": 27.266666666666666,
+      "tEnd": 30.5,
+      "shot": "s10",
+      "setting": "festa",
+      "cameraMove": "pan_truck em Lia",
+      "action": "Lia: Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando. Mel: Estende a própria mão e balança o corpo no sentido oposto, com o braço de fora levantado.",
+      "summary": "Lia: Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando. Mel: Estende a própria mão e balança o corpo no sentido oposto, com o braço de fora levantado.",
+      "speaker": "Narrador",
+      "voiceText": "De volta à festa, a Lia puxou a amiga pra dançar!",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Lia",
+        "tStart": 0,
+        "tEnd": 3.14,
+        "purpose": "Lia: Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando. Mel: Estende a própria mão e balança o corpo no sentido opos",
+        "easing": "ease_out",
+        "intensity": 0.4
+      },
+      "characterActions": {
+        "Lia": "Estende a mão limpa em direção à amiga e balança o corpo, feliz, dançando.",
+        "Mel": "Estende a própria mão e balança o corpo no sentido oposto, com o braço de fora levantado."
+      }
+    },
+    {
+      "id": "s11",
+      "phase": "cta",
+      "tStart": 30.5,
+      "tEnd": 33.0,
+      "shot": "s11",
+      "setting": "festa",
+      "cameraMove": "handheld_drift em Mel",
+      "action": "Mel: Grita assustada para a câmera e levanta os dois braços ao lado da foto oficial do gel.",
+      "summary": "Mel: Grita assustada para a câmera e levanta os dois braços ao lado da foto oficial do gel.",
+      "speaker": "Mel",
+      "voiceText": "SOCORRO! NÃO PERDE ESSA DANÇA!",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Mel",
+        "tStart": 30.5,
+        "tEnd": 33.0,
+        "purpose": "Destacar o grito desesperado de Mel",
+        "easing": "ease_out",
+        "intensity": 0.35
+      },
+      "characterActions": {
+        "Mel": "Grita assustada para a câmera e levanta os dois braços."
+      },
+      "productRealMedia": true
+    },
+    {
+      "id": "s12",
+      "phase": "cta",
+      "tStart": 33.0,
+      "tEnd": 35.733333333333334,
+      "shot": "s12",
+      "setting": "festa",
+      "cameraMove": "focus_rack em Mel",
+      "action": "Lia: Leva as mãos ao peito, assustada, e observa a amiga. Mel: Continua gritando e aponta para baixo, indicando o carrinho.",
+      "summary": "Lia: Leva as mãos ao peito, assustada, e observa a amiga. Mel: Continua gritando e aponta para baixo, indicando o carrinho.",
+      "speaker": "Mel",
+      "voiceText": "TOCA NO GEL CENO AQUI EMBAIXO!",
+      "sfx": [
+        "whoosh",
+        "click"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_festa_banheiro_ceno_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Mel",
+        "tStart": 33.0,
+        "tEnd": 35.733333333333334,
+        "purpose": "Destacar Mel apontando para o carrinho",
+        "easing": "ease_in_out",
+        "intensity": 0.35
+      },
+      "characterActions": {
+        "Lia": "Leva as mãos ao peito, assustada, e observa a amiga.",
+        "Mel": "Grita desesperada e aponta para baixo duas vezes, indicando o carrinho."
+      },
+      "productRealMedia": true
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "67",
+      "placement": "Pequeno cartaz na parede da festa: 'DANÇA 67'.",
+      "shot": "s04",
+      "subtletyNote": "Detalhe discreto de fundo.",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_coque"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_cabelo_longo"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao"
+      },
+      {
+        "id": "anim_camera_moves_v1",
+        "category": "animations",
+        "variant": "slow_push_in"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "category": "materials",
+        "variant": "padrao"
+      }
+    ],
+    "created": [
+      {
+        "id": "set_festa_banheiro_ceno_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "festa_lilas",
+          "banheiro_menta"
+        ],
+        "description": "Sala de festa doméstica e banheiro colorido, com acessórios da história."
+      }
+    ]
+  },
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "lightingMood": "Luz original macia de estúdio, Cycles, cor Standard.",
+    "lightingStyle": "setup_bonequinho_scene()",
+    "setTextures": [
+      "piso de madeira discreto",
+      "tecido macio",
+      "massinha fosca"
+    ],
+    "characterTextures": [
+      "massinha_lisa_macia"
+    ]
+  },
+  "productPlacement": {
+    "firstAppearanceSec": 12.366666666666667,
+    "usesOnlyOfficialPhotos": true,
+    "noProductVideo": true,
+    "noAiGeneration": true,
+    "no3dProductModeling": true
+  },
+  "caption": "Ela recusou dançar por causa das mãos 👀 Você também já fez isso? #tiktokshopbrasil #skincare #esfoliante #cuidadoscomapele #beleza",
+  "hashtags": [
+    "tiktokshopbrasil",
+    "skincare",
+    "esfoliante",
+    "cuidadoscomapele",
+    "beleza"
+  ],
+  "cta": {
+    "delivery": "grito_desesperado",
+    "shouted": true,
+    "loud": true,
+    "tone": "assustado_desesperado",
+    "speaker": "Mel",
+    "speakerKind": "clay_bonequinho",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "text": "SOCORRO! NÃO PERDE ESSA DANÇA! TOCA NO GEL CENO AQUI EMBAIXO!",
+    "line": "SOCORRO! NÃO PERDE ESSA DANÇA! TOCA NO GEL CENO AQUI EMBAIXO!",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustada e desesperada",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD"
+    },
+    "acting": "Mel grita assustada e desesperada para a câmera, levanta os braços e aponta para baixo."
+  }
+}
