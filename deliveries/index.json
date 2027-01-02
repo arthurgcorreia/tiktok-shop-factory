@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "enxaguante-royal-echo-id-3d-v1",
+      "productName": "ROYAL ECHO iD Enxaguante Bucal 237ml – Limpeza Profunda da Boca e da Língua, Remoção de Resíduos, Hálito Fresco e Higiene Bucal",
+      "caption": "Ele comeu pastel de alho antes do primeiro encontro 👀 #tiktokshopbrasil #higienebucal #cuidadospessoais #dicasdesaude #achadinhos",
+      "cartCta": "ENXAGUANTE AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-02T00:09:10Z",
+      "commitSha": "dc676f3165c2af195875056a61a1da546c9647db",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6926388,
+      "videoSha1": "6b0719c196574b0b177b960ab50ae4a3a40f1c18",
+      "coverBytes": 221349,
+      "coverSha1": "dc5ca1cb4514e7c94beb8b54008ee8f9dcabb992",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@vmsfm_/video/7722665948309769492"
+    },
+    {
       "id": "mascara-dormir-fone-bluetooth-3d-v2",
       "productName": "Tapa Olho Máscara Dormir Fone De Ouvido Bluetooth Confortável",
       "caption": "Seu amor acorda cedinho e você só quer dormir? Olha essa máscara 😴 #tiktokshopbrasil #sono #dormirbem #achadinhos #casal",
