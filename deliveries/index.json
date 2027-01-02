@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "power-bank-20000mah-cabos-3d-v1",
+      "productName": "Carregador Portátil Power Bank 20000mAh 3.1A com 4 Cabos Embutidos e Display Digital Preto",
+      "caption": "Caiu a luz e o celular tava em 4% 👀 #tiktokshopbrasil #powerbank #carregadorportatil #achadinhos #tecnologia",
+      "cartCta": "POWER BANK AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-02T09:20:36Z",
+      "commitSha": "5432f4fd71052b6e2594fe3d99ab8534ad06b63d",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6737858,
+      "videoSha1": "62a53527096fb80e64795141b3691ed693b53016",
+      "coverBytes": 237235,
+      "coverSha1": "8ca90fc47b6d86416a8105d91567bc60982744d0",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@n3rooo1/video/7707000249759321365"
+    },
+    {
       "id": "gel-esfoliante-ceno-3d-v1",
       "productName": "Gel Esfoliante Ceno 50g — Gel Esfoliante Purificante Global",
       "caption": "Ela ia perder a dança por esconder as mãos 💃 #tiktokshopbrasil #skincare #esfoliante #cuidadoscomapele #autocuidado",
