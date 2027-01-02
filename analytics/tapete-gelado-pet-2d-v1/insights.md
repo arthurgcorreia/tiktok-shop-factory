@@ -5,7 +5,7 @@
 - Post: `7723595428188425493`
 - Legenda que foi ao ar: Por que o ventilador quase não refresca o seu cachorro no calor? #tiktokshopbrasil #cachorro #pets #petlover #verao
 - Publicado em: 2026-12-26T09:55:00-03:00
-- Views: 185 · tempo médio: 4,1 s · viram até o fim: 0,8%
+- Views: 188 · tempo médio: 4 s · viram até o fim: 0,8%
 - No segundo 1 ainda estão 59% (saíram 41%). No segundo 2: 47%. No segundo 3: 39%.
 - Snapshot: `48h`
 - Primeira cena: Gancho curioso em 2 s sobre por que o ventilador quase não refresca o cachorro

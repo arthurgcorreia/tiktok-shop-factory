@@ -1,0 +1,107 @@
+{
+  "slug": "mascara-pes-lanbena-3d-v1",
+  "caption": "Fingiu que tava com frio em pleno janeiro só pra esconder isso 👀 #tiktokshopbrasil #cuidadoscomapele #skincare #achadinhos #cuidadospessoais",
+  "views": 783,
+  "avgWatch": 4.08,
+  "fullWatch": 0.01,
+  "publishedAt": "2027-01-01T22:45:00-03:00",
+  "postId": "7726020334658407732",
+  "shareUrl": "https://www.tiktok.com/@thurknot/video/7726020334658407732",
+  "matchConfidence": 1.0,
+  "matchSource": "caption",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 10.83,
+  "firstScene": "Desde o primeiro frame, Nina aparece de tênis ao lado de chinelos na beira da piscina: Todo mundo descalço, e a Nina de tênis na beira da piscina!",
+  "hasTimeline": false,
+  "duration": 43.0,
+  "at1": 0.63,
+  "at2": 0.45,
+  "at3": 0.34,
+  "dropAt1": 0.37,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.45,
+      "drop": 0.55,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.34,
+      "atEnd": 0.18,
+      "drop": 0.16000000000000003,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 22.962,
+      "end": 25.962,
+      "atStart": 0.02,
+      "atEnd": 0.010380000000000004,
+      "drop": 0.009619999999999997,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 37.0,
+      "end": 43.0,
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.37,
+      "perSecond": 0.37,
+      "fromPct": 1.0,
+      "toPct": 0.63,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.18,
+      "perSecond": 0.18,
+      "fromPct": 0.63,
+      "toPct": 0.45,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.10999999999999999,
+      "perSecond": 0.10999999999999999,
+      "fromPct": 0.45,
+      "toPct": 0.34,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

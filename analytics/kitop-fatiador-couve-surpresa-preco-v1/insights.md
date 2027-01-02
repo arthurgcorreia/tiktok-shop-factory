@@ -5,7 +5,7 @@
 - Post: `7724757425168928020`
 - Legenda que foi ao ar: Você também chutaria mais caro nesse fatiador? 😳🥬 #tiktokshopbrasil #cozinha #dicasdecozinha #receitas #achadinhos
 - Publicado em: 2026-12-29T13:20:00-03:00
-- Views: 326 · tempo médio: 3,2 s · viram até o fim: 0,3%
+- Views: 348 · tempo médio: 3,2 s · viram até o fim: 0,3%
 - No segundo 1 ainda estão 75% (saíram 25%). No segundo 2: 42%. No segundo 3: 27%.
 - Snapshot: `48h`
 - Primeira cena: Primeiro frame já mostra Star-Lord incrédulo; Carla fala desde o início da couve esquecida na geladeira.

@@ -5,7 +5,7 @@
 - Post: `7724755760109931777`
 - Legenda que foi ao ar: A selfie tava boa até eu dar zoom… 😳 Adivinha quanto custou essa máscara? #tiktokshopbrasil #skincare #cuidadoscomapele #cravos #dicasdebeleza
 - Publicado em: 2026-12-29T12:57:00-03:00
-- Views: 393 · tempo médio: 2,1 s · viram até o fim: 0,2%
+- Views: 395 · tempo médio: 2,1 s · viram até o fim: 0,2%
 - No segundo 1 ainda estão 54% (saíram 46%). No segundo 2: 23%. No segundo 3: 16%.
 - Snapshot: `48h`
 - Primeira cena: Primeiro frame já mostra Mr. Bean surpreso e o problema comum da selfie ampliada; personagem visível desde o primeiro segundo.

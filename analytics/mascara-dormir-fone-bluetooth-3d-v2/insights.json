@@ -1,0 +1,107 @@
+{
+  "slug": "mascara-dormir-fone-bluetooth-3d-v2",
+  "caption": "Seu amor acorda cedinho e você só quer dormir? Olha essa máscara 😴 #tiktokshopbrasil #sono #dormirbem #achadinhos #casal",
+  "views": 2177,
+  "avgWatch": 3.79,
+  "fullWatch": 0.004,
+  "publishedAt": "2027-01-01T18:51:00-03:00",
+  "postId": "7725960025994317076",
+  "shareUrl": "https://www.tiktok.com/@thurknot/video/7725960025994317076",
+  "matchConfidence": 1.0,
+  "matchSource": "slugGuess",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 14.73,
+  "firstScene": "Gancho no primeiro segundo: 'Sete da manhã do Ano Novo, e o Dudu abriu a cortina como se fosse o dono do sol!' As cortinas abrem e Dudu aparece no primeiro frame.",
+  "hasTimeline": false,
+  "duration": 54.0,
+  "at1": 0.51,
+  "at2": 0.28,
+  "at3": 0.22,
+  "dropAt1": 0.49,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.28,
+      "drop": 0.72,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.22,
+      "atEnd": 0.14,
+      "drop": 0.07999999999999999,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 30.779999999999998,
+      "end": 33.78,
+      "atStart": 0.02,
+      "atEnd": 0.01,
+      "drop": 0.01,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 48.0,
+      "end": 54.0,
+      "atStart": 0.01,
+      "atEnd": 0.0,
+      "drop": 0.01,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.49,
+      "perSecond": 0.49,
+      "fromPct": 1.0,
+      "toPct": 0.51,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.22999999999999998,
+      "perSecond": 0.22999999999999998,
+      "fromPct": 0.51,
+      "toPct": 0.28,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.060000000000000026,
+      "perSecond": 0.060000000000000026,
+      "fromPct": 0.28,
+      "toPct": 0.22,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

@@ -7,7 +7,7 @@
 - Publicado em: 2026-12-25T11:57:00-03:00
 - Views: 3878 · tempo médio: 4,9 s · viram até o fim: 0,3%
 - No segundo 1 ainda estão 60% (saíram 40%). No segundo 2: 37%. No segundo 3: 28%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: Dois personagens 3D estilizados lado a lado: esquerda barba com borda limpa, direita pelos bagunçados na bochecha e pescoço
 
 ### Momentos-chave

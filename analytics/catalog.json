@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:45:00+00:00",
+  "generatedAt": "2027-01-02T12:35:00+00:00",
   "linked": [
     {
       "slug": "adesivo-hidrocoloide-espinhas-3d-v1",
@@ -72,6 +72,12 @@
       "tiktokPostId": "7718910407133449493",
       "matchConfidence": 0.8282,
       "matchSource": "caption"
+    },
+    {
+      "slug": "enxaguante-royal-echo-id-3d-v2",
+      "tiktokPostId": "7726056826114002177",
+      "matchConfidence": 1.0,
+      "matchSource": "slugGuess"
     },
     {
       "slug": "escova-eletrica-6modos-3d-v1",
@@ -212,6 +218,24 @@
       "matchSource": "caption"
     },
     {
+      "slug": "leave-in-fox-for-men-3d-v1",
+      "tiktokPostId": "7725899898947849492",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
+      "slug": "mascara-dormir-fone-bluetooth-3d-v2",
+      "tiktokPostId": "7725960025994317076",
+      "matchConfidence": 1.0,
+      "matchSource": "slugGuess"
+    },
+    {
+      "slug": "mascara-pes-lanbena-3d-v1",
+      "tiktokPostId": "7726020334658407732",
+      "matchConfidence": 1.0,
+      "matchSource": "caption"
+    },
+    {
       "slug": "meys-formula-x-barba-3d-v1",
       "tiktokPostId": "7725629212404583701",
       "matchConfidence": 1.0,
@@ -232,7 +256,7 @@
     {
       "slug": "pasta-roxa-3d-v1",
       "tiktokPostId": "7719992610190036244",
-      "matchConfidence": 0.4032,
+      "matchConfidence": 0.3934,
       "matchSource": "slugGuess"
     },
     {
@@ -345,6 +369,11 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "barbeador-luatek-daling-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "barra-fixa-100-dias-2d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
@@ -361,6 +390,11 @@
     },
     {
       "slug": "camiseta-canelada-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "camiseta-canelada-3d-v2",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
@@ -400,6 +434,11 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "enxaguante-royal-echo-id-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "facas-laminas-caos-aura-v1",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
@@ -410,17 +449,22 @@
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
+      "slug": "gel-esfoliante-ceno-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "irrigador-bucal-3d-v1",
       "status": "sem_post",
       "reason": "entrega ainda não postada; a rotina diária tenta de novo"
     },
     {
-      "slug": "kit-dermachem-parque-oleo-2d-v1",
+      "slug": "kit-dermachem-acido-salicilico-3d-v2",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
-      "slug": "leave-in-fox-for-men-3d-v1",
+      "slug": "kit-dermachem-parque-oleo-2d-v1",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
@@ -440,7 +484,22 @@
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },
     {
+      "slug": "power-bank-20000mah-cabos-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
       "slug": "principia-antiacne-doutor-estranho-aura-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "probiotico-brightpet-caes-3d-v1",
+      "status": "sem_curva",
+      "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
+    },
+    {
+      "slug": "probiotico-brightpet-caes-3d-v2",
       "status": "sem_curva",
       "reason": "sem post casado nesta leitura; a rotina diária tenta de novo"
     },

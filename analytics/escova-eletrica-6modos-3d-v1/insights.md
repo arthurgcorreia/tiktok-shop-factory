@@ -5,9 +5,9 @@
 - Post: `7723272622741409025`
 - Legenda que foi ao ar: Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos
 - Publicado em: 2026-12-25T13:32:00-03:00
-- Views: 188 · tempo médio: 3,2 s · viram até o fim: 0,4%
-- No segundo 1 ainda estão 54% (saíram 46%). No segundo 2: 19%. No segundo 3: 11%.
-- Snapshot: `48h`
+- Views: 193 · tempo médio: 3,3 s · viram até o fim: 0,4%
+- No segundo 1 ainda estão 55% (saíram 45%). No segundo 2: 19%. No segundo 3: 12%.
+- Snapshot: `7d`
 - Primeira cena: s01: Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).
 
 ### Momentos-chave
@@ -19,9 +19,9 @@
 
 ### Maiores quedas
 
-- **0 s → 1 s** (−46%): 100% → 54%. Cena `s01` — Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)..
-- **1 s → 2 s** (−35%): 54% → 19%. Cena `s01` — Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)..
-- **2 s → 3 s** (−8%): 19% → 11%. Cena `s01` — Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)..
+- **0 s → 1 s** (−45%): 100% → 55%. Cena `s01` — Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)..
+- **1 s → 2 s** (−36%): 55% → 19%. Cena `s01` — Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)..
+- **2 s → 3 s** (−7%): 19% → 12%. Cena `s01` — Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto)..
 
 ### Queda por cena
 
@@ -30,13 +30,13 @@
 | `s01` Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto). | 0 s–5,1 s | 93% |
 | `s02` Ventilador de mesa 3D massinha com cara brava (3 botões) ao lado do personagem adulto Bruno rindo. | 5,1 s–6,9 s | 0,9% |
 | `s03` Bruno adulto com calendário 3D de 6 dias acendendo em sequência + foto real recortada da escova. | 6,9 s–10,6 s | 1,1% |
-| `s04` Dia 1 Iniciante: Bruno adulto rindo com pena 3D flutuando + foto real recortada da escova vibrando leve. | 10,6 s–14,5 s | 0,5% |
-| `s05` Dia 2 Suave: Bruno adulto flutuando relaxado em nuvem 3D massinha + foto real da escova. | 14,5 s–18,1 s | 0,5% |
-| `s06` Dia 3 Limpeza: arcada de dentes 3D massinha recebendo ondas azuis com a foto real da escova ao lado. | 18,1 s–21,2 s | 0,2% |
-| `s07` Dia 4 Polimento: dente 3D gigante ficando branco espelhado com estrelinhas 3D e barra de brilho a 100%. | 21,2 s–25,9 s | 0,8% |
+| `s04` Dia 1 Iniciante: Bruno adulto rindo com pena 3D flutuando + foto real recortada da escova vibrando leve. | 10,6 s–14,5 s | 0% |
+| `s05` Dia 2 Suave: Bruno adulto flutuando relaxado em nuvem 3D massinha + foto real da escova. | 14,5 s–18,1 s | 1% |
+| `s06` Dia 3 Limpeza: arcada de dentes 3D massinha recebendo ondas azuis com a foto real da escova ao lado. | 18,1 s–21,2 s | 0% |
+| `s07` Dia 4 Polimento: dente 3D gigante ficando branco espelhado com estrelinhas 3D e barra de brilho a 100%. | 21,2 s–25,9 s | 1% |
 | `s08` Modo Massagem: Bruno adulto de toalha na cabeça num spa 3D com velas, bambus e corações subindo. | 25,9 s–28,2 s | 0% |
-| `s09` Mito derrubado em tom vermelho com X vermelho 3D girando e gengiva 3D irritada sob pressão excessiva. | 28,2 s–30,7 s | 0,7% |
-| `s10` Jeito errado: corte transversal 3D dos dentes e gengiva irritada com placa amarela acumulada nos cantos. | 30,7 s–33,4 s | 0,3% |
+| `s09` Mito derrubado em tom vermelho com X vermelho 3D girando e gengiva 3D irritada sob pressão excessiva. | 28,2 s–30,7 s | 0% |
+| `s10` Jeito errado: corte transversal 3D dos dentes e gengiva irritada com placa amarela acumulada nos cantos. | 30,7 s–33,4 s | 1% |
 | `s11` Corte transversal 3D dos dentes e gengiva saudável: ondas sônicas azuis varrem a placa entre os dentes com a foto real da escova guiando (sem modelar a escova nem abrir interior inventado). | 33,4 s–37,5 s | 0% |
 | `s12` Torneira 3D massinha soltando jato d'água e gotinhas 3D sobre a foto real recortada da escova (IPX7). | 37,5 s–39,8 s | 0% |
 | `s13` Foto real recortada da escova + foto real recortada do refil animando o encaixe da cabeça trocável. | 39,8 s–43 s | 0% |

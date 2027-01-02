@@ -1,0 +1,107 @@
+{
+  "slug": "enxaguante-royal-echo-id-3d-v2",
+  "caption": "Ele comeu pastel de alho antes do primeiro encontro 👀 #tiktokshopbrasil #higienebucal #cuidadospessoais #dicasdesaude #achadinhos",
+  "views": 32,
+  "avgWatch": 4.43,
+  "fullWatch": 0.028999999999999998,
+  "publishedAt": "2027-01-02T07:00:00-03:00",
+  "postId": "7726056826114002177",
+  "shareUrl": "https://www.tiktok.com/@thurknot/video/7726056826114002177",
+  "matchConfidence": 1.0,
+  "matchSource": "slugGuess",
+  "slot": "48h",
+  "early": true,
+  "ageHours": 2.58,
+  "firstScene": "Desde o primeiro frame, chiclete rosa desesperado vê pequenos ladrões verdes levarem seu sabor.",
+  "hasTimeline": false,
+  "duration": 43.0,
+  "at1": 0.69,
+  "at2": 0.44,
+  "at3": 0.28,
+  "dropAt1": 0.31000000000000005,
+  "moments": [
+    {
+      "id": "hook",
+      "label": "gancho (0–2 s)",
+      "start": 0.0,
+      "end": 2.0,
+      "atStart": 1.0,
+      "atEnd": 0.44,
+      "drop": 0.56,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "character",
+      "label": "entrada do personagem",
+      "start": 3.0,
+      "end": 6.0,
+      "atStart": 0.28,
+      "atEnd": 0.1,
+      "drop": 0.18000000000000002,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "product",
+      "label": "revelação do produto",
+      "start": 28.552000000000003,
+      "end": 31.552000000000003,
+      "atStart": 0.03,
+      "atEnd": 0.030000000000000002,
+      "drop": -3.469446951953614e-18,
+      "sceneId": null,
+      "sceneDesc": ""
+    },
+    {
+      "id": "cta",
+      "label": "CTA / final",
+      "start": 37.0,
+      "end": 43.0,
+      "atStart": 0.03,
+      "atEnd": 0.03,
+      "drop": 0.0,
+      "sceneId": null,
+      "sceneDesc": ""
+    }
+  ],
+  "topDrops": [
+    {
+      "fromS": 0.0,
+      "toS": 1.0,
+      "drop": 0.31000000000000005,
+      "perSecond": 0.31000000000000005,
+      "fromPct": 1.0,
+      "toPct": 0.69,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 1.0,
+      "toS": 2.0,
+      "drop": 0.24999999999999994,
+      "perSecond": 0.24999999999999994,
+      "fromPct": 0.69,
+      "toPct": 0.44,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "hook",
+      "events": []
+    },
+    {
+      "fromS": 2.0,
+      "toS": 3.0,
+      "drop": 0.15999999999999998,
+      "perSecond": 0.15999999999999998,
+      "fromPct": 0.44,
+      "toPct": 0.28,
+      "sceneId": null,
+      "sceneDesc": "",
+      "moment": "other",
+      "events": []
+    }
+  ],
+  "scenes": []
+}

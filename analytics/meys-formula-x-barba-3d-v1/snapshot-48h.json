@@ -2,13 +2,13 @@
   "slot": "48h",
   "available": true,
   "early": true,
-  "ageHours": 12.3,
-  "fetchedAt": "2027-01-01T12:45:00+00:00",
-  "source": "studio-curves-2027-01-01-import-full.json",
+  "ageHours": 36.13,
+  "fetchedAt": "2027-01-02T12:35:00+00:00",
+  "source": "studio-curves-2027-01-02-import-full.json",
   "publishedAt": "2026-12-31T21:27:00-03:00",
   "videoViews": null,
-  "averageTimeWatched": 2.4,
-  "fullVideoWatchedRate": 0.004,
+  "averageTimeWatched": 2.64,
+  "fullVideoWatchedRate": 0.005,
   "durationS": 38.0,
   "impressionSources": [],
   "engagementLikes": [],
@@ -19,35 +19,35 @@
     },
     {
       "second": 1.0,
-      "percentage": 0.35
+      "percentage": 0.38
     },
     {
       "second": 2.0,
-      "percentage": 0.2
+      "percentage": 0.22
     },
     {
       "second": 3.0,
-      "percentage": 0.15
+      "percentage": 0.17
     },
     {
       "second": 4.0,
-      "percentage": 0.12
+      "percentage": 0.14
     },
     {
       "second": 5.0,
-      "percentage": 0.08
+      "percentage": 0.1
     },
     {
       "second": 6.0,
-      "percentage": 0.07
+      "percentage": 0.08
     },
     {
       "second": 7.0,
-      "percentage": 0.05
+      "percentage": 0.06
     },
     {
       "second": 8.0,
-      "percentage": 0.04
+      "percentage": 0.05
     },
     {
       "second": 9.0,
@@ -55,30 +55,34 @@
     },
     {
       "second": 10.0,
-      "percentage": 0.03
+      "percentage": 0.04
     },
     {
-      "second": 12.0,
+      "second": 11.0,
       "percentage": 0.03
     },
     {
       "second": 13.0,
-      "percentage": 0.02
+      "percentage": 0.03
     },
     {
-      "second": 17.0,
+      "second": 14.0,
       "percentage": 0.02
     },
     {
       "second": 18.0,
+      "percentage": 0.02
+    },
+    {
+      "second": 19.0,
       "percentage": 0.01
     },
     {
-      "second": 34.0,
+      "second": 36.0,
       "percentage": 0.01
     },
     {
-      "second": 35.0,
+      "second": 37.0,
       "percentage": 0.0
     },
     {

@@ -5,9 +5,9 @@
 - Post: `7723310245186931989`
 - Legenda que foi ao ar: 100 dias de handgrip mudam muito mais que o antebraço 💪 #tiktokshopbrasil #handgrip #treinoemcasa #musculacao #saude
 - Publicado em: 2026-12-25T15:28:00-03:00
-- Views: 155 · tempo médio: 2,4 s · viram até o fim: 2,1%
+- Views: 156 · tempo médio: 2,4 s · viram até o fim: 2,1%
 - No segundo 1 ainda estão 68% (saíram 32%). No segundo 2: 34%. No segundo 3: 25%.
-- Snapshot: `48h`
+- Snapshot: `7d`
 - Primeira cena: s01: Personagem 3D rigado novo (man-rigged.glb) em pose natural com anel ciano 100 dias
 
 ### Momentos-chave

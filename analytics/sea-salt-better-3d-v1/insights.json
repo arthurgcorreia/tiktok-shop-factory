@@ -1,9 +1,9 @@
 {
   "slug": "sea-salt-better-3d-v1",
   "caption": "O que a praia faz no seu cabelo? Olha esse efeito de perto 🌊 #tiktokshopbrasil #cabelomasculino #dicasdecabelo #cuidadoscomcabelo #penteados",
-  "views": 697,
-  "avgWatch": 5.36,
-  "fullWatch": 0.009000000000000001,
+  "views": 813,
+  "avgWatch": 5.34,
+  "fullWatch": 0.008,
   "publishedAt": "2026-12-29T13:26:00-03:00",
   "postId": "7724757384618380596",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757384618380596",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 68.32,
+  "ageHours": 92.15,
   "firstScene": "s01: Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
   "hasTimeline": true,
   "duration": 73.1,
-  "at1": 0.48,
-  "at2": 0.3,
-  "at3": 0.24,
-  "dropAt1": 0.52,
+  "at1": 0.49,
+  "at2": 0.31,
+  "at3": 0.25,
+  "dropAt1": 0.51,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.3,
-      "drop": 0.7,
+      "atEnd": 0.31,
+      "drop": 0.69,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado."
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.24,
+      "atStart": 0.25,
       "atEnd": 0.13,
-      "drop": 0.10999999999999999,
+      "drop": 0.12,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado."
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 34.0646,
       "end": 37.0646,
-      "atStart": 0.04,
+      "atStart": 0.039354000000000014,
       "atEnd": 0.029354000000000012,
-      "drop": 0.010645999999999989,
+      "drop": 0.010000000000000002,
       "sceneId": "s09",
       "sceneDesc": "A câmera volta ao cabelo e a foto do frasco preto Better Sea Salt Spray surge em primeiro plano."
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.52,
-      "perSecond": 0.52,
+      "drop": 0.51,
+      "perSecond": 0.51,
       "fromPct": 1.0,
-      "toPct": 0.48,
+      "toPct": 0.49,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
       "moment": "hook",
@@ -83,8 +83,8 @@
       "toS": 2.0,
       "drop": 0.18,
       "perSecond": 0.18,
-      "fromPct": 0.48,
-      "toPct": 0.3,
+      "fromPct": 0.49,
+      "toPct": 0.31,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
       "moment": "hook",
@@ -95,8 +95,8 @@
       "toS": 3.0,
       "drop": 0.06,
       "perSecond": 0.06,
-      "fromPct": 0.3,
-      "toPct": 0.24,
+      "fromPct": 0.31,
+      "toPct": 0.25,
       "sceneId": "s01",
       "sceneDesc": "Bloco de couro cabeludo em corte, com fios castanhos densos e lisos, em uma praia com sol, nuvens e guarda-sol listrado.",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 3.52,
       "atStart": 1.0,
-      "atEnd": 0.214,
-      "drop": 0.786
+      "atEnd": 0.2188,
+      "drop": 0.7812
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "mechanism",
       "start": 3.52,
       "end": 6.34,
-      "atStart": 0.214,
-      "atEnd": 0.1266,
-      "drop": 0.0874
+      "atStart": 0.2188,
+      "atEnd": 0.13,
+      "drop": 0.08879999999999999
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "mechanism",
       "start": 6.34,
       "end": 10.84,
-      "atStart": 0.1266,
+      "atStart": 0.13,
       "atEnd": 0.0916,
-      "drop": 0.03499999999999999
+      "drop": 0.038400000000000004
     },
     {
       "id": "s04",
@@ -161,8 +161,8 @@
       "start": 20.12,
       "end": 27.12,
       "atStart": 0.05879999999999999,
-      "atEnd": 0.04000000000000001,
-      "drop": 0.018799999999999983
+      "atEnd": 0.04,
+      "drop": 0.01879999999999999
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "mechanism",
       "start": 27.12,
       "end": 29.0,
-      "atStart": 0.04000000000000001,
+      "atStart": 0.04,
       "atEnd": 0.04,
-      "drop": 6.938893903907228e-18
+      "drop": 0.0
     },
     {
       "id": "s08",
@@ -181,8 +181,8 @@
       "start": 29.0,
       "end": 34.06,
       "atStart": 0.04,
-      "atEnd": 0.04,
-      "drop": 0.0
+      "atEnd": 0.03939999999999998,
+      "drop": 0.0006000000000000241
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "product",
       "start": 34.06,
       "end": 38.4,
-      "atStart": 0.04,
+      "atStart": 0.03939999999999998,
       "atEnd": 0.02,
-      "drop": 0.02
+      "drop": 0.019399999999999976
     },
     {
       "id": "s10",
@@ -211,8 +211,8 @@
       "start": 43.32,
       "end": 47.5,
       "atStart": 0.02,
-      "atEnd": 0.019999999999999997,
-      "drop": 3.469446951953614e-18
+      "atEnd": 0.02,
+      "drop": 0.0
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "product",
       "start": 47.5,
       "end": 50.74,
-      "atStart": 0.019999999999999997,
-      "atEnd": 0.012599999999999981,
-      "drop": 0.007400000000000016
+      "atStart": 0.02,
+      "atEnd": 0.01,
+      "drop": 0.01
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "mechanism",
       "start": 50.74,
       "end": 54.9,
-      "atStart": 0.012599999999999981,
-      "atEnd": 0.009999999999999998,
-      "drop": 0.0025999999999999825
+      "atStart": 0.01,
+      "atEnd": 0.01,
+      "drop": 0.0
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "satisfying",
       "start": 54.9,
       "end": 57.32,
-      "atStart": 0.009999999999999998,
+      "atStart": 0.01,
       "atEnd": 0.01,
-      "drop": -1.734723475976807e-18
+      "drop": 0.0
     },
     {
       "id": "s15",

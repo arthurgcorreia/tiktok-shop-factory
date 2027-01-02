@@ -5,7 +5,7 @@
 - Post: `7723837261984435457`
 - Legenda que foi ao ar: Esse verão vai ser pior pro seu cachorro? #tiktokshopbrasil #cachorro #pets #petlover #verao
 - Publicado em: 2026-12-27T07:00:00-03:00
-- Views: 94 · tempo médio: 3,5 s · viram até o fim: 0,0%
+- Views: 98 · tempo médio: 3,5 s · viram até o fim: 0,0%
 - No segundo 1 ainda estão 58% (saíram 42%). No segundo 2: 39%. No segundo 3: 28%.
 - Snapshot: `48h`
 - Primeira cena: Gancho da referência copiado: a cachorrinha salsicha Mel ofegante no calor já no primeiro frame, falando 'Ah, socorro! Eu tô derretendo, e esse verão vai ser bem pior.'
@@ -14,7 +14,7 @@
 ### Momentos-chave
 
 - **gancho (0–2 s)** (0 s–2 s): 100% → 39%, queda 61%
-- **entrada do personagem** (3 s–6 s): 28% → 14%, queda 14%
+- **entrada do personagem** (3 s–6 s): 28% → 13%, queda 15%
 - **revelação do produto** (40 s–43 s): 1% → 1%, queda 0%
 - **CTA / final** (51 s–57 s): 1% → 0%, queda 1%
 

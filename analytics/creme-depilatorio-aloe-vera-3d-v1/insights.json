@@ -1,9 +1,9 @@
 {
   "slug": "creme-depilatorio-aloe-vera-3d-v1",
   "caption": "Lâmina x Creme: por que uma perna pinica no lençol e a outra não? 👀 #tiktokshopbrasil #depilacao #cuidadoscomapele #dicasdebeleza #skincare",
-  "views": 219,
-  "avgWatch": 10.27,
-  "fullWatch": 0.006999999999999999,
+  "views": 254,
+  "avgWatch": 9.32,
+  "fullWatch": 0.006,
   "publishedAt": "2026-12-29T12:57:00-03:00",
   "postId": "7724755765151583508",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724755765151583508",
@@ -11,14 +11,14 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 68.8,
+  "ageHours": 92.63,
   "firstScene": "s01: Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
   "hasTimeline": true,
   "duration": 56.54,
-  "at1": 0.73,
-  "at2": 0.58,
-  "at3": 0.48,
-  "dropAt1": 0.27,
+  "at1": 0.72,
+  "at2": 0.55,
+  "at3": 0.45,
+  "dropAt1": 0.28,
   "moments": [
     {
       "id": "hook",
@@ -26,8 +26,8 @@
       "start": 0.0,
       "end": 2.0,
       "atStart": 1.0,
-      "atEnd": 0.58,
-      "drop": 0.42000000000000004,
+      "atEnd": 0.55,
+      "drop": 0.44999999999999996,
       "sceneId": "s01",
       "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME."
     },
@@ -36,9 +36,9 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.48,
-      "atEnd": 0.32,
-      "drop": 0.15999999999999998,
+      "atStart": 0.45,
+      "atEnd": 0.28,
+      "drop": 0.16999999999999998,
       "sceneId": "s02",
       "sceneDesc": "Close alternado na lâmina raspando a perna esquerda e na espátula subindo com creme na perna direita."
     },
@@ -47,9 +47,9 @@
       "label": "revelação do produto",
       "start": 43.98812,
       "end": 46.98812,
-      "atStart": 0.0701188,
+      "atStart": 0.06011879999999997,
       "atEnd": 0.02011879999999998,
-      "drop": 0.05000000000000002,
+      "drop": 0.039999999999999994,
       "sceneId": "s17",
       "sceneDesc": "Hero shot com foto real recortada do pote Botica Brasil Creme Depilador Aloe Vera 250g sobre anel neon verde-água com espátula branca ao lado."
     },
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.27,
-      "perSecond": 0.27,
+      "drop": 0.28,
+      "perSecond": 0.28,
       "fromPct": 1.0,
-      "toPct": 0.73,
+      "toPct": 0.72,
       "sceneId": "s01",
       "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
       "moment": "hook",
@@ -81,10 +81,10 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.15000000000000002,
-      "perSecond": 0.15000000000000002,
-      "fromPct": 0.73,
-      "toPct": 0.58,
+      "drop": 0.16999999999999993,
+      "perSecond": 0.16999999999999993,
+      "fromPct": 0.72,
+      "toPct": 0.55,
       "sceneId": "s01",
       "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
       "moment": "hook",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.09999999999999998,
-      "perSecond": 0.09999999999999998,
-      "fromPct": 0.58,
-      "toPct": 0.48,
+      "drop": 0.10000000000000003,
+      "perSecond": 0.10000000000000003,
+      "fromPct": 0.55,
+      "toPct": 0.45,
       "sceneId": "s01",
       "sceneDesc": "Duas pernas peludas lado a lado: esquerda (short laranja) passando barbeador preto, direita (short verde) passando creme branco com espátula; badge LÂMINA × CREME.",
       "moment": "other",
@@ -111,8 +111,8 @@
       "start": 0.0,
       "end": 2.94,
       "atStart": 1.0,
-      "atEnd": 0.486,
-      "drop": 0.514
+      "atEnd": 0.456,
+      "drop": 0.544
     },
     {
       "id": "s02",
@@ -120,9 +120,9 @@
       "kind": "hook_close",
       "start": 2.94,
       "end": 5.32,
-      "atStart": 0.486,
-      "atEnd": 0.3336,
-      "drop": 0.15239999999999998
+      "atStart": 0.456,
+      "atEnd": 0.3004,
+      "drop": 0.15560000000000002
     },
     {
       "id": "s03",
@@ -130,9 +130,9 @@
       "kind": "comparison",
       "start": 5.32,
       "end": 9.46,
-      "atStart": 0.3336,
-      "atEnd": 0.2708,
-      "drop": 0.06280000000000002
+      "atStart": 0.3004,
+      "atEnd": 0.2354,
+      "drop": 0.065
     },
     {
       "id": "s04",
@@ -140,9 +140,9 @@
       "kind": "problem",
       "start": 9.46,
       "end": 11.0,
-      "atStart": 0.2708,
-      "atEnd": 0.25,
-      "drop": 0.020799999999999985
+      "atStart": 0.2354,
+      "atEnd": 0.22,
+      "drop": 0.015399999999999997
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "problem_close",
       "start": 11.0,
       "end": 14.34,
-      "atStart": 0.25,
-      "atEnd": 0.21999999999999997,
-      "drop": 0.030000000000000027
+      "atStart": 0.22,
+      "atEnd": 0.1966,
+      "drop": 0.023400000000000004
     },
     {
       "id": "s06",
@@ -160,9 +160,9 @@
       "kind": "mechanism_wrong",
       "start": 14.34,
       "end": 18.04,
-      "atStart": 0.21999999999999997,
-      "atEnd": 0.19,
-      "drop": 0.02999999999999997
+      "atStart": 0.1966,
+      "atEnd": 0.17,
+      "drop": 0.026599999999999985
     },
     {
       "id": "s07",
@@ -170,8 +170,8 @@
       "kind": "mechanism_balloon",
       "start": 18.04,
       "end": 20.48,
-      "atStart": 0.19,
-      "atEnd": 0.19,
+      "atStart": 0.17,
+      "atEnd": 0.17,
       "drop": 0.0
     },
     {
@@ -180,9 +180,9 @@
       "kind": "problem_calendar",
       "start": 20.48,
       "end": 22.46,
-      "atStart": 0.19,
-      "atEnd": 0.1854,
-      "drop": 0.004599999999999993
+      "atStart": 0.17,
+      "atEnd": 0.15539999999999998,
+      "drop": 0.01460000000000003
     },
     {
       "id": "s09",
@@ -190,9 +190,9 @@
       "kind": "problem_knee",
       "start": 22.46,
       "end": 27.5,
-      "atStart": 0.1854,
-      "atEnd": 0.14,
-      "drop": 0.045399999999999996
+      "atStart": 0.15539999999999998,
+      "atEnd": 0.125,
+      "drop": 0.030399999999999983
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "solution_apply",
       "start": 27.5,
       "end": 29.22,
-      "atStart": 0.14,
-      "atEnd": 0.12560000000000004,
-      "drop": 0.014399999999999968
+      "atStart": 0.125,
+      "atEnd": 0.11560000000000001,
+      "drop": 0.009399999999999992
     },
     {
       "id": "s11",
@@ -210,9 +210,9 @@
       "kind": "solution_wait",
       "start": 29.22,
       "end": 31.06,
-      "atStart": 0.12560000000000004,
-      "atEnd": 0.10940000000000001,
-      "drop": 0.016200000000000034
+      "atStart": 0.11560000000000001,
+      "atEnd": 0.09940000000000003,
+      "drop": 0.01619999999999998
     },
     {
       "id": "s12",
@@ -220,9 +220,9 @@
       "kind": "mechanism_right",
       "start": 31.06,
       "end": 33.8,
-      "atStart": 0.10940000000000001,
-      "atEnd": 0.1,
-      "drop": 0.009400000000000006
+      "atStart": 0.09940000000000003,
+      "atEnd": 0.09,
+      "drop": 0.009400000000000033
     },
     {
       "id": "s13",
@@ -230,9 +230,9 @@
       "kind": "mechanism_dissolve",
       "start": 33.8,
       "end": 35.7,
-      "atStart": 0.1,
-      "atEnd": 0.09,
-      "drop": 0.010000000000000009
+      "atStart": 0.09,
+      "atEnd": 0.08,
+      "drop": 0.009999999999999995
     },
     {
       "id": "s14",
@@ -240,9 +240,9 @@
       "kind": "result",
       "start": 35.7,
       "end": 38.82,
-      "atStart": 0.09,
-      "atEnd": 0.0818,
-      "drop": 0.008199999999999999
+      "atStart": 0.08,
+      "atEnd": 0.08,
+      "drop": 0.0
     },
     {
       "id": "s15",
@@ -250,9 +250,9 @@
       "kind": "myth_busting",
       "start": 38.82,
       "end": 42.12,
-      "atStart": 0.0818,
-      "atEnd": 0.08,
-      "drop": 0.001799999999999996
+      "atStart": 0.08,
+      "atEnd": 0.07,
+      "drop": 0.009999999999999995
     },
     {
       "id": "s16",
@@ -260,9 +260,9 @@
       "kind": "myth_compare",
       "start": 42.12,
       "end": 44.0,
-      "atStart": 0.08,
-      "atEnd": 0.07,
-      "drop": 0.009999999999999995
+      "atStart": 0.07,
+      "atEnd": 0.06,
+      "drop": 0.010000000000000009
     },
     {
       "id": "s17",
@@ -270,9 +270,9 @@
       "kind": "product",
       "start": 44.0,
       "end": 50.73,
-      "atStart": 0.07,
+      "atStart": 0.06,
       "atEnd": 0.0,
-      "drop": 0.07
+      "drop": 0.06
     },
     {
       "id": "s18",

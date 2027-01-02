@@ -5,15 +5,15 @@
 - Post: `7724757248722980117`
 - Legenda que foi ao ar: A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos
 - Publicado em: 2026-12-29T13:03:00-03:00
-- Views: 875 · tempo médio: 2,7 s · viram até o fim: 0,7%
-- No segundo 1 ainda estão 62% (saíram 38%). No segundo 2: 33%. No segundo 3: 23%.
+- Views: 1698 · tempo médio: 2,7 s · viram até o fim: 0,6%
+- No segundo 1 ainda estão 62% (saíram 38%). No segundo 2: 33%. No segundo 3: 22%.
 - Snapshot: `48h`
 - Primeira cena: Primeiro frame já mostra Andy Dwyer surpreso; o protagonista fala sobre atrasar a fila procurando um cartão. O personagem aparece desde o primeiro segundo.
 
 ### Momentos-chave
 
 - **gancho (0–2 s)** (0 s–2 s): 100% → 33%, queda 67%
-- **entrada do personagem** (3 s–6 s): 23% → 9%, queda 14%
+- **entrada do personagem** (3 s–6 s): 22% → 8%, queda 14%
 - **revelação do produto** (9 s–12 s): 4% → 3%, queda 1%
 - **CTA / final** (22,9 s–28,9 s): 1% → 0%, queda 1%
 
@@ -21,17 +21,17 @@
 
 - **0 s → 1 s** (−38%): 100% → 62%.
 - **1 s → 2 s** (−29%): 62% → 33%.
-- **2 s → 3 s** (−10%): 33% → 23%.
+- **2 s → 3 s** (−11%): 33% → 22%.
 
 ### Queda por cena
 
 | Cena | Intervalo | Queda |
 |---|---|---|
 | `—`  | 0 s–1,7 s | 59,3% |
-| `—`  | 1,7 s–3,5 s | 21,5% |
-| `—`  | 3,5 s–5 s | 7,1% |
-| `—`  | 5 s–6,2 s | 3,6% |
-| `—`  | 6,2 s–7,6 s | 3,1% |
+| `—`  | 1,7 s–3,5 s | 21,9% |
+| `—`  | 3,5 s–5 s | 7,6% |
+| `—`  | 5 s–6,2 s | 3,5% |
+| `—`  | 6,2 s–7,6 s | 2,3% |
 | `—`  | 7,6 s–9 s | 1,3% |
 | `—`  | 9 s–9,9 s | 0% |
 | `—`  | 9,9 s–11,2 s | 1% |

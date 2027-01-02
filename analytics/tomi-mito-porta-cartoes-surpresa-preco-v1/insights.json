@@ -1,9 +1,9 @@
 {
   "slug": "tomi-mito-porta-cartoes-surpresa-preco-v1",
   "caption": "A fila esperando e eu caçando o cartão… 😩 Você acertou o preço desse? #tiktokshopbrasil #organizacao #carteira #acessorios #acessoriosmasculinos",
-  "views": 875,
-  "avgWatch": 2.69,
-  "fullWatch": 0.006999999999999999,
+  "views": 1698,
+  "avgWatch": 2.68,
+  "fullWatch": 0.006,
   "publishedAt": "2026-12-29T13:03:00-03:00",
   "postId": "7724757248722980117",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7724757248722980117",
@@ -11,13 +11,13 @@
   "matchSource": "caption",
   "slot": "48h",
   "early": false,
-  "ageHours": 68.7,
+  "ageHours": 92.53,
   "firstScene": "Primeiro frame já mostra Andy Dwyer surpreso; o protagonista fala sobre atrasar a fila procurando um cartão. O personagem aparece desde o primeiro segundo.",
   "hasTimeline": true,
   "duration": 28.9,
   "at1": 0.62,
   "at2": 0.33,
-  "at3": 0.23,
+  "at3": 0.22,
   "dropAt1": 0.38,
   "moments": [
     {
@@ -36,8 +36,8 @@
       "label": "entrada do personagem",
       "start": 3.0,
       "end": 6.0,
-      "atStart": 0.23,
-      "atEnd": 0.09,
+      "atStart": 0.22,
+      "atEnd": 0.08,
       "drop": 0.14,
       "sceneId": null,
       "sceneDesc": ""
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.1,
-      "perSecond": 0.1,
+      "drop": 0.11000000000000001,
+      "perSecond": 0.11000000000000001,
       "fromPct": 0.33,
-      "toPct": 0.23,
+      "toPct": 0.22,
       "sceneId": null,
       "sceneDesc": "",
       "moment": "other",
@@ -121,8 +121,8 @@
       "start": 1.7333333333333334,
       "end": 3.533333333333333,
       "atStart": 0.4073333333333333,
-      "atEnd": 0.19266666666666668,
-      "drop": 0.21466666666666664
+      "atEnd": 0.188,
+      "drop": 0.21933333333333332
     },
     {
       "id": null,
@@ -130,9 +130,9 @@
       "kind": null,
       "start": 3.533333333333333,
       "end": 4.966666666666667,
-      "atStart": 0.19266666666666668,
-      "atEnd": 0.12133333333333332,
-      "drop": 0.07133333333333336
+      "atStart": 0.188,
+      "atEnd": 0.11166666666666666,
+      "drop": 0.07633333333333334
     },
     {
       "id": null,
@@ -140,9 +140,9 @@
       "kind": null,
       "start": 4.966666666666667,
       "end": 6.166666666666667,
-      "atStart": 0.12133333333333332,
-      "atEnd": 0.08499999999999999,
-      "drop": 0.03633333333333333
+      "atStart": 0.11166666666666666,
+      "atEnd": 0.07666666666666666,
+      "drop": 0.035
     },
     {
       "id": null,
@@ -150,9 +150,9 @@
       "kind": null,
       "start": 6.166666666666667,
       "end": 7.633333333333334,
-      "atStart": 0.08499999999999999,
+      "atStart": 0.07666666666666666,
       "atEnd": 0.05366666666666667,
-      "drop": 0.031333333333333324
+      "drop": 0.022999999999999993
     },
     {
       "id": null,

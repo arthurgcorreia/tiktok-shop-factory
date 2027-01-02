@@ -5,7 +5,7 @@
 - Post: `7724439688463191316`
 - Legenda que foi ao ar: Cera dói, pinça demora e gilete irrita? Olha esse 4 em 1 ✨ #tiktokshopbrasil #depilacao #autocuidado #beleza #dicasdebeleza
 - Publicado em: 2026-12-28T16:31:00-03:00
-- Views: 127 · tempo médio: 5,9 s · viram até o fim: 0,7%
+- Views: 133 · tempo médio: 5,8 s · viram até o fim: 0,7%
 - No segundo 1 ainda estão 64% (saíram 36%). No segundo 2: 43%. No segundo 3: 35%.
 - Snapshot: `48h`
 - Primeira cena: s01 abre direto na puxada de cera na boneca 3D + 'AAAI!'

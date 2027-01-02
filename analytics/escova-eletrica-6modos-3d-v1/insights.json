@@ -1,24 +1,24 @@
 {
   "slug": "escova-eletrica-6modos-3d-v1",
   "caption": "Minha escova tem 6 modos e meu ventilador só 3 😂🦷 #tiktokshopbrasil #sorriso #higiene #dentes #achadinhos",
-  "views": 188,
-  "avgWatch": 3.17,
+  "views": 193,
+  "avgWatch": 3.34,
   "fullWatch": 0.004,
   "publishedAt": "2026-12-25T13:32:00-03:00",
   "postId": "7723272622741409025",
   "shareUrl": "https://www.tiktok.com/@farodeprodutos/video/7723272622741409025",
   "matchConfidence": 1.0,
   "matchSource": "caption",
-  "slot": "48h",
+  "slot": "7d",
   "early": false,
-  "ageHours": 164.22,
+  "ageHours": 188.05,
   "firstScene": "s01: Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
   "hasTimeline": true,
   "duration": 55.31,
-  "at1": 0.54,
+  "at1": 0.55,
   "at2": 0.19,
-  "at3": 0.11,
-  "dropAt1": 0.45999999999999996,
+  "at3": 0.12,
+  "dropAt1": 0.44999999999999996,
   "moments": [
     {
       "id": "hook",
@@ -69,10 +69,10 @@
     {
       "fromS": 0.0,
       "toS": 1.0,
-      "drop": 0.45999999999999996,
-      "perSecond": 0.45999999999999996,
+      "drop": 0.44999999999999996,
+      "perSecond": 0.44999999999999996,
       "fromPct": 1.0,
-      "toPct": 0.54,
+      "toPct": 0.55,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
       "moment": "hook",
@@ -81,9 +81,9 @@
     {
       "fromS": 1.0,
       "toS": 2.0,
-      "drop": 0.35000000000000003,
-      "perSecond": 0.35000000000000003,
-      "fromPct": 0.54,
+      "drop": 0.36000000000000004,
+      "perSecond": 0.36000000000000004,
+      "fromPct": 0.55,
       "toPct": 0.19,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
@@ -93,10 +93,10 @@
     {
       "fromS": 2.0,
       "toS": 3.0,
-      "drop": 0.08,
-      "perSecond": 0.08,
+      "drop": 0.07,
+      "perSecond": 0.07,
       "fromPct": 0.19,
-      "toPct": 0.11,
+      "toPct": 0.12,
       "sceneId": "s01",
       "sceneDesc": "Foto real recortada da escova X-3 cercada por 6 anéis/ondas sônicas 3D pulsando (zero modelagem do produto).",
       "moment": "other",
@@ -141,8 +141,8 @@
       "start": 10.64,
       "end": 14.52,
       "atStart": 0.05,
-      "atEnd": 0.044800000000000006,
-      "drop": 0.005199999999999996
+      "atEnd": 0.05,
+      "drop": 0.0
     },
     {
       "id": "s05",
@@ -150,9 +150,9 @@
       "kind": "other",
       "start": 14.52,
       "end": 18.06,
-      "atStart": 0.044800000000000006,
+      "atStart": 0.05,
       "atEnd": 0.04,
-      "drop": 0.004800000000000006
+      "drop": 0.010000000000000002
     },
     {
       "id": "s06",
@@ -161,8 +161,8 @@
       "start": 18.06,
       "end": 21.16,
       "atStart": 0.04,
-      "atEnd": 0.038400000000000004,
-      "drop": 0.0015999999999999973
+      "atEnd": 0.04,
+      "drop": 0.0
     },
     {
       "id": "s07",
@@ -170,9 +170,9 @@
       "kind": "satisfying",
       "start": 21.16,
       "end": 25.86,
-      "atStart": 0.038400000000000004,
+      "atStart": 0.04,
       "atEnd": 0.03,
-      "drop": 0.008400000000000005
+      "drop": 0.010000000000000002
     },
     {
       "id": "s08",
@@ -191,8 +191,8 @@
       "start": 28.22,
       "end": 30.7,
       "atStart": 0.03,
-      "atEnd": 0.023000000000000007,
-      "drop": 0.006999999999999992
+      "atEnd": 0.03,
+      "drop": 0.0
     },
     {
       "id": "s10",
@@ -200,9 +200,9 @@
       "kind": "wrong",
       "start": 30.7,
       "end": 33.38,
-      "atStart": 0.023000000000000007,
+      "atStart": 0.03,
       "atEnd": 0.02,
-      "drop": 0.003000000000000006
+      "drop": 0.009999999999999998
     },
     {
       "id": "s11",
