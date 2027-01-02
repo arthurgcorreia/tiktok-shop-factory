@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "mascara-pes-lanbena-3d-v1",
+      "productName": "LANBENA Máscara de Peeling para Pés Lavanda",
+      "caption": "Fingiu que tava com frio em pleno janeiro só pra esconder isso 👀 #tiktokshopbrasil #cuidadoscomapele #skincare #achadinhos #cuidadospessoais",
+      "cartCta": "LANBENA AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-02T00:41:25Z",
+      "commitSha": "087043eb94402fd8480cc94dbb3cb30c65f31b21",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6479956,
+      "videoSha1": "d3ba332c9e60d6ccf1de4776edb38b45b5b27c47",
+      "coverBytes": 250034,
+      "coverSha1": "a357642acd182a38fc8b6435e55f9e9cae98cf5c",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@vixeserio/video/7722492469878770964"
+    },
+    {
       "id": "enxaguante-royal-echo-id-3d-v1",
       "productName": "ROYAL ECHO iD Enxaguante Bucal 237ml – Limpeza Profunda da Boca e da Língua, Remoção de Resíduos, Hálito Fresco e Higiene Bucal",
       "caption": "Ele comeu pastel de alho antes do primeiro encontro 👀 #tiktokshopbrasil #higienebucal #cuidadospessoais #dicasdesaude #achadinhos",
