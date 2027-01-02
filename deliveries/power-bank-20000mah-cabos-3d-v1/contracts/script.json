@@ -1,0 +1,255 @@
+{
+  "slug": "power-bank-20000mah-cabos-3d-v1",
+  "model": "eleven_v4",
+  "totalDuration": 57.739667,
+  "cta": {
+    "speaker": "Pri",
+    "delivery": "grito_desesperado",
+    "voiceName": "Ana Alice",
+    "voiceId": "ORgG8rwdAiMYRug8RJwR",
+    "text": "SOCORRO! NÃO FICA NO ESCURO SEM BATERIA! TOCA EM POWER BANK AQUI EMBAIXO, AGORA!",
+    "volumeBoostDb": 3.5,
+    "loudnessLufs": -12.5,
+    "voice": {
+      "intensity": "grito_alto",
+      "emotion": "assustada e desesperada",
+      "louderThanNarration": true,
+      "volumeBoostDb": 3.5,
+      "loudnessLufs": -12.5,
+      "volume": "mais_alto"
+    },
+    "acting": "Pri recua o tronco assustada, abre os braços desesperada gritando para a câmera com mandíbula sincronizada e depois aponta enfaticamente para baixo indicando o carrinho laranja."
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 0,
+      "tEnd": 2.27,
+      "text": "Caiu a luz aí e seu celular tá em quatro por cento!",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s02",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 2.27,
+      "tEnd": 5.1,
+      "text": "Você acha que aguenta a noite inteira? Olha o que acontece.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s03",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 5.1,
+      "tEnd": 7.9,
+      "text": "Em dez minutos o contador já despenca pra três por cento.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s04",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 7.9,
+      "tEnd": 10.8,
+      "text": "Você corre pra tomada, mas não tem um pingo de energia.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s05",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 10.8,
+      "tEnd": 13.58,
+      "text": "Pior: você pega um power bank velho e esqueceu o cabo!",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s06",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 13.58,
+      "tEnd": 16.4,
+      "text": "Aí você sai no corredor escuro pra pedir ajuda no WhatsApp.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s07",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 16.4,
+      "tEnd": 19,
+      "text": "Mas o celular cai pra um por cento bem na hora do Pix.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s08",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 19,
+      "tEnd": 21.4,
+      "text": "E a Pri tá com iPhone, você com Android:",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s09",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 21.4,
+      "tEnd": 23.6,
+      "text": "nenhum cabo serve.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s10",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 23.6,
+      "tEnd": 25.85,
+      "text": "Ficar incomunicável no escuro é o pior perrengue que existe.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s11",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 25.85,
+      "tEnd": 28.48,
+      "text": "Até a Pri puxar a solução que já vem pronta pra tudo.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s12",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 28.48,
+      "tEnd": 31,
+      "text": "Esse carregador portátil de vinte mil miliamperes",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s13",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 31,
+      "tEnd": 33.45,
+      "text": "salva qualquer apagão. O segredo?",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s14",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 33.45,
+      "tEnd": 35.95,
+      "text": "Ele já tem quatro cabos embutidos na traseira!",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s15",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 35.95,
+      "tEnd": 38.4,
+      "text": "Funciona no iPhone, no Android e ainda carrega",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s16",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 38.4,
+      "tEnd": 40.9,
+      "text": "sem fio solto. E o visor digital mostra na hora",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s17",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 40.9,
+      "tEnd": 43.3,
+      "text": "se tá em cem por cento. Cabe no bolso,",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s18",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 43.3,
+      "tEnd": 46.05,
+      "text": "vai na mochila e te tira do sufoco em segundos.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s19",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 46.05,
+      "tEnd": 48.9,
+      "text": "Quem já ficou sem bateria na rua sabe que isso aqui não é luxo.",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s20",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 48.9,
+      "tEnd": 50.6,
+      "text": "Só que antes do próximo apagão,",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s21",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "tStart": 50.6,
+      "tEnd": 52.14,
+      "text": "olha o recado da Pri!",
+      "delivery": "narracao_dinamica",
+      "direction": "natural, ritmo ágil em 2ª pessoa, sem risadas"
+    },
+    {
+      "id": "s22",
+      "speaker": "Pri",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "tStart": 52.14,
+      "tEnd": 55,
+      "text": "SOCORRO! NÃO FICA NO ESCURO SEM BATERIA!",
+      "delivery": "grito_desesperado",
+      "direction": "gritando desesperada, assustada, mais alto que o narrador"
+    },
+    {
+      "id": "s23",
+      "speaker": "Pri",
+      "voiceId": "ORgG8rwdAiMYRug8RJwR",
+      "tStart": 55,
+      "tEnd": 57.74,
+      "text": "TOCA EM POWER BANK AQUI EMBAIXO, AGORA!",
+      "delivery": "grito_desesperado",
+      "direction": "gritando desesperada, assustada, mais alto que o narrador"
+    }
+  ]
+}

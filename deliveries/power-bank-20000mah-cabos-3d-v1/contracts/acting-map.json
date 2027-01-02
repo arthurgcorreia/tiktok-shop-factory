@@ -1,0 +1,2244 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "power-bank-20000mah-cabos-3d-v1",
+  "fps": 30,
+  "castFormat": "clay_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "contracts/style-choice.json (desafio-curiosidade-absurda)",
+      "audio/master_words.json (roteiro temporizado por palavra)",
+      "subjects + staging (Léo, Pri, ContadorBateria, Vitrine)"
+    ],
+    "notes": "Passe isolado de planejamento de movimento, atuação e câmera antes de qualquer script Blender, garantindo planos <= 3s, troca de cenário antes dos 15s, câmera viva sem repetições e 100% de cobertura da narração."
+  },
+  "subjects": [
+    {
+      "name": "Léo",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Jovem conectado que entra em pânico com bateria baixa."
+    },
+    {
+      "name": "Pri",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Prática e muito expressiva no alerta final."
+    },
+    {
+      "name": "ContadorBateria",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "ContadorBateria"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Vitrine"
+    }
+  ],
+  "staging": {
+    "setting": "Sala no apagão (0-13.58s), corredor noturno escuro (13.58-28.48s) e estúdio de vitrine iluminado (28.48-57.74s)",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.35,
+    "positions": "Léo à esquerda (-0.75, 0, 0) e Pri à direita (+0.75, 0, 0) quando juntos; Vitrine de foto oficial centralizada ou à direita sem corte de borda."
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0,
+      "tEnd": 2.27,
+      "scene": "s01",
+      "shows": "A luz da sala apaga ficando azul-escura; Léo segura o celular iluminando o rosto assustado enquanto o contador 3D gigante atrás marca 4% em vermelho.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "assustado",
+          "intent": "Segura o celular perto do rosto e recua os ombros no susto da queda de luz",
+          "why": "Mostrar em tela a narração: Caiu a luz aí e seu celular tá em quatro por cento!",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "leo_susto_apagao_4pct",
+              "technique": "skeletal_rig",
+              "what": "Segura o celular perto do rosto e recua os ombros no susto da queda de luz",
+              "tStart": 0,
+              "tEnd": 2.27,
+              "why": "Representar exatamente a frase: Caiu a luz aí e seu celular tá em quatro por cento!"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 4% vermelho piscando em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s01",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 4% vermelho piscando",
+              "tStart": 0,
+              "tEnd": 2.27,
+              "why": "Acompanhar a progressão da bateria em s01"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Léo",
+        "tStart": 0,
+        "tEnd": 2.27,
+        "purpose": "Impacto imediato no susto do apagão com celular em 4%",
+        "easing": "punch_out",
+        "intensity": 0.48
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 2.27,
+      "tEnd": 5.1,
+      "scene": "s02",
+      "shows": "Léo abaixa o celular perto do peito tentando economizar bateria enquanto Pri entra pela direita acendendo uma lanterninha fraca.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "preocupado",
+          "intent": "Inclina o tronco sobre o celular tentando diminuir o brilho",
+          "why": "Mostrar em tela a narração: Você acha que aguenta a noite inteira? Olha o que acontece.",
+          "attention": {
+            "target": "Pri"
+          },
+          "actions": [
+            {
+              "clip": "leo_economiza_brilho",
+              "technique": "skeletal_rig",
+              "what": "Inclina o tronco sobre o celular tentando diminuir o brilho",
+              "tStart": 2.27,
+              "tEnd": 5.1,
+              "why": "Representar exatamente a frase: Você acha que aguenta a noite inteira? Olha o que acontece."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "listener",
+          "emotion": "atenta",
+          "intent": "Entra calma pela direita segurando lanterninha voltada para Léo",
+          "why": "Mostrar em tela a narração: Você acha que aguenta a noite inteira? Olha o que acontece.",
+          "attention": {
+            "target": "Léo"
+          },
+          "actions": [
+            {
+              "clip": "pri_entra_lanterna",
+              "technique": "skeletal_rig",
+              "what": "Entra calma pela direita segurando lanterninha voltada para Léo",
+              "tStart": 2.27,
+              "tEnd": 5.1,
+              "why": "Representar exatamente a frase: Você acha que aguenta a noite inteira? Olha o que acontece."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 4% vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s02",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 4% vermelho",
+              "tStart": 2.27,
+              "tEnd": 5.1,
+              "why": "Acompanhar a progressão da bateria em s02"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Léo",
+        "tStart": 2.27,
+        "tEnd": 5.1,
+        "purpose": "Aproximar enquanto Léo tenta economizar bateria e Pri chega com lanterna",
+        "easing": "ease_in_out",
+        "intensity": 0.79
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 5.1,
+      "tEnd": 7.9,
+      "scene": "s03",
+      "shows": "O contador 3D gigante cai de 4% para 3% com pulso vermelho; Léo olha para cima e leva a mão direita à testa em desespero.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "frustrado",
+          "intent": "Olha para o contador 3D e leva a mão à testa vendo a bateria cair",
+          "why": "Mostrar em tela a narração: Em dez minutos o contador já despenca pra três por cento.",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "leo_mao_testa_3pct",
+              "technique": "skeletal_rig",
+              "what": "Olha para o contador 3D e leva a mão à testa vendo a bateria cair",
+              "tStart": 5.1,
+              "tEnd": 7.9,
+              "why": "Representar exatamente a frase: Em dez minutos o contador já despenca pra três por cento."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 3% vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s03",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 3% vermelho",
+              "tStart": 5.1,
+              "tEnd": 7.9,
+              "why": "Acompanhar a progressão da bateria em s03"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "ContadorBateria",
+        "tStart": 5.1,
+        "tEnd": 7.9,
+        "purpose": "Destacar em plongée a queda do contador 3D de 4% para 3%",
+        "easing": "ease_in_out",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 7.9,
+      "tEnd": 10.8,
+      "scene": "s04",
+      "shows": "Léo inclina o corpo em direção à tomada na parede, tenta encaixar o plugue do carregador comum e sacode a mão ao ver que não há energia.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "impaciente",
+          "intent": "Estica o braço até a tomada na parede e sacode o plugue sem sucesso",
+          "why": "Mostrar em tela a narração: Você corre pra tomada, mas não tem um pingo de energia.",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "leo_tomada_sem_energia",
+              "technique": "skeletal_rig",
+              "what": "Estica o braço até a tomada na parede e sacode o plugue sem sucesso",
+              "tStart": 7.9,
+              "tEnd": 10.8,
+              "why": "Representar exatamente a frase: Você corre pra tomada, mas não tem um pingo de energia."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 3% vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s04",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 3% vermelho",
+              "tStart": 7.9,
+              "tEnd": 10.8,
+              "why": "Acompanhar a progressão da bateria em s04"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Léo",
+        "tStart": 7.9,
+        "tEnd": 10.8,
+        "purpose": "Acompanhar em contra-plongée a corrida até a tomada apagada",
+        "easing": "ease_out",
+        "intensity": 0.61
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 10.8,
+      "tEnd": 13.58,
+      "scene": "s05",
+      "shows": "Léo ergue uma caixinha genérica velha cinza na mão esquerda e abre a mão direita vazia procurando um cabo inexistente, enquanto o contador cai para 2%.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "indignado",
+          "intent": "Levanta caixinha velha na esquerda e abre a mão direita vazia procurando cabo",
+          "why": "Mostrar em tela a narração: Pior: você pega um power bank velho e esqueceu o cabo!",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "leo_esqueceu_cabo",
+              "technique": "skeletal_rig",
+              "what": "Levanta caixinha velha na esquerda e abre a mão direita vazia procurando cabo",
+              "tStart": 10.8,
+              "tEnd": 13.58,
+              "why": "Representar exatamente a frase: Pior: você pega um power bank velho e esqueceu o cabo!"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 2% vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s05",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 2% vermelho",
+              "tStart": 10.8,
+              "tEnd": 13.58,
+              "why": "Acompanhar a progressão da bateria em s05"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Léo",
+        "tStart": 10.8,
+        "tEnd": 13.58,
+        "purpose": "Fechar no rosto frustrado e na mão vazia sem cabo",
+        "easing": "ease_in_out",
+        "intensity": 0.53
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 13.58,
+      "tEnd": 16.4,
+      "scene": "s06",
+      "shows": "Troca de cenário para corredor/calçada noturna azul-escura com postes apagados; Léo ergue o celular bem alto procurando sinal para mandar mensagem.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "ansioso",
+          "intent": "Ergue o celular acima da cabeça procurando sinal no corredor escuro",
+          "why": "Mostrar em tela a narração: Aí você sai no corredor escuro pra pedir ajuda no WhatsApp.",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "leo_procura_sinal_corredor",
+              "technique": "skeletal_rig",
+              "what": "Ergue o celular acima da cabeça procurando sinal no corredor escuro",
+              "tStart": 13.58,
+              "tEnd": 16.4,
+              "why": "Representar exatamente a frase: Aí você sai no corredor escuro pra pedir ajuda no WhatsApp."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 2% vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s06",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 2% vermelho",
+              "tStart": 13.58,
+              "tEnd": 16.4,
+              "why": "Acompanhar a progressão da bateria em s06"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Léo",
+        "tStart": 13.58,
+        "tEnd": 16.4,
+        "purpose": "Revelar a troca de cenário para o corredor escuro antes dos 15 segundos",
+        "easing": "ease_out",
+        "intensity": 0.84
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 16.4,
+      "tEnd": 19,
+      "scene": "s07",
+      "shows": "Contador 3D despenca para 1% gigante em vermelho pulsante; Léo arregala os olhos e segura o celular com as duas mãos em choque.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "em choque",
+          "intent": "Segura o celular com as duas mãos e inclina o rosto em pânico vendo 1%",
+          "why": "Mostrar em tela a narração: Mas o celular cai pra um por cento bem na hora do Pix.",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "leo_panico_1pct_pix",
+              "technique": "skeletal_rig",
+              "what": "Segura o celular com as duas mãos e inclina o rosto em pânico vendo 1%",
+              "tStart": 16.4,
+              "tEnd": 19,
+              "why": "Representar exatamente a frase: Mas o celular cai pra um por cento bem na hora do Pix."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 1% vermelho piscando em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s07",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 1% vermelho piscando",
+              "tStart": 16.4,
+              "tEnd": 19,
+              "why": "Acompanhar a progressão da bateria em s07"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Léo",
+        "tStart": 16.4,
+        "tEnd": 19,
+        "purpose": "Ligar o contador 1% em alerta ao rosto apavorado de Léo",
+        "easing": "punch_out",
+        "intensity": 0.75
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 19,
+      "tEnd": 21.4,
+      "scene": "s08",
+      "shows": "Pri para ao lado de Léo segurando seu celular enquanto Léo mostra o dele, evidenciando dois celulares diferentes no corredor escuro.",
+      "motion": {
+        "Léo": {
+          "role": "listener",
+          "emotion": "tenso",
+          "intent": "Mostra seu celular voltado para Pri esperando solução",
+          "why": "Mostrar em tela a narração: E a Pri tá com iPhone, você com Android:",
+          "attention": {
+            "target": "Pri"
+          },
+          "actions": [
+            {
+              "clip": "leo_mostra_android",
+              "technique": "skeletal_rig",
+              "what": "Mostra seu celular voltado para Pri esperando solução",
+              "tStart": 19,
+              "tEnd": 21.4,
+              "why": "Representar exatamente a frase: E a Pri tá com iPhone, você com Android:"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "narrated",
+          "emotion": "preocupada",
+          "intent": "Levanta seu celular comparando a entrada com o de Léo",
+          "why": "Mostrar em tela a narração: E a Pri tá com iPhone, você com Android:",
+          "attention": {
+            "target": "Léo"
+          },
+          "actions": [
+            {
+              "clip": "pri_mostra_iphone",
+              "technique": "skeletal_rig",
+              "what": "Levanta seu celular comparando a entrada com o de Léo",
+              "tStart": 19,
+              "tEnd": 21.4,
+              "why": "Representar exatamente a frase: E a Pri tá com iPhone, você com Android:"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 1% vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s08",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 1% vermelho",
+              "tStart": 19,
+              "tEnd": 21.4,
+              "why": "Acompanhar a progressão da bateria em s08"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Pri",
+        "tStart": 19,
+        "tEnd": 21.4,
+        "purpose": "Abrir o quadro para mostrar Pri e Léo lado a lado com celulares diferentes",
+        "easing": "ease_in_out",
+        "intensity": 0.66
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 21.4,
+      "tEnd": 23.6,
+      "scene": "s09",
+      "shows": "Léo e Pri balançam a cabeça negativamente enquanto tentam aproximar um cabo torto que não encaixa em nenhum dos celulares.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "desanimado",
+          "intent": "Balança a cabeça negativamente baixando a mão com o cabo errado",
+          "why": "Mostrar em tela a narração: nenhum cabo serve.",
+          "attention": {
+            "target": "Pri"
+          },
+          "actions": [
+            {
+              "clip": "leo_cabo_nao_serve",
+              "technique": "skeletal_rig",
+              "what": "Balança a cabeça negativamente baixando a mão com o cabo errado",
+              "tStart": 21.4,
+              "tEnd": 23.6,
+              "why": "Representar exatamente a frase: nenhum cabo serve."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "listener",
+          "emotion": "frustrada",
+          "intent": "Encolhe os ombros balançando a cabeça em negativa",
+          "why": "Mostrar em tela a narração: nenhum cabo serve.",
+          "attention": {
+            "target": "Léo"
+          },
+          "actions": [
+            {
+              "clip": "pri_nega_cabo",
+              "technique": "skeletal_rig",
+              "what": "Encolhe os ombros balançando a cabeça em negativa",
+              "tStart": 21.4,
+              "tEnd": 23.6,
+              "why": "Representar exatamente a frase: nenhum cabo serve."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 1% vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s09",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 1% vermelho",
+              "tStart": 21.4,
+              "tEnd": 23.6,
+              "why": "Acompanhar a progressão da bateria em s09"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Léo",
+        "tStart": 21.4,
+        "tEnd": 23.6,
+        "purpose": "Focar na tentativa frustrada de encaixar o cabo errado",
+        "easing": "ease_in_out",
+        "intensity": 0.57
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 23.6,
+      "tEnd": 25.85,
+      "scene": "s10",
+      "shows": "O contador 3D zera para 0% em vermelho escuro; Léo e Pri murcham os ombros e baixam a cabeça no corredor escuro sob contraluz azul.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "derrotado",
+          "intent": "Murcha os ombros e abaixa a cabeça sem energia",
+          "why": "Mostrar em tela a narração: Ficar incomunicável no escuro é o pior perrengue que existe.",
+          "attention": {
+            "target": "Pri"
+          },
+          "actions": [
+            {
+              "clip": "leo_murcha_0pct",
+              "technique": "skeletal_rig",
+              "what": "Murcha os ombros e abaixa a cabeça sem energia",
+              "tStart": 23.6,
+              "tEnd": 25.85,
+              "why": "Representar exatamente a frase: Ficar incomunicável no escuro é o pior perrengue que existe."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "listener",
+          "emotion": "abatida",
+          "intent": "Abaixa os braços e o queixo com o celular apagado",
+          "why": "Mostrar em tela a narração: Ficar incomunicável no escuro é o pior perrengue que existe.",
+          "attention": {
+            "target": "Léo"
+          },
+          "actions": [
+            {
+              "clip": "pri_murcha_0pct",
+              "technique": "skeletal_rig",
+              "what": "Abaixa os braços e o queixo com o celular apagado",
+              "tStart": 23.6,
+              "tEnd": 25.85,
+              "why": "Representar exatamente a frase: Ficar incomunicável no escuro é o pior perrengue que existe."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 0% apagado em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s10",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 0% apagado",
+              "tStart": 23.6,
+              "tEnd": 25.85,
+              "why": "Acompanhar a progressão da bateria em s10"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "ContadorBateria",
+        "tStart": 23.6,
+        "tEnd": 25.85,
+        "purpose": "Subir dos personagens derrotados até o 0% dramático",
+        "easing": "ease_out",
+        "intensity": 0.48
+      }
+    },
+    {
+      "id": "s11",
+      "tStart": 25.85,
+      "tEnd": 28.48,
+      "scene": "s11",
+      "shows": "Um feixe dourado ilumina Pri; ela abre um sorriso confiante e ergue o braço apontando para a direita onde entra a solução.",
+      "motion": {
+        "Léo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pri": {
+          "role": "narrated",
+          "emotion": "confiante",
+          "intent": "Abre um sorriso confiante e ergue o braço direito anunciando a virada",
+          "why": "Mostrar em tela a narração: Até a Pri puxar a solução que já vem pronta pra tudo.",
+          "attention": {
+            "target": "Léo"
+          },
+          "actions": [
+            {
+              "clip": "pri_virada_dourada",
+              "technique": "skeletal_rig",
+              "what": "Abre um sorriso confiante e ergue o braço direito anunciando a virada",
+              "tStart": 25.85,
+              "tEnd": 28.48,
+              "why": "Representar exatamente a frase: Até a Pri puxar a solução que já vem pronta pra tudo."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 0% -> brilho dourado em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s11",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 0% -> brilho dourado",
+              "tStart": 25.85,
+              "tEnd": 28.48,
+              "why": "Acompanhar a progressão da bateria em s11"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Produto oficial entra somente na virada aos 28.48s",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Pri",
+        "tStart": 25.85,
+        "tEnd": 28.48,
+        "purpose": "Virada de energia iluminando Pri sorrindo confiante",
+        "easing": "punch_out",
+        "intensity": 0.79
+      }
+    },
+    {
+      "id": "s12",
+      "tStart": 28.48,
+      "tEnd": 31,
+      "scene": "s12",
+      "shows": "Cenário muda para estúdio iluminado exibindo a foto oficial original completa do Power Bank 20000mAh sem cortes; Léo olha admirado ao lado.",
+      "motion": {
+        "Léo": {
+          "role": "listener",
+          "emotion": "maravilhado",
+          "intent": "Vira o rosto para a vitrine oficial e abre um sorriso de alívio",
+          "why": "Mostrar em tela a narração: Esse carregador portátil de vinte mil miliamperes",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "leo_admira_powerbank",
+              "technique": "skeletal_rig",
+              "what": "Vira o rosto para a vitrine oficial e abre um sorriso de alívio",
+              "tStart": 28.48,
+              "tEnd": 31,
+              "why": "Representar exatamente a frase: Esse carregador portátil de vinte mil miliamperes"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 50% verde subindo em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s12",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 50% verde subindo",
+              "tStart": 28.48,
+              "tEnd": 31,
+              "why": "Acompanhar a progressão da bateria em s12"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s12",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 28.48,
+              "tEnd": 31,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Vitrine",
+        "tStart": 28.48,
+        "tEnd": 31,
+        "purpose": "Hero shot elegante revelando a foto oficial inteira do Power Bank",
+        "easing": "ease_in_out",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s13",
+      "tStart": 31,
+      "tEnd": 33.45,
+      "scene": "s13",
+      "shows": "Luz quente acende atrás da foto oficial do Power Bank; Pri se aproxima com expressão curiosa levantando o dedo indicador para revelar o segredo.",
+      "motion": {
+        "Léo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pri": {
+          "role": "narrated",
+          "emotion": "empolgada",
+          "intent": "Levanta o indicador direito convidando o espectador a ver o segredo",
+          "why": "Mostrar em tela a narração: salva qualquer apagão. O segredo?",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "pri_revela_segredo",
+              "technique": "skeletal_rig",
+              "what": "Levanta o indicador direito convidando o espectador a ver o segredo",
+              "tStart": 31,
+              "tEnd": 33.45,
+              "why": "Representar exatamente a frase: salva qualquer apagão. O segredo?"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 75% verde em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s13",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 75% verde",
+              "tStart": 31,
+              "tEnd": 33.45,
+              "why": "Acompanhar a progressão da bateria em s13"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s13",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 31,
+              "tEnd": 33.45,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Vitrine",
+        "tStart": 31,
+        "tEnd": 33.45,
+        "purpose": "Aproximar em contra-plongée para gerar curiosidade sobre o segredo",
+        "easing": "ease_in",
+        "intensity": 0.61
+      }
+    },
+    {
+      "id": "s14",
+      "tStart": 33.45,
+      "tEnd": 35.95,
+      "scene": "s14",
+      "shows": "Close nítido na foto oficial mostrando a traseira do Power Bank com os 4 cabos embutidos (Lightning, USB-C, Micro USB, USB-A) enquanto Pri aponta para eles.",
+      "motion": {
+        "Léo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pri": {
+          "role": "narrated",
+          "emotion": "entusiasmada",
+          "intent": "Aponta diretamente para os quatro cabos embutidos na foto oficial",
+          "why": "Mostrar em tela a narração: Ele já tem quatro cabos embutidos na traseira!",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "pri_aponta_4_cabos",
+              "technique": "skeletal_rig",
+              "what": "Aponta diretamente para os quatro cabos embutidos na foto oficial",
+              "tStart": 33.45,
+              "tEnd": 35.95,
+              "why": "Representar exatamente a frase: Ele já tem quatro cabos embutidos na traseira!"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 75% verde em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s14",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 75% verde",
+              "tStart": 33.45,
+              "tEnd": 35.95,
+              "why": "Acompanhar a progressão da bateria em s14"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s14",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 33.45,
+              "tEnd": 35.95,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Vitrine",
+        "tStart": 33.45,
+        "tEnd": 35.95,
+        "purpose": "Destacar a foto oficial com os 4 cabos embutidos na traseira",
+        "easing": "ease_out",
+        "intensity": 0.53
+      }
+    },
+    {
+      "id": "s15",
+      "tStart": 35.95,
+      "tEnd": 38.4,
+      "scene": "s15",
+      "shows": "Léo e Pri seguram seus celulares acesos com brilho verde de recarga lado a lado com a foto oficial inteira do Power Bank.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "aliviado",
+          "intent": "Ergue o celular aceso com sorriso largo ao lado da vitrine",
+          "why": "Mostrar em tela a narração: Funciona no iPhone, no Android e ainda carrega",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "leo_android_carregando",
+              "technique": "skeletal_rig",
+              "what": "Ergue o celular aceso com sorriso largo ao lado da vitrine",
+              "tStart": 35.95,
+              "tEnd": 38.4,
+              "why": "Representar exatamente a frase: Funciona no iPhone, no Android e ainda carrega"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "listener",
+          "emotion": "feliz",
+          "intent": "Mostra o celular dela carregando e acena positivamente",
+          "why": "Mostrar em tela a narração: Funciona no iPhone, no Android e ainda carrega",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "pri_iphone_carregando",
+              "technique": "skeletal_rig",
+              "what": "Mostra o celular dela carregando e acena positivamente",
+              "tStart": 35.95,
+              "tEnd": 38.4,
+              "why": "Representar exatamente a frase: Funciona no iPhone, no Android e ainda carrega"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 85% verde em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s15",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 85% verde",
+              "tStart": 35.95,
+              "tEnd": 38.4,
+              "why": "Acompanhar a progressão da bateria em s15"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s15",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 35.95,
+              "tEnd": 38.4,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Léo",
+        "tStart": 35.95,
+        "tEnd": 38.4,
+        "purpose": "Alternar ângulo mostrando os dois celulares carregando ao lado do produto",
+        "easing": "ease_in_out",
+        "intensity": 0.84
+      }
+    },
+    {
+      "id": "s16",
+      "tStart": 38.4,
+      "tEnd": 40.9,
+      "scene": "s16",
+      "shows": "Foto oficial real em primeiro plano destacando o display digital 25 50 75 100 nítido e sem cabos soltos ao redor.",
+      "motion": {
+        "Léo": {
+          "role": "listener",
+          "emotion": "satisfeito",
+          "intent": "Observa o visor digital na vitrine acenando com a cabeça",
+          "why": "Mostrar em tela a narração: sem fio solto. E o visor digital mostra na hora",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "leo_confere_visor",
+              "technique": "skeletal_rig",
+              "what": "Observa o visor digital na vitrine acenando com a cabeça",
+              "tStart": 38.4,
+              "tEnd": 40.9,
+              "why": "Representar exatamente a frase: sem fio solto. E o visor digital mostra na hora"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 100% verde em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s16",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 100% verde",
+              "tStart": 38.4,
+              "tEnd": 40.9,
+              "why": "Acompanhar a progressão da bateria em s16"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s16",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 38.4,
+              "tEnd": 40.9,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Vitrine",
+        "tStart": 38.4,
+        "tEnd": 40.9,
+        "purpose": "Focar na foto oficial destacando o visor digital 25 50 75 100",
+        "easing": "ease_in_out",
+        "intensity": 0.75
+      }
+    },
+    {
+      "id": "s17",
+      "tStart": 40.9,
+      "tEnd": 43.3,
+      "scene": "s17",
+      "shows": "Contador 3D explode em verde vibrante marcando 100% enquanto Léo ergue os dois braços comemorando ao lado da foto oficial.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "radiante",
+          "intent": "Ergue os braços comemorando a carga em 100%",
+          "why": "Mostrar em tela a narração: se tá em cem por cento. Cabe no bolso,",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "leo_comemora_100pct",
+              "technique": "skeletal_rig",
+              "what": "Ergue os braços comemorando a carga em 100%",
+              "tStart": 40.9,
+              "tEnd": 43.3,
+              "why": "Representar exatamente a frase: se tá em cem por cento. Cabe no bolso,"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 100% verde brilhante em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s17",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 100% verde brilhante",
+              "tStart": 40.9,
+              "tEnd": 43.3,
+              "why": "Acompanhar a progressão da bateria em s17"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s17",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 40.9,
+              "tEnd": 43.3,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "ContadorBateria",
+        "tStart": 40.9,
+        "tEnd": 43.3,
+        "purpose": "Celebrar o contador 3D batendo 100% verde brilhante",
+        "easing": "ease_out",
+        "intensity": 0.66
+      }
+    },
+    {
+      "id": "s18",
+      "tStart": 43.3,
+      "tEnd": 46.05,
+      "scene": "s18",
+      "shows": "Uma mochila 3D aparece ao lado da foto oficial do Power Bank na bancada iluminada; Léo dá um pulo leve de alívio batendo palmas.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "animado",
+          "intent": "Dá um pulo curto de alívio ao lado da mochila e da vitrine",
+          "why": "Mostrar em tela a narração: vai na mochila e te tira do sufoco em segundos.",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "leo_pulo_mochila",
+              "technique": "skeletal_rig",
+              "what": "Dá um pulo curto de alívio ao lado da mochila e da vitrine",
+              "tStart": 43.3,
+              "tEnd": 46.05,
+              "why": "Representar exatamente a frase: vai na mochila e te tira do sufoco em segundos."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 100% verde em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s18",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 100% verde",
+              "tStart": 43.3,
+              "tEnd": 46.05,
+              "why": "Acompanhar a progressão da bateria em s18"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s18",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 43.3,
+              "tEnd": 46.05,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Léo",
+        "tStart": 43.3,
+        "tEnd": 46.05,
+        "purpose": "Abrir para mostrar a mochila de emergência na bancada e o pulo de alívio",
+        "easing": "ease_in_out",
+        "intensity": 0.57
+      }
+    },
+    {
+      "id": "s19",
+      "tStart": 46.05,
+      "tEnd": 48.9,
+      "scene": "s19",
+      "shows": "Léo e Pri acenam positivamente juntos sob luz dourada quente com a foto oficial do Power Bank centralizada e inteira entre eles.",
+      "motion": {
+        "Léo": {
+          "role": "listener",
+          "emotion": "convicto",
+          "intent": "Acena com a cabeça concordando olhando para a câmera",
+          "why": "Mostrar em tela a narração: Quem já ficou sem bateria na rua sabe que isso aqui não é luxo.",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "leo_concorda_final",
+              "technique": "skeletal_rig",
+              "what": "Acena com a cabeça concordando olhando para a câmera",
+              "tStart": 46.05,
+              "tEnd": 48.9,
+              "why": "Representar exatamente a frase: Quem já ficou sem bateria na rua sabe que isso aqui não é luxo."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "narrated",
+          "emotion": "convicta",
+          "intent": "Faz gesto firme de aprovação apontando para a vitrine",
+          "why": "Mostrar em tela a narração: Quem já ficou sem bateria na rua sabe que isso aqui não é luxo.",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "pri_aprova_produto",
+              "technique": "skeletal_rig",
+              "what": "Faz gesto firme de aprovação apontando para a vitrine",
+              "tStart": 46.05,
+              "tEnd": 48.9,
+              "why": "Representar exatamente a frase: Quem já ficou sem bateria na rua sabe que isso aqui não é luxo."
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 100% verde em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s19",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 100% verde",
+              "tStart": 46.05,
+              "tEnd": 48.9,
+              "why": "Acompanhar a progressão da bateria em s19"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s19",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 46.05,
+              "tEnd": 48.9,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Pri",
+        "tStart": 46.05,
+        "tEnd": 48.9,
+        "purpose": "Contra-plongée heróico do casal aprovando o produto antes do alerta",
+        "easing": "ease_in_out",
+        "intensity": 0.48
+      }
+    },
+    {
+      "id": "s20",
+      "tStart": 48.9,
+      "tEnd": 50.6,
+      "scene": "s20",
+      "shows": "A luz do estúdio pisca em alerta vermelho-âmbar; Léo arregala os olhos olhando para cima assustado.",
+      "motion": {
+        "Léo": {
+          "role": "narrated",
+          "emotion": "assustado",
+          "intent": "Olha bruscamente para o teto quando a luz volta a piscar",
+          "why": "Mostrar em tela a narração: Só que antes do próximo apagão,",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "leo_alerta_pisca",
+              "technique": "skeletal_rig",
+              "what": "Olha bruscamente para o teto quando a luz volta a piscar",
+              "tStart": 48.9,
+              "tEnd": 50.6,
+              "why": "Representar exatamente a frase: Só que antes do próximo apagão,"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pri": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe ALERTA vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s20",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo ALERTA vermelho",
+              "tStart": 48.9,
+              "tEnd": 50.6,
+              "why": "Acompanhar a progressão da bateria em s20"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s20",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 48.9,
+              "tEnd": 50.6,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Léo",
+        "tStart": 48.9,
+        "tEnd": 50.6,
+        "purpose": "Quebra brusca de clima preparando o grito desesperado do CTA",
+        "easing": "punch_out",
+        "intensity": 0.79
+      }
+    },
+    {
+      "id": "s21",
+      "tStart": 50.6,
+      "tEnd": 52.14,
+      "scene": "s21",
+      "shows": "Close rápido em Pri enchendo o peito, arregalando os olhos e virando direto para a câmera pronta para gritar.",
+      "motion": {
+        "Léo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pri": {
+          "role": "narrated",
+          "emotion": "alarmada",
+          "intent": "Vira de frente para a câmera abrindo os olhos em alerta",
+          "why": "Mostrar em tela a narração: olha o recado da Pri!",
+          "attention": {
+            "target": "Vitrine"
+          },
+          "actions": [
+            {
+              "clip": "pri_prepara_grito",
+              "technique": "skeletal_rig",
+              "what": "Vira de frente para a câmera abrindo os olhos em alerta",
+              "tStart": 50.6,
+              "tEnd": 52.14,
+              "why": "Representar exatamente a frase: olha o recado da Pri!"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe ALERTA vermelho em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s21",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo ALERTA vermelho",
+              "tStart": 50.6,
+              "tEnd": 52.14,
+              "why": "Acompanhar a progressão da bateria em s21"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s21",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 50.6,
+              "tEnd": 52.14,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Pri",
+        "tStart": 50.6,
+        "tEnd": 52.14,
+        "purpose": "Virada rápida para o rosto da Pri antes do grito",
+        "easing": "punch_out",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s22",
+      "tStart": 52.14,
+      "tEnd": 55,
+      "scene": "s22",
+      "shows": "Pri recua o tronco, abre os dois braços em desespero e grita apavorada olhando direto para a câmera com mandíbula sincronizada e luz de alerta vermelha.",
+      "motion": {
+        "Léo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pri": {
+          "role": "speaker",
+          "emotion": "desesperada",
+          "intent": "Recua o tronco, abre os braços e grita desesperada para a câmera",
+          "why": "Mostrar em tela a narração: SOCORRO! NÃO FICA NO ESCURO SEM BATERIA!",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "pri_grito_desesperado_cta",
+              "technique": "skeletal_rig",
+              "what": "Recua o tronco, abre os braços e grita desesperada para a câmera",
+              "tStart": 52.14,
+              "tEnd": 55,
+              "why": "Representar exatamente a frase: SOCORRO! NÃO FICA NO ESCURO SEM BATERIA!"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 0%! em vermelho no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s22",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 0%! vermelho",
+              "tStart": 52.14,
+              "tEnd": 55,
+              "why": "Acompanhar a progressão da bateria em s22"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Plano fechado concentrado no grito da Pri; a foto oficial aparece no plano anterior (s21) e retorna no plano seguinte (s23).",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Pri",
+        "tStart": 52.14,
+        "tEnd": 55,
+        "purpose": "Transmitir urgência máxima no grito desesperado da Pri",
+        "easing": "punch_out",
+        "intensity": 0.61
+      }
+    },
+    {
+      "id": "s23",
+      "tStart": 55,
+      "tEnd": 57.74,
+      "scene": "s23",
+      "shows": "Pri aponta enfaticamente para baixo (onde fica o carrinho laranja) mantendo expressão desesperada ao lado da foto oficial completa do Power Bank 20000mAh.",
+      "motion": {
+        "Léo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pri": {
+          "role": "speaker",
+          "emotion": "desesperada",
+          "intent": "Aponta enfaticamente para baixo indicando o carrinho enquanto grita o CTA",
+          "why": "Mostrar em tela a narração: TOCA EM POWER BANK AQUI EMBAIXO, AGORA!",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "pri_aponta_carrinho_cta",
+              "technique": "skeletal_rig",
+              "what": "Aponta enfaticamente para baixo indicando o carrinho enquanto grita o CTA",
+              "tStart": 55,
+              "tEnd": 57.74,
+              "why": "Representar exatamente a frase: TOCA EM POWER BANK AQUI EMBAIXO, AGORA!"
+            }
+          ],
+          "rest": "Assenta suavemente com respiração discreta e pés apoiados no chão.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "ContadorBateria": {
+          "role": "environment",
+          "emotion": "informativo",
+          "intent": "Exibe 100% + CTA em destaque 3D no fundo",
+          "why": "Reforçar visualmente o desafio de bateria em 2ª pessoa",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "counter_s23",
+              "technique": "object_transform",
+              "what": "Pulsa suavemente exibindo 100% + CTA",
+              "tStart": 55,
+              "tEnd": 57.74,
+              "why": "Acompanhar a progressão da bateria em s23"
+            }
+          ],
+          "rest": "Mantém leitura limpa e contraste alto."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "destaque",
+          "intent": "Exibe foto oficial original completa do Power Bank 20000mAh sem cortes",
+          "why": "Mostrar o produto real exatamente como no anúncio oficial",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_s23",
+              "technique": "object_transform",
+              "what": "Flutua com micro-balanço elegante exibindo a foto oficial completa",
+              "tStart": 55,
+              "tEnd": 57.74,
+              "why": "Manter o produto vivo e legível sem cortar bordas"
+            }
+          ],
+          "rest": "Centralizada dentro da zona segura."
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Pri",
+        "tStart": 55,
+        "tEnd": 57.74,
+        "purpose": "Fechar o CTA com Pri apontando para baixo ao lado da foto oficial completa",
+        "easing": "punch_out",
+        "intensity": 0.53
+      }
+    }
+  ],
+  "narrationCoverage": [
+    {
+      "beatId": "s01",
+      "phrase": "Caiu a luz aí e seu celular tá em quatro por cento!",
+      "visualAction": "A luz da sala apaga ficando azul-escura; Léo segura o celular iluminando o rosto assustado enquanto o contador 3D gigante atrás marca 4% em vermelho.",
+      "verified": true
+    },
+    {
+      "beatId": "s02",
+      "phrase": "Você acha que aguenta a noite inteira? Olha o que acontece.",
+      "visualAction": "Léo abaixa o celular perto do peito tentando economizar bateria enquanto Pri entra pela direita acendendo uma lanterninha fraca.",
+      "verified": true
+    },
+    {
+      "beatId": "s03",
+      "phrase": "Em dez minutos o contador já despenca pra três por cento.",
+      "visualAction": "O contador 3D gigante cai de 4% para 3% com pulso vermelho; Léo olha para cima e leva a mão direita à testa em desespero.",
+      "verified": true
+    },
+    {
+      "beatId": "s04",
+      "phrase": "Você corre pra tomada, mas não tem um pingo de energia.",
+      "visualAction": "Léo inclina o corpo em direção à tomada na parede, tenta encaixar o plugue do carregador comum e sacode a mão ao ver que não há energia.",
+      "verified": true
+    },
+    {
+      "beatId": "s05",
+      "phrase": "Pior: você pega um power bank velho e esqueceu o cabo!",
+      "visualAction": "Léo ergue uma caixinha genérica velha cinza na mão esquerda e abre a mão direita vazia procurando um cabo inexistente, enquanto o contador cai para 2%.",
+      "verified": true
+    },
+    {
+      "beatId": "s06",
+      "phrase": "Aí você sai no corredor escuro pra pedir ajuda no WhatsApp.",
+      "visualAction": "Troca de cenário para corredor/calçada noturna azul-escura com postes apagados; Léo ergue o celular bem alto procurando sinal para mandar mensagem.",
+      "verified": true
+    },
+    {
+      "beatId": "s07",
+      "phrase": "Mas o celular cai pra um por cento bem na hora do Pix.",
+      "visualAction": "Contador 3D despenca para 1% gigante em vermelho pulsante; Léo arregala os olhos e segura o celular com as duas mãos em choque.",
+      "verified": true
+    },
+    {
+      "beatId": "s08",
+      "phrase": "E a Pri tá com iPhone, você com Android:",
+      "visualAction": "Pri para ao lado de Léo segurando seu celular enquanto Léo mostra o dele, evidenciando dois celulares diferentes no corredor escuro.",
+      "verified": true
+    },
+    {
+      "beatId": "s09",
+      "phrase": "nenhum cabo serve.",
+      "visualAction": "Léo e Pri balançam a cabeça negativamente enquanto tentam aproximar um cabo torto que não encaixa em nenhum dos celulares.",
+      "verified": true
+    },
+    {
+      "beatId": "s10",
+      "phrase": "Ficar incomunicável no escuro é o pior perrengue que existe.",
+      "visualAction": "O contador 3D zera para 0% em vermelho escuro; Léo e Pri murcham os ombros e baixam a cabeça no corredor escuro sob contraluz azul.",
+      "verified": true
+    },
+    {
+      "beatId": "s11",
+      "phrase": "Até a Pri puxar a solução que já vem pronta pra tudo.",
+      "visualAction": "Um feixe dourado ilumina Pri; ela abre um sorriso confiante e ergue o braço apontando para a direita onde entra a solução.",
+      "verified": true
+    },
+    {
+      "beatId": "s12",
+      "phrase": "Esse carregador portátil de vinte mil miliamperes",
+      "visualAction": "Cenário muda para estúdio iluminado exibindo a foto oficial original completa do Power Bank 20000mAh sem cortes; Léo olha admirado ao lado.",
+      "verified": true
+    },
+    {
+      "beatId": "s13",
+      "phrase": "salva qualquer apagão. O segredo?",
+      "visualAction": "Luz quente acende atrás da foto oficial do Power Bank; Pri se aproxima com expressão curiosa levantando o dedo indicador para revelar o segredo.",
+      "verified": true
+    },
+    {
+      "beatId": "s14",
+      "phrase": "Ele já tem quatro cabos embutidos na traseira!",
+      "visualAction": "Close nítido na foto oficial mostrando a traseira do Power Bank com os 4 cabos embutidos (Lightning, USB-C, Micro USB, USB-A) enquanto Pri aponta para eles.",
+      "verified": true
+    },
+    {
+      "beatId": "s15",
+      "phrase": "Funciona no iPhone, no Android e ainda carrega",
+      "visualAction": "Léo e Pri seguram seus celulares acesos com brilho verde de recarga lado a lado com a foto oficial inteira do Power Bank.",
+      "verified": true
+    },
+    {
+      "beatId": "s16",
+      "phrase": "sem fio solto. E o visor digital mostra na hora",
+      "visualAction": "Foto oficial real em primeiro plano destacando o display digital 25 50 75 100 nítido e sem cabos soltos ao redor.",
+      "verified": true
+    },
+    {
+      "beatId": "s17",
+      "phrase": "se tá em cem por cento. Cabe no bolso,",
+      "visualAction": "Contador 3D explode em verde vibrante marcando 100% enquanto Léo ergue os dois braços comemorando ao lado da foto oficial.",
+      "verified": true
+    },
+    {
+      "beatId": "s18",
+      "phrase": "vai na mochila e te tira do sufoco em segundos.",
+      "visualAction": "Uma mochila 3D aparece ao lado da foto oficial do Power Bank na bancada iluminada; Léo dá um pulo leve de alívio batendo palmas.",
+      "verified": true
+    },
+    {
+      "beatId": "s19",
+      "phrase": "Quem já ficou sem bateria na rua sabe que isso aqui não é luxo.",
+      "visualAction": "Léo e Pri acenam positivamente juntos sob luz dourada quente com a foto oficial do Power Bank centralizada e inteira entre eles.",
+      "verified": true
+    },
+    {
+      "beatId": "s20",
+      "phrase": "Só que antes do próximo apagão,",
+      "visualAction": "A luz do estúdio pisca em alerta vermelho-âmbar; Léo arregala os olhos olhando para cima assustado.",
+      "verified": true
+    },
+    {
+      "beatId": "s21",
+      "phrase": "olha o recado da Pri!",
+      "visualAction": "Close rápido em Pri enchendo o peito, arregalando os olhos e virando direto para a câmera pronta para gritar.",
+      "verified": true
+    },
+    {
+      "beatId": "s22",
+      "phrase": "SOCORRO! NÃO FICA NO ESCURO SEM BATERIA!",
+      "visualAction": "Pri recua o tronco, abre os dois braços em desespero e grita apavorada olhando direto para a câmera com mandíbula sincronizada e luz de alerta vermelha.",
+      "verified": true
+    },
+    {
+      "beatId": "s23",
+      "phrase": "TOCA EM POWER BANK AQUI EMBAIXO, AGORA!",
+      "visualAction": "Pri aponta enfaticamente para baixo (onde fica o carrinho laranja) mantendo expressão desesperada ao lado da foto oficial completa do Power Bank 20000mAh.",
+      "verified": true
+    }
+  ]
+}

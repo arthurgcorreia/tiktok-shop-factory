@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "power-bank-20000mah-cabos-3d-v1",
+  "productCategory": "gadgets",
+  "selectedStyle": "desafio-curiosidade-absurda",
+  "recentDeliveriesChecked": [
+    "barbeador-luatek-daling-3d-v1",
+    "probiotico-brightpet-caes-3d-v2",
+    "enxaguante-royal-echo-id-3d-v2",
+    "mascara-pes-lanbena-3d-v1",
+    "mascara-dormir-fone-bluetooth-3d-v2"
+  ],
+  "candidates": [
+    {
+      "styleId": "desafio-curiosidade-absurda",
+      "scores": {
+        "product_fit": 5,
+        "hook_strength": 5,
+        "product_clarity": 5,
+        "production_cost_risk": 5,
+        "recent_variety": 5,
+        "feedback_history": 4
+      },
+      "weightedScore": 98,
+      "notes": "Encaixe perfeito para gadgets e perrengue de 4% de bateria no apagao em 2a pessoa; status ready, quebra a repeticao das ultimas 5 entregas cotidianas e permite contador de bateria em cena com cortes de 1.5-2.5s."
+    },
+    {
+      "styleId": "maquete-diorama-explicativo",
+      "scores": {
+        "product_fit": 4,
+        "hook_strength": 4,
+        "product_clarity": 4,
+        "production_cost_risk": 4,
+        "recent_variety": 4,
+        "feedback_history": 4
+      },
+      "weightedScore": 80,
+      "notes": "Funciona bem para explicar carga e cabos, mas e menos urgente no gancho de 2s do que o desafio de sobreviver ao apagao com 4% de bateria e exige cuidado extra para nao modelar o produto."
+    },
+    {
+      "styleId": "clay-bonequinhos-cotidiano",
+      "scores": {
+        "product_fit": 4,
+        "hook_strength": 4,
+        "product_clarity": 4,
+        "production_cost_risk": 5,
+        "recent_variety": 1,
+        "feedback_history": 4
+      },
+      "weightedScore": 74,
+      "notes": "Padrao seguro e aprovado pelo Arthur, mas foi usado nas ultimas 5 entregas seguidas (variedade 1/5) e gadgets pede ritmo de desafio mais agil."
+    },
+    {
+      "styleId": "chibi-escalada-comica",
+      "scores": {
+        "product_fit": 3,
+        "hook_strength": 4,
+        "product_clarity": 3,
+        "production_cost_risk": 2,
+        "recent_variety": 5,
+        "feedback_history": 3
+      },
+      "weightedScore": 67,
+      "notes": "Estilo needs_components (exige expr_eyelids_rig_v1 e light_three_point_rim_v1 novos), elevando risco/custo frente a um estilo ready de aderencia maior para gadgets."
+    }
+  ],
+  "justification": "Escolhido desafio-curiosidade-absurda (98/100) porque e o unico estilo ready focado em gadgets com narrativa direta em 2a pessoa e contador visual de bateria caindo (4% -> 1%) num apagao, quebrando a repeticao das ultimas 5 entregas de cotidiano sem abrir mao do elenco aprovado char_clay_bonequinho_v1 rigado.",
+  "pacingPlan": {
+    "targetShotSecondsMin": 1.5,
+    "targetShotSecondsMax": 2.8,
+    "sceneChangeBeforeSeconds": 12,
+    "notes": "20 planos curtos entre 1.5s e 2.8s alternando angulos (close, aberto, detalhe, plongee, contra-plongee), com troca de cenario da sala no apagao para a rua/corredor de emergencia aos 11s e para o estudio do produto aos 24s."
+  },
+  "lightingPlan": {
+    "threePointLighting": true,
+    "notes": "Iluminacao de 3 pontos obrigatoria em todos os planos: key light quente/fria no rosto do personagem, fill light suave para abrir sombras sem chapar e rim/back light forte recortando a silhueta do bonequinho do fundo."
+  }
+}

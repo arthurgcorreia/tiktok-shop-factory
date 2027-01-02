@@ -1,0 +1,1073 @@
+{
+  "version": 1,
+  "slug": "power-bank-20000mah-cabos-3d-v1",
+  "status": "ready",
+  "castFormat": "clay_bonequinhos",
+  "skeletalAnimation": true,
+  "styleId": "desafio-curiosidade-absurda",
+  "product": {
+    "name": "Carregador Portátil Power Bank 20000mAh 3.1A com 4 Cabos Embutidos e Display Digital Preto",
+    "productId": "7707000249759321365",
+    "productUrl": "https://www.tiktok.com/@n3rooo1/video/7707000249759321365",
+    "referenceUrl": "https://www.tiktok.com/@n3rooo1/video/7707000249759321365",
+    "referenceViews": 298906,
+    "referenceLikes": 23643,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "2d",
+    "referenceEvidence": "Referência #03 do garimpo de 01/01/2027 (@n3rooo1): 23.643 curtidas verificadas via yt-dlp/TikWM, 298.906 views, isECVideo=1, ícone de carrinho laranja do TikTok Shop e animação 2D.",
+    "painPoint": "Ficar sem bateria durante um apagão ou na rua, sem energia na tomada e sem cabo compatível para iPhone e Android.",
+    "solutionRole": "Power bank de 20000mAh 3.1A com 4 cabos embutidos (Lightning, USB-C, Micro USB e USB-A) e visor digital de carga.",
+    "realMediaSources": [
+      "assets/product/power-bank-20000mah-cabos-3d-v1/original_01.jpg",
+      "assets/product/power-bank-20000mah-cabos-3d-v1/original_02.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Desafio em 2ª pessoa: tentar sobreviver a um apagão com apenas 4% de bateria no celular, passando pela tomada morta e pelo corredor escuro até a Pri revelar o Power Bank de 20000mAh com 4 cabos embutidos.",
+    "relatabilityHook": "Caiu a luz aí e seu celular tá em quatro por cento!",
+    "universalAudience": "Qualquer pessoa que já passou sufoco sem bateria no apagão, na rua ou sem o cabo certo.",
+    "setting": "Sala de casa no apagão (0-13.58s), corredor noturno escuro (13.58-28.48s) e estúdio de vitrine iluminado com foto oficial real (28.48-57.74s).",
+    "conflict": "A bateria cai de 4% para 0% em minutos, a tomada não tem energia, o power bank velho não tem cabo e iPhone/Android usam entradas diferentes.",
+    "turningPoint": "Quando tudo apaga em 0%, um feixe dourado ilumina Pri que puxa a solução com 4 cabos embutidos.",
+    "resolution": "O Power Bank 20000mAh com 4 cabos embutidos e visor digital recarrega iPhone e Android sem fio solto, e Pri grita o CTA desesperada antes do próximo apagão.",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "leo",
+      "name": "Léo",
+      "subjectKind": "clay_bonequinho",
+      "componentId": "char_clay_bonequinho_v1",
+      "variant": "rapaz_cacheado",
+      "role": "protagonist",
+      "personality": "Jovem conectado que entra em pânico quando a bateria chega no vermelho.",
+      "distinctVisuals": "Bonequinho de massinha lisa pele negra, cabelo cacheado, camiseta amarela-mostarda e calça azul-petróleo.",
+      "armature": true,
+      "motionStyle": "skeletal_rig",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_cacheado",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco respira e inclina com o peso da emoção; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira para o celular, contador 3D, tomada e câmera com curvas suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas naturais e olhar direcionado ao alvo de cada beat."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões de susto, frustração, alívio e euforia sincronizadas ao momento."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Gestos esqueléticos motivados sem ombros travados."
+        }
+      ]
+    },
+    {
+      "id": "pri",
+      "name": "Pri",
+      "subjectKind": "clay_bonequinho",
+      "componentId": "char_clay_bonequinho_v1",
+      "variant": "moca_coque",
+      "role": "friend",
+      "personality": "Prática, preparada para emergências e extremamente expressiva no alerta final.",
+      "distinctVisuals": "Bonequinha de massinha lisa pele clara, coque alto avermelhado e moletom roxo.",
+      "armature": true,
+      "motionStyle": "skeletal_rig",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Postura calma na escuta e recuo dramático no grito do CTA."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Acompanha Léo, a vitrine oficial e encara a câmera no CTA."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Piscadas naturais e olhos arregalados no desespero final."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Mandíbula sincronizada ao grito desesperado do CTA."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Aponta para os 4 cabos na vitrine e para o carrinho embaixo no CTA."
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0,
+      "tEnd": 2.27,
+      "shot": "s01",
+      "cameraMove": "zoom_punch em Léo",
+      "action": "A luz da sala apaga ficando azul-escura; Léo segura o celular iluminando o rosto assustado enquanto o contador 3D gigante atrás marca 4% em vermelho.",
+      "summary": "A luz da sala apaga ficando azul-escura; Léo segura o celular iluminando o rosto assustado enquanto o contador 3D gigante atrás marca 4% em vermelho.",
+      "speaker": "Narrador",
+      "voiceText": "Caiu a luz aí e seu celular tá em quatro por cento!",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Léo",
+        "tStart": 0,
+        "tEnd": 2.27,
+        "purpose": "Impacto imediato no susto do apagão com celular em 4%",
+        "easing": "punch_out",
+        "intensity": 0.48
+      }
+    },
+    {
+      "id": "s02",
+      "phase": "setup",
+      "tStart": 2.27,
+      "tEnd": 5.1,
+      "shot": "s02",
+      "cameraMove": "slow_push_in em Léo",
+      "action": "Léo abaixa o celular perto do peito tentando economizar bateria enquanto Pri entra pela direita acendendo uma lanterninha fraca.",
+      "summary": "Léo abaixa o celular perto do peito tentando economizar bateria enquanto Pri entra pela direita acendendo uma lanterninha fraca.",
+      "speaker": "Narrador",
+      "voiceText": "Você acha que aguenta a noite inteira? Olha o que acontece.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Léo",
+        "tStart": 2.27,
+        "tEnd": 5.1,
+        "purpose": "Aproximar enquanto Léo tenta economizar bateria e Pri chega com lanterna",
+        "easing": "ease_in_out",
+        "intensity": 0.79
+      }
+    },
+    {
+      "id": "s03",
+      "phase": "setup",
+      "tStart": 5.1,
+      "tEnd": 7.9,
+      "shot": "s03",
+      "cameraMove": "orbit_subtle em ContadorBateria",
+      "action": "O contador 3D gigante cai de 4% para 3% com pulso vermelho; Léo olha para cima e leva a mão direita à testa em desespero.",
+      "summary": "O contador 3D gigante cai de 4% para 3% com pulso vermelho; Léo olha para cima e leva a mão direita à testa em desespero.",
+      "speaker": "Narrador",
+      "voiceText": "Em dez minutos o contador já despenca pra três por cento.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "ContadorBateria",
+        "tStart": 5.1,
+        "tEnd": 7.9,
+        "purpose": "Destacar em plongée a queda do contador 3D de 4% para 3%",
+        "easing": "ease_in_out",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s04",
+      "phase": "problem",
+      "tStart": 7.9,
+      "tEnd": 10.8,
+      "shot": "s04",
+      "cameraMove": "pan_truck em Léo",
+      "action": "Léo inclina o corpo em direção à tomada na parede, tenta encaixar o plugue do carregador comum e sacode a mão ao ver que não há energia.",
+      "summary": "Léo inclina o corpo em direção à tomada na parede, tenta encaixar o plugue do carregador comum e sacode a mão ao ver que não há energia.",
+      "speaker": "Narrador",
+      "voiceText": "Você corre pra tomada, mas não tem um pingo de energia.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Léo",
+        "tStart": 7.9,
+        "tEnd": 10.8,
+        "purpose": "Acompanhar em contra-plongée a corrida até a tomada apagada",
+        "easing": "ease_out",
+        "intensity": 0.61
+      }
+    },
+    {
+      "id": "s05",
+      "phase": "problem",
+      "tStart": 10.8,
+      "tEnd": 13.58,
+      "shot": "s05",
+      "cameraMove": "focus_rack em Léo",
+      "action": "Léo ergue uma caixinha genérica velha cinza na mão esquerda e abre a mão direita vazia procurando um cabo inexistente, enquanto o contador cai para 2%.",
+      "summary": "Léo ergue uma caixinha genérica velha cinza na mão esquerda e abre a mão direita vazia procurando um cabo inexistente, enquanto o contador cai para 2%.",
+      "speaker": "Narrador",
+      "voiceText": "Pior: você pega um power bank velho e esqueceu o cabo!",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Léo",
+        "tStart": 10.8,
+        "tEnd": 13.58,
+        "purpose": "Fechar no rosto frustrado e na mão vazia sem cabo",
+        "easing": "ease_in_out",
+        "intensity": 0.53
+      }
+    },
+    {
+      "id": "s06",
+      "phase": "escalation",
+      "tStart": 13.58,
+      "tEnd": 16.4,
+      "shot": "s06",
+      "cameraMove": "dolly_out_reveal em Léo",
+      "action": "Troca de cenário para corredor/calçada noturna azul-escura com postes apagados; Léo ergue o celular bem alto procurando sinal para mandar mensagem.",
+      "summary": "Troca de cenário para corredor/calçada noturna azul-escura com postes apagados; Léo ergue o celular bem alto procurando sinal para mandar mensagem.",
+      "speaker": "Narrador",
+      "voiceText": "Aí você sai no corredor escuro pra pedir ajuda no WhatsApp.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Léo",
+        "tStart": 13.58,
+        "tEnd": 16.4,
+        "purpose": "Revelar a troca de cenário para o corredor escuro antes dos 15 segundos",
+        "easing": "ease_out",
+        "intensity": 0.84
+      }
+    },
+    {
+      "id": "s07",
+      "phase": "escalation",
+      "tStart": 16.4,
+      "tEnd": 19,
+      "shot": "s07",
+      "cameraMove": "handheld_drift em Léo",
+      "action": "Contador 3D despenca para 1% gigante em vermelho pulsante; Léo arregala os olhos e segura o celular com as duas mãos em choque.",
+      "summary": "Contador 3D despenca para 1% gigante em vermelho pulsante; Léo arregala os olhos e segura o celular com as duas mãos em choque.",
+      "speaker": "Narrador",
+      "voiceText": "Mas o celular cai pra um por cento bem na hora do Pix.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Léo",
+        "tStart": 16.4,
+        "tEnd": 19,
+        "purpose": "Ligar o contador 1% em alerta ao rosto apavorado de Léo",
+        "easing": "punch_out",
+        "intensity": 0.75
+      }
+    },
+    {
+      "id": "s08",
+      "phase": "escalation",
+      "tStart": 19,
+      "tEnd": 21.4,
+      "shot": "s08",
+      "cameraMove": "tilt_reveal em Pri",
+      "action": "Pri para ao lado de Léo segurando seu celular enquanto Léo mostra o dele, evidenciando dois celulares diferentes no corredor escuro.",
+      "summary": "Pri para ao lado de Léo segurando seu celular enquanto Léo mostra o dele, evidenciando dois celulares diferentes no corredor escuro.",
+      "speaker": "Narrador",
+      "voiceText": "E a Pri tá com iPhone, você com Android:",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Pri",
+        "tStart": 19,
+        "tEnd": 21.4,
+        "purpose": "Abrir o quadro para mostrar Pri e Léo lado a lado com celulares diferentes",
+        "easing": "ease_in_out",
+        "intensity": 0.66
+      }
+    },
+    {
+      "id": "s09",
+      "phase": "escalation",
+      "tStart": 21.4,
+      "tEnd": 23.6,
+      "shot": "s09",
+      "cameraMove": "focus_rack em Léo",
+      "action": "Léo e Pri balançam a cabeça negativamente enquanto tentam aproximar um cabo torto que não encaixa em nenhum dos celulares.",
+      "summary": "Léo e Pri balançam a cabeça negativamente enquanto tentam aproximar um cabo torto que não encaixa em nenhum dos celulares.",
+      "speaker": "Narrador",
+      "voiceText": "nenhum cabo serve.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Léo",
+        "tStart": 21.4,
+        "tEnd": 23.6,
+        "purpose": "Focar na tentativa frustrada de encaixar o cabo errado",
+        "easing": "ease_in_out",
+        "intensity": 0.57
+      }
+    },
+    {
+      "id": "s10",
+      "phase": "climax",
+      "tStart": 23.6,
+      "tEnd": 25.85,
+      "shot": "s10",
+      "cameraMove": "dolly_out_reveal em ContadorBateria",
+      "action": "O contador 3D zera para 0% em vermelho escuro; Léo e Pri murcham os ombros e baixam a cabeça no corredor escuro sob contraluz azul.",
+      "summary": "O contador 3D zera para 0% em vermelho escuro; Léo e Pri murcham os ombros e baixam a cabeça no corredor escuro sob contraluz azul.",
+      "speaker": "Narrador",
+      "voiceText": "Ficar incomunicável no escuro é o pior perrengue que existe.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "ContadorBateria",
+        "tStart": 23.6,
+        "tEnd": 25.85,
+        "purpose": "Subir dos personagens derrotados até o 0% dramático",
+        "easing": "ease_out",
+        "intensity": 0.48
+      }
+    },
+    {
+      "id": "s11",
+      "phase": "turning_point",
+      "tStart": 25.85,
+      "tEnd": 28.48,
+      "shot": "s11",
+      "cameraMove": "whip_transition em Pri",
+      "action": "Um feixe dourado ilumina Pri; ela abre um sorriso confiante e ergue o braço apontando para a direita onde entra a solução.",
+      "summary": "Um feixe dourado ilumina Pri; ela abre um sorriso confiante e ergue o braço apontando para a direita onde entra a solução.",
+      "speaker": "Narrador",
+      "voiceText": "Até a Pri puxar a solução que já vem pronta pra tudo.",
+      "productRealMedia": false,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Pri",
+        "tStart": 25.85,
+        "tEnd": 28.48,
+        "purpose": "Virada de energia iluminando Pri sorrindo confiante",
+        "easing": "punch_out",
+        "intensity": 0.79
+      }
+    },
+    {
+      "id": "s12",
+      "phase": "product_solution",
+      "tStart": 28.48,
+      "tEnd": 31,
+      "shot": "s12",
+      "cameraMove": "orbit_subtle em Vitrine",
+      "action": "Cenário muda para estúdio iluminado exibindo a foto oficial original completa do Power Bank 20000mAh sem cortes; Léo olha admirado ao lado.",
+      "summary": "Cenário muda para estúdio iluminado exibindo a foto oficial original completa do Power Bank 20000mAh sem cortes; Léo olha admirado ao lado.",
+      "speaker": "Narrador",
+      "voiceText": "Esse carregador portátil de vinte mil miliamperes",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Vitrine",
+        "tStart": 28.48,
+        "tEnd": 31,
+        "purpose": "Hero shot elegante revelando a foto oficial inteira do Power Bank",
+        "easing": "ease_in_out",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s13",
+      "phase": "product_solution",
+      "tStart": 31,
+      "tEnd": 33.45,
+      "shot": "s13",
+      "cameraMove": "slow_push_in em Vitrine",
+      "action": "Luz quente acende atrás da foto oficial do Power Bank; Pri se aproxima com expressão curiosa levantando o dedo indicador para revelar o segredo.",
+      "summary": "Luz quente acende atrás da foto oficial do Power Bank; Pri se aproxima com expressão curiosa levantando o dedo indicador para revelar o segredo.",
+      "speaker": "Narrador",
+      "voiceText": "salva qualquer apagão. O segredo?",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Vitrine",
+        "tStart": 31,
+        "tEnd": 33.45,
+        "purpose": "Aproximar em contra-plongée para gerar curiosidade sobre o segredo",
+        "easing": "ease_in",
+        "intensity": 0.61
+      }
+    },
+    {
+      "id": "s14",
+      "phase": "product_solution",
+      "tStart": 33.45,
+      "tEnd": 35.95,
+      "shot": "s14",
+      "cameraMove": "zoom_punch em Vitrine",
+      "action": "Close nítido na foto oficial mostrando a traseira do Power Bank com os 4 cabos embutidos (Lightning, USB-C, Micro USB, USB-A) enquanto Pri aponta para eles.",
+      "summary": "Close nítido na foto oficial mostrando a traseira do Power Bank com os 4 cabos embutidos (Lightning, USB-C, Micro USB, USB-A) enquanto Pri aponta para eles.",
+      "speaker": "Narrador",
+      "voiceText": "Ele já tem quatro cabos embutidos na traseira!",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Vitrine",
+        "tStart": 33.45,
+        "tEnd": 35.95,
+        "purpose": "Destacar a foto oficial com os 4 cabos embutidos na traseira",
+        "easing": "ease_out",
+        "intensity": 0.53
+      }
+    },
+    {
+      "id": "s15",
+      "phase": "product_solution",
+      "tStart": 35.95,
+      "tEnd": 38.4,
+      "shot": "s15",
+      "cameraMove": "pan_truck em Léo",
+      "action": "Léo e Pri seguram seus celulares acesos com brilho verde de recarga lado a lado com a foto oficial inteira do Power Bank.",
+      "summary": "Léo e Pri seguram seus celulares acesos com brilho verde de recarga lado a lado com a foto oficial inteira do Power Bank.",
+      "speaker": "Narrador",
+      "voiceText": "Funciona no iPhone, no Android e ainda carrega",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Léo",
+        "tStart": 35.95,
+        "tEnd": 38.4,
+        "purpose": "Alternar ângulo mostrando os dois celulares carregando ao lado do produto",
+        "easing": "ease_in_out",
+        "intensity": 0.84
+      }
+    },
+    {
+      "id": "s16",
+      "phase": "product_solution",
+      "tStart": 38.4,
+      "tEnd": 40.9,
+      "shot": "s16",
+      "cameraMove": "focus_rack em Vitrine",
+      "action": "Foto oficial real em primeiro plano destacando o display digital 25 50 75 100 nítido e sem cabos soltos ao redor.",
+      "summary": "Foto oficial real em primeiro plano destacando o display digital 25 50 75 100 nítido e sem cabos soltos ao redor.",
+      "speaker": "Narrador",
+      "voiceText": "sem fio solto. E o visor digital mostra na hora",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Vitrine",
+        "tStart": 38.4,
+        "tEnd": 40.9,
+        "purpose": "Focar na foto oficial destacando o visor digital 25 50 75 100",
+        "easing": "ease_in_out",
+        "intensity": 0.75
+      }
+    },
+    {
+      "id": "s17",
+      "phase": "product_solution",
+      "tStart": 40.9,
+      "tEnd": 43.3,
+      "shot": "s17",
+      "cameraMove": "orbit_subtle em ContadorBateria",
+      "action": "Contador 3D explode em verde vibrante marcando 100% enquanto Léo ergue os dois braços comemorando ao lado da foto oficial.",
+      "summary": "Contador 3D explode em verde vibrante marcando 100% enquanto Léo ergue os dois braços comemorando ao lado da foto oficial.",
+      "speaker": "Narrador",
+      "voiceText": "se tá em cem por cento. Cabe no bolso,",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "ContadorBateria",
+        "tStart": 40.9,
+        "tEnd": 43.3,
+        "purpose": "Celebrar o contador 3D batendo 100% verde brilhante",
+        "easing": "ease_out",
+        "intensity": 0.66
+      }
+    },
+    {
+      "id": "s18",
+      "phase": "product_solution",
+      "tStart": 43.3,
+      "tEnd": 46.05,
+      "shot": "s18",
+      "cameraMove": "tilt_reveal em Léo",
+      "action": "Uma mochila 3D aparece ao lado da foto oficial do Power Bank na bancada iluminada; Léo dá um pulo leve de alívio batendo palmas.",
+      "summary": "Uma mochila 3D aparece ao lado da foto oficial do Power Bank na bancada iluminada; Léo dá um pulo leve de alívio batendo palmas.",
+      "speaker": "Narrador",
+      "voiceText": "vai na mochila e te tira do sufoco em segundos.",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Léo",
+        "tStart": 43.3,
+        "tEnd": 46.05,
+        "purpose": "Abrir para mostrar a mochila de emergência na bancada e o pulo de alívio",
+        "easing": "ease_in_out",
+        "intensity": 0.57
+      }
+    },
+    {
+      "id": "s19",
+      "phase": "resolution",
+      "tStart": 46.05,
+      "tEnd": 48.9,
+      "shot": "s19",
+      "cameraMove": "dolly_out_reveal em Pri",
+      "action": "Léo e Pri acenam positivamente juntos sob luz dourada quente com a foto oficial do Power Bank centralizada e inteira entre eles.",
+      "summary": "Léo e Pri acenam positivamente juntos sob luz dourada quente com a foto oficial do Power Bank centralizada e inteira entre eles.",
+      "speaker": "Narrador",
+      "voiceText": "Quem já ficou sem bateria na rua sabe que isso aqui não é luxo.",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Pri",
+        "tStart": 46.05,
+        "tEnd": 48.9,
+        "purpose": "Contra-plongée heróico do casal aprovando o produto antes do alerta",
+        "easing": "ease_in_out",
+        "intensity": 0.48
+      }
+    },
+    {
+      "id": "s20",
+      "phase": "cta_setup",
+      "tStart": 48.9,
+      "tEnd": 50.6,
+      "shot": "s20",
+      "cameraMove": "handheld_drift em Léo",
+      "action": "A luz do estúdio pisca em alerta vermelho-âmbar; Léo arregala os olhos olhando para cima assustado.",
+      "summary": "A luz do estúdio pisca em alerta vermelho-âmbar; Léo arregala os olhos olhando para cima assustado.",
+      "speaker": "Narrador",
+      "voiceText": "Só que antes do próximo apagão,",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Léo",
+        "tStart": 48.9,
+        "tEnd": 50.6,
+        "purpose": "Quebra brusca de clima preparando o grito desesperado do CTA",
+        "easing": "punch_out",
+        "intensity": 0.79
+      }
+    },
+    {
+      "id": "s21",
+      "phase": "cta_setup",
+      "tStart": 50.6,
+      "tEnd": 52.14,
+      "shot": "s21",
+      "cameraMove": "whip_transition em Pri",
+      "action": "Close rápido em Pri enchendo o peito, arregalando os olhos e virando direto para a câmera pronta para gritar.",
+      "summary": "Close rápido em Pri enchendo o peito, arregalando os olhos e virando direto para a câmera pronta para gritar.",
+      "speaker": "Narrador",
+      "voiceText": "olha o recado da Pri!",
+      "productRealMedia": true,
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Pri",
+        "tStart": 50.6,
+        "tEnd": 52.14,
+        "purpose": "Virada rápida para o rosto da Pri antes do grito",
+        "easing": "punch_out",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s22",
+      "phase": "cta",
+      "tStart": 52.14,
+      "tEnd": 55,
+      "shot": "s22",
+      "cameraMove": "zoom_punch em Pri",
+      "action": "Pri recua o tronco, abre os dois braços em desespero e grita apavorada olhando direto para a câmera com mandíbula sincronizada e luz de alerta vermelha.",
+      "summary": "Pri recua o tronco, abre os dois braços em desespero e grita apavorada olhando direto para a câmera com mandíbula sincronizada e luz de alerta vermelha.",
+      "speaker": "Pri",
+      "voiceText": "SOCORRO! NÃO FICA NO ESCURO SEM BATERIA!",
+      "productRealMedia": false,
+      "sfx": [
+        "alarm",
+        "whoosh"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Pri",
+        "tStart": 52.14,
+        "tEnd": 55,
+        "purpose": "Transmitir urgência máxima no grito desesperado da Pri",
+        "easing": "punch_out",
+        "intensity": 0.61
+      }
+    },
+    {
+      "id": "s23",
+      "phase": "cta",
+      "tStart": 55,
+      "tEnd": 57.74,
+      "shot": "s23",
+      "cameraMove": "slow_push_in em Pri",
+      "action": "Pri aponta enfaticamente para baixo (onde fica o carrinho laranja) mantendo expressão desesperada ao lado da foto oficial completa do Power Bank 20000mAh.",
+      "summary": "Pri aponta enfaticamente para baixo (onde fica o carrinho laranja) mantendo expressão desesperada ao lado da foto oficial completa do Power Bank 20000mAh.",
+      "speaker": "Pri",
+      "voiceText": "TOCA EM POWER BANK AQUI EMBAIXO, AGORA!",
+      "productRealMedia": true,
+      "sfx": [
+        "alarm",
+        "whoosh"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Pri",
+        "tStart": 55,
+        "tEnd": 57.74,
+        "purpose": "Fechar o CTA com Pri apontando para baixo ao lado da foto oficial completa",
+        "easing": "punch_out",
+        "intensity": 0.53
+      }
+    }
+  ],
+  "cta": {
+    "speaker": "Pri",
+    "delivery": "grito_desesperado",
+    "voiceName": "Ana Alice",
+    "voiceId": "ORgG8rwdAiMYRug8RJwR",
+    "text": "SOCORRO! NÃO FICA NO ESCURO SEM BATERIA! TOCA EM POWER BANK AQUI EMBAIXO, AGORA!",
+    "volumeBoostDb": 3.5,
+    "loudnessLufs": -12.5,
+    "voice": {
+      "intensity": "grito_alto",
+      "emotion": "assustada e desesperada",
+      "louderThanNarration": true,
+      "volumeBoostDb": 3.5,
+      "loudnessLufs": -12.5,
+      "volume": "mais_alto"
+    },
+    "acting": "Pri recua o tronco assustada, abre os braços desesperada gritando para a câmera com mandíbula sincronizada e depois aponta enfaticamente para baixo indicando o carrinho laranja."
+  },
+  "memeEasterEggs": [
+    {
+      "name": "Quadro 'AURA 67%' na parede da sala",
+      "where": "s01-s05 (parede de fundo da sala no apagão)",
+      "why": "Detalhe sutil de meme sem roubar foco da história."
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters"
+      },
+      {
+        "id": "anim_camera_moves_v1",
+        "category": "animations"
+      }
+    ],
+    "created": []
+  },
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "threePointLighting": true,
+    "setTextures": [
+      "reboco_fosco_suave",
+      "piso_madeira_quente",
+      "concreto_noturno_azulado",
+      "ciclograma_estudio_suave"
+    ],
+    "characterTextures": [
+      "massinha_clay_fosca",
+      "tecido_camiseta_suave",
+      "tecido_moletom_sutil"
+    ]
+  }
+}
