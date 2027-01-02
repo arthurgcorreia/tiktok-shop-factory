@@ -252,6 +252,17 @@ def check_delivery(folder):
         errors.extend(check_delivery_standard(folder, deliverable, repo=REPO))
         if is_actual and "replaces" in deliverable:
             errors.extend(validate_replacements(REPO, slug, deliverable))
+        from tsf.skeletal_coverage import check_narration_coverage, check_skeletal_living_beings_map, is_before_208
+        if not (is_actual and is_before_208(REPO, slug)):
+            am_path = os.path.join(folder, "contracts", "acting-map.json")
+            if os.path.isfile(am_path):
+                try:
+                    am_data = json.loads(open(am_path, encoding="utf-8").read())
+                    if isinstance(am_data, dict) and am_data.get("schemaVersion") == "2.0":
+                        errors.extend(f"{slug}: {e}" for e in check_skeletal_living_beings_map(am_data))
+                        errors.extend(f"{slug}: {e}" for e in check_narration_coverage(am_data))
+                except Exception as exc:
+                    errors.append(f"{slug}: acting-map.json inválido ({exc})")
     return errors
 
 

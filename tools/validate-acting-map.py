@@ -228,10 +228,10 @@ import os as _os
 import re as _re
 
 NONHUMAN_KINDS = {"clay_bonequinho", "animal", "object", "mascot", "explainer_element", "narrator_voice"}
-MOTION_STYLES = {"simple_rig", "object_transform", "physics", "squash_stretch", "transformation", "camera_driven", "particles_fx"}
+MOTION_STYLES = {"skeletal_rig", "simple_rig", "object_transform", "physics", "squash_stretch", "transformation", "camera_driven", "particles_fx"}
 CAST_FORMATS_V2 = {"clay_bonequinhos", "mixed_bonequinhos", "stylized_animals", "expressive_objects", "mascots", "explainer_3d", "mixed_nonhuman"}
 V2_ROLES = {"speaker", "listener", "narrated", "reactor", "environment"}
-V2_TECHNIQUES = {"camera", "physics", "squash_stretch", "simple_rig", "transformation", "object_transform", "idle_breath", "facial_simple", "particles_fx"}
+V2_TECHNIQUES = {"skeletal_rig", "camera", "physics", "squash_stretch", "simple_rig", "transformation", "object_transform", "idle_breath", "facial_simple", "particles_fx"}
 RETIRED_HUMAN_RE = _re.compile(
     r"rocketbox|studio_human|stylized_human|cloudrig|rig[-_ ]?snow|rig[-_ ]?rain|\bsnow\b|\brain\b|mocap|rhubarb|bip01|"
     r"character_v2|man-rigged|human-muscles-rigged|grab3d",
@@ -404,6 +404,9 @@ def validate_motion_map_v2(data: Dict[str, Any], require_camera: bool = True) ->
         from tsf.variety_cta import check_camera_variety, check_clip_repeats
         errors.extend(check_camera_variety(beats))
         errors.extend(check_clip_repeats(beats))
+        from tsf.skeletal_coverage import check_narration_coverage, check_skeletal_living_beings_map
+        errors.extend(check_skeletal_living_beings_map(data))
+        errors.extend(check_narration_coverage(data))
     return errors
 
 

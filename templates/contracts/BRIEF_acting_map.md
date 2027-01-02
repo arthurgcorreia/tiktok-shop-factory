@@ -80,3 +80,7 @@ Nenhum plano pode ter câmera parada ou travada. Todo item em `beats[]` **deve**
 
 ## Regra 2.0.7
 Cada acao declara clip. Nao repita o mesmo clip em acoes seguidas do mesmo personagem. Nao repita o mesmo efeito de camera em beats consecutivos ou proximos (distancia ate 2), e nao deixe um efeito passar de 30% dos beats. Com 6 ou mais beats, use pelo menos 5 efeitos distintos.
+
+### Regra 2.0.8 — Animação esquelética e cobertura visual da narração
+- Todo ser vivo (`clay_bonequinho`, `animal`) precisa de `motionStyle: "skeletal_rig"` e `armature: true` (proibido `technique: "object_transform"`).
+- Cada beat exige `shows` descrevendo o que aparece na tela, e o mapa exige `narrationCoverage[]` (`{phrase, beatId, visualAction}`) cobrindo cada ação dita na narração.

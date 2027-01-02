@@ -17,12 +17,13 @@ def _v2_map():
         "castFormat": "stylized_animals",
         "isolatedPlanningContext": {"isolated": True, "inputsUsed": ["script.json", "subjects", "staging"], "notes": "Planejado em contexto limpo."},
         "subjects": [
-            {"name": "Caramelo", "subjectKind": "animal", "motionStyle": "simple_rig", "personality": "Dramático e calorento"},
+            {"name": "Caramelo", "subjectKind": "animal", "motionStyle": "skeletal_rig", "armature": True, "rig": "char_clay_dog_rigged_v1", "personality": "Dramático e calorento"},
             {"name": "Ventilador", "subjectKind": "object", "motionStyle": "physics", "personality": "Velho e cansado"},
         ],
         "staging": {"setting": "Sala quente", "floorZ": 0.0},
+        "narrationCoverage": [{"phrase": "Cachorro derretendo no calor", "beatId": "b1", "visualAction": "Caramelo suspira e abaixa orelhas com ossos no calor"}],
         "beats": [{
-            "id": "b1", "tStart": 0.0, "tEnd": 2.5,
+            "id": "b1", "tStart": 0.0, "tEnd": 2.5, "shows": "Caramelo derretendo de calor enquanto o ventilador velho falha",
             "camera": {"effect": "slow_push_in", "target": "Caramelo", "tStart": 0.0, "tEnd": 2.5, "purpose": "aproxima na expressão derretendo do cachorro no gancho", "easing": "ease_in_out", "intensity": 1.0},
             "motion": {
                 "Caramelo": {"role": "speaker", "emotion": "derretendo", "intent": "pedir socorro",

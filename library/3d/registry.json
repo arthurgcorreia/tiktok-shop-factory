@@ -2210,7 +2210,9 @@
         "brows",
         "mouth_expression",
         "shoulders",
-        "elbows"
+        "elbows",
+        "armature_skeletal_rig",
+        "animate_shout_desperate"
       ],
       "previewThumbnail": "library/3d/previews/char_clay_bonequinho_v1.png",
       "usedInVideos": [
@@ -2222,7 +2224,7 @@
         "mascara-pes-lanbena-3d-v1"
       ],
       "status": "ready",
-      "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
+      "notes": "Código original com Armature esquelética real (21 ossos) e animação por pose.bones (inclui animate_shout_desperate para CTA gritada). Cenário e luz: setup_bonequinho_scene()."
     },
     {
       "id": "anim_bonequinho_motions_v1",
@@ -3033,7 +3035,7 @@
         },
         "scale": {
           "type": "number",
-          "default": 1.0
+          "default": 1
         },
         "frames": {
           "type": "integer",
@@ -3069,6 +3071,108 @@
         "probiotico-brightpet-caes-3d-v1"
       ],
       "previewThumbnail": "library/3d/previews/prop_gut_microbiome_v1.png"
+    },
+    {
+      "id": "char_clay_dog_rigged_v1",
+      "name": "Cachorro Clay Esquelético (Armature) v1",
+      "category": "characters",
+      "module": "library/3d/characters/clay_dog_rigged_v1.py",
+      "entrypoint": "build_rigged_dog",
+      "description": "Cachorro estilizado de massinha com Armature completa de 30 ossos (spine, chest, neck, head, jaw, tongue_01/02, ear_L/R, 4 patas articuladas e cauda em 3 ossos) e animações esqueléticas (lamber pata, coçar, deitar abatido, comer gominha, salto alegre).",
+      "tags": [
+        "personagem",
+        "cachorro",
+        "pet",
+        "esqueleto",
+        "armature",
+        "rigged",
+        "clay",
+        "ser_vivo"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "caramelo",
+          "enum": [
+            "caramelo",
+            "golden",
+            "chocolate"
+          ]
+        },
+        "pose": {
+          "type": "string",
+          "default": "sit",
+          "enum": [
+            "stand",
+            "sit",
+            "lie_flat",
+            "curious",
+            "happy_bow"
+          ]
+        },
+        "mood": {
+          "type": "string",
+          "default": "neutral",
+          "enum": [
+            "neutral",
+            "sad",
+            "hot",
+            "itchy",
+            "happy"
+          ]
+        },
+        "red_belly": {
+          "type": "boolean",
+          "default": false
+        },
+        "red_paw": {
+          "type": "boolean",
+          "default": false
+        },
+        "scale": {
+          "type": "number",
+          "default": 1
+        }
+      },
+      "variants": {
+        "caramelo_lambendo_pata": {
+          "variant": "caramelo",
+          "pose": "sit",
+          "mood": "itchy",
+          "red_paw": true
+        },
+        "caramelo_barriga_vermelha": {
+          "variant": "caramelo",
+          "pose": "lie_flat",
+          "mood": "sad",
+          "red_belly": true
+        },
+        "caramelo_feliz": {
+          "variant": "caramelo",
+          "pose": "stand",
+          "mood": "happy"
+        },
+        "golden_feliz": {
+          "variant": "golden",
+          "pose": "sit",
+          "mood": "happy"
+        }
+      },
+      "subComponents": [
+        "armature_30_bones",
+        "animate_dog_lick_paw",
+        "animate_dog_scratch_itch",
+        "animate_dog_lie_discomfort",
+        "animate_dog_eat_gummy",
+        "animate_dog_happy_bounce",
+        "animate_dog_idle"
+      ],
+      "previewThumbnail": "library/3d/previews/char_clay_dog_rigged_v1.png",
+      "usedInVideos": [
+        "probiotico-brightpet-caes-3d-v2"
+      ],
+      "status": "ready",
+      "notes": "Padrão obrigatório para cachorros desde Regra 2.0.8 (01/01/2027, 22:47 BRT)."
     }
   ]
 }

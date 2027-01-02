@@ -909,3 +909,60 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def _count_action_fcurves(obj):
+    ad = getattr(obj, "animation_data", None)
+    if not ad or not ad.action:
+        return 0, 0
+    try:
+        fcs = list(ad.action.fcurves)
+    except AttributeError:
+        fcs = []
+        for layer in getattr(ad.action, "layers", []):
+            for strip in layer.strips:
+                for bag in getattr(strip, "channelbags", []):
+                    fcs.extend(bag.fcurves)
+    pose_n = sum(1 for fc in fcs if fc.data_path.startswith("pose.bones["))
+    obj_n = sum(1 for fc in fcs if not fc.data_path.startswith("pose.bones["))
+    return pose_n, obj_n
+
+
+def audit_skeletal_living_beings(scene):
+    """Regra 2.0.8: verifica se todo ser vivo na cena tem Armature e keyframes em pose.bones."""
+    repo_root = str(Path(__file__).resolve().parents[1])
+    if repo_root not in sys.path:
+        sys.path.insert(0, repo_root)
+    from tsf.skeletal_coverage import check_skeletal_scene_report
+    all_objs = list(scene.objects)
+    reports = []
+    seen = set()
+    for obj in all_objs:
+        if obj.hide_render:
+            continue
+        is_marked = bool(obj.get("living_being") or obj.get("clay_bonequinho") or obj.get("skeletal_rig"))
+        low = obj.name.lower()
+        looks_living = is_marked or any(low.startswith(pref) for pref in ("char_", "pacoca", "dog", "cat", "bia"))
+        if not looks_living:
+            continue
+        if obj.type != "ARMATURE":
+            if obj.parent is not None:
+                continue
+            arms = [o for o in all_objs if o.type == "ARMATURE" and _has_ancestor(o, obj)]
+            if arms:
+                continue
+        if obj.name in seen:
+            continue
+        seen.add(obj.name)
+        has_arm = (obj.type == "ARMATURE")
+        bone_count = len(obj.pose.bones) if has_arm else 0
+        pose_kf, obj_kf = _count_action_fcurves(obj)
+        reports.append({
+            "name": obj.name,
+            "is_living": True,
+            "has_armature": has_arm,
+            "bone_count": bone_count,
+            "pose_bone_keyframes": pose_kf,
+            "object_keyframes": obj_kf,
+        })
+    return check_skeletal_scene_report(reports)

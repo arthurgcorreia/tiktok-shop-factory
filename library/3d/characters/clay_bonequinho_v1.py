@@ -849,8 +849,10 @@ def build_bonequinho(loc=(0, 0, 0), rotz=0.0, scale=1.0, variant="esportista_fai
              shoulders=shoulders, elbows=elbows, hands=hands, beard=beard_objects,
              variant=variant, base=base, materials=M)
     p["rest"] = {side: (tuple(shoulders[side].rotation_euler), tuple(elbows[side].rotation_euler)) for side in ("L", "R")}
+    p["mouth_base"] = tuple(mouth.scale)
     set_pose(p, pose)
     set_expression(p, expression)
+    _attach_skeletal_armature(p)
     return p
 
 
@@ -926,6 +928,7 @@ def _build_dermachem(loc, rotz, scale, variant, name, hair, beard, outfit, skin,
     p["mouth_base"] = tuple(d["mouth"].scale)
     set_pose(p, pose)
     set_expression(p, expression)
+    _attach_skeletal_armature(p)
     return p
 
 
@@ -972,6 +975,119 @@ def _arm_pose(p, side, pose):
     S = Vector((-0.44 if side == "L" else 0.44, 0, 2.18))
     E, H = _TARGET_ARMS[pose][side]
     return _solve(S, E, H)
+
+
+
+def _bind_to_bone(obj, arm_obj, bone_name):
+    """Parenteia objeto a um osso preservando exatamente a posição mundial."""
+    from mathutils import Matrix
+    bpy.context.view_layer.update()
+    wmat = obj.matrix_world.copy()
+    pb = arm_obj.pose.bones[bone_name]
+    tail_mat = arm_obj.matrix_world @ pb.matrix @ Matrix.Translation((0.0, pb.length, 0.0))
+    obj.parent = arm_obj
+    obj.parent_type = "BONE"
+    obj.parent_bone = bone_name
+    obj.matrix_parent_inverse = tail_mat.inverted()
+    obj.matrix_world = wmat
+
+
+def _attach_skeletal_armature(p):
+    """Adiciona uma Armature real (spine, chest, neck, head, jaw, braços e pernas) ao bonequinho."""
+    if p.get("armature") is not None:
+        return p
+    root = p["root"]
+    tag = root.name
+    bpy.context.view_layer.update()
+    inv_root = root.matrix_world.inverted()
+
+    def _local(obj):
+        return inv_root @ obj.matrix_world.translation
+
+    head_pt = _local(p["head"])
+    mouth_pt = _local(p["mouth"])
+    sh_pts = {s: _local(p["shoulders"][s]) for s in ("L", "R")}
+    el_pts = {s: _local(p["elbows"][s]) for s in ("L", "R")}
+    hd_pts = {s: _local(p["hands"][s]) for s in ("L", "R")}
+
+    arm_data = bpy.data.armatures.new(tag + "_armature")
+    arm_obj = bpy.data.objects.new(tag + "_rig", arm_data)
+    bpy.context.collection.objects.link(arm_obj)
+    arm_obj.parent = root
+    arm_obj.location = (0.0, 0.0, 0.0)
+    arm_obj.rotation_euler = (0.0, 0.0, 0.0)
+    arm_obj.scale = (1.0, 1.0, 1.0)
+    arm_obj["clay_bonequinho"] = True
+    arm_obj["living_being"] = True
+    arm_obj["skeletal_rig"] = True
+    arm_obj["component_id"] = "char_clay_bonequinho_v1"
+
+    bpy.context.view_layer.objects.active = arm_obj
+    bpy.ops.object.mode_set(mode="EDIT")
+    eb = arm_data.edit_bones
+
+    def _bone(name, head, tail, parent=None, connect=False):
+        b = eb.new(name)
+        b.head = Vector(head)
+        tv = Vector(tail)
+        if (tv - b.head).length < 0.04:
+            tv = b.head + Vector((0.0, 0.0, 0.12))
+        b.tail = tv
+        if parent:
+            b.parent = eb[parent]
+            b.use_connect = connect
+        return b
+
+    hz = max(1.6, float(head_pt.z))
+    sh_z = max(1.1, min(hz - 0.15, float(sh_pts["L"].z)))
+    _bone("root", (0.0, 0.0, 0.0), (0.0, 0.0, 0.20))
+    _bone("pelvis", (0.0, 0.0, min(0.85, sh_z * 0.45)), (0.0, 0.0, sh_z * 0.62), "root")
+    _bone("spine", (0.0, 0.0, sh_z * 0.62), (0.0, 0.0, sh_z * 0.84), "pelvis", True)
+    _bone("chest", (0.0, 0.0, sh_z * 0.84), (0.0, 0.0, sh_z + 0.06), "spine", True)
+    _bone("neck", (0.0, 0.0, sh_z + 0.06), (head_pt.x, head_pt.y, hz), "chest", True)
+    _bone("head", (head_pt.x, head_pt.y, hz), (head_pt.x, head_pt.y, hz + 0.48), "neck", True)
+    _bone("jaw", mouth_pt, mouth_pt + Vector((0.0, -0.14, -0.04)), "head")
+
+    for s, sx in (("L", -1.0), ("R", 1.0)):
+        _bone(f"shoulder_{s}", (0.0, 0.0, sh_z), sh_pts[s], "chest")
+        _bone(f"upper_arm_{s}", sh_pts[s], el_pts[s], f"shoulder_{s}", True)
+        _bone(f"forearm_{s}", el_pts[s], hd_pts[s], f"upper_arm_{s}", True)
+        _bone(f"hand_{s}", hd_pts[s], hd_pts[s] + Vector((0.0, 0.0, -0.18)), f"forearm_{s}", True)
+        _bone(f"thigh_{s}", (sx * 0.16, 0.0, min(0.85, sh_z * 0.45)), (sx * 0.16, 0.0, 0.45), "pelvis")
+        _bone(f"shin_{s}", (sx * 0.16, 0.0, 0.45), (sx * 0.16, 0.0, 0.08), f"thigh_{s}", True)
+        _bone(f"foot_{s}", (sx * 0.16, 0.0, 0.08), (sx * 0.16, -0.16, 0.04), f"shin_{s}", True)
+
+    bpy.ops.object.mode_set(mode="OBJECT")
+    for pb in arm_obj.pose.bones:
+        pb.rotation_mode = "XYZ"
+
+    # Parenteia os controles originais aos ossos mantendo posição mundial exata
+    _bind_to_bone(p["body"], arm_obj, "spine")
+    _bind_to_bone(p["head"], arm_obj, "head")
+    _bind_to_bone(p["mouth"], arm_obj, "jaw")
+    for s in ("L", "R"):
+        _bind_to_bone(p["shoulders"][s], arm_obj, f"upper_arm_{s}")
+        _bind_to_bone(p["elbows"][s], arm_obj, f"forearm_{s}")
+
+    p["armature"] = arm_obj
+    p["rig"] = arm_obj
+    return p
+
+
+def _key_bone(p, bone_name, prop, frame, value):
+    arm = p.get("armature")
+    if arm is None or bone_name not in arm.pose.bones:
+        return
+    pb = arm.pose.bones[bone_name]
+    if prop == "rotation_euler":
+        pb.rotation_mode = "XYZ"
+        pb.rotation_euler = value
+    elif prop == "location":
+        pb.location = value
+    elif prop == "scale":
+        pb.scale = value
+    pb.keyframe_insert(prop, frame=int(frame))
+    _ease(arm)
 
 
 def set_pose(p, pose="down", frame=None):
@@ -1041,18 +1157,25 @@ def _key(obj, path, frame, value, index=-1):
 
 
 def animate_idle(p, f0, f1, period=48, amp=0.018):
-    """Respiração discreta; use apenas quando o mapa pedir vida em repouso."""
-    body = p["body"]
-    base = tuple(body.scale)
+    """Respiração esquelética suave em cadeia (spine -> chest -> head -> shoulders)."""
+    arm = p.get("armature")
+    if arm is None:
+        return
     f = f0
     k = 0
+    step = max(6, period // 2)
     while f <= f1:
-        s = 1.0 + (amp if k % 2 else 0.0)
-        _key(body, "scale", f, (base[0], base[1], base[2] * s))
-        f += max(2, period // 2)
+        up = (k % 2 == 1)
+        s = 1.0 + (amp if up else 0.0)
+        _key_bone(p, "spine", "scale", f, (1.0, 1.0, s))
+        _key_bone(p, "chest", "rotation_euler", f, (math.radians(-1.8 if up else 0.6), 0.0, math.radians(1.2 if up else -1.2)))
+        ft = min(f1, f + 3)
+        _key_bone(p, "head", "rotation_euler", ft, (math.radians(1.4 if up else -0.5), 0.0, math.radians(-1.0 if up else 1.0)))
+        for side, sx in (("L", -1.0), ("R", 1.0)):
+            _key_bone(p, f"shoulder_{side}", "rotation_euler", min(f1, f + 2), (0.0, 0.0, math.radians(sx * (2.0 if up else 0.0))))
+        f += step
         k += 1
-    if body.animation_data and f - max(2, period // 2) != f1:
-        _key(body, "scale", f1, base)
+    _key_bone(p, "spine", "scale", f1, (1.0, 1.0, 1.0))
 
 
 def animate_blink(p, frames, dur=4):
@@ -1064,64 +1187,117 @@ def animate_blink(p, frames, dur=4):
 
 
 def animate_head_turn(p, f0, f1, yaw_deg=12.0, pitch_deg=0.0):
-    """Vira a cabeça suavemente e volta, como a moça do Kokeshi."""
-    h = p["head"]
+    """Vira pescoço e cabeça com follow-through via Armature."""
     mid = (f0 + f1) // 2
-    _key(h, "rotation_euler", f0, (0, 0, 0))
-    _key(h, "rotation_euler", mid, (math.radians(pitch_deg), 0, math.radians(yaw_deg)))
-    _key(h, "rotation_euler", f1, (0, 0, 0))
+    _key_bone(p, "neck", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, "neck", "rotation_euler", mid, (math.radians(pitch_deg * 0.35), 0.0, math.radians(yaw_deg * 0.35)))
+    _key_bone(p, "neck", "rotation_euler", f1, (0.0, 0.0, 0.0))
+    _key_bone(p, "head", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, "head", "rotation_euler", min(f1, mid + 2), (math.radians(pitch_deg * 0.65), 0.0, math.radians(yaw_deg * 0.65)))
+    _key_bone(p, "head", "rotation_euler", f1, (0.0, 0.0, 0.0))
 
 
 def animate_nod(p, f0, f1, pitch_deg=10.0):
-    h = p["head"]
     mid = (f0 + f1) // 2
-    _key(h, "rotation_euler", f0, (0, 0, 0))
-    _key(h, "rotation_euler", mid, (math.radians(pitch_deg), 0, 0))
-    _key(h, "rotation_euler", f1, (0, 0, 0))
+    _key_bone(p, "neck", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, "neck", "rotation_euler", mid, (math.radians(pitch_deg * 0.35), 0.0, 0.0))
+    _key_bone(p, "neck", "rotation_euler", f1, (0.0, 0.0, 0.0))
+    _key_bone(p, "head", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, "head", "rotation_euler", min(f1, mid + 2), (math.radians(pitch_deg * 0.65), 0.0, 0.0))
+    _key_bone(p, "head", "rotation_euler", f1, (0.0, 0.0, 0.0))
 
 
-def animate_wave(p, side, f0, f1, cycles=2, amp_deg=12.0):
-    """Aceno para fora do corpo, com easing, voltando à pose de repouso."""
-    sh, el = p["shoulders"][side], p["elbows"][side]
-    sx = -1 if side == "L" else 1
-    up_sh, up_el = _arm_pose(p, side, "wave")
-    rest_sh, rest_el = p["rest"][side]
+def animate_wave(p, side, f0, f1, cycles=2, amp_deg=14.0):
+    """Aceno esquelético para fora do corpo com ombro, braço, antebraço e tronco."""
+    sx = -1.0 if side == "L" else 1.0
     rise = f0 + max(6, (f1 - f0) // 4)
     fall = f1 - max(6, (f1 - f0) // 4)
-    _key(sh, "rotation_euler", f0, tuple(sh.rotation_euler))
-    _key(sh, "rotation_euler", rise, up_sh)
-    _key(sh, "rotation_euler", fall, up_sh)
-    _key(sh, "rotation_euler", f1, rest_sh)
-    _key(el, "rotation_euler", f0, tuple(el.rotation_euler))
+    _key_bone(p, "chest", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, "chest", "rotation_euler", rise, (0.0, math.radians(-sx * 4.0), math.radians(-sx * 5.0)))
+    _key_bone(p, "chest", "rotation_euler", f1, (0.0, 0.0, 0.0))
+
+    _key_bone(p, f"shoulder_{side}", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, f"shoulder_{side}", "rotation_euler", rise, (0.0, 0.0, math.radians(-sx * 16.0)))
+    _key_bone(p, f"shoulder_{side}", "rotation_euler", fall, (0.0, 0.0, math.radians(-sx * 16.0)))
+    _key_bone(p, f"shoulder_{side}", "rotation_euler", f1, (0.0, 0.0, 0.0))
+
+    _key_bone(p, f"upper_arm_{side}", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, f"upper_arm_{side}", "rotation_euler", rise, (math.radians(-10.0), 0.0, math.radians(-sx * 68.0)))
+    _key_bone(p, f"upper_arm_{side}", "rotation_euler", fall, (math.radians(-10.0), 0.0, math.radians(-sx * 68.0)))
+    _key_bone(p, f"upper_arm_{side}", "rotation_euler", f1, (0.0, 0.0, 0.0))
+
+    _key_bone(p, f"forearm_{side}", "rotation_euler", f0, (0.0, 0.0, 0.0))
     n = max(1, cycles * 2)
-    amp_deg = min(abs(amp_deg), 18.0)
+    amp = min(abs(amp_deg), 20.0)
     for i in range(n + 1):
         f = rise + int((fall - rise) * i / n)
-        a = math.radians(amp_deg) * (1 if i % 2 else -1) if 0 < i < n else 0
-        if p["base"] == "dermachem":
-            _key(sh, "rotation_euler", f, (up_sh[0], up_sh[1] - sx * a, up_sh[2]))
-            _key(el, "rotation_euler", f, up_el)
-        else:
-            _key(el, "rotation_euler", f, (up_el[0], up_el[1] - sx * a, up_el[2]))
-    _key(el, "rotation_euler", f1, rest_el)
+        a = amp * (1.0 if i % 2 else -1.0) if 0 < i < n else 0.0
+        _key_bone(p, f"forearm_{side}", "rotation_euler", f, (0.0, 0.0, math.radians(-sx * (54.0 + a))))
+    _key_bone(p, f"forearm_{side}", "rotation_euler", f1, (0.0, 0.0, 0.0))
 
 
 def animate_arm_to(p, side, f0, f1, pose="point"):
-    sh, el = p["shoulders"][side], p["elbows"][side]
-    tgt = _arm_pose(p, side, pose)
-    for obj, value in ((sh, tgt[0]), (el, tgt[1])):
-        current = obj.rotation_euler.copy()
-        _key(obj, "rotation_euler", f0, tuple(current))
-        end = current.copy()
-        from mathutils import Euler
-        end = Euler(value, "XYZ").to_quaternion().to_euler("XYZ", current)
-        _key(obj, "rotation_euler", f1, tuple(end))
+    """Move o braço para uma pose expressiva via ossos da Armature com acompanhamento do tronco."""
+    sx = -1.0 if side == "L" else 1.0
+    presets = {
+        "down": ((0.0, 0.0, 0.0), (0.0, 0.0, 0.0), (0.0, 0.0, 0.0)),
+        "point": ((0.0, 0.0, -sx * 10.0), (-62.0, 0.0, -sx * 18.0), (-24.0, 0.0, 0.0)),
+        "up": ((0.0, 0.0, -sx * 18.0), (-14.0, 0.0, -sx * 125.0), (0.0, 0.0, -sx * 16.0)),
+        "chest": ((0.0, 0.0, sx * 6.0), (-42.0, 0.0, sx * 18.0), (-48.0, 0.0, sx * 24.0)),
+        "hips": ((0.0, 0.0, -sx * 8.0), (10.0, 0.0, -sx * 36.0), (16.0, 0.0, sx * 48.0)),
+        "wave": ((0.0, 0.0, -sx * 16.0), (-10.0, 0.0, -sx * 68.0), (0.0, 0.0, -sx * 54.0)),
+        "rope": ((0.0, 0.0, -sx * 6.0), (-24.0, 0.0, -sx * 28.0), (-36.0, 0.0, 0.0)),
+    }
+    sh_d, ua_d, fa_d = presets.get(pose, presets["point"])
+    for bname, deg in ((f"shoulder_{side}", sh_d), (f"upper_arm_{side}", ua_d), (f"forearm_{side}", fa_d)):
+        pb = p["armature"].pose.bones[bname]
+        _key_bone(p, bname, "rotation_euler", f0, tuple(pb.rotation_euler))
+        _key_bone(p, bname, "rotation_euler", f1, tuple(math.radians(a) for a in deg))
+    _key_bone(p, "chest", "rotation_euler", f0, tuple(p["armature"].pose.bones["chest"].rotation_euler))
+    _key_bone(p, "chest", "rotation_euler", f1, (math.radians(-3.0 if pose != "down" else 0.0), 0.0, math.radians(-sx * 6.0 if pose != "down" else 0.0)))
 
 
-def animate_hop(p, f0, f1, height=0.30, period=17):
-    """Pulo original da corda-pular, aplicado ao corpo: h * cos(pi*u)^2, sem deformar o boneco."""
-    _CORDA.jump_cycle(p, None, f0, f1, period=period, h=height, phase=0.5, rope=False)
-    _ease(p["body"])
+def animate_hop(p, f0, f1, height=0.22, period=18):
+    """Salto esquelético com antecipação na pelve, braços e follow-through na cabeça."""
+    for f in range(f0, f1 + 1, max(3, period // 4)):
+        ph = (f - f0) * (2.0 * math.pi / max(6, period))
+        hop = max(0.0, math.sin(ph))
+        antic = min(0.0, math.sin(ph))
+        _key_bone(p, "pelvis", "location", f, (0.0, 0.0, height * hop + 0.05 * antic))
+        _key_bone(p, "spine", "rotation_euler", f, (math.radians(-5.0 * hop + 6.0 * antic), 0.0, 0.0))
+        _key_bone(p, "head", "rotation_euler", min(f1, f + 2), (math.radians(-6.0 * hop + 4.0 * antic), 0.0, 0.0))
+        for side, sx in (("L", -1.0), ("R", 1.0)):
+            _key_bone(p, f"upper_arm_{side}", "rotation_euler", f, (0.0, 0.0, math.radians(-sx * (18.0 + 48.0 * hop))))
+
+
+def animate_shout_desperate(p, f0, f1):
+    """Atuação de CTA gritado/assustado/desesperado via Armature (mãos erguidas, tronco inclinado, boca aberta)."""
+    set_expression(p, "neutral", frame=f0)
+    m = p["mouth"]
+    base = p.get("mouth_base", (1, 1, 1))
+    _key(m, "scale", f0, (base[0] * 0.65, base[1], base[2] * 1.35))
+    span = max(12, f1 - f0)
+    hit = f0 + max(5, span // 6)
+    _key_bone(p, "pelvis", "location", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, "pelvis", "location", hit, (0.0, -0.06, 0.04))
+    _key_bone(p, "spine", "rotation_euler", f0, (0.0, 0.0, 0.0))
+    _key_bone(p, "spine", "rotation_euler", hit, (math.radians(14.0), 0.0, 0.0))
+    _key_bone(p, "chest", "rotation_euler", hit, (math.radians(10.0), 0.0, 0.0))
+    _key_bone(p, "neck", "rotation_euler", hit, (math.radians(-10.0), 0.0, 0.0))
+    for side, sx in (("L", -1.0), ("R", 1.0)):
+        _key_bone(p, f"shoulder_{side}", "rotation_euler", f0, (0.0, 0.0, 0.0))
+        _key_bone(p, f"shoulder_{side}", "rotation_euler", hit, (0.0, 0.0, math.radians(-sx * 22.0)))
+        _key_bone(p, f"upper_arm_{side}", "rotation_euler", f0, (0.0, 0.0, 0.0))
+        _key_bone(p, f"upper_arm_{side}", "rotation_euler", hit, (math.radians(-45.0), 0.0, math.radians(-sx * 95.0)))
+        _key_bone(p, f"forearm_{side}", "rotation_euler", f0, (0.0, 0.0, 0.0))
+        _key_bone(p, f"forearm_{side}", "rotation_euler", hit, (math.radians(-30.0), 0.0, math.radians(-sx * 38.0)))
+    for f in range(hit, f1 + 1, 6):
+        ph = math.sin((f - hit) * 0.9)
+        _key_bone(p, "head", "rotation_euler", f, (math.radians(-8.0 + 7.0 * ph), math.radians(5.0 * ph), math.radians(6.0 * math.cos((f - hit) * 0.6))))
+        _key_bone(p, "jaw", "rotation_euler", f, (math.radians(5.0 + 6.0 * abs(ph)), 0.0, 0.0))
+        _key_bone(p, "chest", "rotation_euler", f, (math.radians(10.0 + 4.0 * ph), 0.0, math.radians(3.5 * ph)))
+        for side, sx in (("L", -1.0), ("R", 1.0)):
+            _key_bone(p, f"forearm_{side}", "rotation_euler", f, (math.radians(-30.0 + 10.0 * ph), 0.0, math.radians(-sx * (38.0 + 12.0 * ph))))
 
 
 def animate_pop_in(p, frame, dur=6):

@@ -2,6 +2,17 @@
   "source": "https://tiktok-shop-app-eta.vercel.app/api/feedback",
   "feedback": [
     {
+      "slug": "probiotico-brightpet-caes-3d-v1",
+      "status": "descartado",
+      "reasons": [
+        "outro",
+        "animacao-travada"
+      ],
+      "note": "Mano você ainda tá tendo uma animação muito robótica você tem que ter animação esquelética em tudo que for um ser entendeu um ser vivo porra porque é um cachorro cê tem que ter animações do cachorro cê tá ali falando animação que o cachorro fica lambendo a pata e aonde que o cachorro lambe a pata na porra do vídeo em momento nenhum entendeu eu não quero que você repita isso nunca tudo que for dito na narração deve ser mostrado na animação isso é regra",
+      "updatedAt": "2027-01-02T01:47:00.000Z",
+      "action": "Regra 2.0.8: animação esquelética (Armature + pose.bones) obrigatória em todo ser vivo (char_clay_bonequinho_v1 atualizado e novo char_clay_dog_rigged_v1) e cobertura visual obrigatória de tudo o que é dito na narração (beats[].shows + narrationCoverage[])."
+    },
+    {
       "slug": "enxaguante-royal-echo-id-3d-v1",
       "status": "descartado",
       "reasons": [

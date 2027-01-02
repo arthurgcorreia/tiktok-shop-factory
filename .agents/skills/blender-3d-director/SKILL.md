@@ -94,3 +94,7 @@ Leia sob demanda:
 ## Feedback do Arthur em 01/01/2027, 22:42 BRT (AGENTS.md, seção 2.0.7)
 - Sem repetição: não repita a mesma animação de um personagem (o clipe não pode recomeçar, como uma caminhada que volta ao início) e não repita o mesmo efeito de câmera em beats consecutivos ou próximos, nem como movimento recorrente. Cada ação do mapa declara clip. tools/validate-acting-map.py reprova o mesmo efeito a distância de 1 ou 2 beats, um efeito acima de 30% dos beats, menos de 5 efeitos distintos quando há 6 ou mais beats, e o mesmo clip seguido no mesmo personagem.
 - CTA gritada: a CTA final é sempre um personagem gritando, mais alto, assustado ou desesperado, nunca o narrador calmo. Declare cta.delivery = "grito_desesperado" em story.json e script.json, com intensidade de grito e atuação assustada/desesperada. Sem risada.
+
+### Regra 2.0.8 — Esqueleto em seres vivos e cobertura total da narração
+- Todo ser vivo (bonequinhos, cachorros, animais, criaturas) exige `ARMATURE` com ossos e keyframes em `pose.bones` (use `char_clay_bonequinho_v1` e `char_clay_dog_rigged_v1`). Proibido animar ser vivo apenas por transformações rígidas de objeto.
+- Toda ação, objeto ou situação citada na narração deve ser mostrada claramente na tela no beat correspondente (`beats[].shows` e `narrationCoverage[]` em `acting-map.json`).

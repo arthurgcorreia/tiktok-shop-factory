@@ -28,3 +28,7 @@ python3 tools/validate-story.py work/<slug>/contracts/story.json
 
 ## Regra 2.0.7
 Declare cta.delivery = "grito_desesperado", cta.speaker com o personagem que grita, cta.line, cta.voice.intensity = grito, cta.voice.emotion assustado/desesperado, cta.voice.volume = mais_alto e cta.acting assustado/desesperado.
+
+### Regra 2.0.8 — Seres vivos esqueléticos e fidelidade visual à narração
+- Use componentes com `ARMATURE` real para seres vivos (`char_clay_bonequinho_v1`, `char_clay_dog_rigged_v1`).
+- Cada situação ou ação escrita na narração precisa ter uma cena visual explícita que a mostre.

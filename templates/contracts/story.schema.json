@@ -537,6 +537,10 @@
           }
         }
       }
+    },
+    "skeletalAnimation": {
+      "type": "boolean",
+      "description": "Regra 2.0.8: todo ser vivo na história usa animação esquelética (Armature + pose.bones)."
     }
   }
 }

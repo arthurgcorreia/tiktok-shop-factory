@@ -566,6 +566,22 @@
                 "maximum": 1.8
               }
             }
+          },
+          "shows": {
+            "description": "Regra 2.0.8: o que o plano mostra visualmente para cobrir a narração.",
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 6
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 6
+                }
+              }
+            ]
           }
         }
       }
@@ -633,6 +649,32 @@
     "cta": {
       "type": "object",
       "description": "CTA gritada por personagem (AGENTS.md 2.0.7)."
+    },
+    "narrationCoverage": {
+      "type": "array",
+      "description": "Regra 2.0.8: mapeamento obrigatório de cada frase/ação da narração para o beatId que a mostra na tela.",
+      "items": {
+        "type": "object",
+        "required": [
+          "phrase",
+          "beatId",
+          "visualAction"
+        ],
+        "properties": {
+          "phrase": {
+            "type": "string",
+            "minLength": 4
+          },
+          "beatId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visualAction": {
+            "type": "string",
+            "minLength": 6
+          }
+        }
+      }
     }
   }
 }
