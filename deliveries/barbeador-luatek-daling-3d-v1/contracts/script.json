@@ -1,0 +1,398 @@
+{
+  "slug": "barbeador-luatek-daling-3d-v1",
+  "model": "eleven_v4",
+  "cta": {
+    "delivery": "grito_desesperado",
+    "shouted": true,
+    "loud": true,
+    "tone": "assustado_desesperado",
+    "speaker": "Bia",
+    "speakerKind": "clay_bonequinho",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+    "line": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustada e desesperada",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "r2fkFV8WAqXq2AqBpgJT"
+    },
+    "acting": "Bia grita assustada e desesperada para a câmera, com olhos e boca bem abertos, abre os braços e aponta para baixo."
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "Narração principal"
+      },
+      {
+        "speaker": "Bia",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "voiceName": "Amandoca",
+        "why": "CTA gritada pela personagem"
+      }
+    ],
+    "lines": [
+      {
+        "id": "s01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "curioso",
+        "intonation": "conversa natural e animada",
+        "text": "A foto do casal foi cancelada antes do flash! Olha a barba do Tiago.",
+        "emphasis": [
+          "A"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 0.0,
+        "tEnd": 4.666666666666667
+      },
+      {
+        "id": "s02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "curioso",
+        "intonation": "conversa natural e animada",
+        "text": "Um lado tava lisinho, e o outro lado parecia terreno baldio!",
+        "emphasis": [
+          "Um"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 4.666666666666667,
+        "tEnd": 9.0
+      },
+      {
+        "id": "s03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descontraído",
+        "intonation": "conversa natural e animada",
+        "text": "Pouco antes, ele olhou o relógio e passou a lâmina descartável às pressas.",
+        "emphasis": [
+          "Pouco"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 9.0,
+        "tEnd": 13.733333333333333
+      },
+      {
+        "id": "s04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descontraído",
+        "intonation": "conversa natural e animada",
+        "text": "Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores.",
+        "emphasis": [
+          "Agora"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 13.733333333333333,
+        "tEnd": 18.366666666666667
+      },
+      {
+        "id": "s05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descontraído",
+        "intonation": "conversa natural e animada",
+        "text": "A lâmina exposta encosta direto na pele e deixa uns pelos compridos pra trás.",
+        "emphasis": [
+          "A"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 18.366666666666667,
+        "tEnd": 23.566666666666666
+      },
+      {
+        "id": "s06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descontraído",
+        "intonation": "conversa natural e animada",
+        "text": "Pra salvar a foto, a Bia mostrou o três em um da Luatek Daling.",
+        "emphasis": [
+          "Pra"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 23.566666666666666,
+        "tEnd": 27.566666666666666
+      },
+      {
+        "id": "s07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descontraído",
+        "intonation": "conversa natural e animada",
+        "text": "Ele apara a barba, faz a barba com a tela e apara os pelos do nariz.",
+        "emphasis": [
+          "Ele"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 27.566666666666666,
+        "tEnd": 32.4
+      },
+      {
+        "id": "s08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descontraído",
+        "intonation": "conversa natural e animada",
+        "text": "E quando acaba a bateria, é só carregar pelo cabo.",
+        "emphasis": [
+          "E"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 32.4,
+        "tEnd": 35.46666666666667
+      },
+      {
+        "id": "s09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descontraído",
+        "intonation": "conversa natural e animada",
+        "text": "Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho.",
+        "emphasis": [
+          "Na"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 35.46666666666667,
+        "tEnd": 41.06666666666667
+      },
+      {
+        "id": "s10",
+        "sceneId": "s10",
+        "scene": "s10",
+        "speaker": "Bia",
+        "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+        "emotion": "assustada e desesperada",
+        "intonation": "grito intenso",
+        "text": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+        "emphasis": [
+          "SOCORRO!"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 41.06666666666667,
+        "tEnd": 47.266666666666666,
+        "delivery": "grito_desesperado"
+      }
+    ],
+    "copyNotes": "História original em português brasileiro coloquial, sem risadas."
+  },
+  "voiceSegments": [
+    {
+      "id": "s01",
+      "sceneId": "s01",
+      "scene": "s01",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "curioso",
+      "intonation": "conversa natural e animada",
+      "text": "A foto do casal foi cancelada antes do flash! Olha a barba do Tiago.",
+      "emphasis": [
+        "A"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 0.0,
+      "tEnd": 4.666666666666667
+    },
+    {
+      "id": "s02",
+      "sceneId": "s02",
+      "scene": "s02",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "curioso",
+      "intonation": "conversa natural e animada",
+      "text": "Um lado tava lisinho, e o outro lado parecia terreno baldio!",
+      "emphasis": [
+        "Um"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 4.666666666666667,
+      "tEnd": 9.0
+    },
+    {
+      "id": "s03",
+      "sceneId": "s03",
+      "scene": "s03",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descontraído",
+      "intonation": "conversa natural e animada",
+      "text": "Pouco antes, ele olhou o relógio e passou a lâmina descartável às pressas.",
+      "emphasis": [
+        "Pouco"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 9.0,
+      "tEnd": 13.733333333333333
+    },
+    {
+      "id": "s04",
+      "sceneId": "s04",
+      "scene": "s04",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descontraído",
+      "intonation": "conversa natural e animada",
+      "text": "Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores.",
+      "emphasis": [
+        "Agora"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 13.733333333333333,
+      "tEnd": 18.366666666666667
+    },
+    {
+      "id": "s05",
+      "sceneId": "s05",
+      "scene": "s05",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descontraído",
+      "intonation": "conversa natural e animada",
+      "text": "A lâmina exposta encosta direto na pele e deixa uns pelos compridos pra trás.",
+      "emphasis": [
+        "A"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 18.366666666666667,
+      "tEnd": 23.566666666666666
+    },
+    {
+      "id": "s06",
+      "sceneId": "s06",
+      "scene": "s06",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descontraído",
+      "intonation": "conversa natural e animada",
+      "text": "Pra salvar a foto, a Bia mostrou o três em um da Luatek Daling.",
+      "emphasis": [
+        "Pra"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 23.566666666666666,
+      "tEnd": 27.566666666666666
+    },
+    {
+      "id": "s07",
+      "sceneId": "s07",
+      "scene": "s07",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descontraído",
+      "intonation": "conversa natural e animada",
+      "text": "Ele apara a barba, faz a barba com a tela e apara os pelos do nariz.",
+      "emphasis": [
+        "Ele"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 27.566666666666666,
+      "tEnd": 32.4
+    },
+    {
+      "id": "s08",
+      "sceneId": "s08",
+      "scene": "s08",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descontraído",
+      "intonation": "conversa natural e animada",
+      "text": "E quando acaba a bateria, é só carregar pelo cabo.",
+      "emphasis": [
+        "E"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 32.4,
+      "tEnd": 35.46666666666667
+    },
+    {
+      "id": "s09",
+      "sceneId": "s09",
+      "scene": "s09",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "descontraído",
+      "intonation": "conversa natural e animada",
+      "text": "Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho.",
+      "emphasis": [
+        "Na"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 35.46666666666667,
+      "tEnd": 41.06666666666667
+    },
+    {
+      "id": "s10",
+      "sceneId": "s10",
+      "scene": "s10",
+      "speaker": "Bia",
+      "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+      "emotion": "assustada e desesperada",
+      "intonation": "grito intenso",
+      "text": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+      "emphasis": [
+        "SOCORRO!"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 41.06666666666667,
+      "tEnd": 47.266666666666666,
+      "delivery": "grito_desesperado"
+    }
+  ],
+  "voiceText": "A foto do casal foi cancelada antes do flash! Olha a barba do Tiago. Um lado tava lisinho, e o outro lado parecia terreno baldio! Pouco antes, ele olhou o relógio e passou a lâmina descartável às pressas. Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores. A lâmina exposta encosta direto na pele e deixa uns pelos compridos pra trás. Pra salvar a foto, a Bia mostrou o três em um da Luatek Daling. Ele apara a barba, faz a barba com a tela e apara os pelos do nariz. E quando acaba a bateria, é só carregar pelo cabo. Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho. SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+  "hashtagCounts": {},
+  "cover": {
+    "atShot": "s_cover",
+    "titleLines": [
+      "A FOTO FOI CANCELADA",
+      "POR CAUSA DA BARBA?!"
+    ],
+    "pill": ""
+  }
+}

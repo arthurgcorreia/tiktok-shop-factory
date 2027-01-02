@@ -1,0 +1,1046 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "barbeador-luatek-daling-3d-v1",
+  "fps": 30,
+  "castFormat": "clay_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "contracts/planning-input.json: script.json",
+      "subjects",
+      "staging"
+    ],
+    "notes": "Passe dedicado de planejamento antes de qualquer animação, usando o roteiro temporizado, os sujeitos e o staging. Não havia subagente separado neste executor; registrado como passe isolado."
+  },
+  "subjects": [
+    {
+      "name": "Tiago",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulto vaidoso e enrolado, deixa tudo para os últimos cinco minutos."
+    },
+    {
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulta bem-humorada e prática, namorada de Tiago; ama tirar fotos."
+    },
+    {
+      "name": "Lâmina",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Lâmina"
+    },
+    {
+      "name": "Pele",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Pele"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Vitrine"
+    }
+  ],
+  "staging": {
+    "setting": "Sala com mural de fotos, banheiro claro, corte da pele e vitrine de fotos oficiais",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4,
+    "positions": "Tiago à esquerda e Bia à direita quando juntos; produto oficial em vitrine."
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0.0,
+      "tEnd": 4.666666666666667,
+      "scene": "s01",
+      "shows": "Tiago posa orgulhoso com um buquê e Bia ergue o celular para fotografar o casal; antes do flash, ela vê a barba dele e baixa o celular, surpresa.",
+      "motion": {
+        "Tiago": {
+          "role": "narrated",
+          "emotion": "confiante, depois sem graça",
+          "intent": "Estufa o peito para a pose segurando o buquê ao lado do corpo; ao ver a reação de Bia, desfaz a pose e murcha os ombros.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Bia"
+          },
+          "actions": [
+            {
+              "clip": "tiago_pose_orgulho_murcho",
+              "technique": "skeletal_rig",
+              "what": "Estufa o peito para a pose segurando o buquê ao lado do corpo; ao ver a reação de Bia, desfaz a pose e murcha os ombros.",
+              "tStart": 0.0,
+              "tEnd": 4.6667,
+              "why": "Representar a frase: A foto do casal foi cancelada antes do flash! Olha a barba do Tiago."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Bia": {
+          "role": "narrated",
+          "emotion": "animada, depois surpresa",
+          "intent": "Ergue o celular para enquadrar Tiago, interrompe o movimento e baixa o aparelho até a cintura, inclinando o tronco para trás.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Tiago"
+          },
+          "actions": [
+            {
+              "clip": "bia_cancela_foto",
+              "technique": "skeletal_rig",
+              "what": "Ergue o celular para enquadrar Tiago, interrompe o movimento e baixa o aparelho até a cintura, inclinando o tronco para trás.",
+              "tStart": 0.0,
+              "tEnd": 4.4333,
+              "why": "Representar a frase: A foto do casal foi cancelada antes do flash! Olha a barba do Tiago."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Bia",
+        "tStart": 0.0,
+        "tEnd": 4.666666666666667,
+        "purpose": "Marcar a interrupção da foto na reação surpresa de Bia",
+        "easing": "punch_out",
+        "intensity": 0.65
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 4.666666666666667,
+      "tEnd": 9.0,
+      "scene": "s02",
+      "shows": "Close de Tiago: ele passa a mão pela bochecha lisa e vira o rosto para revelar a bochecha oposta coberta por uma barba volumosa e irregular.",
+      "motion": {
+        "Tiago": {
+          "role": "narrated",
+          "emotion": "envergonhado",
+          "intent": "Abaixa a mão e vira a cabeça para o lado oposto, mostrando a barba cheia, com sobrancelhas preocupadas.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "tiago_confere_lado_liso",
+              "technique": "skeletal_rig",
+              "what": "Vira o rosto, leva a mão esquerda à bochecha lisa e a toca de leve.",
+              "tStart": 4.6667,
+              "tEnd": 6.53,
+              "why": "Representar a frase: Um lado tava lisinho, e o outro lado parecia terreno baldio!"
+            },
+            {
+              "clip": "tiago_revela_lado_cheio",
+              "technique": "skeletal_rig",
+              "what": "Abaixa a mão e vira a cabeça para o lado oposto, mostrando a barba cheia, com sobrancelhas preocupadas.",
+              "tStart": 6.53,
+              "tEnd": 9.0,
+              "why": "Representar a frase: Um lado tava lisinho, e o outro lado parecia terreno baldio!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Tiago",
+        "tStart": 4.666666666666667,
+        "tEnd": 9.0,
+        "purpose": "Revelar o contraste entre os dois lados da barba em um único arco",
+        "easing": "ease_in_out",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 9.0,
+      "tEnd": 13.733333333333333,
+      "scene": "s03",
+      "shows": "No banheiro, Tiago olha para o relógio alto na parede e depois passa uma lâmina descartável genérica pela lateral do rosto.",
+      "motion": {
+        "Tiago": {
+          "role": "narrated",
+          "emotion": "apressado",
+          "intent": "Leva a lâmina descartável à bochecha, faz uma passada contínua e afasta a mão.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Lâmina"
+          },
+          "actions": [
+            {
+              "clip": "tiago_olha_relogio",
+              "technique": "skeletal_rig",
+              "what": "Levanta o queixo e olha para o relógio na parede, transferindo o peso e erguendo as sobrancelhas.",
+              "tStart": 9.0,
+              "tEnd": 10.988,
+              "why": "Representar a frase: Pouco antes, ele olhou o relógio e passou a lâmina descartável às pressas."
+            },
+            {
+              "clip": "tiago_raspa_apressado",
+              "technique": "skeletal_rig",
+              "what": "Leva a lâmina descartável à bochecha, faz uma passada contínua e afasta a mão.",
+              "tStart": 10.988,
+              "tEnd": 13.7333,
+              "why": "Representar a frase: Pouco antes, ele olhou o relógio e passou a lâmina descartável às pressas."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Tiago",
+        "tStart": 9.0,
+        "tEnd": 13.733333333333333,
+        "purpose": "Começar na altura da lâmina e subir até o rosto de Tiago, mantendo o relógio visível",
+        "easing": "smoothstep",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 13.733333333333333,
+      "tEnd": 18.366666666666667,
+      "scene": "s04",
+      "shows": "Tiago coça o pescoço, onde aparecem bolinhas vermelhas, e depois levanta o buquê para esconder metade do rosto; Bia observa e inclina a cabeça.",
+      "motion": {
+        "Tiago": {
+          "role": "narrated",
+          "emotion": "envergonhado",
+          "intent": "Sobe o buquê que está na mão esquerda até cobrir a parte inferior do rosto e encolhe os ombros.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Bia"
+          },
+          "actions": [
+            {
+              "clip": "tiago_coça_pescoco",
+              "technique": "skeletal_rig",
+              "what": "Leva a mão direita ao pescoço vermelho, coça com um movimento curto de ida e volta e abaixa a mão.",
+              "tStart": 13.7333,
+              "tEnd": 15.9573,
+              "why": "Representar a frase: Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores."
+            },
+            {
+              "clip": "tiago_esconde_buque",
+              "technique": "skeletal_rig",
+              "what": "Sobe o buquê que está na mão esquerda até cobrir a parte inferior do rosto e encolhe os ombros.",
+              "tStart": 15.9573,
+              "tEnd": 18.3667,
+              "why": "Representar a frase: Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Bia": {
+          "role": "listener",
+          "emotion": "solidária",
+          "intent": "Inclina levemente a cabeça e olha do pescoço de Tiago para os olhos dele.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Tiago"
+          },
+          "actions": [
+            {
+              "clip": "bia_inclina_compassiva",
+              "technique": "skeletal_rig",
+              "what": "Inclina levemente a cabeça e olha do pescoço de Tiago para os olhos dele.",
+              "tStart": 14.8917,
+              "tEnd": 17.44,
+              "why": "Representar a frase: Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "casal",
+        "tStart": 13.733333333333333,
+        "tEnd": 18.366666666666667,
+        "purpose": "Deslocar lateralmente do pescoço irritado de Tiago até a reação discreta de Bia",
+        "easing": "ease_in_out",
+        "intensity": 0.9
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 18.366666666666667,
+      "tEnd": 23.566666666666666,
+      "scene": "s05",
+      "shows": "Corte transversal 3D da pele: uma lâmina descartável genérica encosta diretamente na pele, a deixa avermelhada e deixa alguns pelos compridos em pé.",
+      "motion": {
+        "Tiago": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lâmina": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "A lâmina desce até tocar a pele e desliza uma vez sobre os folículos.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Pele"
+          },
+          "actions": [
+            {
+              "clip": "lamina_raspa_pele",
+              "technique": "object_transform",
+              "what": "A lâmina desce até tocar a pele e desliza uma vez sobre os folículos.",
+              "tStart": 18.3667,
+              "tEnd": 21.7467,
+              "why": "Representar a frase: A lâmina exposta encosta direto na pele e deixa uns pelos compridos pra trás."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        },
+        "Pele": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "A faixa tocada fica vermelha, alguns pelos são cortados e outros permanecem compridos, flexionando e voltando.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Lâmina"
+          },
+          "actions": [
+            {
+              "clip": "pele_irrita_pelos",
+              "technique": "object_transform",
+              "what": "A faixa tocada fica vermelha, alguns pelos são cortados e outros permanecem compridos, flexionando e voltando.",
+              "tStart": 19.1467,
+              "tEnd": 23.5667,
+              "why": "Representar a frase: A lâmina exposta encosta direto na pele e deixa uns pelos compridos pra trás."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Pele",
+        "tStart": 18.366666666666667,
+        "tEnd": 23.566666666666666,
+        "purpose": "Aproximar do contato entre a lâmina exposta e a pele",
+        "easing": "linear_gentle",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 23.566666666666666,
+      "tEnd": 27.566666666666666,
+      "scene": "s06",
+      "shows": "Bia abre a mão em direção à foto oficial do barbeador três em um Luatek Daling, exposta em uma vitrine ao lado dela.",
+      "motion": {
+        "Tiago": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "narrated",
+          "emotion": "prestativa",
+          "intent": "Gira o tronco em direção à vitrine e apresenta o produto com a palma aberta.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "bia_apresenta_vitrine",
+              "technique": "skeletal_rig",
+              "what": "Gira o tronco em direção à vitrine e apresenta o produto com a palma aberta.",
+              "tStart": 23.5667,
+              "tEnd": 27.1667,
+              "why": "Representar a frase: Pra salvar a foto, a Bia mostrou o três em um da Luatek Daling."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "A vitrine com a foto oficial se acomoda sobre o pedestal.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_surge_apresentacao",
+              "technique": "object_transform",
+              "what": "A vitrine com a foto oficial se acomoda sobre o pedestal.",
+              "tStart": 23.5667,
+              "tEnd": 24.7667,
+              "why": "Representar a frase: Pra salvar a foto, a Bia mostrou o três em um da Luatek Daling."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "produto_oficial",
+        "tStart": 23.566666666666666,
+        "tEnd": 27.566666666666666,
+        "purpose": "Abrir o plano para revelar a foto oficial inteira ao lado de Bia",
+        "easing": "ease_out",
+        "intensity": 0.65
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 27.566666666666666,
+      "tEnd": 32.4,
+      "scene": "s07",
+      "shows": "A foto oficial mostra as três configurações do mesmo aparelho; marcadores indicam sucessivamente aparador de barba, barbeador de tela e aparador de nariz.",
+      "motion": {
+        "Tiago": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "Três legendas e marcadores surgem em sequência ao lado da foto oficial, sincronizados com as funções citadas.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_tres_funcoes",
+              "technique": "object_transform",
+              "what": "Três legendas e marcadores surgem em sequência ao lado da foto oficial, sincronizados com as funções citadas.",
+              "tStart": 27.5667,
+              "tEnd": 32.4,
+              "why": "Representar a frase: Ele apara a barba, faz a barba com a tela e apara os pelos do nariz."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "produto_oficial",
+        "tStart": 27.566666666666666,
+        "tEnd": 32.4,
+        "purpose": "Dar leve movimento orgânico ao detalhe das três funções sem perder a leitura da foto",
+        "easing": "smoothstep",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 32.4,
+      "tEnd": 35.46666666666667,
+      "scene": "s08",
+      "shows": "A foto oficial do Luatek Daling conectado ao cabo aparece em destaque; um ícone de bateria ao lado fica preenchido durante o carregamento.",
+      "motion": {
+        "Tiago": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "O ícone de bateria ao lado da foto oficial passa de vazio a cheio.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "bateria_recarrega",
+              "technique": "object_transform",
+              "what": "O ícone de bateria ao lado da foto oficial passa de vazio a cheio.",
+              "tStart": 32.7067,
+              "tEnd": 35.16,
+              "why": "Representar a frase: E quando acaba a bateria, é só carregar pelo cabo."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "produto_oficial",
+        "tStart": 32.4,
+        "tEnd": 35.46666666666667,
+        "purpose": "Transferir o enquadramento do ícone de bateria para o produto oficial conectado ao cabo",
+        "easing": "ease_in_out",
+        "intensity": 0.6
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 35.46666666666667,
+      "tEnd": 41.06666666666667,
+      "scene": "s09",
+      "shows": "Tiago, agora com barba curta e alinhada, faz uma pose elegante; Bia se inclina na direção dele e levanta o celular para a segunda foto, uma selfie.",
+      "motion": {
+        "Tiago": {
+          "role": "narrated",
+          "emotion": "feliz",
+          "intent": "Inclina a cabeça para Bia e olha para o celular dela.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Bia"
+          },
+          "actions": [
+            {
+              "clip": "tiago_pose_confiante",
+              "technique": "skeletal_rig",
+              "what": "Passa a mão perto do queixo alinhado e coloca a outra mão na cintura, sorrindo para a selfie.",
+              "tStart": 35.4667,
+              "tEnd": 38.5467,
+              "why": "Representar a frase: Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho."
+            },
+            {
+              "clip": "tiago_inclina_para_bia",
+              "technique": "skeletal_rig",
+              "what": "Inclina a cabeça para Bia e olha para o celular dela.",
+              "tStart": 38.5467,
+              "tEnd": 41.0667,
+              "why": "Representar a frase: Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Bia": {
+          "role": "narrated",
+          "emotion": "carinhosa",
+          "intent": "Dá uma inclinação de corpo inteiro em direção a Tiago e ergue o celular à frente dos dois para a selfie.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Celular"
+          },
+          "actions": [
+            {
+              "clip": "bia_selfie_pertinho",
+              "technique": "skeletal_rig",
+              "what": "Dá uma inclinação de corpo inteiro em direção a Tiago e ergue o celular à frente dos dois para a selfie.",
+              "tStart": 37.7067,
+              "tEnd": 41.0667,
+              "why": "Representar a frase: Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "casal",
+        "tStart": 35.46666666666667,
+        "tEnd": 41.06666666666667,
+        "purpose": "Entrar rapidamente na segunda tentativa de foto e acomodar o enquadramento no casal",
+        "easing": "ease_out",
+        "intensity": 0.55
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 41.06666666666667,
+      "tEnd": 47.266666666666666,
+      "scene": "s10",
+      "shows": "Bia grita assustada e desesperada para a câmera, recua o tronco com os braços abertos e aponta para baixo; a foto oficial do barbeador fica visível ao lado.",
+      "motion": {
+        "Tiago": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bia": {
+          "role": "speaker",
+          "emotion": "desesperada",
+          "intent": "Dobra um braço junto ao peito e aponta enfaticamente com o outro para baixo, mantendo a expressão desesperada.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "bia_grito_desesperado",
+              "technique": "skeletal_rig",
+              "what": "Recua com o tronco, abre os dois braços para fora e grita com a mandíbula sincronizada à voz.",
+              "tStart": 41.0667,
+              "tEnd": 44.0427,
+              "why": "Representar a frase: SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!"
+            },
+            {
+              "clip": "bia_aponta_abaixo_desesperada",
+              "technique": "skeletal_rig",
+              "what": "Dobra um braço junto ao peito e aponta enfaticamente com o outro para baixo, mantendo a expressão desesperada.",
+              "tStart": 44.0427,
+              "tEnd": 47.2667,
+              "why": "Representar a frase: SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Lâmina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "A foto oficial permanece na vitrine ao lado, com leve giro do suporte.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Bia"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_cta_discreta",
+              "technique": "object_transform",
+              "what": "A foto oficial permanece na vitrine ao lado, com leve giro do suporte.",
+              "tStart": 41.0667,
+              "tEnd": 47.2667,
+              "why": "Representar a frase: SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Bia",
+        "tStart": 41.06666666666667,
+        "tEnd": 47.266666666666666,
+        "purpose": "Acompanhar lateralmente o gesto desesperado de Bia em sentido e enquadramento diferentes do plano anterior",
+        "easing": "ease_out",
+        "intensity": 0.6,
+        "direction": "reverse"
+      }
+    }
+  ],
+  "narrationCoverage": [
+    {
+      "phrase": "A foto do casal foi cancelada antes do flash! Olha a barba do Tiago.",
+      "beatId": "s01",
+      "visualAction": "Tiago posa orgulhoso com um buquê e Bia ergue o celular para fotografar o casal; antes do flash, ela vê a barba dele e baixa o celular, surpresa."
+    },
+    {
+      "phrase": "Um lado tava lisinho, e o outro lado parecia terreno baldio!",
+      "beatId": "s02",
+      "visualAction": "Close de Tiago: ele passa a mão pela bochecha lisa e vira o rosto para revelar a bochecha oposta coberta por uma barba volumosa e irregular."
+    },
+    {
+      "phrase": "Pouco antes, ele olhou o relógio e passou a lâmina descartável às pressas.",
+      "beatId": "s03",
+      "visualAction": "No banheiro, Tiago olha para o relógio alto na parede e depois passa uma lâmina descartável genérica pela lateral do rosto."
+    },
+    {
+      "phrase": "Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores.",
+      "beatId": "s04",
+      "visualAction": "Tiago coça o pescoço, onde aparecem bolinhas vermelhas, e depois levanta o buquê para esconder metade do rosto; Bia observa e inclina a cabeça."
+    },
+    {
+      "phrase": "A lâmina exposta encosta direto na pele e deixa uns pelos compridos pra trás.",
+      "beatId": "s05",
+      "visualAction": "Corte transversal 3D da pele: uma lâmina descartável genérica encosta diretamente na pele, a deixa avermelhada e deixa alguns pelos compridos em pé."
+    },
+    {
+      "phrase": "Pra salvar a foto, a Bia mostrou o três em um da Luatek Daling.",
+      "beatId": "s06",
+      "visualAction": "Bia abre a mão em direção à foto oficial do barbeador três em um Luatek Daling, exposta em uma vitrine ao lado dela."
+    },
+    {
+      "phrase": "Ele apara a barba, faz a barba com a tela e apara os pelos do nariz.",
+      "beatId": "s07",
+      "visualAction": "A foto oficial mostra as três configurações do mesmo aparelho; marcadores indicam sucessivamente aparador de barba, barbeador de tela e aparador de nariz."
+    },
+    {
+      "phrase": "E quando acaba a bateria, é só carregar pelo cabo.",
+      "beatId": "s08",
+      "visualAction": "A foto oficial do Luatek Daling conectado ao cabo aparece em destaque; um ícone de bateria ao lado fica preenchido durante o carregamento."
+    },
+    {
+      "phrase": "Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho.",
+      "beatId": "s09",
+      "visualAction": "Tiago, agora com barba curta e alinhada, faz uma pose elegante; Bia se inclina na direção dele e levanta o celular para a segunda foto, uma selfie."
+    },
+    {
+      "phrase": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+      "beatId": "s10",
+      "visualAction": "Bia grita assustada e desesperada para a câmera, recua o tronco com os braços abertos e aponta para baixo; a foto oficial do barbeador fica visível ao lado."
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "version": 1,
+  "slug": "barbeador-luatek-daling-3d-v1",
+  "status": "ready",
+  "castFormat": "clay_bonequinhos",
+  "skeletalAnimation": true,
+  "product": {
+    "name": "Barbeador e Aparador 3 em 1 Luatek Daling DL-9006",
+    "productId": "1737745656757978709",
+    "productUrl": "https://shop.tiktok.com/br/pdp/luatek-maquina-de-barbear-3-em-1-recarregavel-resistente-a-agua/1737745656757978709",
+    "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7714370511677132053",
+    "referenceViews": 4000000,
+    "referenceLikes": 67900,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "3d",
+    "referenceEvidence": "Página pública do TikTok consultada em 02/01/2027: 67.900 curtidas, isECVideo=1, âncora do TikTok Shop ligada ao produto 1737745656757978709; vídeo anterior e metadados confirmam ícone de carrinho laranja e animação 3D.",
+    "painPoint": "Barbear-se às pressas com lâmina descartável deixa a barba falhada e a pele irritada.",
+    "solutionRole": "Um aparelho recarregável com aparador de barba, barbeador elétrico de tela e aparador nasal.",
+    "realMediaSources": [
+      "assets/product/barbeador-luatek-daling-3d-v1/original_01.jpg",
+      "assets/product/barbeador-luatek-daling-3d-v1/original_07.jpg",
+      "assets/product/barbeador-luatek-daling-3d-v1/original_09.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Tiago e Bia tentam tirar uma foto de casal. Bia interrompe a foto ao notar que Tiago se barbeou pela metade; depois de Bia indicar o aparelho três em um, eles fazem a segunda foto com a barba alinhada.",
+    "relatabilityHook": "A foto do casal foi cancelada antes do flash! Olha a barba do Tiago.",
+    "universalAudience": "Adultos que deixam a barba para a última hora antes de uma foto, festa ou compromisso.",
+    "setting": "Sala colorida com mural de fotos e luzes decorativas, banheiro claro e diorama explicativo da pele.",
+    "conflict": "Tiago fez a barba às pressas e ficou com um lado liso, outro cheio e o pescoço irritado.",
+    "turningPoint": "Corte da pele mostra a lâmina exposta encostando na pele e deixando pelos compridos.",
+    "resolution": "Bia indica o Luatek Daling e o casal faz a segunda foto com Tiago de barba alinhada.",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "tiago",
+      "name": "Tiago",
+      "subjectKind": "clay_bonequinho",
+      "componentId": "char_clay_bonequinho_v1",
+      "variant": "rapaz_cacheado",
+      "role": "protagonist",
+      "personality": "Adulto vaidoso e enrolado, deixa tudo para os últimos cinco minutos.",
+      "distinctVisuals": "Homem negro de cabelo cacheado, camiseta amarelo-mostarda e calça azul-petróleo.",
+      "armature": true,
+      "motionStyle": "skeletal_rig",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_cacheado",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Mandíbula sincronizada com a fala quando o personagem fala; expressões e sobrancelhas mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "bia",
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "componentId": "char_clay_bonequinho_v1",
+      "variant": "moca_coque",
+      "role": "friend",
+      "personality": "Adulta bem-humorada e prática, namorada de Tiago; ama tirar fotos.",
+      "distinctVisuals": "Mulher de pele clara, coque alto avermelhado e moletom roxo.",
+      "armature": true,
+      "motionStyle": "skeletal_rig",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Mandíbula sincronizada com a fala quando o personagem fala; expressões e sobrancelhas mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    }
+  ],
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0.0,
+      "tEnd": 4.666666666666667,
+      "shot": "s01",
+      "cameraMove": "zoom_punch em Bia",
+      "action": "Bia levanta o celular para tirar a foto, vê a barba de Tiago e abaixo o aparelho; Tiago interrompe a pose.",
+      "summary": "Bia levanta o celular para tirar a foto, vê a barba de Tiago e abaixo o aparelho; Tiago interrompe a pose.",
+      "speaker": "Narrador",
+      "voiceText": "A foto do casal foi cancelada antes do flash! Olha a barba do Tiago.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Bia",
+        "tStart": 0.0,
+        "tEnd": 4.666666666666667,
+        "purpose": "Marcar a interrupção da foto na reação surpresa de Bia",
+        "easing": "punch_out",
+        "intensity": 0.65
+      }
+    },
+    {
+      "id": "s02",
+      "phase": "setup",
+      "tStart": 4.666666666666667,
+      "tEnd": 9.0,
+      "shot": "s02",
+      "cameraMove": "orbit_subtle em Tiago",
+      "action": "Close no rosto de Tiago, que vira a cabeça mostrando um lado liso e o outro com barba cheia e irregular.",
+      "summary": "Close no rosto de Tiago, que vira a cabeça mostrando um lado liso e o outro com barba cheia e irregular.",
+      "speaker": "Narrador",
+      "voiceText": "Um lado tava lisinho, e o outro lado parecia terreno baldio!",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Tiago",
+        "tStart": 4.666666666666667,
+        "tEnd": 9.0,
+        "purpose": "Revelar o contraste entre os dois lados da barba em um único arco",
+        "easing": "ease_in_out",
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": "s03",
+      "phase": "setup",
+      "tStart": 9.0,
+      "tEnd": 13.733333333333333,
+      "shot": "s03",
+      "cameraMove": "tilt_reveal em Tiago",
+      "action": "Tiago olha o relógio de parede e passa uma lâmina descartável comum pelo rosto no banheiro.",
+      "summary": "Tiago olha o relógio de parede e passa uma lâmina descartável comum pelo rosto no banheiro.",
+      "speaker": "Narrador",
+      "voiceText": "Pouco antes, ele olhou o relógio e passou a lâmina descartável às pressas.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_encontro_cafe_v1",
+        "prop_lamina_buque_encontro_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Tiago",
+        "tStart": 9.0,
+        "tEnd": 13.733333333333333,
+        "purpose": "Começar na altura da lâmina e subir até o rosto de Tiago, mantendo o relógio visível",
+        "easing": "smoothstep",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s04",
+      "phase": "escalation",
+      "tStart": 13.733333333333333,
+      "tEnd": 18.366666666666667,
+      "shot": "s04",
+      "cameraMove": "pan_truck em casal",
+      "action": "Tiago coça o pescoço avermelhado e depois levanta um buquê diante do rosto, enquanto Bia observa.",
+      "summary": "Tiago coça o pescoço avermelhado e depois levanta um buquê diante do rosto, enquanto Bia observa.",
+      "speaker": "Narrador",
+      "voiceText": "Agora ele coçava o pescoço vermelho e escondia a cara atrás das flores.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1",
+        "prop_lamina_buque_encontro_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "pan_truck",
+        "target": "casal",
+        "tStart": 13.733333333333333,
+        "tEnd": 18.366666666666667,
+        "purpose": "Deslocar lateralmente do pescoço irritado de Tiago até a reação discreta de Bia",
+        "easing": "ease_in_out",
+        "intensity": 0.9
+      }
+    },
+    {
+      "id": "s05",
+      "phase": "turning_point",
+      "tStart": 18.366666666666667,
+      "tEnd": 23.566666666666666,
+      "shot": "s05",
+      "cameraMove": "slow_push_in em Pele",
+      "action": "Corte transversal da pele: uma lâmina exposta genérica passa, deixa a pele avermelhada e alguns pelos restantes continuam compridos.",
+      "summary": "Corte transversal da pele: uma lâmina exposta genérica passa, deixa a pele avermelhada e alguns pelos restantes continuam compridos.",
+      "speaker": "Narrador",
+      "voiceText": "A lâmina exposta encosta direto na pele e deixa uns pelos compridos pra trás.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_follicle_cutaway_v1",
+        "prop_lamina_buque_encontro_v1"
+      ],
+      "animatedSubComponents": [
+        "pele",
+        "pelos",
+        "lâmina"
+      ],
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Pele",
+        "tStart": 18.366666666666667,
+        "tEnd": 23.566666666666666,
+        "purpose": "Aproximar do contato entre a lâmina exposta e a pele",
+        "easing": "linear_gentle",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s06",
+      "phase": "product_solution",
+      "tStart": 23.566666666666666,
+      "tEnd": 27.566666666666666,
+      "shot": "s06",
+      "cameraMove": "dolly_out_reveal em produto_oficial",
+      "action": "Bia abre a mão em direção à foto oficial do barbeador três em um Luatek Daling, exposta em uma vitrine ao lado dela.",
+      "summary": "Bia abre a mão em direção à foto oficial do barbeador três em um Luatek Daling, exposta em uma vitrine ao lado dela.",
+      "speaker": "Narrador",
+      "voiceText": "Pra salvar a foto, a Bia mostrou o três em um da Luatek Daling.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "produto_oficial",
+        "tStart": 23.566666666666666,
+        "tEnd": 27.566666666666666,
+        "purpose": "Abrir o plano para revelar a foto oficial inteira ao lado de Bia",
+        "easing": "ease_out",
+        "intensity": 0.65
+      }
+    },
+    {
+      "id": "s07",
+      "phase": "product_solution",
+      "tStart": 27.566666666666666,
+      "tEnd": 32.4,
+      "shot": "s07",
+      "cameraMove": "handheld_drift em produto_oficial",
+      "action": "Foto oficial com as três pontas em destaque e legendas indicando aparador, tela de barbear e aparador nasal.",
+      "summary": "Foto oficial com as três pontas em destaque e legendas indicando aparador, tela de barbear e aparador nasal.",
+      "speaker": "Narrador",
+      "voiceText": "Ele apara a barba, faz a barba com a tela e apara os pelos do nariz.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "produto_oficial",
+        "tStart": 27.566666666666666,
+        "tEnd": 32.4,
+        "purpose": "Dar leve movimento orgânico ao detalhe das três funções sem perder a leitura da foto",
+        "easing": "smoothstep",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s08",
+      "phase": "product_solution",
+      "tStart": 32.4,
+      "tEnd": 35.46666666666667,
+      "shot": "s08",
+      "cameraMove": "focus_rack em produto_oficial",
+      "action": "Foto oficial do produto sendo carregado pelo cabo, preservando a imagem original.",
+      "summary": "Foto oficial do produto sendo carregado pelo cabo, preservando a imagem original.",
+      "speaker": "Narrador",
+      "voiceText": "E quando acaba a bateria, é só carregar pelo cabo.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "focus_rack",
+        "target": "produto_oficial",
+        "tStart": 32.4,
+        "tEnd": 35.46666666666667,
+        "purpose": "Transferir o enquadramento do ícone de bateria para o produto oficial conectado ao cabo",
+        "easing": "ease_in_out",
+        "intensity": 0.6
+      }
+    },
+    {
+      "id": "s09",
+      "phase": "payoff",
+      "tStart": 35.46666666666667,
+      "tEnd": 41.06666666666667,
+      "shot": "s09",
+      "cameraMove": "whip_transition em casal",
+      "action": "Tiago, com barba curta e alinhada, faz uma pose elegante; Bia inclina o corpo para perto dele segurando o celular para uma selfie.",
+      "summary": "Tiago, com barba curta e alinhada, faz uma pose elegante; Bia inclina o corpo para perto dele segurando o celular para uma selfie.",
+      "speaker": "Narrador",
+      "voiceText": "Na segunda foto, o Tiago fez a pose de barba alinhada, e a Bia chegou mais pertinho.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "camera": {
+        "effect": "whip_transition",
+        "target": "casal",
+        "tStart": 35.46666666666667,
+        "tEnd": 41.06666666666667,
+        "purpose": "Entrar rapidamente na segunda tentativa de foto e acomodar o enquadramento no casal",
+        "easing": "ease_out",
+        "intensity": 0.55
+      }
+    },
+    {
+      "id": "s10",
+      "phase": "cta",
+      "tStart": 41.06666666666667,
+      "tEnd": 47.266666666666666,
+      "shot": "s10",
+      "cameraMove": "pan_truck em Bia",
+      "action": "Bia grita assustada e desesperada para a câmera, abrindo os braços e depois apontando para baixo; a foto oficial do produto aparece ao lado.",
+      "summary": "Bia grita assustada e desesperada para a câmera, abrindo os braços e depois apontando para baixo; a foto oficial do produto aparece ao lado.",
+      "speaker": "Bia",
+      "voiceText": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "char_clay_bonequinho_v1",
+        "set_foto_casal_mural_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "corpo",
+        "cabeça",
+        "olhos",
+        "boca",
+        "ombros",
+        "braços",
+        "mãos"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Bia",
+        "tStart": 41.06666666666667,
+        "tEnd": 47.266666666666666,
+        "purpose": "Acompanhar lateralmente o gesto desesperado de Bia em sentido e enquadramento diferentes do plano anterior",
+        "easing": "ease_out",
+        "intensity": 0.6,
+        "direction": "reverse"
+      }
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "farmando aura",
+      "placement": "Caneca sobre a mesinha lateral, com a inscrição discreta FARMANDO AURA",
+      "shot": "s04",
+      "subtletyNote": "Detalhe de fundo sobre a vaidade do Tiago.",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "rapaz_cacheado"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_coque"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao"
+      },
+      {
+        "id": "anim_camera_moves_v1",
+        "category": "animations",
+        "variant": "slow_push_in"
+      },
+      {
+        "id": "prop_follicle_cutaway_v1",
+        "category": "props",
+        "variant": "dormant_patchy"
+      },
+      {
+        "id": "set_encontro_cafe_v1",
+        "category": "sets",
+        "variant": "banheiro_menta"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "category": "materials",
+        "variant": "padrao"
+      }
+    ],
+    "created": [
+      {
+        "id": "set_foto_casal_mural_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "mural_pessego",
+          "mural_lavanda"
+        ],
+        "description": "Sala iluminada com mural decorativo para fotos de casal."
+      },
+      {
+        "id": "prop_lamina_buque_encontro_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "buque_girassol",
+          "buque_rosas"
+        ],
+        "description": "Buquê de flores e lâmina descartável genérica usada antes da indicação do produto."
+      }
+    ]
+  },
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "lightingMood": "Luz original macia de estúdio, Cycles, cor Standard.",
+    "lightingStyle": "setup_bonequinho_scene()",
+    "setTextures": [
+      "piso de madeira discreto",
+      "tecido macio",
+      "massinha fosca"
+    ],
+    "characterTextures": [
+      "massinha_lisa_macia"
+    ]
+  },
+  "productPlacement": {
+    "firstAppearanceSec": 23.566666666666666,
+    "usesOnlyOfficialPhotos": true,
+    "noProductVideo": true,
+    "noAiGeneration": true,
+    "no3dProductModeling": true
+  },
+  "caption": "A foto do casal quase foi cancelada por causa da barba 📸 #tiktokshopbrasil #barbeador #barba #autocuidado #achadinhos",
+  "hashtags": [
+    "tiktokshopbrasil",
+    "barbeador",
+    "barba",
+    "autocuidado",
+    "achadinhos"
+  ],
+  "cta": {
+    "delivery": "grito_desesperado",
+    "shouted": true,
+    "loud": true,
+    "tone": "assustado_desesperado",
+    "speaker": "Bia",
+    "speakerKind": "clay_bonequinho",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+    "line": "SOCORRO! NÃO TIRA FOTO COM ESSA BARBA! TOCA EM BARBEADOR LUATEK AQUI EMBAIXO, AGORA!",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustada e desesperada",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "r2fkFV8WAqXq2AqBpgJT"
+    },
+    "acting": "Bia grita assustada e desesperada para a câmera, com olhos e boca bem abertos, abre os braços e aponta para baixo."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "categories": [
     "characters",
     "hair",
@@ -1083,7 +1083,8 @@
         "leave-in-fox-for-men-3d-v1",
         "camiseta-canelada-3d-v1",
         "enxaguante-royal-echo-id-3d-v1",
-        "mascara-pes-lanbena-3d-v1"
+        "mascara-pes-lanbena-3d-v1",
+        "barbeador-luatek-daling-3d-v1"
       ],
       "status": "ready"
     },
@@ -2221,7 +2222,8 @@
         "mascara-dormir-fone-bluetooth-3d-v1",
         "camiseta-canelada-3d-v1",
         "enxaguante-royal-echo-id-3d-v1",
-        "mascara-pes-lanbena-3d-v1"
+        "mascara-pes-lanbena-3d-v1",
+        "barbeador-luatek-daling-3d-v1"
       ],
       "status": "ready",
       "notes": "Código original com Armature esquelética real (21 ossos) e animação por pose.bones (inclui animate_shout_desperate para CTA gritada). Cenário e luz: setup_bonequinho_scene()."
@@ -2284,7 +2286,8 @@
         "mascara-dormir-fone-bluetooth-3d-v1",
         "camiseta-canelada-3d-v1",
         "enxaguante-royal-echo-id-3d-v1",
-        "mascara-pes-lanbena-3d-v1"
+        "mascara-pes-lanbena-3d-v1",
+        "barbeador-luatek-daling-3d-v1"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2383,7 +2386,8 @@
       ],
       "previewThumbnail": null,
       "usedInVideos": [
-        "meys-formula-x-barba-3d-v1"
+        "meys-formula-x-barba-3d-v1",
+        "barbeador-luatek-daling-3d-v1"
       ],
       "status": "ready",
       "notes": "Criado para meys-formula-x-barba-3d-v1 e reutilizável em qualquer explicação 3D de barba, cabelo ou couro cabeludo."
@@ -2817,7 +2821,8 @@
       "usedInVideos": [
         "camiseta-canelada-3d-v2",
         "enxaguante-royal-echo-id-3d-v1",
-        "mascara-pes-lanbena-3d-v1"
+        "mascara-pes-lanbena-3d-v1",
+        "barbeador-luatek-daling-3d-v1"
       ],
       "status": "ready",
       "notes": "Criado em 01/01/2027 (regra permanente do Arthur): câmera nunca parada/travada; compatível direto com beat['camera'] do acting-map.json."
@@ -2910,7 +2915,8 @@
       ],
       "previewThumbnail": "library/3d/previews/set_encontro_cafe_v1.png",
       "usedInVideos": [
-        "enxaguante-royal-echo-id-3d-v1"
+        "enxaguante-royal-echo-id-3d-v1",
+        "barbeador-luatek-daling-3d-v1"
       ],
       "status": "ready"
     },
@@ -3173,6 +3179,90 @@
       ],
       "status": "ready",
       "notes": "Padrão obrigatório para cachorros desde Regra 2.0.8 (01/01/2027, 22:47 BRT)."
+    },
+    {
+      "id": "set_foto_casal_mural_v1",
+      "name": "Sala com mural para fotos de casal",
+      "category": "sets",
+      "module": "library/3d/sets/foto_casal_mural_v1.py",
+      "entrypoint": "build",
+      "description": "Sala iluminada com mural decorativo para fotos de casal.",
+      "tags": [
+        "massinha",
+        "encontro",
+        "foto",
+        "sala"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "mural_pessego",
+          "enum": [
+            "mural_pessego",
+            "mural_lavanda"
+          ]
+        }
+      },
+      "variants": {
+        "mural_pessego": {
+          "variant": "mural_pessego"
+        },
+        "mural_lavanda": {
+          "variant": "mural_lavanda"
+        }
+      },
+      "subComponents": [
+        "parede",
+        "mural",
+        "luzes",
+        "plantas"
+      ],
+      "previewThumbnail": "library/3d/previews/set_foto_casal_mural_v1.png",
+      "usedInVideos": [
+        "barbeador-luatek-daling-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_lamina_buque_encontro_v1",
+      "name": "Buquês e lâmina descartável genérica",
+      "category": "props",
+      "module": "library/3d/props/lamina_buque_encontro_v1.py",
+      "entrypoint": "bouquet",
+      "description": "Buquê de flores e lâmina descartável genérica (disposable_razor), que representa o método antigo e não o produto anunciado.",
+      "tags": [
+        "massinha",
+        "flores",
+        "barba",
+        "encontro"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "buque_girassol",
+          "enum": [
+            "buque_girassol",
+            "buque_rosas"
+          ]
+        }
+      },
+      "variants": {
+        "buque_girassol": {
+          "variant": "buque_girassol"
+        },
+        "buque_rosas": {
+          "variant": "buque_rosas"
+        }
+      },
+      "subComponents": [
+        "buque",
+        "lamina_descartavel"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_lamina_buque_encontro_v1.png",
+      "usedInVideos": [
+        "barbeador-luatek-daling-3d-v1"
+      ],
+      "status": "ready"
     }
   ]
 }

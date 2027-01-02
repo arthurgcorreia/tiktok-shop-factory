@@ -1,0 +1,1058 @@
+{
+  "fps": 30,
+  "duration": 47.266666666666666,
+  "voice": "/var/tmp/slot1-2027-01-02/work/barbeador-luatek-daling-3d-v1/audio/voice.wav",
+  "music": "assets/music/lofi-bed-v1.mp3",
+  "words": [
+    {
+      "text": "A",
+      "start": 0.0,
+      "end": 0.14
+    },
+    {
+      "text": "foto",
+      "start": 0.14,
+      "end": 0.4
+    },
+    {
+      "text": "do",
+      "start": 0.4,
+      "end": 0.6
+    },
+    {
+      "text": "casal",
+      "start": 0.6,
+      "end": 0.92
+    },
+    {
+      "text": "foi",
+      "start": 0.92,
+      "end": 1.1
+    },
+    {
+      "text": "cancelada",
+      "start": 1.1,
+      "end": 1.54
+    },
+    {
+      "text": "antes",
+      "start": 1.54,
+      "end": 1.94
+    },
+    {
+      "text": "do",
+      "start": 1.94,
+      "end": 2.1
+    },
+    {
+      "text": "flash!",
+      "start": 2.1,
+      "end": 2.5
+    },
+    {
+      "text": "Olha",
+      "start": 3.04,
+      "end": 3.24
+    },
+    {
+      "text": "a",
+      "start": 3.24,
+      "end": 3.54
+    },
+    {
+      "text": "barba",
+      "start": 3.54,
+      "end": 3.8
+    },
+    {
+      "text": "do",
+      "start": 3.8,
+      "end": 3.94
+    },
+    {
+      "text": "Tiago.",
+      "start": 3.94,
+      "end": 4.44
+    },
+    {
+      "text": "Um",
+      "start": 4.88,
+      "end": 5.08
+    },
+    {
+      "text": "lado",
+      "start": 5.08,
+      "end": 5.22
+    },
+    {
+      "text": "tava",
+      "start": 5.22,
+      "end": 5.52
+    },
+    {
+      "text": "lisinho,",
+      "start": 5.52,
+      "end": 6.24
+    },
+    {
+      "text": "e",
+      "start": 6.54,
+      "end": 6.62
+    },
+    {
+      "text": "o",
+      "start": 6.62,
+      "end": 6.7
+    },
+    {
+      "text": "outro",
+      "start": 6.7,
+      "end": 6.92
+    },
+    {
+      "text": "lado",
+      "start": 6.92,
+      "end": 7.2
+    },
+    {
+      "text": "parecia",
+      "start": 7.2,
+      "end": 7.72
+    },
+    {
+      "text": "terreno",
+      "start": 7.72,
+      "end": 8.18
+    },
+    {
+      "text": "baldio!",
+      "start": 8.18,
+      "end": 8.78
+    },
+    {
+      "text": "Pouco",
+      "start": 9.22,
+      "end": 9.58
+    },
+    {
+      "text": "antes,",
+      "start": 9.58,
+      "end": 9.9
+    },
+    {
+      "text": "ele",
+      "start": 10.2,
+      "end": 10.36
+    },
+    {
+      "text": "olhou",
+      "start": 10.36,
+      "end": 10.54
+    },
+    {
+      "text": "o",
+      "start": 10.54,
+      "end": 10.72
+    },
+    {
+      "text": "relógio",
+      "start": 10.72,
+      "end": 11.2
+    },
+    {
+      "text": "e",
+      "start": 11.2,
+      "end": 11.34
+    },
+    {
+      "text": "passou",
+      "start": 11.34,
+      "end": 11.64
+    },
+    {
+      "text": "a",
+      "start": 11.64,
+      "end": 11.86
+    },
+    {
+      "text": "lâmina",
+      "start": 11.86,
+      "end": 12.12
+    },
+    {
+      "text": "descartável",
+      "start": 12.12,
+      "end": 12.78
+    },
+    {
+      "text": "às",
+      "start": 12.78,
+      "end": 13.04
+    },
+    {
+      "text": "pressas.",
+      "start": 13.04,
+      "end": 13.52
+    },
+    {
+      "text": "Agora",
+      "start": 13.96,
+      "end": 14.3
+    },
+    {
+      "text": "ele",
+      "start": 14.3,
+      "end": 14.54
+    },
+    {
+      "text": "coçava",
+      "start": 14.54,
+      "end": 15.06
+    },
+    {
+      "text": "o",
+      "start": 15.06,
+      "end": 15.24
+    },
+    {
+      "text": "pescoço",
+      "start": 15.24,
+      "end": 15.54
+    },
+    {
+      "text": "vermelho",
+      "start": 15.54,
+      "end": 16.02
+    },
+    {
+      "text": "e",
+      "start": 16.02,
+      "end": 16.36
+    },
+    {
+      "text": "escondia",
+      "start": 16.36,
+      "end": 16.9
+    },
+    {
+      "text": "a",
+      "start": 16.9,
+      "end": 17.08
+    },
+    {
+      "text": "cara",
+      "start": 17.08,
+      "end": 17.28
+    },
+    {
+      "text": "atrás",
+      "start": 17.28,
+      "end": 17.58
+    },
+    {
+      "text": "das",
+      "start": 17.58,
+      "end": 17.76
+    },
+    {
+      "text": "flores.",
+      "start": 17.76,
+      "end": 18.16
+    },
+    {
+      "text": "A",
+      "start": 18.6,
+      "end": 18.78
+    },
+    {
+      "text": "lâmina",
+      "start": 18.78,
+      "end": 19.08
+    },
+    {
+      "text": "exposta",
+      "start": 19.08,
+      "end": 19.6
+    },
+    {
+      "text": "encosta",
+      "start": 19.6,
+      "end": 20.0
+    },
+    {
+      "text": "direto",
+      "start": 20.0,
+      "end": 20.58
+    },
+    {
+      "text": "na",
+      "start": 20.58,
+      "end": 20.7
+    },
+    {
+      "text": "pele",
+      "start": 20.7,
+      "end": 20.96
+    },
+    {
+      "text": "e",
+      "start": 20.96,
+      "end": 21.34
+    },
+    {
+      "text": "deixa",
+      "start": 21.34,
+      "end": 21.6
+    },
+    {
+      "text": "uns",
+      "start": 21.6,
+      "end": 21.8
+    },
+    {
+      "text": "pelos",
+      "start": 21.8,
+      "end": 22.04
+    },
+    {
+      "text": "compridos",
+      "start": 22.04,
+      "end": 22.5
+    },
+    {
+      "text": "pra",
+      "start": 22.5,
+      "end": 22.96
+    },
+    {
+      "text": "trás.",
+      "start": 22.96,
+      "end": 23.36
+    },
+    {
+      "text": "Pra",
+      "start": 23.76,
+      "end": 23.88
+    },
+    {
+      "text": "salvar",
+      "start": 23.88,
+      "end": 24.16
+    },
+    {
+      "text": "a",
+      "start": 24.16,
+      "end": 24.34
+    },
+    {
+      "text": "foto,",
+      "start": 24.34,
+      "end": 24.7
+    },
+    {
+      "text": "a",
+      "start": 24.98,
+      "end": 25.06
+    },
+    {
+      "text": "Bia",
+      "start": 25.06,
+      "end": 25.24
+    },
+    {
+      "text": "mostrou",
+      "start": 25.24,
+      "end": 25.64
+    },
+    {
+      "text": "o",
+      "start": 25.64,
+      "end": 25.64
+    },
+    {
+      "text": "três",
+      "start": 25.64,
+      "end": 26.02
+    },
+    {
+      "text": "em",
+      "start": 26.02,
+      "end": 26.28
+    },
+    {
+      "text": "um",
+      "start": 26.28,
+      "end": 26.42
+    },
+    {
+      "text": "da",
+      "start": 26.42,
+      "end": 26.62
+    },
+    {
+      "text": "Luatek",
+      "start": 26.62,
+      "end": 27.1
+    },
+    {
+      "text": "Daling.",
+      "start": 27.1,
+      "end": 27.58
+    },
+    {
+      "text": "Ele",
+      "start": 27.58,
+      "end": 28.04
+    },
+    {
+      "text": "apara",
+      "start": 28.04,
+      "end": 28.4
+    },
+    {
+      "text": "a",
+      "start": 28.4,
+      "end": 28.52
+    },
+    {
+      "text": "barba,",
+      "start": 28.52,
+      "end": 28.82
+    },
+    {
+      "text": "faz",
+      "start": 29.12,
+      "end": 29.36
+    },
+    {
+      "text": "a",
+      "start": 29.36,
+      "end": 29.58
+    },
+    {
+      "text": "barba",
+      "start": 29.58,
+      "end": 29.88
+    },
+    {
+      "text": "com",
+      "start": 29.88,
+      "end": 30.06
+    },
+    {
+      "text": "a",
+      "start": 30.06,
+      "end": 30.2
+    },
+    {
+      "text": "tela",
+      "start": 30.2,
+      "end": 30.46
+    },
+    {
+      "text": "e",
+      "start": 30.46,
+      "end": 30.86
+    },
+    {
+      "text": "apara",
+      "start": 30.86,
+      "end": 31.22
+    },
+    {
+      "text": "os",
+      "start": 31.22,
+      "end": 31.42
+    },
+    {
+      "text": "pelos",
+      "start": 31.42,
+      "end": 31.6
+    },
+    {
+      "text": "do",
+      "start": 31.6,
+      "end": 31.82
+    },
+    {
+      "text": "nariz.",
+      "start": 31.82,
+      "end": 32.22
+    },
+    {
+      "text": "E",
+      "start": 32.6,
+      "end": 32.72
+    },
+    {
+      "text": "quando",
+      "start": 32.72,
+      "end": 32.94
+    },
+    {
+      "text": "acaba",
+      "start": 32.94,
+      "end": 33.18
+    },
+    {
+      "text": "a",
+      "start": 33.18,
+      "end": 33.34
+    },
+    {
+      "text": "bateria,",
+      "start": 33.34,
+      "end": 33.78
+    },
+    {
+      "text": "é",
+      "start": 34.06,
+      "end": 34.12
+    },
+    {
+      "text": "só",
+      "start": 34.12,
+      "end": 34.32
+    },
+    {
+      "text": "carregar",
+      "start": 34.32,
+      "end": 34.7
+    },
+    {
+      "text": "pelo",
+      "start": 34.7,
+      "end": 34.92
+    },
+    {
+      "text": "cabo.",
+      "start": 34.92,
+      "end": 35.24
+    },
+    {
+      "text": "Na",
+      "start": 35.66,
+      "end": 35.72
+    },
+    {
+      "text": "segunda",
+      "start": 35.72,
+      "end": 36.04
+    },
+    {
+      "text": "foto,",
+      "start": 36.04,
+      "end": 36.52
+    },
+    {
+      "text": "o",
+      "start": 36.76,
+      "end": 36.84
+    },
+    {
+      "text": "Tiago",
+      "start": 36.84,
+      "end": 37.14
+    },
+    {
+      "text": "fez",
+      "start": 37.14,
+      "end": 37.32
+    },
+    {
+      "text": "a",
+      "start": 37.32,
+      "end": 37.52
+    },
+    {
+      "text": "pose",
+      "start": 37.52,
+      "end": 37.76
+    },
+    {
+      "text": "de",
+      "start": 37.76,
+      "end": 37.98
+    },
+    {
+      "text": "barba",
+      "start": 37.98,
+      "end": 38.38
+    },
+    {
+      "text": "alinhada,",
+      "start": 38.38,
+      "end": 38.9
+    },
+    {
+      "text": "e",
+      "start": 38.9,
+      "end": 39.24
+    },
+    {
+      "text": "a",
+      "start": 39.24,
+      "end": 39.46
+    },
+    {
+      "text": "Bia",
+      "start": 39.46,
+      "end": 39.62
+    },
+    {
+      "text": "chegou",
+      "start": 39.62,
+      "end": 39.92
+    },
+    {
+      "text": "mais",
+      "start": 39.92,
+      "end": 40.24
+    },
+    {
+      "text": "pertinho.",
+      "start": 40.24,
+      "end": 40.88
+    },
+    {
+      "text": "SOCORRO!",
+      "start": 41.08,
+      "end": 41.78
+    },
+    {
+      "text": "NÃO",
+      "start": 42.04,
+      "end": 42.28
+    },
+    {
+      "text": "TIRA",
+      "start": 42.28,
+      "end": 42.7
+    },
+    {
+      "text": "FOTO",
+      "start": 42.7,
+      "end": 42.98
+    },
+    {
+      "text": "COM",
+      "start": 42.98,
+      "end": 43.14
+    },
+    {
+      "text": "ESSA",
+      "start": 43.14,
+      "end": 43.28
+    },
+    {
+      "text": "BARBA!",
+      "start": 43.28,
+      "end": 43.76
+    },
+    {
+      "text": "TOCA",
+      "start": 44.08,
+      "end": 44.46
+    },
+    {
+      "text": "EM",
+      "start": 44.46,
+      "end": 44.52
+    },
+    {
+      "text": "BARBEADOR",
+      "start": 44.52,
+      "end": 44.99
+    },
+    {
+      "text": "LUATEK",
+      "start": 44.99,
+      "end": 45.46
+    },
+    {
+      "text": "AQUI",
+      "start": 45.46,
+      "end": 45.58
+    },
+    {
+      "text": "EMBAIXO,",
+      "start": 45.58,
+      "end": 45.98
+    },
+    {
+      "text": "AGORA!",
+      "start": 46.14,
+      "end": 46.44
+    }
+  ],
+  "sfxProfile": "padrao-v3",
+  "cuts": [
+    4.666666666666667,
+    9.0,
+    13.733333333333333,
+    18.366666666666667,
+    23.566666666666666,
+    27.566666666666666,
+    32.4,
+    35.46666666666667,
+    41.06666666666667
+  ],
+  "events": [
+    {
+      "type": "hook",
+      "t": 0.06,
+      "levelDb": -5
+    },
+    {
+      "type": "click",
+      "t": 1.5666666666666667
+    },
+    {
+      "type": "camera_move",
+      "t": 3.1
+    },
+    {
+      "type": "cut",
+      "t": 4.666666666666667
+    },
+    {
+      "type": "squish",
+      "t": 6.1
+    },
+    {
+      "type": "appear",
+      "t": 6.933333333333334,
+      "levelDb": -10
+    },
+    {
+      "type": "slide_in",
+      "t": 7.566666666666666
+    },
+    {
+      "type": "cut",
+      "t": 9.0
+    },
+    {
+      "type": "whir",
+      "t": 10.566666666666666
+    },
+    {
+      "type": "appear",
+      "t": 11.666666666666666,
+      "levelDb": -10
+    },
+    {
+      "type": "rotate",
+      "t": 12.166666666666666
+    },
+    {
+      "type": "cut",
+      "t": 13.733333333333333
+    },
+    {
+      "type": "stroke",
+      "t": 15.266666666666667
+    },
+    {
+      "type": "appear",
+      "t": 16.033333333333335,
+      "levelDb": -10
+    },
+    {
+      "type": "appear",
+      "t": 16.833333333333332
+    },
+    {
+      "type": "cut",
+      "t": 18.366666666666667
+    },
+    {
+      "type": "impact",
+      "t": 19.666666666666668,
+      "levelDb": -23
+    },
+    {
+      "type": "camera_move",
+      "t": 20.966666666666665
+    },
+    {
+      "type": "impact",
+      "t": 22.266666666666666,
+      "levelDb": -17
+    },
+    {
+      "type": "reveal",
+      "t": 23.566666666666666,
+      "levelDb": -5
+    },
+    {
+      "type": "popup",
+      "t": 24.9
+    },
+    {
+      "type": "slide_in",
+      "t": 26.233333333333334
+    },
+    {
+      "type": "cut",
+      "t": 27.566666666666666
+    },
+    {
+      "type": "text_pop",
+      "t": 29.166666666666668
+    },
+    {
+      "type": "rotate",
+      "t": 30.8
+    },
+    {
+      "type": "cut",
+      "t": 32.4
+    },
+    {
+      "type": "grow",
+      "t": 33.93333333333333
+    },
+    {
+      "type": "cut",
+      "t": 35.46666666666667,
+      "levelDb": -8
+    },
+    {
+      "type": "appear",
+      "t": 35.666666666666664,
+      "levelDb": -10
+    },
+    {
+      "type": "appear",
+      "t": 36.7,
+      "levelDb": -10
+    },
+    {
+      "type": "particles",
+      "t": 36.86666666666667
+    },
+    {
+      "type": "camera_move",
+      "t": 38.266666666666666
+    },
+    {
+      "type": "particles",
+      "t": 39.666666666666664
+    },
+    {
+      "type": "cta",
+      "t": 41.06666666666667
+    },
+    {
+      "type": "popup",
+      "t": 42.6,
+      "levelDb": -3
+    },
+    {
+      "type": "slide_in",
+      "t": 44.166666666666664
+    },
+    {
+      "type": "appear",
+      "t": 45.0,
+      "levelDb": -10
+    },
+    {
+      "type": "popup",
+      "t": 45.733333333333334
+    }
+  ],
+  "visualEvents": [
+    {
+      "type": "hook",
+      "t": 0.06,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 1.5666666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "camera_move",
+      "t": 3.1,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 4.666666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "squish",
+      "t": 6.1,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 6.933333333333334,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "slide_in",
+      "t": 7.566666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 9.0,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "whir",
+      "t": 10.566666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 11.666666666666666,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "rotate",
+      "t": 12.166666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 13.733333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "stroke",
+      "t": 15.266666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 16.033333333333335,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "appear",
+      "t": 16.833333333333332,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 18.366666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "impact",
+      "t": 19.666666666666668,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "camera_move",
+      "t": 20.966666666666665,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "impact",
+      "t": 22.266666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "reveal",
+      "t": 23.566666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 24.9,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "slide_in",
+      "t": 26.233333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 27.566666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "text_pop",
+      "t": 29.166666666666668,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "rotate",
+      "t": 30.8,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 32.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "grow",
+      "t": 33.93333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 35.46666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 35.666666666666664,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "appear",
+      "t": 36.7,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "particles",
+      "t": 36.86666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "camera_move",
+      "t": 38.266666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "particles",
+      "t": 39.666666666666664,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cta",
+      "t": 41.06666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 42.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "slide_in",
+      "t": 44.166666666666664,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 45.0,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "popup",
+      "t": 45.733333333333334,
+      "label": "ação ou movimento de câmera"
+    }
+  ]
+}
