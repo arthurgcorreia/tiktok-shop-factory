@@ -882,6 +882,21 @@ def main():
             report.setdefault("mappedGestures", {})[os.path.basename(bp)] = g_det
             report["errors"].extend(g_err)
 
+    # Regra 2.0.8: audita seres vivos nas cenas novas com mapa esquelético/cobertura narrativa.
+    if acting_map and blends and (
+        "narrationCoverage" in acting_map
+        or any(isinstance(x, dict) and (x.get("motionStyle") == "skeletal_rig" or x.get("armature"))
+               for x in (acting_map.get("subjects") or []) + (acting_map.get("characters") or []))
+    ):
+        import bpy
+        for bp in blends:
+            if os.path.basename(bp).startswith(("s_cover", "cover")):
+                continue
+            bpy.ops.wm.open_mainfile(filepath=bp)
+            report["errors"].extend(
+                f"{os.path.basename(bp)}: {e}" for e in audit_skeletal_living_beings(bpy.context.scene)
+            )
+
     if args.renders_dir:
         rrep = analyze_rendered_frames(args.renders_dir, fps=args.fps)
         report["renderedFrames"] = rrep
@@ -907,8 +922,6 @@ def main():
         sys.exit(1)
 
 
-if __name__ == "__main__":
-    main()
 
 
 def _count_action_fcurves(obj):
@@ -930,6 +943,7 @@ def _count_action_fcurves(obj):
 
 def audit_skeletal_living_beings(scene):
     """Regra 2.0.8: verifica se todo ser vivo na cena tem Armature e keyframes em pose.bones."""
+    from pathlib import Path
     repo_root = str(Path(__file__).resolve().parents[1])
     if repo_root not in sys.path:
         sys.path.insert(0, repo_root)
@@ -966,3 +980,7 @@ def audit_skeletal_living_beings(scene):
             "object_keyframes": obj_kf,
         })
     return check_skeletal_scene_report(reports)
+
+
+if __name__ == "__main__":
+    main()

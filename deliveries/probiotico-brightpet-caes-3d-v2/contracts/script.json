@@ -1,0 +1,98 @@
+{
+  "slug": "probiotico-brightpet-caes-3d-v2",
+  "model": "eleven_v4",
+  "cta": {
+    "delivery": "grito_desesperado",
+    "shouted": true,
+    "loud": true,
+    "tone": "assustado_desesperado",
+    "speaker": "Bia",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "PELO AMOR DE DEUS, PARA DE VER SEU CACHORRO SOFRENDO! TOCA EM PROBIÓTICO BRIGHTPET AQUI EMBAIXO AGORA ANTES QUE ACABE O ESTOQUE!",
+    "line": "PELO AMOR DE DEUS, PARA DE VER SEU CACHORRO SOFRENDO! TOCA EM PROBIÓTICO BRIGHTPET AQUI EMBAIXO AGORA ANTES QUE ACABE O ESTOQUE!",
+    "speakerKind": "clay_bonequinho",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustada e desesperada",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "r2fkFV8WAqXq2AqBpgJT"
+    },
+    "acting": "Bia grita assustada e desesperada para a câmera, com a boca bem aberta e os braços erguidos."
+  },
+  "narrationPlan": {
+    "lines": [
+      {
+        "id": "s01",
+        "speaker": "Narrador",
+        "text": "Se o seu cachorro fica lambendo a pata sem parar, para tudo e olha isso aqui!",
+        "tStart": 0,
+        "tEnd": 4.7
+      },
+      {
+        "id": "s02",
+        "speaker": "Narrador",
+        "text": "A Bia achava que era frescura do Paçoca, mas ele se coçava o dia inteiro, a barriga ficou toda vermelha e o sofá cheio de pelo!",
+        "tStart": 4.7,
+        "tEnd": 12.4
+      },
+      {
+        "id": "s03",
+        "speaker": "Narrador",
+        "text": "Ela trocou ração, comprou shampoo caro, passou pomada, e nada resolvia, mano!",
+        "tStart": 12.4,
+        "tEnd": 18.4
+      },
+      {
+        "id": "s04",
+        "speaker": "Narrador",
+        "text": "Porque o problema não tava só na pele! Mais de setenta por cento da imunidade do cão mora no intestino!",
+        "tStart": 18.4,
+        "tEnd": 25
+      },
+      {
+        "id": "s05",
+        "speaker": "Narrador",
+        "text": "Quando a flora intestinal desequilibra, a inflamação explode na pele, nas patas e na barriguinha!",
+        "tStart": 25,
+        "tEnd": 30.5
+      },
+      {
+        "id": "s06",
+        "speaker": "Narrador",
+        "text": "Foi aí que a Bia descobriu o Probiótico Chew Healthy Gut da BrightPet!",
+        "tStart": 30.5,
+        "tEnd": 35
+      },
+      {
+        "id": "s07",
+        "speaker": "Narrador",
+        "text": "Cada gominha tem probióticos, prebióticos e L-Glutamina que blindam o intestino e acalmam a pele de dentro pra fora!",
+        "tStart": 35,
+        "tEnd": 42.4
+      },
+      {
+        "id": "s08",
+        "speaker": "Narrador",
+        "text": "E nem precisa brigar pra dar remédio: tem sabor suíno e o Paçoca devora como petisco!",
+        "tStart": 42.4,
+        "tEnd": 48.2
+      },
+      {
+        "id": "s09",
+        "speaker": "Narrador",
+        "text": "Em poucas semanas, zero pata lambida, pelo brilhando e o doguinho voltou a pular feliz pela sala!",
+        "tStart": 48.2,
+        "tEnd": 54.4
+      },
+      {
+        "id": "s10",
+        "speaker": "Bia",
+        "text": "PELO AMOR DE DEUS, PARA DE VER SEU CACHORRO SOFRENDO! TOCA EM PROBIÓTICO BRIGHTPET AQUI EMBAIXO AGORA ANTES QUE ACABE O ESTOQUE!",
+        "tStart": 54.4,
+        "tEnd": 61,
+        "delivery": "grito_desesperado"
+      }
+    ]
+  }
+}

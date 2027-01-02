@@ -1,0 +1,1267 @@
+{
+  "fps": 30,
+  "duration": 61,
+  "voice": "/var/tmp/brightpet-v2/work/probiotico-brightpet-caes-3d-v2/audio/vo_boosted.wav",
+  "music": "assets/music/lofi-bed-v1.mp3",
+  "words": [
+    {
+      "text": "Se",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "text": "o",
+      "start": 0.18,
+      "end": 0.28
+    },
+    {
+      "text": "seu",
+      "start": 0.28,
+      "end": 0.36
+    },
+    {
+      "text": "cachorro",
+      "start": 0.36,
+      "end": 0.76
+    },
+    {
+      "text": "fica",
+      "start": 0.76,
+      "end": 0.98
+    },
+    {
+      "text": "lambendo",
+      "start": 0.98,
+      "end": 1.34
+    },
+    {
+      "text": "a",
+      "start": 1.34,
+      "end": 1.5
+    },
+    {
+      "text": "pata",
+      "start": 1.5,
+      "end": 1.76
+    },
+    {
+      "text": "sem",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "parar,",
+      "start": 2.08,
+      "end": 2.42
+    },
+    {
+      "text": "para",
+      "start": 2.8,
+      "end": 2.98
+    },
+    {
+      "text": "tudo",
+      "start": 2.98,
+      "end": 3.38
+    },
+    {
+      "text": "e",
+      "start": 3.38,
+      "end": 3.78
+    },
+    {
+      "text": "olha",
+      "start": 3.78,
+      "end": 4.0
+    },
+    {
+      "text": "isso",
+      "start": 4.0,
+      "end": 4.18
+    },
+    {
+      "text": "aqui.",
+      "start": 4.18,
+      "end": 4.4
+    },
+    {
+      "text": "A",
+      "start": 4.84,
+      "end": 5.04
+    },
+    {
+      "text": "Bia",
+      "start": 5.04,
+      "end": 5.2
+    },
+    {
+      "text": "achava",
+      "start": 5.2,
+      "end": 5.56
+    },
+    {
+      "text": "que",
+      "start": 5.56,
+      "end": 5.72
+    },
+    {
+      "text": "era",
+      "start": 5.72,
+      "end": 5.8
+    },
+    {
+      "text": "frescura",
+      "start": 5.8,
+      "end": 6.34
+    },
+    {
+      "text": "do",
+      "start": 6.34,
+      "end": 6.48
+    },
+    {
+      "text": "paçoca,",
+      "start": 6.48,
+      "end": 6.98
+    },
+    {
+      "text": "mas",
+      "start": 7.2,
+      "end": 7.36
+    },
+    {
+      "text": "ele",
+      "start": 7.36,
+      "end": 7.5
+    },
+    {
+      "text": "se",
+      "start": 7.5,
+      "end": 7.64
+    },
+    {
+      "text": "coçava",
+      "start": 7.64,
+      "end": 8.02
+    },
+    {
+      "text": "o",
+      "start": 8.02,
+      "end": 8.2
+    },
+    {
+      "text": "dia",
+      "start": 8.2,
+      "end": 8.38
+    },
+    {
+      "text": "inteiro,",
+      "start": 8.38,
+      "end": 8.9
+    },
+    {
+      "text": "a",
+      "start": 9.22,
+      "end": 9.32
+    },
+    {
+      "text": "barriga",
+      "start": 9.32,
+      "end": 9.6
+    },
+    {
+      "text": "ficou",
+      "start": 9.6,
+      "end": 9.82
+    },
+    {
+      "text": "toda",
+      "start": 9.82,
+      "end": 10.14
+    },
+    {
+      "text": "vermelha",
+      "start": 10.14,
+      "end": 10.76
+    },
+    {
+      "text": "e",
+      "start": 10.76,
+      "end": 10.94
+    },
+    {
+      "text": "o",
+      "start": 10.94,
+      "end": 11.06
+    },
+    {
+      "text": "sofá",
+      "start": 11.06,
+      "end": 11.4
+    },
+    {
+      "text": "cheio",
+      "start": 11.4,
+      "end": 11.9
+    },
+    {
+      "text": "de",
+      "start": 11.9,
+      "end": 12.08
+    },
+    {
+      "text": "pelo.",
+      "start": 12.08,
+      "end": 12.42
+    },
+    {
+      "text": "Ela",
+      "start": 12.82,
+      "end": 13.0
+    },
+    {
+      "text": "trocou",
+      "start": 13.0,
+      "end": 13.34
+    },
+    {
+      "text": "ração,",
+      "start": 13.34,
+      "end": 13.9
+    },
+    {
+      "text": "comprou",
+      "start": 14.12,
+      "end": 14.34
+    },
+    {
+      "text": "shampoo",
+      "start": 14.34,
+      "end": 14.62
+    },
+    {
+      "text": "caro,",
+      "start": 14.62,
+      "end": 15.2
+    },
+    {
+      "text": "passou",
+      "start": 15.38,
+      "end": 15.58
+    },
+    {
+      "text": "pomada",
+      "start": 15.58,
+      "end": 16.18
+    },
+    {
+      "text": "e",
+      "start": 16.18,
+      "end": 16.56
+    },
+    {
+      "text": "nada",
+      "start": 16.56,
+      "end": 16.94
+    },
+    {
+      "text": "resolvia,",
+      "start": 16.94,
+      "end": 17.62
+    },
+    {
+      "text": "mano,",
+      "start": 17.74,
+      "end": 17.96
+    },
+    {
+      "text": "porque",
+      "start": 18.26,
+      "end": 18.44
+    },
+    {
+      "text": "o",
+      "start": 18.44,
+      "end": 18.54
+    },
+    {
+      "text": "problema",
+      "start": 18.54,
+      "end": 18.88
+    },
+    {
+      "text": "não",
+      "start": 18.88,
+      "end": 19.18
+    },
+    {
+      "text": "tava",
+      "start": 19.18,
+      "end": 19.54
+    },
+    {
+      "text": "só",
+      "start": 19.54,
+      "end": 19.78
+    },
+    {
+      "text": "na",
+      "start": 19.78,
+      "end": 19.88
+    },
+    {
+      "text": "pele.",
+      "start": 19.88,
+      "end": 20.16
+    },
+    {
+      "text": "Mais",
+      "start": 20.5,
+      "end": 20.76
+    },
+    {
+      "text": "de",
+      "start": 20.76,
+      "end": 20.96
+    },
+    {
+      "text": "70",
+      "start": 20.96,
+      "end": 21.42
+    },
+    {
+      "text": "%",
+      "start": 21.42,
+      "end": 21.86
+    },
+    {
+      "text": "da",
+      "start": 21.86,
+      "end": 22.12
+    },
+    {
+      "text": "imunidade",
+      "start": 22.12,
+      "end": 22.62
+    },
+    {
+      "text": "do",
+      "start": 22.62,
+      "end": 22.84
+    },
+    {
+      "text": "cão",
+      "start": 22.84,
+      "end": 23.1
+    },
+    {
+      "text": "mora",
+      "start": 23.1,
+      "end": 23.56
+    },
+    {
+      "text": "no",
+      "start": 23.56,
+      "end": 23.64
+    },
+    {
+      "text": "intestino.",
+      "start": 23.64,
+      "end": 24.26
+    },
+    {
+      "text": "Quando",
+      "start": 24.64,
+      "end": 24.8
+    },
+    {
+      "text": "a",
+      "start": 24.8,
+      "end": 24.94
+    },
+    {
+      "text": "flora",
+      "start": 24.94,
+      "end": 25.2
+    },
+    {
+      "text": "intestinal",
+      "start": 25.2,
+      "end": 25.72
+    },
+    {
+      "text": "desequilibra,",
+      "start": 25.72,
+      "end": 26.46
+    },
+    {
+      "text": "a",
+      "start": 26.7,
+      "end": 26.74
+    },
+    {
+      "text": "inflamação",
+      "start": 26.74,
+      "end": 27.3
+    },
+    {
+      "text": "explode",
+      "start": 27.3,
+      "end": 27.76
+    },
+    {
+      "text": "na",
+      "start": 27.76,
+      "end": 28.04
+    },
+    {
+      "text": "pele,",
+      "start": 28.04,
+      "end": 28.4
+    },
+    {
+      "text": "nas",
+      "start": 28.62,
+      "end": 28.76
+    },
+    {
+      "text": "patas",
+      "start": 28.76,
+      "end": 29.3
+    },
+    {
+      "text": "e",
+      "start": 29.3,
+      "end": 29.54
+    },
+    {
+      "text": "na",
+      "start": 29.54,
+      "end": 29.62
+    },
+    {
+      "text": "barriguinha.",
+      "start": 29.62,
+      "end": 30.14
+    },
+    {
+      "text": "Foi",
+      "start": 30.46,
+      "end": 30.68
+    },
+    {
+      "text": "aí",
+      "start": 30.68,
+      "end": 30.94
+    },
+    {
+      "text": "que",
+      "start": 30.94,
+      "end": 31.1
+    },
+    {
+      "text": "a",
+      "start": 31.1,
+      "end": 31.2
+    },
+    {
+      "text": "Bia",
+      "start": 31.2,
+      "end": 31.38
+    },
+    {
+      "text": "descobriu",
+      "start": 31.38,
+      "end": 31.96
+    },
+    {
+      "text": "o",
+      "start": 31.96,
+      "end": 32.06
+    },
+    {
+      "text": "probiótico",
+      "start": 32.06,
+      "end": 32.74
+    },
+    {
+      "text": "shill",
+      "start": 32.74,
+      "end": 33.14
+    },
+    {
+      "text": "healthy",
+      "start": 33.14,
+      "end": 33.46
+    },
+    {
+      "text": "gut",
+      "start": 33.46,
+      "end": 33.74
+    },
+    {
+      "text": "da",
+      "start": 33.74,
+      "end": 34.0
+    },
+    {
+      "text": "Bright",
+      "start": 34.0,
+      "end": 34.26
+    },
+    {
+      "text": "Pet.",
+      "start": 34.26,
+      "end": 34.48
+    },
+    {
+      "text": "Cada",
+      "start": 34.88,
+      "end": 35.12
+    },
+    {
+      "text": "gominha",
+      "start": 35.12,
+      "end": 35.56
+    },
+    {
+      "text": "tem",
+      "start": 35.56,
+      "end": 35.76
+    },
+    {
+      "text": "probióticos,",
+      "start": 35.76,
+      "end": 36.5
+    },
+    {
+      "text": "prebióticos",
+      "start": 36.74,
+      "end": 37.42
+    },
+    {
+      "text": "e",
+      "start": 37.42,
+      "end": 37.72
+    },
+    {
+      "text": "ele",
+      "start": 37.72,
+      "end": 37.9
+    },
+    {
+      "text": "glutamina",
+      "start": 37.9,
+      "end": 38.46
+    },
+    {
+      "text": "que",
+      "start": 38.46,
+      "end": 38.7
+    },
+    {
+      "text": "blindam",
+      "start": 38.7,
+      "end": 39.22
+    },
+    {
+      "text": "o",
+      "start": 39.22,
+      "end": 39.36
+    },
+    {
+      "text": "intestino",
+      "start": 39.36,
+      "end": 39.92
+    },
+    {
+      "text": "e",
+      "start": 39.92,
+      "end": 40.1
+    },
+    {
+      "text": "acalmam",
+      "start": 40.1,
+      "end": 40.56
+    },
+    {
+      "text": "a",
+      "start": 40.56,
+      "end": 40.72
+    },
+    {
+      "text": "pele",
+      "start": 40.72,
+      "end": 40.94
+    },
+    {
+      "text": "de",
+      "start": 40.94,
+      "end": 41.14
+    },
+    {
+      "text": "dentro",
+      "start": 41.14,
+      "end": 41.56
+    },
+    {
+      "text": "pra",
+      "start": 41.56,
+      "end": 41.74
+    },
+    {
+      "text": "fora",
+      "start": 41.74,
+      "end": 42.08
+    },
+    {
+      "text": "e",
+      "start": 42.08,
+      "end": 42.48
+    },
+    {
+      "text": "nem",
+      "start": 42.48,
+      "end": 42.7
+    },
+    {
+      "text": "precisa",
+      "start": 42.7,
+      "end": 43.08
+    },
+    {
+      "text": "brigar",
+      "start": 43.08,
+      "end": 43.54
+    },
+    {
+      "text": "pra",
+      "start": 43.54,
+      "end": 43.66
+    },
+    {
+      "text": "dar",
+      "start": 43.66,
+      "end": 43.78
+    },
+    {
+      "text": "remédio.",
+      "start": 43.78,
+      "end": 44.24
+    },
+    {
+      "text": "Tem",
+      "start": 44.44,
+      "end": 44.56
+    },
+    {
+      "text": "sabor",
+      "start": 44.56,
+      "end": 44.9
+    },
+    {
+      "text": "suíno",
+      "start": 44.9,
+      "end": 45.44
+    },
+    {
+      "text": "e",
+      "start": 45.44,
+      "end": 45.7
+    },
+    {
+      "text": "o",
+      "start": 45.7,
+      "end": 45.78
+    },
+    {
+      "text": "paçoca",
+      "start": 45.78,
+      "end": 46.24
+    },
+    {
+      "text": "devora",
+      "start": 46.24,
+      "end": 46.82
+    },
+    {
+      "text": "como",
+      "start": 46.82,
+      "end": 47.02
+    },
+    {
+      "text": "petisco.",
+      "start": 47.02,
+      "end": 47.6
+    },
+    {
+      "text": "Em",
+      "start": 47.92,
+      "end": 48.08
+    },
+    {
+      "text": "poucas",
+      "start": 48.08,
+      "end": 48.38
+    },
+    {
+      "text": "semanas,",
+      "start": 48.38,
+      "end": 48.76
+    },
+    {
+      "text": "zero",
+      "start": 49.24,
+      "end": 49.5
+    },
+    {
+      "text": "pata",
+      "start": 49.5,
+      "end": 49.9
+    },
+    {
+      "text": "lambida,",
+      "start": 49.9,
+      "end": 50.38
+    },
+    {
+      "text": "pelo",
+      "start": 50.62,
+      "end": 50.84
+    },
+    {
+      "text": "brilhando",
+      "start": 50.84,
+      "end": 51.4
+    },
+    {
+      "text": "e",
+      "start": 51.4,
+      "end": 51.7
+    },
+    {
+      "text": "o",
+      "start": 51.7,
+      "end": 51.8
+    },
+    {
+      "text": "doginho",
+      "start": 51.8,
+      "end": 52.14
+    },
+    {
+      "text": "voltou",
+      "start": 52.14,
+      "end": 52.66
+    },
+    {
+      "text": "a",
+      "start": 52.66,
+      "end": 52.76
+    },
+    {
+      "text": "pular",
+      "start": 52.76,
+      "end": 52.98
+    },
+    {
+      "text": "feliz",
+      "start": 52.98,
+      "end": 53.42
+    },
+    {
+      "text": "pela",
+      "start": 53.42,
+      "end": 53.74
+    },
+    {
+      "text": "sala.",
+      "start": 53.74,
+      "end": 54.1
+    },
+    {
+      "text": "Pelo",
+      "start": 54.36,
+      "end": 54.64
+    },
+    {
+      "text": "amor",
+      "start": 54.64,
+      "end": 54.96
+    },
+    {
+      "text": "de",
+      "start": 54.96,
+      "end": 55.18
+    },
+    {
+      "text": "Deus,",
+      "start": 55.18,
+      "end": 55.46
+    },
+    {
+      "text": "para",
+      "start": 55.66,
+      "end": 55.88
+    },
+    {
+      "text": "de",
+      "start": 55.88,
+      "end": 56.08
+    },
+    {
+      "text": "ver",
+      "start": 56.08,
+      "end": 56.2
+    },
+    {
+      "text": "seu",
+      "start": 56.2,
+      "end": 56.32
+    },
+    {
+      "text": "cachorro",
+      "start": 56.32,
+      "end": 56.58
+    },
+    {
+      "text": "sofrendo.",
+      "start": 56.58,
+      "end": 57.14
+    },
+    {
+      "text": "Toque",
+      "start": 57.14,
+      "end": 57.76
+    },
+    {
+      "text": "um",
+      "start": 57.76,
+      "end": 57.82
+    },
+    {
+      "text": "probiótico",
+      "start": 57.82,
+      "end": 58.3
+    },
+    {
+      "text": "Bright",
+      "start": 58.3,
+      "end": 58.48
+    },
+    {
+      "text": "Pet",
+      "start": 58.48,
+      "end": 58.74
+    },
+    {
+      "text": "aqui",
+      "start": 58.74,
+      "end": 58.92
+    },
+    {
+      "text": "embaixo",
+      "start": 58.92,
+      "end": 59.24
+    },
+    {
+      "text": "agora,",
+      "start": 59.24,
+      "end": 59.78
+    },
+    {
+      "text": "antes",
+      "start": 59.82,
+      "end": 60.0
+    },
+    {
+      "text": "que",
+      "start": 60.0,
+      "end": 60.1
+    },
+    {
+      "text": "acabe",
+      "start": 60.1,
+      "end": 60.34
+    },
+    {
+      "text": "o",
+      "start": 60.34,
+      "end": 60.42
+    },
+    {
+      "text": "toque.",
+      "start": 60.42,
+      "end": 60.84
+    }
+  ],
+  "sfxProfile": "padrao-v3",
+  "cuts": [
+    4.7,
+    12.4,
+    18.4,
+    25,
+    30.5,
+    35,
+    42.4,
+    48.2,
+    54.4
+  ],
+  "events": [
+    {
+      "type": "hook",
+      "t": 0.07
+    },
+    {
+      "type": "appear",
+      "t": 0.7,
+      "levelDb": -9
+    },
+    {
+      "type": "suction",
+      "t": 1.5666666666666667
+    },
+    {
+      "type": "click",
+      "t": 3.1333333333333333,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "cut",
+      "t": 4.7,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -9
+    },
+    {
+      "type": "zoom_out",
+      "t": 4.8333,
+      "file": "transition/zoomout-backwards-whoosh-ov7.wav",
+      "levelDb": -11.0
+    },
+    {
+      "type": "appear",
+      "t": 4.9333,
+      "file": "popup/popup-bubble-pop-ov1.wav",
+      "levelDb": -15.0
+    },
+    {
+      "type": "squish",
+      "t": 6.633333333333334
+    },
+    {
+      "type": "click",
+      "t": 8.533333333333333,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "squish",
+      "t": 10.466666666666667
+    },
+    {
+      "type": "cut",
+      "t": 12.4,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -9
+    },
+    {
+      "type": "popup",
+      "t": 14.4
+    },
+    {
+      "type": "click",
+      "t": 16.4,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "cut",
+      "t": 18.4,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -9
+    },
+    {
+      "type": "particles",
+      "t": 20.6
+    },
+    {
+      "type": "click",
+      "t": 22.8,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "cut",
+      "t": 25,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -9
+    },
+    {
+      "type": "impact",
+      "t": 26.833333333333332,
+      "file": "mechanical/click-soft-ui-ov1.wav",
+      "levelDb": -8
+    },
+    {
+      "type": "appear",
+      "t": 28.0333,
+      "levelDb": -9
+    },
+    {
+      "type": "click",
+      "t": 28.666666666666668,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "reveal",
+      "t": 30.5,
+      "levelDb": -5
+    },
+    {
+      "type": "popup",
+      "t": 32.733333333333334
+    },
+    {
+      "type": "cut",
+      "t": 35,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -9
+    },
+    {
+      "type": "particles",
+      "t": 36.86666666666667
+    },
+    {
+      "type": "click",
+      "t": 38.7,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "appear",
+      "t": 39.166666666666664,
+      "levelDb": -9
+    },
+    {
+      "type": "particles",
+      "t": 40.53333333333333
+    },
+    {
+      "type": "cut",
+      "t": 42.4,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -9
+    },
+    {
+      "type": "suction",
+      "t": 44.333333333333336
+    },
+    {
+      "type": "click",
+      "t": 46.266666666666666,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "cut",
+      "t": 48.2,
+      "file": "popup/popup-mouth-pop-ov3.wav",
+      "levelDb": -9
+    },
+    {
+      "type": "grow",
+      "t": 50.266666666666666
+    },
+    {
+      "type": "appear",
+      "t": 50.63333333333333,
+      "levelDb": -9
+    },
+    {
+      "type": "click",
+      "t": 52.333333333333336,
+      "file": "mechanical/click-switch-flip-ov2.wav"
+    },
+    {
+      "type": "cta",
+      "t": 54.4
+    },
+    {
+      "type": "popup",
+      "t": 56.6
+    },
+    {
+      "type": "click",
+      "t": 58.8,
+      "file": "mechanical/click-switch-flip-ov2.wav",
+      "levelDb": -7
+    },
+    {
+      "type": "appear",
+      "t": 60.3,
+      "levelDb": -9
+    }
+  ],
+  "visualEvents": [
+    {
+      "type": "hook",
+      "t": 0.07,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "suction",
+      "t": 1.5666666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 3.1333333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 4.7,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "zoom_out",
+      "t": 4.8333,
+      "label": "movimento detectado após o corte"
+    },
+    {
+      "type": "appear",
+      "t": 4.9333,
+      "label": "movimento detectado após o corte"
+    },
+    {
+      "type": "squish",
+      "t": 6.633333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 8.533333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "squish",
+      "t": 10.466666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 12.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 14.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 16.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 18.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "particles",
+      "t": 20.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 22.8,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 25,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 28.666666666666668,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 30.5,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 32.733333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 35,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "particles",
+      "t": 36.86666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 38.7,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "particles",
+      "t": 40.53333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 42.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "suction",
+      "t": 44.333333333333336,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 46.266666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 48.2,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "grow",
+      "t": 50.266666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 50.63333333333333,
+      "label": "Paçoca pula e aparecem brilhos no pelo"
+    },
+    {
+      "type": "click",
+      "t": 52.333333333333336,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 54.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 56.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 58.8,
+      "label": "ação ou movimento de câmera"
+    }
+  ]
+}

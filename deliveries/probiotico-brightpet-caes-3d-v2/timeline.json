@@ -1,0 +1,89 @@
+{
+  "slug": "probiotico-brightpet-caes-3d-v2",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 61,
+  "shots": [
+    {
+      "id": "s01",
+      "start": 0,
+      "end": 4.7,
+      "frames": 141,
+      "cameraEffect": "slow_push_in",
+      "shows": "Paçoca (cachorro esquelético) sentado no tapete levantando a pata dianteira direita vermelha e lambendo claramente 3 vezes com língua articulada"
+    },
+    {
+      "id": "s02",
+      "start": 4.7,
+      "end": 12.4,
+      "frames": 231,
+      "cameraEffect": "pan_truck",
+      "shows": "Bia chocada com os braços erguidos, sofá cheio de tufos de pelo caramelo e Paçoca sentado se coçando com as patas dianteiras na barriguinha vermelha"
+    },
+    {
+      "id": "s03",
+      "start": 12.4,
+      "end": 18.4,
+      "frames": 180,
+      "cameraEffect": "handheld_drift",
+      "shows": "Pilha de saco de ração, frascos de shampoo e pomadas na mesa com Bia jogando os braços pro alto frustrada e Paçoca deitado abatido"
+    },
+    {
+      "id": "s04",
+      "start": 18.4,
+      "end": 25,
+      "frames": 198,
+      "cameraEffect": "orbit_subtle",
+      "shows": "Diorama 3D luminoso do intestino canino com bactérias ruins vermelhas agitadas atacando a parede intestinal"
+    },
+    {
+      "id": "s05",
+      "start": 25,
+      "end": 30.5,
+      "frames": 165,
+      "cameraEffect": "dolly_out_reveal",
+      "shows": "Ondas vermelhas de inflamação saindo do intestino em direção à pata vermelha e à barriga irritada do Paçoca abatido"
+    },
+    {
+      "id": "s06",
+      "start": 30.5,
+      "end": 35,
+      "frames": 135,
+      "cameraEffect": "tilt_reveal",
+      "shows": "Foto oficial real do pote BrightPet Probióticos Chew Healthy Gut em pedestal esmeralda brilhante com Bia apontando animada"
+    },
+    {
+      "id": "s07",
+      "start": 35,
+      "end": 42.4,
+      "frames": 222,
+      "cameraEffect": "whip_transition",
+      "shows": "Foto oficial do pote BrightPet ao lado da gominha de coração entrando no intestino e probióticos verdes blindando a flora e acalmando a pele"
+    },
+    {
+      "id": "s08",
+      "start": 42.4,
+      "end": 48.2,
+      "frames": 174,
+      "cameraEffect": "focus_rack",
+      "shows": "Bia oferecendo a gominha sabor suíno e Paçoca esquelético abrindo a mandíbula, devorando a gominha e abanando a cauda feliz"
+    },
+    {
+      "id": "s09",
+      "start": 48.2,
+      "end": 54.4,
+      "frames": 186,
+      "cameraEffect": "zoom_punch",
+      "shows": "Paçoca saudável com pelo brilhante e patas limpas dando pulos alegres no tapete sem pelos enquanto Bia comemora com o pote BrightPet na mesa"
+    },
+    {
+      "id": "s10",
+      "start": 54.4,
+      "end": 61,
+      "frames": 198,
+      "cameraEffect": "handheld_drift",
+      "shows": "Bia gritando assustada e desesperada (mãos tremendo, olhos arregalados, boca aberta gritando) ao lado da foto oficial do pote BrightPet com seta apontando para o carrinho"
+    }
+  ]
+}

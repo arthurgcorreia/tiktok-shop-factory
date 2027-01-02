@@ -1,0 +1,611 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "probiotico-brightpet-caes-3d-v2",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "stage": "pre_animation_acting_map",
+    "inputsUsed": [
+      "contracts/story.json",
+      "subjects",
+      "staging",
+      "audio/vo_words.json"
+    ],
+    "notes": "Mapa planejado em contexto isolado cobrindo Regras 2.0.7 e 2.0.8: esqueleto em todo ser vivo, 100% de cobertura visual da narração, câmera variada sem repetição próxima e CTA gritada desesperada."
+  },
+  "staging": {
+    "setting": "Sala acolhedora com tapete creme, sofá bege, mesa lateral e diorama intestinal 3D",
+    "floorZ": 0
+  },
+  "subjects": [
+    {
+      "name": "Paçoca",
+      "subjectKind": "animal",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_dog_rigged_v1",
+      "personality": "Cachorrinho caramelo expressivo com 30 ossos (língua, mandíbula, orelhas, 4 patas, cauda em 3 ossos)"
+    },
+    {
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Tutora de massinha com Armature de 21 ossos que reage com naturalidade e encerra gritando desesperada na CTA"
+    },
+    {
+      "name": "Intestino3D",
+      "subjectKind": "explainer_element",
+      "motionStyle": "squash_stretch",
+      "personality": "Diorama 3D luminoso do intestino canino com bactérias vermelhas e probióticos verdes"
+    }
+  ],
+  "cta": {
+    "beatId": "s10",
+    "character": "Bia",
+    "delivery": "grito_desesperado",
+    "shouted": true,
+    "loud": true,
+    "tone": "assustado_desesperado",
+    "animation": "animate_shout_desperate",
+    "speaker": "Bia",
+    "voiceId": "r2fkFV8WAqXq2AqBpgJT",
+    "text": "PELO AMOR DE DEUS, PARA DE VER SEU CACHORRO SOFRENDO! TOCA EM PROBIÓTICO BRIGHTPET AQUI EMBAIXO AGORA ANTES QUE ACABE O ESTOQUE!",
+    "line": "PELO AMOR DE DEUS, PARA DE VER SEU CACHORRO SOFRENDO! TOCA EM PROBIÓTICO BRIGHTPET AQUI EMBAIXO AGORA ANTES QUE ACABE O ESTOQUE!",
+    "speakerKind": "clay_bonequinho",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustada e desesperada",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "r2fkFV8WAqXq2AqBpgJT"
+    },
+    "acting": "Bia grita assustada e desesperada para a câmera, com a boca bem aberta e os braços erguidos."
+  },
+  "narrationCoverage": [
+    {
+      "phrase": "Se o seu cachorro fica lambendo a pata sem parar, para tudo e olha isso aqui!",
+      "beatId": "s01",
+      "visualAction": "Paçoca (cachorro esquelético) sentado no tapete levantando a pata dianteira direita vermelha e lambendo claramente 3 vezes com língua articulada"
+    },
+    {
+      "phrase": "A Bia achava que era frescura do Paçoca, mas ele se coçava o dia inteiro, a barriga ficou toda vermelha e o sofá cheio de pelo!",
+      "beatId": "s02",
+      "visualAction": "Bia chocada com os braços erguidos, sofá cheio de tufos de pelo caramelo e Paçoca sentado se coçando com as patas dianteiras na barriguinha vermelha"
+    },
+    {
+      "phrase": "Ela trocou ração, comprou shampoo caro, passou pomada, e nada resolvia, mano!",
+      "beatId": "s03",
+      "visualAction": "Pilha de saco de ração, frascos de shampoo e pomadas na mesa com Bia jogando os braços pro alto frustrada e Paçoca deitado abatido"
+    },
+    {
+      "phrase": "Porque o problema não tava só na pele! Mais de setenta por cento da imunidade do cão mora no intestino!",
+      "beatId": "s04",
+      "visualAction": "Diorama 3D luminoso do intestino canino com bactérias ruins vermelhas agitadas atacando a parede intestinal"
+    },
+    {
+      "phrase": "Quando a flora intestinal desequilibra, a inflamação explode na pele, nas patas e na barriguinha!",
+      "beatId": "s05",
+      "visualAction": "Ondas vermelhas de inflamação saindo do intestino em direção à pata vermelha e à barriga irritada do Paçoca abatido"
+    },
+    {
+      "phrase": "Foi aí que a Bia descobriu o Probiótico Chew Healthy Gut da BrightPet!",
+      "beatId": "s06",
+      "visualAction": "Foto oficial real do pote BrightPet Probióticos Chew Healthy Gut em pedestal esmeralda brilhante com Bia apontando animada"
+    },
+    {
+      "phrase": "Cada gominha tem probióticos, prebióticos e L-Glutamina que blindam o intestino e acalmam a pele de dentro pra fora!",
+      "beatId": "s07",
+      "visualAction": "Foto oficial do pote BrightPet ao lado da gominha de coração entrando no intestino e probióticos verdes blindando a flora e acalmando a pele"
+    },
+    {
+      "phrase": "E nem precisa brigar pra dar remédio: tem sabor suíno e o Paçoca devora como petisco!",
+      "beatId": "s08",
+      "visualAction": "Bia oferecendo a gominha sabor suíno e Paçoca esquelético abrindo a mandíbula, devorando a gominha e abanando a cauda feliz"
+    },
+    {
+      "phrase": "Em poucas semanas, zero pata lambida, pelo brilhando e o doguinho voltou a pular feliz pela sala!",
+      "beatId": "s09",
+      "visualAction": "Paçoca saudável com pelo brilhante e patas limpas dando pulos alegres no tapete sem pelos enquanto Bia comemora com o pote BrightPet na mesa"
+    },
+    {
+      "phrase": "PELO AMOR DE DEUS, PARA DE VER SEU CACHORRO SOFRENDO! TOCA EM PROBIÓTICO BRIGHTPET AQUI EMBAIXO AGORA ANTES QUE ACABE O ESTOQUE!",
+      "beatId": "s10",
+      "visualAction": "Bia gritando assustada e desesperada (mãos tremendo, olhos arregalados, boca aberta gritando) ao lado da foto oficial do pote BrightPet com seta apontando para o carrinho"
+    }
+  ],
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0,
+      "tEnd": 4.7,
+      "speaker": "Narrador",
+      "shows": "Paçoca (cachorro esquelético) sentado no tapete levantando a pata dianteira direita vermelha e lambendo claramente 3 vezes com língua articulada",
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Paçoca pata direita e língua",
+        "purpose": "Destacar visualmente: Paçoca (cachorro esquelético) sentado no tapete levantando a pata dianteira direita vermelha e lambendo claramente 3 vezes com língua articulada",
+        "easing": "ease_in_out",
+        "tStart": 0,
+        "tEnd": 4.7
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "Paçoca (cachorro esquelético) sentado no tapete levantando a pata dianteira direita vermelha e lambendo claramente 3 vezes com língua articulada",
+          "why": "Cobertura visual obrigatória da narração em s01",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "dog_lick_paw_s01",
+              "part": "spine+neck+head+jaw+tongue+paws+tail",
+              "tStart": 0,
+              "tEnd": 4.7,
+              "easing": "ease_in_out",
+              "what": "Paçoca (cachorro esquelético) sentado no tapete levantando a pata dianteira direita vermelha e lambendo claramente 3 vezes com língua articulada",
+              "why": "Mostrar literalmente na tela o que a narração descreve em s01"
+            }
+          ]
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "preocupação",
+          "intent": "observar com reações sutis de postura e cabeça",
+          "why": "Manter presença natural de ouvinte sem agitação excessiva em s01",
+          "actions": []
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 4.7,
+      "tEnd": 12.4,
+      "speaker": "Narrador",
+      "shows": "Bia chocada com os braços erguidos, sofá cheio de tufos de pelo caramelo e Paçoca sentado se coçando com as patas dianteiras na barriguinha vermelha",
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Bia chocada com os braços erguidos, sofá cheio de tufos de pelo caramelo e Paçoca sentado se coçando com as patas dianteiras na barriguinha vermelha",
+        "easing": "ease_in_out",
+        "tStart": 4.7,
+        "tEnd": 12.4
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "Bia chocada com os braços erguidos, sofá cheio de tufos de pelo caramelo e Paçoca sentado se coçando com as patas dianteiras na barriguinha vermelha",
+          "why": "Cobertura visual obrigatória da narração em s02",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "dog_scratch_belly_s02",
+              "part": "spine+neck+head+jaw+tongue+paws+tail",
+              "tStart": 4.7,
+              "tEnd": 12.4,
+              "easing": "ease_in_out",
+              "what": "Bia chocada com os braços erguidos, sofá cheio de tufos de pelo caramelo e Paçoca sentado se coçando com as patas dianteiras na barriguinha vermelha",
+              "why": "Mostrar literalmente na tela o que a narração descreve em s02"
+            }
+          ]
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "preocupação",
+          "intent": "observar com reações sutis de postura e cabeça",
+          "why": "Manter presença natural de ouvinte sem agitação excessiva em s02",
+          "actions": []
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 12.4,
+      "tEnd": 18.4,
+      "speaker": "Narrador",
+      "shows": "Pilha de saco de ração, frascos de shampoo e pomadas na mesa com Bia jogando os braços pro alto frustrada e Paçoca deitado abatido",
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Pilha de saco de ração, frascos de shampoo e pomadas na mesa com Bia jogando os braços pro alto frustrada e Paçoca deitado abatido",
+        "easing": "ease_in_out",
+        "tStart": 12.4,
+        "tEnd": 18.4
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "reagir sutilmente com respiração e orelhas ou fora do quadro principal",
+          "why": "Acompanhar o ritmo da cena sem competir com o foco principal de s03",
+          "actions": []
+        },
+        "Bia": {
+          "role": "narrated",
+          "emotion": "preocupação",
+          "intent": "Pilha de saco de ração, frascos de shampoo e pomadas na mesa com Bia jogando os braços pro alto frustrada e Paçoca deitado abatido",
+          "why": "Atuação esquelética principal de Bia em s03",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "bia_frustrated_clutter_s03",
+              "part": "spine+neck+head+jaw+upper_arm_L+upper_arm_R",
+              "tStart": 12.4,
+              "tEnd": 18.4,
+              "easing": "ease_in_out",
+              "what": "Pilha de saco de ração, frascos de shampoo e pomadas na mesa com Bia jogando os braços pro alto frustrada e Paçoca deitado abatido",
+              "why": "Expressar a reação esquelética exata de Bia sincronizada com a fala em s03"
+            }
+          ]
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 18.4,
+      "tEnd": 25,
+      "speaker": "Narrador",
+      "shows": "Diorama 3D luminoso do intestino canino com bactérias ruins vermelhas agitadas atacando a parede intestinal",
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Diorama 3D luminoso do intestino canino com bactérias ruins vermelhas agitadas atacando a parede intestinal",
+        "easing": "ease_in_out",
+        "tStart": 18.4,
+        "tEnd": 25
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "reagir sutilmente com respiração e orelhas ou fora do quadro principal",
+          "why": "Acompanhar o ritmo da cena sem competir com o foco principal de s04",
+          "actions": []
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "preocupação",
+          "intent": "observar com reações sutis de postura e cabeça",
+          "why": "Manter presença natural de ouvinte sem agitação excessiva em s04",
+          "actions": []
+        },
+        "Intestino3D": {
+          "role": "narrated",
+          "emotion": "alerta inflamatório",
+          "intent": "Diorama 3D luminoso do intestino canino com bactérias ruins vermelhas agitadas atacando a parede intestinal",
+          "why": "Explicação visual do intestino e probióticos em s04",
+          "actions": [
+            {
+              "technique": "squash_stretch",
+              "clip": "gut_bad_bacteria_s04",
+              "part": "gut_wall+probiotics+bacteria",
+              "tStart": 18.4,
+              "tEnd": 25,
+              "easing": "ease_in_out",
+              "what": "Diorama 3D luminoso do intestino canino com bactérias ruins vermelhas agitadas atacando a parede intestinal",
+              "why": "Ilustrar o mecanismo intestinal citado na narração de s04"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 25,
+      "tEnd": 30.5,
+      "speaker": "Narrador",
+      "shows": "Ondas vermelhas de inflamação saindo do intestino em direção à pata vermelha e à barriga irritada do Paçoca abatido",
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Ondas vermelhas de inflamação saindo do intestino em direção à pata vermelha e à barriga irritada do Paçoca abatido",
+        "easing": "ease_in_out",
+        "tStart": 25,
+        "tEnd": 30.5
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "Ondas vermelhas de inflamação saindo do intestino em direção à pata vermelha e à barriga irritada do Paçoca abatido",
+          "why": "Cobertura visual obrigatória da narração em s05",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "gut_inflammation_paw_s05",
+              "part": "spine+neck+head+jaw+tongue+paws+tail",
+              "tStart": 25,
+              "tEnd": 30.5,
+              "easing": "ease_in_out",
+              "what": "Ondas vermelhas de inflamação saindo do intestino em direção à pata vermelha e à barriga irritada do Paçoca abatido",
+              "why": "Mostrar literalmente na tela o que a narração descreve em s05"
+            }
+          ]
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "preocupação",
+          "intent": "observar com reações sutis de postura e cabeça",
+          "why": "Manter presença natural de ouvinte sem agitação excessiva em s05",
+          "actions": []
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 30.5,
+      "tEnd": 35,
+      "speaker": "Narrador",
+      "shows": "Foto oficial real do pote BrightPet Probióticos Chew Healthy Gut em pedestal esmeralda brilhante com Bia apontando animada",
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Foto oficial real do pote BrightPet Probióticos Chew Healthy Gut em pedestal esmeralda brilhante com Bia apontando animada",
+        "easing": "ease_in_out",
+        "tStart": 30.5,
+        "tEnd": 35
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "reagir sutilmente com respiração e orelhas ou fora do quadro principal",
+          "why": "Acompanhar o ritmo da cena sem competir com o foco principal de s06",
+          "actions": []
+        },
+        "Bia": {
+          "role": "narrated",
+          "emotion": "alívio e entusiasmo",
+          "intent": "Foto oficial real do pote BrightPet Probióticos Chew Healthy Gut em pedestal esmeralda brilhante com Bia apontando animada",
+          "why": "Atuação esquelética principal de Bia em s06",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "bia_hero_jar_reveal_s06",
+              "part": "spine+neck+head+jaw+upper_arm_L+upper_arm_R",
+              "tStart": 30.5,
+              "tEnd": 35,
+              "easing": "ease_in_out",
+              "what": "Foto oficial real do pote BrightPet Probióticos Chew Healthy Gut em pedestal esmeralda brilhante com Bia apontando animada",
+              "why": "Expressar a reação esquelética exata de Bia sincronizada com a fala em s06"
+            }
+          ]
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 35,
+      "tEnd": 42.4,
+      "speaker": "Narrador",
+      "shows": "Foto oficial do pote BrightPet ao lado da gominha de coração entrando no intestino e probióticos verdes blindando a flora e acalmando a pele",
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Foto oficial do pote BrightPet ao lado da gominha de coração entrando no intestino e probióticos verdes blindando a flora e acalmando a pele",
+        "easing": "ease_in_out",
+        "tStart": 35,
+        "tEnd": 42.4
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "reagir sutilmente com respiração e orelhas ou fora do quadro principal",
+          "why": "Acompanhar o ritmo da cena sem competir com o foco principal de s07",
+          "actions": []
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "preocupação",
+          "intent": "observar com reações sutis de postura e cabeça",
+          "why": "Manter presença natural de ouvinte sem agitação excessiva em s07",
+          "actions": []
+        },
+        "Intestino3D": {
+          "role": "narrated",
+          "emotion": "equilíbrio calmo",
+          "intent": "Foto oficial do pote BrightPet ao lado da gominha de coração entrando no intestino e probióticos verdes blindando a flora e acalmando a pele",
+          "why": "Explicação visual do intestino e probióticos em s07",
+          "actions": [
+            {
+              "technique": "squash_stretch",
+              "clip": "gummy_gut_shield_s07",
+              "part": "gut_wall+probiotics+bacteria",
+              "tStart": 35,
+              "tEnd": 42.4,
+              "easing": "ease_in_out",
+              "what": "Foto oficial do pote BrightPet ao lado da gominha de coração entrando no intestino e probióticos verdes blindando a flora e acalmando a pele",
+              "why": "Ilustrar o mecanismo intestinal citado na narração de s07"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 42.4,
+      "tEnd": 48.2,
+      "speaker": "Narrador",
+      "shows": "Bia oferecendo a gominha sabor suíno e Paçoca esquelético abrindo a mandíbula, devorando a gominha e abanando a cauda feliz",
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Bia oferecendo a gominha sabor suíno e Paçoca esquelético abrindo a mandíbula, devorando a gominha e abanando a cauda feliz",
+        "easing": "ease_in_out",
+        "tStart": 42.4,
+        "tEnd": 48.2
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "alegria e alívio",
+          "intent": "Bia oferecendo a gominha sabor suíno e Paçoca esquelético abrindo a mandíbula, devorando a gominha e abanando a cauda feliz",
+          "why": "Cobertura visual obrigatória da narração em s08",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "dog_eat_gummy_s08",
+              "part": "spine+neck+head+jaw+tongue+paws+tail",
+              "tStart": 42.4,
+              "tEnd": 48.2,
+              "easing": "ease_in_out",
+              "what": "Bia oferecendo a gominha sabor suíno e Paçoca esquelético abrindo a mandíbula, devorando a gominha e abanando a cauda feliz",
+              "why": "Mostrar literalmente na tela o que a narração descreve em s08"
+            }
+          ]
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "preocupação",
+          "intent": "observar com reações sutis de postura e cabeça",
+          "why": "Manter presença natural de ouvinte sem agitação excessiva em s08",
+          "actions": []
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 48.2,
+      "tEnd": 54.4,
+      "speaker": "Narrador",
+      "shows": "Paçoca saudável com pelo brilhante e patas limpas dando pulos alegres no tapete sem pelos enquanto Bia comemora com o pote BrightPet na mesa",
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Ação principal do plano",
+        "purpose": "Destacar visualmente: Paçoca saudável com pelo brilhante e patas limpas dando pulos alegres no tapete sem pelos enquanto Bia comemora com o pote BrightPet na mesa",
+        "easing": "ease_in_out",
+        "tStart": 48.2,
+        "tEnd": 54.4
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "alegria e alívio",
+          "intent": "Paçoca saudável com pelo brilhante e patas limpas dando pulos alegres no tapete sem pelos enquanto Bia comemora com o pote BrightPet na mesa",
+          "why": "Cobertura visual obrigatória da narração em s09",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "dog_happy_bounce_s09",
+              "part": "spine+neck+head+jaw+tongue+paws+tail",
+              "tStart": 48.2,
+              "tEnd": 54.4,
+              "easing": "ease_in_out",
+              "what": "Paçoca saudável com pelo brilhante e patas limpas dando pulos alegres no tapete sem pelos enquanto Bia comemora com o pote BrightPet na mesa",
+              "why": "Mostrar literalmente na tela o que a narração descreve em s09"
+            }
+          ]
+        },
+        "Bia": {
+          "role": "reactor",
+          "emotion": "alívio e entusiasmo",
+          "intent": "observar com reações sutis de postura e cabeça",
+          "why": "Manter presença natural de ouvinte sem agitação excessiva em s09",
+          "actions": []
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 54.4,
+      "tEnd": 61,
+      "speaker": "Bia",
+      "shows": "Bia gritando assustada e desesperada (mãos tremendo, olhos arregalados, boca aberta gritando) ao lado da foto oficial do pote BrightPet com seta apontando para o carrinho",
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Bia gritando e pote BrightPet",
+        "purpose": "Destacar visualmente: Bia gritando assustada e desesperada (mãos tremendo, olhos arregalados, boca aberta gritando) ao lado da foto oficial do pote BrightPet com seta apontando para o carrinho",
+        "easing": "punch_out",
+        "tStart": 54.4,
+        "tEnd": 61
+      },
+      "motion": {
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "incômodo na pele e atenção",
+          "intent": "reagir sutilmente com respiração e orelhas ou fora do quadro principal",
+          "why": "Acompanhar o ritmo da cena sem competir com o foco principal de s10",
+          "actions": []
+        },
+        "Bia": {
+          "role": "speaker",
+          "emotion": "assustada e desesperada gritando",
+          "intent": "Bia gritando assustada e desesperada (mãos tremendo, olhos arregalados, boca aberta gritando) ao lado da foto oficial do pote BrightPet com seta apontando para o carrinho",
+          "why": "Atuação esquelética principal de Bia em s10",
+          "actions": [
+            {
+              "technique": "skeletal_rig",
+              "clip": "bia_shout_desperate_cta_s10",
+              "part": "spine+neck+head+jaw+upper_arm_L+upper_arm_R",
+              "tStart": 54.4,
+              "tEnd": 61,
+              "easing": "punch_out",
+              "what": "Bia gritando assustada e desesperada (mãos tremendo, olhos arregalados, boca aberta gritando) ao lado da foto oficial do pote BrightPet com seta apontando para o carrinho",
+              "why": "Expressar a reação esquelética exata de Bia sincronizada com a fala em s10"
+            }
+          ]
+        },
+        "Intestino3D": {
+          "role": "environment",
+          "emotion": "alerta inflamatório",
+          "intent": "permanecer fora do quadro nos planos da sala",
+          "why": "Apenas nos planos explicativos do intestino",
+          "actions": []
+        }
+      }
+    }
+  ]
+}

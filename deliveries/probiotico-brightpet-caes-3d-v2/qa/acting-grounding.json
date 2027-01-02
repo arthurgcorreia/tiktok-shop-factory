@@ -1,0 +1,579 @@
+{
+  "ok": true,
+  "shots": [
+    {
+      "shot": "s01",
+      "frames": [
+        1,
+        141
+      ],
+      "durationSec": 4.7,
+      "characters": {
+        "char_Paçoca_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.3247,
+          "nonMouthEnergyPerSec": 0.0691,
+          "armDeformMotionEnergy": 0.3247,
+          "armEnergyPerSec": 0.0691,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00354,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.8,
+          "zMinBase": -0.0141,
+          "zMinMax": -0.0141,
+          "zDrift": 0.0,
+          "framesSampled": 36
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s02",
+      "frames": [
+        1,
+        231
+      ],
+      "durationSec": 7.7,
+      "characters": {
+        "char_Bia_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.6424,
+          "nonMouthEnergyPerSec": 0.0834,
+          "armDeformMotionEnergy": 0.6424,
+          "armEnergyPerSec": 0.0834,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00389,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 5.87,
+          "zMinBase": 0.025,
+          "zMinMax": 0.025,
+          "zDrift": 0.0,
+          "framesSampled": 59
+        },
+        "char_Paçoca_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 1.7733,
+          "nonMouthEnergyPerSec": 0.2303,
+          "armDeformMotionEnergy": 1.7733,
+          "armEnergyPerSec": 0.2303,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.01318,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 2.13,
+          "zMinBase": 0.0,
+          "zMinMax": 0.0131,
+          "zDrift": 0.0,
+          "framesSampled": 59
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s03",
+      "frames": [
+        1,
+        180
+      ],
+      "durationSec": 6.0,
+      "characters": {
+        "char_Bia_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.6092,
+          "nonMouthEnergyPerSec": 0.1015,
+          "armDeformMotionEnergy": 0.6092,
+          "armEnergyPerSec": 0.1015,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00362,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 3.47,
+          "zMinBase": 0.025,
+          "zMinMax": 0.025,
+          "zDrift": 0.0,
+          "framesSampled": 46
+        },
+        "char_Paçoca_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.3476,
+          "nonMouthEnergyPerSec": 0.0579,
+          "armDeformMotionEnergy": 0.3476,
+          "armEnergyPerSec": 0.0579,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00467,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.53,
+          "zMinBase": -0.0221,
+          "zMinMax": -0.0151,
+          "zDrift": 0.0,
+          "framesSampled": 46
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s04",
+      "frames": [
+        1,
+        198
+      ],
+      "durationSec": 6.6,
+      "characters": {
+        "explainer_Intestino3D": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 5.1435,
+          "nonMouthEnergyPerSec": 0.7793,
+          "armDeformMotionEnergy": 0.3516,
+          "armEnergyPerSec": 0.0533,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00086,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.53,
+          "zMinBase": 0.0,
+          "zMinMax": -0.2648,
+          "zDrift": 0.0,
+          "framesSampled": 51
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s05",
+      "frames": [
+        1,
+        165
+      ],
+      "durationSec": 5.5,
+      "characters": {
+        "char_Paçoca_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.327,
+          "nonMouthEnergyPerSec": 0.0595,
+          "armDeformMotionEnergy": 0.327,
+          "armEnergyPerSec": 0.0595,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00475,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.67,
+          "zMinBase": 0.0,
+          "zMinMax": -0.0214,
+          "zDrift": 0.0,
+          "framesSampled": 42
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s06",
+      "frames": [
+        1,
+        135
+      ],
+      "durationSec": 4.5,
+      "characters": {
+        "char_Bia_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.6061,
+          "nonMouthEnergyPerSec": 0.1347,
+          "armDeformMotionEnergy": 0.6061,
+          "armEnergyPerSec": 0.1347,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00854,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.4,
+          "zMinBase": 0.0218,
+          "zMinMax": 0.025,
+          "zDrift": 0.0,
+          "framesSampled": 35
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s07",
+      "frames": [
+        1,
+        222
+      ],
+      "durationSec": 7.4,
+      "characters": {
+        "explainer_Intestino3D": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 7.5858,
+          "nonMouthEnergyPerSec": 1.0251,
+          "armDeformMotionEnergy": 0.3555,
+          "armEnergyPerSec": 0.048,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.0007,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.67,
+          "zMinBase": 0.0,
+          "zMinMax": -0.2648,
+          "zDrift": 0.0,
+          "framesSampled": 57
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s08",
+      "frames": [
+        1,
+        174
+      ],
+      "durationSec": 5.8,
+      "characters": {
+        "char_Bia_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.3477,
+          "nonMouthEnergyPerSec": 0.0599,
+          "armDeformMotionEnergy": 0.3477,
+          "armEnergyPerSec": 0.0599,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00233,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 1.6,
+          "zMinBase": 0.025,
+          "zMinMax": 0.025,
+          "zDrift": 0.0,
+          "framesSampled": 45
+        },
+        "char_Paçoca_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.631,
+          "nonMouthEnergyPerSec": 0.1088,
+          "armDeformMotionEnergy": 0.631,
+          "armEnergyPerSec": 0.1088,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00803,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.13,
+          "zMinBase": -0.0142,
+          "zMinMax": -0.0133,
+          "zDrift": 0.0,
+          "framesSampled": 45
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s09",
+      "frames": [
+        1,
+        186
+      ],
+      "durationSec": 6.2,
+      "characters": {
+        "char_Bia_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.6524,
+          "nonMouthEnergyPerSec": 0.1052,
+          "armDeformMotionEnergy": 0.6524,
+          "armEnergyPerSec": 0.1052,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.00584,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.8,
+          "zMinBase": 0.0213,
+          "zMinMax": 0.025,
+          "zDrift": 0.0,
+          "framesSampled": 48
+        },
+        "char_Paçoca_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 1.434,
+          "nonMouthEnergyPerSec": 0.2313,
+          "armDeformMotionEnergy": 1.434,
+          "armEnergyPerSec": 0.2313,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.01474,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.8,
+          "zMinBase": -0.002,
+          "zMinMax": 0.281,
+          "zDrift": 0.0,
+          "framesSampled": 48
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "shot": "s10",
+      "frames": [
+        1,
+        198
+      ],
+      "durationSec": 6.6,
+      "characters": {
+        "char_Bia_rig": {
+          "measuredDeformBones": false,
+          "usesNativeNla": false,
+          "retiredCloudRig": false,
+          "retiredActingHuman": false,
+          "airborneAllowed": false,
+          "groundingMode": "root",
+          "clavicleMotionRangeDeg": 0.0,
+          "spineMotionRangeDeg": 0.0,
+          "nonMouthMotionEnergy": 0.8958,
+          "nonMouthEnergyPerSec": 0.1357,
+          "armDeformMotionEnergy": 0.8958,
+          "armEnergyPerSec": 0.1357,
+          "listenerArmEnergyPerSec": null,
+          "armJitter": 0.0073,
+          "eyeDeformMotionEnergy": 0.0,
+          "eyeEnergyPerSec": 0.0,
+          "maxWristAngleDeg": 0.0,
+          "maxEyeAngleDeg": 0.0,
+          "maxStaticArmWindowSec": 0.4,
+          "zMinBase": -0.0133,
+          "zMinMax": 0.0247,
+          "zDrift": 0.0,
+          "framesSampled": 51
+        }
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "renderedFrames": null,
+  "errors": [],
+  "mappedGestures": {
+    "s01.blend": [
+      {
+        "subject": "Paçoca",
+        "beat": "s01",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 0.5582,
+        "ok": true
+      }
+    ],
+    "s02.blend": [
+      {
+        "subject": "Paçoca",
+        "beat": "s02",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 0.7377,
+        "ok": true
+      }
+    ],
+    "s03.blend": [
+      {
+        "subject": "Bia",
+        "beat": "s03",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 1.6125,
+        "ok": true
+      }
+    ],
+    "s04.blend": [
+      {
+        "subject": "Intestino3D",
+        "beat": "s04",
+        "action": 0,
+        "technique": "squash_stretch",
+        "maxMotion": 0.4163,
+        "ok": true
+      }
+    ],
+    "s05.blend": [
+      {
+        "subject": "Paçoca",
+        "beat": "s05",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 0.0656,
+        "ok": true
+      }
+    ],
+    "s06.blend": [
+      {
+        "subject": "Bia",
+        "beat": "s06",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 1.2715,
+        "ok": true
+      }
+    ],
+    "s07.blend": [
+      {
+        "subject": "Intestino3D",
+        "beat": "s07",
+        "action": 0,
+        "technique": "squash_stretch",
+        "maxMotion": 0.9504,
+        "ok": true
+      }
+    ],
+    "s08.blend": [
+      {
+        "subject": "Paçoca",
+        "beat": "s08",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 0.4509,
+        "ok": true
+      }
+    ],
+    "s09.blend": [
+      {
+        "subject": "Paçoca",
+        "beat": "s09",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 0.3852,
+        "ok": true
+      }
+    ],
+    "s10.blend": [
+      {
+        "subject": "Bia",
+        "beat": "s10",
+        "action": 0,
+        "technique": "skeletal_rig",
+        "maxMotion": 1.4876,
+        "ok": true
+      }
+    ]
+  }
+}
