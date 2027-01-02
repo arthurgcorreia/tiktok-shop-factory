@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "purpose": "Registrar os ganchos já usados, para o próximo vídeo variar e não repetir.",
   "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
   "entries": [
@@ -787,6 +787,13 @@
       "format": "3d-explainer",
       "caption": "Seu cachorro lambe a pata sem parar? O segredo pode estar no intestino 🐶💚 #tiktokshopbrasil #cachorro #pets #doguinho #achadinhos",
       "hook": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso!"
+    },
+    {
+      "slug": "enxaguante-royal-echo-id-3d-v2",
+      "date": "2027-01-02",
+      "format": "3d-explainer",
+      "caption": "Ele comeu pastel de alho antes do primeiro encontro 👀 #tiktokshopbrasil #higienebucal #cuidadospessoais #dicasdesaude #achadinhos",
+      "hook": "Por que o chiclete perde o gosto em cinco minutos?"
     }
   ]
 }

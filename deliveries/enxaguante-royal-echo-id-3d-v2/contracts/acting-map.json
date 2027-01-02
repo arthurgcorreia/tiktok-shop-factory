@@ -1,0 +1,2812 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "enxaguante-royal-echo-id-3d-v2",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "script.json",
+      "story.json",
+      "subjects",
+      "staging",
+      "feedback do app 2.0.7 e 2.0.8"
+    ],
+    "notes": "Mapa refeito antes da animação esquelética: ações únicas, câmeras variadas, esqueleto em seres vivos e cobertura visual de cada frase."
+  },
+  "subjects": [
+    {
+      "name": "Theo",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "personality": "Adulto confiante e improvisador, acha que um chiclete resolve tudo antes do primeiro encontro.",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1"
+    },
+    {
+      "name": "Lia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "personality": "Adulta simpática e brincalhona, gosta de tirar fotos e se aproxima sorrindo.",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1"
+    },
+    {
+      "name": "Chiclete",
+      "subjectKind": "object",
+      "motionStyle": "skeletal_rig",
+      "personality": "Chiclete dramático que entra em pânico ao perceber que está perdendo o sabor.",
+      "rig": "Chiclete",
+      "armature": true
+    },
+    {
+      "name": "Ladrões",
+      "subjectKind": "explainer_element",
+      "motionStyle": "skeletal_rig",
+      "rig": "Ladrao_0",
+      "armature": true
+    },
+    {
+      "name": "Medidor",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Medidor_SABOR"
+    },
+    {
+      "name": "Pastel",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Pastel"
+    },
+    {
+      "name": "Saliva",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Saliva_0"
+    },
+    {
+      "name": "Bactérias",
+      "subjectKind": "animal",
+      "motionStyle": "skeletal_rig",
+      "rig": "Bacteria_0",
+      "armature": true
+    },
+    {
+      "name": "Resíduos",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Residuo_0"
+    },
+    {
+      "name": "MauCheiro",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "MauCheiro_0"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Vitrine_ProdutoOficial"
+    }
+  ],
+  "staging": {
+    "setting": "Interior de boca de massinha, feira, café colorido de primeiro encontro e banheiro claro",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4,
+    "positions": "Theo à direita e Lia à esquerda, ou Theo ao centro quando sozinho. Chiclete ao centro da boca. Vitrine ao lado do personagem ou centralizada, sempre inteira.",
+    "notes": "Todo plano precisa de efeito de câmera. Gancho inicial: chiclete desesperado visível desde o quadro 1. Limites: narrated/speaker 1-3 ações; listener/reactor no máximo 1 reação sutil. Movimento natural e contido."
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0.0,
+      "tEnd": 2.7,
+      "scene": "hook",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "tenta agarrar as bolinhas de sabor e leva a mão à cabeça",
+          "why": "Chiclete rosa desesperado tenta segurar o sabor enquanto ladrões o levam e o medidor cai.",
+          "attention": {
+            "target": "Chiclete"
+          },
+          "gaze": "Chiclete",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "chiclete_hook",
+              "technique": "skeletal_rig",
+              "what": "tenta agarrar as bolinhas de sabor e leva a mão à cabeça",
+              "tStart": 0.0,
+              "tEnd": 2.65,
+              "why": "Representa a narração: Por que o chiclete perde o gosto em cinco minutos?"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Ladrões": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "pegam as bolinhas de sabor e giram para fugir",
+          "why": "Chiclete rosa desesperado tenta segurar o sabor enquanto ladrões o levam e o medidor cai.",
+          "attention": {
+            "target": "Chiclete"
+          },
+          "gaze": "Chiclete",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "ladrões_hook",
+              "technique": "skeletal_rig",
+              "what": "pegam as bolinhas de sabor e giram para fugir",
+              "tStart": 0.0,
+              "tEnd": 2.65,
+              "why": "Representa a narração: Por que o chiclete perde o gosto em cinco minutos?"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Medidor": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "barra de sabor diminui",
+          "why": "Chiclete rosa desesperado tenta segurar o sabor enquanto ladrões o levam e o medidor cai.",
+          "attention": {
+            "target": "Chiclete"
+          },
+          "gaze": "Chiclete",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "medidor_hook",
+              "technique": "object_transform",
+              "what": "barra de sabor diminui",
+              "tStart": 0.0,
+              "tEnd": 2.65,
+              "why": "Representa a narração: Por que o chiclete perde o gosto em cinco minutos?"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Chiclete",
+        "tStart": 0.0,
+        "tEnd": 2.7,
+        "purpose": "Mostrar com tilt_reveal: Chiclete rosa desesperado tenta segurar o sabor enquanto ladrões o levam e o medidor cai.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Chiclete rosa desesperado tenta segurar o sabor enquanto ladrões o levam e o medidor cai.",
+      "narration": "Por que o chiclete perde o gosto em cinco minutos?"
+    },
+    {
+      "id": "s02",
+      "tStart": 2.7,
+      "tEnd": 6.3,
+      "scene": "watch",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "acompanha os ladrões com olhos e cabeça e desaba",
+          "why": "Chiclete acompanha com a cabeça os ladrões que continuam saindo e desaba cabisbaixo.",
+          "attention": {
+            "target": "Ladrões"
+          },
+          "gaze": "Ladrões",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "chiclete_watch",
+              "technique": "skeletal_rig",
+              "what": "acompanha os ladrões com olhos e cabeça e desaba",
+              "tStart": 2.7,
+              "tEnd": 6.25,
+              "why": "Representa a narração: Olha esse coitado, desesperado, vendo o sabor ir embora."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Ladrões": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "continuam a saída já iniciada carregando o sabor",
+          "why": "Chiclete acompanha com a cabeça os ladrões que continuam saindo e desaba cabisbaixo.",
+          "attention": {
+            "target": "Ladrões"
+          },
+          "gaze": "Ladrões",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "ladrões_watch",
+              "technique": "skeletal_rig",
+              "what": "continuam a saída já iniciada carregando o sabor",
+              "tStart": 2.7,
+              "tEnd": 6.25,
+              "why": "Representa a narração: Olha esse coitado, desesperado, vendo o sabor ir embora."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Medidor": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "barra continua diminuindo",
+          "why": "Chiclete acompanha com a cabeça os ladrões que continuam saindo e desaba cabisbaixo.",
+          "attention": {
+            "target": "Ladrões"
+          },
+          "gaze": "Ladrões",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "medidor_watch",
+              "technique": "object_transform",
+              "what": "barra continua diminuindo",
+              "tStart": 2.7,
+              "tEnd": 6.25,
+              "why": "Representa a narração: Olha esse coitado, desesperado, vendo o sabor ir embora."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Ladrões",
+        "tStart": 2.7,
+        "tEnd": 6.3,
+        "purpose": "Mostrar com pan_truck: Chiclete acompanha com a cabeça os ladrões que continuam saindo e desaba cabisbaixo.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Chiclete acompanha com a cabeça os ladrões que continuam saindo e desaba cabisbaixo.",
+      "narration": "Olha esse coitado, desesperado, vendo o sabor ir embora."
+    },
+    {
+      "id": "s03",
+      "tStart": 6.3,
+      "tEnd": 9.2,
+      "scene": "eat",
+      "motion": {
+        "Theo": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "leva o pastel à boca, morde e mastiga",
+          "why": "Theo leva o pastel até a boca na feira, dá uma mordida e mastiga; parte do pastel é comida.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "theo_eat",
+              "technique": "skeletal_rig",
+              "what": "leva o pastel à boca, morde e mastiga",
+              "tStart": 6.3,
+              "tEnd": 9.15,
+              "why": "Representa a narração: O Theo comeu um pastel de alho antes do primeiro encontro,"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "encolhe após a mordida",
+          "why": "Theo leva o pastel até a boca na feira, dá uma mordida e mastiga; parte do pastel é comida.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "pastel_eat",
+              "technique": "object_transform",
+              "what": "encolhe após a mordida",
+              "tStart": 6.3,
+              "tEnd": 9.15,
+              "why": "Representa a narração: O Theo comeu um pastel de alho antes do primeiro encontro,"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Theo",
+        "tStart": 6.3,
+        "tEnd": 9.2,
+        "purpose": "Mostrar com orbit_subtle: Theo leva o pastel até a boca na feira, dá uma mordida e mastiga; parte do pastel é comida.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Theo leva o pastel até a boca na feira, dá uma mordida e mastiga; parte do pastel é comida.",
+      "narration": "O Theo comeu um pastel de alho antes do primeiro encontro,"
+    },
+    {
+      "id": "s04",
+      "tStart": 9.2,
+      "tEnd": 11.7333,
+      "scene": "toss",
+      "motion": {
+        "Theo": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "joga o chiclete na boca e assume pose confiante",
+          "why": "No café, Theo joga um chiclete rosa na boca e abre os braços, se achando confiante.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "theo_toss",
+              "technique": "skeletal_rig",
+              "what": "joga o chiclete na boca e assume pose confiante",
+              "tStart": 9.2,
+              "tEnd": 11.6833,
+              "why": "Representa a narração: jogou um chiclete na boca e saiu se achando."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Theo",
+        "tStart": 9.2,
+        "tEnd": 11.7333,
+        "purpose": "Mostrar com focus_rack: No café, Theo joga um chiclete rosa na boca e abre os braços, se achando confiante.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "No café, Theo joga um chiclete rosa na boca e abre os braços, se achando confiante.",
+      "narration": "jogou um chiclete na boca e saiu se achando."
+    },
+    {
+      "id": "s05",
+      "tStart": 11.7333,
+      "tEnd": 14.3,
+      "scene": "saliva",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "olha para baixo e encolhe os braços ao perder cor",
+          "why": "Gotas azuis de saliva encostam no chiclete e carregam as bolinhas verdes de sabor, que empalidece.",
+          "attention": {
+            "target": "Saliva"
+          },
+          "gaze": "Saliva",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "chiclete_saliva",
+              "technique": "skeletal_rig",
+              "what": "olha para baixo e encolhe os braços ao perder cor",
+              "tStart": 11.7333,
+              "tEnd": 14.25,
+              "why": "Representa a narração: Só que o sabor se solta na saliva rapidinho."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "barra chega quase ao fim",
+          "why": "Gotas azuis de saliva encostam no chiclete e carregam as bolinhas verdes de sabor, que empalidece.",
+          "attention": {
+            "target": "Saliva"
+          },
+          "gaze": "Saliva",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "medidor_saliva",
+              "technique": "object_transform",
+              "what": "barra chega quase ao fim",
+              "tStart": 11.7333,
+              "tEnd": 14.25,
+              "why": "Representa a narração: Só que o sabor se solta na saliva rapidinho."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "gotas azuis descem pelo chiclete",
+          "why": "Gotas azuis de saliva encostam no chiclete e carregam as bolinhas verdes de sabor, que empalidece.",
+          "attention": {
+            "target": "Saliva"
+          },
+          "gaze": "Saliva",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "saliva_saliva",
+              "technique": "object_transform",
+              "what": "gotas azuis descem pelo chiclete",
+              "tStart": 11.7333,
+              "tEnd": 14.25,
+              "why": "Representa a narração: Só que o sabor se solta na saliva rapidinho."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Saliva",
+        "tStart": 11.7333,
+        "tEnd": 14.3,
+        "purpose": "Mostrar com dolly_out_reveal: Gotas azuis de saliva encostam no chiclete e carregam as bolinhas verdes de sabor, que empalidece.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Gotas azuis de saliva encostam no chiclete e carregam as bolinhas verdes de sabor, que empalidece.",
+      "narration": "Só que o sabor se solta na saliva rapidinho."
+    },
+    {
+      "id": "s06",
+      "tStart": 14.3,
+      "tEnd": 17.1,
+      "scene": "meet",
+      "motion": {
+        "Theo": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "abre a mão e olha para o chiclete cinza sem sabor",
+          "why": "Lia chega ao café e sorri; Theo mostra na mão o chiclete agora cinza e murcho.",
+          "attention": {
+            "target": "Lia"
+          },
+          "gaze": "Lia",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "theo_meet",
+              "technique": "skeletal_rig",
+              "what": "abre a mão e olha para o chiclete cinza sem sabor",
+              "tStart": 14.3,
+              "tEnd": 17.05,
+              "why": "Representa a narração: Quando a Lia chegou, já era só uma borrachinha."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Lia": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "dá um passo e acena discretamente ao chegar",
+          "why": "Lia chega ao café e sorri; Theo mostra na mão o chiclete agora cinza e murcho.",
+          "attention": {
+            "target": "Lia"
+          },
+          "gaze": "Lia",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "lia_meet",
+              "technique": "skeletal_rig",
+              "what": "dá um passo e acena discretamente ao chegar",
+              "tStart": 14.3,
+              "tEnd": 17.05,
+              "why": "Representa a narração: Quando a Lia chegou, já era só uma borrachinha."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Lia",
+        "tStart": 14.3,
+        "tEnd": 17.1,
+        "purpose": "Mostrar com whip_transition: Lia chega ao café e sorri; Theo mostra na mão o chiclete agora cinza e murcho.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Lia chega ao café e sorri; Theo mostra na mão o chiclete agora cinza e murcho.",
+      "narration": "Quando a Lia chegou, já era só uma borrachinha."
+    },
+    {
+      "id": "s07",
+      "tStart": 17.1,
+      "tEnd": 19.9333,
+      "scene": "tongue",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "pedacinhos de pastel acumulados no fundo da língua",
+          "why": "Restos dourados e marrons de pastel aparecem agrupados no fundo da língua e permanecem ali.",
+          "attention": {
+            "target": "Resíduos"
+          },
+          "gaze": "Resíduos",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "resíduos_tongue",
+              "technique": "object_transform",
+              "what": "pedacinhos de pastel acumulados no fundo da língua",
+              "tStart": 17.1,
+              "tEnd": 19.8833,
+              "why": "Representa a narração: E os restos de comida continuavam no fundo da língua."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Resíduos",
+        "tStart": 17.1,
+        "tEnd": 19.9333,
+        "purpose": "Mostrar com slow_push_in: Restos dourados e marrons de pastel aparecem agrupados no fundo da língua e permanecem ali.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Restos dourados e marrons de pastel aparecem agrupados no fundo da língua e permanecem ali.",
+      "narration": "E os restos de comida continuavam no fundo da língua."
+    },
+    {
+      "id": "s08",
+      "tStart": 19.9333,
+      "tEnd": 22.0,
+      "scene": "germ_eat",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "inclinam-se e mordem os restos de comida",
+          "why": "Bactérias se inclinam sobre os restos de comida, mordem e comem os pedacinhos.",
+          "attention": {
+            "target": "Bactérias"
+          },
+          "gaze": "Bactérias",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "bactérias_germ_eat",
+              "technique": "skeletal_rig",
+              "what": "inclinam-se e mordem os restos de comida",
+              "tStart": 19.9333,
+              "tEnd": 21.95,
+              "why": "Representa a narração: Bactéria adora essa sobra, mano."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Resíduos": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "diminuem conforme as bactérias comem",
+          "why": "Bactérias se inclinam sobre os restos de comida, mordem e comem os pedacinhos.",
+          "attention": {
+            "target": "Bactérias"
+          },
+          "gaze": "Bactérias",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "resíduos_germ_eat",
+              "technique": "object_transform",
+              "what": "diminuem conforme as bactérias comem",
+              "tStart": 19.9333,
+              "tEnd": 21.95,
+              "why": "Representa a narração: Bactéria adora essa sobra, mano."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "Bactérias",
+        "tStart": 19.9333,
+        "tEnd": 22.0,
+        "purpose": "Mostrar com handheld_drift: Bactérias se inclinam sobre os restos de comida, mordem e comem os pedacinhos.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Bactérias se inclinam sobre os restos de comida, mordem e comem os pedacinhos.",
+      "narration": "Bactéria adora essa sobra, mano."
+    },
+    {
+      "id": "s09",
+      "tStart": 22.0,
+      "tEnd": 24.1,
+      "scene": "party",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "comemoram a festa e soltam nuvens verdes",
+          "why": "Bactérias comemoram com braços diferentes e soltam nuvens verdes de mau cheiro pela boca.",
+          "attention": {
+            "target": "MauCheiro"
+          },
+          "gaze": "MauCheiro",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "bactérias_party",
+              "technique": "skeletal_rig",
+              "what": "comemoram a festa e soltam nuvens verdes",
+              "tStart": 22.0,
+              "tEnd": 24.05,
+              "why": "Representa a narração: Faz a festa e solta mal cheiro."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "nuvens verdes saem das bactérias e sobem",
+          "why": "Bactérias comemoram com braços diferentes e soltam nuvens verdes de mau cheiro pela boca.",
+          "attention": {
+            "target": "MauCheiro"
+          },
+          "gaze": "MauCheiro",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "maucheiro_party",
+              "technique": "object_transform",
+              "what": "nuvens verdes saem das bactérias e sobem",
+              "tStart": 22.0,
+              "tEnd": 24.05,
+              "why": "Representa a narração: Faz a festa e solta mal cheiro."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "MauCheiro",
+        "tStart": 22.0,
+        "tEnd": 24.1,
+        "purpose": "Mostrar com tilt_reveal: Bactérias comemoram com braços diferentes e soltam nuvens verdes de mau cheiro pela boca.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Bactérias comemoram com braços diferentes e soltam nuvens verdes de mau cheiro pela boca.",
+      "narration": "Faz a festa e solta mal cheiro."
+    },
+    {
+      "id": "s10",
+      "tStart": 24.1,
+      "tEnd": 26.8667,
+      "scene": "selfie",
+      "motion": {
+        "Theo": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "recua assustado, cobre a boca e trava",
+          "why": "Lia segura o celular para uma selfie e se aproxima; Theo recua, cobre a boca e fica imóvel de susto.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "theo_selfie",
+              "technique": "skeletal_rig",
+              "what": "recua assustado, cobre a boca e trava",
+              "tStart": 24.1,
+              "tEnd": 26.8167,
+              "why": "Representa a narração: Ela chegou pertinho para uma selfie, e o Theo travou."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Lia": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "aproxima-se segurando o celular da selfie",
+          "why": "Lia segura o celular para uma selfie e se aproxima; Theo recua, cobre a boca e fica imóvel de susto.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "lia_selfie",
+              "technique": "skeletal_rig",
+              "what": "aproxima-se segurando o celular da selfie",
+              "tStart": 24.1,
+              "tEnd": 26.8167,
+              "why": "Representa a narração: Ela chegou pertinho para uma selfie, e o Theo travou."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Theo",
+        "tStart": 24.1,
+        "tEnd": 26.8667,
+        "purpose": "Mostrar com zoom_punch: Lia segura o celular para uma selfie e se aproxima; Theo recua, cobre a boca e fica imóvel de susto.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Lia segura o celular para uma selfie e se aproxima; Theo recua, cobre a boca e fica imóvel de susto.",
+      "narration": "Ela chegou pertinho para uma selfie, e o Theo travou."
+    },
+    {
+      "id": "s11",
+      "tStart": 26.8667,
+      "tEnd": 28.8667,
+      "scene": "disguise",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "estende os braços como cortina e a nuvem escapa",
+          "why": "Chiclete cinza tenta tapar a nuvem de mau cheiro, que escapa por cima dele.",
+          "attention": {
+            "target": "Chiclete"
+          },
+          "gaze": "Chiclete",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "chiclete_disguise",
+              "technique": "skeletal_rig",
+              "what": "estende os braços como cortina e a nuvem escapa",
+              "tStart": 26.8667,
+              "tEnd": 28.8167,
+              "why": "Representa a narração: Chiclete só disfarça."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "nuvem escapa por cima do chiclete",
+          "why": "Chiclete cinza tenta tapar a nuvem de mau cheiro, que escapa por cima dele.",
+          "attention": {
+            "target": "Chiclete"
+          },
+          "gaze": "Chiclete",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "maucheiro_disguise",
+              "technique": "object_transform",
+              "what": "nuvem escapa por cima do chiclete",
+              "tStart": 26.8667,
+              "tEnd": 28.8167,
+              "why": "Representa a narração: Chiclete só disfarça."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Chiclete",
+        "tStart": 26.8667,
+        "tEnd": 28.8667,
+        "purpose": "Mostrar com pan_truck: Chiclete cinza tenta tapar a nuvem de mau cheiro, que escapa por cima dele.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Chiclete cinza tenta tapar a nuvem de mau cheiro, que escapa por cima dele.",
+      "narration": "Chiclete só disfarça."
+    },
+    {
+      "id": "s12",
+      "tStart": 28.8667,
+      "tEnd": 32.1333,
+      "scene": "product",
+      "motion": {
+        "Theo": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "escova os dentes e depois apresenta o enxaguante",
+          "why": "Theo escova os dentes com uma escova genérica, abaixa a escova e apresenta a foto oficial do enxaguante.",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "gaze": "produto_oficial",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "theo_product",
+              "technique": "skeletal_rig",
+              "what": "escova os dentes e depois apresenta o enxaguante",
+              "tStart": 28.8667,
+              "tEnd": 32.0833,
+              "why": "Representa a narração: Pra completar a escovação, ele passou a usar este enxaguante."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "foto oficial do enxaguante",
+          "why": "Theo escova os dentes com uma escova genérica, abaixa a escova e apresenta a foto oficial do enxaguante.",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "gaze": "produto_oficial",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "vitrine_product",
+              "technique": "object_transform",
+              "what": "foto oficial do enxaguante",
+              "tStart": 28.8667,
+              "tEnd": 32.0833,
+              "why": "Representa a narração: Pra completar a escovação, ele passou a usar este enxaguante."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "produto_oficial",
+        "tStart": 28.8667,
+        "tEnd": 32.1333,
+        "purpose": "Mostrar com orbit_subtle: Theo escova os dentes com uma escova genérica, abaixa a escova e apresenta a foto oficial do enxaguante.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Theo escova os dentes com uma escova genérica, abaixa a escova e apresenta a foto oficial do enxaguante.",
+      "narration": "Pra completar a escovação, ele passou a usar este enxaguante."
+    },
+    {
+      "id": "s13",
+      "tStart": 32.1333,
+      "tEnd": 34.4,
+      "scene": "panel",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "foto oficial grande mostra iD Royal Echo e sem álcool",
+          "why": "Foto oficial do iD da Royal Echo em destaque, com o rótulo legível.",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "gaze": "produto_oficial",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "vitrine_panel",
+              "technique": "object_transform",
+              "what": "foto oficial grande mostra iD Royal Echo e sem álcool",
+              "tStart": 32.1333,
+              "tEnd": 34.35,
+              "why": "Representa a narração: É o iD da Royal Echo, sem álcool,"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "produto_oficial",
+        "tStart": 32.1333,
+        "tEnd": 34.4,
+        "purpose": "Mostrar com handheld_drift: Foto oficial do iD da Royal Echo em destaque, com o rótulo legível.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Foto oficial do iD da Royal Echo em destaque, com o rótulo legível.",
+      "narration": "É o iD da Royal Echo, sem álcool,"
+    },
+    {
+      "id": "s14",
+      "tStart": 34.4,
+      "tEnd": 36.9,
+      "scene": "clean",
+      "motion": {
+        "Theo": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "corrente azul passa pela língua",
+          "why": "Uma corrente azul genérica leva embora os restos da língua e as bactérias, deixando a boca limpa e gotas azuis de frescor.",
+          "attention": {
+            "target": "Resíduos"
+          },
+          "gaze": "Resíduos",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "saliva_clean",
+              "technique": "object_transform",
+              "what": "corrente azul passa pela língua",
+              "tStart": 34.4,
+              "tEnd": 36.85,
+              "why": "Representa a narração: que ajuda a tirar resíduos e refresca o hálito."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Bactérias": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "bactérias se encolhem e são levadas",
+          "why": "Uma corrente azul genérica leva embora os restos da língua e as bactérias, deixando a boca limpa e gotas azuis de frescor.",
+          "attention": {
+            "target": "Resíduos"
+          },
+          "gaze": "Resíduos",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "bactérias_clean",
+              "technique": "skeletal_rig",
+              "what": "bactérias se encolhem e são levadas",
+              "tStart": 34.4,
+              "tEnd": 36.85,
+              "why": "Representa a narração: que ajuda a tirar resíduos e refresca o hálito."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Resíduos": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "restos são carregados para fora pela corrente azul",
+          "why": "Uma corrente azul genérica leva embora os restos da língua e as bactérias, deixando a boca limpa e gotas azuis de frescor.",
+          "attention": {
+            "target": "Resíduos"
+          },
+          "gaze": "Resíduos",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "resíduos_clean",
+              "technique": "object_transform",
+              "what": "restos são carregados para fora pela corrente azul",
+              "tStart": 34.4,
+              "tEnd": 36.85,
+              "why": "Representa a narração: que ajuda a tirar resíduos e refresca o hálito."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Resíduos",
+        "tStart": 34.4,
+        "tEnd": 36.9,
+        "purpose": "Mostrar com dolly_out_reveal: Uma corrente azul genérica leva embora os restos da língua e as bactérias, deixando a boca limpa e gotas azuis de frescor.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Uma corrente azul genérica leva embora os restos da língua e as bactérias, deixando a boca limpa e gotas azuis de frescor.",
+      "narration": "que ajuda a tirar resíduos e refresca o hálito."
+    },
+    {
+      "id": "s15",
+      "tStart": 36.9,
+      "tEnd": 40.2667,
+      "scene": "couple",
+      "motion": {
+        "Theo": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "inclina-se sorrindo para encostar a bochecha na de Lia",
+          "why": "No encontro seguinte, Theo e Lia sorriem e encostam as bochechas para tirar uma foto com o celular.",
+          "attention": {
+            "target": "casal"
+          },
+          "gaze": "casal",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "theo_couple",
+              "technique": "skeletal_rig",
+              "what": "inclina-se sorrindo para encostar a bochecha na de Lia",
+              "tStart": 36.9,
+              "tEnd": 40.2167,
+              "why": "Representa a narração: No encontro seguinte, ele topou até foto de bochecha colada."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Lia": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "tira a selfie com a bochecha encostada na de Theo",
+          "why": "No encontro seguinte, Theo e Lia sorriem e encostam as bochechas para tirar uma foto com o celular.",
+          "attention": {
+            "target": "casal"
+          },
+          "gaze": "casal",
+          "expression": "smile",
+          "actions": [
+            {
+              "clip": "lia_couple",
+              "technique": "skeletal_rig",
+              "what": "tira a selfie com a bochecha encostada na de Theo",
+              "tStart": 36.9,
+              "tEnd": 40.2167,
+              "why": "Representa a narração: No encontro seguinte, ele topou até foto de bochecha colada."
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "casal",
+        "tStart": 36.9,
+        "tEnd": 40.2667,
+        "purpose": "Mostrar com whip_transition: No encontro seguinte, Theo e Lia sorriem e encostam as bochechas para tirar uma foto com o celular.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "No encontro seguinte, Theo e Lia sorriem e encostam as bochechas para tirar uma foto com o celular.",
+      "narration": "No encontro seguinte, ele topou até foto de bochecha colada."
+    },
+    {
+      "id": "s16",
+      "tStart": 40.2667,
+      "tEnd": 43.4667,
+      "scene": "cta",
+      "motion": {
+        "Theo": {
+          "role": "speaker",
+          "emotion": "assustado desesperado",
+          "intent": "grita assustado e desesperado apontando para o carrinho",
+          "why": "Theo grita assustado e desesperado, de boca aberta, apontando para baixo, ao lado da foto oficial e de um carrinho laranja.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "theo_cta",
+              "technique": "skeletal_rig",
+              "what": "grita assustado e desesperado apontando para o carrinho",
+              "tStart": 40.2667,
+              "tEnd": 43.4167,
+              "why": "Representa a narração: Corre! Toca em enxaguante aqui embaixo, agora!"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Lia": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "olha surpresa para Theo",
+          "why": "Theo grita assustado e desesperado, de boca aberta, apontando para baixo, ao lado da foto oficial e de um carrinho laranja.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "lia_cta",
+              "technique": "skeletal_rig",
+              "what": "olha surpresa para Theo",
+              "tStart": 40.2667,
+              "tEnd": 43.4167,
+              "why": "Representa a narração: Corre! Toca em enxaguante aqui embaixo, agora!"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        },
+        "Chiclete": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ladrões": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Medidor": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pastel": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Saliva": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Bactérias": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Resíduos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "MauCheiro": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "expressivo",
+          "intent": "foto oficial do enxaguante ao lado de Theo",
+          "why": "Theo grita assustado e desesperado, de boca aberta, apontando para baixo, ao lado da foto oficial e de um carrinho laranja.",
+          "attention": {
+            "target": "Theo"
+          },
+          "gaze": "Theo",
+          "expression": "surprised",
+          "actions": [
+            {
+              "clip": "vitrine_cta",
+              "technique": "object_transform",
+              "what": "foto oficial do enxaguante ao lado de Theo",
+              "tStart": 40.2667,
+              "tEnd": 43.4167,
+              "why": "Representa a narração: Corre! Toca em enxaguante aqui embaixo, agora!"
+            }
+          ],
+          "rest": "Termina a ação com transição suave e permanece apoiado."
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Theo",
+        "tStart": 40.2667,
+        "tEnd": 43.4667,
+        "purpose": "Mostrar com focus_rack: Theo grita assustado e desesperado, de boca aberta, apontando para baixo, ao lado da foto oficial e de um carrinho laranja.",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      },
+      "shows": "Theo grita assustado e desesperado, de boca aberta, apontando para baixo, ao lado da foto oficial e de um carrinho laranja.",
+      "narration": "Corre! Toca em enxaguante aqui embaixo, agora!"
+    }
+  ],
+  "cta": {
+    "delivery": "grito_desesperado",
+    "speaker": "Theo",
+    "speakerKind": "character",
+    "line": "Corre! Toca em enxaguante aqui embaixo, agora!",
+    "acting": "Theo grita assustado e desesperado, olhos arregalados, boca bem aberta, apontando para o carrinho laranja",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustado desesperado",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
+  "narrationCoverage": [
+    {
+      "phrase": "Por que o chiclete perde o gosto em cinco minutos?",
+      "beatId": "s01",
+      "visualAction": "Chiclete rosa desesperado tenta segurar o sabor enquanto ladrões o levam e o medidor cai."
+    },
+    {
+      "phrase": "Olha esse coitado, desesperado, vendo o sabor ir embora.",
+      "beatId": "s02",
+      "visualAction": "Chiclete acompanha com a cabeça os ladrões que continuam saindo e desaba cabisbaixo."
+    },
+    {
+      "phrase": "O Theo comeu um pastel de alho antes do primeiro encontro,",
+      "beatId": "s03",
+      "visualAction": "Theo leva o pastel até a boca na feira, dá uma mordida e mastiga; parte do pastel é comida."
+    },
+    {
+      "phrase": "jogou um chiclete na boca e saiu se achando.",
+      "beatId": "s04",
+      "visualAction": "No café, Theo joga um chiclete rosa na boca e abre os braços, se achando confiante."
+    },
+    {
+      "phrase": "Só que o sabor se solta na saliva rapidinho.",
+      "beatId": "s05",
+      "visualAction": "Gotas azuis de saliva encostam no chiclete e carregam as bolinhas verdes de sabor, que empalidece."
+    },
+    {
+      "phrase": "Quando a Lia chegou, já era só uma borrachinha.",
+      "beatId": "s06",
+      "visualAction": "Lia chega ao café e sorri; Theo mostra na mão o chiclete agora cinza e murcho."
+    },
+    {
+      "phrase": "E os restos de comida continuavam no fundo da língua.",
+      "beatId": "s07",
+      "visualAction": "Restos dourados e marrons de pastel aparecem agrupados no fundo da língua e permanecem ali."
+    },
+    {
+      "phrase": "Bactéria adora essa sobra, mano.",
+      "beatId": "s08",
+      "visualAction": "Bactérias se inclinam sobre os restos de comida, mordem e comem os pedacinhos."
+    },
+    {
+      "phrase": "Faz a festa e solta mal cheiro.",
+      "beatId": "s09",
+      "visualAction": "Bactérias comemoram com braços diferentes e soltam nuvens verdes de mau cheiro pela boca."
+    },
+    {
+      "phrase": "Ela chegou pertinho para uma selfie, e o Theo travou.",
+      "beatId": "s10",
+      "visualAction": "Lia segura o celular para uma selfie e se aproxima; Theo recua, cobre a boca e fica imóvel de susto."
+    },
+    {
+      "phrase": "Chiclete só disfarça.",
+      "beatId": "s11",
+      "visualAction": "Chiclete cinza tenta tapar a nuvem de mau cheiro, que escapa por cima dele."
+    },
+    {
+      "phrase": "Pra completar a escovação, ele passou a usar este enxaguante.",
+      "beatId": "s12",
+      "visualAction": "Theo escova os dentes com uma escova genérica, abaixa a escova e apresenta a foto oficial do enxaguante."
+    },
+    {
+      "phrase": "É o iD da Royal Echo, sem álcool,",
+      "beatId": "s13",
+      "visualAction": "Foto oficial do iD da Royal Echo em destaque, com o rótulo legível."
+    },
+    {
+      "phrase": "que ajuda a tirar resíduos e refresca o hálito.",
+      "beatId": "s14",
+      "visualAction": "Uma corrente azul genérica leva embora os restos da língua e as bactérias, deixando a boca limpa e gotas azuis de frescor."
+    },
+    {
+      "phrase": "No encontro seguinte, ele topou até foto de bochecha colada.",
+      "beatId": "s15",
+      "visualAction": "No encontro seguinte, Theo e Lia sorriem e encostam as bochechas para tirar uma foto com o celular."
+    },
+    {
+      "phrase": "Corre! Toca em enxaguante aqui embaixo, agora!",
+      "beatId": "s16",
+      "visualAction": "Theo grita assustado e desesperado, de boca aberta, apontando para baixo, ao lado da foto oficial e de um carrinho laranja."
+    }
+  ]
+}

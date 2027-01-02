@@ -1,0 +1,575 @@
+{
+  "s01": [
+    {
+      "name": "Chiclete_rig",
+      "bones": 12,
+      "movingBones": [
+        "forearm_L",
+        "head",
+        "jaw",
+        "spine",
+        "upper_arm_L",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_0_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_1_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_2_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_3_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s02": [
+    {
+      "name": "Chiclete_rig",
+      "bones": 12,
+      "movingBones": [
+        "head",
+        "jaw",
+        "spine",
+        "upper_arm_L",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_0_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_1_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_2_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Ladrao_3_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s03": [
+    {
+      "name": "char_Theo_rig",
+      "bones": 21,
+      "movingBones": [
+        "forearm_R",
+        "head",
+        "jaw",
+        "neck",
+        "pelvis",
+        "spine",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s04": [
+    {
+      "name": "char_Theo_rig",
+      "bones": 21,
+      "movingBones": [
+        "forearm_R",
+        "head",
+        "neck",
+        "pelvis",
+        "spine",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s05": [
+    {
+      "name": "Chiclete_rig",
+      "bones": 12,
+      "movingBones": [
+        "head",
+        "jaw",
+        "spine",
+        "upper_arm_L",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s06": [
+    {
+      "name": "char_Lia_rig",
+      "bones": 21,
+      "movingBones": [
+        "forearm_R",
+        "head",
+        "neck",
+        "root",
+        "spine",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "char_Theo_rig",
+      "bones": 21,
+      "movingBones": [
+        "forearm_R",
+        "head",
+        "neck",
+        "spine",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s07": [],
+  "s08": [
+    {
+      "name": "Bacteria_1_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "head",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bacteria_2_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "head",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bacteria_3_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "head",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bactérias_0_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "head",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s09": [
+    {
+      "name": "Bacteria_1_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bacteria_2_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bacteria_3_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bactérias_0_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s10": [
+    {
+      "name": "char_Lia_rig",
+      "bones": 21,
+      "movingBones": [
+        "forearm_R",
+        "head",
+        "neck",
+        "root",
+        "spine",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "char_Theo_rig",
+      "bones": 21,
+      "movingBones": [
+        "chest",
+        "forearm_R",
+        "head",
+        "neck",
+        "pelvis",
+        "root",
+        "spine",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s11": [
+    {
+      "name": "Chiclete_rig",
+      "bones": 12,
+      "movingBones": [
+        "forearm_L",
+        "forearm_R",
+        "head",
+        "jaw",
+        "spine",
+        "upper_arm_L",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s12": [
+    {
+      "name": "char_Theo_rig",
+      "bones": 21,
+      "movingBones": [
+        "forearm_L",
+        "forearm_R",
+        "head",
+        "neck",
+        "pelvis",
+        "shoulder_L",
+        "spine",
+        "upper_arm_L",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s13": [],
+  "s14": [
+    {
+      "name": "Bacteria_limpeza_1_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bacteria_limpeza_2_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "Bactérias_limpeza_0_rig",
+      "bones": 12,
+      "movingBones": [
+        "arm_L",
+        "arm_R",
+        "jaw",
+        "low_arm_L",
+        "low_arm_R",
+        "root",
+        "spine"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s15": [
+    {
+      "name": "char_Lia_rig",
+      "bones": 21,
+      "movingBones": [
+        "chest",
+        "forearm_R",
+        "head",
+        "neck",
+        "pelvis",
+        "spine",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "char_Theo_rig",
+      "bones": 21,
+      "movingBones": [
+        "chest",
+        "forearm_L",
+        "head",
+        "neck",
+        "pelvis",
+        "shoulder_R",
+        "spine",
+        "upper_arm_L",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ],
+  "s16": [
+    {
+      "name": "char_Lia_rig",
+      "bones": 21,
+      "movingBones": [
+        "forearm_L",
+        "head",
+        "neck",
+        "spine",
+        "upper_arm_L"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    },
+    {
+      "name": "char_Theo_rig",
+      "bones": 21,
+      "movingBones": [
+        "chest",
+        "forearm_L",
+        "forearm_R",
+        "head",
+        "neck",
+        "pelvis",
+        "spine",
+        "upper_arm_L",
+        "upper_arm_R"
+      ],
+      "interpolation": [
+        "BEZIER"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "slug": "enxaguante-royal-echo-id-3d-v2",
+  "createdAt": "2027-01-01",
+  "format": "3d-explainer",
+  "productName": "ROYAL ECHO iD Enxaguante Bucal 237ml – Limpeza Profunda da Boca e da Língua, Remoção de Resíduos, Hálito Fresco e Higiene Bucal",
+  "productUrl": "https://shop.tiktok.com/br/pdp/enxaguante-bucal-royal-echo-237ml-limpeza-frescor/1738270453732837040?source=anchor",
+  "caption": "Ele comeu pastel de alho antes do primeiro encontro 👀 #tiktokshopbrasil #higienebucal #cuidadospessoais #dicasdesaude #achadinhos",
+  "cartCta": "ENXAGUANTE AQUI",
+  "spokenCta": "Corre! Toca em enxaguante aqui embaixo, agora!",
+  "commentQuestion": "Qual comida você evita antes do primeiro encontro?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.664,
+  "referenceUrl": "https://www.tiktok.com/@vmsfm_/video/7722665948309769492",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4; silêncios removidos com clean-narration-audio.py; velocidade 1,16x; CTA de Theo gritada e desesperada, +3 dB em relação à narração",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "Theo",
+        "role": "character",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "socialProof": true,
+    "retentionLearnings": true,
+    "audioQaPassed": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Bonequinhos simples de massinha Theo e Lia, alternando com dioramas 3D genéricos da boca e da língua.",
+    "hookHowItWorks2s": "Desde o primeiro frame, chiclete rosa desesperado vê pequenos ladrões verdes levarem seu sabor.",
+    "crossSectionMechanism": "Diorama genérico mostra o sabor se soltando na saliva e bactérias nos restos de comida da língua; nenhuma parte do produto foi modelada.",
+    "satisfyingResult": "No encontro seguinte, Theo aceita fazer uma foto de bochecha colada com Lia.",
+    "mythBusting": "O chiclete perde o sabor rapidamente na saliva e apenas disfarça o mau cheiro.",
+    "wrongWayCompared": "Theo tenta disfarçar com chiclete; no encontro seguinte, usa enxaguante para completar a escovação.",
+    "realProductCutoutLate": "Fotos oficiais do produto em molduras integradas nos planos s12, s13 e s16.",
+    "commentQuestion": "Qual comida você evita antes do primeiro encontro?",
+    "visualChangeEvery3s": "Dezesseis planos de 1,6 a 3,7 segundos, todos com efeito de câmera, e legendas curtas destacadas.",
+    "noAiImageVideo": "100% Blender Cycles 3D e fotos oficiais reais do produto; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "44 efeitos sincronizados com cortes, gestos e movimentos de câmera, mais música discreta.",
+    "cartCtaFormat": "ENXAGUANTE AQUI; CTA falado: Toca em enxaguante aqui embaixo.",
+    "maxFiveHashtags": "Cinco hashtags verificadas com tools/check-hashtags.py, todas acima de 50 mil posts.",
+    "coverDeliverable": "Capa dedicada 1080x1920 com foto oficial e título fora dos rostos.",
+    "relatableCharacter": "Theo tenta disfarçar o bafo de pastel de alho no primeiro encontro com Lia.",
+    "followsReferenceConstruction": "Mantém a abertura com o chiclete desesperado e a construção de história original da v1.",
+    "sfxTimelinePlaced": "44 eventos de SFX sincronizados em sfx-timeline.json.",
+    "fps30AllScenes": "Todas as cenas em 30 fps.",
+    "singleEngine": "Cycles em todas as cenas e na capa.",
+    "socialProof": "Sem prova social verificada; nenhuma foi inventada.",
+    "retentionLearnings": "Chiclete desesperado e pergunta de curiosidade desde o primeiro frame; explicação 3D da língua; produto em fotos oficiais; encerramento com o casal. O personagem chiclete já está em cena no primeiro frame."
+  },
+  "retentionFixes": "Chiclete desesperado desde o primeiro quadro; 16 planos curtos com ações esqueléticas distintas e câmera variada; final com Theo gritando a CTA.",
+  "coverNotes": "Capa dedicada renderizada separadamente no Blender Cycles: Theo assustado segura um pastel no café enquanto Lia recua surpresa; título inclinado 'ALHO ANTES DO PRIMEIRO ENCONTRO?' acima dos personagens, sem cobrir rostos.",
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@vmsfm_/video/7722665948309769492",
+    "referenceViews": 391100,
+    "hook": "Por que o chiclete perde o gosto em cinco minutos?",
+    "visualStyle": "Bonequinhos simples de massinha em Blender, boca 3D com chiclete desesperado e fotos oficiais.",
+    "characters": "Chiclete rosa, Theo e Lia.",
+    "notes": "Abertura mantida com o chiclete desesperado; história original do pastel de alho e do primeiro encontro. V2 refeita conforme as regras 2.0.7 e 2.0.8.",
+    "sets": "Abertura dentro da boca, entre as duas fileiras de dentes; continuação na feira, no café e no banheiro.",
+    "palette": "Rosa intenso, branco dos dentes e verde dos ladrões de sabor na abertura; café lilás e banheiro menta depois.",
+    "framing": "Plano frontal da boca com chiclete central e medidor de sabor; depois planos médios do casal e closes da língua e do produto.",
+    "camera": "Todas as cenas com efeitos suaves: aproximações, afastamentos, panorâmicas, órbitas e foco.",
+    "cuts": "Dezesseis planos curtos acompanhando as mudanças da narração.",
+    "transitions": "Cortes diretos entre a boca, a história do encontro e as fotos oficiais.",
+    "captions": "Grupos de até quatro palavras, em branco com contorno preto; produto e CTA com destaque amarelo.",
+    "narrative": "Chiclete perde o sabor; Theo come pastel de alho, usa chiclete antes do encontro, descobre a causa do mau hálito e passa a usar enxaguante como complemento da escovação.",
+    "voices": "Narrador Will e Theo gritando a CTA, ElevenLabs eleven_v4.",
+    "sound": "Narração, 53 efeitos sincronizados e música discreta."
+  },
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-delivery/report.json",
+  "hashtagCounts": {
+    "#tiktokshopbrasil": 3310610,
+    "#higienebucal": 212118,
+    "#cuidadospessoais": 119130,
+    "#dicasdesaude": 145121,
+    "#achadinhos": 7491872
+  },
+  "narrationPlan": {
+    "voiceCount": 2,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "Narrador padrão."
+      },
+      {
+        "speaker": "Theo",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "Theo grita a CTA assustado e desesperado."
+      }
+    ],
+    "voices": [
+      {
+        "name": "Will",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "style": "Natural, conversacional, sem risadas"
+      },
+      {
+        "name": "Will",
+        "role": "character",
+        "speaker": "Theo",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "style": "Grito assustado e desesperado, sem risadas"
+      }
+    ],
+    "lines": [
+      {
+        "id": "seg_01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "surpresa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Por que o chiclete perde o gosto em cinco minutos?",
+        "emphasis": [
+          "minutos"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Por que o chiclete perde o gosto em cinco minutos?",
+        "tStart": 0.0,
+        "tEnd": 2.7
+      },
+      {
+        "id": "seg_02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "surpresa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Olha esse coitado, desesperado, vendo o sabor ir embora.",
+        "emphasis": [
+          "embora"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Olha esse coitado, desesperado, vendo o sabor ir embora.",
+        "tStart": 2.7,
+        "tEnd": 6.3
+      },
+      {
+        "id": "seg_03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "O Theo comeu um pastel de alho antes do primeiro encontro,",
+        "emphasis": [
+          "encontro"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "O Theo comeu um pastel de alho antes do primeiro encontro,",
+        "tStart": 6.3,
+        "tEnd": 9.2
+      },
+      {
+        "id": "seg_04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "jogou um chiclete na boca e saiu se achando.",
+        "emphasis": [
+          "achando"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "jogou um chiclete na boca e saiu se achando.",
+        "tStart": 9.2,
+        "tEnd": 11.7333
+      },
+      {
+        "id": "seg_05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Só que o sabor se solta na saliva rapidinho.",
+        "emphasis": [
+          "rapidinho"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Só que o sabor se solta na saliva rapidinho.",
+        "tStart": 11.7333,
+        "tEnd": 14.3
+      },
+      {
+        "id": "seg_06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Quando a Lia chegou, já era só uma borrachinha.",
+        "emphasis": [
+          "borrachinha"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Quando a Lia chegou, já era só uma borrachinha.",
+        "tStart": 14.3,
+        "tEnd": 17.1
+      },
+      {
+        "id": "seg_07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "E os restos de comida continuavam no fundo da língua.",
+        "emphasis": [
+          "língua"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "E os restos de comida continuavam no fundo da língua.",
+        "tStart": 17.1,
+        "tEnd": 19.9333
+      },
+      {
+        "id": "seg_08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Bactéria adora essa sobra, mano.",
+        "emphasis": [
+          "mano"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Bactéria adora essa sobra, mano.",
+        "tStart": 19.9333,
+        "tEnd": 22.0
+      },
+      {
+        "id": "seg_09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Faz a festa e solta mal cheiro.",
+        "emphasis": [
+          "cheiro"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Faz a festa e solta mal cheiro.",
+        "tStart": 22.0,
+        "tEnd": 24.1
+      },
+      {
+        "id": "seg_10",
+        "sceneId": "s10",
+        "scene": "s10",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "surpresa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Ela chegou pertinho para uma selfie, e o Theo travou.",
+        "emphasis": [
+          "travou"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Ela chegou pertinho para uma selfie, e o Theo travou.",
+        "tStart": 24.1,
+        "tEnd": 26.8667
+      },
+      {
+        "id": "seg_11",
+        "sceneId": "s11",
+        "scene": "s11",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Chiclete só disfarça.",
+        "emphasis": [
+          "disfarça"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Chiclete só disfarça.",
+        "tStart": 26.8667,
+        "tEnd": 28.8667
+      },
+      {
+        "id": "seg_12",
+        "sceneId": "s12",
+        "scene": "s12",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "Pra completar a escovação, ele passou a usar este enxaguante.",
+        "emphasis": [
+          "enxaguante"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "Pra completar a escovação, ele passou a usar este enxaguante.",
+        "tStart": 28.8667,
+        "tEnd": 32.1333
+      },
+      {
+        "id": "seg_13",
+        "sceneId": "s13",
+        "scene": "s13",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "É o iD da Royal Echo, sem álcool,",
+        "emphasis": [
+          "álcool"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "É o iD da Royal Echo, sem álcool,",
+        "tStart": 32.1333,
+        "tEnd": 34.4
+      },
+      {
+        "id": "seg_14",
+        "sceneId": "s14",
+        "scene": "s14",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "que ajuda a tirar resíduos e refresca o hálito.",
+        "emphasis": [
+          "hálito"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "que ajuda a tirar resíduos e refresca o hálito.",
+        "tStart": 34.4,
+        "tEnd": 36.9
+      },
+      {
+        "id": "seg_15",
+        "sceneId": "s15",
+        "scene": "s15",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "conversa",
+        "intonation": "Natural, expressiva e conversacional",
+        "text": "No encontro seguinte, ele topou até foto de bochecha colada.",
+        "emphasis": [
+          "colada"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "No encontro seguinte, ele topou até foto de bochecha colada.",
+        "tStart": 36.9,
+        "tEnd": 40.2667
+      },
+      {
+        "id": "seg_16",
+        "sceneId": "s16",
+        "scene": "s16",
+        "speaker": "Theo",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "assustado e desesperado",
+        "intonation": "Grito alto, assustado e desesperado",
+        "text": "Corre! Toca em enxaguante aqui embaixo, agora!",
+        "emphasis": [
+          "Corre",
+          "agora"
+        ],
+        "pauses": "Pausa natural curta entre frases",
+        "pauseAfterMs": 120,
+        "ttsText": "[shouting][desperate][scared] Corre! Toca em enxaguante aqui embaixo, agora!",
+        "tStart": 40.2667,
+        "tEnd": 43.4667,
+        "delivery": "grito_desesperado",
+        "intensity": "grito"
+      }
+    ],
+    "copyNotes": "Pergunta inicial igual à da referência por pedido explícito do Arthur; restante original, com gírias naturais."
+  },
+  "voiceSegments": [
+    {
+      "id": "seg_01",
+      "sceneId": "s01",
+      "scene": "s01",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "surpresa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Por que o chiclete perde o gosto em cinco minutos?",
+      "emphasis": [
+        "minutos"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Por que o chiclete perde o gosto em cinco minutos?",
+      "tStart": 0.0,
+      "tEnd": 2.7
+    },
+    {
+      "id": "seg_02",
+      "sceneId": "s02",
+      "scene": "s02",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "surpresa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Olha esse coitado, desesperado, vendo o sabor ir embora.",
+      "emphasis": [
+        "embora"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Olha esse coitado, desesperado, vendo o sabor ir embora.",
+      "tStart": 2.7,
+      "tEnd": 6.3
+    },
+    {
+      "id": "seg_03",
+      "sceneId": "s03",
+      "scene": "s03",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "O Theo comeu um pastel de alho antes do primeiro encontro,",
+      "emphasis": [
+        "encontro"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "O Theo comeu um pastel de alho antes do primeiro encontro,",
+      "tStart": 6.3,
+      "tEnd": 9.2
+    },
+    {
+      "id": "seg_04",
+      "sceneId": "s04",
+      "scene": "s04",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "jogou um chiclete na boca e saiu se achando.",
+      "emphasis": [
+        "achando"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "jogou um chiclete na boca e saiu se achando.",
+      "tStart": 9.2,
+      "tEnd": 11.7333
+    },
+    {
+      "id": "seg_05",
+      "sceneId": "s05",
+      "scene": "s05",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Só que o sabor se solta na saliva rapidinho.",
+      "emphasis": [
+        "rapidinho"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Só que o sabor se solta na saliva rapidinho.",
+      "tStart": 11.7333,
+      "tEnd": 14.3
+    },
+    {
+      "id": "seg_06",
+      "sceneId": "s06",
+      "scene": "s06",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Quando a Lia chegou, já era só uma borrachinha.",
+      "emphasis": [
+        "borrachinha"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Quando a Lia chegou, já era só uma borrachinha.",
+      "tStart": 14.3,
+      "tEnd": 17.1
+    },
+    {
+      "id": "seg_07",
+      "sceneId": "s07",
+      "scene": "s07",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "E os restos de comida continuavam no fundo da língua.",
+      "emphasis": [
+        "língua"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "E os restos de comida continuavam no fundo da língua.",
+      "tStart": 17.1,
+      "tEnd": 19.9333
+    },
+    {
+      "id": "seg_08",
+      "sceneId": "s08",
+      "scene": "s08",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Bactéria adora essa sobra, mano.",
+      "emphasis": [
+        "mano"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Bactéria adora essa sobra, mano.",
+      "tStart": 19.9333,
+      "tEnd": 22.0
+    },
+    {
+      "id": "seg_09",
+      "sceneId": "s09",
+      "scene": "s09",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Faz a festa e solta mal cheiro.",
+      "emphasis": [
+        "cheiro"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Faz a festa e solta mal cheiro.",
+      "tStart": 22.0,
+      "tEnd": 24.1
+    },
+    {
+      "id": "seg_10",
+      "sceneId": "s10",
+      "scene": "s10",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "surpresa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Ela chegou pertinho para uma selfie, e o Theo travou.",
+      "emphasis": [
+        "travou"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Ela chegou pertinho para uma selfie, e o Theo travou.",
+      "tStart": 24.1,
+      "tEnd": 26.8667
+    },
+    {
+      "id": "seg_11",
+      "sceneId": "s11",
+      "scene": "s11",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Chiclete só disfarça.",
+      "emphasis": [
+        "disfarça"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Chiclete só disfarça.",
+      "tStart": 26.8667,
+      "tEnd": 28.8667
+    },
+    {
+      "id": "seg_12",
+      "sceneId": "s12",
+      "scene": "s12",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "Pra completar a escovação, ele passou a usar este enxaguante.",
+      "emphasis": [
+        "enxaguante"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "Pra completar a escovação, ele passou a usar este enxaguante.",
+      "tStart": 28.8667,
+      "tEnd": 32.1333
+    },
+    {
+      "id": "seg_13",
+      "sceneId": "s13",
+      "scene": "s13",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "É o iD da Royal Echo, sem álcool,",
+      "emphasis": [
+        "álcool"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "É o iD da Royal Echo, sem álcool,",
+      "tStart": 32.1333,
+      "tEnd": 34.4
+    },
+    {
+      "id": "seg_14",
+      "sceneId": "s14",
+      "scene": "s14",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "que ajuda a tirar resíduos e refresca o hálito.",
+      "emphasis": [
+        "hálito"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "que ajuda a tirar resíduos e refresca o hálito.",
+      "tStart": 34.4,
+      "tEnd": 36.9
+    },
+    {
+      "id": "seg_15",
+      "sceneId": "s15",
+      "scene": "s15",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "conversa",
+      "intonation": "Natural, expressiva e conversacional",
+      "text": "No encontro seguinte, ele topou até foto de bochecha colada.",
+      "emphasis": [
+        "colada"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "No encontro seguinte, ele topou até foto de bochecha colada.",
+      "tStart": 36.9,
+      "tEnd": 40.2667
+    },
+    {
+      "id": "seg_16",
+      "sceneId": "s16",
+      "scene": "s16",
+      "speaker": "Theo",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "emotion": "assustado e desesperado",
+      "intonation": "Grito alto, assustado e desesperado",
+      "text": "Corre! Toca em enxaguante aqui embaixo, agora!",
+      "emphasis": [
+        "Corre",
+        "agora"
+      ],
+      "pauses": "Pausa natural curta entre frases",
+      "pauseAfterMs": 120,
+      "ttsText": "[shouting][desperate][scared] Corre! Toca em enxaguante aqui embaixo, agora!",
+      "tStart": 40.2667,
+      "tEnd": 43.4667,
+      "delivery": "grito_desesperado",
+      "intensity": "grito"
+    }
+  ],
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "retentionReport": "qa/retencao.md",
+  "castFormat": "mixed_bonequinhos",
+  "audioQaPassed": true,
+  "script": "Por que o chiclete perde o gosto em cinco minutos? Olha esse coitado, desesperado, vendo o sabor ir embora. O Theo comeu um pastel de alho antes do primeiro encontro, jogou um chiclete na boca e saiu se achando. Só que o sabor se solta na saliva rapidinho. Quando a Lia chegou, já era só uma borrachinha. E os restos de comida continuavam no fundo da língua. Bactéria adora essa sobra, mano. Faz a festa e solta mal cheiro. Ela chegou pertinho para uma selfie, e o Theo travou. Chiclete só disfarça. Pra completar a escovação, ele passou a usar este enxaguante. É o iD da Royal Echo, sem álcool, que ajuda a tirar resíduos e refresca o hálito. No encontro seguinte, ele topou até foto de bochecha colada. Corre! Toca em enxaguante aqui embaixo, agora!",
+  "replaces": [
+    "enxaguante-royal-echo-id-3d-v1"
+  ],
+  "cta": {
+    "delivery": "grito_desesperado",
+    "speaker": "Theo",
+    "speakerKind": "character",
+    "line": "Corre! Toca em enxaguante aqui embaixo, agora!",
+    "acting": "Theo grita assustado e desesperado, olhos arregalados, boca bem aberta, apontando para o carrinho laranja",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustado desesperado",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "CstacWqMhJQlnfLPxRG4"
+    }
+  },
+  "duration": 43.467,
+  "render": {
+    "backend": "runpod",
+    "resolution": "720x1280",
+    "samples": 6,
+    "denoiser": "oidn",
+    "fps": 30,
+    "finalResolution": "1080x1920",
+    "upscale": "lanczos"
+  },
+  "productImageNotes": "Fotos oficiais do produto extraídas dos quadros da v1, porque a página do TikTok Shop exigiu verificação de segurança."
+}
