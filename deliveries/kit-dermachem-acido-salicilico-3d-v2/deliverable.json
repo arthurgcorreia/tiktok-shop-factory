@@ -1,0 +1,534 @@
+{
+  "slug": "kit-dermachem-acido-salicilico-3d-v2",
+  "createdAt": "2027-01-02",
+  "format": "3d-explainer",
+  "productName": "Kit Skincare Dermachem Ácido Salicílico Anti-Oleosidade – Sabonete, Esfoliante, Gel Hidratante e Sérum Facial 4 Itens",
+  "productUrl": "https://shop.tiktok.com/br/pdp/kit-skincare-anti-oleosidade-salicilico-dermachem-esfoliacao-gel/1732260043594237335",
+  "caption": "O beijinho de boa noite foi cancelado por causa disso 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #cuidadoscomapele",
+  "cartCta": "KIT DERMACHEM AQUI",
+  "spokenCta": "SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!",
+  "commentQuestion": "Sua testa também fica brilhando de novo logo depois de limpar?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.553,
+  "referenceUrl": "https://www.tiktok.com/@vmsfm_/video/7707050464709184788",
+  "referenceViews": 3830584,
+  "referenceLikes": 154200,
+  "hashtags": [
+    "tiktokshopbrasil",
+    "skincare",
+    "cravos",
+    "peleoleosa",
+    "cuidadoscomapele"
+  ],
+  "hashtagCounts": {
+    "tiktokshopbrasil": 3311205,
+    "skincare": 66909769,
+    "cravos": 152329,
+    "peleoleosa": 217611,
+    "cuidadoscomapele": 1143419
+  },
+  "verifiedHashtags": {
+    "tiktokshopbrasil": 3311205,
+    "skincare": 66909769,
+    "cravos": 152329,
+    "peleoleosa": 217611,
+    "cuidadoscomapele": 1143419
+  },
+  "coverNotes": "Capa dedicada 1080x1920 renderizada em Blender (s_cover): Júlia, surpresa, com a testa brilhante e pontinhos escuros no rosto, ao lado da foto oficial do kit Dermachem de ácido salicílico. Título 'O BEIJINHO FOI / CANCELADO?!' na faixa superior, longe do rosto e do produto.",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Raquel",
+    "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 sem risadas; silêncios analisados com tools/clean-narration-audio.py",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Raquel",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "model": "eleven_v4"
+      },
+      {
+        "speaker": "Gui",
+        "role": "character",
+        "voiceName": "Davi Andrei",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "socialProof": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Gui e Júlia são char_clay_bonequinho_v1 com animação esquelética.",
+    "hookHowItWorks2s": "O vídeo abre com Gui se aproximando para dar um beijo de boa noite e a narração anuncia que o beijinho foi cancelado.",
+    "crossSectionMechanism": "Corte 3D do poro mostrando oleosidade e pele morta formando um tampão, cuja ponta escurece em contato com o ar.",
+    "satisfyingResult": "Dias depois da rotina, Júlia manda um beijinho e Gui põe a mão no peito.",
+    "mythBusting": "O corte explicativo mostra que o cravo escurece pelo contato do tampão com o ar.",
+    "wrongWayCompared": "Limpar a testa só com um guardanapo remove o brilho por pouco tempo; depois é apresentada a rotina do kit em quatro passos.",
+    "realProductCutoutLate": "Somente foto oficial do anúncio TikTok Shop 1732260043594237335, a partir de 25,73 s, em historinha original.",
+    "commentQuestion": "A legenda convida a reconhecer a situação; a CTA gritada indica o produto.",
+    "visualChangeEvery3s": "Dez planos com câmera em movimento, mudanças de ação e legendas de até três palavras.",
+    "noAiImageVideo": "100% Blender Cycles 3D e fotos oficiais; nenhuma imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "Música lofi e efeitos sincronizados com tools/sfx-place.py, perfil padrao-v3.",
+    "cartCtaFormat": "KIT DERMACHEM AQUI; Gui grita: SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI, AGORA!",
+    "maxFiveHashtags": "Cinco hashtags verificadas no TikTok com tools/check-hashtags.py; todas acima de 50 mil posts.",
+    "coverDeliverable": "Capa dedicada 1080x1920 renderizada em Blender (s_cover): Júlia, surpresa, com a testa brilhante e pontinhos escuros no rosto, ao lado da foto oficial do kit Dermachem de ácido salicílico. Título 'O BEIJINHO FOI / CANCELADO?!' na faixa superior, longe do rosto e do produto.",
+    "relatableCharacter": "Júlia tem a testa oleosa e cravos, e Gui recua antes do beijo de boa noite.",
+    "followsReferenceConstruction": "Referência usada somente para produto e dor; historinha 3D original conforme orientação atual do Arthur.",
+    "sfxTimelinePlaced": "Efeitos registrados em qa/audio-delivery/plan.json.",
+    "fps30AllScenes": "Todos os dez planos renderizados a 30 fps.",
+    "singleEngine": "Motor único: Blender 4.5.17 Cycles no RunPod com denoising OIDN.",
+    "socialProof": "Sem preço ou prova social não verificados; apenas funções confirmadas no anúncio oficial."
+  },
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@vmsfm_/video/7707050464709184788",
+    "referenceViews": 3830584,
+    "hook": "O beijinho de boa noite foi cancelado: o Gui recuou assustado!",
+    "visualStyle": "Bonequinhos simples de massinha em Blender, corte da pele e fotos oficiais.",
+    "characters": "Gui e Júlia.",
+    "notes": "Referência usada apenas para identificar produto e dor. História 3D original.",
+    "sets": "Sala junto à varanda e corte explicativo de um poro.",
+    "palette": "Azul, amarelo, coral, verde-sálvia e lilás.",
+    "framing": "Planos médios do casal alternados com closes explicativos e do produto.",
+    "adaptedFromFormat": "3d",
+    "targetFormat": "3d-explainer",
+    "originalStory": true,
+    "camera": "Efeitos de câmera variados em todos os planos, definidos no acting-map.",
+    "cuts": "Dez planos sincronizados com a narração.",
+    "transitions": "Cortes diretos.",
+    "captions": "Grupos de até três palavras em branco, palavra atual em amarelo e contorno escuro, na parte superior.",
+    "narrative": "Gui recua antes do beijo de boa noite por causa da pele oleosa e dos cravos de Júlia; o vídeo explica como o cravo se forma, Gui mostra o kit Dermachem e, dias depois, Júlia manda um beijinho.",
+    "voices": "Narração de Raquel e Gui gritando a CTA com a voz Davi Andrei; ElevenLabs eleven_v4, sem risadas.",
+    "sound": "Narração, efeitos sincronizados e música lofi discreta."
+  },
+  "retentionFixes": "Gancho imediato com o beijinho cancelado: cada personagem já está em cena no primeiro quadro, com Gui inclinado para dar o beijo. Câmera em movimento, foto oficial do produto e CTA gritada pelo Gui.",
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-report.json",
+  "narrationPlan": {
+    "voiceCount": 2,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "voiceName": "Raquel - For Conversational",
+        "why": "Narração informal e bem-humorada"
+      },
+      {
+        "speaker": "Gui",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "voiceName": "Davi Andrei",
+        "why": "CTA gritada pela personagem"
+      }
+    ],
+    "lines": [
+      {
+        "id": "s01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "surpresa",
+        "intonation": "conversa natural e animada",
+        "text": "O beijinho de boa noite foi cancelado: o Gui recuou assustado!",
+        "emphasis": [
+          "O"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 0.0,
+        "tEnd": 4.766666666666667
+      },
+      {
+        "id": "s02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "A testa oleosa da Júlia brilhava tanto quanto a luminária da sala!",
+        "emphasis": [
+          "A"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 4.766666666666667,
+        "tEnd": 8.733333333333333
+      },
+      {
+        "id": "s03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Ela passou um guardanapo na testa, mas o brilho voltou rapidinho, mano.",
+        "emphasis": [
+          "Ela"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 8.733333333333333,
+        "tEnd": 12.9
+      },
+      {
+        "id": "s04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Aí a Júlia cutucou o cravo do nariz, e aquele pontinho nem se mexeu.",
+        "emphasis": [
+          "Aí"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 12.9,
+        "tEnd": 17.3
+      },
+      {
+        "id": "s05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Lá dentro do poro, a oleosidade se junta com a pele morta e forma um tampão.",
+        "emphasis": [
+          "Lá"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 17.3,
+        "tEnd": 21.766666666666666
+      },
+      {
+        "id": "s06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Quando a ponta desse tampão pega ar, ela escurece e vira o cravo.",
+        "emphasis": [
+          "Quando"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 21.766666666666666,
+        "tEnd": 25.733333333333334
+      },
+      {
+        "id": "s07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Na noite seguinte, o Gui mostrou o kit de ácido salicílico da Dermachem.",
+        "emphasis": [
+          "Na"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 25.733333333333334,
+        "tEnd": 29.733333333333334
+      },
+      {
+        "id": "s08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "São quatro passos: sabonete, esfoliante, sérum secativo e gel hidratante.",
+        "emphasis": [
+          "São"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 29.733333333333334,
+        "tEnd": 35.06666666666667
+      },
+      {
+        "id": "s09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+        "emotion": "descontraída",
+        "intonation": "conversa natural e animada",
+        "text": "Depois de uns dias de rotina, a Júlia mandou um beijinho, e o Gui pôs a mão no peito, todo bobo.",
+        "emphasis": [
+          "Depois"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 35.06666666666667,
+        "tEnd": 40.6
+      },
+      {
+        "id": "s10",
+        "sceneId": "s10",
+        "scene": "s10",
+        "speaker": "Gui",
+        "voiceId": "2CECaLAGTS5NRGxgbcxr",
+        "emotion": "assustado e desesperado",
+        "intonation": "grito intenso",
+        "text": "SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!",
+        "emphasis": [
+          "SOCORRO!"
+        ],
+        "pauses": [],
+        "pauseAfterMs": 0,
+        "tStart": 40.6,
+        "tEnd": 46.53333333333333,
+        "delivery": "grito_desesperado"
+      }
+    ],
+    "copyNotes": "História original em português brasileiro coloquial, sem risadas. O gancho abre no primeiro segundo com um beijinho cancelado, e os dois personagens aparecem no primeiro frame, corrigindo as quedas recorrentes de retenção no gancho e na entrada do personagem."
+  },
+  "voiceSegments": [
+    {
+      "id": "s01",
+      "sceneId": "s01",
+      "scene": "s01",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "surpresa",
+      "intonation": "conversa natural e animada",
+      "text": "O beijinho de boa noite foi cancelado: o Gui recuou assustado!",
+      "emphasis": [
+        "O"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 0.0,
+      "tEnd": 4.766666666666667
+    },
+    {
+      "id": "s02",
+      "sceneId": "s02",
+      "scene": "s02",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "A testa oleosa da Júlia brilhava tanto quanto a luminária da sala!",
+      "emphasis": [
+        "A"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 4.766666666666667,
+      "tEnd": 8.733333333333333
+    },
+    {
+      "id": "s03",
+      "sceneId": "s03",
+      "scene": "s03",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Ela passou um guardanapo na testa, mas o brilho voltou rapidinho, mano.",
+      "emphasis": [
+        "Ela"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 8.733333333333333,
+      "tEnd": 12.9
+    },
+    {
+      "id": "s04",
+      "sceneId": "s04",
+      "scene": "s04",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Aí a Júlia cutucou o cravo do nariz, e aquele pontinho nem se mexeu.",
+      "emphasis": [
+        "Aí"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 12.9,
+      "tEnd": 17.3
+    },
+    {
+      "id": "s05",
+      "sceneId": "s05",
+      "scene": "s05",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Lá dentro do poro, a oleosidade se junta com a pele morta e forma um tampão.",
+      "emphasis": [
+        "Lá"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 17.3,
+      "tEnd": 21.766666666666666
+    },
+    {
+      "id": "s06",
+      "sceneId": "s06",
+      "scene": "s06",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Quando a ponta desse tampão pega ar, ela escurece e vira o cravo.",
+      "emphasis": [
+        "Quando"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 21.766666666666666,
+      "tEnd": 25.733333333333334
+    },
+    {
+      "id": "s07",
+      "sceneId": "s07",
+      "scene": "s07",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Na noite seguinte, o Gui mostrou o kit de ácido salicílico da Dermachem.",
+      "emphasis": [
+        "Na"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 25.733333333333334,
+      "tEnd": 29.733333333333334
+    },
+    {
+      "id": "s08",
+      "sceneId": "s08",
+      "scene": "s08",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "São quatro passos: sabonete, esfoliante, sérum secativo e gel hidratante.",
+      "emphasis": [
+        "São"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 29.733333333333334,
+      "tEnd": 35.06666666666667
+    },
+    {
+      "id": "s09",
+      "sceneId": "s09",
+      "scene": "s09",
+      "speaker": "Narrador",
+      "voiceId": "GDzHdQOi6jjf8zaXhCYD",
+      "emotion": "descontraída",
+      "intonation": "conversa natural e animada",
+      "text": "Depois de uns dias de rotina, a Júlia mandou um beijinho, e o Gui pôs a mão no peito, todo bobo.",
+      "emphasis": [
+        "Depois"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 35.06666666666667,
+      "tEnd": 40.6
+    },
+    {
+      "id": "s10",
+      "sceneId": "s10",
+      "scene": "s10",
+      "speaker": "Gui",
+      "voiceId": "2CECaLAGTS5NRGxgbcxr",
+      "emotion": "assustado e desesperado",
+      "intonation": "grito intenso",
+      "text": "SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!",
+      "emphasis": [
+        "SOCORRO!"
+      ],
+      "pauses": [],
+      "pauseAfterMs": 0,
+      "tStart": 40.6,
+      "tEnd": 46.53333333333333,
+      "delivery": "grito_desesperado"
+    }
+  ],
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "retentionReport": "qa/watch-review.md",
+  "castFormat": "clay_bonequinhos",
+  "script": "O beijinho de boa noite foi cancelado: o Gui recuou assustado! A testa oleosa da Júlia brilhava tanto quanto a luminária da sala! Ela passou um guardanapo na testa, mas o brilho voltou rapidinho, mano. Aí a Júlia cutucou o cravo do nariz, e aquele pontinho nem se mexeu. Lá dentro do poro, a oleosidade se junta com a pele morta e forma um tampão. Quando a ponta desse tampão pega ar, ela escurece e vira o cravo. Na noite seguinte, o Gui mostrou o kit de ácido salicílico da Dermachem. São quatro passos: sabonete, esfoliante, sérum secativo e gel hidratante. Depois de uns dias de rotina, a Júlia mandou um beijinho, e o Gui pôs a mão no peito, todo bobo. SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!",
+  "audioQaPassed": true,
+  "cta": {
+    "delivery": "grito_desesperado",
+    "shouted": true,
+    "loud": true,
+    "tone": "assustado_desesperado",
+    "speaker": "Gui",
+    "speakerKind": "clay_bonequinho",
+    "voiceId": "2CECaLAGTS5NRGxgbcxr",
+    "text": "SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!",
+    "line": "SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!",
+    "voice": {
+      "intensity": "grito",
+      "emotion": "assustado e desesperado",
+      "volume": "mais_alto",
+      "model": "eleven_v4",
+      "voiceId": "2CECaLAGTS5NRGxgbcxr"
+    },
+    "acting": "Gui grita assustado e desesperado para a câmera, com olhos e boca bem abertos, leva as mãos à cabeça e depois aponta para baixo."
+  },
+  "components": [
+    "char_clay_bonequinho_v1",
+    "anim_bonequinho_motions_v1",
+    "anim_camera_moves_v1",
+    "mat_real_product_card_v1",
+    "set_despedida_varanda_v1",
+    "prop_poro_cravo_corte_v1"
+  ],
+  "durationSec": 46.53333333333333,
+  "replaces": []
+}

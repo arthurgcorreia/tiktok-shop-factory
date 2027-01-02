@@ -1084,7 +1084,8 @@
         "camiseta-canelada-3d-v1",
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
-        "barbeador-luatek-daling-3d-v1"
+        "barbeador-luatek-daling-3d-v1",
+        "kit-dermachem-acido-salicilico-3d-v2"
       ],
       "status": "ready"
     },
@@ -2223,7 +2224,8 @@
         "camiseta-canelada-3d-v1",
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
-        "barbeador-luatek-daling-3d-v1"
+        "barbeador-luatek-daling-3d-v1",
+        "kit-dermachem-acido-salicilico-3d-v2"
       ],
       "status": "ready",
       "notes": "Código original com Armature esquelética real (21 ossos) e animação por pose.bones (inclui animate_shout_desperate para CTA gritada). Cenário e luz: setup_bonequinho_scene()."
@@ -2287,7 +2289,8 @@
         "camiseta-canelada-3d-v1",
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
-        "barbeador-luatek-daling-3d-v1"
+        "barbeador-luatek-daling-3d-v1",
+        "kit-dermachem-acido-salicilico-3d-v2"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2822,7 +2825,8 @@
         "camiseta-canelada-3d-v2",
         "enxaguante-royal-echo-id-3d-v1",
         "mascara-pes-lanbena-3d-v1",
-        "barbeador-luatek-daling-3d-v1"
+        "barbeador-luatek-daling-3d-v1",
+        "kit-dermachem-acido-salicilico-3d-v2"
       ],
       "status": "ready",
       "notes": "Criado em 01/01/2027 (regra permanente do Arthur): câmera nunca parada/travada; compatível direto com beat['camera'] do acting-map.json."
@@ -3261,6 +3265,96 @@
       "previewThumbnail": "library/3d/previews/prop_lamina_buque_encontro_v1.png",
       "usedInVideos": [
         "barbeador-luatek-daling-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "set_despedida_varanda_v1",
+      "name": "Sala junto à varanda",
+      "category": "sets",
+      "module": "library/3d/sets/despedida_varanda_v1.py",
+      "entrypoint": "build",
+      "description": "Sala clara e colorida com janela para a varanda, luminária e calendário; Inclui guardanapo genérico (napkin).",
+      "tags": [
+        "massinha",
+        "sala",
+        "varanda",
+        "casal",
+        "noite"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "varanda_azul",
+          "enum": [
+            "varanda_azul",
+            "varanda_salvia"
+          ]
+        }
+      },
+      "variants": {
+        "varanda_azul": {
+          "variant": "varanda_azul"
+        },
+        "varanda_salvia": {
+          "variant": "varanda_salvia"
+        }
+      },
+      "subComponents": [
+        "janela",
+        "luminária",
+        "calendário",
+        "cortinas",
+        "guardanapo"
+      ],
+      "previewThumbnail": "library/3d/previews/set_despedida_varanda_v1.png",
+      "usedInVideos": [
+        "kit-dermachem-acido-salicilico-3d-v2"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_poro_cravo_corte_v1",
+      "name": "Corte explicativo de poro e cravo",
+      "category": "props",
+      "module": "library/3d/props/poro_cravo_corte_v1.py",
+      "entrypoint": "build",
+      "description": "Diorama anatômico de um poro com oleosidade, pele morta e tampão.",
+      "tags": [
+        "massinha",
+        "pele",
+        "cravos",
+        "explicativo"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "pele_clara",
+          "enum": [
+            "pele_clara",
+            "pele_morena"
+          ]
+        }
+      },
+      "variants": {
+        "pele_clara": {
+          "variant": "pele_clara"
+        },
+        "pele_morena": {
+          "variant": "pele_morena"
+        }
+      },
+      "subComponents": [
+        "derme",
+        "epiderme",
+        "poro",
+        "oleosidade",
+        "pele morta",
+        "tampão"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_poro_cravo_corte_v1.png",
+      "usedInVideos": [
+        "kit-dermachem-acido-salicilico-3d-v2"
       ],
       "status": "ready"
     }

@@ -1,0 +1,1056 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "kit-dermachem-acido-salicilico-3d-v2",
+  "fps": 30,
+  "castFormat": "clay_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "contracts/planning-input.json: script.json",
+      "subjects",
+      "staging"
+    ],
+    "notes": "Passe dedicado de planejamento antes de qualquer animação, usando o roteiro temporizado, os sujeitos e o staging. Não havia subagente separado neste executor; feito como passe dedicado."
+  },
+  "subjects": [
+    {
+      "name": "Júlia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulta romântica e impaciente, quer resolver tudo na hora."
+    },
+    {
+      "name": "Gui",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "skeletal_rig",
+      "armature": true,
+      "rig": "char_clay_bonequinho_v1",
+      "personality": "Adulto brincalhão e dramático, namorado de Júlia; fica perdido quando ela o provoca."
+    },
+    {
+      "name": "Pele",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Pele"
+    },
+    {
+      "name": "Ar",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Ar"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "Vitrine"
+    }
+  ],
+  "staging": {
+    "setting": "Sala clara e colorida com janela para a varanda, luminária e calendário; corte da pele e vitrine de fotos oficiais",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.4,
+    "positions": "Gui à esquerda e Júlia à direita quando juntos; produto oficial em vitrine."
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0,
+      "tEnd": 4.7667,
+      "scene": "s01",
+      "shows": "Gui se inclina para Júlia fazendo biquinho e recua assustado, levantando as mãos; Júlia espera inclinada em direção a ele e depois se endireita, surpresa.",
+      "motion": {
+        "Júlia": {
+          "role": "listener",
+          "emotion": "carinhosa, depois surpresa",
+          "intent": "Inclina levemente a cabeça para Gui e depois se endireita, arqueando as sobrancelhas.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Gui"
+          },
+          "actions": [
+            {
+              "clip": "julia_espera_surpresa",
+              "technique": "skeletal_rig",
+              "what": "Inclina levemente a cabeça para Gui e depois se endireita, arqueando as sobrancelhas.",
+              "tStart": 0,
+              "tEnd": 4.7667,
+              "why": "Representar a frase: O beijinho de boa noite foi cancelado: o Gui recuou assustado!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Gui": {
+          "role": "narrated",
+          "emotion": "assustado",
+          "intent": "Recua o tronco, abre os braços para fora e mantém o olhar na testa de Júlia.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Júlia"
+          },
+          "actions": [
+            {
+              "clip": "gui_aproxima_beijo",
+              "technique": "skeletal_rig",
+              "what": "Inclina o tronco e a cabeça em direção a Júlia, fazendo biquinho e juntando as mãos diante do corpo.",
+              "tStart": 0,
+              "tEnd": 1.9067,
+              "why": "Representar a frase: O beijinho de boa noite foi cancelado: o Gui recuou assustado!"
+            },
+            {
+              "clip": "gui_recua_assustado",
+              "technique": "skeletal_rig",
+              "what": "Recua o tronco, abre os braços para fora e mantém o olhar na testa de Júlia.",
+              "tStart": 1.9067,
+              "tEnd": 4.7667,
+              "why": "Representar a frase: O beijinho de boa noite foi cancelado: o Gui recuou assustado!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Gui",
+        "tStart": 0,
+        "tEnd": 4.7667,
+        "purpose": "Marcar o recuo assustado que cancela o beijinho",
+        "easing": "punch_out",
+        "intensity": 0.55
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 4.7667,
+      "tEnd": 8.7333,
+      "scene": "s02",
+      "shows": "Close de Júlia: ela ergue o olhar e a luminária ao fundo acende mais, enquanto a testa oleosa dela ganha reflexos claros.",
+      "motion": {
+        "Júlia": {
+          "role": "narrated",
+          "emotion": "desconfiada",
+          "intent": "Vira o rosto e levanta o queixo para a luminária, tocando de leve a própria testa com a mão e abaixando-a ao final.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "luminária"
+          },
+          "actions": [
+            {
+              "clip": "julia_olha_luminaria",
+              "technique": "skeletal_rig",
+              "what": "Vira o rosto e levanta o queixo para a luminária, tocando de leve a própria testa com a mão e abaixando-a ao final.",
+              "tStart": 4.7667,
+              "tEnd": 8.7333,
+              "why": "Representar a frase: A testa oleosa da Júlia brilhava tanto quanto a luminária da sala!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Gui": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Júlia",
+        "tStart": 4.7667,
+        "tEnd": 8.7333,
+        "purpose": "Subir do rosto para a testa brilhante e a luminária acesa",
+        "easing": "smoothstep",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 8.7333,
+      "tEnd": 12.9,
+      "scene": "s03",
+      "shows": "Júlia passa um guardanapo da esquerda para a direita sobre a testa; os reflexos somem sob o papel e voltam assim que ela afasta o guardanapo.",
+      "motion": {
+        "Júlia": {
+          "role": "narrated",
+          "emotion": "inconformada",
+          "intent": "Abaixa o guardanapo e olha para ele, enquanto o brilho reaparece na testa; então olha para a câmera, inconformada.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "guardanapo"
+          },
+          "actions": [
+            {
+              "clip": "julia_seca_testa_guardanapo",
+              "technique": "skeletal_rig",
+              "what": "Leva o guardanapo à lateral da testa e o desliza uma única vez pela testa, retirando o brilho.",
+              "tStart": 8.7333,
+              "tEnd": 10.8167,
+              "why": "Representar a frase: Ela passou um guardanapo na testa, mas o brilho voltou rapidinho, mano."
+            },
+            {
+              "clip": "julia_ve_brilho_voltar",
+              "technique": "skeletal_rig",
+              "what": "Abaixa o guardanapo e olha para ele, enquanto o brilho reaparece na testa; então olha para a câmera, inconformada.",
+              "tStart": 10.8167,
+              "tEnd": 12.9,
+              "why": "Representar a frase: Ela passou um guardanapo na testa, mas o brilho voltou rapidinho, mano."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Gui": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Júlia",
+        "tStart": 8.7333,
+        "tEnd": 12.9,
+        "purpose": "Mostrar em arco o contato do guardanapo com a testa",
+        "easing": "ease_in_out",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 12.9,
+      "tEnd": 17.3,
+      "scene": "s04",
+      "shows": "Júlia encosta a mão no cravo ao lado do nariz e o cutuca uma vez; ao retirar a mão, o pontinho continua exatamente no mesmo lugar, e Gui inclina a cabeça.",
+      "motion": {
+        "Júlia": {
+          "role": "narrated",
+          "emotion": "decepcionada",
+          "intent": "Olha para baixo na direção do nariz e deixa os ombros caírem, decepcionada.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "nariz"
+          },
+          "actions": [
+            {
+              "clip": "julia_cutuca_cravo",
+              "technique": "skeletal_rig",
+              "what": "Vira o rosto para mostrar o nariz, leva a mão ao cravo, faz um toque curto e retira a mão.",
+              "tStart": 12.9,
+              "tEnd": 15.364,
+              "why": "Representar a frase: Aí a Júlia cutucou o cravo do nariz, e aquele pontinho nem se mexeu."
+            },
+            {
+              "clip": "julia_desiste_cravo",
+              "technique": "skeletal_rig",
+              "what": "Olha para baixo na direção do nariz e deixa os ombros caírem, decepcionada.",
+              "tStart": 15.364,
+              "tEnd": 17.3,
+              "why": "Representar a frase: Aí a Júlia cutucou o cravo do nariz, e aquele pontinho nem se mexeu."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Gui": {
+          "role": "listener",
+          "emotion": "preocupado",
+          "intent": "Inclina sutilmente a cabeça e franze as sobrancelhas, com os braços relaxados.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Júlia"
+          },
+          "actions": [
+            {
+              "clip": "gui_reage_cutucada",
+              "technique": "skeletal_rig",
+              "what": "Inclina sutilmente a cabeça e franze as sobrancelhas, com os braços relaxados.",
+              "tStart": 14.22,
+              "tEnd": 16.64,
+              "why": "Representar a frase: Aí a Júlia cutucou o cravo do nariz, e aquele pontinho nem se mexeu."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Júlia",
+        "tStart": 12.9,
+        "tEnd": 17.3,
+        "purpose": "Concentrar o foco no nariz de Júlia e manter Gui visível reagindo",
+        "easing": "ease_in_out",
+        "intensity": 0.7
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 17.3,
+      "tEnd": 21.7667,
+      "scene": "s05",
+      "shows": "Corte transversal 3D da pele: a oleosidade sobe de dentro do poro, flocos de pele morta descem da superfície e os dois se juntam, formando um tampão.",
+      "motion": {
+        "Júlia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gui": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "Flocos claros de pele morta entram no poro e se unem à oleosidade, formando um tampão compacto.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "poro_acumula_oleosidade",
+              "technique": "object_transform",
+              "what": "Gotas amarelas de oleosidade sobem pelo interior do poro.",
+              "tStart": 17.3,
+              "tEnd": 19.31,
+              "why": "Representar a frase: Lá dentro do poro, a oleosidade se junta com a pele morta e forma um tampão."
+            },
+            {
+              "clip": "poro_forma_tampao",
+              "technique": "object_transform",
+              "what": "Flocos claros de pele morta entram no poro e se unem à oleosidade, formando um tampão compacto.",
+              "tStart": 19.31,
+              "tEnd": 21.7667,
+              "why": "Representar a frase: Lá dentro do poro, a oleosidade se junta com a pele morta e forma um tampão."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Pele",
+        "tStart": 17.3,
+        "tEnd": 21.7667,
+        "purpose": "Aproximar do interior do poro para acompanhar a formação do tampão",
+        "easing": "ease_in_out",
+        "intensity": 0.85
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 21.7667,
+      "tEnd": 25.7333,
+      "scene": "s06",
+      "shows": "Close do poro tampado: linhas de ar passam por cima da pele, e a ponta do tampão passa gradualmente de amarelo-clara a marrom-escura, enquanto a parte interna permanece clara.",
+      "motion": {
+        "Júlia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gui": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "A ponta exposta do tampão escurece gradualmente após a passagem do ar.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "tampao_oxida_ponta",
+              "technique": "object_transform",
+              "what": "A ponta exposta do tampão escurece gradualmente após a passagem do ar.",
+              "tStart": 21.7667,
+              "tEnd": 25.7333,
+              "why": "Representar a frase: Quando a ponta desse tampão pega ar, ela escurece e vira o cravo."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        },
+        "Ar": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "Três traços curvos de ar atravessam uma única vez a superfície, junto à ponta do tampão.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Pele"
+          },
+          "actions": [
+            {
+              "clip": "ar_passa_sobre_poro",
+              "technique": "object_transform",
+              "what": "Três traços curvos de ar atravessam uma única vez a superfície, junto à ponta do tampão.",
+              "tStart": 21.965,
+              "tEnd": 25.3367,
+              "why": "Representar a frase: Quando a ponta desse tampão pega ar, ela escurece e vira o cravo."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Pele",
+        "tStart": 21.7667,
+        "tEnd": 25.7333,
+        "purpose": "Acompanhar lateralmente a passagem do ar sobre a ponta do tampão",
+        "easing": "linear_gentle",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 25.7333,
+      "tEnd": 29.7333,
+      "scene": "s07",
+      "shows": "Na noite seguinte, indicada pelo calendário na parede, Gui aponta para a foto oficial do kit Dermachem; Júlia olha atentamente para o produto.",
+      "motion": {
+        "Júlia": {
+          "role": "listener",
+          "emotion": "curiosa",
+          "intent": "Vira levemente a cabeça e o olhar para a vitrine, erguendo as sobrancelhas com curiosidade.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "julia_observa_kit",
+              "technique": "skeletal_rig",
+              "what": "Vira levemente a cabeça e o olhar para a vitrine, erguendo as sobrancelhas com curiosidade.",
+              "tStart": 26.5333,
+              "tEnd": 29.3333,
+              "why": "Representar a frase: Na noite seguinte, o Gui mostrou o kit de ácido salicílico da Dermachem."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Gui": {
+          "role": "narrated",
+          "emotion": "animado",
+          "intent": "Olha para Júlia, vira o tronco para a vitrine e estende o braço apresentando a foto oficial.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "actions": [
+            {
+              "clip": "gui_apresenta_kit",
+              "technique": "skeletal_rig",
+              "what": "Olha para Júlia, vira o tronco para a vitrine e estende o braço apresentando a foto oficial.",
+              "tStart": 25.7333,
+              "tEnd": 29.7333,
+              "why": "Representar a frase: Na noite seguinte, o Gui mostrou o kit de ácido salicílico da Dermachem."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "A vitrine com a foto oficial gira suavemente de leve ângulo até ficar de frente.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_revela_kit",
+              "technique": "object_transform",
+              "what": "A vitrine com a foto oficial gira suavemente de leve ângulo até ficar de frente.",
+              "tStart": 25.7333,
+              "tEnd": 29.7333,
+              "why": "Representar a frase: Na noite seguinte, o Gui mostrou o kit de ácido salicílico da Dermachem."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "produto_oficial",
+        "tStart": 25.7333,
+        "tEnd": 29.7333,
+        "purpose": "Abrir o quadro para revelar o kit completo e o casal",
+        "easing": "ease_out",
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 29.7333,
+      "tEnd": 35.0667,
+      "scene": "s08",
+      "shows": "Foto oficial do kit Dermachem, com os rótulos um sabonete, dois esfoliante, três sérum secativo e quatro gel hidratante surgindo conforme são pronunciados.",
+      "motion": {
+        "Júlia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gui": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "neutro",
+          "intent": "Os quatro rótulos aparecem em sequência abaixo da foto oficial do kit, sincronizados com a narração.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_quatro_passos",
+              "technique": "object_transform",
+              "what": "Os quatro rótulos aparecem em sequência abaixo da foto oficial do kit, sincronizados com a narração.",
+              "tStart": 29.7333,
+              "tEnd": 35.0667,
+              "why": "Representar a frase: São quatro passos: sabonete, esfoliante, sérum secativo e gel hidratante."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "produto_oficial",
+        "tStart": 29.7333,
+        "tEnd": 35.0667,
+        "purpose": "Percorrer a foto oficial para que cada um dos quatro passos fique legível",
+        "easing": "ease_in_out",
+        "intensity": 0.65
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 35.0667,
+      "tEnd": 40.6,
+      "scene": "s09",
+      "shows": "Vários dias depois, com o calendário adiantado, Júlia leva a mão à boca e manda um beijinho; a mão se afasta e um pequeno coração segue até Gui, que põe a mão no peito e inclina a cabeça, encantado.",
+      "motion": {
+        "Júlia": {
+          "role": "narrated",
+          "emotion": "brincalhona",
+          "intent": "Leva a mão à boca, lança o beijinho estendendo a mão para fora em direção a Gui e abaixa o braço.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Gui"
+          },
+          "actions": [
+            {
+              "clip": "julia_manda_beijinho",
+              "technique": "skeletal_rig",
+              "what": "Leva a mão à boca, lança o beijinho estendendo a mão para fora em direção a Gui e abaixa o braço.",
+              "tStart": 36.1733,
+              "tEnd": 38.94,
+              "why": "Representar a frase: Depois de uns dias de rotina, a Júlia mandou um beijinho, e o Gui pôs a mão no peito, todo bobo."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Gui": {
+          "role": "narrated",
+          "emotion": "encantado",
+          "intent": "Espera sorrindo, leva a mão ao peito quando o coração chega e inclina a cabeça, encantado.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Júlia"
+          },
+          "actions": [
+            {
+              "clip": "gui_mao_coracao",
+              "technique": "skeletal_rig",
+              "what": "Espera sorrindo, leva a mão ao peito quando o coração chega e inclina a cabeça, encantado.",
+              "tStart": 35.0667,
+              "tEnd": 40.6,
+              "why": "Representar a frase: Depois de uns dias de rotina, a Júlia mandou um beijinho, e o Gui pôs a mão no peito, todo bobo."
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "handheld_drift",
+        "target": "casal",
+        "tStart": 35.0667,
+        "tEnd": 40.6,
+        "purpose": "Acompanhar com deriva suave o carinho trocado pelo casal",
+        "easing": "smoothstep",
+        "intensity": 0.65
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 40.6,
+      "tEnd": 46.5333,
+      "scene": "s10",
+      "shows": "Gui grita assustado e desesperado para a câmera, com a boca sincronizada à fala; leva as mãos às laterais da cabeça e depois aponta para baixo, ao lado da foto oficial do kit.",
+      "motion": {
+        "Júlia": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gui": {
+          "role": "speaker",
+          "emotion": "desesperado",
+          "intent": "Inclina-se para a frente e aponta para baixo com a mão, continuando a gritar.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "camera"
+          },
+          "actions": [
+            {
+              "clip": "gui_grito_panico",
+              "technique": "skeletal_rig",
+              "what": "Recua o tronco e leva as duas mãos às laterais da cabeça, gritando assustado.",
+              "tStart": 40.6,
+              "tEnd": 43.5073,
+              "why": "Representar a frase: SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!"
+            },
+            {
+              "clip": "gui_grito_aponta_baixo",
+              "technique": "skeletal_rig",
+              "what": "Inclina-se para a frente e aponta para baixo com a mão, continuando a gritar.",
+              "tStart": 43.5073,
+              "tEnd": 46.5333,
+              "why": "Representar a frase: SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados.",
+          "motionStyle": "skeletal_rig",
+          "armature": true
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Ar": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "A foto oficial permanece ao lado de Gui, sem cobrir o personagem, com giro muito leve.",
+          "why": "Mostrar o que a narração diz neste momento",
+          "attention": {
+            "target": "Gui"
+          },
+          "actions": [
+            {
+              "clip": "vitrine_final_suave",
+              "technique": "object_transform",
+              "what": "A foto oficial permanece ao lado de Gui, sem cobrir o personagem, com giro muito leve.",
+              "tStart": 40.6,
+              "tEnd": 46.5333,
+              "why": "Representar a frase: SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!"
+            }
+          ],
+          "rest": "Assenta suavemente na posição final, com respiração discreta e pés apoiados."
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Gui",
+        "tStart": 40.6,
+        "tEnd": 46.5333,
+        "purpose": "Entrar rapidamente no grito desesperado de Gui e assentar nele e no produto",
+        "easing": "punch_out",
+        "intensity": 0.7
+      }
+    }
+  ],
+  "narrationCoverage": [
+    {
+      "phrase": "O beijinho de boa noite foi cancelado: o Gui recuou assustado!",
+      "beatId": "s01",
+      "visualAction": "Gui se inclina para Júlia fazendo biquinho e recua assustado, levantando as mãos; Júlia espera inclinada em direção a ele e depois se endireita, surpresa."
+    },
+    {
+      "phrase": "A testa oleosa da Júlia brilhava tanto quanto a luminária da sala!",
+      "beatId": "s02",
+      "visualAction": "Close de Júlia: ela ergue o olhar e a luminária ao fundo acende mais, enquanto a testa oleosa dela ganha reflexos claros."
+    },
+    {
+      "phrase": "Ela passou um guardanapo na testa, mas o brilho voltou rapidinho, mano.",
+      "beatId": "s03",
+      "visualAction": "Júlia passa um guardanapo da esquerda para a direita sobre a testa; os reflexos somem sob o papel e voltam assim que ela afasta o guardanapo."
+    },
+    {
+      "phrase": "Aí a Júlia cutucou o cravo do nariz, e aquele pontinho nem se mexeu.",
+      "beatId": "s04",
+      "visualAction": "Júlia encosta a mão no cravo ao lado do nariz e o cutuca uma vez; ao retirar a mão, o pontinho continua exatamente no mesmo lugar, e Gui inclina a cabeça."
+    },
+    {
+      "phrase": "Lá dentro do poro, a oleosidade se junta com a pele morta e forma um tampão.",
+      "beatId": "s05",
+      "visualAction": "Corte transversal 3D da pele: a oleosidade sobe de dentro do poro, flocos de pele morta descem da superfície e os dois se juntam, formando um tampão."
+    },
+    {
+      "phrase": "Quando a ponta desse tampão pega ar, ela escurece e vira o cravo.",
+      "beatId": "s06",
+      "visualAction": "Close do poro tampado: linhas de ar passam por cima da pele, e a ponta do tampão passa gradualmente de amarelo-clara a marrom-escura, enquanto a parte interna permanece clara."
+    },
+    {
+      "phrase": "Na noite seguinte, o Gui mostrou o kit de ácido salicílico da Dermachem.",
+      "beatId": "s07",
+      "visualAction": "Na noite seguinte, indicada pelo calendário na parede, Gui aponta para a foto oficial do kit Dermachem; Júlia olha atentamente para o produto."
+    },
+    {
+      "phrase": "São quatro passos: sabonete, esfoliante, sérum secativo e gel hidratante.",
+      "beatId": "s08",
+      "visualAction": "Foto oficial do kit Dermachem, com os rótulos um sabonete, dois esfoliante, três sérum secativo e quatro gel hidratante surgindo conforme são pronunciados."
+    },
+    {
+      "phrase": "Depois de uns dias de rotina, a Júlia mandou um beijinho, e o Gui pôs a mão no peito, todo bobo.",
+      "beatId": "s09",
+      "visualAction": "Vários dias depois, com o calendário adiantado, Júlia leva a mão à boca e manda um beijinho; a mão se afasta e um pequeno coração segue até Gui, que põe a mão no peito e inclina a cabeça, encantado."
+    },
+    {
+      "phrase": "SOCORRO! NÃO CANCELA MEU BEIJO DE NOVO! TOCA EM KIT DERMACHEM AQUI EMBAIXO, AGORA!",
+      "beatId": "s10",
+      "visualAction": "Gui grita assustado e desesperado para a câmera, com a boca sincronizada à fala; leva as mãos às laterais da cabeça e depois aponta para baixo, ao lado da foto oficial do kit."
+    }
+  ]
+}

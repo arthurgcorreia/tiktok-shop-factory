@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "kit-dermachem-acido-salicilico-3d-v2",
+  "productCategory": "skincare para pele oleosa e cravos",
+  "selectedStyle": "clay-bonequinhos-cotidiano",
+  "candidates": [
+    {
+      "styleId": "clay-bonequinhos-cotidiano",
+      "scores": {
+        "product_fit": 5,
+        "hook_strength": 5,
+        "product_clarity": 5,
+        "production_cost_risk": 4,
+        "recent_variety": 1,
+        "feedback_history": 5
+      },
+      "weightedScore": 85.0,
+      "notes": "Casal de bonequinhos simples vive o constrangimento do beijinho cancelado; cortes do poro complementam a explicação."
+    },
+    {
+      "styleId": "maquete-diorama-explicativo",
+      "scores": {
+        "product_fit": 5,
+        "hook_strength": 3,
+        "product_clarity": 5,
+        "production_cost_risk": 4,
+        "recent_variety": 3,
+        "feedback_history": 3
+      },
+      "weightedScore": 79.0,
+      "notes": "Explica bem a formação do cravo, mas torna menos imediata a situação reconhecível entre o casal."
+    },
+    {
+      "styleId": "chibi-escalada-comica",
+      "scores": {
+        "product_fit": 4,
+        "hook_strength": 5,
+        "product_clarity": 4,
+        "production_cost_risk": 2,
+        "recent_variety": 5,
+        "feedback_history": 3
+      },
+      "weightedScore": 79.0,
+      "notes": "Também combinaria com o constrangimento, porém exige novos componentes e se afasta dos bonequinhos aprovados."
+    }
+  ],
+  "justification": "Contrato registrado antes da entrega, depois que a regra 2.0.9 entrou na main com este vídeo já renderizado. O vídeo usa bonequinhos simples de massinha, estilo que o Arthur pediu para manter, e alterna a cena do casal com cortes 3D explicativos do poro.",
+  "overrideReason": "Arthur determinou manter os bonequinhos simples de massinha do padrão atual; a história já estava produzida nesse estilo quando a regra 2.0.9 foi publicada.",
+  "recentDeliveriesChecked": [
+    "mascara-pes-lanbena-3d-v1",
+    "probiotico-brightpet-caes-3d-v1",
+    "enxaguante-royal-echo-id-3d-v2",
+    "probiotico-brightpet-caes-3d-v2",
+    "barbeador-luatek-daling-3d-v1"
+  ],
+  "feedbackConsulted": true,
+  "pacingPlan": {
+    "targetShotSecondsMin": 1.2,
+    "targetShotSecondsMax": 2.8,
+    "sceneChangeBeforeSeconds": 4.77,
+    "notes": "O enquadramento muda do casal para o close de Júlia em 4,77 s. Este vídeo foi produzido antes da regra 2.0.9 e ficou com dez planos de 3,97 a 5,93 s, acima da nova meta, com câmera em movimento e legendas em todos os planos."
+  },
+  "lightingPlan": {
+    "threePointLighting": true,
+    "notes": "Cena de bonequinhos com luzes area key, fill e rim, além de uma luz solar suave."
+  }
+}

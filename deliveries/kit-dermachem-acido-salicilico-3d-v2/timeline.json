@@ -1,0 +1,87 @@
+{
+  "fps": 30,
+  "totalFrames": 1396,
+  "duration": 46.53333333333333,
+  "shots": [
+    {
+      "id": "s01",
+      "frames": 143,
+      "start": 0.0,
+      "end": 4.766666666666667,
+      "startFrame": 0,
+      "endFrame": 143
+    },
+    {
+      "id": "s02",
+      "frames": 119,
+      "start": 4.766666666666667,
+      "end": 8.733333333333333,
+      "startFrame": 143,
+      "endFrame": 262
+    },
+    {
+      "id": "s03",
+      "frames": 125,
+      "start": 8.733333333333333,
+      "end": 12.9,
+      "startFrame": 262,
+      "endFrame": 387
+    },
+    {
+      "id": "s04",
+      "frames": 132,
+      "start": 12.9,
+      "end": 17.3,
+      "startFrame": 387,
+      "endFrame": 519
+    },
+    {
+      "id": "s05",
+      "frames": 134,
+      "start": 17.3,
+      "end": 21.766666666666666,
+      "startFrame": 519,
+      "endFrame": 653
+    },
+    {
+      "id": "s06",
+      "frames": 119,
+      "start": 21.766666666666666,
+      "end": 25.733333333333334,
+      "startFrame": 653,
+      "endFrame": 772
+    },
+    {
+      "id": "s07",
+      "frames": 120,
+      "start": 25.733333333333334,
+      "end": 29.733333333333334,
+      "startFrame": 772,
+      "endFrame": 892
+    },
+    {
+      "id": "s08",
+      "frames": 160,
+      "start": 29.733333333333334,
+      "end": 35.06666666666667,
+      "startFrame": 892,
+      "endFrame": 1052
+    },
+    {
+      "id": "s09",
+      "frames": 166,
+      "start": 35.06666666666667,
+      "end": 40.6,
+      "startFrame": 1052,
+      "endFrame": 1218
+    },
+    {
+      "id": "s10",
+      "frames": 178,
+      "start": 40.6,
+      "end": 46.53333333333333,
+      "startFrame": 1218,
+      "endFrame": 1396
+    }
+  ]
+}

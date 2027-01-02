@@ -1,0 +1,1100 @@
+{
+  "fps": 30,
+  "duration": 46.53333333333333,
+  "voice": "/var/tmp/slot2-2027-01-02/work/kit-dermachem-acido-salicilico-3d-v2/audio/voice.wav",
+  "music": "assets/music/lofi-bed-v1.mp3",
+  "words": [
+    {
+      "text": "O",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "text": "beijinho",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "de",
+      "start": 0.64,
+      "end": 0.78
+    },
+    {
+      "text": "boa",
+      "start": 0.78,
+      "end": 0.96
+    },
+    {
+      "text": "noite",
+      "start": 0.96,
+      "end": 1.26
+    },
+    {
+      "text": "foi",
+      "start": 1.26,
+      "end": 1.46
+    },
+    {
+      "text": "cancelado:",
+      "start": 1.46,
+      "end": 2.5
+    },
+    {
+      "text": "o",
+      "start": 2.84,
+      "end": 3.0
+    },
+    {
+      "text": "Gui",
+      "start": 3.0,
+      "end": 3.16
+    },
+    {
+      "text": "recuou",
+      "start": 3.16,
+      "end": 3.64
+    },
+    {
+      "text": "assustado!",
+      "start": 3.88,
+      "end": 4.62
+    },
+    {
+      "text": "A",
+      "start": 4.905,
+      "end": 5.025
+    },
+    {
+      "text": "testa",
+      "start": 5.025,
+      "end": 5.385
+    },
+    {
+      "text": "oleosa",
+      "start": 5.385,
+      "end": 5.745
+    },
+    {
+      "text": "da",
+      "start": 5.745,
+      "end": 5.905
+    },
+    {
+      "text": "Júlia",
+      "start": 5.905,
+      "end": 6.185
+    },
+    {
+      "text": "brilhava",
+      "start": 6.185,
+      "end": 6.665
+    },
+    {
+      "text": "tanto",
+      "start": 6.665,
+      "end": 7.085
+    },
+    {
+      "text": "quanto",
+      "start": 7.085,
+      "end": 7.425
+    },
+    {
+      "text": "a",
+      "start": 7.425,
+      "end": 7.545
+    },
+    {
+      "text": "luminária",
+      "start": 7.545,
+      "end": 7.905
+    },
+    {
+      "text": "da",
+      "start": 7.905,
+      "end": 8.085
+    },
+    {
+      "text": "sala!",
+      "start": 8.085,
+      "end": 8.465
+    },
+    {
+      "text": "Ela",
+      "start": 9.025,
+      "end": 9.205
+    },
+    {
+      "text": "passou",
+      "start": 9.205,
+      "end": 9.465
+    },
+    {
+      "text": "um",
+      "start": 9.465,
+      "end": 9.605
+    },
+    {
+      "text": "guardanapo",
+      "start": 9.605,
+      "end": 10.045
+    },
+    {
+      "text": "na",
+      "start": 10.045,
+      "end": 10.165
+    },
+    {
+      "text": "testa,",
+      "start": 10.165,
+      "end": 10.665
+    },
+    {
+      "text": "mas",
+      "start": 10.805,
+      "end": 10.905
+    },
+    {
+      "text": "o",
+      "start": 10.905,
+      "end": 11.105
+    },
+    {
+      "text": "brilho",
+      "start": 11.105,
+      "end": 11.305
+    },
+    {
+      "text": "voltou",
+      "start": 11.305,
+      "end": 11.625
+    },
+    {
+      "text": "rapidinho,",
+      "start": 11.625,
+      "end": 12.325
+    },
+    {
+      "text": "mano.",
+      "start": 12.485,
+      "end": 12.665
+    },
+    {
+      "text": "Aí",
+      "start": 13.105,
+      "end": 13.305
+    },
+    {
+      "text": "a",
+      "start": 13.305,
+      "end": 13.445
+    },
+    {
+      "text": "Júlia",
+      "start": 13.445,
+      "end": 13.685
+    },
+    {
+      "text": "cutucou",
+      "start": 13.685,
+      "end": 14.185
+    },
+    {
+      "text": "o",
+      "start": 14.185,
+      "end": 14.345
+    },
+    {
+      "text": "cravo",
+      "start": 14.345,
+      "end": 14.565
+    },
+    {
+      "text": "do",
+      "start": 14.565,
+      "end": 14.685
+    },
+    {
+      "text": "nariz,",
+      "start": 14.685,
+      "end": 15.145
+    },
+    {
+      "text": "e",
+      "start": 15.345,
+      "end": 15.405
+    },
+    {
+      "text": "aquele",
+      "start": 15.405,
+      "end": 15.605
+    },
+    {
+      "text": "pontinho",
+      "start": 15.605,
+      "end": 16.065
+    },
+    {
+      "text": "nem",
+      "start": 16.065,
+      "end": 16.405
+    },
+    {
+      "text": "se",
+      "start": 16.405,
+      "end": 16.625
+    },
+    {
+      "text": "mexeu.",
+      "start": 16.625,
+      "end": 17.065
+    },
+    {
+      "text": "Lá",
+      "start": 17.505,
+      "end": 17.645
+    },
+    {
+      "text": "dentro",
+      "start": 17.645,
+      "end": 17.885
+    },
+    {
+      "text": "do",
+      "start": 17.885,
+      "end": 18.065
+    },
+    {
+      "text": "poro,",
+      "start": 18.065,
+      "end": 18.465
+    },
+    {
+      "text": "a",
+      "start": 18.565,
+      "end": 18.625
+    },
+    {
+      "text": "oleosidade",
+      "start": 18.625,
+      "end": 19.205
+    },
+    {
+      "text": "se",
+      "start": 19.205,
+      "end": 19.385
+    },
+    {
+      "text": "junta",
+      "start": 19.385,
+      "end": 19.745
+    },
+    {
+      "text": "com",
+      "start": 19.745,
+      "end": 19.865
+    },
+    {
+      "text": "a",
+      "start": 19.865,
+      "end": 19.945
+    },
+    {
+      "text": "pele",
+      "start": 19.945,
+      "end": 20.085
+    },
+    {
+      "text": "morta",
+      "start": 20.085,
+      "end": 20.605
+    },
+    {
+      "text": "e",
+      "start": 20.605,
+      "end": 20.725
+    },
+    {
+      "text": "forma",
+      "start": 20.725,
+      "end": 20.905
+    },
+    {
+      "text": "um",
+      "start": 20.905,
+      "end": 21.165
+    },
+    {
+      "text": "tampão.",
+      "start": 21.165,
+      "end": 21.585
+    },
+    {
+      "text": "Quando",
+      "start": 21.945,
+      "end": 22.125
+    },
+    {
+      "text": "a",
+      "start": 22.125,
+      "end": 22.225
+    },
+    {
+      "text": "ponta",
+      "start": 22.225,
+      "end": 22.565
+    },
+    {
+      "text": "desse",
+      "start": 22.565,
+      "end": 22.745
+    },
+    {
+      "text": "tampão",
+      "start": 22.745,
+      "end": 23.145
+    },
+    {
+      "text": "pega",
+      "start": 23.145,
+      "end": 23.285
+    },
+    {
+      "text": "ar,",
+      "start": 23.285,
+      "end": 23.425
+    },
+    {
+      "text": "ela",
+      "start": 23.885,
+      "end": 24.065
+    },
+    {
+      "text": "escurece",
+      "start": 24.065,
+      "end": 24.725
+    },
+    {
+      "text": "e",
+      "start": 24.725,
+      "end": 24.925
+    },
+    {
+      "text": "vira",
+      "start": 24.925,
+      "end": 25.125
+    },
+    {
+      "text": "o",
+      "start": 25.125,
+      "end": 25.165
+    },
+    {
+      "text": "cravo.",
+      "start": 25.165,
+      "end": 25.565
+    },
+    {
+      "text": "Na",
+      "start": 25.925,
+      "end": 26.045
+    },
+    {
+      "text": "noite",
+      "start": 26.045,
+      "end": 26.205
+    },
+    {
+      "text": "seguinte,",
+      "start": 26.205,
+      "end": 26.585
+    },
+    {
+      "text": "o",
+      "start": 26.905,
+      "end": 27.005
+    },
+    {
+      "text": "Gui",
+      "start": 27.005,
+      "end": 27.105
+    },
+    {
+      "text": "mostrou",
+      "start": 27.105,
+      "end": 27.445
+    },
+    {
+      "text": "o",
+      "start": 27.445,
+      "end": 27.665
+    },
+    {
+      "text": "kit",
+      "start": 27.665,
+      "end": 27.785
+    },
+    {
+      "text": "de",
+      "start": 27.785,
+      "end": 28.045
+    },
+    {
+      "text": "ácido",
+      "start": 28.045,
+      "end": 28.285
+    },
+    {
+      "text": "salicílico",
+      "start": 28.285,
+      "end": 29.065
+    },
+    {
+      "text": "da",
+      "start": 29.065,
+      "end": 29.205
+    },
+    {
+      "text": "Dermachem.",
+      "start": 29.205,
+      "end": 29.725
+    },
+    {
+      "text": "São",
+      "start": 29.725,
+      "end": 30.165
+    },
+    {
+      "text": "quatro",
+      "start": 30.165,
+      "end": 30.525
+    },
+    {
+      "text": "passos:",
+      "start": 30.525,
+      "end": 31.045
+    },
+    {
+      "text": "sabonete,",
+      "start": 31.305,
+      "end": 31.845
+    },
+    {
+      "text": "esfoliante,",
+      "start": 32.025,
+      "end": 32.705
+    },
+    {
+      "text": "sérum",
+      "start": 32.965,
+      "end": 33.225
+    },
+    {
+      "text": "secativo",
+      "start": 33.225,
+      "end": 33.845
+    },
+    {
+      "text": "e",
+      "start": 33.845,
+      "end": 34.085
+    },
+    {
+      "text": "gel",
+      "start": 34.085,
+      "end": 34.495
+    },
+    {
+      "text": "hidratante.",
+      "start": 34.495,
+      "end": 34.905
+    },
+    {
+      "text": "Depois",
+      "start": 35.245,
+      "end": 35.445
+    },
+    {
+      "text": "de",
+      "start": 35.445,
+      "end": 35.605
+    },
+    {
+      "text": "uns",
+      "start": 35.605,
+      "end": 35.705
+    },
+    {
+      "text": "dias",
+      "start": 35.705,
+      "end": 35.925
+    },
+    {
+      "text": "de",
+      "start": 35.925,
+      "end": 36.105
+    },
+    {
+      "text": "rotina,",
+      "start": 36.105,
+      "end": 36.605
+    },
+    {
+      "text": "a",
+      "start": 36.825,
+      "end": 36.825
+    },
+    {
+      "text": "Júlia",
+      "start": 36.825,
+      "end": 36.965
+    },
+    {
+      "text": "mandou",
+      "start": 36.965,
+      "end": 37.325
+    },
+    {
+      "text": "um",
+      "start": 37.325,
+      "end": 37.445
+    },
+    {
+      "text": "beijinho,",
+      "start": 37.445,
+      "end": 37.985
+    },
+    {
+      "text": "e",
+      "start": 37.985,
+      "end": 38.225
+    },
+    {
+      "text": "o",
+      "start": 38.225,
+      "end": 38.305
+    },
+    {
+      "text": "Gui",
+      "start": 38.305,
+      "end": 38.485
+    },
+    {
+      "text": "pôs",
+      "start": 38.485,
+      "end": 38.665
+    },
+    {
+      "text": "a",
+      "start": 38.665,
+      "end": 38.745
+    },
+    {
+      "text": "mão",
+      "start": 38.745,
+      "end": 38.865
+    },
+    {
+      "text": "no",
+      "start": 38.865,
+      "end": 39.025
+    },
+    {
+      "text": "peito,",
+      "start": 39.025,
+      "end": 39.485
+    },
+    {
+      "text": "todo",
+      "start": 39.485,
+      "end": 39.845
+    },
+    {
+      "text": "bobo.",
+      "start": 40.065,
+      "end": 40.405
+    },
+    {
+      "text": "SOCORRO!",
+      "start": 40.615,
+      "end": 41.355
+    },
+    {
+      "text": "NÃO",
+      "start": 41.655,
+      "end": 41.895
+    },
+    {
+      "text": "CANCELA",
+      "start": 41.895,
+      "end": 42.335
+    },
+    {
+      "text": "MEU",
+      "start": 42.335,
+      "end": 42.515
+    },
+    {
+      "text": "BEIJO",
+      "start": 42.515,
+      "end": 42.755
+    },
+    {
+      "text": "DE",
+      "start": 42.755,
+      "end": 42.895
+    },
+    {
+      "text": "NOVO!",
+      "start": 42.895,
+      "end": 43.215
+    },
+    {
+      "text": "TOCA",
+      "start": 43.635,
+      "end": 43.895
+    },
+    {
+      "text": "EM",
+      "start": 43.895,
+      "end": 43.975
+    },
+    {
+      "text": "KIT",
+      "start": 43.975,
+      "end": 44.095
+    },
+    {
+      "text": "DERMACHEM",
+      "start": 44.095,
+      "end": 44.655
+    },
+    {
+      "text": "AQUI",
+      "start": 44.655,
+      "end": 44.815
+    },
+    {
+      "text": "EMBAIXO,",
+      "start": 44.815,
+      "end": 45.235
+    },
+    {
+      "text": "AGORA!",
+      "start": 45.415,
+      "end": 45.715
+    }
+  ],
+  "sfxProfile": "padrao-v3",
+  "cuts": [
+    4.766666666666667,
+    8.733333333333333,
+    12.9,
+    17.3,
+    21.766666666666666,
+    25.733333333333334,
+    29.733333333333334,
+    35.06666666666667,
+    40.6
+  ],
+  "events": [
+    {
+      "type": "hook",
+      "t": 0.06
+    },
+    {
+      "type": "transition",
+      "t": 1.6
+    },
+    {
+      "type": "camera_move",
+      "t": 3.1666666666666665
+    },
+    {
+      "type": "cut",
+      "t": 4.766666666666667
+    },
+    {
+      "type": "appear",
+      "t": 6.1
+    },
+    {
+      "type": "appear",
+      "t": 6.666666666666667,
+      "levelDb": -10
+    },
+    {
+      "type": "slide_in",
+      "t": 7.4
+    },
+    {
+      "type": "cut",
+      "t": 8.733333333333333
+    },
+    {
+      "type": "stroke",
+      "t": 10.133333333333333
+    },
+    {
+      "type": "appear",
+      "t": 10.8,
+      "levelDb": -23
+    },
+    {
+      "type": "rotate",
+      "t": 11.5
+    },
+    {
+      "type": "appear",
+      "t": 12.5,
+      "levelDb": -23
+    },
+    {
+      "type": "cut",
+      "t": 12.9
+    },
+    {
+      "type": "click",
+      "t": 14.366666666666667
+    },
+    {
+      "type": "appear",
+      "t": 15.366666666666667,
+      "levelDb": -10
+    },
+    {
+      "type": "appear",
+      "t": 15.833333333333334
+    },
+    {
+      "type": "cut",
+      "t": 17.3
+    },
+    {
+      "type": "squish",
+      "t": 18.8,
+      "levelDb": -6
+    },
+    {
+      "type": "camera_move",
+      "t": 20.266666666666666
+    },
+    {
+      "type": "reveal",
+      "t": 21.766666666666666,
+      "levelDb": -4
+    },
+    {
+      "type": "stroke",
+      "t": 23.1
+    },
+    {
+      "type": "slide_in",
+      "t": 24.4
+    },
+    {
+      "type": "cut",
+      "t": 25.733333333333334
+    },
+    {
+      "type": "popup",
+      "t": 27.066666666666666,
+      "levelDb": -6
+    },
+    {
+      "type": "rotate",
+      "t": 28.4
+    },
+    {
+      "type": "cut",
+      "t": 29.733333333333334,
+      "levelDb": -11
+    },
+    {
+      "type": "text_pop",
+      "t": 31.066666666666666
+    },
+    {
+      "type": "appear",
+      "t": 31.3,
+      "levelDb": -10
+    },
+    {
+      "type": "appear",
+      "t": 32.4
+    },
+    {
+      "type": "text_pop",
+      "t": 33.733333333333334
+    },
+    {
+      "type": "cut",
+      "t": 35.06666666666667
+    },
+    {
+      "type": "popup",
+      "t": 36.46666666666667,
+      "levelDb": -6
+    },
+    {
+      "type": "camera_move",
+      "t": 37.833333333333336
+    },
+    {
+      "type": "popup",
+      "t": 39.2,
+      "levelDb": -6
+    },
+    {
+      "type": "cta",
+      "t": 40.6
+    },
+    {
+      "type": "appear",
+      "t": 40.833333333333336,
+      "levelDb": -15
+    },
+    {
+      "type": "appear",
+      "t": 41.666666666666664,
+      "levelDb": -15
+    },
+    {
+      "type": "impact",
+      "t": 42.06666666666667,
+      "levelDb": -18
+    },
+    {
+      "type": "appear",
+      "t": 42.53333333333333,
+      "levelDb": -15
+    },
+    {
+      "type": "appear",
+      "t": 43.4,
+      "levelDb": -15
+    },
+    {
+      "type": "slide_in",
+      "t": 43.56666666666667,
+      "levelDb": -18
+    },
+    {
+      "type": "impact",
+      "t": 45.06666666666667,
+      "levelDb": -18
+    }
+  ],
+  "visualEvents": [
+    {
+      "type": "hook",
+      "t": 0.06,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "transition",
+      "t": 1.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "camera_move",
+      "t": 3.1666666666666665,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 4.766666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 6.1,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 6.666666666666667,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "slide_in",
+      "t": 7.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 8.733333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "stroke",
+      "t": 10.133333333333333,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 10.8,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "rotate",
+      "t": 11.5,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 12.5,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "cut",
+      "t": 12.9,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "click",
+      "t": 14.366666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 15.366666666666667,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "appear",
+      "t": 15.833333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 17.3,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "squish",
+      "t": 18.8,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "camera_move",
+      "t": 20.266666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "reveal",
+      "t": 21.766666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "stroke",
+      "t": 23.1,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "slide_in",
+      "t": 24.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 25.733333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 27.066666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "rotate",
+      "t": 28.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 29.733333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "text_pop",
+      "t": 31.066666666666666,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 31.3,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "appear",
+      "t": 32.4,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "text_pop",
+      "t": 33.733333333333334,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cut",
+      "t": 35.06666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 36.46666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "camera_move",
+      "t": 37.833333333333336,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "popup",
+      "t": 39.2,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "cta",
+      "t": 40.6,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 40.833333333333336,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "appear",
+      "t": 41.666666666666664,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "impact",
+      "t": 42.06666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "appear",
+      "t": 42.53333333333333,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "appear",
+      "t": 43.4,
+      "label": "mudança visual detectada no vídeo"
+    },
+    {
+      "type": "slide_in",
+      "t": 43.56666666666667,
+      "label": "ação ou movimento de câmera"
+    },
+    {
+      "type": "impact",
+      "t": 45.06666666666667,
+      "label": "ação ou movimento de câmera"
+    }
+  ]
+}
