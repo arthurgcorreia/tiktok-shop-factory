@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "gel-esfoliante-ceno-3d-v1",
+      "productName": "Gel Esfoliante Ceno 50g — Gel Esfoliante Purificante Global",
+      "caption": "Ela ia perder a dança por esconder as mãos 💃 #tiktokshopbrasil #skincare #esfoliante #cuidadoscomapele #autocuidado",
+      "cartCta": "GEL CENO AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-02T08:45:29Z",
+      "commitSha": "3cb4068d39c166eac1da10ae2e8433b0132ecf1c",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 5151132,
+      "videoSha1": "c360bf9cc82af5029d3e7112b148c0941e5e0dbb",
+      "coverBytes": 271634,
+      "coverSha1": "160321df138fca461c8d83934741f3809ac0202a",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7720403796848954644"
+    },
+    {
       "id": "kit-dermachem-acido-salicilico-3d-v2",
       "productName": "Kit Skincare Dermachem Ácido Salicílico Anti-Oleosidade – Sabonete, Esfoliante, Gel Hidratante e Sérum Facial 4 Itens",
       "caption": "O beijinho de boa noite foi cancelado por causa disso 👀 #tiktokshopbrasil #skincare #cravos #peleoleosa #cuidadoscomapele",
