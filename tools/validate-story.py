@@ -5,6 +5,7 @@ Uso:
   python3 tools/validate-story.py work/<slug>/contracts/story.json
 """
 import json
+from pathlib import Path
 import os
 import re
 import sys
@@ -271,6 +272,11 @@ def validate_story_data(data, registry_ids=None, legacy_delivered=False):
     if not (tl.get("setTextures") or []) or not (tl.get("characterTextures") or []):
         errors.append("texturesAndLighting precisa listar setTextures e characterTextures")
 
+    if not legacy_delivered:
+        if REPO not in sys.path:
+            sys.path.insert(0, REPO)
+        from tsf.variety_cta import check_cta
+        errors.extend(check_cta(data.get("cta"), "story.json"))
     return errors
 
 
@@ -282,7 +288,20 @@ def check_file(path):
             data = json.load(fh)
     except ValueError as exc:
         return [f"story.json inválido: {exc}"]
-    return validate_story_data(data, legacy_delivered=is_delivered_story(path))
+    errors = validate_story_data(data, legacy_delivered=is_delivered_story(path))
+    if not is_delivered_story(path):
+        if REPO not in sys.path:
+            sys.path.insert(0, REPO)
+        from tsf.variety_cta import check_script_cta, sibling_script
+        sp = sibling_script(path)
+        if sp:
+            try:
+                script = json.loads(Path(sp).read_text(encoding="utf-8"))
+            except Exception as exc:
+                errors.append(f"script.json invalido: {exc}")
+            else:
+                errors.extend(check_script_cta(script, "script.json"))
+    return errors
 
 
 def main(argv=None):

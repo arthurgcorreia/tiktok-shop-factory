@@ -20,3 +20,6 @@ Preencha `checks.followsReferenceConstruction` e `cover.notes`. Troque `status` 
 
 **Exceção Aura Drop (`drop-aura`):** somente o phonk famoso, sem efeitos sonoros, narração ou voz; cortes e efeitos visuais nas batidas; um único texto central adaptado ao público do produto. Use `tools/aura-drop-edit.py`. Veja `AGENTS.md` › 2.5. Esta instrução de SFX continua valendo para os outros formatos.
 No roteiro de Aura Drop, registre essa frase em `centeredText` e deixe `voiceText`, `voiceSegments` e `spokenCta` vazios.
+
+## Regra 2.0.7
+A CTA do roteiro usa cta.delivery = "grito_desesperado" e e falada por um personagem gritando, mais alto, assustado ou desesperado, nunca pelo narrador calmo. Sem risada.

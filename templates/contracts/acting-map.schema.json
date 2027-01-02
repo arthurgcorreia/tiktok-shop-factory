@@ -488,6 +488,11 @@
                       },
                       "why": {
                         "type": "string"
+                      },
+                      "clip": {
+                        "type": "string",
+                        "minLength": 2,
+                        "description": "Id estavel do clipe de movimento. O mesmo clip nao pode se repetir em acoes seguidas do mesmo personagem (AGENTS.md 2.0.7)."
                       }
                     }
                   }
@@ -624,6 +629,10 @@
           }
         }
       }
+    },
+    "cta": {
+      "type": "object",
+      "description": "CTA gritada por personagem (AGENTS.md 2.0.7)."
     }
   }
 }

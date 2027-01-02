@@ -27,10 +27,10 @@ def _v2_map():
             "motion": {
                 "Caramelo": {"role": "speaker", "emotion": "derretendo", "intent": "pedir socorro",
                              "attention": {"target": "camera"},
-                             "actions": [{"technique": "squash_stretch", "what": "corpo achata e orelhas caem no suspiro", "tStart": 0.4, "tEnd": 1.4, "why": "mostra o calor logo no gancho"}],
+                             "actions": [{"clip": "caramelo_suspiro", "technique": "squash_stretch", "what": "corpo achata e orelhas caem no suspiro", "tStart": 0.4, "tEnd": 1.4, "why": "mostra o calor logo no gancho"}],
                              "rest": "volta a respirar ofegante devagar", "why": "gancho visual do calor"},
                 "Ventilador": {"role": "listener", "emotion": "exausto", "intent": "continuar girando",
-                               "actions": [{"technique": "physics", "what": "cabeça do ventilador balança devagar e falha", "tStart": 1.5, "tEnd": 2.3, "why": "reage ao drama do cachorro"}],
+                               "actions": [{"clip": "ventilador_balanca", "technique": "physics", "what": "cabeça do ventilador balança devagar e falha", "tStart": 1.5, "tEnd": 2.3, "why": "reage ao drama do cachorro"}],
                                "why": "mostra que o ventilador velho não dá conta"},
             },
         }],

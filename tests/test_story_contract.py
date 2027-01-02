@@ -129,6 +129,14 @@ def _valid_story():
                 }
             ],
         },
+        "cta": {
+            "delivery": "grito_desesperado",
+            "speaker": "Lucas",
+            "speakerKind": "character",
+            "line": "Corre, pega o ventilador no carrinho!",
+            "acting": "Lucas grita assustado e desesperado, olhos arregalados",
+            "voice": {"intensity": "grito", "emotion": "assustado desesperado", "volume": "mais_alto", "model": "eleven_v4"},
+        },
         "texturesAndLighting": {
             "lightingMood": "Sol quente da tarde virando brisa fria azulada no reveal",
             "setTextures": ["mat_tile_floor_v1", "wood_grain"],

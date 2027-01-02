@@ -205,6 +205,45 @@ def check_delivery(folder):
         for ps in p_sources:
             if _vid_re.search(str(ps or "")):
                 errors.append("%s: entrega 3D usa vídeo de produto (%s) — PROIBIDO (use apenas imagens oficiais originais)" % (slug, ps))
+    # Regra 2.0.7: entregas novas precisam de CTA gritada e mapa sem repeticao.
+    exempt_path = os.path.join(REPO, "config", "deliveries_before_variety_cta_20270101.json")
+    exempt = set()
+    if os.path.isfile(exempt_path):
+        try:
+            exempt = set((_load(exempt_path) or {}).get("slugs") or [])
+        except Exception:
+            exempt = set()
+    is_delivery_dir = os.path.basename(os.path.dirname(os.path.abspath(folder))) == "deliveries"
+    if is_3d and not (is_delivery_dir and slug in exempt):
+        if REPO not in sys.path:
+            sys.path.insert(0, REPO)
+        from tsf.variety_cta import check_cta, check_camera_variety, check_clip_repeats
+        story_p = os.path.join(folder, "contracts", "story.json")
+        if os.path.isfile(story_p):
+            try:
+                story = _load(story_p) or {}
+            except Exception:
+                story = {}
+            errors.extend("%s: %s" % (slug, e) for e in check_cta(story.get("cta"), "story.json"))
+        else:
+            errors.append("%s: falta contracts/story.json para conferir a CTA gritada (AGENTS.md 2.0.7)" % slug)
+        am_p = os.path.join(folder, "contracts", "acting-map.json")
+        if os.path.isfile(am_p):
+            try:
+                am = _load(am_p) or {}
+            except Exception:
+                am = {}
+            beats = am.get("beats") or []
+            errors.extend("%s: %s" % (slug, e) for e in check_camera_variety(beats))
+            errors.extend("%s: %s" % (slug, e) for e in check_clip_repeats(beats))
+        script_p = os.path.join(folder, "contracts", "script.json")
+        if os.path.isfile(script_p):
+            from tsf.variety_cta import check_script_cta
+            try:
+                script = _load(script_p) or {}
+            except Exception:
+                script = {}
+            errors.extend("%s: %s" % (slug, e) for e in check_script_cta(script, "script.json"))
     # Feedback do Arthur em 01/01/2027: somente entregas novas; histórico permanece válido.
     from tsf.replacement import historical, validate_replacements
     is_actual = os.path.dirname(folder) == os.path.join(os.path.abspath(REPO), "deliveries")

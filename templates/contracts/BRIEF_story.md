@@ -25,3 +25,6 @@ python3 tools/validate-story.py work/<slug>/contracts/story.json
 - `castFormat` obrigatório em produção nova: `clay_bonequinhos` (padrão), `mixed_bonequinhos`, ou `stylized_animals`, `expressive_objects`, `mascots`, `explainer_3d`, `mixed_nonhuman` quando a história pedir.
 - Cada bonequinho traz `subjectKind: "clay_bonequinho"` e usa o componente `char_clay_bonequinho_v1` (variantes de cabelo, barba, roupa, pele e cores). `subComponents` lista corpo, cabeça, olhos/piscada, boca simples, ombros e cotovelos e como cada um se move.
 - Continuam fora: Snow/Rain, Rocketbox, `character_v2`, stock rigados, humanos de blocos e os humanos estilizados reprovados do lençol v1. `story.json` dentro de `deliveries/` continua válido.
+
+## Regra 2.0.7
+Declare cta.delivery = "grito_desesperado", cta.speaker com o personagem que grita, cta.line, cta.voice.intensity = grito, cta.voice.emotion assustado/desesperado, cta.voice.volume = mais_alto e cta.acting assustado/desesperado.

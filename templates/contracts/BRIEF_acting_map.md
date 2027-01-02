@@ -77,3 +77,6 @@ Nenhum plano pode ter câmera parada ou travada. Todo item em `beats[]` **deve**
 - `easing`: um de `ease_in_out`, `ease_out`, `ease_in`, `smoothstep`, `cubic_out`, `linear_gentle`, `punch_out`.
 - `intensity` (opcional, 0,35..1,8): intensidade contida e elegante — nunca tremor rápido ou enjoativo.
 - Use o componente reutilizável `anim_camera_moves_v1` (`library/3d/animations/camera_moves_v1.py`) para aplicar `beat["camera"]` direto no Blender.
+
+## Regra 2.0.7
+Cada acao declara clip. Nao repita o mesmo clip em acoes seguidas do mesmo personagem. Nao repita o mesmo efeito de camera em beats consecutivos ou proximos (distancia ate 2), e nao deixe um efeito passar de 30% dos beats. Com 6 ou mais beats, use pelo menos 5 efeitos distintos.

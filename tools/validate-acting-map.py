@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import sys
 from pathlib import Path
+REPO_ROOT = str(Path(__file__).resolve().parents[1])
 from typing import Any, Dict, List
 
 CALM_REST_PRESETS = {
@@ -397,6 +398,12 @@ def validate_motion_map_v2(data: Dict[str, Any], require_camera: bool = True) ->
                     errors.append(f"{ap}: ação rápida demais ({a1 - a0:.2f}s < {MIN_ACTION_SEC}s; risco de movimento brusco/tremido)")
                 elif a0 < ts - 0.05 or a1 > te + 0.05:
                     errors.append(f"{ap}: ação fora do intervalo do beat ({ts}..{te})")
+    if require_camera:
+        if REPO_ROOT not in sys.path:
+            sys.path.insert(0, REPO_ROOT)
+        from tsf.variety_cta import check_camera_variety, check_clip_repeats
+        errors.extend(check_camera_variety(beats))
+        errors.extend(check_clip_repeats(beats))
     return errors
 
 

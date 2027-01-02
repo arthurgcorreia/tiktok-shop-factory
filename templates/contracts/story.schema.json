@@ -478,6 +478,65 @@
           "const": true
         }
       }
+    },
+    "cta": {
+      "type": "object",
+      "description": "CTA final gritada por um personagem (AGENTS.md 2.0.7).",
+      "required": [
+        "delivery",
+        "speaker",
+        "line",
+        "voice",
+        "acting"
+      ],
+      "properties": {
+        "delivery": {
+          "type": "string",
+          "enum": [
+            "grito_desesperado"
+          ]
+        },
+        "speaker": {
+          "type": "string",
+          "minLength": 2
+        },
+        "speakerKind": {
+          "type": "string"
+        },
+        "line": {
+          "type": "string",
+          "minLength": 4
+        },
+        "acting": {
+          "type": "string",
+          "minLength": 4
+        },
+        "voice": {
+          "type": "object",
+          "required": [
+            "intensity",
+            "emotion",
+            "volume"
+          ],
+          "properties": {
+            "intensity": {
+              "type": "string"
+            },
+            "emotion": {
+              "type": "string"
+            },
+            "volume": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            },
+            "voiceId": {
+              "type": "string"
+            }
+          }
+        }
+      }
     }
   }
 }

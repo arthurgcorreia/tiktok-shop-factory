@@ -2,6 +2,16 @@
   "source": "https://tiktok-shop-app-eta.vercel.app/api/feedback",
   "feedback": [
     {
+      "slug": "enxaguante-royal-echo-id-3d-v1",
+      "status": "descartado",
+      "reasons": [
+        "animacao-travada"
+      ],
+      "note": "Mano ali no cê tá usando tipo uma mesma animação e tá começando a andar de novo que nem está começando com esse zoom aí no esse zoom aí no no boneco né nessas bactérias e depois cê tá dando o mesmo zoom tá ficando uma merda mano então cê tem que gerar novamente esse vídeo tá e outra coisa você tem que fazer a CTA sempre com o personagem gritando tá eu quero que você coloque isso aí nas regras do projeto sempre eu dando tipo um grito falando mais alto entendeu meio que assustado desesperado",
+      "updatedAt": "2027-01-02T01:42:23.586Z",
+      "action": "Regra 2.0.7: proibir animacao e efeito de camera repetidos, e exigir CTA gritada por personagem, mais alto, assustado/desesperado. Refazer como enxaguante-royal-echo-id-3d-v2."
+    },
+    {
       "slug": "camiseta-canelada-3d-v2",
       "status": "postado",
       "reasons": [],
