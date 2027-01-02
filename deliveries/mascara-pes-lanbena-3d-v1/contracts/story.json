@@ -1,0 +1,718 @@
+{
+  "version": 1,
+  "slug": "mascara-pes-lanbena-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "LANBENA Máscara de Peeling para Pés Lavanda",
+    "productId": "1735689333439366173",
+    "productUrl": "https://shop.tiktok.com/br/pdp/1735689333439366173?source=anchor",
+    "referenceUrl": "https://www.tiktok.com/@vixeserio/video/7722492469878770964",
+    "referenceViews": 1300000,
+    "referenceLikes": 11000,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "2d",
+    "referenceEvidence": "Fila do Arthur https://vt.tiktok.com/YSJGeGFtRV/. Em 01/01/2027, a página pública do TikTok mostrou 11.000 curtidas (stats e statsV2), âncora anchor_shop do produto 1735689333439366173 e isECVideo verdadeiro. Quadros confirmam animação 2D.",
+    "painPoint": "Calcanhares ressecados, grossos e ásperos que causam constrangimento ao andar descalço e voltam depois de lixar.",
+    "solutionRole": "Máscara de peeling de lavanda para uso de 60 a 90 minutos; os ácidos amolecem a pele grossa, que se solta gradualmente nos dias seguintes.",
+    "realMediaSources": [
+      "assets/product/official_03.jpg",
+      "assets/product/official_06.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Nina finge sentir frio em pleno janeiro para não tirar o tênis na piscina e esconder os calcanhares ásperos.",
+    "relatabilityHook": "Todo mundo descalço, e a Nina de tênis na beira da piscina!",
+    "universalAudience": "Adultos com pés ressecados que evitam andar descalços ou usar sandálias",
+    "setting": "Piscina colorida de condomínio, balcão de trabalho e diorama da pele do pé",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "nina",
+      "name": "Nina",
+      "subjectKind": "clay_bonequinho",
+      "role": "protagonist",
+      "personality": "Adulta divertida e um pouco vaidosa, inventa desculpas para não tirar o tênis na piscina.",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_cabelo_longo",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "davi",
+      "name": "Davi",
+      "subjectKind": "clay_bonequinho",
+      "role": "partner",
+      "personality": "Adulto descontraído e carinhoso, convida a namorada para entrar na piscina.",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_barba_bone",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    }
+  ],
+  "userDirection": {
+    "note": "",
+    "override": "Sem recado; história original em 3D no padrão dos bonequinhos."
+  },
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_cabelo_longo"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "rapaz_barba_bone"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao"
+      },
+      {
+        "id": "anim_camera_moves_v1",
+        "category": "animations",
+        "variant": "slow_push_in"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "category": "materials",
+        "variant": "padrao"
+      }
+    ],
+    "created": [
+      {
+        "id": "prop_pe_pele_diorama_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "pele_clara",
+          "pele_morena"
+        ],
+        "description": "Pé de massinha e corte explicativo da pele do pé, com lixa comum, gotas e escamas."
+      },
+      {
+        "id": "set_piscina_verao_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "piscina_turquesa",
+          "piscina_coral"
+        ],
+        "description": "Beira de piscina com água, boia, guarda-sol, chinelos e balcão de trabalho."
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0.0,
+      "tEnd": 1.8,
+      "shot": "hook_feet",
+      "cameraMove": "tilt_reveal",
+      "action": "Plano baixo dos tênis chamativos da Nina ao lado de chinelos e de uma boia, na beira da piscina.",
+      "summary": "Plano baixo dos tênis chamativos da Nina ao lado de chinelos e de uma boia, na beira da piscina.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos",
+        "chinelos.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s02",
+      "phase": "hook",
+      "tStart": 1.8,
+      "tEnd": 3.8666666666666667,
+      "shot": "hook_nina",
+      "cameraMove": "zoom_punch",
+      "action": "Nina de tênis desvia o olhar, constrangida, enquanto Davi a observa.",
+      "summary": "Nina de tênis desvia o olhar, constrangida, enquanto Davi a observa.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos",
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s03",
+      "phase": "setup",
+      "tStart": 3.8666666666666667,
+      "tEnd": 5.566666666666666,
+      "shot": "davi",
+      "cameraMove": "pan_truck",
+      "action": "Davi convida Nina com a mão aberta em direção à piscina.",
+      "summary": "Davi convida Nina com a mão aberta em direção à piscina.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s04",
+      "phase": "setup",
+      "tStart": 5.566666666666666,
+      "tEnd": 8.533333333333333,
+      "shot": "cold",
+      "cameraMove": "slow_push_in",
+      "action": "Nina cruza os braços fingindo frio sob o sol de janeiro.",
+      "summary": "Nina cruza os braços fingindo frio sob o sol de janeiro.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s05",
+      "phase": "setup",
+      "tStart": 8.533333333333333,
+      "tEnd": 10.5,
+      "shot": "nina_down",
+      "cameraMove": "focus_rack",
+      "action": "Nina olha para baixo, envergonhada com o calcanhar.",
+      "summary": "Nina olha para baixo, envergonhada com o calcanhar.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s06",
+      "phase": "setup",
+      "tStart": 10.5,
+      "tEnd": 13.0,
+      "shot": "foot_rough",
+      "cameraMove": "orbit_subtle",
+      "action": "Close de um pé de massinha com calcanhar ressecado e rachado.",
+      "summary": "Close de um pé de massinha com calcanhar ressecado e rachado.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pé.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s07",
+      "phase": "escalation",
+      "tStart": 13.0,
+      "tEnd": 15.1,
+      "shot": "work",
+      "cameraMove": "whip_transition",
+      "action": "Nina trabalha em pé atrás do balcão de uma loja.",
+      "summary": "Nina trabalha em pé atrás do balcão de uma loja.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s08",
+      "phase": "escalation",
+      "tStart": 15.1,
+      "tEnd": 16.766666666666666,
+      "shot": "skin_pressure",
+      "cameraMove": "slow_push_in",
+      "action": "Corte anatômico da pele do pé recebe setas de pressão e atrito.",
+      "summary": "Corte anatômico da pele do pé recebe setas de pressão e atrito.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pele.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s09",
+      "phase": "escalation",
+      "tStart": 16.766666666666666,
+      "tEnd": 19.9,
+      "shot": "skin_thick",
+      "cameraMove": "pan_truck",
+      "action": "Camadas de células mortas se acumulam no corte da pele do pé.",
+      "summary": "Camadas de células mortas se acumulam no corte da pele do pé.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pele.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s10",
+      "phase": "escalation",
+      "tStart": 19.9,
+      "tEnd": 21.733333333333334,
+      "shot": "filing",
+      "cameraMove": "orbit_subtle",
+      "action": "Uma lixa de pés comum passa sobre a camada áspera e alisa só o topo.",
+      "summary": "Uma lixa de pés comum passa sobre a camada áspera e alisa só o topo.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pele.corpo",
+        "lixa.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s11",
+      "phase": "escalation",
+      "tStart": 21.733333333333334,
+      "tEnd": 23.5,
+      "shot": "skin_return",
+      "cameraMove": "zoom_punch",
+      "action": "A camada áspera volta no corte da pele.",
+      "summary": "A camada áspera volta no corte da pele.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pele.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s12",
+      "phase": "product_solution",
+      "tStart": 23.5,
+      "tEnd": 26.566666666666666,
+      "shot": "product",
+      "cameraMove": "dolly_out_reveal",
+      "action": "Nina apresenta a foto oficial da LANBENA lavanda em uma moldura.",
+      "summary": "Nina apresenta a foto oficial da LANBENA lavanda em uma moldura.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos",
+        "vitrine.corpo"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s13",
+      "phase": "product_solution",
+      "tStart": 26.566666666666666,
+      "tEnd": 28.833333333333332,
+      "shot": "product_use",
+      "cameraMove": "slow_push_in",
+      "action": "Foto oficial do anúncio mostra os passos de uso da máscara.",
+      "summary": "Foto oficial do anúncio mostra os passos de uso da máscara.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "vitrine.corpo"
+      ],
+      "productRealMedia": true
+    },
+    {
+      "id": "s14",
+      "phase": "product_solution",
+      "tStart": 28.833333333333332,
+      "tEnd": 31.6,
+      "shot": "skin_soften",
+      "cameraMove": "tilt_reveal",
+      "action": "Gotas lilases ilustram os ácidos e a camada grossa fica macia.",
+      "summary": "Gotas lilases ilustram os ácidos e a camada grossa fica macia.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pele.corpo",
+        "gotas.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s15",
+      "phase": "product_solution",
+      "tStart": 31.6,
+      "tEnd": 33.8,
+      "shot": "peeling",
+      "cameraMove": "pan_truck",
+      "action": "Escamas de pele morta se soltam suavemente com a água do banho.",
+      "summary": "Escamas de pele morta se soltam suavemente com a água do banho.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pele.corpo",
+        "gotas.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s16",
+      "phase": "product_solution",
+      "tStart": 33.8,
+      "tEnd": 35.833333333333336,
+      "shot": "peeling_close",
+      "cameraMove": "slow_push_in",
+      "action": "Close lateral das últimas escamas saindo sozinhas e revelando a pele lisa.",
+      "summary": "Close lateral das últimas escamas saindo sozinhas e revelando a pele lisa.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pele.corpo",
+        "gotas.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s17",
+      "phase": "product_solution",
+      "tStart": 35.833333333333336,
+      "tEnd": 38.13333333333333,
+      "shot": "smooth",
+      "cameraMove": "orbit_subtle",
+      "action": "O pé de massinha aparece macio, com uma gota de hidratante.",
+      "summary": "O pé de massinha aparece macio, com uma gota de hidratante.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_pe_pele_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "pé.corpo",
+        "gotas.corpo"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s18",
+      "phase": "payoff",
+      "tStart": 38.13333333333333,
+      "tEnd": 39.93333333333333,
+      "shot": "happy",
+      "cameraMove": "dolly_out_reveal",
+      "action": "Nina, agora de sandálias, convida Davi e os dois ficam à beira da piscina.",
+      "summary": "Nina, agora de sandálias, convida Davi e os dois ficam à beira da piscina.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos",
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s19",
+      "phase": "payoff",
+      "tStart": 39.93333333333333,
+      "tEnd": 41.8,
+      "shot": "happy_close",
+      "cameraMove": "focus_rack",
+      "action": "Davi se surpreende sorrindo e Nina inclina o corpo em direção à piscina.",
+      "summary": "Davi se surpreende sorrindo e Nina inclina o corpo em direção à piscina.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "davi.corpo e respiração",
+        "davi.cabeça",
+        "davi.olhos e pálpebras",
+        "davi.boca e sobrancelhas",
+        "davi.ombros, braços, cotovelos e mãos",
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false
+    },
+    {
+      "id": "s20",
+      "phase": "cta",
+      "tStart": 41.8,
+      "tEnd": 43.96666666666667,
+      "shot": "final",
+      "cameraMove": "slow_push_in",
+      "action": "Nina ao lado da foto oficial da LANBENA no encerramento.",
+      "summary": "Nina ao lado da foto oficial da LANBENA no encerramento.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_piscina_verao_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "nina.corpo e respiração",
+        "nina.cabeça",
+        "nina.olhos e pálpebras",
+        "nina.boca e sobrancelhas",
+        "nina.ombros, braços, cotovelos e mãos",
+        "vitrine.corpo"
+      ],
+      "productRealMedia": true
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "farmando aura",
+      "placement": "Placa pequena na parede da piscina",
+      "shot": "s02",
+      "subtletyNote": "Detalhe discreto de cenário.",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    }
+  ],
+  "texturesAndLighting": {
+    "lightingMood": "setup_bonequinho_scene: Cycles, cor Standard, luz de estúdio macia e ambiente claro",
+    "setTextures": [
+      "Massinha fosca colorida",
+      "Piso de piscina com ladrilhos suaves"
+    ],
+    "characterTextures": [
+      "Massinha original limpa, fosca e macia do char_clay_bonequinho_v1"
+    ],
+    "noFlatPlastic": true
+  },
+  "productPlacement": {
+    "firstShot": "s12",
+    "media": "Foto oficial original do anúncio TikTok Shop",
+    "notes": "Somente fotos oficiais em molduras; nenhum modelo 3D do produto."
+  }
+}

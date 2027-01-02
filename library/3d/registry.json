@@ -1082,7 +1082,8 @@
         "raspador-lingua-3d-v2",
         "leave-in-fox-for-men-3d-v1",
         "camiseta-canelada-3d-v1",
-        "enxaguante-royal-echo-id-3d-v1"
+        "enxaguante-royal-echo-id-3d-v1",
+        "mascara-pes-lanbena-3d-v1"
       ],
       "status": "ready"
     },
@@ -2217,7 +2218,8 @@
         "leave-in-fox-for-men-3d-v1",
         "mascara-dormir-fone-bluetooth-3d-v1",
         "camiseta-canelada-3d-v1",
-        "enxaguante-royal-echo-id-3d-v1"
+        "enxaguante-royal-echo-id-3d-v1",
+        "mascara-pes-lanbena-3d-v1"
       ],
       "status": "ready",
       "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
@@ -2279,7 +2281,8 @@
         "leave-in-fox-for-men-3d-v1",
         "mascara-dormir-fone-bluetooth-3d-v1",
         "camiseta-canelada-3d-v1",
-        "enxaguante-royal-echo-id-3d-v1"
+        "enxaguante-royal-echo-id-3d-v1",
+        "mascara-pes-lanbena-3d-v1"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2811,7 +2814,8 @@
       ],
       "usedInVideos": [
         "camiseta-canelada-3d-v2",
-        "enxaguante-royal-echo-id-3d-v1"
+        "enxaguante-royal-echo-id-3d-v1",
+        "mascara-pes-lanbena-3d-v1"
       ],
       "status": "ready",
       "notes": "Criado em 01/01/2027 (regra permanente do Arthur): câmera nunca parada/travada; compatível direto com beat['camera'] do acting-map.json."
@@ -2907,6 +2911,98 @@
         "enxaguante-royal-echo-id-3d-v1"
       ],
       "status": "ready"
+    },
+    {
+      "id": "set_piscina_verao_v1",
+      "name": "Piscina de verão v1",
+      "category": "sets",
+      "module": "library/3d/sets/piscina_verao_v1.py",
+      "entrypoint": "build_pool",
+      "description": "Beira de piscina de massinha com água, boia, guarda-sol, palmeiras e chinelos; também inclui balcão de loja.",
+      "tags": [
+        "massinha",
+        "piscina",
+        "verão",
+        "trabalho"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "piscina_turquesa",
+          "enum": [
+            "piscina_turquesa",
+            "piscina_coral"
+          ]
+        }
+      },
+      "variants": {
+        "piscina_turquesa": {
+          "variant": "piscina_turquesa"
+        },
+        "piscina_coral": {
+          "variant": "piscina_coral"
+        }
+      },
+      "subComponents": [
+        "piscina",
+        "boia",
+        "guarda-sol",
+        "palmeiras",
+        "chinelos",
+        "bandeirinhas",
+        "balcão"
+      ],
+      "previewThumbnail": "library/3d/previews/set_piscina_verao_v1.png",
+      "usedInVideos": [
+        "mascara-pes-lanbena-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "prop_pe_pele_diorama_v1",
+      "name": "Pé e corte da pele v1",
+      "category": "props",
+      "module": "library/3d/props/pe_pele_diorama_v1.py",
+      "entrypoint": "build_foot",
+      "description": "Pé genérico de massinha e corte explicativo da pele, com lixa comum, gotas e escamas animáveis.",
+      "tags": [
+        "massinha",
+        "pés",
+        "pele",
+        "diorama"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "pele_clara",
+          "enum": [
+            "pele_clara",
+            "pele_morena"
+          ]
+        }
+      },
+      "variants": {
+        "pele_clara": {
+          "variant": "pele_clara"
+        },
+        "pele_morena": {
+          "variant": "pele_morena"
+        }
+      },
+      "subComponents": [
+        "pé",
+        "camadas de pele",
+        "lixa",
+        "gotas",
+        "escamas",
+        "setas"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_pe_pele_diorama_v1.png",
+      "usedInVideos": [
+        "mascara-pes-lanbena-3d-v1"
+      ],
+      "status": "ready",
+      "notes": "Corte da pele em build_skin(variant, warm)."
     }
   ]
 }

@@ -1,0 +1,527 @@
+{
+ "slug": "mascara-pes-lanbena-3d-v1",
+ "createdAt": "2027-01-01",
+ "format": "3d-explainer",
+ "productName": "LANBENA Máscara de Peeling para Pés Lavanda",
+ "productUrl": "https://shop.tiktok.com/br/pdp/1735689333439366173?source=anchor",
+ "caption": "Fingiu que tava com frio em pleno janeiro só pra esconder isso 👀 #tiktokshopbrasil #cuidadoscomapele #skincare #achadinhos #cuidadospessoais",
+ "cartCta": "LANBENA AQUI",
+ "spokenCta": "Toca em Lanbena aqui embaixo.",
+ "commentQuestion": "Você também inventa desculpa pra não tirar o tênis?",
+ "socialProofText": null,
+ "socialProofUnavailable": true,
+ "productRevealPct": 0.534,
+ "referenceUrl": "https://www.tiktok.com/@vixeserio/video/7722492469878770964",
+ "files": {
+  "video": "video.mp4",
+  "videoWeb": "video-web.mp4",
+  "cover": "cover.jpg"
+ },
+ "voice": {
+  "name": "Will",
+  "voiceId": "CstacWqMhJQlnfLPxRG4",
+  "model": "eleven_v4",
+  "v4Unavailable": false,
+  "settings": "eleven_v4 conversacional; silêncios analisados com clean-narration-audio.py; velocidade 1,05x",
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "role": "narrator",
+    "voiceName": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4"
+   }
+  ]
+ },
+ "prerenderChecks": {
+  "format3dExplainer": true,
+  "hookHowItWorks2s": true,
+  "crossSectionMechanism": true,
+  "satisfyingResult": true,
+  "mythBusting": true,
+  "wrongWayCompared": true,
+  "realProductCutoutLate": true,
+  "commentQuestion": true,
+  "visualChangeEvery3s": true,
+  "noAiImageVideo": true,
+  "sfxLayerStandard": true,
+  "cartCtaFormat": true,
+  "maxFiveHashtags": true,
+  "coverDeliverable": true,
+  "relatableCharacter": true,
+  "followsReferenceConstruction": true,
+  "sfxTimelinePlaced": true,
+  "fps30AllScenes": true,
+  "singleEngine": true,
+  "socialProof": true,
+  "retentionLearnings": true,
+  "audioQaPassed": true
+ },
+ "prerenderNotes": {
+  "format3dExplainer": "Bonequinhos simples de massinha Nina e Davi, alternando com dioramas 3D genéricos do pé e da pele.",
+  "hookHowItWorks2s": "Desde o primeiro frame, Nina aparece de tênis ao lado de chinelos na beira da piscina: Todo mundo descalço, e a Nina de tênis na beira da piscina!",
+  "crossSectionMechanism": "Diorama genérico mostra o atrito, o acúmulo de pele morta, a lixa comum, o amolecimento e a saída gradual das escamas; nenhuma parte do produto foi modelada.",
+  "satisfyingResult": "No fim de semana seguinte, Nina vai à piscina de sandálias e puxa Davi para entrar.",
+  "mythBusting": "Lixar o calcanhar dá resultado temporário; a aspereza volta.",
+  "wrongWayCompared": "Nina lixava o calcanhar toda sexta e na segunda ele estava igual.",
+  "realProductCutoutLate": "Produto mostrado somente por fotos oficiais do anúncio TikTok Shop 1735689333439366173, a partir de 23,5 s, e na capa.",
+  "commentQuestion": "Você também inventa desculpa pra não tirar o tênis?",
+  "visualChangeEvery3s": "Vinte planos de 1,7 a 3,1 segundos, todos com efeito de câmera, e legendas curtas destacadas.",
+  "noAiImageVideo": "100% Blender Cycles 3D e fotos oficiais reais do produto; zero imagem ou vídeo gerado por IA.",
+  "sfxLayerStandard": "48 efeitos sincronizados com cortes, gestos e movimentos de câmera, mais música discreta.",
+  "cartCtaFormat": "LANBENA AQUI; CTA falado: Toca em Lanbena aqui embaixo.",
+  "maxFiveHashtags": "Cinco hashtags verificadas com tools/check-hashtags.py, todas acima de 50 mil posts.",
+  "coverDeliverable": "Capa dedicada 1080x1920 com foto oficial e título fora dos rostos.",
+  "relatableCharacter": "Nina finge estar com frio em janeiro para não tirar o tênis e mostrar os calcanhares ásperos.",
+  "followsReferenceConstruction": "A referência serviu apenas para identificar o produto e a dor; história original, conforme as regras atuais.",
+  "sfxTimelinePlaced": "48 eventos de SFX sincronizados em sfx-timeline.json.",
+  "fps30AllScenes": "Todas as cenas em 30 fps.",
+  "singleEngine": "Cycles em todas as cenas e na capa.",
+  "socialProof": "Sem prova social verificada; nenhuma foi inventada.",
+  "retentionLearnings": "Situação incomum e reconhecível desde o primeiro frame; explicação visual da pele; produto em fotos oficiais; encerramento do casal na piscina."
+ },
+ "retentionFixes": "Situação incomum e reconhecível desde o primeiro frame; explicação visual da pele; produto em fotos oficiais; encerramento do casal na piscina. O personagem Nina já está em cena de corpo inteiro no primeiro frame, com os tênis ao lado dos chinelos.",
+ "coverNotes": "Capa dedicada renderizada separadamente no Blender Cycles: Nina de tênis na beira da piscina, foto oficial da LANBENA lavanda à direita e título 'COM FRIO EM PLENO JANEIRO?' em duas etiquetas no alto, sem cobrir o rosto ou o produto.",
+ "referenceReplication": {
+  "referenceUrl": "https://www.tiktok.com/@vixeserio/video/7722492469878770964",
+  "referenceViews": 1300000,
+  "hook": "Todo mundo descalço, e a Nina de tênis na beira da piscina!",
+  "visualStyle": "Bonequinhos simples de massinha em Blender, piscina colorida, dioramas do pé e fotos oficiais.",
+  "characters": "Nina e Davi.",
+  "notes": "A referência serviu apenas para identificar o produto e a dor; história original, conforme as regras atuais.",
+  "sets": "Original: beira de piscina de condomínio, loja de trabalho e dioramas do pé e da pele.",
+  "palette": "Original: azul celeste, água turquesa, laranja, coral e lilás.",
+  "framing": "Original: corpo inteiro com os tênis visíveis, dupla na piscina e closes dos dioramas.",
+  "camera": "Original: cada um dos vinte planos tem efeito de câmera suave planejado no acting-map.",
+  "cuts": "Original: vinte planos de 1,7 a 3,1 segundos acompanhando a narração.",
+  "transitions": "Original: cortes diretos entre a piscina, o trabalho, os dioramas e as fotos oficiais.",
+  "captions": "Original: grupos curtos em branco, com palavra atual em amarelo e contorno escuro, na parte superior.",
+  "narrative": "Original: Nina finge frio em janeiro para esconder o calcanhar na piscina; depois de cuidar dos pés, volta de sandálias e convida Davi.",
+  "voices": "Narrador Will, ElevenLabs eleven_v4, conversacional.",
+  "sound": "Narração, 48 efeitos sincronizados e música discreta."
+ },
+ "sfxProfile": "padrao-v3",
+ "audioQaReport": "qa/audio/report.json",
+ "hashtagCounts": {
+  "#tiktokshopbrasil": 3308776,
+  "#cuidadoscomapele": 1142998,
+  "#skincare": 66893793,
+  "#achadinhos": 7488653,
+  "#cuidadospessoais": 119104
+ },
+ "narrationPlan": {
+  "voiceCount": 1,
+  "model": "eleven_v4",
+  "cast": [
+   {
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "voiceName": "Will",
+    "why": "Narrador padrão."
+   }
+  ],
+  "voices": [
+   {
+    "name": "Will",
+    "role": "narrator",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "style": "Natural, conversacional, sem risadas"
+   }
+  ],
+  "lines": [
+   {
+    "id": "seg_01",
+    "sceneId": "s01",
+    "scene": "s01",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "surpresa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Todo mundo descalço, e a Nina de tênis na beira da piscina!",
+    "emphasis": [
+     "piscina"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "[surprised] Todo mundo descalço, e a Nina de tênis na beira da piscina!"
+   },
+   {
+    "id": "seg_02",
+    "sceneId": "s03",
+    "scene": "s03",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "O Davi chamou ela pra entrar, mas ela disse que tava com frio. Em janeiro!",
+    "emphasis": [
+     "janeiro"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "O Davi chamou ela pra entrar, mas ela disse que tava com frio. Em janeiro!"
+   },
+   {
+    "id": "seg_03",
+    "sceneId": "s05",
+    "scene": "s05",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "curiosidade",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Na real, escondia o calcanhar ressecado, áspero igual lixa.",
+    "emphasis": [
+     "lixa"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "[curious] Na real, escondia o calcanhar ressecado, áspero igual lixa."
+   },
+   {
+    "id": "seg_04",
+    "sceneId": "s07",
+    "scene": "s07",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Ela fica o dia em pé no trabalho, e o atrito engrossa a pele do pé.",
+    "emphasis": [
+     "pé"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "Ela fica o dia em pé no trabalho, e o atrito engrossa a pele do pé."
+   },
+   {
+    "id": "seg_05",
+    "sceneId": "s09",
+    "scene": "s09",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "A pele morta vai acumulando e deixa o calcanhar durão.",
+    "emphasis": [
+     "durão"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "A pele morta vai acumulando e deixa o calcanhar durão."
+   },
+   {
+    "id": "seg_06",
+    "sceneId": "s10",
+    "scene": "s10",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Ela lixava toda sexta, e na segunda tava igualzinho.",
+    "emphasis": [
+     "igualzinho"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "Ela lixava toda sexta, e na segunda tava igualzinho."
+   },
+   {
+    "id": "seg_07",
+    "sceneId": "s12",
+    "scene": "s12",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "curiosidade",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Aí decidiu testar a máscara de lavanda da Lanbena.",
+    "emphasis": [
+     "Lanbena"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "[curious] Aí decidiu testar a máscara de lavanda da Lanbena."
+   },
+   {
+    "id": "seg_08",
+    "sceneId": "s13",
+    "scene": "s13",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Fica de sessenta a noventa minutos, enquanto os ácidos amolecem essa camada grossa.",
+    "emphasis": [
+     "grossa"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "Fica de sessenta a noventa minutos, enquanto os ácidos amolecem essa camada grossa."
+   },
+   {
+    "id": "seg_09",
+    "sceneId": "s15",
+    "scene": "s15",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Nos dias seguintes, a pele velha sai aos poucos, sem precisar arrancar.",
+    "emphasis": [
+     "arrancar"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "Nos dias seguintes, a pele velha sai aos poucos, sem precisar arrancar."
+   },
+   {
+    "id": "seg_10",
+    "sceneId": "s17",
+    "scene": "s17",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Depois, só manter o pé hidratado.",
+    "emphasis": [
+     "hidratado"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "Depois, só manter o pé hidratado."
+   },
+   {
+    "id": "seg_11",
+    "sceneId": "s18",
+    "scene": "s18",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "malícia leve",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "No outro fim de semana, foi a Nina que puxou o Davi pra piscina.",
+    "emphasis": [
+     "piscina"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "[mischievously] No outro fim de semana, foi a Nina que puxou o Davi pra piscina."
+   },
+   {
+    "id": "seg_12",
+    "sceneId": "s20",
+    "scene": "s20",
+    "speaker": "Narrador",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "emotion": "conversa",
+    "intonation": "Natural, expressiva e conversacional",
+    "text": "Toca em Lanbena aqui embaixo.",
+    "emphasis": [
+     "embaixo"
+    ],
+    "pauses": "Pausa natural curta entre frases",
+    "pauseAfterMs": 120,
+    "ttsText": "Toca em Lanbena aqui embaixo."
+   }
+  ],
+  "copyNotes": "História original com gírias naturais. Gancho imediato no primeiro frame com contraste entre tênis e piscina; o personagem Nina aparece desde o primeiro segundo. Cortes curtos de cerca de dois segundos."
+ },
+ "voiceSegments": [
+  {
+   "id": "seg_01",
+   "sceneId": "s01",
+   "scene": "s01",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "surpresa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Todo mundo descalço, e a Nina de tênis na beira da piscina!",
+   "emphasis": [
+    "piscina"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "[surprised] Todo mundo descalço, e a Nina de tênis na beira da piscina!"
+  },
+  {
+   "id": "seg_02",
+   "sceneId": "s03",
+   "scene": "s03",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "O Davi chamou ela pra entrar, mas ela disse que tava com frio. Em janeiro!",
+   "emphasis": [
+    "janeiro"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "O Davi chamou ela pra entrar, mas ela disse que tava com frio. Em janeiro!"
+  },
+  {
+   "id": "seg_03",
+   "sceneId": "s05",
+   "scene": "s05",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "curiosidade",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Na real, escondia o calcanhar ressecado, áspero igual lixa.",
+   "emphasis": [
+    "lixa"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "[curious] Na real, escondia o calcanhar ressecado, áspero igual lixa."
+  },
+  {
+   "id": "seg_04",
+   "sceneId": "s07",
+   "scene": "s07",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Ela fica o dia em pé no trabalho, e o atrito engrossa a pele do pé.",
+   "emphasis": [
+    "pé"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "Ela fica o dia em pé no trabalho, e o atrito engrossa a pele do pé."
+  },
+  {
+   "id": "seg_05",
+   "sceneId": "s09",
+   "scene": "s09",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "A pele morta vai acumulando e deixa o calcanhar durão.",
+   "emphasis": [
+    "durão"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "A pele morta vai acumulando e deixa o calcanhar durão."
+  },
+  {
+   "id": "seg_06",
+   "sceneId": "s10",
+   "scene": "s10",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Ela lixava toda sexta, e na segunda tava igualzinho.",
+   "emphasis": [
+    "igualzinho"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "Ela lixava toda sexta, e na segunda tava igualzinho."
+  },
+  {
+   "id": "seg_07",
+   "sceneId": "s12",
+   "scene": "s12",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "curiosidade",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Aí decidiu testar a máscara de lavanda da Lanbena.",
+   "emphasis": [
+    "Lanbena"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "[curious] Aí decidiu testar a máscara de lavanda da Lanbena."
+  },
+  {
+   "id": "seg_08",
+   "sceneId": "s13",
+   "scene": "s13",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Fica de sessenta a noventa minutos, enquanto os ácidos amolecem essa camada grossa.",
+   "emphasis": [
+    "grossa"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "Fica de sessenta a noventa minutos, enquanto os ácidos amolecem essa camada grossa."
+  },
+  {
+   "id": "seg_09",
+   "sceneId": "s15",
+   "scene": "s15",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Nos dias seguintes, a pele velha sai aos poucos, sem precisar arrancar.",
+   "emphasis": [
+    "arrancar"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "Nos dias seguintes, a pele velha sai aos poucos, sem precisar arrancar."
+  },
+  {
+   "id": "seg_10",
+   "sceneId": "s17",
+   "scene": "s17",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Depois, só manter o pé hidratado.",
+   "emphasis": [
+    "hidratado"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "Depois, só manter o pé hidratado."
+  },
+  {
+   "id": "seg_11",
+   "sceneId": "s18",
+   "scene": "s18",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "malícia leve",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "No outro fim de semana, foi a Nina que puxou o Davi pra piscina.",
+   "emphasis": [
+    "piscina"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "[mischievously] No outro fim de semana, foi a Nina que puxou o Davi pra piscina."
+  },
+  {
+   "id": "seg_12",
+   "sceneId": "s20",
+   "scene": "s20",
+   "speaker": "Narrador",
+   "voiceId": "CstacWqMhJQlnfLPxRG4",
+   "emotion": "conversa",
+   "intonation": "Natural, expressiva e conversacional",
+   "text": "Toca em Lanbena aqui embaixo.",
+   "emphasis": [
+    "embaixo"
+   ],
+   "pauses": "Pausa natural curta entre frases",
+   "pauseAfterMs": 120,
+   "ttsText": "Toca em Lanbena aqui embaixo."
+  }
+ ],
+ "sfxPlan": "qa/audio-delivery/plan.json",
+ "retentionReport": "qa/retencao.md",
+ "castFormat": "mixed_bonequinhos",
+ "audioQaPassed": true,
+ "script": "Todo mundo descalço, e a Nina de tênis na beira da piscina! O Davi chamou ela pra entrar, mas ela disse que tava com frio. Em janeiro! Na real, escondia o calcanhar ressecado, áspero igual lixa. Ela fica o dia em pé no trabalho, e o atrito engrossa a pele do pé. A pele morta vai acumulando e deixa o calcanhar durão. Ela lixava toda sexta, e na segunda tava igualzinho. Aí decidiu testar a máscara de lavanda da Lanbena. Fica de sessenta a noventa minutos, enquanto os ácidos amolecem essa camada grossa. Nos dias seguintes, a pele velha sai aos poucos, sem precisar arrancar. Depois, só manter o pé hidratado. No outro fim de semana, foi a Nina que puxou o Davi pra piscina. Toca em Lanbena aqui embaixo.",
+ "replaces": []
+}

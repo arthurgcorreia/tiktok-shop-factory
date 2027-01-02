@@ -1,0 +1,2591 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "mascara-pes-lanbena-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "script.json",
+      "timeline.json",
+      "subjects",
+      "staging"
+    ],
+    "notes": "Passe dedicado em processo separado antes de animar; entrada planning-input.json com roteiro temporizado, sujeitos e staging."
+  },
+  "subjects": [
+    {
+      "name": "Nina",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "personality": "Adulta divertida e um pouco vaidosa, inventa desculpas para não tirar o tênis na piscina."
+    },
+    {
+      "name": "Davi",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "personality": "Adulto descontraído e carinhoso, convida a namorada para entrar na piscina."
+    },
+    {
+      "name": "Chinelos",
+      "subjectKind": "object",
+      "motionStyle": "object_transform",
+      "rig": "cenario_Chinelos"
+    },
+    {
+      "name": "Pé",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "diorama_Pé"
+    },
+    {
+      "name": "Pele",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "diorama_Pele"
+    },
+    {
+      "name": "Lixa",
+      "subjectKind": "object",
+      "motionStyle": "object_transform",
+      "rig": "diorama_Lixa_suporte"
+    },
+    {
+      "name": "Gotas",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "rig": "diorama_Gotas"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "object",
+      "motionStyle": "object_transform",
+      "rig": "cenario_Vitrine"
+    }
+  ],
+  "staging": {
+    "setting": "Piscina colorida de condomínio, balcão de trabalho e diorama da pele do pé",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.5,
+    "positions": "Nina à esquerda e Davi à direita nos planos a dois; sozinhos, ao centro. Produto à direita de Nina ou centralizado, sempre inteiro.",
+    "notes": "Todo plano precisa de efeito de câmera. Movimento natural e contido."
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0.0,
+      "tEnd": 1.8,
+      "scene": "hook_feet",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "surprised",
+          "intent": "Expressar a situação narrada",
+          "why": "Plano baixo dos tênis chamativos da Nina ao lado de chinelos e de uma boia, na beira da piscina.",
+          "attention": {
+            "target": "Chinelos"
+          },
+          "gaze": "Chinelos",
+          "expression": "surprised",
+          "expressionEnd": "sad",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "downlook",
+              "what": "Inclina o tronco e olha para os chinelos ao lado, com os ombros acompanhando o constrangimento",
+              "tStart": 0.0,
+              "tEnd": 1.71,
+              "why": "Representa a narração: Todo mundo descalço, e a"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Plano baixo dos tênis chamativos da Nina ao lado de chinelos e de uma boia, na beira da piscina.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "settle",
+              "what": "Chinelos deixados no chão terminam de assentar ao lado da toalha de quem tirou o calçado",
+              "tStart": 0.054,
+              "tEnd": 1.746,
+              "why": "Representa a narração: Todo mundo descalço, e a"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Nina",
+        "purpose": "Subir dos tênis chamativos de Nina até o rosto dela, mostrando a piscina e os chinelos",
+        "easing": "ease_out",
+        "intensity": 1.0,
+        "tStart": 0.0,
+        "tEnd": 1.8
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 1.8,
+      "tEnd": 3.8666666666666667,
+      "scene": "hook_nina",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "sad",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina de tênis desvia o olhar, constrangida, enquanto Davi a observa.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "sad",
+          "expressionEnd": "surprised",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "recoil",
+              "what": "Desvia o rosto e recua levemente o tronco, abrindo a mão externa para disfarçar",
+              "tStart": 1.924,
+              "tEnd": 3.743,
+              "why": "Representa a narração: Nina de tênis na beira da piscina!"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "reactor",
+          "emotion": "smile",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina de tênis desvia o olhar, constrangida, enquanto Davi a observa.",
+          "attention": {
+            "target": "Nina"
+          },
+          "gaze": "Nina",
+          "expression": "smile",
+          "expressionEnd": "surprised",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira a cabeça para Nina e observa a reação dela",
+              "tStart": 2.213,
+              "tEnd": 3.763,
+              "why": "Representa a narração: Nina de tênis na beira da piscina!"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Nina",
+        "purpose": "Marcar com zoom o fato de Nina estar de tênis na beira da piscina",
+        "easing": "punch_out",
+        "intensity": 0.55,
+        "tStart": 1.8,
+        "tEnd": 3.8666666666666667
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 3.8666666666666667,
+      "tEnd": 5.566666666666666,
+      "scene": "davi",
+      "motion": {
+        "Nina": {
+          "role": "reactor",
+          "emotion": "sad",
+          "intent": "Expressar a situação narrada",
+          "why": "Davi convida Nina com a mão aberta em direção à piscina.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "sad",
+          "expressionEnd": "sad",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Olha para Davi ao receber o convite",
+              "tStart": 4.122,
+              "tEnd": 5.397,
+              "why": "Representa a narração: O Davi chamou ela pra entrar,"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "narrated",
+          "emotion": "smile",
+          "intent": "Expressar a situação narrada",
+          "why": "Davi convida Nina com a mão aberta em direção à piscina.",
+          "attention": {
+            "target": "Nina"
+          },
+          "gaze": "Nina",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "invite",
+              "what": "Abre o braço externo em direção à piscina e inclina o tronco para Nina",
+              "tStart": 3.969,
+              "tEnd": 5.465,
+              "why": "Representa a narração: O Davi chamou ela pra entrar,"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Davi",
+        "purpose": "Acompanhar o gesto de Davi convidando Nina para a piscina",
+        "easing": "ease_in_out",
+        "intensity": 0.8,
+        "tStart": 3.8666666666666667,
+        "tEnd": 5.566666666666666
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 5.566666666666666,
+      "tEnd": 8.533333333333333,
+      "scene": "cold",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "sad",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina cruza os braços fingindo frio sob o sol de janeiro.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "sad",
+          "expressionEnd": "sad",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "cold",
+              "what": "Levanta os ombros e traz os antebraços à frente do peito, fingindo sentir frio",
+              "tStart": 5.656,
+              "tEnd": 8.444,
+              "why": "Representa a narração: mas ela disse que tava com frio. Em janeiro!"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Nina",
+        "purpose": "Aproximar da desculpa improvável de Nina fingindo frio no verão",
+        "easing": "linear_gentle",
+        "intensity": 0.65,
+        "tStart": 5.566666666666666,
+        "tEnd": 8.533333333333333
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 8.533333333333333,
+      "tEnd": 10.5,
+      "scene": "nina_down",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "sad",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina olha para baixo, envergonhada com o calcanhar.",
+          "attention": {
+            "target": "Pé"
+          },
+          "gaze": "Pé",
+          "expression": "sad",
+          "expressionEnd": "sad",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "downlook",
+              "what": "Baixa a cabeça e o olhar para os próprios pés, soltando levemente os ombros",
+              "tStart": 8.651,
+              "tEnd": 10.382,
+              "why": "Representa a narração: Na real, escondia o calcanhar"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Nina",
+        "purpose": "Concentrar a atenção no constrangimento verdadeiro de Nina",
+        "easing": "ease_in_out",
+        "intensity": 0.55,
+        "tStart": 8.533333333333333,
+        "tEnd": 10.5
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 10.5,
+      "tEnd": 13.0,
+      "scene": "foot_rough",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Close de um pé de massinha com calcanhar ressecado e rachado.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "rough",
+              "what": "Placas ressecadas do calcanhar ficam mais evidentes e o pé acomoda o peso",
+              "tStart": 10.575,
+              "tEnd": 12.925,
+              "why": "Representa a narração: ressecado, áspero igual lixa."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Pé",
+        "purpose": "Contornar o calcanhar para mostrar as rachaduras e a aspereza",
+        "easing": "ease_in_out",
+        "intensity": 0.9,
+        "tStart": 10.5,
+        "tEnd": 13.0
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 13.0,
+      "tEnd": 15.1,
+      "scene": "work",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "tired",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina trabalha em pé atrás do balcão de uma loja.",
+          "attention": {
+            "target": "balcão"
+          },
+          "gaze": "balcão",
+          "expression": "tired",
+          "expressionEnd": "tired",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "tired",
+              "what": "Inclina o tronco cansada e apoia a ideia de cansaço levando uma mão à cintura",
+              "tStart": 13.126,
+              "tEnd": 14.974,
+              "why": "Representa a narração: Ela fica o dia em pé no trabalho, e o"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Nina",
+        "purpose": "Levar a história para o balcão onde Nina trabalha em pé",
+        "easing": "ease_out",
+        "intensity": 0.6,
+        "tStart": 13.0,
+        "tEnd": 15.1
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 15.1,
+      "tEnd": 16.766666666666666,
+      "scene": "skin_pressure",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Corte anatômico da pele do pé recebe setas de pressão e atrito.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "pressure",
+              "what": "Setas descem sobre a pele e a camada superior se comprime",
+              "tStart": 15.15,
+              "tEnd": 16.717,
+              "why": "Representa a narração: atrito engrossa a pele do pé."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Pele",
+        "purpose": "Aproximar do corte da pele enquanto as setas mostram pressão e atrito",
+        "easing": "ease_in_out",
+        "intensity": 0.7,
+        "tStart": 15.1,
+        "tEnd": 16.766666666666666
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 16.766666666666666,
+      "tEnd": 19.9,
+      "scene": "skin_thick",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Camadas de células mortas se acumulam no corte da pele do pé.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "thicken",
+              "what": "Novas camadas de células mortas surgem e engrossam a superfície",
+              "tStart": 16.861,
+              "tEnd": 19.806,
+              "why": "Representa a narração: A pele morta vai acumulando e deixa o calcanhar durão."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Pele",
+        "purpose": "Percorrer lateralmente as camadas de pele morta que se acumulam",
+        "easing": "linear_gentle",
+        "intensity": 0.8,
+        "tStart": 16.766666666666666,
+        "tEnd": 19.9
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 19.9,
+      "tEnd": 21.733333333333334,
+      "scene": "filing",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Uma lixa de pés comum passa sobre a camada áspera e alisa só o topo.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "file",
+              "what": "O topo áspero da pele diminui parcialmente com a passagem da lixa",
+              "tStart": 19.955,
+              "tEnd": 21.678,
+              "why": "Representa a narração: Ela lixava toda sexta, e"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Uma lixa de pés comum passa sobre a camada áspera e alisa só o topo.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "rub",
+              "what": "Lixa comum desliza da esquerda para a direita e volta sobre a pele",
+              "tStart": 19.955,
+              "tEnd": 21.678,
+              "why": "Representa a narração: Ela lixava toda sexta, e"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Lixa",
+        "purpose": "Mostrar a lixa comum retirando apenas o topo da camada áspera",
+        "easing": "ease_in_out",
+        "intensity": 0.65,
+        "tStart": 19.9,
+        "tEnd": 21.733333333333334
+      }
+    },
+    {
+      "id": "s11",
+      "tStart": 21.733333333333334,
+      "tEnd": 23.5,
+      "scene": "skin_return",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "A camada áspera volta no corte da pele.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "return",
+              "what": "A camada áspera recupera a espessura e as placas reaparecem",
+              "tStart": 21.786,
+              "tEnd": 23.447,
+              "why": "Representa a narração: na segunda tava igualzinho."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Pele",
+        "purpose": "Enfatizar que a aspereza voltou poucos dias depois",
+        "easing": "punch_out",
+        "intensity": 0.55,
+        "tStart": 21.733333333333334,
+        "tEnd": 23.5
+      }
+    },
+    {
+      "id": "s12",
+      "tStart": 23.5,
+      "tEnd": 26.566666666666666,
+      "scene": "product",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "sad",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina apresenta a foto oficial da LANBENA lavanda em uma moldura.",
+          "attention": {
+            "target": "produto_oficial"
+          },
+          "gaze": "produto_oficial",
+          "expression": "sad",
+          "expressionEnd": "smile",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "present",
+              "what": "Vira o tronco e a cabeça para a foto oficial e a apresenta com o braço externo",
+              "tStart": 23.684,
+              "tEnd": 26.383,
+              "why": "Representa a narração: Aí decidiu testar a máscara de lavanda da Lanbena."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina apresenta a foto oficial da LANBENA lavanda em uma moldura.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "present",
+              "what": "Moldura com a foto oficial termina de girar suavemente até ficar de frente",
+              "tStart": 23.592,
+              "tEnd": 26.475,
+              "why": "Representa a narração: Aí decidiu testar a máscara de lavanda da Lanbena."
+            }
+          ],
+          "rest": "Mantém a foto oficial legível e apoiada na moldura."
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "produto_oficial",
+        "purpose": "Abrir o quadro para revelar por inteiro a foto oficial da LANBENA",
+        "easing": "ease_out",
+        "intensity": 0.55,
+        "tStart": 23.5,
+        "tEnd": 26.566666666666666
+      }
+    },
+    {
+      "id": "s13",
+      "tStart": 26.566666666666666,
+      "tEnd": 28.833333333333332,
+      "scene": "product_use",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Foto oficial do anúncio mostra os passos de uso da máscara.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "present",
+              "what": "Moldura com a foto oficial de uso completa um pequeno ajuste de alinhamento",
+              "tStart": 26.635,
+              "tEnd": 28.765,
+              "why": "Representa a narração: Fica de sessenta a noventa minutos,"
+            }
+          ],
+          "rest": "Mantém a foto oficial legível e apoiada na moldura."
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "produto_oficial",
+        "purpose": "Aproximar com moderação da foto oficial dos passos de uso, mantendo-a inteira",
+        "easing": "ease_in_out",
+        "intensity": 0.4,
+        "tStart": 26.566666666666666,
+        "tEnd": 28.833333333333332
+      }
+    },
+    {
+      "id": "s14",
+      "tStart": 28.833333333333332,
+      "tEnd": 31.6,
+      "scene": "skin_soften",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Gotas lilases ilustram os ácidos e a camada grossa fica macia.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "soften",
+              "what": "Camada grossa amolece, alisa as bordas e muda para um tom mais suave",
+              "tStart": 28.916,
+              "tEnd": 31.517,
+              "why": "Representa a narração: enquanto os ácidos amolecem essa camada grossa."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Gotas lilases ilustram os ácidos e a camada grossa fica macia.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "fall",
+              "what": "Gotas lilases descem e se espalham sobre a camada áspera",
+              "tStart": 28.916,
+              "tEnd": 31.517,
+              "why": "Representa a narração: enquanto os ácidos amolecem essa camada grossa."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Gotas",
+        "purpose": "Revelar as gotas ilustrativas descendo sobre a camada grossa",
+        "easing": "ease_in_out",
+        "intensity": 0.8,
+        "tStart": 28.833333333333332,
+        "tEnd": 31.6
+      }
+    },
+    {
+      "id": "s15",
+      "tStart": 31.6,
+      "tEnd": 33.8,
+      "scene": "peeling",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Escamas de pele morta se soltam suavemente com a água do banho.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "peel",
+              "what": "A maior parte das escamas se desprende gradualmente e revela a pele nova",
+              "tStart": 31.666,
+              "tEnd": 33.734,
+              "why": "Representa a narração: Nos dias seguintes, a pele velha sai"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Escamas de pele morta se soltam suavemente com a água do banho.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "flow",
+              "what": "Gotas de água do banho atravessam a superfície levando as escamas",
+              "tStart": 31.666,
+              "tEnd": 33.734,
+              "why": "Representa a narração: Nos dias seguintes, a pele velha sai"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Pele",
+        "purpose": "Acompanhar as escamas que saem sozinhas com a água",
+        "easing": "ease_in_out",
+        "intensity": 0.8,
+        "tStart": 31.6,
+        "tEnd": 33.8
+      }
+    },
+    {
+      "id": "s16",
+      "tStart": 33.8,
+      "tEnd": 35.833333333333336,
+      "scene": "peeling_close",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Close lateral das últimas escamas saindo sozinhas e revelando a pele lisa.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "peel_end",
+              "what": "Últimas escamas se soltam sozinhas e a superfície termina lisa",
+              "tStart": 33.861,
+              "tEnd": 35.772,
+              "why": "Representa a narração: aos poucos, sem precisar arrancar."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Close lateral das últimas escamas saindo sozinhas e revelando a pele lisa.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "flow",
+              "what": "Poucas gotas de água terminam de levar as últimas escamas",
+              "tStart": 33.861,
+              "tEnd": 35.772,
+              "why": "Representa a narração: aos poucos, sem precisar arrancar."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Pele",
+        "purpose": "Mostrar de perto as últimas escamas saindo sem ninguém arrancar",
+        "easing": "ease_out",
+        "intensity": 0.65,
+        "tStart": 33.8,
+        "tEnd": 35.833333333333336
+      }
+    },
+    {
+      "id": "s17",
+      "tStart": 35.833333333333336,
+      "tEnd": 38.13333333333333,
+      "scene": "smooth",
+      "motion": {
+        "Nina": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "O pé de massinha aparece macio, com uma gota de hidratante.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "transformation",
+              "gesture": "smooth",
+              "what": "O pé macio relaxa e assenta suavemente sobre a base",
+              "tStart": 35.902,
+              "tEnd": 38.064,
+              "why": "Representa a narração: Depois, só manter o pé hidratado."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "O pé de massinha aparece macio, com uma gota de hidratante.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "hydrate",
+              "what": "Uma gota cremosa de hidratante pousa e se espalha sobre a pele",
+              "tStart": 35.902,
+              "tEnd": 38.064,
+              "why": "Representa a narração: Depois, só manter o pé hidratado."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Pé",
+        "purpose": "Mostrar o calcanhar agora macio depois da hidratação",
+        "easing": "ease_in_out",
+        "intensity": 0.85,
+        "tStart": 35.833333333333336,
+        "tEnd": 38.13333333333333
+      }
+    },
+    {
+      "id": "s18",
+      "tStart": 38.13333333333333,
+      "tEnd": 39.93333333333333,
+      "scene": "happy",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "smile",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina, agora de sandálias, convida Davi e os dois ficam à beira da piscina.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "invite",
+              "what": "Abre o braço externo com confiança, mostrando que está à vontade de sandálias",
+              "tStart": 38.241,
+              "tEnd": 39.825,
+              "why": "Representa a narração: No outro fim de semana, foi a"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "reactor",
+          "emotion": "neutral",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina, agora de sandálias, convida Davi e os dois ficam à beira da piscina.",
+          "attention": {
+            "target": "Nina"
+          },
+          "gaze": "Nina",
+          "expression": "neutral",
+          "expressionEnd": "smile",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "look",
+              "what": "Vira o rosto para Nina e sorri ao perceber a mudança",
+              "tStart": 38.493,
+              "tEnd": 39.843,
+              "why": "Representa a narração: No outro fim de semana, foi a"
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "casal",
+        "purpose": "Abrir o quadro para mostrar Nina de sandálias junto de Davi na piscina",
+        "easing": "ease_out",
+        "intensity": 0.65,
+        "tStart": 38.13333333333333,
+        "tEnd": 39.93333333333333
+      }
+    },
+    {
+      "id": "s19",
+      "tStart": 39.93333333333333,
+      "tEnd": 41.8,
+      "scene": "happy_close",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "smile",
+          "intent": "Expressar a situação narrada",
+          "why": "Davi se surpreende sorrindo e Nina inclina o corpo em direção à piscina.",
+          "attention": {
+            "target": "Davi"
+          },
+          "gaze": "Davi",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "lean",
+              "what": "Inclina o corpo em direção a Davi e aponta para a piscina",
+              "tStart": 40.045,
+              "tEnd": 41.688,
+              "why": "Representa a narração: Nina que puxou o Davi pra piscina."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "reactor",
+          "emotion": "surprised",
+          "intent": "Expressar a situação narrada",
+          "why": "Davi se surpreende sorrindo e Nina inclina o corpo em direção à piscina.",
+          "attention": {
+            "target": "Nina"
+          },
+          "gaze": "Nina",
+          "expression": "surprised",
+          "expressionEnd": "smile",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "lean",
+              "what": "Inclina suavemente o tronco para Nina, aceitando o convite",
+              "tStart": 40.307,
+              "tEnd": 41.763,
+              "why": "Representa a narração: Nina que puxou o Davi pra piscina."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        }
+      },
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Davi",
+        "purpose": "Focar na surpresa divertida de Davi quando Nina o chama para a piscina",
+        "easing": "ease_in_out",
+        "intensity": 0.5,
+        "tStart": 39.93333333333333,
+        "tEnd": 41.8
+      }
+    },
+    {
+      "id": "s20",
+      "tStart": 41.8,
+      "tEnd": 43.96666666666667,
+      "scene": "final",
+      "motion": {
+        "Nina": {
+          "role": "narrated",
+          "emotion": "smile",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina ao lado da foto oficial da LANBENA no encerramento.",
+          "attention": {
+            "target": "câmera"
+          },
+          "gaze": "câmera",
+          "expression": "smile",
+          "expressionEnd": "smile",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "simple_rig",
+              "gesture": "wave",
+              "what": "Acena com o braço externo e inclina a cabeça, despedindo-se",
+              "tStart": 41.93,
+              "tEnd": 43.837,
+              "why": "Representa a narração: Toca em Lanbena aqui embaixo."
+            }
+          ],
+          "rest": "Termina a ação com transição suave; personagens permanecem apoiados, com respiração discreta e piscadas."
+        },
+        "Davi": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Chinelos": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pé": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Pele": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Lixa": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Gotas": {
+          "role": "environment",
+          "emotion": "fora de cena",
+          "intent": "Não participa deste plano",
+          "why": "Ausente deste enquadramento",
+          "attention": {
+            "target": "offscreen"
+          },
+          "actions": [],
+          "rest": "Fora de cena neste plano"
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "explicativo",
+          "intent": "Expressar a situação narrada",
+          "why": "Nina ao lado da foto oficial da LANBENA no encerramento.",
+          "attention": {
+            "target": "cena"
+          },
+          "gaze": "cena",
+          "expression": "explicativo",
+          "expressionEnd": "explicativo",
+          "expressionChange": 0.55,
+          "actions": [
+            {
+              "technique": "object_transform",
+              "gesture": "present",
+              "what": "Moldura com a foto oficial se alinha de frente para a câmera",
+              "tStart": 41.865,
+              "tEnd": 43.902,
+              "why": "Representa a narração: Toca em Lanbena aqui embaixo."
+            }
+          ],
+          "rest": "Mantém a foto oficial legível e apoiada na moldura."
+        }
+      },
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "produto_oficial",
+        "purpose": "Encerrar aproximando suavemente de Nina e da foto oficial completa",
+        "easing": "ease_in_out",
+        "intensity": 0.45,
+        "tStart": 41.8,
+        "tEnd": 43.96666666666667
+      }
+    }
+  ]
+}
