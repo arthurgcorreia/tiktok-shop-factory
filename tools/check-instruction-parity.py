@@ -37,6 +37,11 @@ REQUIRED_FILES = [
     os.path.join("skills", "watch", "scripts", "watch_local.py"),
     os.path.join("tools", "check-3d-acting-and-grounding.py"),
     os.path.join("tools", "validate-acting-map.py"),
+    os.path.join("library", "styles", "index.json"),
+    os.path.join("tools", "validate-style-choice.py"),
+    os.path.join("templates", "contracts", "style-choice.schema.json"),
+    os.path.join("templates", "contracts", "BRIEF_style_choice.md"),
+    os.path.join("docs", "ESTILOS_3D_E_ANALISE_YOUTUBE.md"),
 ]
 
 INSTRUCTION_GLOBS_ROOTS = [
@@ -100,6 +105,8 @@ REQUIRED_IN_AGENTS = [
     "validate-element-map.py",
     "/watch",
     "check-3d-acting-and-grounding.py",
+    "style-choice.json",
+    "library/styles/index.json",
 ]
 
 

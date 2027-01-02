@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2027-01-02",
+  "hardConstraints": [
+    "100% 3D feito no Blender (proibido 2D, Aura Drop ou geração de imagem/vídeo por IA)",
+    "Produto aparece exclusivamente em fotos oficiais originais (mat_real_product_card_v1)",
+    "Animação esquelética (ARMATURE + pose.bones) obrigatória em todo ser vivo",
+    "Tudo que a narração diz deve ser mostrado claramente na tela",
+    "Proibido repetir a mesma animação ou o mesmo movimento de câmera",
+    "CTA sempre gritada por personagem assustado/desesperado",
+    "Câmera sempre viva (nunca estática)",
+    "Proibido risada ElevenLabs; remover silêncios sem cortar fala"
+  ],
+  "rubric": {
+    "scaleMin": 1,
+    "scaleMax": 5,
+    "minCandidates": 3,
+    "recentWindow": 5,
+    "criteria": [
+      {
+        "id": "product_fit",
+        "label": "Aderência à categoria e dor do produto",
+        "weight": 25
+      },
+      {
+        "id": "hook_strength",
+        "label": "Força do gancho nos primeiros 3–6 s",
+        "weight": 20
+      },
+      {
+        "id": "product_clarity",
+        "label": "Clareza para exibir o produto real em fotos oficiais",
+        "weight": 15
+      },
+      {
+        "id": "production_cost_risk",
+        "label": "Custo de produção e risco técnico no Blender/RunPod",
+        "weight": 15
+      },
+      {
+        "id": "recent_variety",
+        "label": "Variedade frente às últimas 5 entregas",
+        "weight": 15
+      },
+      {
+        "id": "feedback_history",
+        "label": "Histórico de feedback do app (postados vs descartados)",
+        "weight": 10
+      }
+    ]
+  },
+  "styles": [
+    {
+      "id": "clay-bonequinhos-cotidiano",
+      "name": "Bonequinhos de Massinha — Cotidiano Identificável",
+      "file": "library/styles/clay-bonequinhos-cotidiano.md",
+      "status": "ready",
+      "engine": "blender-3d",
+      "bestForCategories": [
+        "moda",
+        "conforto",
+        "casa",
+        "autocuidado",
+        "pets",
+        "beleza"
+      ],
+      "pacingSeconds": {
+        "min": 1.5,
+        "max": 2.8
+      },
+      "sceneChangeBeforeSeconds": 15,
+      "requiredComponents": [
+        "char_clay_bonequinho_v1",
+        "anim_camera_moves_v1",
+        "mat_real_product_card_v1"
+      ],
+      "missingComponents": [],
+      "references": [
+        "deliveries/corda-pular-3d-v1",
+        "deliveries/kit-shakan-bodysplash-3d-v1",
+        "deliveries/camiseta-canelada-3d-v2",
+        "deliveries/mascara-dormir-fone-bluetooth-3d-v2"
+      ]
+    },
+    {
+      "id": "chibi-escalada-comica",
+      "name": "Chibi Expressivo — Escalada Cômica (Estilo Geeked)",
+      "file": "library/styles/chibi-escalada-comica.md",
+      "status": "needs_components",
+      "engine": "blender-3d",
+      "bestForCategories": [
+        "higiene-bucal",
+        "desodorante",
+        "barba",
+        "beleza",
+        "sono",
+        "encontros",
+        "moda"
+      ],
+      "pacingSeconds": {
+        "min": 1,
+        "max": 2
+      },
+      "sceneChangeBeforeSeconds": 15,
+      "requiredComponents": [
+        "char_clay_bonequinho_v1",
+        "anim_camera_moves_v1",
+        "mat_real_product_card_v1"
+      ],
+      "missingComponents": [
+        "expr_eyelids_rig_v1",
+        "light_three_point_rim_v1"
+      ],
+      "references": [
+        "https://www.youtube.com/watch?v=ojbi1BGhkdA"
+      ]
+    },
+    {
+      "id": "maquete-diorama-explicativo",
+      "name": "Maquete / Diorama 3D Explicativo (Cutaway)",
+      "file": "library/styles/maquete-diorama-explicativo.md",
+      "status": "ready",
+      "engine": "blender-3d",
+      "bestForCategories": [
+        "saude",
+        "higiene-bucal",
+        "skincare",
+        "suplementos",
+        "pets",
+        "limpeza",
+        "gadgets"
+      ],
+      "pacingSeconds": {
+        "min": 1.4,
+        "max": 2.6
+      },
+      "sceneChangeBeforeSeconds": 15,
+      "requiredComponents": [
+        "char_clay_bonequinho_v1",
+        "anim_camera_moves_v1",
+        "mat_real_product_card_v1"
+      ],
+      "missingComponents": [],
+      "optionalEnhancements": [
+        "set_diorama_pedestal_v1",
+        "anim_universal_explainer_v1"
+      ],
+      "references": [
+        "https://www.youtube.com/watch?v=3UbOzkPHcT4",
+        "deliveries/probiotico-brightpet-caes-3d-v2"
+      ]
+    },
+    {
+      "id": "orgao-objeto-personificado",
+      "name": "Órgão ou Objeto Personificado (1ª Pessoa)",
+      "file": "library/styles/orgao-objeto-personificado.md",
+      "status": "needs_components",
+      "engine": "blender-3d",
+      "bestForCategories": [
+        "higiene-bucal",
+        "skincare",
+        "cabelo",
+        "saude",
+        "pets",
+        "limpeza"
+      ],
+      "pacingSeconds": {
+        "min": 1.2,
+        "max": 2.4
+      },
+      "sceneChangeBeforeSeconds": 15,
+      "requiredComponents": [
+        "anim_camera_moves_v1",
+        "mat_real_product_card_v1"
+      ],
+      "missingComponents": [
+        "char_clay_organ_rig_v1"
+      ],
+      "references": [
+        "https://vt.tiktok.com/YSJpMqqnq9/",
+        "deliveries/enxaguante-royal-echo-id-3d-v2"
+      ]
+    },
+    {
+      "id": "desafio-curiosidade-absurda",
+      "name": "Desafio / Curiosidade Absurda em 2ª Pessoa",
+      "file": "library/styles/desafio-curiosidade-absurda.md",
+      "status": "ready",
+      "engine": "blender-3d",
+      "bestForCategories": [
+        "fitness",
+        "cozinha",
+        "limpeza",
+        "organizacao",
+        "gadgets",
+        "beleza"
+      ],
+      "pacingSeconds": {
+        "min": 1.3,
+        "max": 2.5
+      },
+      "sceneChangeBeforeSeconds": 15,
+      "requiredComponents": [
+        "char_clay_bonequinho_v1",
+        "anim_camera_moves_v1",
+        "mat_real_product_card_v1"
+      ],
+      "missingComponents": [],
+      "optionalEnhancements": [
+        "prop_counter_hud_3d_v1"
+      ],
+      "references": [
+        "https://www.youtube.com/watch?v=00m2PzicV-I"
+      ]
+    }
+  ]
+}

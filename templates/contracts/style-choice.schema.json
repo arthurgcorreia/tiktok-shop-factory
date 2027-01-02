@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StyleChoiceContract",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "slug",
+    "productCategory",
+    "selectedStyle",
+    "candidates",
+    "justification",
+    "recentDeliveriesChecked",
+    "pacingPlan",
+    "lightingPlan"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "slug": {
+      "type": "string",
+      "minLength": 3
+    },
+    "productCategory": {
+      "type": "string",
+      "minLength": 2
+    },
+    "selectedStyle": {
+      "type": "string",
+      "minLength": 3
+    },
+    "overrideReason": {
+      "type": "string"
+    },
+    "missingComponentsPlan": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "justification": {
+      "type": "string",
+      "minLength": 30
+    },
+    "recentDeliveriesChecked": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "feedbackConsulted": {
+      "type": "boolean"
+    },
+    "pacingPlan": {
+      "type": "object",
+      "required": [
+        "targetShotSecondsMin",
+        "targetShotSecondsMax",
+        "sceneChangeBeforeSeconds"
+      ],
+      "properties": {
+        "targetShotSecondsMin": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 3
+        },
+        "targetShotSecondsMax": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "sceneChangeBeforeSeconds": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 15
+        }
+      }
+    },
+    "lightingPlan": {
+      "type": "object",
+      "required": [
+        "threePointLighting",
+        "notes"
+      ],
+      "properties": {
+        "threePointLighting": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 10
+        }
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "styleId",
+          "scores",
+          "weightedScore",
+          "notes"
+        ],
+        "properties": {
+          "styleId": {
+            "type": "string"
+          },
+          "scores": {
+            "type": "object",
+            "required": [
+              "product_fit",
+              "hook_strength",
+              "product_clarity",
+              "production_cost_risk",
+              "recent_variety",
+              "feedback_history"
+            ],
+            "additionalProperties": false
+          },
+          "weightedScore": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 10
+          }
+        }
+      }
+    }
+  }
+}

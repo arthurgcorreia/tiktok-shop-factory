@@ -263,6 +263,9 @@ def check_delivery(folder):
                         errors.extend(f"{slug}: {e}" for e in check_narration_coverage(am_data))
                 except Exception as exc:
                     errors.append(f"{slug}: acting-map.json inválido ({exc})")
+        from tsf.style_selection import check_delivery_style_choice, is_before_209
+        if is_3d and not (is_actual and is_before_209(REPO, slug)):
+            errors.extend(check_delivery_style_choice(folder, repo=REPO))
     return errors
 
 

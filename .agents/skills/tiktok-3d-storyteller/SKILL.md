@@ -60,3 +60,7 @@ Use esta skill **sempre antes** de escrever o roteiro falado ou abrir o Blender 
 ### Regra 2.0.8 — Esqueleto em seres vivos e cobertura total da narração
 - Todo ser vivo (bonequinhos, cachorros, animais, criaturas) exige `ARMATURE` com ossos e keyframes em `pose.bones` (use `char_clay_bonequinho_v1` e `char_clay_dog_rigged_v1`). Proibido animar ser vivo apenas por transformações rígidas de objeto.
 - Toda ação, objeto ou situação citada na narração deve ser mostrada claramente na tela no beat correspondente (`beats[].shows` e `narrationCoverage[]` em `acting-map.json`).
+
+## Seleção obrigatória de estilo 3D (Regra 2.0.9)
+- Antes de `story.json` e `acting-map.json`, avalie ≥ 3 estilos de `library/styles/index.json` com a rubrica fixa, salve `contracts/style-choice.json` e valide com `python3 tools/validate-style-choice.py`.
+- Ritmo alvo: planos de 1,2–2,8 s (máx. 3,0 s), troca de cenário/enquadramento antes de 15 s e iluminação de 3 pontos (Key + Fill + Rim).
