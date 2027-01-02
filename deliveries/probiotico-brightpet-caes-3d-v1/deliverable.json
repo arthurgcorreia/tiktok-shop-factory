@@ -1,0 +1,494 @@
+{
+  "slug": "probiotico-brightpet-caes-3d-v1",
+  "createdAt": "2027-01-01",
+  "format": "3d-explainer",
+  "replaces": [],
+  "productName": "BrightPet Probióticos Chew Healthy Gut (30 Unidades)",
+  "productUrl": "https://brightpet.com.br/produto/healthy-gut/",
+  "caption": "Seu cachorro lambe a pata sem parar? O segredo pode estar no intestino 🐶💚 #tiktokshopbrasil #cachorro #pets #doguinho #achadinhos",
+  "cartCta": "PROBIÓTICO BRIGHTPET AQUI",
+  "spokenCta": "Toca em Probiótico BrightPet aqui embaixo e cuida dele de dentro pra fora!",
+  "commentQuestion": "Seu doguinho também vive lambendo a pata?",
+  "socialProofText": null,
+  "socialProofUnavailable": true,
+  "productRevealPct": 0.52,
+  "referenceUrl": "https://www.tiktok.com/@wellnessbr/video/7722915476573441301",
+  "referenceViews": 423200,
+  "referenceLikes": 11200,
+  "hashtags": [
+    "tiktokshopbrasil",
+    "cachorro",
+    "pets",
+    "doguinho",
+    "achadinhos"
+  ],
+  "hashtagCounts": {
+    "tiktokshopbrasil": 3308086,
+    "cachorro": 5182122,
+    "pets": 17503296,
+    "doguinho": 314151,
+    "achadinhos": 7487443
+  },
+  "verifiedHashtags": {
+    "tiktokshopbrasil": 3308086,
+    "cachorro": 5182122,
+    "pets": 17503296,
+    "doguinho": 314151,
+    "achadinhos": 7487443
+  },
+  "coverNotes": "Capa dedicada 1080x1920 renderizada em Blender Cycles 3D no cenário da sala clara com a bonequinha Bia (char_clay_bonequinho_v1), o cachorrinho caramelo Paçoca (char_quadruped_dog_v1) em destaque frontal e a foto oficial recortada do pote BrightPet Healthy Gut à direita. Título de curiosidade 'POR QUE ELE LAMBE A PATA?' + subtítulo verde 'O SEGREDO TÁ NO INTESTINO' centralizados na faixa superior segura 3:4/9:16 sem cobrir rostos ou o rótulo.",
+  "files": {
+    "video": "video.mp4",
+    "videoWeb": "video-web.mp4",
+    "cover": "cover.jpg"
+  },
+  "voice": {
+    "name": "Will",
+    "voiceId": "CstacWqMhJQlnfLPxRG4",
+    "model": "eleven_v4",
+    "v4Unavailable": false,
+    "settings": "eleven_v4 sem risadas; silêncios analisados com clean-narration-audio.py; velocidade 1,20x",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "role": "narrator",
+        "voiceName": "Will",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "model": "eleven_v4"
+      }
+    ]
+  },
+  "prerenderChecks": {
+    "format3dExplainer": true,
+    "hookHowItWorks2s": true,
+    "crossSectionMechanism": true,
+    "satisfyingResult": true,
+    "mythBusting": true,
+    "wrongWayCompared": true,
+    "realProductCutoutLate": true,
+    "commentQuestion": true,
+    "visualChangeEvery3s": true,
+    "noAiImageVideo": true,
+    "sfxLayerStandard": true,
+    "cartCtaFormat": true,
+    "maxFiveHashtags": true,
+    "coverDeliverable": true,
+    "relatableCharacter": true,
+    "followsReferenceConstruction": true,
+    "sfxTimelinePlaced": true,
+    "fps30AllScenes": true,
+    "singleEngine": true,
+    "socialProof": true
+  },
+  "prerenderNotes": {
+    "format3dExplainer": "Bonequinha simples de massinha Bia (char_clay_bonequinho_v1, moca_cabelo_longo) e cachorrinho caramelo clay Paçoca (char_quadruped_dog_v1), alternando com diorama 3D explicativo da flora intestinal (prop_gut_microbiome_v1).",
+    "hookHowItWorks2s": "Gancho no primeiro segundo: 'Se o seu cachorro não para de lamber a pata, para tudo e olha isso!' com zoom_punch imediato no Paçoca incomodado.",
+    "crossSectionMechanism": "Diorama 3D estilizado da flora e barreira intestinal canina (prop_gut_microbiome_v1) em estados desequilibrado, transição e equilibrado; nenhuma peça do produto foi modelada.",
+    "satisfyingResult": "Paçoca volta a ficar disposto, abanando o rabo e sem se coçar ao lado da Bia sorrindo e do pote oficial BrightPet.",
+    "mythBusting": "Cerca de 80% da imunidade canina mora no intestino; muitas vezes a coceira e a lambedura nas patas começam no desequilíbrio da flora, não apenas na pele.",
+    "wrongWayCompared": "Bia aparece frustrada diante de frascos de shampoo, pomada e troca de ração que não resolveram a causa raiz.",
+    "realProductCutoutLate": "Produto exibido exclusivamente com fotos oficiais do site oficial da BrightPet (official_01.png e official_02.png) a partir de 37,5s (52% do vídeo) e na capa.",
+    "commentQuestion": "Pergunta final: 'Seu doguinho também vive lambendo a pata?'",
+    "visualChangeEvery3s": "22 planos curtos (~3,26s em média), cada um com efeito de câmera obrigatório (anim_camera_moves_v1), gestos naturais e legendas com palavra atual em amarelo.",
+    "noAiImageVideo": "100% Blender Cycles 3D + fotos oficiais reais da BrightPet; zero imagem ou vídeo gerado por IA.",
+    "sfxLayerStandard": "44 efeitos sonoros da biblioteca sincronizados aos cortes, revelações e movimentos, mais música lofi, mixados com tools/sfx-place.py.",
+    "cartCtaFormat": "PROBIÓTICO BRIGHTPET AQUI; CTA falado: Toca em Probiótico BrightPet aqui embaixo e cuida dele de dentro pra fora!",
+    "maxFiveHashtags": "5 hashtags verificadas no TikTok: #tiktokshopbrasil, #cachorro, #pets, #doguinho, #achadinhos (todas > 300 mil posts).",
+    "coverDeliverable": "Capa dedicada 1080x1920 renderizada em Blender Cycles com Bia, Paçoca e foto oficial do pote BrightPet + título legível na zona segura 3:4/9:16.",
+    "relatableCharacter": "Bia e Paçoca vivem a situação real que todo tutor de cachorro com coceira reconhece.",
+    "followsReferenceConstruction": "Adaptado da referência 2D (@wellnessbr, 11,2 mil curtidas) para historinha 3D original em Blender no padrão bonequinhos, conforme recado do Arthur.",
+    "sfxTimelinePlaced": "44 eventos SFX registrados em qa/audio-delivery/plan.json.",
+    "fps30AllScenes": "Todos os 22 planos renderizados a 30 fps constantes (1080x1920).",
+    "singleEngine": "Motor único: Blender 4.5.17 Cycles com OptiX denoising no RunPod.",
+    "socialProof": "Sem prova social ou preço não verificados; apenas benefícios oficiais confirmados no rótulo e site da BrightPet."
+  },
+  "referenceReplication": {
+    "referenceUrl": "https://www.tiktok.com/@wellnessbr/video/7722915476573441301",
+    "referenceViews": 423200,
+    "hook": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso!",
+    "visualStyle": "Bonequinha simples de massinha e cachorro caramelo em Blender, diorama 3D da flora intestinal e fotos oficiais.",
+    "characters": "Bia e Paçoca.",
+    "notes": "Referência 2D usada apenas para identificar produto e dor. História 3D original conforme pedido do Arthur.",
+    "sets": "Sala de estar clara, diorama da flora intestinal e vitrine do produto.",
+    "palette": "Caramelo, verde BrightPet, rosa e tons claros.",
+    "framing": "Planos médios e closes alternados, com movimento de câmera em todos os planos.",
+    "adaptedFromFormat": "2d",
+    "targetFormat": "3d-explainer",
+    "originalStory": true,
+    "camera": "Todos os 22 planos têm efeito de câmera planejado: zoom, push-in, foco, pan, órbita, tilt e afastamento.",
+    "cuts": "22 planos de aproximadamente 2,4 a 4,6 segundos acompanhando a narração.",
+    "transitions": "Cortes diretos entre a sala, o diorama intestinal e as fotos oficiais.",
+    "captions": "Grupos de até três palavras em branco, com palavra atual em amarelo e contorno escuro, na parte inferior.",
+    "narrative": "Paçoca se sente incomodado; Bia tenta shampoo e ração sem resolver; a explicação mostra a flora intestinal; Bia passa a dar o probiótico BrightPet e o cachorro fica tranquilo.",
+    "voices": "Narrador Will, ElevenLabs eleven_v4, conversacional, sem risadas.",
+    "sound": "Narração, 44 efeitos sincronizados e música lofi discreta."
+  },
+  "retentionFixes": "Gancho imediato com zoom no Paçoca incomodado; 22 planos curtos com câmera em movimento; explicação 3D da flora intestinal; produto em fotos oficiais; encerramento com pergunta. O personagem Paçoca já aparece no primeiro frame, com zoom imediato; a bonequinha Bia entra em 3,9 s.",
+  "sfxProfile": "padrao-v3",
+  "audioQaReport": "qa/audio-delivery/report.json",
+  "narrationPlan": {
+    "voiceCount": 1,
+    "model": "eleven_v4",
+    "cast": [
+      {
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "voiceName": "Will",
+        "why": "Narrador padrão para historinha narrada em pt-BR, natural e sem risadas."
+      }
+    ],
+    "voices": [
+      {
+        "name": "Will",
+        "role": "narrator",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "style": "Natural, conversacional, sem risadas"
+      }
+    ],
+    "lines": [
+      {
+        "id": "seg_01",
+        "sceneId": "s01",
+        "scene": "s01",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "urgência curiosa",
+        "intonation": "Direto, forte e acolhedor no primeiro segundo para prender o tutor",
+        "text": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso!",
+        "emphasis": [
+          "lamber a pata",
+          "para tudo"
+        ],
+        "pauses": "Pausa curta de respiro",
+        "pauseAfterMs": 120,
+        "ttsText": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso!"
+      },
+      {
+        "id": "seg_02",
+        "sceneId": "s02",
+        "scene": "s02",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "narrativa empática",
+        "intonation": "Tom de conversa real, reconhecível",
+        "text": "A Bia achava que era só mania do Paçoca... até a barriguinha ficar vermelha e o pelo cair no sofá inteiro.",
+        "emphasis": [
+          "barriguinha ficar vermelha"
+        ],
+        "pauses": "Pausa leve nas reticências",
+        "pauseAfterMs": 120,
+        "ttsText": "A Bia achava que era só mania do Paçoca... até a barriguinha ficar vermelha e o pelo cair no sofá inteiro."
+      },
+      {
+        "id": "seg_03",
+        "sceneId": "s03",
+        "scene": "s03",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "frustração leve",
+        "intonation": "Ritmo ágil listando as tentativas frustradas",
+        "text": "Ela trocou a ração, comprou shampoo caro, passou pomada... e nada resolvia de verdade!",
+        "emphasis": [
+          "shampoo caro",
+          "nada resolvia"
+        ],
+        "pauses": "Pausa breve antes do desfecho",
+        "pauseAfterMs": 120,
+        "ttsText": "Ela trocou a ração, comprou shampoo caro, passou pomada... e nada resolvia de verdade!"
+      },
+      {
+        "id": "seg_04",
+        "sceneId": "s04",
+        "scene": "s04",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "revelação",
+        "intonation": "Abaixa um pouco o ritmo para gerar curiosidade",
+        "text": "Aí que tá o detalhe que quase ninguém sabe: o problema muitas vezes não começa na pele.",
+        "emphasis": [
+          "não começa na pele"
+        ],
+        "pauses": "Pausa antes da explicação",
+        "pauseAfterMs": 120,
+        "ttsText": "Aí que tá o detalhe que quase ninguém sabe: o problema muitas vezes não começa na pele."
+      },
+      {
+        "id": "seg_05",
+        "sceneId": "s05",
+        "scene": "s05",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "explicativa clara",
+        "intonation": "Tom confiante e didático, sem soar aula chata",
+        "text": "Cerca de oitenta por cento da imunidade do cachorro mora no intestino!",
+        "emphasis": [
+          "oitenta por cento",
+          "intestino"
+        ],
+        "pauses": "Pausa curta de impacto",
+        "pauseAfterMs": 120,
+        "ttsText": "Cerca de oitenta por cento da imunidade do cachorro mora no intestino!"
+      },
+      {
+        "id": "seg_06",
+        "sceneId": "s06",
+        "scene": "s06",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "explicativa direta",
+        "intonation": "Ritmo firme conectando causa e sintoma",
+        "text": "Quando a flora intestinal bagunça, o corpo avisa na hora: coceira, lambedura nas patas e fezes instáveis.",
+        "emphasis": [
+          "flora intestinal",
+          "coceira"
+        ],
+        "pauses": "Pausa leve nos dois pontos",
+        "pauseAfterMs": 120,
+        "ttsText": "Quando a flora intestinal bagunça, o corpo avisa na hora: coceira, lambedura nas patas e fezes instáveis."
+      },
+      {
+        "id": "seg_07",
+        "sceneId": "s07",
+        "scene": "s07",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "alívio explicativo",
+        "intonation": "Tom crescente de solução",
+        "text": "Mas quando você equilibra essa flora de dentro pra fora, a barreira intestinal fortalece e a pele acalma.",
+        "emphasis": [
+          "de dentro pra fora",
+          "pele acalma"
+        ],
+        "pauses": "Pausa curta",
+        "pauseAfterMs": 120,
+        "ttsText": "Mas quando você equilibra essa flora de dentro pra fora, a barreira intestinal fortalece e a pele acalma."
+      },
+      {
+        "id": "seg_08",
+        "sceneId": "s08",
+        "scene": "s08",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "descoberta animada",
+        "intonation": "Energia positiva apresentando o produto",
+        "text": "Foi aí que a Bia conheceu o Probiótico Chew Healthy Gut da BrightPet!",
+        "emphasis": [
+          "Healthy Gut",
+          "BrightPet"
+        ],
+        "pauses": "Pausa curta",
+        "pauseAfterMs": 120,
+        "ttsText": "Foi aí que a Bia conheceu o Probiótico Chew Healthy Gut da BrightPet!"
+      },
+      {
+        "id": "seg_09",
+        "sceneId": "s09",
+        "scene": "s09",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "confiante",
+        "intonation": "Claro e objetivo nos ingredientes verificados",
+        "text": "Ele junta probióticos multicepas, prebióticos e glutamina numa fórmula veterinária que age direto na flora.",
+        "emphasis": [
+          "probióticos multicepas",
+          "glutamina"
+        ],
+        "pauses": "Pausa curta",
+        "pauseAfterMs": 120,
+        "ttsText": "Ele junta probióticos multicepas, prebióticos e glutamina numa fórmula veterinária que age direto na flora."
+      },
+      {
+        "id": "seg_10",
+        "sceneId": "s10",
+        "scene": "s10",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "empolgado leve",
+        "intonation": "Tom de quem conta um segredo bom",
+        "text": "E o melhor: não é remédio amargo! É gominha sabor suíno — o cachorro come achando que é petisco!",
+        "emphasis": [
+          "gominha sabor suíno",
+          "petisco"
+        ],
+        "pauses": "Pausa curta no travessão",
+        "pauseAfterMs": 120,
+        "ttsText": "E o melhor: não é remédio amargo! É gominha sabor suíno, o cachorro come achando que é petisco!"
+      },
+      {
+        "id": "seg_11",
+        "sceneId": "s11",
+        "scene": "s11",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "prático e leve",
+        "intonation": "Ritmo fluido destacando praticidade",
+        "text": "Sem briga, sem esconder na ração e sem corante artificial. É só dar todo dia na rotina.",
+        "emphasis": [
+          "Sem briga",
+          "todo dia"
+        ],
+        "pauses": "Pausa breve",
+        "pauseAfterMs": 120,
+        "ttsText": "Sem briga, sem esconder na ração e sem corante artificial. É só dar todo dia na rotina."
+      },
+      {
+        "id": "seg_12",
+        "sceneId": "s12",
+        "scene": "s12",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "satisfação calorosa",
+        "intonation": "Tom caloroso de resultado real",
+        "text": "Em poucas semanas de uso contínuo, o Paçoca parou de se coçar, as fezes firmaram e a disposição voltou toda!",
+        "emphasis": [
+          "parou de se coçar",
+          "disposição voltou"
+        ],
+        "pauses": "Pausa breve",
+        "pauseAfterMs": 120,
+        "ttsText": "Em poucas semanas de uso contínuo, o Paçoca parou de se coçar, as fezes firmaram e a disposição voltou toda!"
+      },
+      {
+        "id": "seg_13",
+        "sceneId": "s13",
+        "scene": "s13",
+        "speaker": "Narrador",
+        "voiceId": "CstacWqMhJQlnfLPxRG4",
+        "emotion": "convite amigável",
+        "intonation": "Acolhedor, natural, com pergunta no final para gerar comentários",
+        "text": "Seu doguinho também vive lambendo a pata? Toca em Probiótico BrightPet aqui embaixo e cuida dele de dentro pra fora!",
+        "emphasis": [
+          "Probiótico BrightPet",
+          "de dentro pra fora"
+        ],
+        "pauses": "Fim limpo",
+        "pauseAfterMs": 150,
+        "ttsText": "Seu doguinho também vive lambendo a pata? Toca em Probiótico BrightPet aqui embaixo e cuida dele de dentro pra fora!"
+      }
+    ]
+  },
+  "voiceSegments": [
+    {
+      "id": "seg_01",
+      "sceneId": "s01",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso!",
+      "ttsText": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso!",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_02",
+      "sceneId": "s02",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "A Bia achava que era só mania do Paçoca... até a barriguinha ficar vermelha e o pelo cair no sofá inteiro.",
+      "ttsText": "A Bia achava que era só mania do Paçoca... até a barriguinha ficar vermelha e o pelo cair no sofá inteiro.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_03",
+      "sceneId": "s03",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Ela trocou a ração, comprou shampoo caro, passou pomada... e nada resolvia de verdade!",
+      "ttsText": "Ela trocou a ração, comprou shampoo caro, passou pomada... e nada resolvia de verdade!",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_04",
+      "sceneId": "s04",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Aí que tá o detalhe que quase ninguém sabe: o problema muitas vezes não começa na pele.",
+      "ttsText": "Aí que tá o detalhe que quase ninguém sabe: o problema muitas vezes não começa na pele.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_05",
+      "sceneId": "s05",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Cerca de oitenta por cento da imunidade do cachorro mora no intestino!",
+      "ttsText": "Cerca de oitenta por cento da imunidade do cachorro mora no intestino!",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_06",
+      "sceneId": "s06",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Quando a flora intestinal bagunça, o corpo avisa na hora: coceira, lambedura nas patas e fezes instáveis.",
+      "ttsText": "Quando a flora intestinal bagunça, o corpo avisa na hora: coceira, lambedura nas patas e fezes instáveis.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_07",
+      "sceneId": "s07",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Mas quando você equilibra essa flora de dentro pra fora, a barreira intestinal fortalece e a pele acalma.",
+      "ttsText": "Mas quando você equilibra essa flora de dentro pra fora, a barreira intestinal fortalece e a pele acalma.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_08",
+      "sceneId": "s08",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Foi aí que a Bia conheceu o Probiótico Chew Healthy Gut da BrightPet!",
+      "ttsText": "Foi aí que a Bia conheceu o Probiótico Chew Healthy Gut da BrightPet!",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_09",
+      "sceneId": "s09",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Ele junta probióticos multicepas, prebióticos e glutamina numa fórmula veterinária que age direto na flora.",
+      "ttsText": "Ele junta probióticos multicepas, prebióticos e glutamina numa fórmula veterinária que age direto na flora.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_10",
+      "sceneId": "s10",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "E o melhor: não é remédio amargo! É gominha sabor suíno — o cachorro come achando que é petisco!",
+      "ttsText": "E o melhor: não é remédio amargo! É gominha sabor suíno, o cachorro come achando que é petisco!",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_11",
+      "sceneId": "s11",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Sem briga, sem esconder na ração e sem corante artificial. É só dar todo dia na rotina.",
+      "ttsText": "Sem briga, sem esconder na ração e sem corante artificial. É só dar todo dia na rotina.",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_12",
+      "sceneId": "s12",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Em poucas semanas de uso contínuo, o Paçoca parou de se coçar, as fezes firmaram e a disposição voltou toda!",
+      "ttsText": "Em poucas semanas de uso contínuo, o Paçoca parou de se coçar, as fezes firmaram e a disposição voltou toda!",
+      "pauseAfterMs": 120
+    },
+    {
+      "id": "seg_13",
+      "sceneId": "s13",
+      "speaker": "Narrador",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "text": "Seu doguinho também vive lambendo a pata? Toca em Probiótico BrightPet aqui embaixo e cuida dele de dentro pra fora!",
+      "ttsText": "Seu doguinho também vive lambendo a pata? Toca em Probiótico BrightPet aqui embaixo e cuida dele de dentro pra fora!",
+      "pauseAfterMs": 150
+    }
+  ],
+  "sfxPlan": "qa/audio-delivery/plan.json",
+  "retentionReport": "qa/watch-review.md",
+  "castFormat": "mixed_bonequinhos",
+  "script": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso! A Bia achava que era só mania do Paçoca... até a barriguinha ficar vermelha e o pelo cair no sofá inteiro. Ela trocou a ração, comprou shampoo caro, passou pomada... e nada resolvia de verdade! Aí que tá o detalhe que quase ninguém sabe: o problema muitas vezes não começa na pele. Cerca de oitenta por cento da imunidade do cachorro mora no intestino! Quando a flora intestinal bagunça, o corpo avisa na hora: coceira, lambedura nas patas e fezes instáveis. Mas quando você equilibra essa flora de dentro pra fora, a barreira intestinal fortalece e a pele acalma. Foi aí que a Bia conheceu o Probiótico Chew Healthy Gut da BrightPet! Ele junta probióticos multicepas, prebióticos e glutamina numa fórmula veterinária que age direto na flora. E o melhor: não é remédio amargo! É gominha sabor suíno — o cachorro come achando que é petisco! Sem briga, sem esconder na ração e sem corante artificial. É só dar todo dia na rotina. Em poucas semanas de uso contínuo, o Paçoca parou de se coçar, as fezes firmaram e a disposição voltou toda! Seu doguinho também vive lambendo a pata? Toca em Probiótico BrightPet aqui embaixo e cuida dele de dentro pra fora!",
+  "audioQaPassed": true
+}

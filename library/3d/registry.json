@@ -3003,6 +3003,72 @@
       ],
       "status": "ready",
       "notes": "Corte da pele em build_skin(variant, warm)."
+    },
+    {
+      "id": "prop_gut_microbiome_v1",
+      "name": "Diorama 3D Flora e Barreira Intestinal Canina v1",
+      "category": "props",
+      "status": "ready",
+      "module": "library/3d/props/gut_microbiome_v1.py",
+      "entrypoint": "build_gut_microbiome",
+      "description": "Diorama 3D explicativo em clay da flora intestinal canina com variantes desequilibrado, transicao e equilibrado com escudo de imunidade.",
+      "tags": [
+        "intestino",
+        "flora",
+        "probiotico",
+        "imunidade",
+        "cachorro",
+        "pet",
+        "explicativo"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "desequilibrado",
+          "enum": [
+            "desequilibrado",
+            "transicao",
+            "equilibrado"
+          ]
+        },
+        "scale": {
+          "type": "number",
+          "default": 1.0
+        },
+        "frames": {
+          "type": "integer",
+          "default": 90
+        }
+      },
+      "variants": {
+        "desequilibrado": {
+          "label": "Flora desequilibrada (coral/vermelho com partículas agitadas)",
+          "params": {
+            "variant": "desequilibrado"
+          }
+        },
+        "transicao": {
+          "label": "Flora em transição com chegada de probióticos",
+          "params": {
+            "variant": "transicao"
+          }
+        },
+        "equilibrado": {
+          "label": "Flora equilibrada (verde-menta com escudo dourado)",
+          "params": {
+            "variant": "equilibrado"
+          }
+        }
+      },
+      "subComponents": [
+        "tubo_intestinal",
+        "particulas_flora",
+        "escudo_imunidade"
+      ],
+      "usedInVideos": [
+        "probiotico-brightpet-caes-3d-v1"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_gut_microbiome_v1.png"
     }
   ]
 }

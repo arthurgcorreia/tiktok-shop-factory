@@ -1,0 +1,77 @@
+{
+  "ferramenta": "tools/video-qa.py",
+  "geradoEm": "2027-01-01T22:33:19-0300",
+  "criterios": {
+    "resolucao": "1080x1920",
+    "fps": "30 constante (sem VFR)",
+    "duracao_s": [
+      25.0,
+      90.0
+    ],
+    "dessincronia_av_max_s": 0.35,
+    "video_web_max_mb": 8.0,
+    "preto": {
+      "media_menor_que": 12.0,
+      "desvio_menor_que": 10.0,
+      "max_s": 0.5
+    },
+    "chapado": {
+      "desvio_menor_que": 8.0,
+      "max_s": 0.5
+    },
+    "congelado": {
+      "diferenca_menor_que": 0.8,
+      "max_s": 2.5
+    },
+    "capa": {
+      "resolucao": "1080x1920",
+      "max_kb": 300,
+      "media_min": 18.0,
+      "desvio_min": 15.0
+    }
+  },
+  "totalFalhas": 0,
+  "passou": true,
+  "resultados": [
+    {
+      "arquivo": "/var/tmp/fila-ysjb/work/probiotico-brightpet-caes-3d-v1/video.mp4",
+      "tipo": "video",
+      "falhas": [],
+      "avisos": [],
+      "metricas": {
+        "bytes": 33981184,
+        "mb": 32.407,
+        "resolucao": "1080x1920",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "fps": 30.0,
+        "duracao_s": 71.867,
+        "dessincronia_av_s": 0.0,
+        "frames_analisados": 144,
+        "amostragem_fps": 2.0,
+        "menor_media_luminancia": 66.66,
+        "menor_desvio": 43.43,
+        "menor_diferenca_entre_frames": 1.846,
+        "diferenca_media_entre_frames": 16.045
+      },
+      "trechos_pretos": [],
+      "trechos_chapados": [],
+      "trechos_congelados": [],
+      "segundos": 2.96
+    },
+    {
+      "arquivo": "/var/tmp/fila-ysjb/work/probiotico-brightpet-caes-3d-v1/app/cover.jpg",
+      "tipo": "capa",
+      "falhas": [],
+      "avisos": [],
+      "metricas": {
+        "bytes": 207816,
+        "formato": "JPEG",
+        "resolucao": "1080x1920",
+        "media_luminancia": 167.28,
+        "desvio": 60.1
+      },
+      "segundos": 0.03
+    }
+  ]
+}

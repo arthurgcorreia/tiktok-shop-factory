@@ -1,0 +1,141 @@
+{
+  "slug": "probiotico-brightpet-caes-3d-v1",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 71.8,
+  "shots": [
+    {
+      "id": "s01",
+      "tStart": 0,
+      "tEnd": 3.9,
+      "frames": 117
+    },
+    {
+      "id": "s02",
+      "tStart": 3.9,
+      "tEnd": 6.9,
+      "frames": 90
+    },
+    {
+      "id": "s03",
+      "tStart": 6.9,
+      "tEnd": 10.2,
+      "frames": 99
+    },
+    {
+      "id": "s04",
+      "tStart": 10.2,
+      "tEnd": 12.75,
+      "frames": 77
+    },
+    {
+      "id": "s05",
+      "tStart": 12.75,
+      "tEnd": 15.55,
+      "frames": 84
+    },
+    {
+      "id": "s06",
+      "tStart": 15.55,
+      "tEnd": 18.3,
+      "frames": 83
+    },
+    {
+      "id": "s07",
+      "tStart": 18.3,
+      "tEnd": 20.9,
+      "frames": 78
+    },
+    {
+      "id": "s08",
+      "tStart": 20.9,
+      "tEnd": 25,
+      "frames": 123
+    },
+    {
+      "id": "s09",
+      "tStart": 25,
+      "tEnd": 28.25,
+      "frames": 98
+    },
+    {
+      "id": "s10",
+      "tStart": 28.25,
+      "tEnd": 31.5,
+      "frames": 98
+    },
+    {
+      "id": "s11",
+      "tStart": 31.5,
+      "tEnd": 34.55,
+      "frames": 91
+    },
+    {
+      "id": "s12",
+      "tStart": 34.55,
+      "tEnd": 37.5,
+      "frames": 89
+    },
+    {
+      "id": "s13",
+      "tStart": 37.5,
+      "tEnd": 41.6,
+      "frames": 123
+    },
+    {
+      "id": "s14",
+      "tStart": 41.6,
+      "tEnd": 45,
+      "frames": 102
+    },
+    {
+      "id": "s15",
+      "tStart": 45,
+      "tEnd": 48.2,
+      "frames": 96
+    },
+    {
+      "id": "s16",
+      "tStart": 48.2,
+      "tEnd": 51.75,
+      "frames": 106
+    },
+    {
+      "id": "s17",
+      "tStart": 51.75,
+      "tEnd": 54.45,
+      "frames": 81
+    },
+    {
+      "id": "s18",
+      "tStart": 54.45,
+      "tEnd": 57.05,
+      "frames": 78
+    },
+    {
+      "id": "s19",
+      "tStart": 57.05,
+      "tEnd": 60.85,
+      "frames": 114
+    },
+    {
+      "id": "s20",
+      "tStart": 60.85,
+      "tEnd": 65.4,
+      "frames": 137
+    },
+    {
+      "id": "s21",
+      "tStart": 65.4,
+      "tEnd": 68.4,
+      "frames": 90
+    },
+    {
+      "id": "s22",
+      "tStart": 68.4,
+      "tEnd": 71.8,
+      "frames": 102
+    }
+  ]
+}

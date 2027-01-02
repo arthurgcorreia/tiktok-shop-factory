@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "slug": "probiotico-brightpet-caes-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "BrightPet Probióticos Chew Healthy Gut (30 Unidades)",
+    "productId": "brightpet-healthy-gut",
+    "productUrl": "https://brightpet.com.br/produto/healthy-gut/",
+    "referenceUrl": "https://www.tiktok.com/@wellnessbr/video/7722915476573441301",
+    "referenceViews": 423200,
+    "referenceLikes": 11200,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "2d",
+    "referenceEvidence": "Referência da fila do Arthur (https://vt.tiktok.com/YSJbDLCngQ/ -> @wellnessbr/video/7722915476573441301): 423.200 views, 11.200 curtidas verificadas via yt-dlp, animação 2D com carrinho laranja do TikTok Shop; adaptado para historinha 3D original em Blender no padrão bonequinhos.",
+    "painPoint": "Cachorro que lambe a pata sem parar, se coça o tempo todo, fica com a barriguinha irritada e fezes instáveis mesmo depois de trocar ração, shampoo e pomada.",
+    "solutionRole": "Suplemento alimentar probiótico em gominhas funcionais sabor suíno com probióticos multicepas, prebióticos e L-Glutamina para equilibrar a flora intestinal, fortalecer a barreira intestinal e acalmar a pele de dentro pra fora.",
+    "realMediaSources": [
+      "assets/product/official_01.png",
+      "assets/product/official_02.png"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "O cachorrinho caramelo Paçoca não para de lamber a pata e se coçar no sofá. A tutora Bia já tentou trocar ração, shampoo caro e pomada sem resolver, até descobrir que cerca de 80% da imunidade canina mora no intestino e começar a dar a gominha probiótica BrightPet Healthy Gut na rotina.",
+    "relatabilityHook": "Se o seu cachorro não para de lamber a pata, para tudo e olha isso!",
+    "universalAudience": "Tutores de cães que veem o pet se coçando, lambendo patas ou com intestino sensível e já gastaram com shampoo, pomada e troca de ração sem sucesso.",
+    "setting": "Sala de estar acolhedora e bem iluminada com tapete macio, sofá, planta e mesinha de frascos, alternando com diorama 3D explicativo da flora intestinal e vitrine limpa com fotos oficiais.",
+    "conflict": "Bia gasta com soluções só por fora enquanto o desequilíbrio continua por dentro, na flora intestinal do Paçoca.",
+    "turningPoint": "Explicação visual 3D de que cerca de 80% da imunidade do cão mora no intestino e entrada da gominha funcional BrightPet Healthy Gut.",
+    "resolution": "Paçoca come a gominha sabor suíno como se fosse petisco, sem briga, e em poucas semanas de uso contínuo volta a ficar tranquilo, disposto e sem se coçar.",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "name": "Bia",
+      "role": "Tutora do Paçoca",
+      "subjectKind": "clay_bonequinho",
+      "componentId": "char_clay_bonequinho_v1",
+      "variant": "moca_cabelo_longo",
+      "personality": "Tutora carinhosa, expressiva e preocupada que tenta resolver o desconforto do cachorro e comemora quando descobre a solução certa.",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_cabelo_longo"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "cabeca_e_olhos",
+          "animation": "vira a cabeça para o Paçoca, pisca naturalmente e alterna expressão preocupada e sorridente"
+        },
+        {
+          "part": "bracos_e_maos",
+          "animation": "ergue os braços frustrada diante dos shampoos, aponta pro produto e acena no final"
+        },
+        {
+          "part": "tronco_respiracao",
+          "animation": "respiração contínua suave e inclinação de corpo ao interagir com o Paçoca"
+        }
+      ],
+      "distinctVisuals": "Bonequinha de massinha lisa com cabelo longo castanho, camiseta coral suave e gestos naturais."
+    },
+    {
+      "name": "Paçoca",
+      "role": "Cachorrinho caramelo protagonista",
+      "subjectKind": "animal",
+      "componentId": "char_quadruped_dog_v1",
+      "variant": "caramelo_calor",
+      "personality": "Cachorrinho caramelo fofo, expressivo e pidão que sofre com coceira no começo e explode de alegria quando ganha a gominha sabor suíno.",
+      "components": [
+        {
+          "id": "char_quadruped_dog_v1",
+          "variant": "caramelo_calor"
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "orelhas_e_cabeca",
+          "animation": "orelhas caídas balançando, cabeça inclinada olhando pidão e depois erguida curiosa"
+        },
+        {
+          "part": "cauda_abanando",
+          "animation": "cauda quieta no incômodo e abanando rápido de alegria ao ganhar a gominha"
+        },
+        {
+          "part": "tronco_respiracao",
+          "animation": "respiração constante, movimento de coceira no início e salto leve animado na rotina"
+        }
+      ],
+      "distinctVisuals": "Cachorro clay caramelo com orelhas caídas, olhos com catchlight brilhante e coleira verde."
+    }
+  ],
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "summary": "Close no Paçoca incomodado lambendo a pata no tapete.",
+      "cameraMove": "zoom_punch rápido focando no Paçoca incomodado",
+      "sfx": [
+        "whoosh_hook"
+      ],
+      "animatedSubComponents": [
+        "Paçoca.orelhas_e_cabeca",
+        "Paçoca.tronco_respiracao"
+      ]
+    },
+    {
+      "id": "s02",
+      "phase": "conflict",
+      "summary": "Bia percebe o desconforto e o pelo caindo no sofá.",
+      "cameraMove": "focus_rack saindo da Bia preocupada para o Paçoca no tapete",
+      "sfx": [
+        "pop_subtle"
+      ],
+      "animatedSubComponents": [
+        "Bia.cabeca_e_olhos",
+        "Bia.bracos_e_maos",
+        "Paçoca.tronco_respiracao"
+      ]
+    },
+    {
+      "id": "s03",
+      "phase": "wrong_way",
+      "summary": "Bia frustrada diante da pilha de shampoo, pomada e ração.",
+      "cameraMove": "pan_truck lateral percorrendo a pilha de frascos até a Bia",
+      "sfx": [
+        "whoosh_pan",
+        "thud_soft"
+      ],
+      "animatedSubComponents": [
+        "Bia.bracos_e_maos",
+        "Bia.cabeca_e_olhos"
+      ]
+    },
+    {
+      "id": "s04",
+      "phase": "curiosity",
+      "summary": "Close no olhar pidão do Paçoca direto pra câmera.",
+      "cameraMove": "slow_push_in aproximando no olhar pidão do Paçoca",
+      "sfx": [
+        "riser_curiosity"
+      ],
+      "animatedSubComponents": [
+        "Paçoca.orelhas_e_cabeca",
+        "Paçoca.tronco_respiracao"
+      ]
+    },
+    {
+      "id": "s05",
+      "phase": "explanation",
+      "summary": "Diorama 3D explicativo: 80% da imunidade mora no intestino.",
+      "cameraMove": "orbit_subtle ao redor do diorama 3D da barreira intestinal",
+      "sfx": [
+        "whoosh_transition",
+        "pop_info"
+      ],
+      "animatedSubComponents": [
+        "prop_gut_microbiome_v1.particulas",
+        "prop_gut_microbiome_v1.escudo"
+      ]
+    },
+    {
+      "id": "s06",
+      "phase": "explanation",
+      "summary": "Flora desequilibrada em coral/vermelho causando coceira e fezes instáveis.",
+      "cameraMove": "tilt_reveal subindo do intestino agitado para os alertas",
+      "sfx": [
+        "alert_soft"
+      ],
+      "animatedSubComponents": [
+        "prop_gut_microbiome_v1.particulas",
+        "prop_gut_microbiome_v1.tubo"
+      ]
+    },
+    {
+      "id": "s07",
+      "phase": "transformation_mech",
+      "summary": "Probióticos verdes equilibram a barreira e acendem o escudo.",
+      "cameraMove": "dolly_out_reveal revelando o intestino equilibrado em verde-menta",
+      "sfx": [
+        "chime_heal",
+        "sparkle_soft"
+      ],
+      "animatedSubComponents": [
+        "prop_gut_microbiome_v1.particulas",
+        "prop_gut_microbiome_v1.escudo"
+      ]
+    },
+    {
+      "id": "s08",
+      "phase": "product_solution",
+      "summary": "Entrada oficial do pote BrightPet Probióticos Chew Healthy Gut com a Bia.",
+      "productRealMedia": true,
+      "cameraMove": "dolly_out_reveal revelando a foto oficial do pote BrightPet ao lado da Bia",
+      "sfx": [
+        "whoosh_reveal",
+        "ding_bright"
+      ],
+      "animatedSubComponents": [
+        "Bia.bracos_e_maos",
+        "Bia.cabeca_e_olhos"
+      ]
+    },
+    {
+      "id": "s09",
+      "phase": "product_solution",
+      "summary": "Foto oficial da gominha e selo MAPA mostrando probióticos multicepas, prebióticos e glutamina.",
+      "productRealMedia": true,
+      "cameraMove": "slow_push_in suave no card oficial com o pote e a gominha",
+      "sfx": [
+        "pop_info"
+      ],
+      "animatedSubComponents": [
+        "prop_sparkles_v1.estrelas"
+      ]
+    },
+    {
+      "id": "s10",
+      "phase": "payoff",
+      "summary": "Bia oferece a gominha sabor suíno e Paçoca aceita como petisco.",
+      "cameraMove": "pan_truck da Bia para o Paçoca abanando o rabo animado",
+      "sfx": [
+        "whoosh_soft",
+        "pop_happy"
+      ],
+      "animatedSubComponents": [
+        "Bia.bracos_e_maos",
+        "Paçoca.cauda_abanando",
+        "Paçoca.orelhas_e_cabeca"
+      ]
+    },
+    {
+      "id": "s11",
+      "phase": "routine",
+      "summary": "Paçoca saltitante e feliz na sala fresca com brilho dourado.",
+      "cameraMove": "orbit_subtle celebrando o Paçoca disposto",
+      "sfx": [
+        "sparkle_soft",
+        "boing_light"
+      ],
+      "animatedSubComponents": [
+        "Paçoca.cauda_abanando",
+        "Paçoca.tronco_respiracao",
+        "prop_sparkles_v1.estrelas"
+      ]
+    },
+    {
+      "id": "s12",
+      "phase": "result",
+      "summary": "Bia sorrindo ao lado do Paçoca tranquilo, sem se coçar.",
+      "cameraMove": "focus_rack do Paçoca tranquilo para a Bia sorrindo",
+      "sfx": [
+        "chime_warm"
+      ],
+      "animatedSubComponents": [
+        "Bia.cabeca_e_olhos",
+        "Bia.bracos_e_maos",
+        "Paçoca.cauda_abanando"
+      ]
+    },
+    {
+      "id": "s13",
+      "phase": "cta",
+      "summary": "Vitrine final com Bia, Paçoca e foto oficial do pote BrightPet.",
+      "productRealMedia": true,
+      "cameraMove": "dolly_out_reveal suave enquadrando Bia, Paçoca e a foto oficial do pote",
+      "sfx": [
+        "whoosh_outro",
+        "ding_soft"
+      ],
+      "animatedSubComponents": [
+        "Bia.bracos_e_maos",
+        "Paçoca.cauda_abanando"
+      ]
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "Pilha exagerada de frascos coloridos de shampoo e pomada na mesinha",
+      "placement": "s03 na sala de estar",
+      "subtletyNote": "Visual cômico reconhecível de tutor que já comprou tudo sem resolver."
+    },
+    {
+      "meme": "Olhar pidão dramático do Paçoca direto pra câmera",
+      "placement": "s04 em close",
+      "subtletyNote": "Referência sutil ao olhar de cachorro pidão de meme, 100% TikTok-safe."
+    },
+    {
+      "meme": "Rabo abanando em modo turbo ao ver a gominha",
+      "placement": "s10 e s11",
+      "subtletyNote": "Humor fofo de doguinho achando que o probiótico é petisco."
+    }
+  ],
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "variant": "moca_cabelo_longo"
+      },
+      {
+        "id": "char_quadruped_dog_v1",
+        "variant": "caramelo_calor"
+      },
+      {
+        "id": "set_living_room_diorama_v1",
+        "variant": "sala_fresca"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "variant": "padrao"
+      },
+      {
+        "id": "anim_camera_moves_v1",
+        "variant": "slow_push_in"
+      },
+      {
+        "id": "prop_sparkles_v1",
+        "variant": "dourado_aura"
+      }
+    ],
+    "created": [
+      {
+        "id": "prop_gut_microbiome_v1",
+        "category": "props",
+        "purpose": "Diorama 3D explicativo da flora e barreira intestinal canina (estado irritado vs. equilibrado com probióticos e escudo).",
+        "variantsPlanned": [
+          "desequilibrado",
+          "equilibrado"
+        ]
+      }
+    ]
+  },
+  "texturesAndLighting": {
+    "noFlatPlastic": true,
+    "setTextures": [
+      "tapete_tecido_macio",
+      "piso_madeira_quente",
+      "parede_reboco_suave"
+    ],
+    "characterTextures": [
+      "massinha_lisa_macia",
+      "pelagem_caramelo_clay_fosca",
+      "olhos_catchlight_brilho"
+    ],
+    "lightingStyle": "Iluminação suave de estúdio quente/fresca com key light ampla, rim light delicado e sombras macias."
+  },
+  "productPlacement": {
+    "firstAppearanceSec": 21,
+    "usesOnlyOfficialPhotos": true,
+    "noProductVideo": true,
+    "noAiGeneration": true,
+    "no3dProductModeling": true
+  },
+  "caption": "Seu cachorro lambe a pata sem parar? O segredo pode estar no intestino 🐶💚 #tiktokshopbrasil #cachorro #pets #doguinho #achadinhos",
+  "hashtags": [
+    "tiktokshopbrasil",
+    "cachorro",
+    "pets",
+    "doguinho",
+    "achadinhos"
+  ]
+}

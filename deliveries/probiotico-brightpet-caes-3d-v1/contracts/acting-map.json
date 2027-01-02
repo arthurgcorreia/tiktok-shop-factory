@@ -1,0 +1,1360 @@
+{
+  "schemaVersion": "2.0",
+  "slug": "probiotico-brightpet-caes-3d-v1",
+  "fps": 30,
+  "castFormat": "mixed_bonequinhos",
+  "isolatedPlanningContext": {
+    "isolated": true,
+    "inputsUsed": [
+      "script.json",
+      "words.json",
+      "subjects",
+      "staging",
+      "cameraPlan"
+    ],
+    "notes": "Planejamento isolado antes de animar, definindo movimento contido e intencional de Bia (char_clay_bonequinho_v1), Paçoca (char_quadruped_dog_v1), diorama intestinal 3D e vitrine oficial, mais efeito de câmera obrigatório em todos os 22 beats (zero câmera parada)."
+  },
+  "subjects": [
+    {
+      "name": "Bia",
+      "subjectKind": "clay_bonequinho",
+      "motionStyle": "simple_rig",
+      "variant": "moca_cabelo_longo",
+      "personality": "Tutora carinhosa, expressiva e preocupada"
+    },
+    {
+      "name": "Paçoca",
+      "subjectKind": "animal",
+      "motionStyle": "simple_rig",
+      "variant": "caramelo_calor",
+      "personality": "Cachorrinho caramelo fofo, expressivo e empolgado"
+    },
+    {
+      "name": "Intestino",
+      "subjectKind": "explainer_element",
+      "motionStyle": "transformation",
+      "variant": "desequilibrado_para_equilibrado"
+    },
+    {
+      "name": "Vitrine",
+      "subjectKind": "explainer_element",
+      "motionStyle": "object_transform",
+      "variant": "foto_oficial"
+    }
+  ],
+  "staging": {
+    "setting": "Sala de estar acolhedora (tapete, sofá, planta, mesinha de frascos); diorama 3D explicativo da flora intestinal; vitrine limpa com fotos oficiais.",
+    "floorZ": 0,
+    "minCharacterSpacingMeters": 1.25
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "tStart": 0,
+      "tEnd": 3.9,
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Paçoca",
+        "purpose": "Destacar imediatamente o incômodo do cachorro lambendo a pata no gancho",
+        "easing": "punch_out",
+        "tStart": 0,
+        "tEnd": 3.9,
+        "intensity": 1.05
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "incomodado",
+          "intent": "Mostrar desconforto nas patas logo no primeiro segundo",
+          "why": "Gancho visual imediato sem espera",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Orelhas caídas, cabeça inclinada olhando para a pata e respiração rápida",
+              "why": "Gancho visual imediato sem espera",
+              "tStart": 0,
+              "tEnd": 3.9,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s02",
+      "tStart": 3.9,
+      "tEnd": 6.9,
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Paçoca",
+        "purpose": "Sair da expressão curiosa da Bia para focar no incômodo do Paçoca",
+        "easing": "ease_in_out",
+        "tStart": 3.9,
+        "tEnd": 6.9,
+        "intensity": 0.9
+      },
+      "motion": {
+        "Bia": {
+          "role": "listener",
+          "emotion": "intrigada",
+          "intent": "Observar o cachorro achando que é mania passageira",
+          "why": "Estabelecer a relação afetiva entre tutora e pet",
+          "attention": {
+            "target": "Paçoca"
+          },
+          "expression": "neutral",
+          "actions": [
+            {
+              "what": "Inclina levemente a cabeça olhando para o Paçoca com respiração suave",
+              "why": "Estabelecer a relação afetiva entre tutora e pet",
+              "tStart": 3.9,
+              "tEnd": 6.9,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "incomodado",
+          "intent": "Persistir no incômodo no tapete",
+          "why": "Confirmar que não é apenas uma coceira pontual",
+          "attention": {
+            "target": "Bia"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Balanca a cabeça e as orelhas com leve desconforto",
+              "why": "Confirmar que não é apenas uma coceira pontual",
+              "tStart": 3.9,
+              "tEnd": 6.9,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "tStart": 6.9,
+      "tEnd": 10.2,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Paçoca",
+        "purpose": "Aproximar do Paçoca desconfortável perto do sofá para reforçar a dor",
+        "easing": "smoothstep",
+        "tStart": 6.9,
+        "tEnd": 10.2,
+        "intensity": 0.85
+      },
+      "motion": {
+        "Bia": {
+          "role": "listener",
+          "emotion": "preocupada",
+          "intent": "Demonstrar preocupação com a queda de pelo e pele irritada",
+          "why": "Espelhar a dor real do tutor assistindo",
+          "attention": {
+            "target": "Paçoca"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Leva a mão perto do rosto olhando preocupada para o Paçoca",
+              "why": "Espelhar a dor real do tutor assistindo",
+              "tStart": 6.9,
+              "tEnd": 10.2,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "desconfortavel",
+          "intent": "Mostrar sinais visíveis de desconforto",
+          "why": "Aprofundar a empatia do espectador",
+          "attention": {
+            "target": "Bia"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Deita abatido com orelhas baixas e respiração perceptível",
+              "why": "Aprofundar a empatia do espectador",
+              "tStart": 6.9,
+              "tEnd": 10.2,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "tStart": 10.2,
+      "tEnd": 12.75,
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Bia",
+        "purpose": "Percorrer a pilha de shampoos e ração na mesa até a Bia",
+        "easing": "ease_in_out",
+        "tStart": 10.2,
+        "tEnd": 12.75,
+        "intensity": 1
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "cansada",
+          "intent": "Mostrar todas as tentativas caras que ela já comprou",
+          "why": "Validar a frustração comum de trocar ração e shampoo",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Aponta para os frascos na mesa e balança a cabeça negativamente",
+              "why": "Validar a frustração comum de trocar ração e shampoo",
+              "tStart": 10.2,
+              "tEnd": 12.75,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s05",
+      "tStart": 12.75,
+      "tEnd": 15.55,
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Bia",
+        "purpose": "Abrir o enquadramento revelando a frustração da Bia com os frascos",
+        "easing": "ease_out",
+        "tStart": 12.75,
+        "tEnd": 15.55,
+        "intensity": 0.95
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "frustrada",
+          "intent": "Expressar indignação porque nada resolveu de verdade",
+          "why": "Fechar o bloco de tentativas erradas com impacto cômico",
+          "attention": {
+            "target": "Paçoca"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Ergue os dois braços em gesto de frustração ao lado dos frascos",
+              "why": "Fechar o bloco de tentativas erradas com impacto cômico",
+              "tStart": 12.75,
+              "tEnd": 15.55,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "abatido",
+          "intent": "Ficar quietinho observando a dona frustrada",
+          "why": "Reação calma de ouvinte que reforça o meme",
+          "attention": {
+            "target": "Bia"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Sentado no tapete olhando para cima com orelhas caídas",
+              "why": "Reação calma de ouvinte que reforça o meme",
+              "tStart": 12.75,
+              "tEnd": 15.55,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "tStart": 15.55,
+      "tEnd": 18.3,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Paçoca",
+        "purpose": "Aproximar no olhar pidão do Paçoca para gerar curiosidade na virada",
+        "easing": "ease_in_out",
+        "tStart": 15.55,
+        "tEnd": 18.3,
+        "intensity": 0.9
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "pidao",
+          "intent": "Conectar diretamente com quem assiste antes da explicação",
+          "why": "Momento de retenção que quebra a expectativa",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "curious",
+          "actions": [
+            {
+              "what": "Inclina a cabeça com olhar brilhante voltado para a câmera",
+              "why": "Momento de retenção que quebra a expectativa",
+              "tStart": 15.55,
+              "tEnd": 18.3,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "tStart": 18.3,
+      "tEnd": 20.9,
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Bia",
+        "purpose": "Contornar suavemente a Bia pensando na causa real do problema",
+        "easing": "smoothstep",
+        "tStart": 18.3,
+        "tEnd": 20.9,
+        "intensity": 0.8
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "pensativa",
+          "intent": "Mostrar o momento de estalo ao entender que a causa é interna",
+          "why": "Fazer ponte visual entre a sala e o diagrama 3D",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "neutral",
+          "actions": [
+            {
+              "what": "Vira a cabeça em reflexão com mão elevada em gesto de dúvida",
+              "why": "Fazer ponte visual entre a sala e o diagrama 3D",
+              "tStart": 18.3,
+              "tEnd": 20.9,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s08",
+      "tStart": 20.9,
+      "tEnd": 25,
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Intestino",
+        "purpose": "Orbitar o diorama 3D explicativo da imunidade intestinal canina",
+        "easing": "ease_in_out",
+        "tStart": 20.9,
+        "tEnd": 25,
+        "intensity": 1
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "narrated",
+          "emotion": "didatico",
+          "intent": "Ilustrar que cerca de 80% da imunidade mora no intestino",
+          "why": "Explicação visual clara no estilo dos vídeos campeões",
+          "actions": [
+            {
+              "what": "Tubo intestinal 3D gira suavemente com anel protetor brilhando",
+              "why": "Explicação visual clara no estilo dos vídeos campeões",
+              "tStart": 20.9,
+              "tEnd": 25,
+              "technique": "transformation"
+            }
+          ]
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s09",
+      "tStart": 25,
+      "tEnd": 28.25,
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Intestino",
+        "purpose": "Dar impacto na visualização da flora intestinal desequilibrada",
+        "easing": "punch_out",
+        "tStart": 25,
+        "tEnd": 28.25,
+        "intensity": 1.1
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "narrated",
+          "emotion": "alerta",
+          "intent": "Mostrar partículas agitadas escapando da barreira intestinal irritada",
+          "why": "Tornar tangível por que o intestino afeta a pele",
+          "actions": [
+            {
+              "what": "Partículas coral-avermelhadas pulsam e escapam pela parede irritada",
+              "why": "Tornar tangível por que o intestino afeta a pele",
+              "tStart": 25,
+              "tEnd": 28.25,
+              "technique": "transformation"
+            }
+          ]
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "tStart": 28.25,
+      "tEnd": 31.5,
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Paçoca",
+        "purpose": "Subir das patas irritadas até o rosto abatido do Paçoca",
+        "easing": "ease_in_out",
+        "tStart": 28.25,
+        "tEnd": 31.5,
+        "intensity": 0.9
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "desconfortavel",
+          "intent": "Conectar o diagrama intestinal aos sintomas visíveis no cachorro",
+          "why": "Fechar a relação causa e efeito com clareza",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "sad",
+          "actions": [
+            {
+              "what": "Balança a cabeça incomodado com respiração acelerada",
+              "why": "Fechar a relação causa e efeito com clareza",
+              "tStart": 28.25,
+              "tEnd": 31.5,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s11",
+      "tStart": 31.5,
+      "tEnd": 34.55,
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Intestino",
+        "purpose": "Acompanhar a chegada das partículas verdes probióticas na flora",
+        "easing": "smoothstep",
+        "tStart": 31.5,
+        "tEnd": 34.55,
+        "intensity": 0.95
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "narrated",
+          "emotion": "alivio",
+          "intent": "Mostrar probióticos equilibrando a flora de dentro para fora",
+          "why": "Preparar visualmente a entrada do suplemento",
+          "actions": [
+            {
+              "what": "Esferas verdes probióticas deslizam pelo tubo acalmando a cor",
+              "why": "Preparar visualmente a entrada do suplemento",
+              "tStart": 31.5,
+              "tEnd": 34.55,
+              "technique": "transformation"
+            }
+          ]
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s12",
+      "tStart": 34.55,
+      "tEnd": 37.5,
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Intestino",
+        "purpose": "Revelar o intestino equilibrado e o escudo dourado de imunidade aceso",
+        "easing": "ease_out",
+        "tStart": 34.55,
+        "tEnd": 37.5,
+        "intensity": 1
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "narrated",
+          "emotion": "saudavel",
+          "intent": "Demonstrar barreira intestinal forte e protegida",
+          "why": "Entregar satisfação visual antes da revelação do produto",
+          "actions": [
+            {
+              "what": "Tubo verde-menta luminoso com escudo intacto e brilhos suaves",
+              "why": "Entregar satisfação visual antes da revelação do produto",
+              "tStart": 34.55,
+              "tEnd": 37.5,
+              "technique": "transformation"
+            }
+          ]
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s13",
+      "tStart": 37.5,
+      "tEnd": 41.6,
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Vitrine",
+        "purpose": "Revelar a foto oficial do pote BrightPet ao lado da Bia animada",
+        "easing": "cubic_out",
+        "tStart": 37.5,
+        "tEnd": 41.6,
+        "intensity": 1
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "animada",
+          "intent": "Apresentar o Probiótico Chew Healthy Gut com entusiasmo natural",
+          "why": "Primeira aparição oficial do produto exatamente na virada da história",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "what": "Sorri e aponta com o braço direito para a foto oficial do pote",
+              "why": "Primeira aparição oficial do produto exatamente na virada da história",
+              "tStart": 37.5,
+              "tEnd": 41.6,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "claro",
+          "intent": "Exibir a foto oficial recortada do pote com total nitidez",
+          "why": "Produto sempre em foto real oficial, nunca modelado em 3D",
+          "actions": [
+            {
+              "what": "Flutuação suave e destaque luminoso limpo sem obstrução",
+              "why": "Produto sempre em foto real oficial, nunca modelado em 3D",
+              "tStart": 37.5,
+              "tEnd": 41.6,
+              "technique": "object_transform"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s14",
+      "tStart": 41.6,
+      "tEnd": 45,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Vitrine",
+        "purpose": "Aproximar suavemente na foto oficial com gominha e selo MAPA",
+        "easing": "smoothstep",
+        "tStart": 41.6,
+        "tEnd": 45,
+        "intensity": 0.85
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "claro",
+          "intent": "Mostrar o formato em gominha e os diferenciais verificados no rótulo",
+          "why": "Dar credibilidade visual real aos probióticos multicepas e glutamina",
+          "actions": [
+            {
+              "what": "Card oficial em destaque central com brilho ambiente sutil",
+              "why": "Dar credibilidade visual real aos probióticos multicepas e glutamina",
+              "tStart": 41.6,
+              "tEnd": 45,
+              "technique": "object_transform"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s15",
+      "tStart": 45,
+      "tEnd": 48.2,
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Vitrine",
+        "purpose": "Criar paralaxe elegante em torno da foto oficial do pote",
+        "easing": "ease_in_out",
+        "tStart": 45,
+        "tEnd": 48.2,
+        "intensity": 0.8
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "claro",
+          "intent": "Reforçar o visual do pote BrightPet Healthy Gut com acabamento limpo",
+          "why": "Manter câmera viva durante a explicação da fórmula veterinária",
+          "actions": [
+            {
+              "what": "Rotação sutil acompanhada de sparkles dourados fora do rótulo",
+              "why": "Manter câmera viva durante a explicação da fórmula veterinária",
+              "tStart": 45,
+              "tEnd": 48.2,
+              "technique": "object_transform"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s16",
+      "tStart": 48.2,
+      "tEnd": 51.75,
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Paçoca",
+        "purpose": "Passar o foco da Bia oferecendo a gominha para o Paçoca animado",
+        "easing": "ease_in_out",
+        "tStart": 48.2,
+        "tEnd": 51.75,
+        "intensity": 0.95
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "feliz",
+          "intent": "Oferecer a gominha sabor suíno sem briga",
+          "why": "Mostrar a praticidade no dia a dia",
+          "attention": {
+            "target": "Paçoca"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "what": "Estende o braço com gesto carinhoso sorrindo para o Paçoca",
+              "why": "Mostrar a praticidade no dia a dia",
+              "tStart": 48.2,
+              "tEnd": 51.75,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "empolgado",
+          "intent": "Reagir imediatamente ao cheiro da gominha sabor suíno",
+          "why": "Mostrar aceitação natural como petisco",
+          "attention": {
+            "target": "Bia"
+          },
+          "expression": "happy",
+          "actions": [
+            {
+              "what": "Orelhas atentas, cabeça erguida e cauda começando a abanar",
+              "why": "Mostrar aceitação natural como petisco",
+              "tStart": 48.2,
+              "tEnd": 51.75,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s17",
+      "tStart": 51.75,
+      "tEnd": 54.45,
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Paçoca",
+        "purpose": "Enfatizar a empolgação fofa do Paçoca achando que é petisco",
+        "easing": "punch_out",
+        "tStart": 51.75,
+        "tEnd": 54.45,
+        "intensity": 1.05
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "empolgado",
+          "intent": "Celebrar a gominha abanando o rabo em modo turbo",
+          "why": "Momento de meme fofo que prende a atenção",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "happy",
+          "actions": [
+            {
+              "what": "Abana o rabo rapidamente com cabeça erguida e olhar feliz",
+              "why": "Momento de meme fofo que prende a atenção",
+              "tStart": 51.75,
+              "tEnd": 54.45,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s18",
+      "tStart": 54.45,
+      "tEnd": 57.05,
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Bia",
+        "purpose": "Deslizar da tigela limpa para a Bia sorrindo aliviada",
+        "easing": "smoothstep",
+        "tStart": 54.45,
+        "tEnd": 57.05,
+        "intensity": 0.9
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "aliviada",
+          "intent": "Mostrar como a rotina ficou fácil sem esconder na ração",
+          "why": "Reforçar a conveniência do uso diário",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "what": "Acena com leveza e sorri tranquila na sala clara",
+              "why": "Reforçar a conveniência do uso diário",
+              "tStart": 54.45,
+              "tEnd": 57.05,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Paçoca fora de quadro neste plano",
+          "why": "Paçoca permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s19",
+      "tStart": 57.05,
+      "tEnd": 60.85,
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Paçoca",
+        "purpose": "Circular suavemente o duo feliz na rotina diária",
+        "easing": "ease_in_out",
+        "tStart": 57.05,
+        "tEnd": 60.85,
+        "intensity": 0.9
+      },
+      "motion": {
+        "Bia": {
+          "role": "listener",
+          "emotion": "feliz",
+          "intent": "Acompanhar o Paçoca cheio de energia",
+          "why": "Mostrar harmonia e resultado contínuo",
+          "attention": {
+            "target": "Paçoca"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "what": "Observa sorrindo com leve balanço corporal",
+              "why": "Mostrar harmonia e resultado contínuo",
+              "tStart": 57.05,
+              "tEnd": 60.85,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "disposto",
+          "intent": "Mostrar energia renovada na sala fresca",
+          "why": "Contrastar visualmente com o abatimento do início",
+          "attention": {
+            "target": "Bia"
+          },
+          "expression": "happy",
+          "actions": [
+            {
+              "what": "Abana o rabo com força e dá pulinhos suaves no tapete",
+              "why": "Contrastar visualmente com o abatimento do início",
+              "tStart": 57.05,
+              "tEnd": 60.85,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s20",
+      "tStart": 60.85,
+      "tEnd": 65.4,
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Bia",
+        "purpose": "Subir do Paçoca tranquilo e feliz para a Bia comemorando o resultado",
+        "easing": "cubic_out",
+        "tStart": 60.85,
+        "tEnd": 65.4,
+        "intensity": 0.95
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "radiante",
+          "intent": "Comemorar que a coceira passou e a disposição voltou",
+          "why": "Clímax emocional positivo da historinha",
+          "attention": {
+            "target": "Paçoca"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "what": "Ergue os braços comemorando e acena sorrindo",
+              "why": "Clímax emocional positivo da historinha",
+              "tStart": 60.85,
+              "tEnd": 65.4,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "feliz",
+          "intent": "Exibir pelagem bonita, postura ativa e zero coceira",
+          "why": "Entregar payoff visual completo",
+          "attention": {
+            "target": "Bia"
+          },
+          "expression": "happy",
+          "actions": [
+            {
+              "what": "Sentado ativo abanando o rabo com brilhos sutis ao redor",
+              "why": "Entregar payoff visual completo",
+              "tStart": 60.85,
+              "tEnd": 65.4,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s21",
+      "tStart": 65.4,
+      "tEnd": 68.4,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Paçoca",
+        "purpose": "Aproximar no Paçoca feliz durante a pergunta para gerar comentários",
+        "easing": "smoothstep",
+        "tStart": 65.4,
+        "tEnd": 68.4,
+        "intensity": 0.85
+      },
+      "motion": {
+        "Bia": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Bia fora de quadro neste plano",
+          "why": "Bia permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Paçoca": {
+          "role": "narrated",
+          "emotion": "carinhoso",
+          "intent": "Olhar diretamente para o espectador na pergunta final",
+          "why": "Aumentar engajamento e conexão antes do CTA",
+          "attention": {
+            "target": "câmera"
+          },
+          "expression": "happy",
+          "actions": [
+            {
+              "what": "Cabeça inclinada fofa com cauda abanando e olhos brilhantes",
+              "why": "Aumentar engajamento e conexão antes do CTA",
+              "tStart": 65.4,
+              "tEnd": 68.4,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Vitrine fora de quadro neste plano",
+          "why": "Vitrine permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        }
+      }
+    },
+    {
+      "id": "s22",
+      "tStart": 68.4,
+      "tEnd": 71.8,
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Vitrine",
+        "purpose": "Fechar o vídeo enquadrando Bia, Paçoca e a foto oficial do pote BrightPet",
+        "easing": "ease_out",
+        "tStart": 68.4,
+        "tEnd": 71.8,
+        "intensity": 0.95
+      },
+      "motion": {
+        "Bia": {
+          "role": "narrated",
+          "emotion": "acolhedora",
+          "intent": "Convidar o tutor a conhecer o produto com naturalidade",
+          "why": "Encerramento limpo e memorável",
+          "attention": {
+            "target": "Paçoca"
+          },
+          "expression": "smile",
+          "actions": [
+            {
+              "what": "Acena amigavelmente ao lado do pote oficial",
+              "why": "Encerramento limpo e memorável",
+              "tStart": 68.4,
+              "tEnd": 71.8,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Paçoca": {
+          "role": "listener",
+          "emotion": "feliz",
+          "intent": "Completar o quadro final abanando o rabo ao lado da Bia",
+          "why": "Reforçar o resultado feliz no último frame",
+          "attention": {
+            "target": "Bia"
+          },
+          "expression": "happy",
+          "actions": [
+            {
+              "what": "Sentado sorridente com cauda abanando continuamente",
+              "why": "Reforçar o resultado feliz no último frame",
+              "tStart": 68.4,
+              "tEnd": 71.8,
+              "technique": "simple_rig"
+            }
+          ]
+        },
+        "Intestino": {
+          "role": "environment",
+          "emotion": "neutro",
+          "intent": "Intestino fora de quadro neste plano",
+          "why": "Intestino permanece fora de quadro neste corte para dar foco visual limpo ao sujeito principal",
+          "actions": []
+        },
+        "Vitrine": {
+          "role": "narrated",
+          "emotion": "claro",
+          "intent": "Deixar a foto oficial do pote nítida e reconhecível no CTA final",
+          "why": "Facilitar identificação imediata no carrinho",
+          "actions": [
+            {
+              "what": "Destaque limpo e estável com brilho sutil",
+              "why": "Facilitar identificação imediata no carrinho",
+              "tStart": 68.4,
+              "tEnd": 71.8,
+              "technique": "object_transform"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
