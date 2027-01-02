@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "purpose": "Registrar os ganchos já usados, para o próximo vídeo variar e não repetir.",
   "howToUpdate": "Na entrega, acrescente um objeto em entries. Não apague nem reescreva entradas antigas. Atualize também analytics/GANCHOS.md.",
   "entries": [
@@ -766,6 +766,13 @@
       "format": "3d-explainer",
       "caption": "A roupa mudou tudo na foto do aniversário de namoro 👀 #tiktokshopbrasil #modamasculina #camiseta #estilo #casal",
       "hook": "Três anos de namoro, e o Caio quase estragou a foto por causa da roupa!"
+    },
+    {
+      "slug": "enxaguante-royal-echo-id-3d-v1",
+      "date": "2027-01-01",
+      "format": "3d-explainer",
+      "caption": "Ele comeu pastel de alho antes do primeiro encontro 👀 #tiktokshopbrasil #higienebucal #cuidadospessoais #dicasdesaude #achadinhos",
+      "hook": "Por que o chiclete perde o gosto em cinco minutos?"
     }
   ]
 }

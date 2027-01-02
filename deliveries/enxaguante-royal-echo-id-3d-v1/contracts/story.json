@@ -1,0 +1,835 @@
+{
+  "version": 1,
+  "slug": "enxaguante-royal-echo-id-3d-v1",
+  "status": "ready",
+  "castFormat": "mixed_bonequinhos",
+  "product": {
+    "name": "ROYAL ECHO iD Enxaguante Bucal 237ml – Limpeza Profunda da Boca e da Língua, Remoção de Resíduos, Hálito Fresco e Higiene Bucal",
+    "productId": "1738270453732837040",
+    "productUrl": "https://shop.tiktok.com/br/pdp/enxaguante-bucal-royal-echo-237ml-limpeza-frescor/1738270453732837040?source=anchor",
+    "referenceUrl": "https://www.tiktok.com/@vmsfm_/video/7722665948309769492",
+    "referenceViews": 391100,
+    "referenceLikes": 10368,
+    "referenceLikesVerified": true,
+    "referenceCart": true,
+    "referenceFormat": "2d",
+    "referenceEvidence": "Fila do Arthur https://vt.tiktok.com/YSJpMqqnq9/. Em 01/01/2027: 10.368 curtidas no TikWM e 10.400 na página pública; âncora TikTok Shop do produto 1738270453732837040 e orange_shopping_cart_icon.png. Quadros confirmam animação 2D.",
+    "painPoint": "O chiclete perde o sabor rapidamente e apenas disfarça o mau cheiro, inclusive antes de um encontro.",
+    "solutionRole": "Enxaguante sem álcool que complementa a escovação, ajuda a remover resíduos e refresca o hálito.",
+    "realMediaSources": [
+      "assets/product/official_09.jpg",
+      "assets/product/official_02.jpg"
+    ],
+    "modeledIn3D": false
+  },
+  "situation": {
+    "premise": "Theo come um pastel de alho antes do primeiro encontro com Lia, tenta disfarçar com chiclete e descobre que o sabor acaba antes de chegar perto dela.",
+    "relatabilityHook": "Por que o chiclete perde o gosto em cinco minutos?",
+    "universalAudience": "Adultos que usam chiclete para refrescar o hálito antes de encontros e conversas",
+    "setting": "Interior de boca de massinha, feira, café colorido de primeiro encontro e banheiro claro",
+    "originalStory": true
+  },
+  "characters": [
+    {
+      "id": "theo",
+      "name": "Theo",
+      "subjectKind": "clay_bonequinho",
+      "role": "protagonist",
+      "personality": "Adulto confiante e improvisador, acha que um chiclete resolve tudo antes do primeiro encontro.",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "rapaz_cacheado",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "lia",
+      "name": "Lia",
+      "subjectKind": "clay_bonequinho",
+      "role": "partner",
+      "personality": "Adulta simpática e brincalhona, gosta de tirar fotos e se aproxima sorrindo.",
+      "components": [
+        {
+          "id": "char_clay_bonequinho_v1",
+          "variant": "moca_coque",
+          "isNew": false
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo e respiração",
+          "animation": "Tronco inclina suavemente e respira; pés apoiados no chão."
+        },
+        {
+          "part": "cabeça",
+          "animation": "Vira e inclina para o foco da atenção, com entrada e saída suaves."
+        },
+        {
+          "part": "olhos e pálpebras",
+          "animation": "Olhar acompanha o foco e pisca em momentos específicos."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Expressões simples mudam conforme a situação."
+        },
+        {
+          "part": "ombros, braços, cotovelos e mãos",
+          "animation": "Um gesto intencional com ombros acompanhando e retorno ao repouso."
+        }
+      ]
+    },
+    {
+      "id": "chiclete",
+      "name": "Chiclete",
+      "subjectKind": "object",
+      "role": "other",
+      "personality": "Chiclete dramático que entra em pânico ao perceber que está perdendo o sabor.",
+      "components": [
+        {
+          "id": "prop_boca_chiclete_v1",
+          "variant": "rosa_morango",
+          "isNew": true
+        }
+      ],
+      "subComponents": [
+        {
+          "part": "corpo",
+          "animation": "Muda de rosa para cinza conforme perde o sabor, com leve compressão."
+        },
+        {
+          "part": "olhos e pupilas",
+          "animation": "Olhos arregalados olham para a câmera e depois acompanham o sabor fugindo."
+        },
+        {
+          "part": "boca e sobrancelhas",
+          "animation": "Boca aberta de desespero e sobrancelhas angustiadas desde o primeiro quadro."
+        },
+        {
+          "part": "braços",
+          "animation": "Braços erguidos em pedido de ajuda e retorno suave."
+        }
+      ]
+    }
+  ],
+  "userDirection": {
+    "note": "Mano esse vídeo tem um gancho muito bom com essa boca desesperada isso aí chama atenção cê tem que fazer algo mais ou menos assim fazer tipo isso mano faz o mesmo",
+    "override": "Pedido explícito do Arthur: recriar somente o gancho inicial da referência em 3D; o restante é uma história original."
+  },
+  "componentMap": {
+    "reused": [
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "rapaz_cacheado"
+      },
+      {
+        "id": "char_clay_bonequinho_v1",
+        "category": "characters",
+        "variant": "moca_coque"
+      },
+      {
+        "id": "anim_bonequinho_motions_v1",
+        "category": "animations",
+        "variant": "idle_respiracao"
+      },
+      {
+        "id": "anim_camera_moves_v1",
+        "category": "animations",
+        "variant": "slow_push_in"
+      },
+      {
+        "id": "prop_tongue_diorama_v1",
+        "category": "props",
+        "variant": "saburra_bacterias"
+      },
+      {
+        "id": "set_feira_verao_v1",
+        "category": "sets",
+        "variant": "feira_tarde"
+      },
+      {
+        "id": "mat_real_product_card_v1",
+        "category": "materials",
+        "variant": "padrao"
+      }
+    ],
+    "created": [
+      {
+        "id": "prop_boca_chiclete_v1",
+        "category": "props",
+        "variantsPlanned": [
+          "rosa_morango",
+          "azul_menta"
+        ],
+        "description": "Boca frontal de massinha com chiclete expressivo, ladrões de sabor e medidor."
+      },
+      {
+        "id": "set_encontro_cafe_v1",
+        "category": "sets",
+        "variantsPlanned": [
+          "cafe_lilas",
+          "banheiro_menta"
+        ],
+        "description": "Café colorido para encontros e banheiro claro para rotina de higiene."
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "s01",
+      "phase": "hook",
+      "tStart": 0.0,
+      "tEnd": 2.7,
+      "shot": "mouth",
+      "cameraMove": "slow_push_in: Aproximar continuamente do chiclete desesperado entre os dentes desde o primeiro quadro",
+      "action": "Chiclete rosa desesperado entre os dentes; pequenos ladrões verdes levam o sabor e o medidor cai.",
+      "summary": "Chiclete rosa desesperado entre os dentes; pequenos ladrões verdes levam o sabor e o medidor cai.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_boca_chiclete_v1",
+        "prop_tongue_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "chiclete.corpo",
+        "chiclete.olhos e pupilas",
+        "chiclete.boca e sobrancelhas",
+        "chiclete.braços",
+        "ladrões.corpo",
+        "medidor.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Chiclete",
+        "purpose": "Aproximar continuamente do chiclete desesperado entre os dentes desde o primeiro quadro",
+        "easing": "linear_gentle",
+        "intensity": 0.65,
+        "tStart": 0.0,
+        "tEnd": 2.7
+      }
+    },
+    {
+      "id": "s02",
+      "phase": "hook",
+      "tStart": 2.7,
+      "tEnd": 6.366666666666666,
+      "shot": "mouth_close",
+      "cameraMove": "slow_push_in: Aproximar do rosto desesperado enquanto ele vê o sabor ir embora",
+      "action": "Close no chiclete, que empalidece e olha para os ladrões que fogem com o sabor.",
+      "summary": "Close no chiclete, que empalidece e olha para os ladrões que fogem com o sabor.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_boca_chiclete_v1",
+        "prop_tongue_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "chiclete.corpo",
+        "chiclete.olhos e pupilas",
+        "chiclete.boca e sobrancelhas",
+        "chiclete.braços",
+        "ladrões.corpo",
+        "medidor.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Chiclete",
+        "purpose": "Aproximar do rosto desesperado enquanto ele vê o sabor ir embora",
+        "easing": "ease_in_out",
+        "intensity": 0.65,
+        "tStart": 2.7,
+        "tEnd": 6.366666666666666
+      }
+    },
+    {
+      "id": "s03",
+      "phase": "setup",
+      "tStart": 6.366666666666666,
+      "tEnd": 9.633333333333333,
+      "shot": "food",
+      "cameraMove": "whip_transition: Sair da boca e apresentar Theo na feira, antes do encontro",
+      "action": "Theo diante da barraquinha de pastel, saboreando um pastel antes do encontro.",
+      "summary": "Theo diante da barraquinha de pastel, saboreando um pastel antes do encontro.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1",
+        "set_feira_verao_v1"
+      ],
+      "animatedSubComponents": [
+        "theo.corpo e respiração",
+        "theo.cabeça",
+        "theo.olhos e pálpebras",
+        "theo.boca e sobrancelhas",
+        "theo.ombros, braços, cotovelos e mãos",
+        "pastel.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "whip_transition",
+        "target": "Theo",
+        "purpose": "Sair da boca e apresentar Theo na feira, antes do encontro",
+        "easing": "ease_out",
+        "intensity": 0.65,
+        "tStart": 6.366666666666666,
+        "tEnd": 9.633333333333333
+      }
+    },
+    {
+      "id": "s04",
+      "phase": "setup",
+      "tStart": 9.633333333333333,
+      "tEnd": 12.4,
+      "shot": "cafe_theo",
+      "cameraMove": "orbit_subtle: Mostrar a pose confiante de Theo no café",
+      "action": "Theo confiante no café, mascando chiclete e abrindo os braços.",
+      "summary": "Theo confiante no café, mascando chiclete e abrindo os braços.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "theo.corpo e respiração",
+        "theo.cabeça",
+        "theo.olhos e pálpebras",
+        "theo.boca e sobrancelhas",
+        "theo.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "Theo",
+        "purpose": "Mostrar a pose confiante de Theo no café",
+        "easing": "ease_in_out",
+        "intensity": 0.8,
+        "tStart": 9.633333333333333,
+        "tEnd": 12.4
+      }
+    },
+    {
+      "id": "s05",
+      "phase": "setup",
+      "tStart": 12.4,
+      "tEnd": 15.0,
+      "shot": "tongue",
+      "cameraMove": "pan_truck: Acompanhar as gotas de saliva levando o sabor pelo diorama",
+      "action": "No diorama da boca, gotas de saliva levam as bolinhas de sabor, e o chiclete perde a cor.",
+      "summary": "No diorama da boca, gotas de saliva levam as bolinhas de sabor, e o chiclete perde a cor.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_boca_chiclete_v1",
+        "prop_tongue_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "chiclete.corpo",
+        "chiclete.olhos e pupilas",
+        "chiclete.boca e sobrancelhas",
+        "chiclete.braços",
+        "saliva.corpo",
+        "medidor.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "pan_truck",
+        "target": "Chiclete",
+        "purpose": "Acompanhar as gotas de saliva levando o sabor pelo diorama",
+        "easing": "ease_in_out",
+        "intensity": 0.6,
+        "tStart": 12.4,
+        "tEnd": 15.0
+      }
+    },
+    {
+      "id": "s06",
+      "phase": "escalation",
+      "tStart": 15.0,
+      "tEnd": 17.666666666666668,
+      "shot": "cafe_lia",
+      "cameraMove": "focus_rack: Passar da chegada de Lia para a mudança de expressão de Theo",
+      "action": "Lia chega ao café e cumprimenta Theo; o chiclete dele já está sem sabor.",
+      "summary": "Lia chega ao café e cumprimenta Theo; o chiclete dele já está sem sabor.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "lia.corpo e respiração",
+        "lia.cabeça",
+        "lia.olhos e pálpebras",
+        "lia.boca e sobrancelhas",
+        "lia.ombros, braços, cotovelos e mãos",
+        "theo.corpo e respiração",
+        "theo.cabeça",
+        "theo.olhos e pálpebras",
+        "theo.boca e sobrancelhas",
+        "theo.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "focus_rack",
+        "target": "Theo",
+        "purpose": "Passar da chegada de Lia para a mudança de expressão de Theo",
+        "easing": "ease_in_out",
+        "intensity": 0.5,
+        "tStart": 15.0,
+        "tEnd": 17.666666666666668
+      }
+    },
+    {
+      "id": "s07",
+      "phase": "escalation",
+      "tStart": 17.666666666666668,
+      "tEnd": 20.766666666666666,
+      "shot": "bacteria",
+      "cameraMove": "tilt_reveal: Revelar os restos de comida no fundo da língua",
+      "action": "Close na língua com restos de comida acumulados no fundo.",
+      "summary": "Close na língua com restos de comida acumulados no fundo.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_boca_chiclete_v1",
+        "prop_tongue_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "bactérias.corpo",
+        "resíduos.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "tilt_reveal",
+        "target": "Resíduos",
+        "purpose": "Revelar os restos de comida no fundo da língua",
+        "easing": "ease_in_out",
+        "intensity": 0.7,
+        "tStart": 17.666666666666668,
+        "tEnd": 20.766666666666666
+      }
+    },
+    {
+      "id": "s08",
+      "phase": "escalation",
+      "tStart": 20.766666666666666,
+      "tEnd": 22.966666666666665,
+      "shot": "bacteria_party",
+      "cameraMove": "slow_push_in: Aproximar das bactérias aproveitando os restos de comida",
+      "action": "Bactérias verdes se aproximam dos restos de comida e soltam nuvens de mau cheiro.",
+      "summary": "Bactérias verdes se aproximam dos restos de comida e soltam nuvens de mau cheiro.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_boca_chiclete_v1",
+        "prop_tongue_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "bactérias.corpo",
+        "resíduos.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "Bactérias",
+        "purpose": "Aproximar das bactérias aproveitando os restos de comida",
+        "easing": "ease_in_out",
+        "intensity": 0.7,
+        "tStart": 20.766666666666666,
+        "tEnd": 22.966666666666665
+      }
+    },
+    {
+      "id": "s09",
+      "phase": "escalation",
+      "tStart": 22.966666666666665,
+      "tEnd": 25.166666666666668,
+      "shot": "stink",
+      "cameraMove": "dolly_out_reveal: Abrir o quadro para mostrar a nuvem de mau cheiro subindo",
+      "action": "As bactérias celebram e uma nuvem verde de mau cheiro sobe sobre a língua.",
+      "summary": "As bactérias celebram e uma nuvem verde de mau cheiro sobe sobre a língua.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_boca_chiclete_v1",
+        "prop_tongue_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "bactérias.corpo",
+        "resíduos.corpo",
+        "maucheiro.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "Bactérias",
+        "purpose": "Abrir o quadro para mostrar a nuvem de mau cheiro subindo",
+        "easing": "ease_out",
+        "intensity": 0.7,
+        "tStart": 22.966666666666665,
+        "tEnd": 25.166666666666668
+      }
+    },
+    {
+      "id": "s10",
+      "phase": "escalation",
+      "tStart": 25.166666666666668,
+      "tEnd": 28.633333333333333,
+      "shot": "selfie",
+      "cameraMove": "slow_push_in: Aumentar a tensão da selfie quando Lia se aproxima",
+      "action": "Lia se inclina para uma selfie e Theo recua constrangido.",
+      "summary": "Lia se inclina para uma selfie e Theo recua constrangido.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "lia.corpo e respiração",
+        "lia.cabeça",
+        "lia.olhos e pálpebras",
+        "lia.boca e sobrancelhas",
+        "lia.ombros, braços, cotovelos e mãos",
+        "theo.corpo e respiração",
+        "theo.cabeça",
+        "theo.olhos e pálpebras",
+        "theo.boca e sobrancelhas",
+        "theo.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "casal",
+        "purpose": "Aumentar a tensão da selfie quando Lia se aproxima",
+        "easing": "ease_in_out",
+        "intensity": 0.55,
+        "tStart": 25.166666666666668,
+        "tEnd": 28.633333333333333
+      }
+    },
+    {
+      "id": "s11",
+      "phase": "turning_point",
+      "tStart": 28.633333333333333,
+      "tEnd": 30.2,
+      "shot": "gum_gray",
+      "cameraMove": "zoom_punch: Enfatizar que o chiclete sem cor apenas disfarçava o problema",
+      "action": "Chiclete cinza e sem sabor dá de ombros dentro da boca.",
+      "summary": "Chiclete cinza e sem sabor dá de ombros dentro da boca.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "prop_boca_chiclete_v1",
+        "prop_tongue_diorama_v1"
+      ],
+      "animatedSubComponents": [
+        "chiclete.corpo",
+        "chiclete.olhos e pupilas",
+        "chiclete.boca e sobrancelhas",
+        "chiclete.braços",
+        "maucheiro.corpo"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "zoom_punch",
+        "target": "Chiclete",
+        "purpose": "Enfatizar que o chiclete sem cor apenas disfarçava o problema",
+        "easing": "punch_out",
+        "intensity": 0.5,
+        "tStart": 28.633333333333333,
+        "tEnd": 30.2
+      }
+    },
+    {
+      "id": "s12",
+      "phase": "product_solution",
+      "tStart": 30.2,
+      "tEnd": 33.666666666666664,
+      "shot": "product",
+      "cameraMove": "whip_transition: Entrar no banheiro e revelar a foto oficial do enxaguante",
+      "action": "Theo apresenta a foto oficial do enxaguante, exibida em uma moldura.",
+      "summary": "Theo apresenta a foto oficial do enxaguante, exibida em uma moldura.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "theo.corpo e respiração",
+        "theo.cabeça",
+        "theo.olhos e pálpebras",
+        "theo.boca e sobrancelhas",
+        "theo.ombros, braços, cotovelos e mãos",
+        "vitrine.corpo"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "whip_transition",
+        "target": "produto_oficial",
+        "purpose": "Entrar no banheiro e revelar a foto oficial do enxaguante",
+        "easing": "ease_out",
+        "intensity": 0.45,
+        "tStart": 30.2,
+        "tEnd": 33.666666666666664
+      }
+    },
+    {
+      "id": "s13",
+      "phase": "product_solution",
+      "tStart": 33.666666666666664,
+      "tEnd": 36.03333333333333,
+      "shot": "product_close",
+      "cameraMove": "slow_push_in: Aproximar suavemente para ler o rótulo da foto oficial sem cortá-lo",
+      "action": "Foto oficial do enxaguante em destaque no banheiro claro.",
+      "summary": "Foto oficial do enxaguante em destaque no banheiro claro.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "vitrine.corpo"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "slow_push_in",
+        "target": "produto_oficial",
+        "purpose": "Aproximar suavemente para ler o rótulo da foto oficial sem cortá-lo",
+        "easing": "ease_in_out",
+        "intensity": 0.55,
+        "tStart": 33.666666666666664,
+        "tEnd": 36.03333333333333
+      }
+    },
+    {
+      "id": "s14",
+      "phase": "product_solution",
+      "tStart": 36.03333333333333,
+      "tEnd": 38.766666666666666,
+      "shot": "product_pair",
+      "cameraMove": "orbit_subtle: Dar profundidade à apresentação da foto oficial com Lia ao lado",
+      "action": "Lia e Theo aparecem ao lado da foto oficial, com espaço para ler o rótulo.",
+      "summary": "Lia e Theo aparecem ao lado da foto oficial, com espaço para ler o rótulo.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "lia.corpo e respiração",
+        "lia.cabeça",
+        "lia.olhos e pálpebras",
+        "lia.boca e sobrancelhas",
+        "lia.ombros, braços, cotovelos e mãos",
+        "vitrine.corpo"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "produto_oficial",
+        "purpose": "Dar profundidade à apresentação da foto oficial com Lia ao lado",
+        "easing": "ease_in_out",
+        "intensity": 0.45,
+        "tStart": 36.03333333333333,
+        "tEnd": 38.766666666666666
+      }
+    },
+    {
+      "id": "s15",
+      "phase": "payoff",
+      "tStart": 38.766666666666666,
+      "tEnd": 42.5,
+      "shot": "happy",
+      "cameraMove": "orbit_subtle: Mostrar os dois à vontade no encontro seguinte para a foto",
+      "action": "No encontro seguinte, Lia e Theo se inclinam um para o outro e sorriem para a foto.",
+      "summary": "No encontro seguinte, Lia e Theo se inclinam um para o outro e sorriem para a foto.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1"
+      ],
+      "animatedSubComponents": [
+        "lia.corpo e respiração",
+        "lia.cabeça",
+        "lia.olhos e pálpebras",
+        "lia.boca e sobrancelhas",
+        "lia.ombros, braços, cotovelos e mãos",
+        "theo.corpo e respiração",
+        "theo.cabeça",
+        "theo.olhos e pálpebras",
+        "theo.boca e sobrancelhas",
+        "theo.ombros, braços, cotovelos e mãos"
+      ],
+      "productRealMedia": false,
+      "camera": {
+        "effect": "orbit_subtle",
+        "target": "casal",
+        "purpose": "Mostrar os dois à vontade no encontro seguinte para a foto",
+        "easing": "ease_in_out",
+        "intensity": 0.7,
+        "tStart": 38.766666666666666,
+        "tEnd": 42.5
+      }
+    },
+    {
+      "id": "s16",
+      "phase": "cta",
+      "tStart": 42.5,
+      "tEnd": 44.36666666666667,
+      "shot": "final",
+      "cameraMove": "dolly_out_reveal: Encerrar revelando Theo e a foto oficial completa",
+      "action": "Theo e Lia ao lado da foto oficial do produto no encerramento.",
+      "summary": "Theo e Lia ao lado da foto oficial do produto no encerramento.",
+      "sfx": [
+        "whoosh",
+        "pop"
+      ],
+      "componentsUsed": [
+        "anim_camera_moves_v1",
+        "set_encontro_cafe_v1",
+        "char_clay_bonequinho_v1",
+        "anim_bonequinho_motions_v1",
+        "mat_real_product_card_v1"
+      ],
+      "animatedSubComponents": [
+        "theo.corpo e respiração",
+        "theo.cabeça",
+        "theo.olhos e pálpebras",
+        "theo.boca e sobrancelhas",
+        "theo.ombros, braços, cotovelos e mãos",
+        "vitrine.corpo"
+      ],
+      "productRealMedia": true,
+      "camera": {
+        "effect": "dolly_out_reveal",
+        "target": "produto_oficial",
+        "purpose": "Encerrar revelando Theo e a foto oficial completa",
+        "easing": "ease_out",
+        "intensity": 0.55,
+        "tStart": 42.5,
+        "tEnd": 44.36666666666667
+      }
+    }
+  ],
+  "memeEasterEggs": [
+    {
+      "meme": "farmando aura",
+      "placement": "Pequena placa no balcão do café, ao fundo",
+      "shot": "s04",
+      "subtletyNote": "Detalhe discreto de cenário que comenta a pose confiante do Theo.",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    },
+    {
+      "meme": "67 / six seven",
+      "placement": "Etiqueta pequena no avental decorativo da feira",
+      "shot": "s03",
+      "subtletyNote": "Número pequeno ao fundo.",
+      "tiktokSafe": true,
+      "noDoubleEntendre": true
+    }
+  ],
+  "texturesAndLighting": {
+    "lightingMood": "setup_bonequinho_scene: Cycles, cor Standard, luz de estúdio macia e ambiente claro",
+    "setTextures": [
+      "Massinha fosca colorida",
+      "Madeira e pisos com textura discreta"
+    ],
+    "characterTextures": [
+      "Massinha original limpa, fosca e macia do char_clay_bonequinho_v1"
+    ],
+    "noFlatPlastic": true
+  },
+  "productPlacement": {
+    "firstShot": "s12",
+    "media": "Foto oficial original do anúncio TikTok Shop",
+    "notes": "Somente fotos oficiais em molduras; nenhum modelo 3D do produto."
+  }
+}

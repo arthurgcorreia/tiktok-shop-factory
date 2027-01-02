@@ -1081,7 +1081,8 @@
         "tapete-gelado-cachorro-3d-v1",
         "raspador-lingua-3d-v2",
         "leave-in-fox-for-men-3d-v1",
-        "camiseta-canelada-3d-v1"
+        "camiseta-canelada-3d-v1",
+        "enxaguante-royal-echo-id-3d-v1"
       ],
       "status": "ready"
     },
@@ -2215,7 +2216,8 @@
         "raspador-lingua-3d-v2",
         "leave-in-fox-for-men-3d-v1",
         "mascara-dormir-fone-bluetooth-3d-v1",
-        "camiseta-canelada-3d-v1"
+        "camiseta-canelada-3d-v1",
+        "enxaguante-royal-echo-id-3d-v1"
       ],
       "status": "ready",
       "notes": "Código original portado diretamente. Cenário e luz: setup_bonequinho_scene(). moca_dermachem é o busto original do Dermachem. Conferir cada variante de frente e em 3/4."
@@ -2276,7 +2278,8 @@
         "raspador-lingua-3d-v2",
         "leave-in-fox-for-men-3d-v1",
         "mascara-dormir-fone-bluetooth-3d-v1",
-        "camiseta-canelada-3d-v1"
+        "camiseta-canelada-3d-v1",
+        "enxaguante-royal-echo-id-3d-v1"
       ],
       "status": "ready",
       "notes": "Funções animate_* em library/3d/characters/clay_bonequinho_v1.py."
@@ -2320,7 +2323,8 @@
       },
       "previewThumbnail": "library/3d/previews/prop_tongue_diorama_v1.png",
       "usedInVideos": [
-        "raspador-lingua-3d-v2"
+        "raspador-lingua-3d-v2",
+        "enxaguante-royal-echo-id-3d-v1"
       ],
       "subComponents": [
         "tongue",
@@ -2420,7 +2424,8 @@
       ],
       "previewThumbnail": "library/3d/previews/set_feira_verao_v1.png",
       "usedInVideos": [
-        "leave-in-fox-for-men-3d-v1"
+        "leave-in-fox-for-men-3d-v1",
+        "enxaguante-royal-echo-id-3d-v1"
       ],
       "status": "ready"
     },
@@ -2805,10 +2810,103 @@
         "bezier auto-clamped easing"
       ],
       "usedInVideos": [
-        "camiseta-canelada-3d-v2"
+        "camiseta-canelada-3d-v2",
+        "enxaguante-royal-echo-id-3d-v1"
       ],
       "status": "ready",
       "notes": "Criado em 01/01/2027 (regra permanente do Arthur): câmera nunca parada/travada; compatível direto com beat['camera'] do acting-map.json."
+    },
+    {
+      "id": "prop_boca_chiclete_v1",
+      "name": "Boca de massinha com chiclete v1",
+      "category": "props",
+      "module": "library/3d/props/boca_chiclete_v1.py",
+      "entrypoint": "build_gum_mouth",
+      "description": "Diorama frontal da boca com chiclete expressivo, pequenas criaturas que levam o sabor e medidor. Não representa produto comercial.",
+      "tags": [
+        "massinha",
+        "boca",
+        "chiclete",
+        "higienebucal"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "rosa_morango",
+          "enum": [
+            "rosa_morango",
+            "azul_menta"
+          ]
+        }
+      },
+      "variants": {
+        "rosa_morango": {
+          "variant": "rosa_morango"
+        },
+        "azul_menta": {
+          "variant": "azul_menta"
+        }
+      },
+      "subComponents": [
+        "dentes",
+        "gengiva",
+        "chiclete",
+        "ladrões de sabor",
+        "medidor"
+      ],
+      "previewThumbnail": "library/3d/previews/prop_boca_chiclete_v1.png",
+      "usedInVideos": [
+        "enxaguante-royal-echo-id-3d-v1"
+      ],
+      "status": "ready"
+    },
+    {
+      "id": "set_encontro_cafe_v1",
+      "name": "Café de encontro e banheiro v1",
+      "category": "sets",
+      "module": "library/3d/sets/encontro_cafe_v1.py",
+      "entrypoint": "build_date_cafe",
+      "description": "Café colorido de massinha para encontros, com variante de banheiro claro.",
+      "tags": [
+        "massinha",
+        "café",
+        "encontro",
+        "banheiro"
+      ],
+      "params": {
+        "variant": {
+          "type": "string",
+          "default": "cafe_lilas",
+          "enum": [
+            "cafe_lilas",
+            "cafe_menta",
+            "banheiro_menta"
+          ]
+        }
+      },
+      "variants": {
+        "cafe_lilas": {
+          "variant": "cafe_lilas"
+        },
+        "cafe_menta": {
+          "variant": "cafe_menta"
+        },
+        "banheiro_menta": {
+          "variant": "banheiro_menta"
+        }
+      },
+      "subComponents": [
+        "parede",
+        "balcão",
+        "janelas",
+        "plantas",
+        "quadros"
+      ],
+      "previewThumbnail": "library/3d/previews/set_encontro_cafe_v1.png",
+      "usedInVideos": [
+        "enxaguante-royal-echo-id-3d-v1"
+      ],
+      "status": "ready"
     }
   ]
 }

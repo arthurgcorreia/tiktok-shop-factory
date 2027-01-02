@@ -644,7 +644,8 @@ def _subject_roots_v2(acting_map):
         if sub.get("name") not in roots and rig:
             # Foto oficial do produto: objeto explícito, sem prefixo de personagem.
             for o in objs:
-                if o.name.lower() == rig and o.parent is None and not o.hide_render:
+                nested_prop = sub.get("subjectKind") in ("object", "explainer_element", "animal", "mascot")
+                if o.name.lower() == rig and (o.parent is None or nested_prop) and not o.hide_render:
                     roots[sub["name"]] = o
                     break
     return roots
