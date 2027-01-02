@@ -4,6 +4,33 @@
   "branch": "main",
   "deliverables": [
     {
+      "id": "barbeador-luatek-daling-3d-v1",
+      "productName": "Barbeador e Aparador 3 em 1 Luatek Daling DL-9006",
+      "caption": "A foto do casal quase foi cancelada por causa da barba 📸 #tiktokshopbrasil #barbeador #barba #autocuidado #achadinhos",
+      "cartCta": "BARBEADOR LUATEK AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-02T05:34:12Z",
+      "commitSha": "61b8dd70d8869a06cdead7494b58cb4dee481643",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 6756803,
+      "videoSha1": "9562662e5c9036ade3938ccce9e33f00b6ac27f9",
+      "coverBytes": 247937,
+      "coverSha1": "524ce775f3a9b73574b4b112203859970efa0c1d",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@dicasdaloli/video/7714370511677132053"
+    },
+    {
       "id": "probiotico-brightpet-caes-3d-v1",
       "productName": "BrightPet Probióticos Chew Healthy Gut (30 Unidades)",
       "caption": "Seu cachorro lambe a pata sem parar? O segredo pode estar no intestino 🐶💚 #tiktokshopbrasil #cachorro #pets #doguinho #achadinhos",
