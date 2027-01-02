@@ -166,6 +166,33 @@
       "referenceUrl": "https://www.tiktok.com/@vmsfm_/video/7722665948309769492"
     },
     {
+      "id": "probiotico-brightpet-caes-3d-v2",
+      "productName": "BrightPet Probióticos Chew Healthy Gut (30 Unidades)",
+      "caption": "Seu cachorro lambe a pata sem parar? O segredo pode estar no intestino 🐶💚 #tiktokshopbrasil #cachorro #pets #doguinho #achadinhos",
+      "cartCta": "PROBIÓTICO BRIGHTPET AQUI",
+      "sfxProfile": "padrao-v3",
+      "format": "3d-explainer",
+      "createdAt": "2027-01-01T12:00:00Z",
+      "commitSha": "71bbd6db5d2759be0bdfafe2f2d68a5e25896930",
+      "videoFile": "video-web.mp4",
+      "coverFile": "cover.jpg",
+      "videoBytes": 7047122,
+      "videoSha1": "b3ba3446435542e283fb8359905c9f91ddd8e7b6",
+      "coverBytes": 208161,
+      "coverSha1": "b8e7cf9524fcc32153ef8f8933db3778cd504c7a",
+      "prerenderChecks": {
+        "hookRealPain2s": true,
+        "beforeAfterInUse": true,
+        "friendStoryVoice": true,
+        "sfxLayerStandard": true,
+        "maxFiveHashtags": true,
+        "cartCtaFormat": true,
+        "coverDeliverable": true,
+        "noAiImageVideo": true
+      },
+      "referenceUrl": "https://www.tiktok.com/@wellnessbr/video/7722915476573441301"
+    },
+    {
       "id": "camiseta-canelada-3d-v1",
       "productName": "Camiseta Masculina Canelada estilo Americana RAPPER Blusa Camisa Slim Americana Justa Ao Corpo",
       "caption": "A roupa mudou tudo na foto do aniversário de namoro 👀 #tiktokshopbrasil #modamasculina #camiseta #estilo #casal",
